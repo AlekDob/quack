@@ -276,6 +276,7 @@ import {
   type SidebarProviderEntry,
   type SidebarSweepAction,
 } from "./sidebar/SidebarThreadRow";
+import { delegatedDescendants, indexSidebarDelegatedChildren } from "./sidebar/delegatedGroups";
 import {
   draftTerminalLabel,
   SidebarDraftBlock,
@@ -352,6 +353,8 @@ const REVEAL_ROW_CLASS_NAME =
   "flex h-9 w-full cursor-pointer items-center gap-2.5 rounded-md px-2.5 text-left text-sm text-sidebar-muted-foreground hover:bg-sidebar-row-hover hover:text-sidebar-foreground aria-disabled:cursor-default";
 const SETTLED_SHELF_EXPANDED_KEY = "t3code:sidebar:settled-expanded";
 const SNOOZED_SHELF_EXPANDED_KEY = "t3code:sidebar:snoozed-expanded";
+const COLLAPSED_DELEGATED_GROUPS_KEY = "quack:sidebar:collapsed-delegated-groups";
+const COLLAPSED_DELEGATED_GROUPS_SCHEMA = Schema.Array(Schema.String);
 const WORKING_SHELF_EXPANDED_KEY = "t3code:sidebar:working-expanded";
 
 const inboxReturns = createInboxReturnTracker();
@@ -483,6 +486,14 @@ function useSidebarThreads(input: {
     false,
     Schema.Boolean,
   );
+  // Quack: parents whose delegated tasks are folded away; groups start expanded.
+  // shortcut: keys of deleted parents stay stored, prune them if this list ever grows large.
+  const [collapsedDelegatedGroups, setCollapsedDelegatedGroups] = useLocalStorage(
+    COLLAPSED_DELEGATED_GROUPS_KEY,
+    [],
+    COLLAPSED_DELEGATED_GROUPS_SCHEMA,
+  );
+  const delegatedChildren = indexSidebarDelegatedChildren(threads, delegatedUnderParent);
   const [workingShelfExpanded, setWorkingShelfExpanded] = useLocalStorage(
     WORKING_SHELF_EXPANDED_KEY,
     false,
@@ -634,6 +645,12 @@ function useSidebarThreads(input: {
     renderedSettledThreads,
     visibleSnoozedThreads,
     visibleWorkingThreads,
+    delegatedChildren,
+    collapsedDelegatedGroups: new Set(collapsedDelegatedGroups),
+    toggleDelegatedGroup: (parentKey: string) =>
+      setCollapsedDelegatedGroups((keys) =>
+        keys.includes(parentKey) ? keys.filter((key) => key !== parentKey) : [...keys, parentKey],
+      ),
     orderedThreadKeys: orderedThreads.map(threadShellKey),
     threadByKey: new Map(orderedThreads.map((thread) => [threadShellKey(thread), thread] as const)),
     settledThreadKeys: new Set(settledThreads.map(threadShellKey)),
@@ -1382,6 +1399,9 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
     renderedSettledThreads,
     visibleSnoozedThreads,
     visibleWorkingThreads,
+    delegatedChildren,
+    collapsedDelegatedGroups,
+    toggleDelegatedGroup,
     orderedThreadKeys,
     threadByKey,
     settledThreadKeys,
@@ -1410,6 +1430,15 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
     keepEmptyFolders: (group) =>
       scopedProjectGroups.length > 0 || (group.pinned && !group.archived),
   });
+  // Quack: an open delegated task lights its own row while its group is expanded.
+  const activeRowKey =
+    routeRowThreadKey !== null &&
+    !collapsedDelegatedGroups.has(routeRowThreadKey) &&
+    delegatedDescendants(delegatedChildren, routeRowThreadKey).some(
+      (child) => threadShellKey(child) === routeThreadKey,
+    )
+      ? routeThreadKey
+      : routeRowThreadKey;
 
   // Ranked across environments as the palette ranks them, so one
   // environment's list does not sit above another's better matches; rows
@@ -3622,7 +3651,7 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                               : null
                           }
                           wokeAt={threadWokeAt(thread, { now: snoozeNow })}
-                          isActive={routeRowThreadKey === threadKey}
+                          isActive={activeRowKey === threadKey}
                           revealRef={routeRowThreadKey === threadKey ? revealActiveRow : undefined}
                           isRouteThread={routeThreadKey === threadKey}
                           readOpensPullRequestsInRightPanel={readOpensPullRequestsInRightPanel}
@@ -3665,6 +3694,45 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                         />
                       );
                     };
+                    // Quack: delegated tasks follow their parent row, behind a toggle row.
+                    const pushThreadRow = (
+                      thread: EnvironmentThreadShell,
+                      section: SidebarSection,
+                      folderRow?: string,
+                    ) => {
+                      items.push(renderThreadRow(thread, section, folderRow));
+                      const parentKey = threadShellKey(thread);
+                      const children = delegatedDescendants(delegatedChildren, parentKey);
+                      if (children.length === 0) return;
+                      const collapsed = collapsedDelegatedGroups.has(parentKey);
+                      items.push(
+                        <li key={`delegated-toggle:${parentKey}`} className="list-none">
+                          <button
+                            type="button"
+                            data-sidebar-row={`${parentKey}:delegated`}
+                            data-sidebar-parent={parentKey}
+                            aria-expanded={!collapsed}
+                            onClick={() => toggleDelegatedGroup(parentKey)}
+                            className={cn(REVEAL_ROW_CLASS_NAME, "ps-9")}
+                          >
+                            <ChevronDownIcon
+                              aria-hidden
+                              className={cn("size-4 shrink-0", !collapsed && "rotate-180")}
+                            />
+                            {collapsed
+                              ? gt(
+                                  "{count, plural, one {Show {count} delegated task} other {Show {count} delegated tasks}}",
+                                  { count: children.length },
+                                )
+                              : gt("Hide delegated tasks")}
+                          </button>
+                        </li>,
+                      );
+                      if (collapsed) return;
+                      for (const child of children) {
+                        items.push(renderThreadRow(child, section, parentKey));
+                      }
+                    };
                     const from = isContextDrag ? null : (dragState?.activeSection ?? null);
                     const items: ReactNode[] = [
                       <SidebarDraftBlock
@@ -3684,7 +3752,7 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                       if (item.kind === "thread") {
                         // Folders draw active rows in their own place below.
                         if (projectFolders !== null && item.section === "active") continue;
-                        items.push(renderThreadRow(threadByKey.get(item.key)!, item.section));
+                        pushThreadRow(threadByKey.get(item.key)!, item.section);
                         continue;
                       }
                       if (projectFolders !== null && item.marker === "active-placeholder") {
@@ -3703,7 +3771,7 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                             />,
                           );
                           for (const thread of folder.threads) {
-                            items.push(renderThreadRow(thread, "active", folderRow));
+                            pushThreadRow(thread, "active", folderRow);
                           }
                           if (showMore || folder.canShowLess) {
                             items.push(

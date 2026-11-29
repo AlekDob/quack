@@ -89,20 +89,26 @@ vi.mock("../state/use-atom-command", () => ({
 }));
 vi.mock("../state/use-atom-query-runner", () => ({
   useAtomQueryRunner: (family: unknown) => async (environmentId: string) =>
-    family === "threadFamily"
-      ? state.familyLookupFails
-        ? AsyncResult.failure(Cause.fail(new Error("Family lookup failed")))
-        : AsyncResult.success({ threads: state.familyThreads })
-      : state.sessionLookupFails
-        ? AsyncResult.failure(Cause.fail(new Error("Session lookup failed")))
-        : AsyncResult.success({
-            authenticated: true,
-            scopes: [...(state.scopes.get(environmentId) ?? [])],
-            auth: { serverUpdateScope: "environment:maintain" },
-          }),
+    // Quack: unarchive reads each environment's archive for delegated tasks.
+    family === "archivedShellSnapshot"
+      ? AsyncResult.success({ threads: [] })
+      : family === "threadFamily"
+        ? state.familyLookupFails
+          ? AsyncResult.failure(Cause.fail(new Error("Family lookup failed")))
+          : AsyncResult.success({ threads: state.familyThreads })
+        : state.sessionLookupFails
+          ? AsyncResult.failure(Cause.fail(new Error("Session lookup failed")))
+          : AsyncResult.success({
+              authenticated: true,
+              scopes: [...(state.scopes.get(environmentId) ?? [])],
+              auth: { serverUpdateScope: "environment:maintain" },
+            }),
 }));
 vi.mock("../state/orchestration", () => ({
-  orchestrationEnvironment: { threadFamily: "threadFamily" },
+  orchestrationEnvironment: {
+    threadFamily: "threadFamily",
+    archivedShellSnapshot: "archivedShellSnapshot",
+  },
 }));
 vi.mock("../state/server", async (importOriginal) => {
   const actual = await importOriginal<typeof import("../state/server")>();
@@ -497,5 +503,47 @@ describe("thread action permissions", () => {
     } finally {
       consoleError.mockRestore();
     }
+  });
+});
+
+// Quack: archiving a parent takes the tasks it delegated along.
+describe("delegated task archive cascade", () => {
+  const child = ThreadId.make("child");
+  const addChild = (runtime: { status: "running" } | null) =>
+    state.threads.push({
+      ...state.threads[0]!,
+      environmentId: primary,
+      id: child,
+      runtime,
+      archivedAt: null,
+      delegatedFrom: { environmentId: secondary, threadId: target.threadId, title: "Parent" },
+    } as (typeof state.threads)[number]);
+  const requested = () =>
+    state.requests.map(({ action, environmentId, input }) =>
+      [action, environmentId, input.threadId].join(":"),
+    );
+
+  it("stops a working child and archives it before its parent", async () => {
+    state.scopes.get(secondary)!.add(AuthOrchestrationOperateScope);
+    addChild({ status: "running" });
+    expect((await useThreadActions().archiveThread(target))._tag).toBe("Success");
+    expect(requested()).toEqual([
+      "stopSession:primary:child",
+      "archive:primary:child",
+      "archive:secondary:thread",
+    ]);
+  });
+
+  it("unarchives the children when the parent cannot be archived", async () => {
+    state.scopes.get(secondary)!.add(AuthOrchestrationOperateScope);
+    state.afterRequest = () => state.scopes.get(secondary)!.delete(AuthOrchestrationOperateScope);
+    addChild(null);
+    const consoleError = vi.spyOn(console, "error").mockImplementation(() => {});
+    try {
+      expect((await useThreadActions().archiveThread(target))._tag).toBe("Failure");
+    } finally {
+      consoleError.mockRestore();
+    }
+    expect(requested()).toEqual(["archive:primary:child", "unarchive:primary:child"]);
   });
 });

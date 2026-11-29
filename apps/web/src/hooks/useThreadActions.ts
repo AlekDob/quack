@@ -64,6 +64,10 @@ import { showThreadUndoNotice } from "./showThreadUndoNotice";
 import { useAtomCommand } from "../state/use-atom-command";
 import { threadTriagePermitted, useOrchestrationCommand } from "../state/use-orchestration-command";
 import { useAtomQueryRunner } from "../state/use-atom-query-runner";
+import {
+  delegatedDescendants,
+  indexDelegatedChildren,
+} from "../components/sidebar/delegatedGroups";
 
 export class ThreadArchiveBlockedError extends Schema.TaggedError<ThreadArchiveBlockedError>()(
   "ThreadArchiveBlockedError",
@@ -364,6 +368,10 @@ export function useThreadActions() {
     reportFailure: false,
     refresh: true,
   });
+  const loadArchivedSnapshot = useAtomQueryRunner(orchestrationEnvironment.archivedShellSnapshot, {
+    reportFailure: false,
+    refresh: true,
+  });
   const refreshVcsStatus = useAtomCommand(vcsEnvironment.refreshStatus, {
     reportFailure: false,
   });
@@ -394,6 +402,79 @@ export function useThreadActions() {
     return resolveThreadRouteRef(currentRouteParams);
   };
 
+  // Quack: a parent's delegated tasks follow it into and out of the archive.
+  const reportDelegatedFailure = (
+    title: string,
+    failure: { readonly cause: Cause.Cause<unknown> },
+  ) =>
+    toastManager.add(
+      stackedThreadToast({
+        type: "error",
+        title,
+        description:
+          thrownErrorMessage(squashAtomCommandFailure(failure), m) ?? m(msg("An error occurred.")),
+      }),
+    );
+  const setArchived = async (ref: ScopedThreadRef, archived: boolean) => {
+    const mutation = archived ? archiveThreadMutation : unarchiveThreadMutation;
+    const result = await mutation({
+      environmentId: ref.environmentId,
+      input: { threadId: ref.threadId },
+    });
+    if (result._tag === "Success") refreshArchivedThreadsForEnvironment(ref.environmentId);
+    return result;
+  };
+  // Children go first: the server refuses a parent with running delegated tasks.
+  const archiveDelegatedChildren = async (parent: ScopedThreadRef) => {
+    const live = readThreadShells();
+    const index = indexDelegatedChildren(live, (thread) => thread.archivedAt === null);
+    const results = await Promise.all(
+      delegatedDescendants(index, scopedThreadKey(parent)).map(async (child) => {
+        const ref = scopeThreadRef(child.environmentId, child.id);
+        if (!threadRuntimeCanArchive(child.runtime)) {
+          await stopThreadSession({
+            environmentId: ref.environmentId,
+            input: { threadId: ref.threadId },
+          });
+        }
+        return { ref, result: await setArchived(ref, true) };
+      }),
+    );
+    return {
+      archived: results.flatMap(({ ref, result }) => (result._tag === "Success" ? [ref] : [])),
+      failure:
+        results.flatMap(({ result }) => (result._tag === "Failure" ? [result] : []))[0] ?? null,
+    };
+  };
+  // Archived threads are not in the live shells, so read each environment's archive.
+  const unarchiveDelegatedChildren = async (parent: ScopedThreadRef) => {
+    const environmentIds = [...appAtomRegistry.get(environmentServerConfigsAtom).keys()];
+    const snapshots = await Promise.all(
+      environmentIds.map((environmentId) => loadArchivedSnapshot({ environmentId, input: {} })),
+    );
+    const archived = snapshots.flatMap((snapshot, index) =>
+      snapshot._tag === "Success"
+        ? snapshot.value.threads.map((thread) => ({
+            environmentId: environmentIds[index]!,
+            id: thread.id,
+            delegatedFrom: thread.delegatedFrom,
+          }))
+        : [],
+    );
+    const children = delegatedDescendants(
+      indexDelegatedChildren(archived, () => true),
+      scopedThreadKey(parent),
+    );
+    const results = await Promise.all(
+      children.map((child) => setArchived(scopeThreadRef(child.environmentId, child.id), false)),
+    );
+    return (
+      [...snapshots, ...results].flatMap((result) =>
+        result._tag === "Failure" ? [result] : [],
+      )[0] ?? null
+    );
+  };
+
   const unarchiveThread = async (target: ScopedThreadRef, opts: { navigate?: boolean } = {}) => {
     ThreadUndo.invalidate("archive", scopedThreadKey(target));
     const result = await unarchiveThreadMutation({
@@ -404,6 +485,10 @@ export function useThreadActions() {
       return result;
     }
     refreshArchivedThreadsForEnvironment(target.environmentId);
+    const childFailure = await unarchiveDelegatedChildren(target);
+    if (childFailure !== null) {
+      reportDelegatedFailure(m(msg("Some delegated tasks could not be unarchived")), childFailure);
+    }
     if (opts.navigate) {
       return settlePromise(() =>
         router.navigate({
@@ -416,6 +501,9 @@ export function useThreadActions() {
   };
 
   const archiveThread = async (target: ScopedThreadRef, opts: { onArchived?: () => void } = {}) => {
+    // Quack: checked first so a parent we cannot archive leaves its tasks untouched.
+    const permissionFailure = threadOperationFailure(target);
+    if (permissionFailure) return permissionFailure;
     const resolved = resolveThreadTarget(target);
     if (!resolved) return AsyncResult.success(undefined);
     const { thread, threadRef } = resolved;
@@ -436,13 +524,22 @@ export function useThreadActions() {
       currentRouteThreadRef?.threadId === threadRef.threadId &&
       currentRouteThreadRef.environmentId === threadRef.environmentId;
     const action = ThreadUndo.begin("archive", scopedThreadKey(threadRef));
+    const children = await archiveDelegatedChildren(threadRef);
     const archiveResult = await archiveThreadMutation({
       environmentId: threadRef.environmentId,
       input: { threadId: threadRef.threadId },
     });
     if (archiveResult._tag === "Failure") {
       action.finish();
+      // A parent left listed takes its tasks back, so the group never splits.
+      await Promise.all(children.archived.map((ref) => setArchived(ref, false)));
       return archiveResult;
+    }
+    if (children.failure !== null) {
+      reportDelegatedFailure(
+        m(msg("Some delegated tasks could not be archived")),
+        children.failure,
+      );
     }
     expireThreadUndos(threadRef, LIST_PLACEMENT_UNDO_KINDS);
     const wokeAt = threadWokeAt(thread, { now: new Date().toISOString() });
