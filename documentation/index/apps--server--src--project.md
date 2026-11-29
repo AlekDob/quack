@@ -8,61 +8,61 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/project/
 
-- `AgentSessionImporter.test.ts` (1054)
-  candidate L66-101 · importId L109-113
-- `AgentSessionImporter.ts` (610)
-  AgentSessionUnresumableSessionError L54-64 · AgentSessionThreadProjectConflictError L66-77 · AgentSessionThreadModifiedError L79-89 · isNativeHistoryPending L97-102 · dateTime L104-106 · HistoryMessage L108-110 · messageEvents L112-195 · AgentSessionImporterShape L602 · AgentSessionImporter L604-607 · layer L609
+- `AgentSessionImporter.test.ts` (1142)
+  candidate L68-103 · importId L111-115
+- `AgentSessionImporter.ts` (650)
+  AgentSessionUnresumableSessionError L54-64 · AgentSessionThreadProjectConflictError L66-77 · AgentSessionThreadModifiedError L79-89 · isNativeHistoryPending L97-102 · dateTime L104-106 · HistoryMessage L108-110 · messageEvents L112-195 · historyTruncatedEvent L197-227 · AgentSessionImporterShape L642 · AgentSessionImporter L644-647 · layer L649
 - `AgentSessionJson.test.ts` (61)
   read L5-60
-- `AgentSessionJson.ts` (193)
-  JsonPath L8 · createTranscriptJsonSelector L10-42 · TranscriptJsonLimitError L44-47 · createTranscriptJsonReader L49-192
-- `AgentSessionScanner.test.ts` (3947) — @effect-diagnostics nodeBuiltinImport:off - FIFO gates must be released with a synchronous
+- `AgentSessionJson.ts` (203)
+  JsonPath L8 · createTranscriptJsonSelector L10-42 · TranscriptJsonLimitError L44-47 · createTranscriptJsonReader L49-202
+- `AgentSessionScanner.test.ts` (4513) — @effect-diagnostics nodeBuiltinImport:off - FIFO gates must be released with a synchronous
   ScannerTestInput L58-70 · makeRecordLimitTranscript L203-228 · makePiToolResultTranscript L229-244
-- `AgentSessionScanner.ts` (2332)
-  TranscriptParseError L56-63 · CodexStateReadError L65-72 · decodeImportedTranscriptPayload L173-178 · DecodedTranscriptRecord L195 · AgentSessionTranscriptMetadata L197-202 · AgentSessionThreadMessage L204-208 · AgentSessionThread L210-220 · AgentSessionRecentThread L222-232 · AgentSessionScanner L234-243 · AgentSessionSource L245 · RawCandidate L247-259 · TranscriptCandidate L261-268 · MetadataReadBudget L270-275 · splitOperationBudget L277-282 · selectMetadataTranscripts L284-302 · splitTranscriptRecords L304-307 · isTextContentBlock L309-311 · extractText L313-323 · normalizeTimestamp L325-329 · codexTurnId L331-341 · isHiddenClaudeRecord L343-347 · ClaudeFields L348-353 · foldClaudeFields L365-382 · parseCodexThreadNames L387-398 · codexHistoryBase L399-413 · claudeCommand L421-430 · claudeUserText L431-436 · claudeVisibleText L438-443 · claudeTitle L444-451 · deriveTitle L454-463 · +15 more
+- `AgentSessionScanner.ts` (2478)
+  TranscriptParseError L57-64 · CodexStateReadError L66-73 · decodeImportedTranscriptPayload L185-190 · DecodedTranscriptRecord L207 · AgentSessionTranscriptMetadata L209-214 · AgentSessionThreadMessage L216-220 · AgentSessionThread L222-232 · AgentSessionRecentThread L234-244 · AgentSessionScanner L246-255 · AgentSessionSource L257 · RawCandidate L259-271 · TranscriptCandidate L273-280 · MetadataReadBudget L282-287 · splitOperationBudget L289-294 · selectMetadataTranscripts L296-314 · splitTranscriptRecords L316-319 · isTextContentBlock L321-323 · extractText L327-337 · normalizeTimestamp L339-343 · codexTurnId L345-355 · isHiddenClaudeRecord L357-361 · ClaudeFields L362-367 · foldClaudeFields L379-396 · parseCodexThreadNames L401-412 · codexHistoryBase L413-426 · leadingBlocksEnd L427-436 · claudeUiOutputEnd L437-445 · isClaudeShellOutput L446-453 · claudeCommand L461-471 · claudeUserText L472-491 · +18 more
 - `ManagedProjectFolders.test.ts` (700)
   HarnessOptions L63-69
-- `ManagedProjectFolders.ts` (538)
-  ScratchUnavailableError L30-43 · ScratchFolderError L45-55 · ScratchProjectError L57-69 · scratchFolderRoot L70-71 · ScratchError L73-75 · NamedProjectFolderError L83-95 · NamedProjectCreateError L97-107 · NamedProjectError L109 · ManagedProjectFolders L111-133 · escapeXml L165-173 · namedProjectIconSvg L174-194 · namedProjectReadme L196-205 · describeCommitFailure L207-216 · layer L537
-- `ProjectCloneTracker.test.ts` (438)
-  makeHarness L31-437
-- `ProjectCloneTracker.ts` (528)
-  ProjectCloneTracker L36-54 · ProjectCloneHooks L56-68 · clampText L76-78 · TrackedClone L82-95 · make L96-477 · rejectCommandsDuringClone L486-511 · bootstrapProjectId L513-517 · describeCloneFailure L519-525 · layer L527
+- `ManagedProjectFolders.ts` (543)
+  ScratchUnavailableError L31-44 · ScratchFolderError L46-56 · ScratchProjectError L58-70 · scratchFolderRoot L71-72 · ScratchError L74-76 · NamedProjectFolderError L84-96 · NamedProjectCreateError L98-108 · NamedProjectError L110 · ManagedProjectFolders L112-137 · escapeXml L169-177 · namedProjectIconSvg L178-198 · namedProjectReadme L200-209 · describeCommitFailure L211-220 · layer L542
+- `ProjectCloneTracker.test.ts` (457)
+  makeHarness L31-456
+- `ProjectCloneTracker.ts` (531)
+  ProjectCloneTracker L37-55 · ProjectCloneHooks L57-69 · clampText L77-81 · TrackedClone L85-98 · make L99-480 · rejectCommandsDuringClone L489-514 · bootstrapProjectId L516-520 · describeCloneFailure L522-528 · layer L530
 - `ProjectEnrichmentService.test.ts` (391)
 - `ProjectEnrichmentService.ts` (368)
   ProjectEnrichment L26-30 · ProjectEnrichmentChange L32-36 · ProjectEnrichmentServiceOptions L38-42 · ProjectEnrichmentService L44-62 · availableValue L64-73 · isSuccessfullyResolved L75-80 · EnrichmentWorkLane L82-85 · make L87-365 · layer L367
-- `ProjectFaviconResolver.test.ts` (351)
-- `ProjectFaviconResolver.ts` (414)
-  faviconCacheKey L23-25 · parseFaviconCacheKey L27-38 · ProjectFaviconResolutionError L88-106 · isMissingWorkspaceRoot L110-111 · ProjectFaviconResolver L113-123 · extractIconHref L125-156 · optionOnNotFound L158-167 · make L169-411 · layer L413
+- `ProjectFaviconResolver.test.ts` (480)
+- `ProjectFaviconResolver.ts` (494)
+  faviconCacheKey L26-28 · parseFaviconCacheKey L30-41 · ProjectFaviconResolutionError L125-143 · isMissingWorkspaceRoot L147-148 · ProjectFaviconResolver L150-160 · decodeHtmlAttribute L162-181 · extractIconHrefs L183-215 · optionOnNotFound L217-228 · make L239-491 · layer L493
 - `ProjectMutation.test.ts` (79)
 - `ProjectMutation.ts` (81)
   ProjectMutations L7 · projectMutationOperation L9-68 · mutateProjectWithClone L69-80
-- `ProjectService.deletion.test.ts` (567)
-  nativeThreadCreated L92-566
-- `ProjectService.test.ts` (1149)
-  EnrichmentCompletions L75-77
-- `ProjectService.ts` (871)
-  ProjectCreateInput L57-60 · ProjectUpdateInput L62-68 · ProjectBootstrapInput L70 · ProjectDeleteInput L72-76 · ProjectNotFoundError L78-85 · ProjectConflictError L87-98 · ProjectNotEmptyError L100-109 · ProjectInvalidError L110-117 · ProjectOperationError L119-138 · ProjectServiceError L140-145 · ProjectService L147-191 · make L195-866 · layer L868-870
-- `ProjectSetupScriptRunner.test.ts` (376)
-- `ProjectSetupScriptRunner.ts` (644)
-  ProjectSetupScriptRunnerResultNoScript L25-27 · ProjectSetupScriptRunnerResultStarted L29-39 · ProjectSetupScriptCompletion L41-44 · ProjectSetupScriptOutputLine L46-54 · ProjectSetupScriptRunnerResultSkippedForLink L55-57 · ProjectSetupScriptRunnerResult L59-62 · ProjectSetupScriptRunnerInput L64-78 · ProjectSetupScriptOperationError L80-94 · ProjectSetupScriptProjectNotFoundError L96-108 · ProjectSetupScriptUnsupportedShellError L110-117 · ProjectSetupScriptRunnerError L119-123 · ProjectSetupScriptRunnerError L124 · ProjectSetupScriptRunner L126-136 · completionSentinel L141-143 · completionSentinelPattern L145-149 · stripTerminalControl L150-156 · lineEditorReading L162-166 · CompletionShell L168 · resolveCompletionShell L170-177 · encodePosixScript L184-199 · wrapPosixCommand L200-228 · wrapCommandForCompletion L230-260 · make L261-641 · layer L643
-- `RepositoryIdentityResolver.test.ts` (520) — @effect-diagnostics nodeBuiltinImport:off - realpathSync.native resolves Windows 8.3 short names, which the Ef
-- `RepositoryIdentityResolver.ts` (422)
-  RepositoryIdentityResolverOptions L26-31 · RepositoryIdentityResolver L33-43 · isLocalRemoteUrl L44-52 · parseRemoteFetchUrls L54-77 · pickMarkedRemote L78-103 · pickPrimaryRemote L105-122 · repositoryPathOf L124-136 · buildRepositoryOrigin L181-191 · buildRepositoryIdentity L193-223 · RepositoryIdentityCacheKey L225-228 · make L366-417 · layer L419-421
+- `ProjectService.deletion.test.ts` (580)
+  nativeThreadCreated L98-579
+- `ProjectService.test.ts` (1236)
+  EnrichmentCompletions L76-78
+- `ProjectService.ts` (925)
+  ProjectCreateInput L57-60 · ProjectUpdateInput L62-68 · ProjectBootstrapInput L70 · ProjectDeleteInput L72-76 · ProjectNotFoundError L78-85 · ProjectConflictError L87-98 · ProjectNotEmptyError L100-109 · ProjectInvalidError L110-117 · ProjectOperationError L119-138 · ProjectServiceError L140-145 · ProjectService L147-191 · make L195-920 · layer L922-924
+- `ProjectSetupScriptRunner.test.ts` (448)
+- `ProjectSetupScriptRunner.ts` (682)
+  ProjectSetupScriptRunnerResultNoScript L26-28 · ProjectSetupScriptRunnerResultStarted L30-40 · ProjectSetupScriptCompletion L42-45 · ProjectSetupScriptOutputLine L47-55 · ProjectSetupScriptRunnerResultSkippedForLink L56-58 · ProjectSetupScriptRunnerResult L60-63 · ProjectSetupScriptRunnerInput L65-79 · ProjectSetupScriptOperationError L81-95 · ProjectSetupScriptProjectNotFoundError L97-109 · ProjectSetupScriptUnsupportedShellError L111-118 · ProjectSetupScriptRunnerError L120-124 · ProjectSetupScriptRunnerError L125 · ProjectSetupScriptRunner L127-137 · completionSentinel L142-144 · completionSentinelPattern L146-150 · stripTerminalControl L151-157 · lineEditorReading L163-167 · CompletionShell L169 · resolveCompletionShell L171-178 · encodePosixScript L185-200 · wrapPosixCommand L201-229 · wrapCommandForCompletion L231-261 · make L262-679 · layer L681
+- `RepositoryIdentityResolver.test.ts` (590) — @effect-diagnostics nodeBuiltinImport:off - realpathSync.native resolves Windows 8.3 short names, which the Ef
+- `RepositoryIdentityResolver.ts` (449)
+  RepositoryIdentityResolverOptions L27-32 · RepositoryIdentityResolver L34-44 · isLocalRemoteUrl L45-56 · parseConfiguredRemoteUrls L57-65 · parseRemoteFetchUrls L67-100 · pickMarkedRemote L101-126 · pickPrimaryRemote L128-145 · repositoryPathOf L147-159 · buildRepositoryOrigin L204-214 · buildRepositoryIdentity L216-246 · RepositoryIdentityCacheKey L248-251 · make L393-444 · layer L446-448
 - `ScratchThreadPromotion.ts` (182)
   ScratchThreadPromotionError L22-32 · ScratchThreadPromotion L34-45 · layer L181
 - `T3ProjectFileLoader.test.ts` (44)
 - `T3ProjectFileLoader.ts` (94)
   T3ProjectFileLoadError L14-26 · T3ProjectFileLoader L28-34 · make L47-91 · layer L93
-- `WorktreeSetupTracker.test.ts` (144)
-- `WorktreeSetupTracker.ts` (338)
-  WorktreeSetupTracker L24-65 · clampText L69-71 · TrackedSetup L79-82 · emptyStage L84-94 · make L96-335 · layer L337
+- `WorktreeSetupTracker.test.ts` (164)
+- `WorktreeSetupTracker.ts` (380)
+  WorktreeSetupTracker L26-71 · clampText L75-79 · TrackedSetup L87-90 · emptyStage L92-102 · make L104-377 · layer L379
 - `gitCloneProgress.ts` (62)
   GitCloneProgressLine L3-7 · parseGitCloneProgressLine L26-46 · isGitFilterProgressLine L47-51 · gitLfsDownloadProgressLine L52-61
 - `http.ts` (70)
   layer L35-69
 - `threadWorkspaceRoot.ts` (20) — The directory a thread works in, or undefined when the thread or its project is gone.
   threadWorkspaceRoot L9-19
-- `worktreeContainer.test.ts` (95)
-- `worktreeContainer.ts` (96)
-  makeIsWorktreeContainer L24-95
+- `worktreeContainer.test.ts` (158)
+- `worktreeContainer.ts` (100)
+  makeIsWorktreeContainer L24-99

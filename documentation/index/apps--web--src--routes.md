@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/routes/
 
-- `__root.tsx` (417)
-  Route L65-116 · RootRouteNotFoundView L118-137 · RootRouteView L139-149 · RootRouteBranch L151-244 · RootRouteErrorView L246-283 · CopyErrorButton L285-301 · errorMessage L303-313 · errorDetails L315-330 · errorReport L335-349 · EventRouter L351-416
+- `__root.tsx` (424)
+  Route L67-118 · RootRouteNotFoundView L120-139 · RootRouteView L141-155 · RootRouteBranch L157-251 · RootRouteErrorView L253-290 · CopyErrorButton L292-308 · errorMessage L310-320 · errorDetails L322-337 · errorReport L342-356 · EventRouter L358-423
 - `_chat.$environmentId.$threadId.tsx` (7) — The _chat layout owns ChatView so draft promotion keeps it mounted.
   Route L4-6
 - `_chat.draft.$draftId.tsx` (7) — The _chat layout owns ChatView so draft promotion keeps it mounted.
@@ -22,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L8-21
 - `_chat.new.tsx` (33) — The query is read raw: the router's own search parsing turns `prompt=123` into a number.
   NewThreadLinkRoute L9-28 · Route L30-32
-- `_chat.pull-requests.tsx` (80)
-  pullRequestSearchLabels L11-28 · Route L30-79
+- `_chat.pull-requests.tsx` (83)
+  sliceSearchText L12-14 · pullRequestSearchLabels L16-33 · Route L35-82
 - `_chat.settings.about.tsx` (5)
   Route L4
 - `_chat.settings.access.tsx` (11)
@@ -76,8 +76,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L4
 - `_chat.settings.threads.tsx` (7)
   Route L4-6
-- `_chat.settings.tsx` (221)
-  RestoreDeviceDefaultsButton L31-46 · SettingsScopeBoundary L48-141 · SettingsContentLayout L143-179 · SettingsRouteLayout L181-207 · Route L209-220
+- `_chat.settings.tsx` (229)
+  RestoreDeviceDefaultsButton L32-47 · SettingsScopeBoundary L49-145 · SettingsContentLayout L147-184 · SettingsRouteLayout L186-215 · Route L217-228
 - `_chat.settings.voice.tsx` (8)
   Route L5-7
 - `_chat.settings.worktrees.tsx` (7)
@@ -86,8 +86,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ChatRouteLayout L12-31 · Route L33-48 · retainThreadFindForRouteMatch L50-59
 - `_chat.usage.tsx` (8)
   Route L5-7
-- `_chat.workflows.tsx` (16)
-  Route L6-15
+- `_chat.workflows.tsx` (19)
+  Route L9-18
 - `approve-agent.tsx` (15)
   Route L7-14
 - `connect-agent.tsx` (8)

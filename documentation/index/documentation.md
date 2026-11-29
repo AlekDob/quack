@@ -23,3 +23,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `002-icone-solo-su-mac.md` (14) — 002: le icone si generano solo su Mac
 - `003-sync-clone-parziale.md` (18) — 003: il sync fallisce con "not our ref" / "could not fetch ... from promisor remote
 - `004-dev-server-usa-t3-vero.md` (20) — 004: `vp run dev` in this checkout uses the real `~/.t3`
+- `005-merge-che-perde-upstream.md` (18) — 005: centinaia di conflitti su file che Astronave non tocca
+- `006-conflitti-cataloghi-lingua-generati.md` (14) — 006: il sync va in conflitto sui cataloghi lingua (en, de, es...)

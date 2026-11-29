@@ -16,10 +16,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ASTRONAVE.md` (64) — Astronave
   What changes vs upstream L11-19 · Files we touch L21-48 · Nightly sync L50-58 · Still open L60-63
 - `CLAUDE.md` (2)
-- `CONTRIBUTING.md` (144) — Contributing
-  The best way to help L38-50 · Rules for a PR L52-58 · Fix a bug L60-78 · One problem per PR L80-85 · Show that it works L87-94 · Models we do not accept L96-105 · 3 open PRs per person L107-112 · Keep your PR mergeable L114-120 · Bans L122-131 · When your PR is closed L133-139 · Setup L141-143
-- `README.md` (119) — Astronave
-  What you get L40-48 · Install L50 · Desktop app L52-62 · Command line L64-78 · Phone L80-82 · Sign in to an agent L84-88 · "Wait, what are you selling me?" L90-94 · Documentation L96-105 · Contributing L107-114 · License L116-118
-- `SECURITY.md` (119) — Security
-  The model in one paragraph L14-23 · Principals L25-39 · A real finding crosses one of these L41-68 · Intended, not vulnerabilities L70-91 · Where enforcement lives L93-102 · How to audit and triage L104-118
-- `vite.config.ts` (689)
+- `CONTRIBUTING.md` (148) — Contributing
+  The best way to help L38-50 · Rules for a PR L52-58 · Fix a bug L60-78 · One problem per PR L80-85 · Show that it works L87-94 · Models we do not accept L96-105 · 3 open PRs per person L107-112 · Keep your PR mergeable L114-120 · Bans L122-131 · When your PR is closed L133-139 · Forks and branding L141-143 · Setup L145-147
+- `README.md` (132) — Astronave
+  What you get L40-48 · Install L50 · Desktop app L52-62 · Command line L64-78 · Phone L80-82 · Sign in to an agent L84-88 · "Wait, what are you selling me?" L90-94 · Documentation L96-105 · Contributing L107-114 · License L116-118 · Trademarks and forks L120-131
+- `SECURITY.md` (173) — Security
+  The model in one paragraph L14-22 · Principals L24-39 · A real finding crosses one of these L41-67 · Intended, not vulnerabilities L69-125 · Where enforcement lives L127-136 · How to audit and triage L138-172
+- `TRADEMARK.md` (39) — Trademark and Branding Policy
+  Protected marks and brand assets L5-11 · Forks and derivative projects L13-19 · Prohibited uses and enforcement L21-25 · Official channels L27-34 · Contact L36-38
+- `vite.config.ts` (700)
