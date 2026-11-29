@@ -1,14 +1,14 @@
 #!/usr/bin/env node
-// Fills apps/{web,desktop} it.json from en.json with the local Claude Code CLI (no GT API key).
+// Fills apps/{web,desktop,mobile} it.json from en.json with the local Claude Code CLI (no GT API key).
 // Default: translate only keys missing from it.json. `--all`: retranslate everything.
-// Options: --app web|desktop (repeatable, default both), --limit-batches N (pilot runs).
-import { spawn } from "node:child_process";
-import * as fs from "node:fs";
-import * as os from "node:os";
-import * as path from "node:path";
+// Options: --app web|desktop|mobile (repeatable, default all), --limit-batches N (pilot runs).
+import * as NodeChildProcess from "node:child_process";
+import * as NodeFS from "node:fs";
+import * as NodeOS from "node:os";
+import * as NodePath from "node:path";
 
-const ROOT = path.resolve(import.meta.dirname, "../..");
-const APPS = { web: "apps/web", desktop: "apps/desktop" };
+const ROOT = NodePath.resolve(import.meta.dirname, "../..");
+const APPS = { web: "apps/web", desktop: "apps/desktop", mobile: "apps/mobile" };
 const BATCH_SIZE = 150;
 const CONCURRENCY = 4;
 const MODEL = process.env.QUACK_TRANSLATE_MODEL ?? "claude-sonnet-5-5";
@@ -26,7 +26,7 @@ Style: simple, friendly Italian for beginners. Use the "tu" form. Short UI label
 Keep these well-known dev terms in English: commit, branch, push, pull, pull request, merge, worktree, diff, token, prompt, provider, repository, thread, chat, log, plugin, debug. "terminal" becomes "terminale".
 Product name: the app is "Quack". Treat "Quack" as masculine (e.g. "Quack è aperto", "a Quack"). Replace every "T3 Code" with "Quack", and "T3" when it means this app. Keep "T3 Connect" and "T3 Chat" unchanged: they are separate services. Do not change URLs or package names (e.g. t3code, @t3tools, t3@1.2).`;
 
-const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
+const readJson = (file) => JSON.parse(NodeFS.readFileSync(file, "utf8"));
 const parseArgs = (argv) => ({
   all: argv.includes("--all"),
   check: argv.includes("--check"),
@@ -141,7 +141,10 @@ const runClaude = (input) =>
       "--strict-mcp-config",
       "--no-session-persistence",
     ];
-    const child = spawn("claude", args, { cwd: os.tmpdir(), stdio: ["pipe", "pipe", "pipe"] });
+    const child = NodeChildProcess.spawn("claude", args, {
+      cwd: NodeOS.tmpdir(),
+      stdio: ["pipe", "pipe", "pipe"],
+    });
     let out = "";
     let err = "";
     child.stdout.on("data", (d) => (out += d));
@@ -205,15 +208,15 @@ const writeCatalog = (file, source, target) => {
       .filter((k) => k in target)
       .map((k) => [k, target[k]]),
   );
-  fs.writeFileSync(file, `${JSON.stringify(ordered, null, 2)}\n`);
+  NodeFS.writeFileSync(file, `${JSON.stringify(ordered, null, 2)}\n`);
   return Object.keys(ordered).length;
 };
 
 const translateApp = async (name, options) => {
-  const dir = path.join(ROOT, APPS[name], "src/i18n/translations");
-  const source = readJson(path.join(dir, "en.json"));
-  const file = path.join(dir, "it.json");
-  const target = !options.all && fs.existsSync(file) ? readJson(file) : {};
+  const dir = NodePath.join(ROOT, APPS[name], "src/i18n/translations");
+  const source = readJson(NodePath.join(dir, "en.json"));
+  const file = NodePath.join(dir, "it.json");
+  const target = !options.all && NodeFS.existsSync(file) ? readJson(file) : {};
   const todo = Object.keys(source).filter((k) => !(k in target));
   const batches = chunk(todo, BATCH_SIZE).slice(0, options.limitBatches);
   console.log(`${name}: ${todo.length} keys to translate, running ${batches.length} batches`);
@@ -243,9 +246,9 @@ const translateApp = async (name, options) => {
 // --check: offline validation of it.json against en.json (key parity + entry rules). `--fix` drops bad
 // entries so the next run retranslates them.
 const checkApp = (name, fix) => {
-  const dir = path.join(ROOT, APPS[name], "src/i18n/translations");
-  const source = readJson(path.join(dir, "en.json"));
-  const file = path.join(dir, "it.json");
+  const dir = NodePath.join(ROOT, APPS[name], "src/i18n/translations");
+  const source = readJson(NodePath.join(dir, "en.json"));
+  const file = NodePath.join(dir, "it.json");
   const target = readJson(file);
   const problems = batchProblems(source, target);
   if (fix) {

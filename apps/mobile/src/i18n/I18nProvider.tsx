@@ -24,6 +24,7 @@ const CATALOGS: Readonly<Record<string, () => unknown>> = {
   "pt-BR": () => require("./translations/pt-BR.json"),
   fr: () => require("./translations/fr.json"),
   de: () => require("./translations/de.json"),
+  it: () => require("./translations/it.json"),
   ja: () => require("./translations/ja.json"),
   ko: () => require("./translations/ko.json"),
   pl: () => require("./translations/pl.json"),
@@ -55,11 +56,14 @@ function readSystemLocales(): ReadonlyArray<string> {
   }
 }
 
+// Quack: Italian when the user never picked a language, like the web default in contracts.
+const UNSET_LANGUAGE = "it";
+
 export function useLanguagePreference(): string {
   const preferences = useAtomValue(mobilePreferencesAtom);
   return AsyncResult.isSuccess(preferences)
-    ? (preferences.value.language ?? DEFAULT_LOCALE)
-    : DEFAULT_LOCALE;
+    ? (preferences.value.language ?? UNSET_LANGUAGE)
+    : UNSET_LANGUAGE;
 }
 
 /** Translates the app into the saved language; "system" follows the device. Mounted once in App. */
