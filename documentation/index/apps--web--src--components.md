@@ -16,10 +16,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AnimatedHeight L6-107
 - `AnimatedWidth.tsx` (41)
   AnimatedWidth L6-40
-- `AppRouteModal.browser.test.tsx` (141)
-  CommitOnBlurField L12-140
-- `AppRouteModal.tsx` (181)
-  AppRouteModal L28-153 · blurFocusedWithin L155-158 · AppRouteModalClose L160-180
+- `AppRouteModal.browser.test.tsx` (178)
+  CommitOnBlurField L14-177
+- `AppRouteModal.tsx` (185)
+  AppRouteModal L28-157 · blurFocusedWithin L159-162 · AppRouteModalClose L164-184
 - `AppSidebarLayout.browser.test.tsx` (43) — The thread list needs live environments; the shortcut lives in the shell around it.
 - `AppSidebarLayout.tsx` (510)
   subscribeToViewportWidth L73-76 · readViewportWidth L78-82 · macosDesktopBridge L85-88 · subscribeToWindowFullscreen L90-108 · readWindowFullscreen L110-117 · readInitialThreadSidebarWidth L119-128 · readUsagePageOpen L130-132 · isKeybindingCaptureTarget L134-136 · readRoutePanelsOpen L138-150 · registerNavigationHistoryCommands L152-176 · registerWorkspaceFocusCommands L177-204 · registerPullRequestsEscapeCommand L205-223 · registerThreadUndoCommands L234-295 · registerAppShellCommands L296-315 · SidebarControl L317-417 · AppSidebarLayout L419-509
@@ -32,20 +32,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   toBranchActionErrorMessage L24-29 · EnvironmentOption L31-39 · ADD_TO_MACHINE_LABEL_CLASS L40-41 · EnvMode L43 · EnvMode L44 · normalizeDisplayLabel L48-51 · resolveEnvironmentOptionLabel L53-74 · shouldShowEnvironmentIndicator L76-84 · offersWorkspaceModes L85-92 · shouldShowComposerContextStrip L94-109 · resolveContextStripLabelsCompact L112-120 · resolveEnvModeLabel L122-124 · WORKTREE_SUBMODULES_LABELS L126-130 · resolveCurrentWorkspaceLabel L132-139 · resolveLockedWorkspaceLabel L141-151 · PreviousWorktreeSeed L153-156 · resolvePreviousWorktreeSeed L158-189 · resolvePreviousWorktreeLabel L191-198 · resolveEffectiveEnvMode L200-214 · resolveDraftEnvModeAfterBranchChange L216-229 · resolveBranchToolbarValue L231-242 · BranchHold L244-257 · isBranchHoldCurrent L258-277 · resolveDefaultWorktreeBaseBranch L278-282 · resolveBranchTriggerLabel L284-311 · resolveBranchToolbarPrBranch L313-318 · resolveLocalCheckoutBranchMismatch L320-339 · resolveConfirmedSelectedRef L340-348 · resolveBranchSelectionTarget L350-388 · isWorktreeChangeBlocked L390-399 · +1 more
 - `BranchToolbar.tsx` (915)
   BranchToolbarHandle L87-90 · BranchToolbarProps L92-122 · showWorkspaceContextMenu L124-157 · RunContextSelectorProps L159-182 · labelTextWidth L485-495 · animateLabelWidths L497-536 · useLabelsOverflow L537-639 · BranchToolbar L641-914
-- `BranchToolbarBranchSelector.tsx` (942)
-  BranchToolbarBranchSelectorHandle L81-83 · BranchToolbarBranchSelectorProps L85-101 · BranchToolbarBranchSelector L111-941
+- `BranchToolbarBranchSelector.tsx` (979)
+  BranchToolbarBranchSelectorHandle L81-83 · BranchToolbarBranchSelectorProps L85-101 · BranchToolbarBranchSelector L114-978
 - `BranchToolbarEnvModeSelector.tsx` (189)
   BranchToolbarEnvModeSelectorProps L30-39 · BranchToolbarEnvModeSelector L41-188
 - `BranchToolbarEnvironmentSelector.tsx` (175)
   BranchToolbarEnvironmentSelectorProps L24-34 · BranchToolbarEnvironmentSelector L39-174
-- `ChatMarkdown.browser.test.tsx` (1314)
+- `ChatMarkdown.browser.test.tsx` (1434)
   setup L189-198 · renderText L200-202 · buttonsLabelled L204-208
 - `ChatMarkdown.permissions.browser.test.tsx` (405)
   setup L160-185 · renderMarkdown L187-204 · offeredActions L206-208 · setAllowed L210-404
-- `ChatMarkdown.tsx` (2178)
-  ChatMarkdownProps L242-275 · ChatMarkdownContextReference L277-284 · CodexArtifactTemplateCard L303-351 · orderedListGutterStyle L355-370 · normalizeMarkdownLinkHrefKey L414-422 · MarkdownComponents L423-429 · safeUrl L431-444 · markdownUrlTransform L446-454 · MarkdownServerConfigFields L458 · markdownServerConfigFields L460-471 · markdownServerConfigFieldsEqual L473-487 · BlockFileLinkSources L496-499 · blockFileLinkSources L501-517 · fileLinkSourcesKey L522-555 · resolveFileLinkSources L557-578 · useChatMarkdownState L580-1160 · markdownHeadingRenderer L1178-1192 · wordsOptions L1941-1951 · markdownRenderer L1958-1969 · ChatMarkdownComponentState L1971 · hastClassName L1973-1979 · hastTextHasChip L1980-1990 · markdownIslandOptions L2000-2077 · ChatMarkdown L2105-2177
-- `ChatView.browser.test.tsx` (1330)
-  acceptAttachmentUploads L69-93 · LaunchRefused L97 · holdRpc L99-122
+- `ChatMarkdown.tsx` (2268)
+  ChatMarkdownProps L245-279 · ChatMarkdownContextReference L281-288 · CodexArtifactTemplateCard L307-355 · orderedListGutterStyle L359-374 · normalizeMarkdownLinkHrefKey L418-426 · MarkdownComponents L427-433 · safeUrl L435-448 · markdownUrlTransform L450-458 · MarkdownServerConfigFields L462 · markdownServerConfigFields L464-475 · markdownServerConfigFieldsEqual L477-491 · BlockFileLinkSources L500-503 · blockFileLinkSources L505-521 · fileLinkSourcesKey L526-559 · resolveFileLinkSources L561-582 · useChatMarkdownState L584-1167 · markdownHeadingRenderer L1185-1199 · PreviewableMarkdownFence L1962-2026 · wordsOptions L2031-2041 · markdownRenderer L2048-2059 · ChatMarkdownComponentState L2061 · hastClassName L2063-2069 · hastTextHasChip L2070-2080 · markdownIslandOptions L2090-2167 · ChatMarkdown L2195-2267
+- `ChatView.browser.test.tsx` (1433)
+  acceptAttachmentUploads L69-93 · LaunchRefused L97 · holdRpc L99-122 · renderRunningThread L1331-1432
 - `ChatView.handoffCompaction.browser.test.tsx` (196) — The route loads ChatView lazily, and its first transform (React Compiler over ~4k lines)
   coldClaudeThread L51-195
 - `ChatView.logic.browser.test.ts` (101)
@@ -54,26 +54,27 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ChatView.logic.ts` (1741)
   ThreadProjection L113 · ThreadStructureRow L114 · LAST_INVOKED_SCRIPT_BY_PROJECT_KEY L116 · MAX_HIDDEN_MOUNTED_TERMINAL_THREADS L117 · ENVIRONMENT_RECONNECT_WARNING_GRACE_MS L119 · agentControlledBrowserCloseConfirmation L121-156 · shouldRenderPreviewMiniPlayer L158-174 · shouldOpenProactivePullRequest L176-181 · ProactivePanelObservation L183-189 · observeProactivePanelUserChoice L191-206 · shouldRetargetThreadPullRequestPanel L208-223 · shouldOpenProactiveTurnDiff L225-238 · resolveProactiveTurnDiffAction L240-258 · codexArtifactTemplatePromptToAppend L260-267 · LastInvokedScriptByProjectSchema L269 · shouldDockDraftHeroForSubmission L271-281 · shouldReleaseTimelineAnchorForToolActivity L283-308 · resolveWorktreeSetupProgress L310-327 · resolveDraftHeroState L329-351 · HeldThreadTimeline L352-355 · rememberThreadTimelineEntries L362-377 · rememberReadyThreadTimeline L379-386 · peekRememberedThreadTimeline L388-395 · resetHeldThreadTimeline L397-400 · resolveThreadSwitchTimeline L402-419 · startNewThreadForProject L421-429 · resolveThreadMetadataUpdateForNextTurn L431-456 · buildLocalDraftThread L458-496 · resolveComposerProviderSelection L498-552 · getAntigravitySendBlockReason L554-583 · +49 more
 - `ChatView.modelPick.browser.test.tsx` (91) — The route loads ChatView lazily, and its first transform (React Compiler over ~4k lines)
-- `ChatView.tsx` (4369)
-  ChatViewProps L453-474 · ChatView L480-4359 · preventMiddleClickPasteOutsideEditable L4360-4363 · PreviewSessionSync L4365-4368
+- `ChatView.queuedEdit.browser.test.tsx` (80) — The route loads ChatView lazily, and its first transform (React Compiler over ~4k lines)
+- `ChatView.tsx` (4384)
+  ChatViewProps L453-474 · ChatView L480-4374 · preventMiddleClickPasteOutsideEditable L4375-4378 · PreviewSessionSync L4380-4383
 - `CommandBlock.tsx` (50)
   CommandBlock L9-49
 - `CommandPalette.browser.test.tsx` (388)
   setup L54-64 · makeProject L66-387
-- `CommandPalette.composition.browser.test.tsx` (414)
-  startLateProjectAdd L301-413
+- `CommandPalette.composition.browser.test.tsx` (565)
+  submitProjectAdd L312-317 · startLateProjectAdd L319-381
 - `CommandPalette.drag.ts` (37)
   startPaletteThreadDrag L11-36
 - `CommandPalette.logic.test.ts` (1006)
   makeThread L154-1005
 - `CommandPalette.logic.ts` (972)
   RECENT_THREAD_LIMIT L42 · ITEM_ICON_CLASS L44 · ADDON_ICON_CLASS L45 · buildLinkedThreadActionItems L47-66 · browseInputEndPaddingClass L68-79 · SearchOverlayMode L81 · CommandPaletteOpenIntent L83-94 · CommandPaletteUiState L96-105 · CommandPaletteUiAction L107-123 · reduceCommandPaletteUiState L125-186 · AddProjectEntry L187-190 · resolveAddProjectEntry L192-199 · CommandPaletteThreadContentMatch L201-205 · CommandPaletteItem L207-228 · CommandPaletteActionItem L230-238 · CommandPaletteItemPin L240-244 · CommandPaletteSubmenuItem L246-251 · CommandPaletteGroup L253-257 · CommandPaletteView L259-265 · CommandPaletteReturnContext L266-269 · CommandPaletteSearchState L271-277 · createCommandPaletteSearchState L279-281 · reduceCommandPaletteSearchState L283-306 · CommandPaletteRow L308-320 · buildCommandPaletteRows L322-345 · findHighlightedCommandPaletteItem L347-358 · enumerateCommandPaletteItems L360-370 · CommandPaletteMode L372 · CommandPaletteProject L374 · buildCommandPaletteProjectMetadata L376-395 · +22 more
-- `CommandPalette.tsx` (3293)
-  openIntentView L309-333 · CommandPalette L337-378 · CommandPaletteDialog L380-436 · OpenCommandPaletteDialog L438-3292
+- `CommandPalette.tsx` (3350)
+  openIntentView L311-335 · CommandPalette L339-380 · CommandPaletteDialog L382-438 · OpenCommandPaletteDialog L440-3349
 - `CommandPaletteAddProject.tsx` (183)
   remoteProjectSourceIcon L19-26 · sourceControlHostIcon L28-36 · CommandPaletteSubmitButton L37-76 · NewProjectPublishHostPicker L77-123 · NewProjectSummary L125-159 · RemoteRepositorySummary L161-182
-- `CommandPaletteContent.browser.test.tsx` (48)
-  SubmenuPalette L9-47
+- `CommandPaletteContent.browser.test.tsx` (86)
+  LongPalette L11-24 · SubmenuPalette L26-85
 - `CommandPaletteContent.tsx` (132) — A view replacing another inside an open dialog mounts with focus on the body,
   claimFocusInOpenDialog L13-22 · PendingInputSelection L24-29 · restorePendingSelection L31-40 · CommandPaletteContentProps L42-53 · CommandPaletteContent L55-131
 - `CommandPaletteLookups.ts` (93)
@@ -98,8 +99,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerContextPermissions L28-94
 - `ComposerPromptEditorTiptap.citationDraft.browser.test.tsx` (237)
   Composer L31-236
-- `ComposerPromptEditorTiptap.input.browser.test.tsx` (1585)
-  Composer L62-109 · composer L111-127 · editorIn L129-133 · mountEditor L135-149 · replaceDomText L151-168 · typeText L170-179 · textWithMark L181-945 · focusAt L947-1297
+- `ComposerPromptEditorTiptap.input.browser.test.tsx` (1625)
+  Composer L62-109 · composer L111-127 · editorIn L129-133 · mountEditor L135-149 · replaceDomText L151-168 · typeText L170-179 · textWithMark L181-949 · focusAt L951-1337
 - `ComposerPromptEditorTiptap.tsx` (2284)
   ComposerPromptEditorHandle L166-181 · ComposerPromptEditorProps L183-232 · ComposerCitationCommentRequest L234-240 · CitationInsertedSpaces L242 · OpenCitationComment L244-248 · resolvedThemeFromDocument L278-280 · ComposerMentionNodeView L308-353 · ComposerModelNodeView L379-393 · composerSkillMeta L419-432 · ComposerSkillNodeView L434-457 · ComposerCitationNodeView L498-611 · ComposerContextReferenceNodeView L638-668 · listMarkerInputRule L669-690 · taskInputRule L710-721 · hasAncestor L723-728 · isInCodeBlock L784-788 · isInCode L789-814 · chipSelectionDecorations L847-858 · TiptapEditor L860 · replaceSkillChips L864-871 · ComposerPromptEditorTiptap L873-908 · createComposerExtensions L924-1031 · ComposerPromptEditorTiptapInner L1036-2185 · insertMarkdownParagraphs L2186-2208 · selectMarkdownOffset L2209-2222 · scrollTiptapCaretIntoView L2223-2227 · revealCaretInEditor L2228-2238 · caretLineRect L2240-2283
 - `ConfirmDialogHost.tsx` (110)
@@ -188,10 +189,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProjectRowActions L4-18
 - `ProjectEnvironmentBadge.tsx` (48)
   ProjectEnvironmentBadge L8-47
-- `ProjectFavicon.browser.test.tsx` (126)
-  setup L21-125
-- `ProjectFavicon.tsx` (212)
-  DynamicProjectIconFallback L27-29 · ProjectFaviconProject L31-34 · ProjectFavicon L35-78 · AutomaticProjectFavicon L80-117 · ProjectFaviconFallback L119-152 · ProjectFaviconImage L154-211
+- `ProjectFavicon.browser.test.tsx` (170)
+  setup L24-169
+- `ProjectFavicon.tsx` (229)
+  DynamicProjectIconFallback L27-29 · ProjectFaviconProject L31-34 · ProjectFavicon L35-82 · AutomaticProjectFavicon L84-134 · ProjectFaviconFallback L136-169 · ProjectFaviconImage L171-228
 - `ProjectMonogram.tsx` (51)
   ProjectMonogram L7-50
 - `ProjectPinButton.tsx` (76) — The thread pin shortcut, which pins the highlighted row in a project list.
@@ -209,7 +210,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useCheckProviderUpdates L28-72 · useProviderUpdates L74-125 · ProviderUpdatesAction L127-166
 - `PullRequestContextDetails.tsx` (43) — A context chip carries the change request's URL alone, so the URL names its host.
   PullRequestContextDetails L11-42
-- `PullRequestThreadDialog.browser.test.tsx` (46)
+- `PullRequestThreadDialog.browser.test.tsx` (115)
 - `PullRequestThreadDialog.test.ts` (190)
   findAction L129-140 · renderDialog L142-155 · prepareAction L157-189
 - `PullRequestThreadDialog.tsx` (359)
@@ -250,10 +251,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadItem L14 · Layout L15 · restrictBelowSidebarLabel L22-29 · createSidebarCollisionDetection L31-90 · createSidebarSortingStrategy L92-251
 - `Sidebar.logic.browser.test.tsx` (156)
   WakeClock L17-42 · JumpHints L49-155
-- `Sidebar.logic.test.ts` (1859)
-  makeLatestRun L145-643 · makeProject L645-663 · makeThread L665-1858
-- `Sidebar.logic.ts` (1506)
-  shouldNavigateAfterThreadPark L59-73 · THREAD_JUMP_HINT_SHOW_DELAY_MS L75 · resolveSidebarRowAccessibility L77-89 · useSidebarRowSubscriptionLease L92-112 · clearFileDrags L115-124 · setFileDragActive L125-141 · useSnoozeWakeClock L142-170 · withoutRemovedCheckout L171-181 · useRetainedValue L183-195 · animateSidebarLayoutChanges L196-199 · SidebarSection L201 · resolveSidebarThreadSection L203-212 · SidebarListMarker L216-223 · sidebarMarkerId L225-227 · SidebarListItem L229-231 · sidebarListItemId L233-235 · sectionAtSidebarSlot L237-248 · SidebarDropTarget L250-254 · resolveSidebarDropTarget L256-284 · SidebarThreadDropPlan L286-307 · SidebarDropVerb L309 · resolveSidebarDropVerb L311-321 · resolveSidebarSweepKeys L323-333 · sidebarThreadKeyAtY L335-344 · resolveSidebarReorderableThreadKeys L346-370 · planSidebarThreadDrop L372-500 · applySidebarThreadDrop L502-537 · SidebarProject L539-544 · ScopedSidebarProject L546-548 · ScopedSidebarThread L550-554 · +47 more
+- `Sidebar.logic.test.ts` (1902)
+  makeLatestRun L145-686 · makeProject L688-706 · makeThread L708-1901
+- `Sidebar.logic.ts` (1533)
+  shouldNavigateAfterThreadPark L62-76 · THREAD_JUMP_HINT_SHOW_DELAY_MS L78 · resolveSidebarRowAccessibility L80-92 · useSidebarRowSubscriptionLease L95-115 · clearFileDrags L118-127 · setFileDragActive L128-144 · useSnoozeWakeClock L145-173 · withoutRemovedCheckout L174-184 · useRetainedValue L186-198 · animateSidebarLayoutChanges L199-202 · SidebarSection L204 · resolveSidebarThreadSection L206-215 · SidebarListMarker L219-226 · sidebarMarkerId L228-230 · SidebarListItem L232-234 · sidebarListItemId L236-238 · sectionAtSidebarSlot L240-251 · SidebarDropTarget L253-257 · resolveSidebarDropTarget L259-287 · SidebarThreadDropPlan L289-310 · SidebarDropVerb L312 · resolveSidebarDropVerb L314-324 · resolveSidebarSweepKeys L326-336 · sidebarThreadKeyAtY L338-347 · resolveSidebarReorderableThreadKeys L349-373 · planSidebarThreadDrop L375-503 · applySidebarThreadDrop L505-540 · SidebarProject L542-547 · ScopedSidebarProject L549-551 · ScopedSidebarThread L553-557 · +47 more
 - `Sidebar.motion.browser.test.ts` (36)
 - `Sidebar.motion.ts` (269) — Fades clone removed rows and animate clones and entries; intervening layout reads force reflows.
   RowPosition L6 · progress L8-14 · createSidebarListMotion L15-268
@@ -269,8 +270,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Sidebar.shortcuts.browser.test.tsx` (104) — The thread route loads ChatView lazily; its first transform would eat the test's timeout.
 - `Sidebar.snooze.ts` (66)
   resolveSnoozePresets L21-30 · pickSnoozePreset L31-53 · snoozeOptions L55-65
-- `Sidebar.tsx` (3870)
-  sameSidebarProviderEntries L294-317 · SidebarOptimisticDrop L358-367 · SidebarThreadPartitionInput L369-384 · scrollSidebarToTop L386-388 · threadShellKey L390-392 · resolveDraggedOrders L400-424 · routeThreadOnly L426-435 · useSidebarThreads L436-653 · partitionSidebarThreads L655-757 · olderSettledScopes L758-772 · isOptimisticDropReleased L774-845 · useSidebarLookups L846-888 · ProjectScopeRowIcon L890-901 · canOperateThreads L903-912 · checkThreadOperations L914-925 · readRouteThreadKey L937-945 · Sidebar L947-3869
+- `Sidebar.tsx` (3891)
+  sameSidebarProviderEntries L295-318 · SidebarOptimisticDrop L359-368 · SidebarThreadPartitionInput L370-385 · scrollSidebarToTop L387-389 · threadShellKey L391-393 · resolveDraggedOrders L401-425 · routeThreadOnly L427-436 · useSidebarThreads L437-654 · partitionSidebarThreads L656-758 · olderSettledScopes L759-773 · isOptimisticDropReleased L775-846 · useSidebarLookups L847-889 · ProjectScopeRowIcon L891-902 · canOperateThreads L904-913 · checkThreadOperations L915-926 · readRouteThreadKey L938-946 · Sidebar L948-3890
 - `SidebarStageBackdrop.tsx` (396)
   SidebarStageBackdropVariant L9 · EnvironmentIdentificationPillLabel L10 · resolveSidebarStageBackdropVariant L14-25 · resolveEnvironmentIdentificationPillLabel L27-36 · useEnvironmentStageLabel L38-46 · useSidebarStageBackdropVariant L48-52 · SidebarStageBackdrop L54-63 · StageBackdropArt L65-67 · StageBackdropButtonArt L69-71 · NightlySkyArt L104-214 · DevBlueprintArt L216-395
 - `SlowRpcRequestToastCoordinator.tsx` (78)

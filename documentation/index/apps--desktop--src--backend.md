@@ -44,6 +44,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   readStat L12-29 · linuxProcessIdentity L30-59
 - `MacProcessAuditToken.ts` (122) — mach/task_info.h: TASK_AUDIT_TOKEN returns eight native uint32_t values.
   isProcessAuditToken L13-14 · auditTokenPid L16-17 · MacProcessAuditToken L19-24 · loadMacProcessAuditToken L29-121
-- `tailscaleEndpointProvider.test.ts` (120)
-- `tailscaleEndpointProvider.ts` (166)
-  resolveTailscaleIpAdvertisedEndpoints L30-79 · resolveTailscaleAdvertisedEndpoints L125-165
+- `tailscaleEndpointProvider.test.ts` (137)
+- `tailscaleEndpointProvider.ts` (202)
+  isTailscaleInterface L39-51 · resolveTailscaleIpAdvertisedEndpoints L53-115 · resolveTailscaleAdvertisedEndpoints L161-201

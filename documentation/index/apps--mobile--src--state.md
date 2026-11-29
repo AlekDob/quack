@@ -119,10 +119,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   questionAttachmentDraftPrefix L5-10 · questionAttachmentDraftKey L11-18 · questionAttachmentPreparationAtom L19-21 · changeQuestionAttachmentPreparation L22-29
 - `queued-edit-draft-key.ts` (11) — Keep edit keys separate to preserve original drafts.
   queuedEditDraftKey L4-6 · isQueuedEditDraftKey L8-10
-- `queued-run-edit.test.ts` (306)
-  edit L68-75 · context L77-305
-- `queued-run-edit.ts` (207)
-  QueuedRunEdit L34-44 · getQueuedRunEdit L53 · isQueuedRunEditSaving L55-61 · activeComposerDraftKey L62-71 · useQueuedRunEdit L73-82 · exitQueuedRunEdit L83-125 · beginQueuedRunEdit L126-149 · removeQueuedRunEditAttachment L151-159 · endQueuedRunEdit L161-174 · startQueuedRunEditSave L175-177 · resolveQueuedEditPayload L178-206
+- `queued-run-edit.test.ts` (357)
+  edit L69-76 · context L78-356
+- `queued-run-edit.ts` (222)
+  QueuedRunEdit L38-48 · getQueuedRunEdit L57 · isQueuedRunEditSaving L59-65 · activeComposerDraftKey L66-75 · useQueuedRunEdit L77-86 · exitQueuedRunEdit L87-136 · beginQueuedRunEdit L137-160 · removeQueuedRunEditAttachment L162-174 · endQueuedRunEdit L176-189 · startQueuedRunEditSave L190-192 · resolveQueuedEditPayload L193-221
 - `recover-failed-thread-draft.ts` (58)
   recoverFailedThreadDraft L14-47 · attachmentsMissingFrom L49-57
 - `relay.ts` (7)
@@ -138,8 +138,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `reviewTurnDiffs.test.ts` (130)
 - `reviewTurnDiffs.ts` (133)
   pathInFolder L22-27 · gitHeaderPaths L29-42 · patchInFolder L44-80 · reviewTurnDiffText L81-96 · lastReviewTurnDiffsAtom L109-111 · recordReviewTurnDiffAnswer L113-132
-- `server.ts` (27)
-  serverEnvironment L12-20 · describeOutdatedServer L21 · updateOutdatedServer L22 · environmentServerConfigsAtom L23-26
+- `server.ts` (28)
+  serverEnvironment L12-21 · describeOutdatedServer L22 · updateOutdatedServer L23 · environmentServerConfigsAtom L24-27
 - `session.test.ts` (138)
 - `session.ts` (117)
   environmentSession L19 · useEnvironmentSessionId L24-31 · sessionHasScope L33-39 · sessionStateAtomFor L41-48 · useEnvironmentScope L49-58 · useEnvironmentScopeDenied L59-66 · useEnvironmentsWithScope L68-86 · readEnvironmentScope L88-94 · readEnvironmentScopeDenied L96-104 · usePreparedConnection L110-116
@@ -196,18 +196,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadOutboxDelivery.ts` (1633)
   isRpcClientDecodeDefect L110-126 · isOrdinaryThreadOutboxTransportFailure L128-130 · logThreadOutboxDeliveryFailure L132-156 · logThreadOutboxUploadFailure L158-169 · setQueuedMessageRetrying L171-180 · beginDispatchingQueuedMessage L182-189 · finishDispatchingQueuedMessage L191-196 · findThread L198-206 · findCreationProject L208-217 · settingsCommandId L219-223 · ThreadOutboxStorageError L224-247 · DeliveryRetry L260 · prepareQueuedMessageAttachments L272-309 · isQueuedMessagePayloadCurrent L311-321 · completeQueuedMessageDelivery L335-375 · removeAcknowledgedExistingThreadMessage L377-397 · recoverEditedCreationAfterDelivery L398-463 · restoreRejectedQueuedMessage L464-612 · recoveryDraftKey L613-617 · stampRecoveryDraftProject L619-630 · deliveredSequence L712-716 · reportCommandFailure L731-755 · ThreadOutboxRetry L757-762 · ThreadFiber L763-769 · ThreadDeliveryStep L770-787 · createThreadOutboxDelivery L788-1603 · loadThreadOutbox L1605-1623 · installThreadOutboxDelivery L1624-1632
 - `threads.test.ts` (111)
-- `threads.ts` (115)
-  threadFamilies L29-32 · olderSettledThreads L33-36 · threadEnvironment L37-41 · environmentThreads L42 · environmentThreadDetails L43-45 · environmentThreadShells L46-50 · steadyShellsHoldingAtom L62 · steadyNavigationThreadShellsAtom L63-67 · childThreadApprovalsAtom L68-73 · startOpeningEnvironmentThread L80-94 · useEnvironmentThread L100-114
-- `usage.ts` (202)
-  EnvironmentUsageStatus L22-30 · UsageView L95-104 · useUsage L106-201
+- `threads.ts` (118)
+  threadFamilies L30-33 · olderSettledThreads L34-37 · threadEnvironment L38-42 · environmentThreads L43 · environmentThreadDetails L44-46 · environmentThreadShells L47-52 · steadyShellsHoldingAtom L64 · steadyNavigationThreadShellsAtom L65-70 · childThreadApprovalsAtom L71-76 · startOpeningEnvironmentThread L83-97 · useEnvironmentThread L103-117
+- `usage.ts` (216)
+  EnvironmentUsageStatus L27-37 · UsageView L109-118 · useUsage L120-215
 - `use-atom-command.ts` (22)
   useAtomCommand L10-21
 - `use-atom-query-runner.ts` (31)
   useAtomQueryRunner L10-30
 - `use-composer-attachment-actions.ts` (165)
   useComposerAttachmentActions L27-164
-- `use-composer-drafts.test.ts` (2933)
-  contextDraft L334-347 · modelReconciliationHarness L349-2932
+- `use-composer-drafts.test.ts` (2934)
+  contextDraft L334-347 · modelReconciliationHarness L349-2933
 - `use-composer-drafts.ts` (2249)
   composerContextImportsAtom L83-85 · setComposerContextImporting L87-92 · ComposerDraftSelection L94-101 · nextComposerDraftReset L118-121 · markComposerDraftReset L123-131 · useComposerDraftResetGeneration L132-143 · rememberComposerDraftSelection L145-151 · matchingComposerDraftSelection L153-161 · readComposerDraftSelection L162-170 · useComposerDraftSelection L172-180 · ComposerDraftInsertion L182-186 · captureComposerDraftInsertion L188-198 · mapCapturedRange L200-225 · caretAfterInsertion L226-238 · contextInsertionRange L240-250 · draftWithoutInsertionSelection L252-260 · countComposerDraftAttachmentsAfterSelection L262-267 · getComposerDraftAfterSelection L269-274 · withReferencedContextFiles L276-304 · createComposerDraftContextHistory L305-356 · setComposerDraftContext L358-366 · insertComposerDraftContext L368-401 · draftWithInsertedContext L403-425 · ComposerDraftPersistenceError L427-439 · ComposerDraft L443-455 · ComposerDraftProject L457-461 · ComposerDraftContent L463-468 · ComposerDraftWorkspaceSelection L470-487 · ComposerDraftSettingsUpdate L489-497 · composerDraftsAtom L565-574 · +80 more
 - `use-model-option-memory.ts` (78)
@@ -237,8 +237,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `use-thread-outbox.test.ts` (81)
 - `use-thread-outbox.ts` (76)
   threadOutboxShellStatusesAtom L10-23 · editingQueuedMessageIdsAtom L24-29 · dispatchingQueuedMessageIdsAtom L30-34 · retryingQueuedMessageIdsAtom L35-37 · holdEditingQueuedMessage L39-45 · releaseEditingQueuedMessage L47-55 · useThreadOutboxMessages L57-59 · queuedThreadKeysAtom L61-71 · useQueuedThreadKeys L73-75
-- `use-thread-pr.demand.test.tsx` (346)
-  thread L76-85
+- `use-thread-pr.demand.test.tsx` (349)
+  thread L79-88
 - `use-thread-pr.test.ts` (178)
   linkedPr L16-177
 - `use-thread-pr.ts` (140)

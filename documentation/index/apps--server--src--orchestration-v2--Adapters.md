@@ -8,29 +8,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/orchestration-v2/Adapters/
 
-- `AcpAdapterV2.test.ts` (14411) — large file, probably generated
+- `AcpAdapterV2.test.ts` (14658) — large file, probably generated
 - `AcpAdapterV2.testkit.ts` (318)
   AcpReplayTranscript L31-38 · AcpReplayTranscript L39 · AcpReplayTranscriptDecodeError L44-57 · metadataFromTranscript L61-71 · decodeAcpReplayTranscript L73-101 · ReplayStatus L103-107 · decodeReplayStatus L109-120 · makeAcpReplayCompletenessAssertion L122-161 · acpReplayAgentArgs L163-165 · holdGatedReplayLines L167-187 · makeAcpReplayRuntime L189-254 · makeTurnInput L256-317
 - `AcpRegistryAdapterV2.test.ts` (3969)
 - `AcpRegistryAdapterV2.testkit.ts` (108)
   layerAcpRegistryProviderAdapterRegistryReplay L36-95 · AcpRegistryOrchestratorReplayHarness L97-107
-- `AntigravityAdapterV2.test.ts` (3945)
+- `AntigravityAdapterV2.test.ts` (4202)
   permissionRequest L76-207
-- `AntigravityAdapterV2.ts` (377)
-  AntigravityAdapterV2RuntimeInput L86-89 · AntigravityAdapterV2Options L91-119 · AntigravityFlavorServices L146-151 · makeAntigravityAcpAdapterFlavor L153-356 · makeAntigravityAdapterV2 L358-376
-- `ClaudeAdapterV2.test.ts` (27834) — large file, probably generated
+- `AntigravityAdapterV2.ts` (379)
+  AntigravityAdapterV2RuntimeInput L87-90 · AntigravityAdapterV2Options L92-120 · AntigravityFlavorServices L147-152 · makeAntigravityAcpAdapterFlavor L154-358 · makeAntigravityAdapterV2 L360-378
+- `ClaudeAdapterV2.test.ts` (27907) — large file, probably generated
 - `ClaudeAdapterV2.testkit.ts` (2860)
   CLAUDE_AGENT_SDK_REPLAY_PROTOCOL L50 · claudeBackgroundWakeResultLabel L51-52 · ClaudeAgentSdkReplayTranscript L64 · ClaudeReplayTranscriptDecodeError L66-78 · ClaudeReplayExhaustedError L80-91 · ClaudeReplayUnexpectedOutboundError L93-105 · ClaudeReplayFrameMismatchError L107-120 · ClaudeReplayRuntimeExitError L122-134 · ClaudeReplayIncompleteError L136-147 · ClaudeReplayDriverError L149-159 · ClaudeAgentSdkReplayError L161-169 · ClaudeAgentSdkReplayError L170 · ClaudeOrchestratorReplayHarnessError L171-174 · ClaudeOrchestratorReplayHarnessError L175 · ClaudeQueryOpenFrame L177-180 · ClaudePromptOfferFrame L182-185 · ClaudeQuerySetModelFrame L187-190 · ClaudeQuerySetPermissionModeFrame L192-195 · ClaudeQueryInterruptFrame L197-199 · ClaudePermissionRequestFrame L201-215 · ClaudePermissionResponseFrame L217-220 · ClaudeSessionForkFrame L222-230 · ClaudeSessionForkedFrame L232-235 · ClaudeSubagentLookupFrame L237-241 · ClaudeSubagentFoundFrame L243-246 · ClaudeOutboundFrame L248-264 · ClaudeQueryRunner L266-277 · stableStringify L279-291 · normalizeContextHandoffText L293-304 · normalizeReplayFrame L306-319 · +52 more
-- `ClaudeAdapterV2.ts` (16221) — large file, probably generated
+- `ClaudeAdapterV2.ts` (16288) — large file, probably generated
 - `ClaudeAgentSdkQueryRunner.test.ts` (1272) — @effect-diagnostics nodeBuiltinImport:off -- the fake CLI and its leftover child are real processes.
   fakeClaudeCli L627-632
 - `ClaudeTaskOutputTail.test.ts` (167)
 - `ClaudeTaskOutputTail.ts` (127) — The SDK withholds stdout until tool results; tail task_started files for live output.
   claudeTaskOutputRoot L17-35 · tailClaudeTaskOutput L61-126
-- `CodexAdapterV2.test.ts` (14776) — large file, probably generated
+- `CodexAdapterV2.test.ts` (15056) — large file, probably generated
 - `CodexAdapterV2.testkit.ts` (197)
   CodexReplayTranscriptDecodeError L27-39 · CodexOrchestratorReplayHarnessError L41-45 · CodexOrchestratorReplayHarnessError L46 · withCodexReplayChildMetadata L48-85 · metadataFromTranscript L87-97 · layer L99-152 · CodexOrchestratorReplayHarness L158-196
-- `CodexAdapterV2.ts` (9825) — large file, probably generated
+- `CodexAdapterV2.ts` (9858) — large file, probably generated
 - `CursorAdapterV2.testkit.ts` (954)
   CursorAgentSdkReplayTranscript L41 · CursorReplayTranscriptDecodeError L46-58 · CursorReplayExhaustedError L60-71 · CursorReplayFrameMismatchError L73-85 · CursorReplayIncompleteError L87-98 · CursorReplayRuntimeError L100-111 · CursorAgentSdkReplayError L113-119 · CursorAgentSdkReplayError L120 · CursorOrchestratorReplayHarnessError L124-127 · CursorOrchestratorReplayHarnessError L128 · CursorProtocolPayload L130 · CursorOutgoingFrame L131-134 · stableStringify L136-148 · normalizeContextHandoffText L150-161 · normalizeFrame L163-176 · sameFrame L178-180 · makeSignal L182-191 · replayRunnerError L193-211 · makeCursorAgentSdkReplayRunner L213-519 · layerCursorAgentSdkReplay L521-540 · layer L542-577 · metadataFromTranscript L579-589 · CursorOrchestratorReplayHarness L591-607 · sanitizeReplayText L609-617 · sanitizeReplayValue L619-638 · serializeCursorRecordingError L640-651 · recordingRuntimePolicy L653-668 · CursorReplayRecordingError L670-680 · CursorReplayRecordingInput L682-699 · recordCursorAgentSdkReplayTranscript L701-953
 - `FxAdapterV2.test.ts` (535)

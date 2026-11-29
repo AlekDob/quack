@@ -10,7 +10,7 @@ tags: [astronave, sync, git, i18n]
 
 **Causa.** Un merge precedente (`ddc32c2b9c`, 24/11) aveva due genitori ma il contenuto quasi tutto "nostro": 318 commit di T3 risultavano uniti ma i loro file erano tornati vecchi (probabile effetto del clone parziale, gotcha 003). Git li considera già uniti, quindi non li rimette mai e ogni merge dopo va in conflitto.
 
-**Come accorgersene.** `git diff --stat $(git merge-base HEAD upstream/main) HEAD -- . ':!documentation'` deve mostrare solo i file di ASTRONAVE.md. Se sono centinaia, il merge precedente ha perso upstream.
+**Come accorgersene.** `git diff --stat $(git merge-base HEAD upstream/main) HEAD -- . ':!documentation'` deve mostrare solo i file di QUACK.md. Se sono centinaia, il merge precedente ha perso upstream.
 
 **Soluzione.** Worktree da `upstream/main`, `git cherry-pick -x` dei nostri commit (`git log --first-parent --no-merges <merge-base>..main`), poi su main un merge con quell'albero: `git commit-tree <tree> -p main -p upstream/main` + `git merge --ff-only`. Niente force-push.
 

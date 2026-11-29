@@ -23,8 +23,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   currentNetworkStatus L71-76 · NetworkInformationLike L98-102 · currentClientMetadata L175-186 · sshPreparationError L188-203 · provisionDesktopSshEnvironment L232-298 · prepareDesktopSshEnvironment L299-350 · secondaryBearerExpiresAtEpochMs L543-548 · secondaryBearerRefreshAtEpochMs L550-559 · CachedPlatformRegistration L561-567 · PrimaryEnvironmentTargetRead L569-577 · readPrimaryEnvironmentTargetResult L579-587 · primaryRegistrationToRetainAfterTopologyRead L589-594 · canReuseCachedPlatformRegistration L596-605 · canRetainCachedPlatformRegistrationAfterRefreshFailure L607-617 · RejectedSecondaryBootstrap L622-628 · isRejectedSecondaryBootstrap L629-639 · nextRejectedSecondaryBootstrap L641-651 · isRejectedBootstrapCredentialError L653-655 · secondaryRegistrationsToRetainAfterTopologyRead L657-670 · ConnectionPlatformLayerSource L871-878 · layer L880-892
 - `runtime.browser.test.ts` (30)
   visit L7-29
-- `runtime.ts` (73)
-  ConnectionLayerSource L27-33 · connectionAtomRuntime L69-72
+- `runtime.ts` (74)
+  ConnectionLayerSource L27-33 · connectionAtomRuntime L70-73
 - `storage.browser.test.ts` (73)
 - `storage.test.ts` (288)
 - `storage.ts` (1153)

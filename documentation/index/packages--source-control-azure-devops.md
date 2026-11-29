@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-azure-devops/src/server/
 
-- `AzureDevOpsCli.test.ts` (684)
+- `AzureDevOpsCli.test.ts` (690)
 - `AzureDevOpsCli.ts` (806)
   AzureDevOpsCliUnavailableError L36-47 · AzureDevOpsCliAuthenticationError L49-60 · AzureDevOpsCliRateLimitError L62-73 · AzureDevOpsPullRequestNotFoundError L75-87 · AzureDevOpsCommandFailedError L89-136 · AzureDevOpsPullRequestListDecodeError L145-159 · AzureDevOpsPullRequestDecodeError L161-175 · AzureDevOpsRepositoryDecodeError L183-197 · AzureDevOpsCliError L199-208 · AzureDevOpsCliError L209 · AzureDevOpsRepositoryCloneUrls L211-215 · AzureDevOpsCli L217-277 · normalizeChangeRequestId L278-283 · toAzureStatus L285-296 · normalizeDefaultBranch L315-318 · normalizeRepositoryCloneUrls L320-329 · parseRepositorySpecifier L331-346 · decodeAzureDevOpsJson L348-368 · primaryRemoteUrl L369-386 · scopeFromRemoteUrl L388-434 · scopeAzureCliArgs L454-475 · AzureCliInvocation L490-501 · azureCliInvocation L502-525 · textOption L526-531 · make L532-803 · layer L805
 - `AzureDevOpsIssueTracker.test.ts` (562)
@@ -51,7 +51,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-azure-devops/src/shared/
 
-- `definition.test.ts` (341)
+- `definition.test.ts` (353)
 - `definition.ts` (212) — Azure DevOps Server runs on any hostname; its `_git` route identifies it.
   isAzureHostname L29-42 · repositoryKeyFromRemote L43-56 · canonicalRepositoryKey L57-70 · decodeUrlPathSegment L72-78 · checkoutCommandId L80-87 · definition L91-211
 - `icon.ts` (163) — Microsoft Azure DevOps mark via selfhst/icons (CC BY 4.0): https://github.com/selfhst/icons/blob/main/svg/azur

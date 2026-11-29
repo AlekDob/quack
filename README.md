@@ -1,9 +1,9 @@
-# Astronave
+# Quack
 
-Astronave è una versione di T3 Code pensata per chi inizia: interfaccia in italiano, tema Astronave e niente analytics di default.
+Quack è una versione di T3 Code pensata per chi inizia: interfaccia in italiano, tema Quack e niente analytics di default.
 È un fork di [T3 Code](https://github.com/pingdotgg/t3code) (licenza MIT, vedi `LICENSE`) e si aggiorna ogni notte dal progetto originale.
-Gli aggiornamenti dell'app desktop arrivano dalle release di [AlekDob/astronave](https://github.com/AlekDob/astronave/releases), mai da T3 Code.
-Cosa cambia rispetto all'originale e come funziona la sincronizzazione: [ASTRONAVE.md](./ASTRONAVE.md).
+Gli aggiornamenti dell'app desktop arrivano dalle release di [AlekDob/quack](https://github.com/AlekDob/quack/releases), mai da T3 Code.
+Cosa cambia rispetto all'originale e come funziona la sincronizzazione: [QUACK.md](./QUACK.md).
 Sotto trovi il README originale di T3 Code.
 
 ---

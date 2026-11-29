@@ -120,8 +120,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RuntimeModeLimitsTarget L11-15 · RuntimeModeLimitsTargetContext L20 · runtimeModeLimitsTarget L22-34 · useProviderRuntimeModeLimits L35-51
 - `server.test.ts` (167)
   config L24-30 · environment L32-34 · Environment L36 · makeHarness L38-70
-- `server.ts` (210)
-  serverEnvironment L33-38 · environmentUpdateStatesAtom L39-42 · updateOutdatedServer L43 · environmentServerConfigsAtom L44-47 · PrimaryServerState L49-53 · EMPTY_SERVER_PROVIDERS L55 · primaryServerConfigAtom L82-86 · primaryRelayTracingAllowedAtom L87-92 · primaryServerConfigEventAtom L94-96 · primaryServerWelcomeAtom L98-100 · primaryServerLegacyThreadMigrationAtom L102-113 · primaryServerSettingsAtom L115-117 · primaryServerProvidersAtom L119-124 · createShortcutKeybindingsAtom L125-147 · primaryServerKeybindingsAtom L169-173 · themeServerEnvironmentThemesAtom L187-196 · themeServerSettingsAtom L198-200 · providersIgnoringCheckedAtAtom L202-209
+- `server.ts` (211)
+  serverEnvironment L33-39 · environmentUpdateStatesAtom L40-43 · updateOutdatedServer L44 · environmentServerConfigsAtom L45-48 · PrimaryServerState L50-54 · EMPTY_SERVER_PROVIDERS L56 · primaryServerConfigAtom L83-87 · primaryRelayTracingAllowedAtom L88-93 · primaryServerConfigEventAtom L95-97 · primaryServerWelcomeAtom L99-101 · primaryServerLegacyThreadMigrationAtom L103-114 · primaryServerSettingsAtom L116-118 · primaryServerProvidersAtom L120-125 · createShortcutKeybindingsAtom L126-148 · primaryServerKeybindingsAtom L170-174 · themeServerEnvironmentThemesAtom L188-197 · themeServerSettingsAtom L199-201 · providersIgnoringCheckedAtAtom L203-210
 - `serverProviders.logic.test.ts` (33)
 - `serverProviders.logic.ts` (44)
   sameIgnoringCheckedAt L5-27 · reuseProvidersIgnoringCheckedAt L28-43
@@ -144,10 +144,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TerminalMetadataIndex L37-41 · knownSession L57-78 · terminalMetadataIndex L80-95 · selectKnownTerminalSessions L97-135 · attachedTerminalSessionAtom L198-204 · knownTerminalSessionsAtom L223-228 · useKnownTerminalSessions L230-240 · TerminalDrawerSessions L242-245 · useTerminalDrawerSessions L267-274 · useThreadRunningTerminalIds L276-284 · useTerminalLabelsByThreadKey L301-322
 - `threads.test.ts` (170)
   Status L22 · shell L23-28 · detail L29-64 · makeHarness L66-169
-- `threads.ts` (136)
-  threadFamilies L24-27 · olderSettledThreads L28-31 · threadEnvironment L32-36 · environmentThreadStateAtom L38 · environmentThreadDetails L39-41 · environmentThreadShells L42-46 · childThreadApprovalsAtom L47-50 · useEnvironmentThread L56-67 · KeptThreads L72 · isDetailDone L74-84 · createRunningThreadKeepAliveAtom L85-127 · runningThreadKeepAliveAtom L129-135
-- `usage.ts` (253)
-  EnvironmentUsageStatus L24-32 · UsageView L86-94 · mergeAnsweredUsage L96-115 · withoutProviders L119-140 · deriveSelection L142-158 · useUsage L160-252
+- `threads.ts` (138)
+  threadFamilies L25-28 · olderSettledThreads L29-32 · threadEnvironment L33-37 · environmentThreadStateAtom L39 · environmentThreadDetails L40-42 · environmentThreadShells L43-48 · childThreadApprovalsAtom L49-52 · useEnvironmentThread L58-69 · KeptThreads L74 · isDetailDone L76-86 · createRunningThreadKeepAliveAtom L87-129 · runningThreadKeepAliveAtom L131-137
+- `usage.ts` (266)
+  EnvironmentUsageStatus L29-39 · UsageView L99-107 · mergeAnsweredUsage L109-128 · withoutProviders L132-153 · deriveSelection L155-171 · useUsage L173-265
 - `use-atom-command.ts` (22)
   useAtomCommand L10-21
 - `use-atom-query-runner.ts` (31)

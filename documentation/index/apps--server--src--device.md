@@ -26,9 +26,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DeviceHubProxy.ts` (271) — Loopback-only hubs expose shell execution or unauthenticated actions.
   upstreamWebSocketConstructor L89-99 · layer L270
 - `DeviceMultiHost.test.ts` (159)
-- `DeviceService.test.ts` (2460)
-- `DeviceService.ts` (1708)
-  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L126-129 · DeviceReadiness L131-133 · DeviceAgentReadiness L135-138 · DeviceHostAmbiguousError L143-150 · DeviceOnOtherHostError L152-159 · DeviceService L161-254 · ServiceState L256-258 · AgentDeviceLaunchers L260-269 · makeWithHosts L271-1269 · make L1270-1692 · layer L1694-1697 · stateStream L1699-1707
+- `DeviceService.test.ts` (2474)
+- `DeviceService.ts` (1724)
+  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L142-145 · DeviceReadiness L147-149 · DeviceAgentReadiness L151-154 · DeviceHostAmbiguousError L159-166 · DeviceOnOtherHostError L168-175 · DeviceService L177-270 · ServiceState L272-274 · AgentDeviceLaunchers L276-285 · makeWithHosts L287-1285 · make L1286-1708 · layer L1710-1713 · stateStream L1715-1723
 - `DeviceToolchain.test.ts` (100)
 - `DeviceToolchain.ts` (282) — npm exposes entry files before extraction completes; their presence does not prove a usable tree.
   DEVICE_HUB_VERSION L16 · AGENT_DEVICE_VERSION L18 · DeviceToolPaths L23-27 · DeviceToolchainPaths L29-32 · DeviceToolchainInstallError L34-50 · ToolSpec L52-56 · agentDeviceStateDir L84-85 · ensureDeviceHub L205-206 · ensureAgentDevice L208-209 · isDeviceHubInstalled L222-223 · isAgentDeviceInstalled L225-228 · installedAgentDeviceEntry L229-239 · deviceToolVersions L241-281

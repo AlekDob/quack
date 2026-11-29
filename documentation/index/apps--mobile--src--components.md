@@ -18,8 +18,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerAttachmentStripProps L35-50 · ComposerAttachmentThumbnailProps L52-64 · ComposerAttachmentThumbnail L66-115 · useComposerImagePreviewUri L122-144 · ComposerImageAttachment L146-192 · ComposerAttachmentContent L194-217 · ComposerFileAttachment L219-264 · ComposerVideoAttachment L266-297 · ComposerAttachmentStrip L299-379
 - `ComposerContextAttachment.tsx` (145)
   ComposerContextAttachment L26-144
-- `ComposerContextSheet.tsx` (493)
-  ContextField L37-68 · ContextSource L70-84 · ComposerContextSheet L86-492
+- `ComposerContextSheet.test.tsx` (112) — Stands in for the native viewer: each mount is one presentation.
+- `ComposerContextSheet.tsx` (505)
+  ContextField L38-72 · OpenedFilePreview L73-79 · ContextSource L81-95 · ComposerContextSheet L97-504
 - `ComposerEditor.ios.test.tsx` (285)
   NativeEvent L14-19 · NativeProps L21-27 · NativeView L38-77 · pend L78-87 · emit L89-155 · ThreadComposer L159-236 · renderFlushableComposer L238-284
 - `ComposerEditor.tsx` (359)
@@ -53,9 +54,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PdfPreview L9-41
 - `PierreEntryIcon.tsx` (33)
   PierreEntryIcon L7-32
-- `ProjectFavicon.test.tsx` (52)
-- `ProjectFavicon.tsx` (231)
-  ProjectFavicon L37-92 · ProjectIconGlyphView L94-142 · ProjectFaviconImage L144-230
+- `ProjectFavicon.test.tsx` (89)
+- `ProjectFavicon.tsx` (272)
+  ProjectFavicon L38-106 · ProjectFaviconSource L108-111 · FallbackProjectFavicon L113-133 · ProjectIconGlyphView L135-183 · ProjectFaviconImage L185-271
 - `ProviderIcon.tsx` (223)
   ProviderIconProps L16-20 · AcpRegistryFallbackIcon L22-31 · AcpRegistryProviderIcon L33-69 · ProviderIcon L71-156 · providerInstanceNameLabel L157-168 · ProviderInstanceIcon L170-222
 - `RelativeTime.tsx` (24) — The React Compiler caches inline relativeTime calls on the timestamp alone.
@@ -117,8 +118,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ContentBand L10-22 · ContentStatus L24-43 · contentStatusContainerStyle L44
 - `ContentBand.types.ts` (16) — roomy" for a band holding a block of content, such as a raw patch.
   ContentBandProps L3-10 · ContentStatusProps L11-15
-- `ControlPill.tsx` (144)
-  ControlPill L10-143
+- `ControlPill.tsx` (121)
+  ControlPill L10-120
 - `Dialog.android.test.tsx` (161) — Every click handler a button was rendered with, so a test can deliver a
   mountHost L47-160
 - `Dialog.android.tsx` (300)

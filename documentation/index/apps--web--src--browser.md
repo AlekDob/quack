@@ -63,8 +63,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `desktopTabLifetime.test.ts` (130)
 - `desktopTabLifetime.ts` (85)
   DesktopTabLease L6-10 · withDesktopTab L35-37 · AcquiredDesktopTab L39-42 · acquireDesktopTab L44-84
-- `hostedBrowserWebviewStyle.ts` (74)
-  HostedBrowserWebviewSize L3-6 · HostedBrowserWebviewWrapperStyle L8-17 · resolveHostedBrowserWebviewWrapperStyle L21-73
+- `hostedBrowserWebviewStyle.test.ts` (20)
+- `hostedBrowserWebviewStyle.ts` (78)
+  HostedBrowserWebviewSize L3-6 · HostedBrowserWebviewWrapperStyle L8-18 · resolveHostedBrowserWebviewWrapperStyle L24-77
 - `openFileInPreview.ts` (167)
   isBrowserPreviewFile L37-38 · BrowserPreviewUnavailableError L40-43 · BrowserSettingsReadError L45-52 · isBrowserSettingsReadError L54 · OpenPreviewMutation L56-59 · openUrlInPreview L61-112 · openFileInPreview L114-166
 - `previewRuntime.ts` (92)

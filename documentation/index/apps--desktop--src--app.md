@@ -64,10 +64,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopLinuxUrlHandlerRegistrationError L18-32 · DesktopLinuxUrlHandlerCacheRefreshError L36-49 · escapeDesktopEntryExecArgument L61-71 · renderUrlHandlerDesktopEntry L79-97 · parseUrlHandlerExecTarget L99-109 · replacedVersionedAppImagePath L115-131 · linuxThemeIconNames L134-137 · DesktopLinuxUrlHandler L142-149 · make L150-372 · layer L374
 - `DesktopManagedPolicy.ts` (65) — DesktopManagedPolicy - the administrator's managed policy as the desktop app reads it, at most
   FoundPolicy L23 · DesktopManagedPolicy L26-32 · layer L34-52 · layerTest L53-64
-- `DesktopObservability.test.ts` (399)
-  ExportedRequest L74-78
-- `DesktopObservability.ts` (705)
-  RotatingLogFileWriter L46-49 · DesktopBackendOutputLogShape L51-60 · DesktopBackendOutputLogFactory L62-67 · DesktopLogAnnotations L72 · DesktopComponentLogger L74-86 · makeComponentLogger L88-104 · DesktopLogFileWriterConfigurationError L106-116 · DesktopLogFileWriterError L118-120 · BufferedBackendOutputChunk L145-149 · BackendOutputSession L151-156 · appendBoundedOutputChunk L158-210 · makeRotatingLogFileWriter L227-331 · layer L698-704
+- `DesktopObservability.test.ts` (474)
+  ExportedRequest L75-79
+- `DesktopObservability.ts` (713)
+  RotatingLogFileWriter L46-49 · DesktopBackendOutputLogShape L51-60 · DesktopBackendOutputLogFactory L62-67 · DesktopLogAnnotations L72 · DesktopComponentLogger L74-86 · makeComponentLogger L88-104 · DesktopLogFileWriterConfigurationError L106-116 · DesktopLogFileWriterError L118-120 · BufferedBackendOutputChunk L145-149 · BackendOutputSession L151-156 · appendBoundedOutputChunk L158-210 · makeRotatingLogFileWriter L227-339 · layer L706-712
 - `DesktopPreReadyFileSystem.test.ts` (34)
 - `DesktopPreReadyFileSystem.ts` (66) — @effect-diagnostics nodeBuiltinImport:off -- Effect's Node FileSystem is async, and pre-ready startup must not
   make L36-63 · layer L65
@@ -84,11 +84,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   StartupRecoveryOffer L32-38 · StartupRecoveryAction L41-43 · resolveStartupRecoveryOffer L44-71 · describeOffer L83-142 · buildStartupRecoveryHtml L144-173 · listen L174-410
 - `DesktopState.ts` (37) — Startup health of the primary local backend, read by the startup recovery window.
   PrimaryBackendStartup L11-14 · DesktopState L16-26 · layer L36
-- `DesktopStatePaths.ts` (34)
-  JoinPath L3 · normalizeConfiguredBaseDir L5-11 · resolveDesktopBaseDir L13-22 · resolveDesktopStateDir L24-33
+- `DesktopStatePaths.ts` (35)
+  JoinPath L3 · normalizeConfiguredBaseDir L5-11 · resolveDesktopBaseDir L13-23 · resolveDesktopStateDir L25-34
 - `DesktopUserData.test.ts` (141)
-- `DesktopUserData.ts` (138)
-  DesktopUserDataInitializationError L7-32 · resolveUserDataPath L34-97 · clearStaleGpuCaches L109-137
+- `DesktopUserData.ts` (139)
+  DesktopUserDataInitializationError L7-32 · resolveUserDataPath L34-98 · clearStaleGpuCaches L110-138
 - `DesktopWebLinks.test.ts` (126) — @effect-diagnostics nodeBuiltinImport:off - Stands in for an Electron webContents.
 - `DesktopWebLinks.ts` (90)
   isWebLink L10-14 · isWebPageFile L16 · DesktopWebLinks L18-24 · layer L89

@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/rpc/
 
-- `client.test.ts` (622)
-  session L52-62
+- `client.test.ts` (623)
+  session L52-63
 - `client.ts` (610)
   EnvironmentRpcUnavailableError L33-40 · EnvironmentRpcRequestObservation L42-46 · EnvironmentRpcRequestObserver L48-56 · EnvironmentRpcTag L58 · RpcMethod L59 · EnvironmentSubscriptionRpcTag L61-90 · EnvironmentStreamCommandRpcTag L92-96 · EnvironmentStreamRpcTag L98-100 · EnvironmentUnaryRpcTag L102 · EnvironmentRpcSubscriptionObservation L104-108 · EnvironmentRpcSubscriptionObserver L110-118 · isRpcClientError L120 · scopeRequiredError L123-134 · isAuthorizationFailure L135-138 · subscriptionRetryDelay L143-146 · EnvironmentRpcInput L148 · EnvironmentRpcSuccess L150-153 · EnvironmentRpcFailure L155-158 · EnvironmentRpcStreamValue L160-163 · EnvironmentRpcStreamFailure L165-168 · currentSession L170-188 · getInitialServerConfig L190-197 · RpcPermissionGuard L198-211 · requestInSession L223-244 · requestGuarded L245-250 · runStreamGuarded L252-265 · runStreamInSession L267-284 · SubscriptionOptions L286-296 · subscribeDynamicMapped L298-480 · subscribeDynamic L482-494 · +7 more
 - `http.ts` (208)
@@ -17,7 +17,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `index.ts` (5)
 - `protocol.ts` (13) — A server busy for a few seconds stops answering pings. Allow 15 seconds
   makeWsRpcProtocolClient L5 · RpcClientFactory L6 · WsRpcProtocolClient L7-11 · PING_TIMEOUT L12
-- `session.test.ts` (1233)
-  SocketEventType L42 · SocketEvent L43-48 · SocketListener L49 · TestWebSocket L51-105
-- `session.ts` (553)
-  RpcSession L56-67 · RpcSessionOptions L69-77 · RpcSessionFactory L79-86 · InitialConfigError L88-90 · ProbeError L91 · ServerConfigSubscriptionError L92-94 · ServerConfigSubscription L95-98 · ServerConfigSubscriptionInput L99-101 · EnvironmentThemesUpdatedEvent L102-105 · UsageLimitSourcesUpdatedEvent L106-109 · ServerConfigReplayState L111-116 · BufferedServerConfigEvent L118-122 · serverConfigReplayEvents L124-137 · mapSessionRpcError L142-177 · socketFailureLocation L178-182 · make L183-550 · layer L552
+- `session.test.ts` (1265)
+  SocketEventType L43 · SocketEvent L44-49 · SocketListener L50 · TestWebSocket L52-106
+- `session.ts` (574)
+  RpcSession L56-69 · RpcSessionOptions L71-80 · RpcSessionFactory L82-89 · InitialConfigError L91-93 · ProbeError L94 · ServerConfigSubscriptionError L95-97 · ServerConfigSubscription L98-101 · ServerConfigSubscriptionInput L102-104 · EnvironmentThemesUpdatedEvent L105-108 · UsageLimitSourcesUpdatedEvent L109-112 · HostPressureUpdatedEvent L113-116 · ServerConfigReplayState L118-124 · BufferedServerConfigEvent L126-130 · serverConfigReplayEvents L132-146 · mapSessionRpcError L151-186 · socketFailureLocation L187-191 · make L192-571 · layer L573

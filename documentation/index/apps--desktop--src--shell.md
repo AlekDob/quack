@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/shell/
 
-- `DesktopShellEnvironment.test.ts` (1159) — @effect-diagnostics nodeBuiltinImport:off -- The process fixture runs real shell commands with isolated config
-  envOutput L39-47 · makeProcess L49-64 · makeSlowProcess L66-84 · makeHungProcess L86-100 · withProcessEnv L102-118 · runShellEnvironment L120-1158
-- `DesktopShellEnvironment.ts` (850)
-  EnvironmentPatch L31 · ProbeBudget L33-38 · ShellEnvironmentConfig L40-44 · WindowsProbeOptions L46-48 · DesktopShellEnvironmentProbe L56 · DesktopShellEnvironmentCommandError L64-74 · DesktopShellEnvironmentCommandTimeoutError L76-86 · DesktopShellEnvironment L88-100 · ShellDiscovery L632-635 · make L683-847 · layer L849
+- `DesktopShellEnvironment.test.ts` (1177) — @effect-diagnostics nodeBuiltinImport:off -- The process fixture runs real shell commands with isolated config
+  envOutput L39-47 · makeProcess L49-64 · makeSlowProcess L66-84 · makeHungProcess L86-100 · withProcessEnv L102-118 · runShellEnvironment L120-1176
+- `DesktopShellEnvironment.ts` (857)
+  EnvironmentPatch L31 · ProbeBudget L33-38 · ShellEnvironmentConfig L40-44 · WindowsProbeOptions L46-48 · DesktopShellEnvironmentProbe L56 · DesktopShellEnvironmentCommandError L64-74 · DesktopShellEnvironmentCommandTimeoutError L76-86 · DesktopShellEnvironment L88-100 · ShellDiscovery L639-642 · make L690-854 · layer L856

@@ -11,13 +11,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ForgejoCheckout.test.ts` (206)
 - `ForgejoCli.ts` (961) — @effect-diagnostics-next-line nodeBuiltinImport:off - fj storage paths use explicit Windows and POSIX layouts,
   nodeErrorCode L35-50 · describeFjRequestFailure L51-61 · ForgejoCliError L66-85 · ForgejoLoginSchema L87-95 · GT_ACCOUNT_FIELDS L96 · parseGtAccounts L109-112 · parseForgejoLogins L114-121 · ForgejoKeysSchema L123-132 · forgejoKeysPaths L136-171 · ForgejoRepositoryInput L173-179 · ForgejoRepository L181-186 · ForgejoApiInput L188-192 · ForgejoCli L194-222 · NO_DEFAULT_GT_SERVER L224-230 · defaultGtLogin L231-243 · gtAccountArgs L244-248 · parseForgejoRemote L250-274 · matchForgejoLogin L276-314 · make L321-958 · layer L960
-- `ForgejoIssueTracker.test.ts` (367)
-  answer L28-136 · tracker L138-366
-- `ForgejoIssueTracker.ts` (641) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
-  parseNumber L74-76 · parsePage L78-81 · reasonFor L83-103 · permissions L104-119 · make L121-640
-- `ForgejoPullRequestProvider.test.ts` (227)
-- `ForgejoPullRequestProvider.ts` (793)
-  forgejoActionSummary L89-102 · make L104-792
+- `ForgejoIssueTracker.test.ts` (506)
+  answer L30-138 · tracker L140-505
+- `ForgejoIssueTracker.ts` (660) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
+  parseNumber L81-83 · parsePage L85-88 · reasonFor L90-110 · permissions L111-126 · make L128-659
+- `ForgejoPullRequestProvider.test.ts` (328)
+- `ForgejoPullRequestProvider.ts` (821)
+  forgejoActionSummary L93-106 · make L108-820
 - `ForgejoSourceControlProvider.test.ts` (3157)
 - `ForgejoSourceControlProvider.ts` (725)
   gtAuth L38-72 · discovery L74-110 · makeDiscovery L112-281 · repositoryNameFromRemoteUrl L283-290 · ForgejoPull L363 · UnfilteredPulls L369-375 · make L377-724

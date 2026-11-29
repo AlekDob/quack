@@ -107,18 +107,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `settings-environment-filter.logic.test.ts` (47)
 - `settings-environment-filter.logic.ts` (37) — Toggles one connected environment in the Settings scope. `null` means every environment.
   toggleSettingsEnvironment L7-19 · settingsTargetsForProject L21-36
-- `settings-environment-filter.tsx` (180)
-  SettingsTarget L21-26 · connectedSettingsTargets L33-43 · settingsProjectGroups L45-67 · SettingsEnvironmentSelection L69-76 · SettingsEnvironmentFilterProvider L88-119 · useSettingsEnvironmentFilter L121-179
+- `settings-environment-filter.tsx` (185)
+  SettingsTarget L21-26 · connectedSettingsTargets L33-43 · settingsProjectGroups L45-72 · SettingsEnvironmentSelection L74-81 · SettingsEnvironmentFilterProvider L93-124 · useSettingsEnvironmentFilter L126-184
 - `settings-navigation.ts` (138) — Settings routes that open as modals over whatever is on screen, not as Settings pages.
   RootParams L10-12 · SettingsRouteName L16-21 · SettingsPageName L22 · isSettingsRoute L24-32 · settingsOpenIn L33-43 · restoreSettingsLinkState L44-59 · SettingsPageArgs L61-63 · RouteLike L65-72 · settingsNavigationState L73-97 · settingsLinkAction L98-112 · openSettings L113-124 · leaveSettingsPage L125-137
 - `settings-scoped-server.test.ts` (191)
   environment L59-190
 - `settings-scoped-server.ts` (141)
   ScopedMobileSettingsTarget L21-31 · managedSettingReason L32-43 · resolveMobileSettingsTargets L45-68 · planMobileScopedSettingsPatch L70-109 · uniformMobileSetting L111-119 · planMobileScopedSettingsClear L121-140
-- `settings-search.test.ts` (71)
-  visible L31-70
-- `settings-search.ts` (227) — What each page holds besides its row's label, so search finds a setting by its own name.
-  SettingsSearchRow L185-188 · SettingsSearchSection L190-198 · filterSettingsSections L199-226
+- `settings-search.test.ts` (75)
+  visible L32-74
+- `settings-search.ts` (229) — What each page holds besides its row's label, so search finds a setting by its own name.
+  SettingsSearchRow L187-190 · SettingsSearchSection L192-200 · filterSettingsSections L201-228
 - `useSettingsPageBack.ts` (26) — The page's Back action, or undefined for the first page beside the Settings list on wide
   useSettingsPageBack L12-25
 - `useSettingsWriter.ts` (50)

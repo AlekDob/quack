@@ -12,10 +12,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CheckoutCloneError L9-26 · CheckoutCloner L27-31 · layer L35-81
 - `GitVcsDriver.test.ts` (3589)
   GitContractError L76-209 · CaptureIndexChange L211-225
-- `GitVcsDriver.ts` (2880)
-  ExecuteGitInput L56-73 · ExecuteGitResult L75-81 · GitNothingToCommitError L83-94 · GitStatusDetails L96-110 · GitLocalStatusOptions L112-115 · GitRemoteStatusDetails L117-128 · GitPreparedCommitContext L130-133 · ExecuteGitProgress L135-144 · CreateWorktreeProgress L146-166 · CreateWorktreeOptions L168-175 · GitCommitProgress L177-188 · GitCommitOptions L190-198 · GitDeleteLocalBranchInput L200-204 · GitPushResult L206-213 · GitPushTarget L215-220 · GitRangeContext L222-226 · GitRenameBranchInput L228-233 · GitRenameBranchResult L235-237 · GitFetchRefInput L239-243 · GitResolveCommitInput L245-248 · GitResolveCommitResult L250-252 · GitRefreshCheckedOutBranchInput L254-259 · GitRefreshCheckedOutBranchResult L261-265 · GitEnsureRemoteInput L267-271 · GitFetchRemoteBranchInput L273-278 · GitFetchRemoteTrackingBranchInput L280-284 · GitFetchRemoteInput L286-290 · GitRemoteExistsInput L292-295 · GitRemoteBranchExistsInput L297-299 · GitResolveRemoteTrackingCommitInput L301-305 · +24 more
-- `GitVcsDriverCore.test.ts` (12156) — large file, probably generated
-- `GitVcsDriverCore.ts` (7917) — large file, probably generated
+- `GitVcsDriver.ts` (2885)
+  ExecuteGitInput L56-73 · ExecuteGitResult L75-81 · GitNothingToCommitError L83-94 · GitStatusDetails L96-110 · GitLocalStatusOptions L112-115 · GitRemoteStatusDetails L117-128 · GitPreparedCommitContext L130-133 · ExecuteGitProgress L135-144 · CreateWorktreeProgress L146-166 · CreateWorktreeOptions L168-180 · GitCommitProgress L182-193 · GitCommitOptions L195-203 · GitDeleteLocalBranchInput L205-209 · GitPushResult L211-218 · GitPushTarget L220-225 · GitRangeContext L227-231 · GitRenameBranchInput L233-238 · GitRenameBranchResult L240-242 · GitFetchRefInput L244-248 · GitResolveCommitInput L250-253 · GitResolveCommitResult L255-257 · GitRefreshCheckedOutBranchInput L259-264 · GitRefreshCheckedOutBranchResult L266-270 · GitEnsureRemoteInput L272-276 · GitFetchRemoteBranchInput L278-283 · GitFetchRemoteTrackingBranchInput L285-289 · GitFetchRemoteInput L291-295 · GitRemoteExistsInput L297-300 · GitRemoteBranchExistsInput L302-304 · GitResolveRemoteTrackingCommitInput L306-310 · +24 more
+- `GitVcsDriverCore.test.ts` (12169) — large file, probably generated
+- `GitVcsDriverCore.ts` (7954) — large file, probably generated
 - `VcsAutomaticFetchInterval.ts` (27)
   VcsAutomaticFetchInterval L10-13 · layer L15-26
 - `VcsDriver.ts` (151)
@@ -31,10 +31,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProjectVcsConfigFile L23 · VcsProjectConfigResolveInput L25-28 · VcsProjectConfigError L30-42 · VcsProjectConfig L44-51 · configuredKind L53-55 · make L68-155 · layer L157
 - `VcsProvisioningService.ts` (56)
   VcsProvisioningService L13-18 · resolveRequestedKind L20-38 · make L39-53 · layer L55
-- `VcsStatusBroadcaster.test.ts` (2862)
-  layerTestFor L72-243 · layerBackgroundPolicy L245-2727
-- `VcsStatusBroadcaster.ts` (1361) — @effect-diagnostics-next-line nodeBuiltinImport:off -- A synchronous digest of the ref snapshot already in mem
-  boundedDiagnosticValue L55-57 · diagnosticValueTag L59-76 · diagnosticFailureOperation L78-92 · addUniqueDiagnosticValue L94-102 · remoteRefreshFailureDiagnostics L104-136 · VcsStatusChange L138-141 · CachedValue L143-146 · CachedRemoteStatus L148-150 · CachedLocalStatus L152-154 · CachedVcsStatus L156-159 · ActiveHeadWatcher L161-165 · ActiveRemotePoller L167-171 · VcsAutoPullPolicy L173-177 · layerAutoPullPolicy L179-196 · remoteRefreshFailureDelay L198-210 · VcsStatusBroadcaster L212-247 · fingerprintStatusPart L249-251 · make L260-1358 · layer L1360
+- `VcsStatusBroadcaster.test.ts` (3180)
+  layerTestFor L74-245 · layerBackgroundPolicy L247-3045
+- `VcsStatusBroadcaster.ts` (1416) — @effect-diagnostics-next-line nodeBuiltinImport:off -- A synchronous digest of the ref snapshot already in mem
+  boundedDiagnosticValue L55-57 · diagnosticValueTag L59-76 · diagnosticFailureOperation L78-92 · addUniqueDiagnosticValue L94-102 · remoteRefreshFailureDiagnostics L104-136 · VcsStatusChange L138-141 · CachedValue L143-146 · CachedRemoteStatus L148-150 · CachedLocalStatus L152-154 · CachedVcsStatus L156-159 · ActiveHeadWatcher L161-165 · ActiveRemotePoller L167-171 · VcsAutoPullPolicy L173-177 · layerAutoPullPolicy L179-196 · remoteRefreshFailureDelay L198-210 · VcsStatusBroadcaster L212-247 · fingerprintStatusPart L249-251 · make L260-1413 · layer L1415
 - `checkpointCaptureIndex.ts` (454) — Each checkpoint scope keeps the scratch index of its last capture, so the next capture's
   StaleCaptureIndex L36-41 · scopeDirectoryPrefix L48 · storeRoot L50-53 · removeForScopes L54-76 · lastConfigValue L77-90 · gitBool L91-96 · make L107-453
 - `gitIndexStat.test.ts` (131) — @effect-diagnostics nodeBuiltinImport:off - Fixtures drive git and cp directly and read raw stat data.

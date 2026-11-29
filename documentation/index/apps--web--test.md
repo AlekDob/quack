@@ -11,8 +11,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `browserSetup.ts` (27)
 - `environmentHttpTest.ts` (142)
   BrowserSessionHandler L28-30 · EnvironmentHttpTestScenario L32-39 · EnvironmentHttpTestCalls L41-46 · installEnvironmentHttpTest L64-141
-- `fakeEnvironment.ts` (736) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
-  ENVIRONMENT_ID L57 · PROJECT_ID L58 · CODEX_PROVIDER L99-102 · CLAUDE_PROVIDER L103-108 · userItem L175-186 · assistantItem L188-204 · run L206-230 · FakeThread L232-252 · threadWithHistory L253-279 · threadWithQuestion L280-318 · shellOf L322-365 · projectionOf L367-420 · fakeDriver L581-599 · FakeDriver L600 · installFakeEnvironment L608-670 · rejectPendingCommand L671-684 · hasPendingAssetUrl L686-690 · answerAssetUrls L691-701 · dispatchedCommands L702-704 · ThreadEvent L706-708 · answerRpc L709-720 · emitThreadEvent L721-735
+- `fakeEnvironment.ts` (737) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
+  ENVIRONMENT_ID L57 · PROJECT_ID L58 · CODEX_PROVIDER L99-102 · CLAUDE_PROVIDER L103-108 · userItem L175-186 · assistantItem L188-204 · run L206-230 · FakeThread L232-252 · threadWithHistory L253-279 · threadWithQuestion L280-318 · shellOf L322-365 · projectionOf L367-420 · fakeDriver L582-600 · FakeDriver L601 · installFakeEnvironment L609-671 · rejectPendingCommand L672-685 · hasPendingAssetUrl L687-691 · answerAssetUrls L692-702 · dispatchedCommands L703-705 · ThreadEvent L707-709 · answerRpc L710-721 · emitThreadEvent L722-736
 - `render.tsx` (135)
   act L20-28 · RenderOptions L30-40 · Screen L41-48 · RoutedUiOutlet L52-56 · createTestRouter L57-69 · render L70-113 · fakeTimers L114-119 · stubGlobal L120-134
 

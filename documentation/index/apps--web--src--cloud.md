@@ -17,8 +17,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CONNECT_ONBOARDING_OPT_OUT_STORAGE_KEY L4 · ConnectOnboardingOptOutSchema L6-8 · ConnectOnboardingOptOutState L10 · EMPTY_CONNECT_ONBOARDING_OPT_OUT_STATE L12-14
 - `dpop.ts` (168)
   BrowserDpopKey L12-16 · BrowserDpopError L18-21 · layer L31-33 · dpopError L35-37 · openDpopDatabase L39-56 · readStoredBrowserDpopKey L58-81 · writeStoredBrowserDpopKey L83-104 · loadOrCreateProofKey L145-167
-- `linkEnvironment.test.ts` (288)
-  layerRelay L66-75 · layerRegistry L77-170 · layerServices L172-174 · withServices L176-287
+- `linkEnvironment.test.ts` (289)
+  layerRelay L66-75 · layerRegistry L77-171 · layerServices L173-175 · withServices L177-288
 - `linkEnvironment.ts` (503)
   relayUrl L37-39 · CloudEnvironmentLinkError L41-48 · isCloudEnvironmentLinkError L50 · decodedRelayClientError L135-146 · findEnvironmentCloudApiError L148-158 · EnvironmentFailureCopy L159-162 · endpointOrigin L174-180 · ensureLinkedEnvironmentMatches L185-201 · CloudLinkTarget L203-205 · CloudLinkState L207-209 · ConnectedEnvironmentHttpRequest L212-216 · CloudLinkServices L266 · readCloudLinkState L268-288 · checkCloudReachability L289-307 · updateCloudPreferences L309-333 · unlinkEnvironmentFromCloud L335-379 · CloudLinkMode L381 · linkEnvironmentToCloud L385-502
 - `linkEnvironmentAtoms.ts` (62)

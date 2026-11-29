@@ -32,8 +32,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsAppearanceRoute L5-7 · Route L9-11
 - `_chat.settings.archived.tsx` (8)
   Route L5-7
-- `_chat.settings.astro.tsx` (12)
-  SettingsAstroRoute L5-7 · Route L9-11
 - `_chat.settings.beta.tsx` (5) — Renamed to /settings/labs; the settings route redirects old links.
   Route L4
 - `_chat.settings.browser.tsx` (7)
@@ -60,6 +58,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L4-6
 - `_chat.settings.open-source-licenses.tsx` (8)
   Route L5-7
+- `_chat.settings.papero.tsx` (12)
+  SettingsPaperoRoute L5-7 · Route L9-11
 - `_chat.settings.projects.tsx` (7)
   Route L4-6
 - `_chat.settings.providers.tsx` (48)
@@ -102,5 +102,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L3-17
 - `threads.$environmentId.$threadId.tsx` (10) — A copied thread link. On the hosted app its chooser shows first; this opens the thread after it.
   Route L4-9
-- `welcome.tsx` (63)
-  Route L14-22 · WelcomeRouteView L24-62
+- `welcome.tsx` (69)
+  Route L14-22 · WelcomeRouteView L24-68

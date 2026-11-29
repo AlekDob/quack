@@ -8,21 +8,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/home/
 
-- `AndroidHomeFab.android.tsx` (88)
-  AndroidHomeFabLayout L26-87
+- `AndroidHomeFab.android.tsx` (96)
+  AndroidHomeFabLayout L26-95
 - `AndroidHomeFab.shared.tsx` (23) — The filter button stacks on the New thread FAB from this same origin so the two
   AndroidHomeFabLayout L3-16 · androidHomeFabPosition L17-22
 - `AndroidHomeFab.tsx` (2)
-- `FabScrollContext.ts` (11)
-  FabScrollContext L4-6 · useFabScroll L8-10
+- `FabScrollContext.ts` (14) — The New thread FAB's top edge, so the undo toast can sit above it instead of covering it.
+  FabScrollContext L4-6 · useFabScroll L8-12 · FabTopContext L13
 - `HomeRouteScreen.tsx` (242)
   HomeRouteScreen L45-241
-- `HomeScreen.tsx` (842)
-  HomeScreenProps L108-156 · HomeTopContentSpacer L164-166 · HomeScrollView L168-189 · renderHomeScrollView L191-194 · HomeScreen L196-841
+- `HomeScreen.tsx` (849)
+  HomeScreenProps L109-157 · HomeTopContentSpacer L165-167 · HomeScrollView L169-190 · renderHomeScrollView L192-195 · HomeScreen L197-848
+- `HostPressureBanner.tsx` (305)
+  GT L28 · Strained L29-36 · HostPressureBanner L37-72 · WarningTitle L74-89 · machinesTitle L92-106 · kindTitle L108-124 · kindExplanation L125-143 · SingleMachineDetails L145-166 · MachinesDetails L167-206 · AgentRows L208-219 · HostPressureAgentRow L221-304
 - `ThreadListFilters.tsx` (106)
   ThreadListFilters L11-105
-- `ThreadUndoNotice.tsx` (109)
-  ThreadUndoNotice L22-108
+- `ThreadUndoNotice.tsx` (111)
+  ThreadUndoNotice L23-110
 - `WorkspaceConnectionTitle.tsx` (159)
   ConnectionStatus L19-22 · WorkspaceConnectionStatusProvider L32-58 · StatusFadeIn L59-95 · WorkspaceConnectionTitle L97-158
 - `fab-scroll.ts` (17)
@@ -50,6 +52,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeProject L12-24 · makeThread L26-225
 - `homeThreadList.ts` (179)
   HomeProjectSortOrder L27 · HomeProjectScope L29-37 · getProjectSortTimestamp L39-48 · buildHomeProjectScopes L50-84 · resolveHomeProjectFilterScope L85-100 · findHomeProjectScope L102-118 · sortHomeProjectScopes L120-178
+- `hostPressureAgentUsage.ts` (16) — Memory or cores, whichever the server ranked agents by.
+  hostPressureAgentUsage L7-15
+- `projects-in-sidebar-order.ts` (60)
+  ProjectOrder L11-15 · useProjectsInSidebarOrder L53-59
 - `swipe-row-activation.test.ts` (41)
 - `swipe-row-activation.ts` (53) — Only rows around the viewport enable swipe gestures and render actions.
   createSwipeRowActivation L7-38 · SwipeRowActivation L40 · SwipeRowActivationContext L42 · useSwipeRowDormant L46-52

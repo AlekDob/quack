@@ -25,3 +25,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `004-dev-server-usa-t3-vero.md` (20) — 004: `vp run dev` in this checkout uses the real `~/.t3`
 - `005-merge-che-perde-upstream.md` (18) — 005: centinaia di conflitti su file che Astronave non tocca
 - `006-conflitti-cataloghi-lingua-generati.md` (14) — 006: il sync va in conflitto sui cataloghi lingua (en, de, es...)
+- `007-gt-config-locales-e-test-upstream.md` (14) — 007: `gt.config.json` in conflitto e test di upstream che non compila

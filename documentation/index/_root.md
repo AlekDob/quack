@@ -13,12 +13,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   forkTarballPatches L9-49
 - `AGENTS.md` (158) — T3 Code
   What makes T3 Code special? L7-9 · 1. Open at the core L11-13 · 2. Performance without compromise L15-17 · 3. Remote ready L19-21 · 4. Multi-surface L23-31 · A note from Theo L33-41 · Terminology L43-46 · The three ways to hurt yourself L48-52 · Hit every surface L54-66 · Dev servers and test data L68-76 · Verifying L78-83 · Evals L85-87 · Pull requests L89-97 · Documentation L99-108 · Plans and work artifacts L110-113 · Where code lives L115-122 · Internal docs by area L124-144 · Taste L146-157
-- `ASTRONAVE.md` (64) — Astronave
-  What changes vs upstream L11-19 · Files we touch L21-48 · Nightly sync L50-58 · Still open L60-63
 - `CLAUDE.md` (2)
 - `CONTRIBUTING.md` (148) — Contributing
   The best way to help L38-50 · Rules for a PR L52-58 · Fix a bug L60-78 · One problem per PR L80-85 · Show that it works L87-94 · Models we do not accept L96-105 · 3 open PRs per person L107-112 · Keep your PR mergeable L114-120 · Bans L122-131 · When your PR is closed L133-139 · Forks and branding L141-143 · Setup L145-147
-- `README.md` (132) — Astronave
+- `QUACK.md` (67) — Quack
+  What changes vs upstream L11-20 · Files we touch L22-51 · Nightly sync L53-61 · Still open L63-66
+- `README.md` (132) — Quack
   What you get L40-48 · Install L50 · Desktop app L52-62 · Command line L64-78 · Phone L80-82 · Sign in to an agent L84-88 · "Wait, what are you selling me?" L90-94 · Documentation L96-105 · Contributing L107-114 · License L116-118 · Trademarks and forks L120-131
 - `SECURITY.md` (173) — Security
   The model in one paragraph L14-22 · Principals L24-39 · A real finding crosses one of these L41-67 · Intended, not vulnerabilities L69-125 · Where enforcement lives L127-136 · How to audit and triage L138-172

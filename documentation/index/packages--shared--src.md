@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/shared/src/
 
 - `AgentScope.test.ts` (48) — @effect-diagnostics nodeBuiltinImport:off
-- `AgentScope.ts` (123) — Terminals may survive restarts; agents must remain eligible for orphan cleanup.
-  AgentScopeShape L4-37 · AgentScopeCommand L39-44 · AgentScope L46-54 · AgentScopeThreadId L56-59 · AGENT_OOM_SCORE_ADJ L61 · RAISE_OOM_SCORE_LINE L63 · AgentSystemdScope L76-82 · agentScopeLauncherScript L87-92 · agentScopeCommand L93-122
+- `AgentScope.ts` (141) — Terminals may survive restarts; agents must remain eligible for orphan cleanup.
+  AgentScopeShape L4-42 · AgentControlGroups L44-54 · AgentScopeCommand L56-61 · AgentScope L63-72 · AgentScopeThreadId L74-77 · AGENT_OOM_SCORE_ADJ L79 · RAISE_OOM_SCORE_LINE L81 · AgentSystemdScope L94-100 · agentScopeLauncherScript L105-110 · agentScopeCommand L111-140
 - `Array.ts` (7)
   copySorted L1-6
 - `DrainableWorker.test.ts` (154)
@@ -27,14 +27,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `KeyedLock.test.ts` (143)
 - `KeyedLock.ts` (87)
   KeyedLock L7-10 · LockEntry L12-19 · make L20-58 · KeyedRunner L60-72 · makeRunner L73-86
-- `Net.test.ts` (149)
-- `Net.ts` (239)
-  NetError L13-16 · NetListenError L18-27 · NetServiceShape L44-60 · NetService L62-66 · make L67-236 · layer L238
+- `Net.test.ts` (162)
+- `Net.ts` (247)
+  NetError L13-16 · NetListenError L18-27 · NetServiceShape L49-65 · NetService L67-71 · make L72-244 · layer L246
 - `PtyAdapter.ts` (55)
   PtySpawnError L5-19 · PtyExitEvent L21-26 · ptyInput L27-29 · PtyProcess L31-38 · PtySpawnInput L40-47 · PtyAdapter L49-54
-- `String.test.ts` (19)
-- `String.ts` (10)
-  truncate L1-9
+- `String.test.ts` (26)
+- `String.ts` (15)
+  truncate L1-14
 - `Struct.ts` (24)
   DeepPartial L3-7 · deepMerge L9-23
 - `advertisedEndpoint.test.ts` (58)
@@ -43,8 +43,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `agentAwareness.test.ts` (269)
 - `agentAwareness.ts` (211)
   AgentAwarenessPhase L17-24 · SubagentRequestAwareness L26-38 · turnItemCanChangeUserWait L39-45 · subagentAwaitsUser L46-62 · AgentAwarenessState L64-75 · buildAgentAwarenessDeepLink L77-82 · ProjectThreadAwarenessV2Input L84-104 · projectThreadAwarenessV2 L106-152 · resolveThreadAwarenessPhaseV2 L154-191 · headlineForPhase L193-210
-- `appImageRuntimeEnv.ts` (42) — ld.so also splits LD_LIBRARY_PATH on semicolons.
-  isPathSegmentUnderAppDir L10-14 · stripAppImageRuntimeEnv L15-41
+- `appImageRuntimeEnv.ts` (63) — ld.so also splits LD_LIBRARY_PATH on semicolons.
+  NormalizedPosixPath L10-13 · normalizePosixPath L15-20 · isPathSegmentUnderAppDir L22-35 · stripAppImageRuntimeEnv L36-62
 - `appLinks.test.ts` (33)
 - `appLinks.ts` (23) — Schemes the browser engine loads itself; every other scheme names an app the OS opens.
   appLinkUrl L19-22
@@ -62,7 +62,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AUTH_SCOPE_OPTIONS L24-118 · sessionPermissionsUnavailableMessage L119-136
 - `backgroundActivitySettings.ts` (261)
   ResolvedBackgroundActivitySettings L11-21 · getBackgroundActivityPresetSettings L59-63 · getBackgroundActivityBaseProfile L65-72 · resolveBackgroundActivitySettings L74-95 · durationsEqual L97-99 · resolvedSettingsEqual L101-115 · normalizeBackgroundActivitySettings L117-186 · resolveServerBackgroundActivitySettings L188-239 · normalizeServerBackgroundActivitySettings L241-260
-- `changedFileKind.test.ts` (39)
+- `changedFileKind.test.ts` (41)
 - `changedFileKind.ts` (108)
   ChangedFileKind L3 · summarizeChangedFiles L5-22 · isTestChangedFile L91-94 · classifyChangedFile L96-107
 - `chatList.ts` (43)
@@ -75,9 +75,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `cliRelease.test.ts` (43)
 - `cliRelease.ts` (166) — Keep archive keys aligned with the Linux matrix, Windows ARM64 build, and cli_archive rows in release.yml,
   CLI_RELEASES_PAGE_URL L7 · CLI_RELEASE_CHECKSUMS_FILE L8 · CLI_RELEASE_BASE_URL_ENV L9-13 · CliArchivePlatformKey L21 · cliArchivePlatformKey L23-31 · cliArchiveTarCommand L32-39 · cliArchiveFileName L41-43 · cliReleaseDownloadBaseUrl L47-54 · releaseAssetUrl L55-61 · cliReleaseAssetUrl L62-68 · parseChecksums L70-79 · CliReleaseChannel L81 · CLI_RELEASE_CHANNELS L82-86 · cliReleaseChannelOf L88-94 · crossesReleaseTrack L95-101 · desktopUpdateChannelOf L102-109 · updateFeedFileName L110-122 · acceptsTrackSwitchRelease L123-134 · cliReleaseIndexPageUrl L135-139 · newestCliReleaseVersion L140-154 · npmReleaseDatabaseMigration L162-165
-- `cloneUrl.test.ts` (243)
-- `cloneUrl.ts` (119) — Userinfo may contain `@`; the last one before the first slash separates the host.
-  CloneProtocol L3 · parseCloneUrl L10-39 · withoutRemoteUrlCredentials L40-43 · isScpLikeCloneUrl L45-48 · cloneUrlProtocol L50-58 · cloneUrlForProtocol L59-90 · cloneUrlRepositoryPath L100-118
+- `cloneUrl.test.ts` (252)
+- `cloneUrl.ts` (121) — Userinfo may contain `@`; the last one before the first slash separates the host.
+  CloneProtocol L3 · parseCloneUrl L10-39 · withoutRemoteUrlCredentials L40-43 · isScpLikeCloneUrl L45-48 · cloneUrlProtocol L50-58 · cloneUrlForProtocol L59-92 · cloneUrlRepositoryPath L102-120
 - `codexArtifactTemplates.test.ts` (72)
 - `codexArtifactTemplates.ts` (162)
   CodexArtifactTemplateKind L14 · CodexArtifactTemplateGalleryKind L18-19 · CodexArtifactTemplate L21-27 · CodexArtifactTemplateAttributes L42 · isCodexArtifactTemplateKind L47-49 · isCodexArtifactTemplateGalleryKind L51-55 · isAbsoluteSkillDirectory L57-63 · resolveCodexArtifactTemplate L65-94 · codexArtifactTemplateUsePrompt L109-111 · codexArtifactTemplatePresentationLabel L113-115 · appendCodexArtifactTemplateUsePrompt L117-135 · CODEX_ARTIFACT_TEMPLATE_HAST_PROPERTIES L137-144 · artifactTemplateFromHastProperties L146-161
@@ -123,9 +123,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `databaseMigrationLog.test.ts` (44)
 - `databaseMigrationLog.ts` (43) — The server logs these around pending migrations; the desktop reads them from its output tail,
   DATABASE_MIGRATIONS_STARTED_MESSAGE L5 · DATABASE_MIGRATION_PROGRESS_MESSAGE L6 · DATABASE_MIGRATIONS_FINISHED_MESSAGE L7 · isRunningDatabaseMigrations L9-16 · databaseMigrationProgress L18-42
-- `delimitedPreview.test.ts` (153)
-- `delimitedPreview.ts` (116)
-  filePreviewDelimiter L3-11 · parseDelimitedPreview L13-82 · csvPreviewDelimiter L84-115
+- `delimitedPreview.test.ts` (188)
+- `delimitedPreview.ts` (172)
+  filePreviewDelimiter L3-11 · parseDelimitedPreview L13-90 · createCsvPreviewDetector L91-171
 - `desktopAppControl.test.ts` (46)
 - `desktopAppControl.ts` (43) — Hash state directories to stay within Unix socket path limits.
   DesktopAppControlAddress L3-6 · shortHash L8-14 · resolveDesktopAppControlAddress L15-42
@@ -165,28 +165,28 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `generatedImageMarkdown.test.ts` (79)
 - `generatedImageMarkdown.ts` (70) — Forward slashes read the same in every client parser; UNC paths also need file: to
   imageEmbed L10-25 · unclosedBlockEnd L26-49 · appendGeneratedImageEmbeds L50-69
-- `git.test.ts` (443)
-- `git.ts` (422)
-  WORKTREE_BRANCH_PREFIX L14 · sanitizeBranchFragment L22-38 · formatGeneratedBranchName L40-55 · sanitizeFeatureBranchName L57-60 · resolveAutoFeatureBranchName L64-95 · deriveLocalBranchNameFromRemoteRef L96-108 · buildTemporaryWorktreeBranchName L110-120 · flattenTemporaryWorktreeBranchName L121-126 · isTemporaryWorktreeBranch L128-130 · canonicalPathSegment L134-146 · canonicalRepositoryPath L147-149 · lowerCaseRemote L151-159 · parseGitRemoteRepository L160-205 · normalizeGitRemoteUrl L206-216 · gitConfigLines L218-239 · parseGitConfigValue L241-259 · isTrueGitConfigValue L261-274 · isBareGitConfig L276-294 · parseOriginUrlFromGitConfig L296-327 · sanitizeNewRefName L328-330 · dedupeRemoteBranchesWithLocalMatches L332-349 · mergeGitStatusParts L359-367 · toRemoteStatusPart L369-379 · toLocalStatusPart L381-394 · applyGitStatusStreamEvent L396-421
+- `git.test.ts` (536)
+- `git.ts` (440)
+  WORKTREE_BRANCH_PREFIX L14 · sanitizeBranchFragment L22-38 · formatGeneratedBranchName L40-55 · sanitizeFeatureBranchName L57-60 · resolveAutoFeatureBranchName L64-95 · deriveLocalBranchNameFromRemoteRef L96-108 · buildTemporaryWorktreeBranchName L110-120 · flattenTemporaryWorktreeBranchName L121-126 · isTemporaryWorktreeBranch L128-130 · canonicalPathSegment L134-146 · canonicalRepositoryPath L147-149 · lowerCaseRemote L151-159 · parseGitRemoteRepository L160-210 · normalizeGitRemoteUrl L211-223 · gitConfigLines L225-246 · parseGitConfigValue L248-268 · trimGitWhitespace L269-275 · isTrueGitConfigValue L279-292 · isBareGitConfig L294-312 · parseOriginUrlFromGitConfig L314-345 · sanitizeNewRefName L346-348 · dedupeRemoteBranchesWithLocalMatches L350-367 · mergeGitStatusParts L377-385 · toRemoteStatusPart L387-397 · toLocalStatusPart L399-412 · applyGitStatusStreamEvent L414-439
 - `gitPatchPath.test.ts` (85)
 - `gitPatchPath.ts` (109)
   quoteGitPatchPath L35-56 · unescapeBody L57-102 · unquoteGitPatchPath L103-108
-- `grepOutput.test.ts` (105)
-- `grepOutput.ts` (93) — Search results ride the timeline wire, so matched text shares one budget; later matches keep
-  GrepOutputResult L1-8 · parseGrepOutput L29-92
+- `grepOutput.test.ts` (146)
+- `grepOutput.ts` (118) — Search results ride the timeline wire, so matched text shares one budget; later matches keep
+  GrepOutputResult L3-10 · parseGrepOutput L31-117
 - `hostClassification.test.ts` (113)
 - `hostClassification.ts` (188)
   normalizeHostname L1-5 · isLocalLoopbackHost L76-82 · isTailnetHost L83-88 · isSharedAddressSpaceHost L90-93 · isPrivateNetworkHost L95-120 · isPublicFaviconHost L137-177 · isWildcardHost L179-182 · listensOnLoopback L183-184 · formatHostForUrl L186-187
-- `htmlRender.test.ts` (212)
-- `htmlRender.ts` (536) — A client fits the frame to the live page up to this height. It only stops a
-  HTML_RENDER_TOOL_NAME L9 · HTML_RENDER_MIN_HEIGHT L10 · HTML_RENDER_MAX_HEIGHT L11-13 · HTML_RENDER_MAX_FIT_HEIGHT L14 · HTML_RENDER_MAX_TITLE_LENGTH L15 · HtmlRenderReference L17-22 · HTML_RENDER_MEASURE_WIDTHS L24 · HTML_RENDER_COLUMN_WIDTH L26 · readMeasuredHeights L30-48 · readHtmlRenderReference L50-70 · htmlRenderReferencesEqual L72-85 · measuredHeight L86-98 · htmlRenderFrameHeight L99-119 · htmlRenderFileName L121-130 · clampHtmlRenderHeight L132-134 · HtmlRenderFonts L136-139 · HTML_RENDER_DEFAULT_FONTS L141-147 · HTML_RENDER_MEASURE_FONTS L148-151 · HtmlRenderTheme L153-156 · htmlRenderTheme L176-223 · HTML_RENDER_THEME_GUIDE L225-231 · HTML_RENDER_LAYOUT_GUIDE L233-239 · readHtmlRenderContentHeight L249-258 · readHtmlRenderLinkRequest L260-277 · HtmlRenderImage L279-282 · readHtmlRenderImage L284-297 · readHtmlRenderImageRequest L298-325 · readHtmlRenderKeyDown L327-356 · HtmlRenderShortcut L358-364 · htmlRenderShortcutsMessage L366-371 · +13 more
+- `htmlRender.test.ts` (257)
+- `htmlRender.ts` (551) — A client fits the frame to the live page up to this height. It only stops a
+  HTML_RENDER_TOOL_NAME L9 · HTML_RENDER_MIN_HEIGHT L10 · HTML_RENDER_MAX_HEIGHT L11-13 · HTML_RENDER_MAX_FIT_HEIGHT L14 · HTML_RENDER_MAX_TITLE_LENGTH L15 · HtmlRenderReference L17-22 · HTML_RENDER_MEASURE_WIDTHS L24 · HTML_RENDER_COLUMN_WIDTH L26 · readMeasuredHeights L30-48 · readHtmlRenderReference L50-70 · htmlRenderReferencesEqual L72-85 · measuredHeight L86-98 · htmlRenderFrameHeight L99-119 · htmlRenderFileName L121-130 · clampHtmlRenderHeight L132-134 · HtmlRenderFonts L136-139 · HTML_RENDER_DEFAULT_FONTS L141-147 · HTML_RENDER_MEASURE_FONTS L148-151 · HtmlRenderTheme L153-156 · htmlRenderTheme L176-223 · HTML_RENDER_THEME_GUIDE L225-231 · HTML_RENDER_LAYOUT_GUIDE L233-239 · readHtmlRenderContentHeight L249-258 · readHtmlRenderLinkRequest L260-277 · HtmlRenderImage L279-282 · readHtmlRenderImage L284-297 · readHtmlRenderImageRequest L298-325 · readHtmlRenderKeyDown L327-356 · HtmlRenderShortcut L358-364 · htmlRenderShortcutsMessage L366-371 · +14 more
 - `httpObservability.ts` (27) — `expo-session` carries the `eas login` session secret on Expo API requests.
   layer L6-26
 - `httpReadiness.ts` (157)
   describeReadinessCause L10-31 · waitForHttpReady L33-156
 - `image.test.ts` (21)
-- `image.ts` (51) — Match PROVIDER_SEND_TURN_SUPPORTED_IMAGE_MIME_TYPES so unsupported images remain sendable as files.
-  GENERIC_MIME_TYPES L12-19 · isSvgAttachment L21-30 · imageMimeType L32-50
+- `image.ts` (67) — Match PROVIDER_SEND_TURN_SUPPORTED_IMAGE_MIME_TYPES so unsupported images remain sendable as files.
+  GENERIC_MIME_TYPES L12-19 · isSvgAttachment L21-30 · imageMimeType L32-52 · imageMimeTypeFromBytes L53-66
 - `imageDimensions.test.ts` (135)
   bytes L5-13
 - `imageDimensions.ts` (136) — Allows several 64 KiB JPEG metadata segments before the dimensions header.
@@ -197,8 +197,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `keybindingMatching.test.ts` (101)
 - `keybindingMatching.ts` (156) — Matching only: the desktop preview guest bundles this file without the rest of the
   ShortcutEventLike L6-16 · ShortcutModifierStateLike L18-23 · EVENT_CODE_SHORTCUT_KEYS L25-49 · isMacPlatform L75-77 · normalizeEventKey L79-83 · ShortcutKeyboardLayoutMap L85 · shortcutKeyFromEvent L87-103 · resolveEventKeys L105-120 · matchesKeybindingShortcutModifiers L122-136 · matchesKeybindingShortcut L138-155
-- `keybindings.ts` (418)
-  US_SHIFTED_TO_UNSHIFTED_KEYS L26-48 · WhenToken L50-56 · DEFAULT_KEYBINDINGS L58-156 · normalizeKeyToken L158-162 · parseKeybindingShortcut L164-228 · tokenizeWhenExpression L230-277 · parseKeybindingWhenExpression L279-362 · compileResolvedKeybindingRule L364-382 · compileResolvedKeybindingsConfig L384-395 · DEFAULT_RESOLVED_KEYBINDINGS L397 · mergeWithDefaultKeybindings L399-417
+- `keybindings.ts` (419)
+  US_SHIFTED_TO_UNSHIFTED_KEYS L26-48 · WhenToken L50-56 · DEFAULT_KEYBINDINGS L58-157 · normalizeKeyToken L159-163 · parseKeybindingShortcut L165-229 · tokenizeWhenExpression L231-278 · parseKeybindingWhenExpression L280-363 · compileResolvedKeybindingRule L365-383 · compileResolvedKeybindingsConfig L385-396 · DEFAULT_RESOLVED_KEYBINDINGS L398 · mergeWithDefaultKeybindings L400-418
 - `logging.rotation.test.ts` (249) — @effect-diagnostics nodeBuiltinImport:off
 - `logging.test.ts` (141) — @effect-diagnostics nodeBuiltinImport:off
 - `logging.ts` (408) — @effect-diagnostics nodeBuiltinImport:off
@@ -207,9 +207,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Result L26-28 · RegistryAnswer L29
 - `managedPolicyFile.ts` (605)
   ManagedPolicyFileError L20-35 · managedPolicyPath L36-50 · readManagedPolicyFile L76-97 · MACOS_MANAGED_PREFERENCES_PATH L98-99 · WINDOWS_POLICY_KEY L105-107 · WINDOWS_POLICY_VALUES L108-128 · WINDOWS_POLICY_LISTS L129-133 · WINDOWS_POLICY_GROUPS L134-138 · WindowsRegistryError L141-154 · RegistryValue L155-158 · RegistryKey L160-168 · WindowsRegistry L169-179 · Win32Failure L191-197 · layerWindowsRegistry L205-337 · PolicyRegistryValue L355-358 · windowsPolicyDocument L381-464 · unwrapForced L485-495 · readManagedPolicy L588-604
-- `markdownChunks.test.ts` (780)
-- `markdownChunks.ts` (954) — About one screen of rendered Markdown; parsing costs up to ~40 ms per KB with tables and math.
-  LARGE_MARKDOWN_CHUNK_MAX_CHARS L10-11 · indentationColumn L48-56 · withoutComments L61-71 · openedWrappers L73-81 · opensNonParagraph L82-93 · blockCloser L94-115 · MarkdownChunk L117-121 · nextLineBreak L129-135 · hasDefinitionLabel L153-176 · endsDefinitionRun L178-187 · findTitleEnd L189-202 · readLinkDefinitions L204-256 · isSpanningBlockOpen L258-262 · interruptsFootnoteDefinition L264-275 · linkDestinationEnd L280-299 · extractFootnoteRefs L300-416 · MarkdownFootnotes L418-427 · SplitMarkdown L429-440 · splitMarkdown L441-818 · joinMarkdownChunks L820-828 · withMarkdownDefinitions L829-835 · PreparedMarkdownChunk L837-847 · prepareMarkdownChunk L848-889 · MarkdownFootnotesSection L891-897 · buildMarkdownFootnotesSection L898-925 · findFootnoteRefChunkIndex L926-953
+- `markdownChunks.test.ts` (798)
+- `markdownChunks.ts` (956) — About one screen of rendered Markdown; parsing costs up to ~40 ms per KB with tables and math.
+  LARGE_MARKDOWN_CHUNK_MAX_CHARS L10-11 · indentationColumn L48-56 · withoutComments L61-71 · openedWrappers L73-81 · opensNonParagraph L82-93 · blockCloser L94-115 · MarkdownChunk L117-121 · nextLineBreak L129-135 · hasDefinitionLabel L153-176 · endsDefinitionRun L178-187 · findTitleEnd L189-202 · readLinkDefinitions L204-256 · isSpanningBlockOpen L258-262 · interruptsFootnoteDefinition L264-275 · linkDestinationEnd L280-299 · extractFootnoteRefs L300-416 · MarkdownFootnotes L418-427 · SplitMarkdown L429-440 · splitMarkdown L441-820 · joinMarkdownChunks L822-830 · withMarkdownDefinitions L831-837 · PreparedMarkdownChunk L839-849 · prepareMarkdownChunk L850-891 · MarkdownFootnotesSection L893-899 · buildMarkdownFootnotesSection L900-927 · findFootnoteRefChunkIndex L928-955
 - `markdownFrontmatter.test.ts` (32)
 - `markdownFrontmatter.ts` (12) — Blanks a leading YAML frontmatter block so rendered previews skip it instead
   maskMarkdownFrontmatter L9-11
@@ -221,9 +221,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MarkdownImageHastNode L13-19 · meaningfulHastChildren L21-25 · soleImageDescendant L38-47 · markStandaloneImages L49-57 · normalizeUrlScheme L62-70 · moveColorSchemeSourcesToImage L71-94 · rehypePreserveImageSourceMeta L96-121 · normalizeLocalFileHref L126-137 · rehypeNormalizeLocalFileLinks L139-152 · CHAT_MARKDOWN_SANITIZE_SCHEMA L154-197 · sanitizeChatHast L198-199 · ChatMarkdownImageProperties L201-208 · chatMarkdownImageSource L209-230
 - `markdownLeadingWhitespace.ts` (382)
   MarkdownPoint L6-10 · MarkdownNode L12-18 · Container L20-24 · Cursor L26-31 · Source L33-36 · columnAt L46-54 · skipColumns L55-77 · itemContent L78-104 · containerEnd L105-139 · itemIndent L140-156 · typedWhitespace L157-175 · whitespaceNode L177-194 · startsBlank L195-201 · withValue L202-206 · trimmedAfterBreak L207-227 · settle L228-234 · restoreParagraph L236-312 · startsWithAlertMarker L313-316 · visit L318-348 · keepLeadingWhitespace L349-360 · remarkEnableLeadingWhitespace L368-370 · keepsLeadingWhitespace L372-376 · remarkKeepLeadingWhitespace L377-381
-- `markdownLinks.test.ts` (418)
-- `markdownLinks.ts` (942)
-  isSpacedAbsoluteFilePath L44-58 · EXTENSIONLESS_FILE_NAMES L96-124 · looksLikeHostname L191-201 · inlineCodeFilePathCandidate L203-245 · safeDecodeURIComponent L247-253 · normalizeMarkdownLinkDestination L255-258 · splitMarkdownLinkSearchAndHash L260-277 · markdownDestinationHostPath L278-288 · MarkdownImageSource L293-296 · joinWorkspacePath L298-305 · hostFileSource L306-318 · classifyMarkdownImageSource L319-346 · shouldRenderMarkdownImageAsFileLink L348-353 · isMarkdownFileLinkLabel L355-393 · isRelativeFilePath L395-400 · looksLikePosixFilesystemPath L402-408 · looksLikeFilePath L410-415 · hasExternalScheme L417-424 · parseMarkdownSandboxFileLink L426-441 · parseMarkdownFileLink L443-464 · parseFilePathLink L466-471 · collectLineCodeSpans L475-507 · extractInlineCodeSpans L520-534 · visitMarkdownLines L535-692 · markdownRunEndFinder L694-706 · markdownLinkTailScanner L708-731 · bareMarkdownLinkDestinationEnd L734-752 · markdownLinkDestinationScanner L754-777 · blankFencedCode L778-791 · extractMarkdownLinkHrefs L792-833 · +8 more
+- `markdownLinks.test.ts` (462)
+- `markdownLinks.ts` (1051)
+  isSpacedAbsoluteFilePath L44-58 · EXTENSIONLESS_FILE_NAMES L96-124 · looksLikeHostname L191-201 · inlineCodeFilePathCandidate L203-245 · safeDecodeURIComponent L247-253 · normalizeMarkdownLinkDestination L255-258 · splitMarkdownLinkSearchAndHash L260-277 · markdownDestinationHostPath L278-288 · MarkdownImageSource L293-296 · joinWorkspacePath L298-305 · hostFileSource L306-318 · classifyMarkdownImageSource L319-346 · shouldRenderMarkdownImageAsFileLink L348-353 · isMarkdownFileLinkLabel L355-393 · isRelativeFilePath L395-400 · looksLikePosixFilesystemPath L402-408 · looksLikeFilePath L410-415 · hasExternalScheme L417-424 · parseMarkdownSandboxFileLink L426-441 · parseMarkdownFileLink L443-464 · parseFilePathLink L466-471 · collectLineCodeSpans L475-507 · tableColumnCount L525-532 · isTableDelimiter L534-541 · expandMarkdownLine L543-552 · markdownIndent L554-558 · blockquoteContentStart L560-562 · matchMarkdownContainers L564-590 · recoveredListStartsWithParagraph L591-614 · normalizeLoneCarriageReturns L615-617 · +16 more
 - `markdownListIndentation.test.ts` (108)
   renderMarkdown L21-107
 - `markdownListIndentation.ts` (210)
@@ -236,8 +236,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MarkdownListNode L4-13 · keepOrderedListNumbers L22-41 · remarkEnableOrderedListNumbers L49-51 · keepsOrderedListNumbers L53-57 · remarkKeepOrderedListNumbers L58-62
 - `markdownPipeline.test.ts` (1104)
   ShownNode L740-746 · shownText L761-787
-- `markdownPipeline.ts` (764)
-  MarkdownImageHastNode L46-54 · scanRawHtmlAnchors L61-112 · rehypePreserveBareAnchorPlaceholders L114-118 · CHAT_MARKDOWN_REMARK_PLUGINS L120-135 · CHAT_MARKDOWN_REMARK_PLUGINS_WITH_BREAKS L136-155 · CHAT_USER_MARKDOWN_REMARK_PLUGINS L156-161 · HtmlScope L169-179 · needsHtmlParser L180-217 · rehypeRawWhenPresent L222-229 · CHAT_MARKDOWN_REHYPE_PLUGINS L231-237 · trailingImagesStart L255-264 · breakLinesAroundImages L266-303 · remarkBreakAroundImageLines L304-312 · MarkdownAstNode L314-322 · remarkKeepAutolinkSuffixes L324-374 · scriptPunctuationIndex L375-382 · isBareLink L383-396 · scriptPunctuationOffsets L397-406 · countBelow L415-431 · reparseAtScriptPunctuation L432-507 · splitAtScriptPunctuation L508-539 · remarkEndAutolinksAtScriptPunctuation L541-556 · remarkLinkAbsoluteFilePaths L558-584 · remarkPreserveCodeMeta L586-603 · remarkNormalizeLinksAndTagInlineCode L605-629 · remarkAssistantInsights L631-707 · ImageSourceNode L715-724 · chatMarkdownImageSources L725-745 · decodeMarkdownLinkEscapes L753-763
+- `markdownPipeline.ts` (772)
+  MarkdownImageHastNode L48-56 · scanRawHtmlAnchors L63-114 · rehypePreserveBareAnchorPlaceholders L116-122 · CHAT_MARKDOWN_REMARK_PLUGINS L123-140 · CHAT_MARKDOWN_REMARK_PLUGINS_WITH_BREAKS L141-162 · CHAT_USER_MARKDOWN_REMARK_PLUGINS L163-169 · HtmlScope L177-187 · needsHtmlParser L188-225 · rehypeRawWhenPresent L230-237 · CHAT_MARKDOWN_REHYPE_PLUGINS L239-245 · trailingImagesStart L263-272 · breakLinesAroundImages L274-311 · remarkBreakAroundImageLines L312-320 · MarkdownAstNode L322-330 · remarkKeepAutolinkSuffixes L332-382 · scriptPunctuationIndex L383-390 · isBareLink L391-404 · scriptPunctuationOffsets L405-414 · countBelow L423-439 · reparseAtScriptPunctuation L440-515 · splitAtScriptPunctuation L516-547 · remarkEndAutolinksAtScriptPunctuation L549-564 · remarkLinkAbsoluteFilePaths L566-592 · remarkPreserveCodeMeta L594-611 · remarkNormalizeLinksAndTagInlineCode L613-637 · remarkAssistantInsights L639-715 · ImageSourceNode L723-732 · chatMarkdownImageSources L733-753 · decodeMarkdownLinkEscapes L761-771
 - `markdownTaskEdits.ts` (28) — Callers pass the start of an item remark-gfm parsed as a task, so this only locates the marker:
   taskListMarkerOffset L7-10 · setMarkdownTaskChecked L12-27
 - `markdownTaskList.test.ts` (98)
@@ -265,8 +265,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `nodeSqliteClient.test.ts` (1051)
 - `nodeSqliteClient.ts` (1154)
   SqliteClientConfig L32-42 · readOnly L49-52 · Acquired L54-57 · ConnectionOwner L59-64 · UnsupportedNodeSqliteVersionError L108-118 · UnsupportedNodeSqliteOperationError L120-127 · WorkerRequest L306-312 · WorkerFailure L314-319 · WorkerStartup L321-323 · WorkerReply L325-330 · layer L1152-1153
-- `notebookOutput.ts` (36)
-  notebookStream L1-16 · notebookOutputGroups L18-35
+- `notebookOutput.test.ts` (43)
+- `notebookOutput.ts` (62) — Replay horizontal commands on lines with erases. Other cursor commands stay
+  notebookStreamText L9-25 · notebookStream L27-42 · notebookOutputGroups L44-61
 - `oauthCallback.ts` (35) — The address an OAuth sign-in sent the browser back to, as the user pasted it,
   oauthCallbackUrl L6-30 · pastedUrl L31-34
 - `oauthScope.test.ts` (36)
@@ -303,10 +304,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `otelEnvironment.test.ts` (467)
 - `otelEnvironment.ts` (434)
   OtlpSignalName L13 · OtelSignal L15-24 · OtelSignal L25 · OtelEnvironment L27-34 · Flag L41-44 · ResourceAttributes L85-88 · Setting L108-111 · Exporter L158 · Settings L184-188 · ResolvedSignal L211-214 · load L271-321 · isCiEnvironment L339-345 · isDoNotTrackSet L346-347 · isRelayTracingEnabled L349-363 · SignalName L365 · SignalEndpoint L367-373 · resolveSignalEndpoint L375-412 · layerResourceAttributes L413-424 · none L426-433
-- `paletteSearch.test.ts` (915)
-  thread L23-25 · rankTitles L27-914
-- `paletteSearch.ts` (1476) — Shared ranking keeps command palettes and MCP thread search consistent across surfaces.
-  SearchField L19-24 · SearchRange L26-34 · foldCharacter L38-52 · foldInPlace L53-62 · isCjk L63-73 · hasCjkWord L74-85 · isWordStart L86-105 · foldSearchField L107-120 · prepareSearchField L122-133 · unwrapQuery L141-149 · isExactQuery L150-153 · foldQueryWords L155-165 · foldSearchQuery L166-171 · exactPhrase L172-176 · wordEnd L178-187 · withinOneEdit L188-207 · TokenMatch L218-228 · matchToken L229-312 · matchJoinedWords L313-349 · WeightedSearchField L351-375 · SearchFieldsMatch L377-389 · preparedField L391-393 · mergeRanges L398-411 · queryTokens L416-430 · findWholePhrase L431-455 · matchExactPhrase L456-492 · matchSearchFields L493-552 · messageSearchTokens L560-591 · EXACT_PHRASE_GAP L592-594 · wordsTogether L595-608 · +41 more
+- `paletteSearch.test.ts` (927)
+  thread L23-25 · rankTitles L27-926
+- `paletteSearch.ts` (1494) — Shared ranking keeps command palettes and MCP thread search consistent across surfaces.
+  SearchField L23-28 · SearchRange L30-38 · foldCharacter L42-56 · foldInPlace L57-66 · isCjk L67-77 · hasCjkWord L78-85 · continuesWord L86-97 · isWordStart L98-117 · foldSearchField L119-132 · prepareSearchField L134-145 · unwrapQuery L153-161 · isExactQuery L162-165 · foldQueryWords L167-177 · foldSearchQuery L178-183 · exactPhrase L184-188 · wordEnd L190-199 · withinOneEdit L200-219 · TokenMatch L230-240 · matchToken L241-324 · matchJoinedWords L325-361 · WeightedSearchField L363-387 · SearchFieldsMatch L389-401 · preparedField L403-405 · mergeRanges L410-423 · queryTokens L428-442 · findWholePhrase L443-467 · matchExactPhrase L468-504 · matchSearchFields L505-564 · messageSearchTokens L572-603 · EXACT_PHRASE_GAP L604-606 · +43 more
 - `paletteSearchCopy.ts` (21) — @public
   searchMatchHintLabel L15-20
 - `path.test.ts` (164)
@@ -323,9 +324,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewViewportPreset L8-15 · PreviewViewportPresetDefinition L17-19 · PREVIEW_VIEWPORT_PRESETS L142-146 · resolvePreviewViewport L148-174
 - `projectFavicon.ts` (45)
   PROJECT_FAVICON_FALLBACK_MARKER L3 · PROJECT_FAVICON_EXTENSIONS L5 · isProjectFaviconPath L7-10 · getProjectFaviconResourceKey L12-18 · getProjectFaviconCacheKey L20-33 · isProjectFaviconFallbackUrl L35-44
-- `projectMonogram.test.ts` (41)
-- `projectMonogram.ts` (22) — One ideograph or syllable block already reads as a compact mark; two look bulky.
-  projectMonogram L4-21
+- `projectMonogram.test.ts` (48)
+- `projectMonogram.ts` (26) — One ideograph or syllable block already reads as a compact mark; two look bulky.
+  splitGlyphs L4-6 · projectMonogram L8-25
 - `projectScripts.ts` (71)
   ProjectScriptSettings L3-9 · resolveProjectScripts L11-21 · ProjectScriptRuntimeEnvInput L23-29 · projectScriptCwd L31-38 · projectScriptRuntimeEnv L40-53 · setupProjectScript L55-57 · settleProjectScript L59-67 · projectScriptTerminalInput L68-70
 - `projectScriptsCopy.ts` (18) — @public
@@ -344,9 +345,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `providerAuthReturnUrl.test.ts` (22)
 - `providerAuthReturnUrl.ts` (34)
   providerAuthReturnUrl L3-33
-- `pullRequestAnchor.test.ts` (217)
-- `pullRequestAnchor.ts` (221) — A GitLab line code's old-side counter: the line it names when that old line was removed.
-  PullRequestAnchorRange L5-12 · PullRequestAnchor L14-24 · pullRequestUrlHash L26-33 · normalizePullRequestCommentAnchor L35-42 · pullRequestPathTab L43-63 · gitLabLine L67-77 · gitLabDiffAnchor L78-104 · resolvePullRequestAnchorRange L105-112 · parsePullRequestAnchor L114-162 · pullRequestAnchorMatchesUrl L164-172 · AnchoredComment L174-183 · resolvePullRequestReviewAnchor L184-199 · pullRequestDiffPathMatches L201-207 · pullRequestLinkCommit L209-220
+- `pullRequestAnchor.test.ts` (225)
+- `pullRequestAnchor.ts` (228) — A GitLab line code's old-side counter: the line it names when that old line was removed.
+  PullRequestAnchorRange L5-12 · PullRequestAnchor L14-24 · pullRequestUrlHash L26-33 · normalizePullRequestCommentAnchor L35-42 · pullRequestPathTab L43-66 · azureDevOpsQueryTab L67-70 · gitLabLine L74-84 · gitLabDiffAnchor L85-111 · resolvePullRequestAnchorRange L112-119 · parsePullRequestAnchor L121-169 · pullRequestAnchorMatchesUrl L171-179 · AnchoredComment L181-190 · resolvePullRequestReviewAnchor L191-206 · pullRequestDiffPathMatches L208-214 · pullRequestLinkCommit L216-227
 - `pullRequestComposerTrigger.test.ts` (146)
 - `pullRequestComposerTrigger.ts` (160)
   PullRequestComposerTrigger L11-21 · PullRequestCompletionSupport L26-34 · detectPullRequestComposerTrigger L35-58 · insertPullRequestCompletion L59-70 · pullRequestCompletionKey L75-89 · debouncedPullRequestCompletionSearch L90-97 · narrowPullRequestMentions L99-114 · narrowPullRequestReferences L115-131 · PullRequestCompletion L133-141 · pullRequestCompletions L142-159
@@ -355,10 +356,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `relayAuth.test.ts` (53)
 - `relayAuth.ts` (90)
   ClerkPublishableKeyDecodeError L5-15 · ClerkPublishableKeyFrontendApiError L17-29 · parseClerkFrontendApi L31-74 · clerkFrontendApiUrlFromPublishableKey L76-78 · clerkFrontendApiHostnameFromPublishableKey L80-82 · relayClerkTokenOptions L84-89
-- `relayClient.test.ts` (1005)
+- `relayClient.test.ts` (1018)
   makeHandle L35-50 · RelayClientTestServices L91-96 · InstallRename L110
-- `relayClient.ts` (727) — @effect-diagnostics-next-line nodeBuiltinImport:off -- FileSystem.remove cannot remove an empty directory nonr
-  CLOUDFLARED_VERSION L31-32 · CLOUDFLARED_MIN_VERSION L33 · RelayClientExecutableSource L38 · RelayClientStatus L40-56 · AvailableRelayClient L58 · RelayClientLockRemoveError L60-67 · RelayClientInstallError L69-85 · CloudflaredCommandError L89-95 · CloudflaredReleaseAsset L97-101 · CloudflaredRelayClientOptions L165-168 · RelayClientShape L170-178 · isPinnedManagedRelayClient L180-182 · RelayClient L184-186 · executableFileName L188-190 · resolveReleaseAsset L192-197 · parseVersion L201-204 · compareCloudflaredVersions L206-210 · parseCloudflaredVersionOutput L212-215 · VersionProbeKey L217-221 · isLockContention L223-231 · parseLockOwnerPid L233-238 · processIsAlive L240-247 · makeCloudflaredRelayClient L268-723 · layerCloudflared L725-726
+- `relayClient.ts` (734) — @effect-diagnostics-next-line nodeBuiltinImport:off -- FileSystem.remove cannot remove an empty directory nonr
+  CLOUDFLARED_VERSION L31-32 · CLOUDFLARED_MIN_VERSION L33 · RelayClientExecutableSource L38 · RelayClientStatus L40-56 · AvailableRelayClient L58 · RelayClientLockRemoveError L60-67 · RelayClientInstallError L69-85 · CloudflaredCommandError L89-95 · CloudflaredReleaseAsset L97-101 · CloudflaredRelayClientOptions L165-168 · RelayClientShape L170-178 · isPinnedManagedRelayClient L180-182 · RelayClient L184-186 · executableFileName L188-190 · resolveReleaseAsset L192-197 · parseVersion L202-205 · compareCloudflaredVersions L207-211 · parseCloudflaredVersionOutput L213-216 · VersionProbeKey L218-222 · isLockContention L224-232 · parseLockOwnerPid L234-239 · processIsAlive L241-248 · makeCloudflaredRelayClient L269-730 · layerCloudflared L732-733
 - `relayJwt.test.ts` (83)
 - `relayJwt.ts` (133)
   RELAY_LINK_PROOF_TYP L11 · RELAY_MINT_REQUEST_TYP L12 · RELAY_HEALTH_REQUEST_TYP L13 · RELAY_MINT_RESPONSE_TYP L14 · RELAY_HEALTH_RESPONSE_TYP L15 · RELAY_ACTIVITY_PUBLISH_TYP L16 · RELAY_MANAGED_TUNNEL_RECOVERY_TYP L17 · RELAY_HOOK_DELIVERY_TYP L18 · RELAY_HOOK_DELIVERY_HEADER L19 · RelayJwtError L21-43 · RelayJwtClaims L45 · normalizeRelayIssuer L47-51 · decodeRelayJwt L52-59 · normalizePem L61-65 · importRelayPrivateKey L66-69 · importRelayPublicKey L70-72 · signRelayJwt L78-95 · verifyRelayJwt L96-132
@@ -393,12 +394,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `serverSettings.test.ts` (1098)
 - `serverSettings.ts` (721)
   isModelSelectionProviderEnabled L48-62 · fallbackTextGenerationModelSelection L76-109 · defaultTextGenerationModel L111-119 · isTextGenerationTargetUsable L120-134 · resolveSourceControlWriterModelSelection L136-147 · resolveReviewGuideModelSelection L149-164 · resolveSpeechPostProcessingModelSelection L165-175 · PersistedServerObservabilitySettings L177-181 · normalizePersistedServerSettingString L183-188 · extractPersistedServerObservabilitySettings L190-202 · parsePersistedServerObservabilitySettings L204-212 · shouldReplaceTextGenerationModelSelection L214-218 · mergeModelSelectionOptionsById L220-236 · mergeSettingsEntries L238-253 · pickOverrideKeys L264-272 · mergeProjectSettingsOverridesPatch L273-294 · deriveLegacyProjectOverrides L296-317 · translateLegacyProjectOverridePatch L319-373 · patchedIdleCompaction L374-384 · applyServerSettingsPatch L386-685 · resolveModelPreferences L687-698 · modelPreferencesMigrationPatch L699-720
-- `shell.test.ts` (1840) — @effect-diagnostics nodeBuiltinImport:off -- The synchronous shell probe runs real commands with isolated conf
-- `shell.ts` (1384) — @effect-diagnostics nodeBuiltinImport:off
-  ExecFileSyncLike L27-37 · canExecuteFile L39-46 · CommandAvailabilityOptions L48-51 · CommandAvailabilityChecker L53-56 · escapeWindowsShellArg L61-67 · ResolvedSpawnCommand L69-73 · SpawnExecutableResolver L75-79 · resolveSpawnExecutableWithNode L81-141 · SpawnExecutableResolution L143-148 · WindowsEnvironmentProbeOptions L150-152 · trimNonEmpty L154-157 · readUserLoginShell L159-165 · listLoginShellCandidates L167-186 · readPathFromLaunchctl L188-201 · mergePathEntries L203-225 · envCaptureStart L227-229 · envCaptureEnd L231-233 · buildEnvironmentCaptureCommand L243-305 · windowsEnvironmentValueCommand L306-324 · buildWindowsEnvironmentCaptureCommand L326-344 · extractEnvironmentValue L346-364 · extractEnvironmentValues L365-377 · ShellEnvironmentReader L379-383 · readEnvironmentFromLoginShell L385-405 · WindowsShellEnvironmentReader L407-410 · WindowsShellEnvironment L412-417 · CommandAvailability L419-424 · readEnvironmentFromWindowsShell L454-487 · trimPathEntry L489-493 · normalizePathEntry L494-496 · +42 more
+- `shell.test.ts` (1907) — @effect-diagnostics nodeBuiltinImport:off -- The synchronous shell probe runs real commands with isolated conf
+- `shell.ts` (1388) — @effect-diagnostics nodeBuiltinImport:off
+  ExecFileSyncLike L27-37 · canExecuteFile L39-46 · CommandAvailabilityOptions L48-51 · CommandAvailabilityChecker L53-56 · escapeWindowsShellArg L61-67 · ResolvedSpawnCommand L69-73 · SpawnExecutableResolver L75-79 · isExplicitCommandPath L81-83 · resolveSpawnExecutableWithNode L85-145 · SpawnExecutableResolution L147-152 · WindowsEnvironmentProbeOptions L154-156 · trimNonEmpty L158-161 · readUserLoginShell L163-169 · listLoginShellCandidates L171-190 · readPathFromLaunchctl L192-205 · mergePathEntries L207-229 · envCaptureStart L231-233 · envCaptureEnd L235-237 · buildEnvironmentCaptureCommand L247-309 · windowsEnvironmentValueCommand L310-328 · buildWindowsEnvironmentCaptureCommand L330-348 · extractEnvironmentValue L350-368 · extractEnvironmentValues L369-381 · ShellEnvironmentReader L383-387 · readEnvironmentFromLoginShell L389-409 · WindowsShellEnvironmentReader L411-414 · WindowsShellEnvironment L416-421 · CommandAvailability L423-428 · readEnvironmentFromWindowsShell L458-491 · trimPathEntry L493-497 · +43 more
 - `socketFrameParts.ts` (82) — Old clients omit this; old servers ignore it.
   SOCKET_FRAME_PARTS_QUERY_PARAM L6-9 · splitSocketFrame L20-44 · splitLargeSocketFrames L45-58 · joinSocketFrameParts L59-81
-- `sourceControl.test.ts` (30)
+- `sourceControl.test.ts` (34)
 - `sourceControl.ts` (20) — Git reads `host:path` as SSH too, leaving the user to ssh config. A single letter is a Windows
   userlessScpRemoteHost L8-10 · isSshRemoteUrl L12-19
 - `speech.test.ts` (340)
@@ -424,17 +425,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   terminalNumber L1-5 · getTerminalLabel L7-16 · nextTerminalId L17-28
 - `terminalLabelsCopy.ts` (27) — @public
   getTerminalLabel L8-16 · resolveTerminalSessionLabel L17-26
-- `terminalOutput.test.ts` (431)
-  feed L17-430
-- `terminalOutput.ts` (1032) — Server/client folds must agree: only the last LIVE_LINES are cursor-addressable, with no wrapping.
-  TerminalOutputState L5-14 · Run L15-18 · Line L19 · TerminalScreen L21-31 · EMPTY_TERMINAL_OUTPUT L33-40 · TERMINAL_OUTPUT_TAIL_CHARS L41 · sgr L49-53 · lineLength L56-63 · characterWidth L69-71 · textWidth L73-78 · lineWidth L80-89 · sliceLine L92-132 · pushRun L134-144 · trimLineStart L145-175 · writeLine L177-194 · eraseLine L195-205 · serializeLine L207-218 · Attributes L220-229 · parsePen L231-244 · formatPen L246-259 · extendedColor L260-278 · applySgr L280-311 · escapeLength L316-374 · csiParams L379-421 · Terminal L423-659 · styleAt L660-676 · terminalOutputTail L677-700 · terminalOutputTailParts L701-722 · appendTerminalOutput L724-778 · terminalOutputResumeText L779-814 · +15 more
+- `terminalOutput.test.ts` (545)
+  feed L17-544
+- `terminalOutput.ts` (1313) — Server/client folds must agree: only the last LIVE_LINES are cursor-addressable, with no wrapping.
+  TerminalOutputState L5-14 · Run L15-18 · Line L19 · TerminalScreen L21-31 · EMPTY_TERMINAL_OUTPUT L33-40 · TERMINAL_OUTPUT_TAIL_CHARS L41 · sgr L49-53 · lineLength L56-63 · emojiBaseBefore L76-83 · isDetachedTailStart L85-100 · previousCharacters L102-117 · previousRunCharacters L119-124 · characterWidth L126-128 · textWidth L130-135 · lineWidth L137-146 · sliceLine L149-189 · pushRun L191-201 · trimLineStart L202-231 · writeLine L233-250 · eraseLine L251-261 · serializeLine L263-274 · Attributes L276-285 · parsePen L287-300 · formatPen L302-315 · extendedColor L316-334 · applySgr L336-367 · escapeLength L372-430 · csiParams L435-477 · Terminal L479-718 · styleAt L719-735 · +20 more
 - `textDirection.ts` (57) — Hebrew through Arabic Extended-A, their presentation forms, and the
   TextDirection L1-4 · RTL_LETTER L5-6 · LETTER L7 · majority L10-25 · hasRightToLeftLetter L27-29 · wordDirection L31-42 · textDirection L43-49 · markdownProseDirection L54-56
 - `themeCss.test.ts` (114) — %23 decodes to # inside the SVG, so url(%23g) names its own gradient.
 - `themeCss.ts` (175) — Only CSS whitespace may come first. \s also matches U+00A0, which makes the address relative.
   withoutStrings L19-31 · fetchesOutsideStrings L33-41 · themeCssValueFetches L42-45 · themeCssWithoutDeclarations L75-109 · themeCssLoadsRemoteFiles L110-118 · THEME_CSS_HOOKS L119-154 · THEME_GUIDE L155-174
-- `themePalettes.ts` (968) — Reserve appearance keywords, built-ins, and legacy aliases so custom themes cannot capture stored preferences.
-  BUILT_IN_THEME_IDS L1-8 · MOBILE_DEFAULT_THEME_ID L10 · MOBILE_THEME_IDS L12-14 · RESERVED_THEME_IDS L15-27 · UNPUBLISHABLE_THEME_IDS L28-31 · BuiltInThemeId L33 · MobileThemeId L34 · ThemeAppearance L35 · THEME_COLOR_ROLES L37-99 · ThemeColorRole L101 · ThemeColors L102 · ThemeVariants L103 · ThemeDefinition L104-115 · T3_CODE_LIGHT_THEME_COLORS L117-179 · T3_CODE_DARK_THEME_COLORS L181-243 · T3_CHAT_THEME L245-378 · GROVE_THEME L380-513 · OCEAN_THEME L515-648 · EMBER_THEME L650-783 · IRIS_THEME L785-921 · BUILT_IN_THEMES L952-959 · getThemeColorsForAppearance L961-967
+- `themePalettes.ts` (969) — Reserve appearance keywords, built-ins, and legacy aliases so custom themes cannot capture stored preferences.
+  BUILT_IN_THEME_IDS L1-8 · MOBILE_DEFAULT_THEME_ID L10 · MOBILE_THEME_IDS L12-14 · RESERVED_THEME_IDS L15-27 · UNPUBLISHABLE_THEME_IDS L28-31 · BuiltInThemeId L33 · MobileThemeId L34 · ThemeAppearance L35 · THEME_COLOR_ROLES L37-99 · ThemeColorRole L101 · ThemeColors L102 · ThemeVariants L103 · ThemeDefinition L104-115 · T3_CODE_LIGHT_THEME_COLORS L117-179 · T3_CODE_DARK_THEME_COLORS L181-243 · T3_CHAT_THEME L245-378 · GROVE_THEME L380-513 · OCEAN_THEME L515-648 · EMBER_THEME L650-783 · IRIS_THEME L785-922 · BUILT_IN_THEMES L953-960 · getThemeColorsForAppearance L962-968
 - `themePreview.ts` (144)
   ThemePreviewColors L3-7 · STANDARD_THEME_PREVIEW_COLORS L9-21 · ThemePreviewRenderSpec L23-39 · THEME_PREVIEW_RENDER_SPECS L41-77 · Oklab L79 · srgbToLinear L84-86 · linearToSrgb L88-91 · parseOklab L93-115 · oklabToHex L117-130 · mixThemePreviewBase L132-143
 - `thirdPartyLicenses.test.ts` (47)
@@ -442,12 +443,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThirdPartyLicenseEntry L4-12 · ThirdPartyLicenseManifest L14-17 · isRecord L19-21 · isStringArray L23-25 · isHttpUrl L27-35 · decodeEntry L37-70 · decodeThirdPartyLicenseManifest L72-94 · filterThirdPartyLicenseEntries L96-113 · formatLicenseBundles L126-137 · thirdPartyLicenseEntryKey L139-141 · findThirdPartyLicenseEntry L143-148
 - `threadFindBlockTags.ts` (39)
   THREAD_FIND_BLOCK_TAGS L1-38
-- `threadFindText.test.ts` (280)
+- `threadFindText.test.ts` (286)
 - `threadFindText.ts` (242)
   assistantTextProcessor L48-55 · TextTree L66-75 · markdownThreadFindText L77-209 · searchablePlanSegments L210-219 · searchableMessageSegments L221-241
-- `threadLinks.test.ts` (544)
-- `threadLinks.ts` (384)
-  THREAD_LINK_PROTOCOL L11 · codeSpanLines L71-129 · findCodeSpanEnd L131-153 · ThreadLink L159-164 · hostedThreadLink L172-175 · parseHostedThreadLink L179-194 · parseThreadLinkHref L195-208 · percentDecodedThreadLinkId L210-219 · threadLinkCandidates L220-230 · guessThreadLinkRef L231-247 · threadLinkHref L249-253 · formatThreadLink L262-269 · formatHostedThreadLink L270-278 · hasThreadLinks L280-284 · threadLinkRefs L285-299 · parsedCodeRanges L305-334 · replaceThreadLinks L335-383
+- `threadLinks.test.ts` (718)
+- `threadLinks.ts` (517)
+  THREAD_LINK_PROTOCOL L11 · codeSpanLines L75-133 · findCodeSpanEnd L135-157 · ThreadLink L163-169 · hostedThreadLink L177-180 · parseHostedThreadLink L184-201 · parseThreadLinkHref L202-215 · percentDecodedThreadLinkId L217-226 · threadLinkCandidates L227-238 · guessThreadLinkRef L239-258 · threadLinkHref L261-269 · formatThreadLink L278-285 · formatHostedThreadLink L286-294 · hasThreadLinks L296-300 · threadLinkRefs L301-313 · recordLinkPositions L318-342 · mayHaveComplexLabel L349-371 · parseMarkdown L373-383 · parsedLinkSource L385-434 · readDestination L436-450 · readParsedThreadDestination L452-460 · replaceThreadLinks L461-516
 - `threadLinksCopy.ts` (47) — @public
   unknownThreadLinkLabel L13-27 · relabelThreadLinks L28-46
 - `threadPullRequests.ts` (70) — Tombstones prevent sync from re-adding hidden members.
@@ -480,8 +481,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   provider L43-2083
 - `usageLimits.ts` (1093)
   exhaustedUsageWindow L27-65 · resolveNewThreadModelSelection L67-104 · CHATGPT_USAGE_URL L106 · CHATGPT_USAGE_LIMIT_CODE L107-108 · CHATGPT_WORKSPACE_USAGE_LIMIT_CODE L109-111 · CHATGPT_WORKSPACE_ADMIN_REQUEST L112-113 · usesChatGptSharing L115-117 · CURSOR_USAGE_WINDOWS L119-135 · cursorUsageWindowDetails L137-143 · cursorUsageWindowRank L145-148 · providersWithLimits L150-160 · LimitPresentations L162-171 · collectExternalUsageLinks L173-203 · accountKey L205-215 · AccountReport L217-222 · accountKeyResolver L232-248 · limitAccountKeyResolver L252-261 · hubIdentity L279-290 · LimitAccount L292-309 · collectHttpQuotaSources L311-328 · collectLimitAccounts L330-461 · unshownFailedHubAccounts L462-492 · LimitPoolMember L494-498 · LimitPoolWindow L500-517 · LimitPool L519-523 · hasDuplicateCursorTotal L525-543 · displayLimitWindows L545-553 · collectLimitPools L562-593 · accountSortName L595-597 · planCapacity L607-618 · +23 more
-- `usageLimitsCopy.ts` (244)
-  cursorUsageWindowDetails L43-58 · collectExternalUsageLinks L59-68 · limitsNotice L69-82 · collectLimitNotices L83-142 · formatDuration L143-153 · resetCreditChoices L154-224 · formatResetsIn L225-243
+- `usageLimitsCopy.ts` (247)
+  cursorUsageWindowDetails L43-58 · collectExternalUsageLinks L59-68 · limitsNotice L69-85 · collectLimitNotices L86-145 · formatDuration L146-156 · resetCreditChoices L157-227 · formatResetsIn L228-246
 - `usageMerge.test.ts` (710)
   bucket L17-37 · summary L39-78 · environment L80-709
 - `usageMerge.ts` (625)

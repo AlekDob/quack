@@ -10,6 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `ChatGptUsageSummary.tsx` (54)
   ChatGptUsageSummary L12-53
+- `UsageAccessCard.tsx` (177)
+  UsageAccessPrompt L32-35 · UsageAccessCard L40-176
 - `UsageDailyChart.ios.tsx` (40)
   UsageDailyChartProps L9-14 · UsageDailyChart L16-39
 - `UsageDailyChart.tsx` (43)
@@ -18,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   accountName L45-51 · emailInitials L53-56 · accountHue L58-66 · AccountChip L67-81 · PaceGap L82-126 · AccountSegment L128-171 · PoolWindowCard L173-467 · UsageLimitsSection L469-611 · AccountScreenProps L613-618 · UsageLimitAccountScreen L620-755
 - `UsageLimitsSection.tsx` (418)
   Driver L50 · useBarColor L52-56 · WindowRow L58-147 · AccountInstanceLabel L149-171 · AccountLimits L173-238 · ResetCredits L247-326 · useRefreshLimits L330-375 · resetLabels L377-394 · refillLabel L396-417
-- `UsageRouteScreen.tsx` (947)
-  UsageView L52 · UsageRouteScreen L89-92 · UsageScreen L94-410 · UsageUpdating L412-450 · ChartCard L452-535 · UsageSummary L537-561 · ProviderSection L563-642 · TotalsSection L644-715 · CostSection L717-785 · ShareBar L787-823 · MetricCell L825-838 · ModelsSection L840-910 · usageEnvironmentStatus L912-946
+- `UsageRouteScreen.tsx` (957)
+  UsageView L53 · UsageRouteScreen L90-93 · UsageScreen L95-420 · UsageUpdating L422-460 · ChartCard L462-545 · UsageSummary L547-571 · ProviderSection L573-652 · TotalsSection L654-725 · CostSection L727-795 · ShareBar L797-833 · MetricCell L835-848 · ModelsSection L850-920 · usageEnvironmentStatus L922-956
 - `providerColors.ts` (15)
   providerColors L3-14
 - `usageAxisLabels.ts` (43) — Month name in the UI language; English keeps the shared formatter's output.

@@ -8,6 +8,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/usage/
 
+- `UsageAccessDialog.browser.test.tsx` (64)
+- `UsageAccessDialog.tsx` (291)
+  UsageAccessPrompt L37-43 · useUsageAccessChoices L48-119 · UsageAccessChoices L121 · usePromptLabels L123-138 · UsageAccessRows L140-193 · UsageAccessTitle L195-197 · UsageAccessIntro L199-201 · UsageAccessActions L203-223 · UsageAccessQuestion L224-256 · UsageAccessDialog L257-290
+- `UsageAccessReads.tsx` (26) — What turning on usage access lets T3 Code read for this agent. Keep in step with its usage reader.
+  UsageAccessReads L5-25
 - `UsageLimits.tsx` (428)
   barColor L59-64 · PaceIcon L66-87 · paceMarkStyles L88-109 · usePaceMark L110-121 · WindowBar L123-215 · LimitWindows L217-262 · useResetCredit L271-305 · ResetCreditDialog L306-339 · ResetCredits L341-386 · UsageLimitsSection L387-427
 - `UsageLimitsPooled.browser.test.tsx` (106)
@@ -17,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `UsageModelDialog.browser.test.tsx` (60)
 - `UsageModelDialog.tsx` (175)
   UsageChartWindow L28-35 · UsageModelDialog L37-160 · SpeedPremium L162-174
-- `UsagePage.tsx` (1475)
-  isUsageMetric L111-113 · isUsageWindowDays L115-117 · usageLoading L121-139 · selectUsageModel L145-147 · UsageModelDialogHost L149-176 · UsagePage L178-610 · UsageOverview L612-1096 · ProviderMark L1098-1113 · figureClass L1115-1117 · Metric L1119-1138 · UsageCoverageNotice L1140-1187 · UsageEnvironmentFilter L1189-1329 · UsageProviderFilter L1331-1391 · UsageSkeleton L1393-1461 · MetricSkeletons L1463-1474
+- `UsagePage.tsx` (1487)
+  isUsageMetric L112-114 · isUsageWindowDays L116-118 · usageLoading L122-140 · selectUsageModel L146-148 · UsageModelDialogHost L150-177 · UsagePage L179-622 · UsageOverview L624-1108 · ProviderMark L1110-1125 · figureClass L1127-1129 · Metric L1131-1150 · UsageCoverageNotice L1152-1199 · UsageEnvironmentFilter L1201-1341 · UsageProviderFilter L1343-1403 · UsageSkeleton L1405-1473 · MetricSkeletons L1475-1486
 - `UsagePriceOverrides.browser.test.tsx` (135)
 - `UsagePriceOverrides.tsx` (677)
   SaveAttempt L82-92 · UsagePriceOverrides L94-676

@@ -28,8 +28,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `IssueTrackerBindings.ts` (191)
   IssueTrackerBindingsRepository L37-76 · toSqlOrDecodeError L80-85 · layer L190
 - `Migrations.test.ts` (273)
-- `Migrations.ts` (416)
-  migrationManifest L257 · skippedV2Migrations L270-288 · hasPendingMigrations L316-330 · RunMigrationsOptions L334-336 · runMigrations L338-415
+- `Migrations.ts` (418)
+  migrationManifest L259 · skippedV2Migrations L272-290 · hasPendingMigrations L318-332 · RunMigrationsOptions L336-338 · runMigrations L340-417
 - `OrchestrationCommandReceipts.ts` (170)
   OrchestrationCommandReceipt L16-25 · OrchestrationCommandReceipt L26 · GetByCommandIdInput L28-30 · GetByCommandIdInput L31 · OrchestrationCommandReceiptRepository L33-51 · layer L166-169
 - `OrchestrationEventStore.sequence.test.ts` (208)
@@ -52,7 +52,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `initializeV2Database.test.ts` (217) — @effect-diagnostics nodeBuiltinImport:off
 - `initializeV2Database.ts` (107)
   V2DatabaseImportError L8-15 · initializeV2Database L61-106
-- `reconcileV2PreviewMigration.test.ts` (262)
+- `reconcileV2PreviewMigration.test.ts` (264)
 - `reconcileV2PreviewMigration.ts` (84) — Previews used V2 ids 53/54; preserve their schema and import progress while reserving main's ids.
   MigrationRow L8-10 · v2PreviewId L11-27 · reconciledV2PreviewHistory L28-43 · reconcileV2PreviewMigration L45-83
 
@@ -209,6 +209,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `117_WorkflowMailSender.ts` (9) — Who sent a kept signal and when, as the server saw it on receiving it. Null on one kept before.
 - `118_WorkflowPools.ts` (21) — A place a run holds or waits for in a named pool, in the order runs asked. `state` is
 - `119_WorkflowRunSubject.ts` (21) — The one thing a run declares it is about. Kind and key find runs of a subject, the url finds
+- `120_PeerLinkReachabilityErrors.test.ts` (55)
+- `120_PeerLinkReachabilityErrors.ts` (18) — Calls used to store a peer not answering as the link's last error, which
 - `legacyThreadPullRequestKey.ts` (110) — Frozen for migrations 050 and 064: the change request URL parsing and key normalization they
   FrozenLink L8-13 · canonicalRepositoryKey L15-25 · isHostOf L27-29 · claim L31-37 · parseChangeRequestUrl L39-72 · normalizeThreadPullRequestKey L74-86 · legacyThreadPullRequestKey L88-109
 

@@ -15,9 +15,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CommandResult L27-30
 - `RemoteOpenTargets.ts` (103)
   RemoteOpenTargets L15-22 · make L23-100 · layer L102
-- `ServerEnvironment.test.ts` (369)
-- `ServerEnvironment.ts` (331)
-  ServerEnvironmentIdPersistenceError L29-43 · ServerEnvironment L45-51 · ServerEnvironmentIdentity L53-58 · platformOs L60-71 · platformArch L73-84 · make L186-323 · layerIdentity L325 · layer L327-330
+- `ServerEnvironment.test.ts` (425)
+- `ServerEnvironment.ts` (364)
+  ServerEnvironmentIdPersistenceError L31-45 · ServerEnvironment L47-53 · ServerEnvironmentIdentity L55-60 · platformOs L62-73 · platformArch L75-86 · make L188-356 · layerIdentity L358 · layer L360-363
 - `ServerEnvironmentLabel.test.ts` (104)
 - `ServerEnvironmentLabel.ts` (227)
   ResolveServerEnvironmentLabelInput L10-12 · ServerEnvironmentLabelCommandProbe L18 · ServerEnvironmentLabelFileError L20-31 · ServerEnvironmentLabelCommandError L33-45 · normalizeLabel L47-50 · parseMachineInfoValue L52-68 · resolveServerEnvironmentLabel L202-226

@@ -14,10 +14,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Schedule.ts` (83)
   parseTimeOfDay L7-11 · nextScheduledRunAt L13-46 · weekdayKey L48-52 · isSameSchedule L54-71 · isMissedFixedTimeRun L75-82
 - `ScheduledTaskService.interval.test.ts` (318)
-- `ScheduledTaskService.schedule.test.ts` (604)
+- `ScheduledTaskService.schedule.test.ts` (616)
 - `ScheduledTaskService.test.ts` (1282)
-- `ScheduledTaskService.ts` (2717)
-  WEBHOOK_ROUTE_PREFIX L85-87 · scheduledTaskIdForCommand L88-89 · WebhookOrigin L119-121 · relayHookBaseUrl L125-135 · ScheduledTaskWebhookOrigin L137-142 · WebhookDeliverySkipped L144-147 · RateWindow L149-152 · WebhookTriggerRequest L154-160 · WebhookDeliveryOutcome L162-175 · WebhookTriggerResult L177-191 · resolveThreadMode L218-225 · ScheduledTaskRow L227-251 · WebhookDeliveryRow L253-269 · ScheduledTaskService L271-313 · taskError L315-321 · iso L323-325 · nextRunAt L338-355 · nextRunAfterRun L356-370 · requireFutureOnce L371-379 · errorMessage L381-384 · dispatchErrorMessage L386-392 · webhookPath L394-396 · webhookEndpoint L398-411 · listDueTasks L455-486 · layer L488-2716
+- `ScheduledTaskService.ts` (2716)
+  WEBHOOK_ROUTE_PREFIX L85-87 · scheduledTaskIdForCommand L88-89 · WebhookOrigin L119-121 · relayHookBaseUrl L125-135 · ScheduledTaskWebhookOrigin L137-142 · WebhookDeliverySkipped L144-147 · RateWindow L149-152 · WebhookTriggerRequest L154-160 · WebhookDeliveryOutcome L162-175 · WebhookTriggerResult L177-191 · resolveThreadMode L218-225 · ScheduledTaskRow L227-251 · WebhookDeliveryRow L253-269 · ScheduledTaskService L271-313 · taskError L315-321 · iso L323-325 · nextRunAt L338-355 · nextRunAfterRun L356-370 · requireFutureOnce L371-379 · errorMessage L381-384 · dispatchErrorMessage L386-392 · webhookPath L394-396 · webhookEndpoint L398-411 · listDueTasks L455-486 · layer L488-2715
 - `ScheduledTaskService.webhook.test.ts` (2253) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no createHmac.
   LaunchInput L124
 - `webhookDedupe.ts` (129) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Keys need a deterministic digest, not random bytes.

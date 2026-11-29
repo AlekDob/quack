@@ -20,10 +20,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   environment L11-50
 - `AddProjectScreen.logic.ts` (75) — Clone destinations may name folders that do not exist yet; cloning creates them.
   isMissingCloneParentBrowseFailure L12-22 · resolveAddProjectEnvironment L24-45 · StackRoute L47-51 · chooserDraftKey L60-74
-- `AddProjectScreen.test.ts` (929)
-  loadRouters L45-202 · findAction L204-231 · renderScreen L237-341 · cloneAction L343-424 · mountProjectFlow L426-928
-- `AddProjectScreen.tsx` (1731)
-  EnvironmentOption L118-131 · platformFromOs L140-145 · errorMessage L147-151 · stringParam L153-156 · sourceFromParam L158-160 · SectionTitle L162-174 · AddProjectShell L176-196 · ListSection L198-210 · EnvironmentOptionRow L212-239 · ListRow L241-307 · PrimaryActionButton L309-316 · ProjectPathInput L318-335 · useBrowsePathInput L337-447 · useEnvironmentOptions L449-489 · useSelectedEnvironment L491-515 · EmptyEnvironmentState L517-536 · SourceControlRow L538-599 · AddProjectSourceScreen L601-750 · getActiveRoute L752-757 · isActiveRoute L759-771 · useOpenNewTaskDraft L773-806 · draftWithPrompt L808-817 · useOpenExistingProject L819-878 · useCreateProject L880-952 · useEnvironmentFromParam L954-960 · AddProjectRepositoryScreen L962-1078 · FolderBrowser L1080-1199 · AddProjectNewScreen L1201-1490 · AddProjectLocalFolderScreen L1492-1561 · AddProjectDestinationScreen L1563-1730
+- `AddProjectScreen.test.ts` (946)
+  loadRouters L45-202 · findAction L204-231 · renderScreen L237-358 · cloneAction L360-441 · mountProjectFlow L443-945
+- `AddProjectScreen.tsx` (1739)
+  EnvironmentOption L118-131 · platformFromOs L140-145 · errorMessage L147-151 · stringParam L153-156 · sourceFromParam L158-160 · SectionTitle L162-174 · AddProjectShell L176-196 · ListSection L198-210 · EnvironmentOptionRow L212-239 · ListRow L241-307 · PrimaryActionButton L309-316 · ProjectPathInput L318-335 · useBrowsePathInput L337-447 · useEnvironmentOptions L449-489 · useSelectedEnvironment L491-515 · EmptyEnvironmentState L517-536 · SourceControlRow L538-599 · AddProjectSourceScreen L601-750 · getActiveRoute L752-757 · isActiveRoute L759-771 · useOpenNewTaskDraft L773-806 · draftWithPrompt L808-817 · useOpenExistingProject L819-878 · useCreateProject L880-952 · useEnvironmentFromParam L954-960 · AddProjectRepositoryScreen L962-1086 · FolderBrowser L1088-1207 · AddProjectNewScreen L1209-1498 · AddProjectLocalFolderScreen L1500-1569 · AddProjectDestinationScreen L1571-1738
 - `AddProjectSourceRoute.tsx` (13)
   AddProjectSourceRouteParams L4-6 · AddProjectSourceRoute L8-12
 - `SourceControlIcon.tsx` (77) — Draws a host's mark from its definition's artwork; `currentColor` follows `color`.

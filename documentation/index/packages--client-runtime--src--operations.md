@@ -8,9 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/operations/
 
-- `commands.performance.test.ts` (275)
+- `commands.performance.test.ts` (276)
   encodedBytes L60-62 · encodedRpcRequestBytes L64-78 · encodedRpcSuccessBytes L80-90 · makeLargeProjection L92-131
-- `commands.test.ts` (1025)
+- `commands.test.ts` (1026)
   Refused L60
 - `commands.ts` (1314)
   CommandMetadata L53-57 · CreateProjectInput L59-67 · UpdateProjectInput L69-86 · DeleteProjectInput L88-91 · CreateThreadInput L93-102 · ThreadCommandInput L104-106 · DeleteThreadInput L108-111 · ArchiveThreadInput L112 · UnarchiveThreadInput L113 · SettleThreadInput L114 · UnsettleThreadInput L116-119 · PinThreadInput L121-123 · UnpinThreadInput L124 · ReorderPinnedThreadInput L126-128 · ReorderActiveThreadInput L130-132 · SnoozeThreadInput L134-136 · UnsnoozeThreadInput L138-140 · VisitThreadInput L142-147 · MarkThreadUnreadInput L149 · UpdateThreadMetadataInput L151-160 · SetThreadRuntimeModeInput L162-164 · SetThreadInteractionModeInput L166-168 · StartThreadBootstrap L170-191 · StartThreadTurnInput L193-214 · InterruptThreadTurnInput L216-220 · RespondToThreadApprovalInput L222-226 · RespondToThreadUserInputInput L228-232 · DismissThreadUserInputInput L234-236 · RevertThreadCheckpointInput L238-243 · StopThreadSessionInput L245 · +60 more

@@ -25,14 +25,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueLabelChoice L3-7 · IssueAssigneeChoice L9-12 · matchesIssueFilterQuery L14-19 · issueFilterLabelChoices L21-38 · issueFilterAssigneeChoices L40-55
 - `IssueListFilterPickers.tsx` (330)
   IssueFiltersMenu L44-155 · ProjectChoices L157-219 · LabelChoices L221-277 · AssigneeChoices L279-329
-- `IssueRow.tsx` (114)
-  IssueRowTarget L19-24 · IssueRowImpl L25-111 · IssueRow L113
+- `IssueRow.tsx` (116)
+  IssueRowTarget L19-24 · IssueRowImpl L25-113 · IssueRow L115
 - `IssueThreadLinks.tsx` (206)
   IssueThreadLinks L42-205
 - `IssuesPage.browser.test.tsx` (91)
   setup L65-68
-- `IssuesPage.tsx` (947)
-  IssuesSearch L104-112 · getShortcutContext L141-151 · hostOptionsFor L153-190 · IssuesPage L192-907 · FilterMenu L909-946
+- `IssuesPage.tsx` (950)
+  IssuesSearch L106-114 · getShortcutContext L143-153 · hostOptionsFor L155-192 · IssuesPage L194-910 · FilterMenu L912-949
 - `issueListPreferences.ts` (105) — What the issues page remembers between visits; the selection in the URL is not part of it.
   IssueListPreferences L17-28 · IssueListPreferencesSchema L38-51 · PreferenceStorage L54 · storage L56-60 · issueListPreferences L61-83 · readIssueListPreferences L85-96 · writeIssueListPreferences L98-104
 - `issuePresentation.tsx` (72) — Name and mark per standalone tracker kind; one missing here falls back to its kind and a ticket.

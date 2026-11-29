@@ -78,8 +78,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useLogicalProjectEnvironments L19-75
 - `useMediaQuery.ts` (80)
   Breakpoint L13 · BreakpointQuery L15 · resolveMin L17-20 · resolveMax L22-25 · parseQuery L27-51 · getServerSnapshot L53-55 · MediaQueryInput L57-61 · useMediaQuery L63-79
-- `useNewProject.ts` (154)
-  errorMessage L21-25 · useNewProject L27-153
+- `useNewProject.ts` (158)
+  errorMessage L22-26 · useNewProject L28-157
 - `useNowMinute.ts` (7)
   useNowMinute L4-6
 - `useNowSecond.ts` (7)

@@ -19,17 +19,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Laptop L209-211
 - `PeerLinkRequests.ts` (495) — Links an agent asks the user to make. The user picks the machine and access in a card, and
   LinkRequestItem L37-39 · LinkRequestAsk L40-45 · LinkRequestWake L46-52 · LinkRequestOutcome L53-56 · PeerLinkRequests L61-82 · layer L494
-- `PeerLinks.test.ts` (947) — @effect-diagnostics-next-line nodeBuiltinImport:off - The HTTPS test server needs certificate bytes.
+- `PeerLinks.test.ts` (969) — @effect-diagnostics-next-line nodeBuiltinImport:off - The HTTPS test server needs certificate bytes.
 - `PeerLinks.testkit.ts` (241)
   PeerTestApi L42-45 · descriptorOf L47-64 · layerEnvironmentAuth L65-82 · servePeer L83-193 · ServedPeer L195-200 · layerLinkingEnvironment L201-228 · linkTo L229-240
 - `PeerLinks.ts` (831)
   probeTimeout L55-57 · certificateErrorCode L61-77 · ResolvedPeerLink L78-87 · LINK_CLIENT_NAME_PREFIX L88 · LINKED_ENVIRONMENTS_OFF L90-98 · PeerLinks L99-138 · PeerLinkRow L140-151 · LoopbackHost L236-241 · layer L830
 - `PeerMcpClient.test.ts` (450)
-- `PeerMcpClient.ts` (330)
-  PeerCallLimits L31-40 · PeerMcpClient L41-55 · layer L329
+- `PeerMcpClient.ts` (335)
+  PeerCallLimits L31-40 · PeerMcpClient L41-55 · layer L334
 - `PeerThreadRelay.test.ts` (331)
-- `PeerThreadRelay.ts` (276)
-  PeerThreadRelay L43-59 · layer L275
+- `PeerThreadRelay.ts` (274)
+  PeerThreadRelay L43-59 · layer L273
 - `RemoteDelegation.test.ts` (2856)
   LaunchedWith L87-92 · TimelineEntry L93-98 · BoxThread L100-157
 - `RemoteDelegation.ts` (1116)

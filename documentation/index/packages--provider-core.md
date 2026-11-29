@@ -16,8 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/provider-core/src/server/
 
-- `IdAllocator.ts` (474)
-  IdAllocatorV2Kind L34-54 · IdAllocatorV2Kind L55 · IdAllocatorV2AllocationError L57-68 · IdAllocatorV2Error L70 · IdAllocatorV2Error L71 · IdAllocatorV2Allocate L73-130 · IdAllocatorV2Derive L132-189 · IdAllocatorV2 L191-197 · deriveThreadFromProviderThread L204-225 · deriveProviderThread L235-252 · isDelegatedTaskThread L276-277 · derive L279-320 · layer L322-460 · layerWithLegacySubagentThreads L461-473
+- `IdAllocator.ts` (481)
+  IdAllocatorV2Kind L34-54 · IdAllocatorV2Kind L55 · IdAllocatorV2AllocationError L57-68 · IdAllocatorV2Error L70 · IdAllocatorV2Error L71 · IdAllocatorV2Allocate L73-130 · IdAllocatorV2Derive L132-189 · IdAllocatorV2 L191-197 · deriveThreadFromProviderThread L204-225 · deriveProviderThread L235-252 · deriveReimportedProviderThread L254-259 · isDelegatedTaskThread L283-284 · derive L286-327 · layer L329-467 · layerWithLegacySubagentThreads L468-480
 - `McpProviderSessions.test.ts` (337)
 - `McpProviderSessions.ts` (508) — @effect-diagnostics nodeBuiltinImport:off -- Pure synchronous hashing keeps page matching bounded without a ru
   KeptHtmlRender L28-36 · KeptToolResult L38-45 · T3ApprovalRequest L46-54 · KeptApprovalRequest L55-58 · ToolResultState L60-63 · hashToolInput L67-70 · McpProviderSessions L72-155 · PageInput L157-162 · layer L507
@@ -47,8 +47,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CollectedUint8StreamText L5-10 · decodeUtf8 L12-17 · CollectState L19-23 · CollectUint8StreamInput L25-28 · collectUint8StreamChunks L30-68 · collectUint8StreamText L70-84
 - `compatibility.ts` (24) — Rates a detected provider version against the host's compatibility policy.
   ProviderCompatibilityLookup L5-8 · noCompatibilityPolicy L10-12 · brokenVersionDetail L13-23
-- `driver.ts` (144) — Context tags are runtime singletons; drivers need multiple instances.
-  ProviderDriverMetadata L27-34 · ProviderWorkspaceSnapshot L36-42 · ProviderInstance L44-100 · ProviderContinuationIdentity L102-105 · defaultProviderContinuationIdentity L107-115 · ProviderDriverCreateInput L117-126 · ProviderDriver L127-138 · AnyProviderDriver L140 · ProviderUsageReaderEnv L142-143
+- `driver.ts` (149) — Context tags are runtime singletons; drivers need multiple instances.
+  ProviderDriverMetadata L27-34 · ProviderWorkspaceSnapshot L36-42 · ProviderInstance L44-100 · ProviderContinuationIdentity L102-105 · defaultProviderContinuationIdentity L107-115 · ProviderDriverCreateInput L117-131 · ProviderDriver L132-143 · AnyProviderDriver L145 · ProviderUsageReaderEnv L147-148
 - `errors.ts` (29)
   ProviderDriverError L4-16 · ProviderCredentialError L18-28
 - `failure.test.ts` (409)
@@ -56,7 +56,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ContextHandoffBudgetError L23-30 · ContextHandoffBackgroundWorkError L32-39 · MAX_PROVIDER_FAILURE_MESSAGE_LENGTH L41 · providerProcessExitGuidance L80-86 · curatedCauseMessages L108-241 · processExitStatus L242-254 · knownProviderFailureMessage L255-257 · stringField L259-267 · redactUrl L269-282 · replaceUnsafeControlCharacters L284-298 · redactProviderFailureText L300-314 · boundedText L316-325 · makeProviderFailure L329-363 · makeProviderFailureTurnItem L365-410 · PROVIDER_RETRY_BUDGET_MS L411 · makeProviderRetryTurnItem L413-464
 - `handoffBudget.ts` (293)
   DEFAULT_HANDOFF_TOKEN_CAP L15 · handoffTokenCapConfig L17-22 · latestNativeContextUsage L23-68 · contextUsageForHandoff L69-87 · attachmentTokenAllowance L89-99 · estimateTextTokens L100-102 · handoffByteCap L104-108 · handoffBudget L109-132 · historicalMessage L134-177 · renderHistoricalMessage L179-181 · historyResponseItems L183-200 · renderHistory L202-207 · historyCost L211-221 · selectHistory L225-280 · handoffCoverage L282-292
-- `instanceEnvironment.test.ts` (161)
+- `instanceEnvironment.test.ts` (167)
 - `instanceEnvironment.ts` (37) — Commands the agent runs inherit this env; the AppImage mount's libraries would shadow the system's.
   mergeProviderInstanceEnvironment L8-36
 - `instanceIdentity.ts` (22)
@@ -67,10 +67,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   writeExecutable L102-106 · linkIntoPackage L108-115 · stdoutSpawner L121-146 · MiseLatestAnswer L148-150 · miseSpawner L151-212 · miseFixture L213-272 · linkShim L273-2949
 - `maintenanceResolver.ts` (1619) — @effect-diagnostics nodeBuiltinImport:off -- Synchronous hashing keeps env values out of cache keys.
   ProviderMaintenanceResolutionContext L71-77 · ProviderMaintenanceResolverServices L79-82 · ProviderMaintenanceCapabilitiesResolver L84-88 · PackageManagedProviderMaintenanceDefinition L90-104 · MiseProviderTool L106-110 · nonEmptyString L116-118 · quoteShellWord L120-126 · quoteUpdateExecutable L128-132 · makeProviderMaintenanceCapabilities L134-169 · makeTargetedProviderUpdateAction L171-203 · resolveLatestProviderUpdateAction L204-211 · makeManualOnlyProviderMaintenanceCapabilities L213-234 · normalizeCommandPath L236-244 · isVitePlusGlobalCommandPath L245-249 · isBunGlobalCommandPath L251-253 · isYarnGlobalCommandPath L255-262 · isMiseCommandPath L263-292 · isMiseExecutablePath L293-297 · isNixStoreCommandPath L298-300 · isWinGetClaudeCommandPath L305-307 · isChocolateyClaudeCommandPath L314-326 · parseChocolateyLatestVersion L327-333 · isPnpmGlobalCommandPath L335-344 · npmGlobalPrefixFromCommandPath L346-363 · HomebrewOwnership L367-371 · homebrewOwnershipFromCommandPath L373-385 · parseHomebrewLatestVersion L400-414 · NpmGlobalLatestVersions L516 · parseNpmPackVersion L620-626 · parseBunOutdatedLatestVersion L664-674 · +18 more
-- `managedProvider.test.ts` (1187)
+- `managedProvider.test.ts` (1227)
   TestSettings L35-37 · layerProviderHost L101-129
-- `managedProvider.ts` (594)
-  ProviderSnapshotState L27-33 · withUsageLimits L35-47 · keepKnownLatestVersion L48-58 · DeferringFailedCheck L66-68 · UsageLimitsProbeResult L70-79 · unpackUsageLimitsProbe L81-86 · makeManagedServerProvider L88-593
+- `managedProvider.ts` (610)
+  ProviderSnapshotState L27-33 · withUsageLimits L35-47 · keepKnownLatestVersion L48-58 · DeferringFailedCheck L66-68 · UsageLimitsProbeResult L70-79 · unpackUsageLimitsProbe L81-86 · makeManagedServerProvider L88-609
 - `mcpSession.test.ts` (31)
 - `mcpSession.ts` (51) — Sent by MCP clients that cannot defer tools themselves. `"deferred"` lists a core set plus
   MCP_TOOL_EXPOSURE_HEADER L10 · McpToolExposureMode L12 · parseMcpToolExposureMode L14-19 · McpProviderSessionConfig L21-34 · withAgentDeviceEnvironment L36-50
@@ -129,5 +129,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `usage.ts` (148)
   UsageSpeed L12 · UsageRecord L14-29 · EMPTY_TOTALS L31-37 · totalTokens L39-47 · tokenCount L49-51 · parseTimestampMs L53-57 · SelectedFields L59 · TranscriptUsageFormat L61-80 · ProviderUsageInstance L82-88 · ProviderUsageScan L90-100 · ProviderUsageScanInput L102-108 · ProviderUsageRateModel L110-116 · ProviderUsageReader L118-147
 - `usageLimits.test.ts` (147)
-- `usageLimits.ts` (132)
-  clampPercent L14-16 · sortWindows L18-26 · makeUsageLimits L28-33 · makeUnavailableUsageLimits L35-48 · applyUsageLimitsUpdate L50-90 · usageWindowEquals L92-111 · resolveUsageLimitsAfterProbe L113-131
+- `usageLimits.ts` (147)
+  clampPercent L16-18 · sortWindows L20-28 · makeUsageLimits L30-35 · makeUnavailableUsageLimits L37-50 · applyUsageLimitsUpdate L52-92 · usageWindowEquals L94-113 · resolveUsageLimitsAfterProbe L115-135 · needsUsageAccessLimits L136-141 · withUsageAccess L142-146

@@ -15,9 +15,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `McpClientInput.ts` (171) — Where one tool call leaves its request for the client's input. A sessionless client is asked
   McpClientInput L17-31 · Approval L32 · answered L81-98 · askApproval L99-170
 - `McpDeviceToolkit.test.ts` (724)
-- `McpHttpServer.test.ts` (2597)
-- `McpHttpServer.ts` (1876)
-  McpClientAuthenticator L164-171 · AuthenticatedHttpEffect L173-177 · McpAuthMiddleware L179-185 · MAX_SNAPSHOT_TEXT_BYTES L438 · SnapshotMetadata L470-478 · PreviewScreenshotSaveError L579-586 · ImageToolResult L846-856 · screenshotToolOutput L1247-1270 · toolkitRegistration L1445-1467 · layerHtmlToolkit L1477-1480 · layerPreviewToolkit L1492-1495 · layerOrchestratorToolkit L1497-1500 · layerThreadToolkit L1502 · layerMessageToolkit L1505 · layerProjectRegistration L1526-1528 · layerAttachmentToolkit L1539-1542 · layerPullRequestsToolkit L1544-1547 · layerDeviceToolkit L1561-1569 · layerInProcessMcpServer L1570-1583 · layerMcpTransport L1585-1595 · layerTools L1596-1613 · layerToolSearch L1806-1816 · layerMilestoneEvents L1852-1871 · layer L1873-1875
+- `McpHttpServer.test.ts` (2671)
+- `McpHttpServer.ts` (1887)
+  McpClientAuthenticator L164-171 · AuthenticatedHttpEffect L173-177 · McpAuthMiddleware L179-185 · MAX_SNAPSHOT_TEXT_BYTES L449 · SnapshotMetadata L481-489 · PreviewScreenshotSaveError L590-597 · ImageToolResult L857-867 · screenshotToolOutput L1258-1281 · toolkitRegistration L1456-1478 · layerHtmlToolkit L1488-1491 · layerPreviewToolkit L1503-1506 · layerOrchestratorToolkit L1508-1511 · layerThreadToolkit L1513 · layerMessageToolkit L1516 · layerProjectRegistration L1537-1539 · layerAttachmentToolkit L1550-1553 · layerPullRequestsToolkit L1555-1558 · layerDeviceToolkit L1572-1580 · layerInProcessMcpServer L1581-1594 · layerMcpTransport L1596-1606 · layerTools L1607-1624 · layerToolSearch L1817-1827 · layerMilestoneEvents L1863-1882 · layer L1884-1886
 - `McpInvocationContext.test.ts` (108)
 - `McpInvocationContext.ts` (321)
   McpCapability L30 · McpThreadCaller L32-38 · McpClientCaller L40-67 · MODE_LIMIT_HEADER L68-73 · LINK_EXPIRES_AT_HEADER L74-80 · SENDER_THREAD_HEADER L81 · ClientModes L83-86 · clientModeCeiling L102-125 · withRuntimeModeCeiling L126-149 · McpInvocationScope L150-180 · threadLinkFor L181-191 · McpInvocationContext L193-201 · hiddenFromSubagents L202-212 · hiddenFromOutsideClients L213-219 · hiddenWithoutBackgroundWait L220-228 · hiddenFromThreads L229-235 · hiddenWhileLinksOff L236-242 · hiddenWhileFeedbackOff L243-249 · hiddenUnlessWorkflowEvents L250-256 · hiddenWithoutForge L257-261 · McpCapabilityError L263-265 · requireMcpCapability L286-295 · requireThreadMcpCapability L297-307 · McpThreadInvocationScope L315 · requireThreadScope L317-320
@@ -53,25 +53,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `TaskCancelNativeSubagent.integration.test.ts` (736)
 - `TaskCancelUsageLimit.integration.test.ts` (510)
   StartedTurn L52-55
-- `ThreadMetadataMcpService.ts` (208)
-  ThreadMetadataMcpService L21-29 · failure L31-33 · errorMessage L35-37 · stablePart L39-41 · commandId L43-60 · metadataCommand L62-83 · resultFromThread L85-110 · layer L203-207
+- `ThreadMetadataMcpService.ts` (209)
+  ThreadMetadataMcpService L22-30 · failure L32-34 · errorMessage L36-38 · stablePart L40-42 · commandId L44-61 · metadataCommand L63-84 · resultFromThread L86-111 · layer L204-208
 - `WorktreeMcpService.test.ts` (741)
   ThreadFixture L61-66 · HarnessOptions L95-122
 - `WorktreeMcpService.ts` (548)
   WorktreeMcpService L35-52 · failure L54-56 · errorMessage L58-64 · layer L535-547
-- `advertisedJsonSchema.test.ts` (62)
-- `advertisedJsonSchema.ts` (112) — A `Schema.fromJsonString` fallback. Advertised beside object shapes, it invites stringified input.
-  Json L4 · JsonObject L5 · advertisedJsonSchema L110-111
+- `advertisedJsonSchema.test.ts` (107)
+- `advertisedJsonSchema.ts` (135) — A `Schema.fromJsonString` fallback. Advertised beside object shapes, it invites stringified input.
+  Json L4 · JsonObject L5 · advertisedJsonSchema L133-134
 - `delegatedTaskModes.ts` (157) — How much a runtime mode allows, narrowest first.
   runtimeModeRank L16-29 · interactionModeRank L30-38 · resolveRuntimeMode L39-77 · resolveInteractionMode L78-93 · refuseAgentModePick L107-129 · withoutAgentModePicks L130-136 · providerOptionDescriptors L137-151 · taskPrompt L152-156
 - `firstLineTitle.ts` (7) — Thread and scheduled-task lists render titles on one line.
   firstLineTitle L2-6
-- `linkOrigin.test.ts` (428)
+- `linkOrigin.test.ts` (430)
 - `linkOrigin.ts` (78) — Below full access, work a link starts here (all of it carries that session in `linkOrigin`)
   callerLinkOrigin L19-31 · fencingLinkOrigin L32-35 · assertSameLink L47-57 · assertNotLinked L58-65 · assertFullAccessNamingLink L66-77
-- `threadAccess.test.ts` (141)
-- `threadAccess.ts` (301)
-  threadNotFound L64-100 · unavailable L102-106 · dispatchFailure L108-123 · CallerLimits L125-128 · Caller L130-135 · readCaller L137-146 · loadCaller L148-174 · assertTargetWithinLimits L176-192 · isLiveCallerShell L193-206 · assertLiveCaller L207-217 · assertFullAccess L219-227 · assertBroadestAccess L228-239 · resolveProjectId L241-251 · readThread L265-295 · newCommandId L297-300
+- `threadAccess.test.ts` (154)
+- `threadAccess.ts` (304)
+  threadNotFound L67-103 · unavailable L105-109 · dispatchFailure L111-126 · CallerLimits L128-131 · Caller L133-138 · readCaller L140-149 · loadCaller L151-177 · assertTargetWithinLimits L179-195 · isLiveCallerShell L196-209 · assertLiveCaller L210-220 · assertFullAccess L222-230 · assertBroadestAccess L231-242 · resolveProjectId L244-254 · readThread L268-298 · newCommandId L300-303
 
 ## apps/server/src/mcp/toolkits/attachment/
 
@@ -97,11 +97,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/environment/
 
-- `handlers.test.ts` (110)
-- `handlers.ts` (75)
-  preferences L11-31 · layer L43-74
-- `tools.ts` (71)
-  EnvironmentToolkit L70
+- `handlers.test.ts` (162)
+- `handlers.ts` (104)
+  preferences L12-32 · layer L71-103
+- `tools.ts` (92)
+  EnvironmentToolkit L91
 
 ## apps/server/src/mcp/toolkits/feedback/
 

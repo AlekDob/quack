@@ -20,6 +20,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Segments L53-58 · ManagedSettings L137-175 · unmanagedSettings L177-184 · Entry L186-191 · Lock L193-198 · listManageableSettings L250-279 · makeManagedSettings L280-549
 - `managedUpdates.ts` (36) — The update mirror the policy sends updates to, or `undefined` for the public releases. It wins
   managedUpdateMirror L12-23 · managedUpdateRefusal L24-35
-- `policyTemplates.test.ts` (38)
-- `policyTemplates.ts` (399)
-  ValueName L11 · ListKey L12 · Element L14-34 · Policy L36-43 · windowsAdmx L230-268 · windowsAdml L283-318 · macosProfile L353-398
+- `policyTemplates.test.ts` (61)
+- `policyTemplates.ts` (401)
+  ValueName L11 · ListKey L12 · Element L14-34 · Policy L36-43 · windowsAdmx L232-270 · windowsAdml L285-320 · macosProfile L355-400

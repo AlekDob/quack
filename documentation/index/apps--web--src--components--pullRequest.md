@@ -28,10 +28,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestChangeBreakdownStat L17-69 · PullRequestChangeBreakdownRows L70-88
 - `PullRequestChecksPopover.tsx` (218)
   LazyChecksBody L33-58 · ChecksBody L60-142 · PullRequestChecksPopover L144-217
-- `PullRequestCodeTab.browser.test.tsx` (835)
-  deliverViewedPaths L92-147 · setup L201-212 · pagedContainer L337-341 · expectFileHeaderShown L343-471 · renderShortPages L472-834
-- `PullRequestCodeTab.tsx` (2181)
-  ReviewAnnotationGroup L164-170 · WithheldFileStatus L172 · PullRequestDiffTarget L174-176 · ReviewAnnotation L192 · DiffSlice L198-207 · parseSlice L222-237 · DiffModel L239-243 · diffModel L249-287 · reviewThreadsByPath L294-306 · FileViewedToggleState L308-315 · FileViewedToggle L318-375 · MutableAnnotationGroup L377-383 · DraftAnchor L385-396 · PullRequestDraftCommentAnnotation L399-416 · PullRequestAgentSelectionInput L418-423 · buildFileDiffFoldKey L424-428 · isRemovedLine L430-440 · PullRequestCodeTab L442-2140 · WithheldFileNotice L2142-2180
+- `PullRequestCodeTab.browser.test.tsx` (877)
+  deliverViewedPaths L93-148 · setup L202-213 · pagedContainer L338-342 · expectFileHeaderShown L344-513 · renderShortPages L514-876
+- `PullRequestCodeTab.tsx` (2179)
+  ReviewAnnotationGroup L164-170 · WithheldFileStatus L172 · PullRequestDiffTarget L174-176 · ReviewAnnotation L192 · DiffSlice L198-207 · parseSlice L222-237 · DiffModel L239-243 · diffModel L249-287 · reviewThreadsByPath L294-306 · FileViewedToggleState L308-315 · FileViewedToggle L318-375 · MutableAnnotationGroup L377-383 · DraftAnchor L385-396 · PullRequestDraftCommentAnnotation L399-416 · PullRequestAgentSelectionInput L418-423 · buildFileDiffFoldKey L424-426 · isRemovedLine L428-438 · PullRequestCodeTab L440-2138 · WithheldFileNotice L2140-2178
 - `PullRequestCommentBody.tsx` (62)
   PullRequestCommentBody L9-61
 - `PullRequestCommentForm.tsx` (202)
@@ -134,8 +134,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   createColumn L12-37 · dispatchFindShortcut L39-64 · CondensedSearchColumn L66-167
 - `PullRequestsColumn.tsx` (305)
   ExpandableSearch L22-75 · PullRequestsColumn L77-281 · PullRequestRefreshControl L283-304
-- `PullRequestsPage.tsx` (1734)
-  getShortcutContext L144-160 · usePendingListEntries L175-197 · PullRequestsPage L199-1725 · PullRequestFiltersMenuInSidebarOrder L1727-1733
+- `PullRequestsPage.tsx` (1742)
+  getShortcutContext L144-160 · usePendingListEntries L175-197 · PullRequestsPage L199-1733 · PullRequestFiltersMenuInSidebarOrder L1735-1741
 - `PullRequestsUnavailableState.browser.test.tsx` (38)
 - `PullRequestsUnavailableState.tsx` (72)
   PullRequestsUnavailableState L11-71

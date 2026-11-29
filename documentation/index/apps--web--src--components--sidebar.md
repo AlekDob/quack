@@ -10,26 +10,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `DesktopUpdateStatusIcon.tsx` (129)
   DesktopUpdateStatusIconState L8-14 · normalizeDesktopUpdateDownloadPercent L16-19 · shouldShowDesktopUpdateCheckIcon L21-31 · shouldContinueDesktopUpdateCheckAnimation L33-41 · DesktopUpdateAvailableIcon L43-53 · DesktopUpdateDownloadingIcon L55-90 · DesktopUpdateDownloadedIcon L92-101 · DesktopUpdateStatusIcon L103-128
-- `SidebarChrome.tsx` (326)
-  SidebarChromeHeader L47-101 · SidebarBrandWidthProbe L103-129 · HistoryNavigationButton L131-173 · SidebarBrand L175-189 · SidebarBrandMark L191-204 · SidebarUtilityItem L206-227 · SidebarChromeFooter L317-325
+- `SidebarChrome.tsx` (328)
+  SidebarChromeHeader L48-102 · SidebarBrandWidthProbe L104-130 · HistoryNavigationButton L132-174 · SidebarBrand L176-190 · SidebarBrandMark L192-205 · SidebarUtilityItem L207-228 · SidebarChromeFooter L318-327
 - `SidebarDraftBlock.browser.test.tsx` (141)
   DraftBlock L13-140
 - `SidebarDraftBlock.tsx` (325)
   useDraftTerminalLabels L49-60 · draftTerminalLabel L62-67 · listedDraftComposer L209-222 · useSidebarDrafts L223-261 · SidebarDraftBlock L263-324
 - `SidebarFolderDrop.tsx` (139)
   isFileDrag L20-29 · SidebarFolderDrop L30-138
+- `SidebarHostPressureWarning.browser.test.tsx` (103)
+  Machine L7 · setup L43-102
+- `SidebarHostPressureWarning.tsx` (264)
+  GT L24 · Strained L25-31 · SidebarHostPressureWarning L32-88 · machinesTitle L91-105 · kindTitle L107-123 · kindExplanation L124-142 · KindExplanations L144-160 · MachinesDetails L161-184 · AgentList L186-206 · hostPressureAgentUsage L207-215 · HostPressureAgentRow L217-263
 - `SidebarListMarkers.tsx` (148)
   SortableSidebarMarker L13-46 · SidebarSectionPlaceholder L48-76 · SidebarDragBoundary L78-111 · SidebarSectionHeader L113-147
-- `SidebarProjectFolderHeader.tsx` (150)
-  sidebarFolderRowId L32-40 · SidebarProjectFolderHeader L41-149
+- `SidebarProjectFolderHeader.tsx` (155)
+  sidebarFolderRowId L33-41 · SidebarProjectFolderHeader L42-154
 - `SidebarProviderUpdatePill.browser.test.tsx` (80)
   provider L16-37 · setup L39-41
 - `SidebarProviderUpdatePill.tsx` (220)
   latestProviderCheckedAt L36-44 · SidebarProviderUpdatePill L46-219
 - `SidebarThreadHeader.tsx` (165)
   SidebarThreadHeaderProps L16-32 · SidebarThreadHeader L34-127 · SidebarHeaderIconButton L129-164
-- `SidebarThreadRow.tsx` (1982)
-  SidebarProviderEntry L146-156 · compactSidebarTimeLabel L157-161 · PendingSyncLabel L163-179 · RelativeTimeLabel L180-186 · JumpHintBadge L188-194 · JUMP_HINT_SLOT_CLASS_NAME L196-197 · WorkingDuration L199-206 · WorkingDurationLabel L207-218 · terminalProcessLabel L220-227 · SidebarProviderIcon L229-256 · SidebarThreadTooltip L258-406 · SnoozeMenuButton L408-473 · SortableThreadRowBag L475-478 · draftSurfaceClassName L480 · draftPenClassName L481-484 · SIDEBAR_SORTABLE_DRAG_DISABLED L485 · SortableThreadRow L491-534 · SidebarSweepAction L535 · TopStatusIcon L580-583 · SidebarThreadRowProps L585-644 · ThreadRenameInput L645-684 · latestRunDiff L1750-1759 · SidebarSearchResultRow L1764-1981
+- `SidebarThreadHostPressure.tsx` (69) — Selects primitives and the server's own agent object, so only culprit rows re-render.
+  useThreadHostPressureNote L15-39 · SidebarThreadHostPressureIcon L40-54 · SidebarThreadHostPressureLine L56-68
+- `SidebarThreadRow.tsx` (2034)
+  SidebarProviderEntry L151-161 · compactSidebarTimeLabel L162-166 · PendingSyncLabel L168-184 · RelativeTimeLabel L185-191 · JumpHintBadge L193-199 · JUMP_HINT_SLOT_CLASS_NAME L201-202 · WorkingDuration L204-211 · WorkingDurationLabel L212-223 · terminalProcessLabel L225-232 · SidebarProviderIcon L234-261 · SidebarThreadTooltip L263-412 · SnoozeMenuButton L414-479 · SortableThreadRowBag L481-484 · draftSurfaceClassName L486 · draftPenClassName L487-490 · SIDEBAR_SORTABLE_DRAG_DISABLED L491 · SortableThreadRow L497-540 · SidebarSweepAction L541 · TopStatusIcon L587-590 · SidebarThreadRowProps L592-652 · ThreadRenameInput L653-692 · latestRunDiff L1802-1811 · SidebarSearchResultRow L1816-2033
 - `SidebarThreadUndoNotice.tsx` (69)
   SidebarThreadUndoNotice L25-68
 - `SidebarUpdateCapsule.tsx` (244)

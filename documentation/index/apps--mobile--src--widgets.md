@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `AgentActivity.test.ts` (84)
   row L46-83
-- `AgentActivity.tsx` (417)
-  LiveActivityEnvironment L23 · AgentActivityPhase L25-32 · AgentActivityRowProps L34-49 · AgentActivityText L50-64 · AgentActivityProps L66-75 · AgentActivity L76-416
+- `AgentActivity.tsx` (416)
+  LiveActivityEnvironment L23 · AgentActivityPhase L25-32 · AgentActivityRowProps L34-49 · AgentActivityText L50-64 · AgentActivityProps L66-75 · AgentActivity L76-415
 - `AgentActivityWidget.tsx` (203)
   AgentActivityWidget L23-202
 - `SubscriptionUsage.android.tsx` (369)

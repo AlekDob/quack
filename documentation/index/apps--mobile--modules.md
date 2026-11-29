@@ -10,15 +10,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `AgentActivityPresentation.kt` (188)
   ActivityRow L12 · class L14-67 · activityRows L68-75 · activityPhase L77-87 · ActivityPresentation L89-187
-- `AgentNotifications.kt` (406)
-  AgentMessagingService L22-30 · AgentActivityDismissReceiver L32-36 · AgentActivityExpiryReceiver L38-44 · AgentNotifications L45-405
+- `AgentNotifications.kt` (443)
+  AgentMessagingService L22-30 · AgentActivityDismissReceiver L32-36 · AgentActivityExpiryReceiver L38-44 · AgentNotifications L45-442
 - `T3AgentNotificationsModule.kt` (56)
   T3AgentNotificationsModule L10-55
 
 ## apps/mobile/modules/t3-agent-notifications/android/src/test/java/expo/modules/t3agentnotifications/
 
-- `AgentNotificationsTest.kt` (828)
-  AgentNotificationsFixture L28-71 · AgentNotificationsTest L72-656 · AgentNotificationChannelsTest L657-742 · AgentNotificationsCompletionTest L743-827
+- `AgentNotificationsTest.kt` (842)
+  AgentNotificationsFixture L28-71 · AgentNotificationsTest L72-666 · AgentNotificationChannelsTest L667-752 · AgentNotificationsCompletionTest L753-841
 
 ## apps/mobile/modules/t3-composer-editor/android/src/main/java/expo/modules/t3composereditor/
 

@@ -13,9 +13,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   diskChange L5-16 · DiskChange L17-21 · staleAfterSave L22-23
 - `WorkflowDefinitionEditor.tsx` (576)
   DefinitionEditor L31 · ProblemList L57-83 · Surface L85-328 · WorkflowDefinitionEditor L345-575
-- `WorkflowPane.browser.test.tsx` (80)
-- `WorkflowPane.tsx` (194)
-  WorkflowPane L33-177 · ReferenceTabLabel L179-193
+- `WorkflowPane.browser.test.tsx` (103)
+- `WorkflowPane.tsx` (204)
+  WorkflowPane L33-187 · ReferenceTabLabel L189-203
 - `WorkflowReferences.tsx` (205)
   Shown L22-27 · referenceGlyph L28-48 · WorkflowReferenceMark L50-55 · WorkflowReferenceChip L56-89 · useOpenReferencePage L101-153 · WorkflowReferencePanel L154-204
 - `WorkflowRunFeed.tsx` (2053)
@@ -28,8 +28,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkflowsEmpty L62-84 · WorkflowRunsView L85-458 · subjectShows L459-466 · WorkflowRunListItem L467-520
 - `WorkflowThreadPane.tsx` (98)
   useOpenThreadPage L17-31 · WorkflowThreadTabLabel L32-44 · WorkflowThreadPane L45-64 · ConnectedWorkflowThreadPane L66-97
-- `WorkflowsPage.tsx` (342)
-  WorkflowsSearch L43-49 · WorkflowsPage L51-341
+- `WorkflowsPage.tsx` (343)
+  WorkflowsSearch L43-49 · WorkflowsPage L51-342
 - `useWorkflowEnvironmentIds.ts` (12) — The connected environments whose server has workflows turned on in Labs.
   useWorkflowEnvironmentIds L7-11
 - `useWorkflowThreadOpen.ts` (32) — How this client opens an agent's thread on `environmentId` from a run on `viaEnvironmentId`:

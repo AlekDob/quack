@@ -13,10 +13,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `UsageLimitSources.test.ts` (526)
 - `UsageLimitSources.ts` (377)
   UsageLimitSources L65-75 · sourceLabel L77-90 · keepLastGoodReadings L91-122 · missingManagementKey L124-130 · make L131-313 · layer L315-319 · hubPoolResetAt L320-342 · UsageLimitResetFallback L344-352 · layerResetFallback L354-376
-- `UsageService.test.ts` (4460) — @effect-diagnostics nodeBuiltinImport:off - the suite seeds and grows real
-  claudeLine L80-99 · claudeCopy L100-110 · totalOutputTokens L280-282 · makeFakeCursor L287-332 · cursorSource L334-336 · cursorSources L338-340
-- `UsageService.ts` (1276)
-  TranscriptSource L107-114 · isLaterRead L128-130 · sharedSessions L139-156 · UsageService L164-170 · make L172-1273 · layer L1275
+- `UsageService.test.ts` (4614) — @effect-diagnostics nodeBuiltinImport:off - the suite seeds and grows real
+  claudeLine L81-100 · claudeCopy L101-111 · totalOutputTokens L335-337 · makeFakeCursor L342-387 · cursorSource L389-391 · cursorSources L393-395
+- `UsageService.ts` (1316)
+  TranscriptSource L109-116 · isLaterRead L130-132 · sharedSessions L141-158 · UsageService L166-172 · make L174-1313 · layer L1315
 - `cliproxyApi.test.ts` (654)
   RequestBody L45 · fixture L49-130
 - `cliproxyApi.ts` (580)

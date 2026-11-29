@@ -8,18 +8,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/project/
 
-- `AgentSessionImporter.test.ts` (1142)
-  candidate L68-103 · importId L111-115
-- `AgentSessionImporter.ts` (650)
-  AgentSessionUnresumableSessionError L54-64 · AgentSessionThreadProjectConflictError L66-77 · AgentSessionThreadModifiedError L79-89 · isNativeHistoryPending L97-102 · dateTime L104-106 · HistoryMessage L108-110 · messageEvents L112-195 · historyTruncatedEvent L197-227 · AgentSessionImporterShape L642 · AgentSessionImporter L644-647 · layer L649
+- `AgentSessionImporter.test.ts` (1320)
+  candidate L70-105 · importId L113-117
+- `AgentSessionImporter.ts` (685)
+  AgentSessionUnresumableSessionError L55-65 · AgentSessionThreadProjectConflictError L67-78 · AgentSessionThreadModifiedError L80-90 · isNativeHistoryPending L98-103 · dateTime L105-107 · HistoryMessage L109-111 · messageEvents L113-196 · historyTruncatedEvent L198-228 · AgentSessionImporterShape L677 · AgentSessionImporter L679-682 · layer L684
 - `AgentSessionJson.test.ts` (61)
   read L5-60
 - `AgentSessionJson.ts` (203)
   JsonPath L8 · createTranscriptJsonSelector L10-42 · TranscriptJsonLimitError L44-47 · createTranscriptJsonReader L49-202
-- `AgentSessionScanner.test.ts` (4513) — @effect-diagnostics nodeBuiltinImport:off - FIFO gates must be released with a synchronous
-  ScannerTestInput L58-70 · makeRecordLimitTranscript L203-228 · makePiToolResultTranscript L229-244
-- `AgentSessionScanner.ts` (2478)
-  TranscriptParseError L57-64 · CodexStateReadError L66-73 · decodeImportedTranscriptPayload L185-190 · DecodedTranscriptRecord L207 · AgentSessionTranscriptMetadata L209-214 · AgentSessionThreadMessage L216-220 · AgentSessionThread L222-232 · AgentSessionRecentThread L234-244 · AgentSessionScanner L246-255 · AgentSessionSource L257 · RawCandidate L259-271 · TranscriptCandidate L273-280 · MetadataReadBudget L282-287 · splitOperationBudget L289-294 · selectMetadataTranscripts L296-314 · splitTranscriptRecords L316-319 · isTextContentBlock L321-323 · extractText L327-337 · normalizeTimestamp L339-343 · codexTurnId L345-355 · isHiddenClaudeRecord L357-361 · ClaudeFields L362-367 · foldClaudeFields L379-396 · parseCodexThreadNames L401-412 · codexHistoryBase L413-426 · leadingBlocksEnd L427-436 · claudeUiOutputEnd L437-445 · isClaudeShellOutput L446-453 · claudeCommand L461-471 · claudeUserText L472-491 · +18 more
+- `AgentSessionScanner.test.ts` (4585) — @effect-diagnostics nodeBuiltinImport:off - FIFO gates must be released with a synchronous
+  ScannerTestInput L73-85 · makeRecordLimitTranscript L218-243 · makePiToolResultTranscript L244-259
+- `AgentSessionScanner.ts` (2494)
+  TranscriptParseError L58-65 · CodexStateReadError L67-74 · decodeImportedTranscriptPayload L186-191 · DecodedTranscriptRecord L208 · AgentSessionTranscriptMetadata L210-215 · AgentSessionThreadMessage L217-221 · AgentSessionThread L223-233 · AgentSessionRecentThread L235-245 · AgentSessionScanner L247-256 · AgentSessionSource L258 · RawCandidate L260-272 · TranscriptCandidate L274-281 · MetadataReadBudget L283-288 · splitOperationBudget L290-295 · selectMetadataTranscripts L297-315 · splitTranscriptRecords L317-320 · isTextContentBlock L322-324 · extractText L328-338 · normalizeTimestamp L340-344 · codexTurnId L346-356 · isHiddenClaudeRecord L358-362 · ClaudeFields L363-368 · foldClaudeFields L380-397 · parseCodexThreadNames L402-413 · codexHistoryBase L414-427 · leadingBlocksEnd L428-437 · claudeUiOutputEnd L438-446 · isClaudeShellOutput L447-454 · claudeCommand L462-472 · claudeUserText L473-492 · +18 more
 - `ManagedProjectFolders.test.ts` (700)
   HarnessOptions L63-69
 - `ManagedProjectFolders.ts` (543)
@@ -31,18 +31,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProjectEnrichmentService.test.ts` (391)
 - `ProjectEnrichmentService.ts` (368)
   ProjectEnrichment L26-30 · ProjectEnrichmentChange L32-36 · ProjectEnrichmentServiceOptions L38-42 · ProjectEnrichmentService L44-62 · availableValue L64-73 · isSuccessfullyResolved L75-80 · EnrichmentWorkLane L82-85 · make L87-365 · layer L367
-- `ProjectFaviconResolver.test.ts` (480)
-- `ProjectFaviconResolver.ts` (494)
-  faviconCacheKey L26-28 · parseFaviconCacheKey L30-41 · ProjectFaviconResolutionError L125-143 · isMissingWorkspaceRoot L147-148 · ProjectFaviconResolver L150-160 · decodeHtmlAttribute L162-181 · extractIconHrefs L183-215 · optionOnNotFound L217-228 · make L239-491 · layer L493
+- `ProjectFaviconResolver.test.ts` (533)
+- `ProjectFaviconResolver.ts` (502)
+  faviconCacheKey L26-28 · parseFaviconCacheKey L30-41 · ProjectFaviconResolutionError L129-147 · isMissingWorkspaceRoot L151-152 · ProjectFaviconResolver L154-164 · decodeHtmlAttribute L166-185 · extractIconHrefs L187-223 · optionOnNotFound L225-236 · make L247-499 · layer L501
 - `ProjectMutation.test.ts` (79)
 - `ProjectMutation.ts` (81)
   ProjectMutations L7 · projectMutationOperation L9-68 · mutateProjectWithClone L69-80
 - `ProjectService.deletion.test.ts` (580)
   nativeThreadCreated L98-579
-- `ProjectService.test.ts` (1236)
-  EnrichmentCompletions L76-78
-- `ProjectService.ts` (925)
-  ProjectCreateInput L57-60 · ProjectUpdateInput L62-68 · ProjectBootstrapInput L70 · ProjectDeleteInput L72-76 · ProjectNotFoundError L78-85 · ProjectConflictError L87-98 · ProjectNotEmptyError L100-109 · ProjectInvalidError L110-117 · ProjectOperationError L119-138 · ProjectServiceError L140-145 · ProjectService L147-191 · make L195-920 · layer L922-924
+- `ProjectService.test.ts` (1287)
+  EnrichmentCompletions L77-79
+- `ProjectService.ts` (932)
+  ProjectCreateInput L57-60 · ProjectUpdateInput L62-68 · ProjectBootstrapInput L70 · ProjectDeleteInput L72-76 · ProjectNotFoundError L78-85 · ProjectConflictError L87-98 · ProjectNotEmptyError L100-109 · ProjectInvalidError L110-117 · ProjectOperationError L119-138 · ProjectServiceError L140-145 · ProjectService L147-191 · make L195-927 · layer L929-931
 - `ProjectSetupScriptRunner.test.ts` (448)
 - `ProjectSetupScriptRunner.ts` (682)
   ProjectSetupScriptRunnerResultNoScript L26-28 · ProjectSetupScriptRunnerResultStarted L30-40 · ProjectSetupScriptCompletion L42-45 · ProjectSetupScriptOutputLine L47-55 · ProjectSetupScriptRunnerResultSkippedForLink L56-58 · ProjectSetupScriptRunnerResult L60-63 · ProjectSetupScriptRunnerInput L65-79 · ProjectSetupScriptOperationError L81-95 · ProjectSetupScriptProjectNotFoundError L97-109 · ProjectSetupScriptUnsupportedShellError L111-118 · ProjectSetupScriptRunnerError L120-124 · ProjectSetupScriptRunnerError L125 · ProjectSetupScriptRunner L127-137 · completionSentinel L142-144 · completionSentinelPattern L146-150 · stripTerminalControl L151-157 · lineEditorReading L163-167 · CompletionShell L169 · resolveCompletionShell L171-178 · encodePosixScript L185-200 · wrapPosixCommand L201-229 · wrapCommandForCompletion L231-261 · make L262-679 · layer L681
@@ -65,4 +65,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   threadWorkspaceRoot L9-19
 - `worktreeContainer.test.ts` (158)
 - `worktreeContainer.ts` (100)
-  makeIsWorktreeContainer L24-99
+  parseGitfileTarget L9-14 · makeIsWorktreeContainer L24-99

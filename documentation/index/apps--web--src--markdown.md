@@ -10,7 +10,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `markdownText.ts` (86)
   replaceDirectives L17-47 · inlineDirectiveMarkdown L48-59 · renderCodexInlineDirectivesAsMarkdown L61-65 · renderCodexDirectivesForCopy L66-76 · decodeMarkdownLinkEscapes L77-85
-- `wordsHast.test.ts` (616)
-- `wordsHast.ts` (1453)
+- `wordsHast.test.ts` (620)
+- `wordsHast.ts` (1456)
   MarkdownExtensions L29-55 · WordsHastOptions L57-67 · RenderOptions L101 · renderToHtml L111-119 · properties L123-144 · Tokenized L146-155 · tokenize L156-256 · parse L266-298 · openParagraph L299-308 · normalizeRawTables L309-322 · sanitizeMath L373-395 · Walk L397-411 · utf16Offsets L412-423 · directiveAttributes L436-451 · codexDirective L452-491 · stripPositions L495-504 · recoverIndentedCode L505-559 · isLooseList L560-575 · keepListNumbers L579-592 · linkText L601-632 · transform L634-776 · imageOwnsLine L777-787 · trailingImagesStart L793-801 · breakLines L803-889 · mathWrapper L900-919 · restoreMath L921-931 · InsightSource L942-955 · insightSource L956-1053 · restorePositions L1054-1067 · flattenPreview L1081-1157 · +12 more
 - `wordsWasm.d.ts` (5)

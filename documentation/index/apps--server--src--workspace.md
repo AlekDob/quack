@@ -19,16 +19,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LayoutCommandApprovals L17-26 · failed L28-35 · commandHash L36-39 · layer L63
 - `TaskFolderStore.ts` (142) — The record of each task folder. Reads live here so the services that only need to know where a
   TaskFolderStore L16-25 · layer L141
-- `TaskFolders.test.ts` (1519)
+- `TaskFolders.test.ts` (1645)
 - `TaskFolders.testkit.ts` (188)
   taskFoldersTestProjectId L26-28 · TaskFoldersTestState L29-46 · layerTaskFoldersWithGit L47-171 · approveLayoutCommands L172-183 · revokeCreateCommand L184-187
-- `TaskFolders.ts` (1737)
-  TaskFolderPlan L68-77 · TaskFolderRemoval L79-84 · TaskFolderCheckout L85-89 · TaskFolders L91-211 · ProjectCommands L219-224 · ProjectCommandsNow L225-230 · projectCommandsForLink L231-241 · projectCommandsForAgent L242-259 · ClearedLayoutCommand L261-268 · commonAncestor L284-300 · layoutAnchor L301-314 · layer L1736
+- `TaskFolders.ts` (1756)
+  TaskFolderPlan L68-77 · TaskFolderRemoval L79-84 · TaskFolderCheckout L85-89 · TaskFolders L91-211 · ProjectCommands L219-224 · ProjectCommandsNow L225-230 · projectCommandsForLink L231-241 · projectCommandsForAgent L242-259 · ClearedLayoutCommand L261-268 · commonAncestor L284-300 · layoutAnchor L301-314 · layer L1755
 - `WorkspaceEntries.test.ts` (1245) — @effect-diagnostics nodeBuiltinImport:off
   writeTextFile L49-61
 - `WorkspaceEntries.ts` (662) — @effect-diagnostics nodeBuiltinImport:off
   WorkspaceEntriesWindowsPathUnsupportedError L36-48 · WorkspaceEntriesCurrentProjectRequiredError L50-59 · WorkspaceEntriesReadDirectoryError L61-78 · WorkspaceEntriesBrowseError L80-84 · WorkspaceEntriesBrowseError L85 · WorkspaceEntriesError L87-96 · WorkspaceEntriesError L97 · WorkspaceEntries L99-121 · make L165-656 · layer L658-661
-- `WorkspaceFileSystem.test.ts` (961) — @effect-diagnostics nodeBuiltinImport:off - FileSystem cannot create a FIFO, and reads spy on native realpath.
+- `WorkspaceFileSystem.test.ts` (967) — @effect-diagnostics nodeBuiltinImport:off - FileSystem cannot create a FIFO, and reads spy on native realpath.
 - `WorkspaceFileSystem.ts` (658) — @effect-diagnostics nodeBuiltinImport:off
   WorkspaceFileSystemOperationError L40-63 · WorkspaceFilePathEscapeError L65-77 · WorkspacePathNotFileError L79-90 · WorkspaceBinaryFileError L92-103 · WorkspaceFileSystemError L105-110 · WorkspaceFileSystemError L111 · WorkspaceFileSystem L113-136 · startsWithUtf8Bom L140-159 · make L160-655 · layer L657
 - `WorkspaceFolders.test.ts` (593)
@@ -37,12 +37,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `WorkspacePaths.test.ts` (85)
 - `WorkspacePaths.ts` (213)
   WorkspaceRootNotExistsError L11-21 · WorkspaceRootCreateFailedError L23-34 · WorkspaceRootStatFailedError L36-48 · WorkspaceRootNotDirectoryError L50-60 · WorkspacePathOutsideRootError L62-72 · WorkspacePathsError L74-80 · WorkspacePathsError L81 · WorkspacePaths L83-104 · layer L212
-- `WorkspaceSearchIndex.test.ts` (981)
-  fileItem L32-607 · fakeSymlinkFinder L609-678
-- `WorkspaceSearchIndex.ts` (1500) — @effect-diagnostics nodeBuiltinImport:off - readdir with file types avoids an lstat per child
+- `WorkspaceSearchIndex.test.ts` (1031)
+  fileItem L32-657 · fakeSymlinkFinder L659-728
+- `WorkspaceSearchIndex.ts` (1505) — @effect-diagnostics nodeBuiltinImport:off - readdir with file types avoids an lstat per child
   WORKSPACE_INDEX_IDLE_TTL L60 · WorkspaceSearchIndexCreateFailed L74-85 · WorkspaceSearchIndexScanTimedOut L87-97 · WorkspaceSearchIndexSearchFailed L99-112 · WorkspaceSearchIndexRefreshFailed L114-125 · WorkspaceSearchIndexDestroyFailed L127-137 · WorkspaceSearchIndex L139-159 · toPosixPath L160-162 · trimDirectorySeparator L164-166 · parentPathOf L168-171 · toProjectEntry L173-183 · toFileEntry L185-188 · toDirectoryEntry L190-193 · isLoneFuzzyPath L195-201 · SearchPage L203 · mapFileSearchResult L205-219 · mapDirectorySearchResult L221-235 · mapMixedSearchResult L237-262 · codePointAt L266-269 · codePointBefore L271-277 · buildContentSearchQuery L279-289 · buildWholeWordPattern L296-300 · findWordRanges L301-311 · mapContentMatchRanges L313-323 · escapeRegExp L325-330 · locateRegexMatches L331-357 · parseGitGrepRecords L358-392 · isWholeWordRange L393-409 · withDirectoryAncestors L411-423 · ScannedDirectory L425-433 · +11 more
-- `fileHeaderMimeType.ts` (22)
-  fileHeaderMimeType L1-21
+- `fileHeaderMimeType.ts` (24)
+  fileHeaderMimeType L3-23
 - `hostDrivePath.ts` (41) — Git Bash, which runs Claude Code's Bash tool on Windows, prints `C:\x` as `/c/x`.
   toHostDrivePath L14-40
 - `restoreMissingWorktree.ts` (338)

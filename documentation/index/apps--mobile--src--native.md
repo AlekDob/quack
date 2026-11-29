@@ -70,10 +70,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `composerEditorRevision.test.ts` (174)
 - `composerEditorRevision.ts` (116)
   ComposerNativeEventSnapshot L1-5 · ComposerEditorSelection L7-10 · acknowledgeComposerNativeEvent L12-27 · resolveComposerControlledEventCount L29-54 · snapshotSelectionMatches L55-61 · isComposerNativeEcho L63-86 · assumeComposerControlledState L87-96 · pruneAcknowledgedComposerNativeEvents L98-115
-- `createV5StackNavigator.ios.test.tsx` (96)
-  ScreenProps L7 · fire L40-95
-- `createV5StackNavigator.ios.tsx` (374)
-  V5StackViewProps L38 · modalEnvelopeOptions L40-54 · V5CardStackView L55-271 · V5StackView L273-313 · V5Navigator L315-356 · V5StackNavigator L358-360 · V5TypeBag L362-365 · createV5StackNavigator L366-373
+- `createV5StackNavigator.ios.test.tsx` (141)
+  ScreenProps L7 · fire L41-48 · renderThreadStack L50-140
+- `createV5StackNavigator.ios.tsx` (386)
+  V5StackViewProps L42 · modalEnvelopeOptions L44-58 · V5CardStackView L59-283 · V5StackView L285-325 · V5Navigator L327-368 · V5StackNavigator L370-372 · V5TypeBag L374-377 · createV5StackNavigator L378-385
 - `createV5StackNavigator.tsx` (2)
 - `glass-header-options.ts` (27) — A transparent bar that content scrolls under, with UIKit's scroll-edge blur where it has one.
   AppScreenOptions L7-12 · GLASS_HEADER_OPTIONS L13-26

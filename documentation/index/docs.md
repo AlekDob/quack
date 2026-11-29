@@ -75,16 +75,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Inspect tool calls L5-9 · Hide tool calls L11-22 · Screen reader announcements L24-32 · Screen reader window title L34-38
 - `appearance.md` (92) — Appearance and themes
   Switch themes and appearance L5-11 · Composer context L13-15 · Math L17-23 · Motion L25-27 · Custom themes L29-31 · Custom CSS L33-40 · Ask an agent L42-44 · Environment themes L46-58 · Publish a theme L60-79 · Background image L81-91
-- `background-service.md` (85) — Running T3 Code in the background
-  Manage the service L5-21 · Local network access L23-25 · Configure the service environment L27-37 · Platform support L39-45 · Keep the server responsive under memory pressure (Linux) L47-55 · Troubleshooting L57-69 · Reclaim database space L71-84
+- `background-service.md` (94) — Running T3 Code in the background
+  Manage the service L5-21 · Local network access L23-25 · Configure the service environment L27-37 · Platform support L39-45 · Keep the server responsive under memory pressure (Linux) L47-64 · Troubleshooting L66-78 · Reclaim database space L80-93
 - `browser-import.md` (18) — Import browser sessions
   Import a profile L5-11 · Platform notes L13-17
 - `browser.md` (32) — Built-in browser
   Open and navigate L5-10 · Profiles, viewports, and settings L12-18 · Pick elements, annotate, and record L20-23 · Agent browser access L25-31
 - `cli.md` (53) — CLI reference (`t3`)
   Running and connecting L7-17 · Background service and updates L19-25 · Threads, projects, and workflows L27-33 · Environments, auth, themes, and policy L35-42 · Diagnostics and maintenance L44-52
-- `composer.md` (178) — Messages and context
-  Limits and large pastes L5-8 · Formatting L10-17 · Attach files L19-31 · Send while the agent is working L33-55 · Queue messages offline on mobile L57-59 · Custom models and defaults L61-76 · Quote an assistant response L78-83 · Recall a sent prompt L85-87 · Suggested next prompt L89-95 · Edit an earlier prompt L97-104 · Prompt stash L106-111 · Voice input L113-115 · Queued messages L117-125 · Commands and skills L127-136 · Goals L138-145 · Context in your message L147-154 · Attached files L156-160 · Images and videos in messages L162-169 · Files outside the workspace L171-173 · HTML and PDF files in the file viewer L175-177
+- `composer.md` (183) — Messages and context
+  Limits and large pastes L5-8 · Formatting L10-17 · Attach files L19-36 · Send while the agent is working L38-60 · Queue messages offline on mobile L62-64 · Custom models and defaults L66-81 · Quote an assistant response L83-88 · Recall a sent prompt L90-92 · Suggested next prompt L94-100 · Edit an earlier prompt L102-109 · Prompt stash L111-116 · Voice input L118-120 · Queued messages L122-130 · Commands and skills L132-141 · Goals L143-150 · Context in your message L152-159 · Attached files L161-165 · Images and videos in messages L167-174 · Files outside the workspace L176-178 · HTML and PDF files in the file viewer L180-182
 - `cursor.md` (32) — Cursor
   Prerequisites and sign-in L5-11 · Capabilities and limits L13-19 · MCP servers and plugins L21-31
 - `default-browser.md` (14) — Use T3 Code as your default browser
@@ -120,8 +120,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Git push hooks below Full access L16-22 · Provider differences L24-37
 - `portable-handoffs.md` (21) — Context in portable handoffs
   What transfers L5-12 · Context limits and configuration L14-20
-- `project-settings.md` (70) — Settings and project overrides
-  Scope and inheritance L5-13 · Pin and archive projects L15-19 · Project icons and multi-repo projects L21-24 · Worktree settings L26-34 · Storage cleanup L36-45 · Keep the default branch current L47-49 · Scheduled tasks and webhooks L51-57 · Webhook automations L59-69
+- `project-settings.md` (72) — Settings and project overrides
+  Scope and inheritance L5-13 · Pin and archive projects L15-19 · Project icons and multi-repo projects L21-24 · Worktree settings L26-36 · Storage cleanup L38-47 · Keep the default branch current L49-51 · Scheduled tasks and webhooks L53-59 · Webhook automations L61-71
 - `prompt-links.md` (42) — Prompt links
   Create a link L7-25 · How links open L27-37 · Share a thread L39-41
 - `providers-acp.md` (46) — ACP providers
@@ -178,11 +178,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   In the app L5-7 · In a terminal L9-20
 - `updating.md` (54) — Updating T3 Code
   Update everything at once L5-11 · Switch between Stable and Nightly L13-18 · Continue threads after restarts L20-26 · Update a connected server manually L28-37 · Update providers L39-41 · Mobile updates L43-46 · Troubleshooting L48-53
-- `usage.md` (75) — Usage and limits
-  Understand your usage L8-14 · Custom model prices and filtering L16-28 · Subscription limits L30-42 · Connect a CLIProxyAPI hub L44-46 · Connect an HTTP quota source L48-74
+- `usage.md` (76) — Usage and limits
+  Understand your usage L8-15 · Custom model prices and filtering L17-29 · Subscription limits L31-43 · Connect a CLIProxyAPI hub L45-47 · Connect an HTTP quota source L49-75
 - `voice-input.md` (37) — Voice input
   Choose where audio goes L5-11 · Set up a local transcription model L13-17 · Dictate and shortcuts L19-23 · Improve recognition and cleanup L25-30 · Microphones and testing L32-36
-- `welcome-page.md` (38) — Welcome page
-  Agents L8-18 · Phone L20-22 · Projects and conversation import L24-29 · Import limits L31-37
+- `welcome-page.md` (39) — Welcome page
+  Agents L9-19 · Phone L21-23 · Projects and conversation import L25-30 · Import limits L32-38
 - `workflows.md` (91) — Workflows
   Enable workflows L7-9 · Create a workflow L11-41 · CLI commands L43-63 · Questions, tags, and subjects L65-69 · Concurrency limits L71-75 · Triggers L77-81 · Follow runs, agent threads, and failures L83-90

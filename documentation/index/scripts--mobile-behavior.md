@@ -10,12 +10,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `README.md` (33) — Mobile behavior
   Run L7-19 · Metrics L21-26 · Add a case L28-32
-- `cases.ts` (339) — Cases for the mobile behavior eval. `bad` fails on main today and must pass once fixed;
-  MobileBehaviorCase L9-28 · CASES L34-338
+- `cases.ts` (352) — Cases for the mobile behavior eval. `bad` fails on main today and must pass once fixed;
+  MobileBehaviorCase L9-28 · CASES L34-351
 - `device.ts` (308) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - drives agent-device and the Hermes inspecto
   DeviceError L28-30 · APP_ID L32 · SCHEME L33 · ProbeState L35-62 · FeedSample L64-76 · Recording L78-82 · AxNode L84-97 · DeviceOptions L99-106 · makeDevice L108-305 · Device L307
-- `environment.ts` (464) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - the eval owns a server subprocess and a scratch w
-  EVAL_INSTANCE L34 · EVAL_MODEL L35 · uuid L37 · EnvironmentError L39-41 · freePort L43-52 · writeScratch L82-123 · EnvironmentOptions L124-132 · startEnvironment L133-461 · EvalEnvironment L463
+- `environment.ts` (486) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - the eval owns a server subprocess and a scratch w
+  EVAL_INSTANCE L36 · EVAL_MODEL L37 · uuid L39 · EnvironmentError L41-43 · freePort L45-54 · writeScratch L84-125 · EnvironmentOptions L126-134 · startEnvironment L135-483 · EvalEnvironment L485
 - `fake-fx.ts` (263) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off globalJsonInEffect:off globalConsole:off - a tiny s
   Json L14 · Message L15-21 · request L53-59 · fillerText L60-76 · Script L78-85 · scriptOf L86-100 · waitForRelease L102-105 · streamText L107-118 · runPrompt L120-180 · handle L184-242 · main L244-262
 - `grade.ts` (234) — Pure grading for the mobile behavior eval: frame and scroll math, checks, and the summary.
@@ -26,7 +26,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   hermesc L23-35 · forward L81-109 · forwardUpgrade L110-128 · serveReleaseBytecode L129-160
 - `run.test.ts` (95) — One 50 ms stall at 60 Hz hides two frames.
 - `run.ts` (183) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - writes result files.
-- `scenarios.ts` (600) — @effect-diagnostics globalDate:off - scenario windows are wall-clock by nature.
-  Pose L22 · ScenarioContext L24-31 · ScenarioFailure L149-151 · Scenario L160-162 · SCENARIOS L164-546 · ScenarioName L548-550 · rowSelector L551-555 · settledFromEnd L567-575 · shelfCount L597-599
+- `scenarios.ts` (619) — @effect-diagnostics globalDate:off - scenario windows are wall-clock by nature.
+  Pose L22 · ScenarioContext L24-31 · ScenarioFailure L149-151 · Scenario L160-162 · SCENARIOS L164-565 · ScenarioName L567-569 · rowSelector L570-574 · settledFromEnd L586-594 · shelfCount L616-618
 - `session.ts` (232) — @effect-diagnostics nodeBuiltinImport:off - owns Metro.
   reachableHost L23-36 · Build L37-39 · startMetro L40-107 · SessionOptions L109-126 · startSession L128-229 · Session L231

@@ -16,10 +16,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SpawnWorker.test.ts` (235) — @effect-diagnostics nodeBuiltinImport:off processEnvInEffect:off - fixtures need real paths, the process resou
 - `SpawnWorker.ts` (581) — @effect-diagnostics nodeBuiltinImport:off - worker threads and Node streams implement the platform spawner bou
   ToWorker L19-31 · SerializedError L33-36 · FromWorker L38-66 · WorkerChild L170-307 · SpawnWorker L309-462 · SpawnWorkerPool L464-538 · spawnPiped L543-559 · layer L561-572 · layerServer L573-580
-- `agentScope.test.ts` (562) — @effect-diagnostics nodeBuiltinImport:off -- fake systemd binaries live in a temp dir.
+- `agentScope.test.ts` (595) — @effect-diagnostics nodeBuiltinImport:off -- fake systemd binaries live in a temp dir.
   FakeUnit L50-54
-- `agentScope.ts` (488) — @effect-diagnostics nodeBuiltinImport:off -- unit names and RAM size come from the host.
-  ownedAgentSlice L31-34 · agentSliceMemoryLimits L43-48 · ScopeState L50-58 · classifyScope L59-76 · parseKeyValues L78-85 · parseCgroupCounter L87-93 · make L101-482 · layer L484-487
+- `agentScope.ts` (527) — @effect-diagnostics nodeBuiltinImport:off -- unit names and RAM size come from the host.
+  ownedAgentSlice L32-35 · agentSliceMemoryLimits L44-49 · ScopeState L51-59 · classifyScope L60-77 · parseKeyValues L79-86 · parseCgroupCounter L88-94 · make L102-521 · layer L523-526
 - `externalLauncher.test.ts` (1604) — @effect-diagnostics nodeBuiltinImport:off - the Windows launch smoke tests use filesystem notifications to obs
   MockSpawnResult L29-34 · makeMockDetachedHandle L36-58
 - `externalLauncher.ts` (1041)

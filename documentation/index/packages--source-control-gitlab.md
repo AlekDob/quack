@@ -50,9 +50,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-gitlab/src/shared/
 
-- `definition.test.ts` (221)
-- `definition.ts` (134)
-  canonicalRepositoryKey L37-40 · repositoryKeyFromRemote L42-46 · withCanonicalKey L47-52 · definition L54-133
+- `definition.test.ts` (242)
+- `definition.ts` (138)
+  canonicalRepositoryKey L37-40 · repositoryKeyFromRemote L42-46 · withCanonicalKey L47-52 · webHost L54-56 · definition L58-137
 - `icon.ts` (24)
   icon L3-23
 - `referenceAutolinks.test.ts` (65)

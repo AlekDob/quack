@@ -15,10 +15,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FakePtyProcess L79-146 · FakePtyAdapter L148-192 · GatedPtyAdapter L211-228 · openInput L230-239 · CreateManagerOptions L246-272 · ManagerFixture L274-280 · retainedHistory L352-3786
 - `Manager.ts` (4305) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto digest is effectful; a sync hash keeps
   TerminalSubprocessCheckError L151-171 · TerminalProcessSignalError L173-184 · TerminalCwdRecovery L186-188 · TerminalManager L190-269 · TerminalSubprocessInspectResult L271-275 · TerminalSubprocessInspector L277-282 · ShellCandidate L303-306 · TerminalStartInput L308-313 · TerminalSessionState L315-343 · TerminalGrid L345-350 · TerminalViewer L351-355 · PersistHistoryRequest L357-360 · PendingProcessEvent L362-364 · DrainProcessEventAction L366-384 · TerminalManagerState L386-389 · truncateTerminalWireLabel L391-394 · normalizeChildCommandName L396-411 · terminalWireLabel L413-421 · snapshot L423-445 · summary L447-461 · shouldPublishTerminalMetadataEvent L463-476 · terminalEventToAttachEvent L478-494 · isDuplicateAttachSnapshotEvent L496-506 · advanceEventSequence L508-516 · terminalActivityMark L518-520 · QuietTerminalSession L522-527 · cleanupProcessHandles L529-534 · enqueueProcessEvent L536-552 · defaultShellResolver L554-559 · basenameForPlatform L592-597 · +49 more
-- `NodePtyAdapter.test.ts` (244)
+- `NodePtyAdapter.test.ts` (313)
   makeNativeProcess L18-45 · preparePendingProcess L49-57
-- `NodePtyAdapter.ts` (296)
-  NodePtyModuleLoadError L14-25 · NodePtyCancelError L27-34 · NodePtyModuleLoader L36-38 · NodePtyModuleLoaderRef L44-47 · NodePtyProcess L167-225 · layer L295
+- `NodePtyAdapter.ts` (384)
+  NodePtyModuleLoadError L14-25 · NodePtyCancelError L27-34 · NodePtyModuleLoader L36-38 · NodePtyModuleLoaderRef L44-47 · createWindowsInitialClearRewriter L187-232 · NodePtyProcess L234-313 · layer L383
 - `OutputProtocol.test.ts` (422)
 - `OutputProtocol.ts` (266)
   Window L68-71 · withOutputWindow L73-141 · Listener L148-149 · Subscribe L150-153 · terminalOutputStream L155-265

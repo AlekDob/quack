@@ -26,8 +26,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GROK_PROVIDER L91 · GROK_DEFAULT_INSTANCE_ID L93 · GrokAdapterV2Options L164-181 · grokLaunchRuntimeMode L261-269 · extractGrokContextUsage L275-285 · makeGrokAcpAdapterFlavor L366-469 · makeGrokAdapterV2 L471-484 · GrokAdapterV2DriverEnv L486-494 · GrokAdapterV2Driver L496-536
 - `driver.test.ts` (283)
   stdoutSpawner L48-72
-- `driver.ts` (316)
-  GrokDriverEnv L131-140 · GrokDriver L142-315
+- `driver.ts` (329)
+  GrokDriverEnv L132-141 · GrokDriver L143-328
 - `probeEnvironment.ts` (7) — Suppress probe-time updater consoles on Windows; preserve update settings for other invocations.
   grokProbeEnvironment L4-6
 - `skills.test.ts` (212)

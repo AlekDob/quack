@@ -37,8 +37,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   networkStatus L30-38 · ConnectionPlatformLayerSource L265-272 · layer L274-286
 - `pull-request-cache-store.ts` (23)
   layer L7-22
-- `runtime.ts` (73)
-  ConnectionLayerSource L29-35 · connectionAtomRuntime L64-72
+- `runtime.ts` (74)
+  ConnectionLayerSource L29-35 · connectionAtomRuntime L65-73
 - `shell-cache-decoding.ts` (17) — Defer pull request decoding until after the thread list can paint.
   decodeStoredShellSnapshot L11-16
 - `storage.test.ts` (98)

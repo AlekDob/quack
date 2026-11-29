@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AntigravityTextRuntime L36-57 · AntigravityTextGenerationOptions L59-71 · isAntigravityTextGenerationAvailable L72-105 · makeAntigravityTextGeneration L107-379
 - `ClaudeTextGeneration.test.ts` (674)
   makeFakeClaudeBinary L34-55 · withFakeClaudeEnv L57-118
-- `ClaudeTextGeneration.ts` (498)
-  investigationSettings L65-77 · claudeErrorResult L111-125 · makeClaudeTextGeneration L127-497
+- `ClaudeTextGeneration.ts` (500)
+  investigationSettings L66-78 · claudeErrorResult L112-126 · makeClaudeTextGeneration L128-499
 - `CodexTextGeneration.test.ts` (937)
   FakeCodexInput L46-64 · makeFakeCodexBinary L66-204 · withFakeCodexEnv L206-656
 - `CodexTextGeneration.ts` (440)

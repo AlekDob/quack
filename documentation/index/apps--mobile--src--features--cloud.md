@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CloudAuthProvider L22-32
 - `ConnectOnboardingRouteScreen.tsx` (126)
   ConnectOnboardingRouteScreen L28-30 · ConfiguredConnectOnboardingRouteScreen L32-125
-- `T3ConnectProfilePage.tsx` (292)
-  linkedAtLabel L30-35 · endpointLabel L37-44 · confirmDeregister L46-61 · T3ConnectProfilePage L63-248 · ClerkSectionHeader L250-256 · ClerkRow L258-279 · ClerkButtonRow L281-291
+- `T3ConnectProfilePage.tsx` (296)
+  linkedAtLabel L29-38 · endpointLabel L40-47 · confirmDeregister L49-64 · T3ConnectProfilePage L66-252 · ClerkSectionHeader L254-260 · ClerkRow L262-283 · ClerkButtonRow L285-295
 - `cloud-drafts.ts` (57)
   CloudDraftArchiveError L12-28 · removeCloudEnvironments L30-56
 - `cloudAccountService.ts` (109)

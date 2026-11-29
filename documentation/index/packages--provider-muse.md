@@ -21,8 +21,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MuseUsageHome L14-24 · layer L86
 - `adapter.test.ts` (2186) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Mock native realpath to exercise macOS case correction
   NativeCall L71-75 · pendingPromise L77-87
-- `adapter.ts` (2537)
-  MuseAdapterV2Options L203-218 · ActiveTurn L220-237 · MuseRetryRow L239-246 · PendingRequest L248-259 · ChildContext L260-268 · makeMuseAdapterV2 L292-2536
+- `adapter.ts` (2538)
+  MuseAdapterV2Options L204-219 · ActiveTurn L221-238 · MuseRetryRow L240-247 · PendingRequest L249-260 · ChildContext L261-269 · makeMuseAdapterV2 L293-2537
 - `driver.test.ts` (217)
   nativeHost L50-216
 - `driver.ts` (241)

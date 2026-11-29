@@ -16,9 +16,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/provider-pi/src/server/
 
-- `adapter.test.ts` (7832) — large file, probably generated
-- `adapter.ts` (4974)
-  PI_PROVIDER L85 · PiAdapterV2Options L200-209 · contentText L211-221 · isBoundedStructuredToolValue L225-249 · piToolOutput L251-314 · providerRef L316-321 · PiStreamItemState L325-333 · PiCompactionStatus L335 · PiCompactionState L337-340 · PiProviderRetryState L342-347 · compactionTitle L349-360 · PiMessageTokenUsage L362-365 · ActivePiTurn L367-401 · PiTurnTreeRefs L403-408 · PendingPiPrompt L410-426 · PiCustomAnswerRoute L427-431 · piApprovalRequestKind L433-441 · PiPromptSend L444-449 · PiThreadState L451-456 · PiWake L462-465 · makePiAdapterV2 L467-4476 · PiSessionEntry L4480-4486 · PiSessionListing L4488-4491 · piSessionListing L4493-4499 · piSessionEntries L4501-4510 · readPiSessionEntry L4512-4531 · piUserEntryInWindow L4533-4540 · piTurnEntryId L4542-4545 · walkPiBranch L4547-4568 · PiRetainedCheckpoint L4570-4573 · +17 more
+- `adapter.test.ts` (7863) — large file, probably generated
+- `adapter.ts` (4975)
+  PI_PROVIDER L86 · PiAdapterV2Options L201-210 · contentText L212-222 · isBoundedStructuredToolValue L226-250 · piToolOutput L252-315 · providerRef L317-322 · PiStreamItemState L326-334 · PiCompactionStatus L336 · PiCompactionState L338-341 · PiProviderRetryState L343-348 · compactionTitle L350-361 · PiMessageTokenUsage L363-366 · ActivePiTurn L368-402 · PiTurnTreeRefs L404-409 · PendingPiPrompt L411-427 · PiCustomAnswerRoute L428-432 · piApprovalRequestKind L434-442 · PiPromptSend L445-450 · PiThreadState L452-457 · PiWake L463-466 · makePiAdapterV2 L468-4477 · PiSessionEntry L4481-4487 · PiSessionListing L4489-4492 · piSessionListing L4494-4500 · piSessionEntries L4502-4511 · readPiSessionEntry L4513-4532 · piUserEntryInWindow L4534-4541 · piTurnEntryId L4543-4546 · walkPiBranch L4548-4569 · PiRetainedCheckpoint L4571-4574 · +17 more
 - `commands.test.ts` (50)
 - `commands.ts` (101) — Pi RPC get_commands omits TUI builtins. Advertise /compact so T3 can map it to RPC compact.
   PiCompactCommand L11-13 · parsePiCompactCommand L15-24 · withPiBuiltinSlashCommands L26-30 · PiDiscoveredCommands L32-35 · normalizePiSkillScope L37-43 · parsePiDiscoveredCommands L45-91 · recordField L93-95 · recordString L97-100
@@ -27,10 +27,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PiDriverEnv L52-59 · PiDriver L77-231
 - `mcpBridge.testkit.ts` (236) — @effect-diagnostics nodeBuiltinImport:off -- Executes the shipped Pi extension at its native JavaScript bounda
   RegisteredTool L8-36 · AgentStartHook L38-47 · activatesOnRegistration L49-53 · loadMcpBridge L55-235
-- `mcpExtensionSource.test.ts` (778) — @effect-diagnostics nodeBuiltinImport:off -- Pi extensions run outside Effect; these tests exercise their nati
-  RequestHook L13-16 · CommandHandler L18 · SkillCommand L20-24 · InputHook L26-29 · loadHooks L31-594 · loadRequestHook L596-673 · loadInputHook L675-777
-- `mcpExtensionSource.ts` (570) — No T3 imports inside the string; resolve Pi and typebox from the user's Pi install.
-  PI_T3_MCP_EXTENSION_FILENAME L5 · T3_MCP_URL_ENV L7 · T3_MCP_BEARER_ENV L8 · T3_PI_RUNTIME_MODE_ENV L9 · T3_PI_MCP_EXTENSION_PATH_ENV L10 · PI_T3_SERVICE_TIER_COMMAND L11-13 · PI_FILE_CHANGE_TOOLS L14 · PI_T3_MCP_EXTENSION_SOURCE L16-21 · RuntimeMode L34 · JsonValue L36 · JsonRpcResponse L38-42 · McpTool L44-50 · env L52-55 · runtimeMode L57-68 · toolInputSummary L69-80 · parseSseOrJson L82-95 · jsonSchemaToTypebox L97-109 · ModelContent L111-113 · mcpModelContent L115-143 · mcpScriptResult L145-149 · mcpOutputSchema L151-162 · isMcpToolError L164-171 · createMcpClient L173-253 · t3McpExtension L255-569
+- `mcpExtensionSource.test.ts` (820) — @effect-diagnostics nodeBuiltinImport:off -- Pi extensions run outside Effect; these tests exercise their nati
+  RequestHook L13-16 · CommandHandler L18 · SkillCommand L20-24 · InputHook L26-29 · loadHooks L31-636 · loadRequestHook L638-715 · loadInputHook L717-819
+- `mcpExtensionSource.ts` (603) — No T3 imports inside the string; resolve Pi and typebox from the user's Pi install.
+  PI_T3_MCP_EXTENSION_FILENAME L5 · T3_MCP_URL_ENV L7 · T3_MCP_BEARER_ENV L8 · T3_PI_RUNTIME_MODE_ENV L9 · T3_PI_MCP_EXTENSION_PATH_ENV L10 · PI_T3_SERVICE_TIER_COMMAND L11-13 · PI_FILE_CHANGE_TOOLS L14 · PI_T3_MCP_EXTENSION_SOURCE L16-21 · RuntimeMode L34 · JsonValue L36 · JsonRpcResponse L38-42 · McpTool L44-50 · env L52-55 · runtimeMode L57-68 · toolInputSummary L69-80 · parseSseOrJson L82-95 · jsonSchemaToTypebox L97-109 · ModelContent L111-113 · mcpModelContent L115-143 · mcpScriptResult L145-149 · mcpOutputSchema L151-162 · isMcpToolError L164-171 · createMcpClient L173-253 · t3McpExtension L255-602
 - `mcpInjection.test.ts` (209)
 - `mcpInjection.ts` (325)
   PI_ARGUMENTS_WITH_VALUES L35-57 · PiLaunchArgsResolution L81-83 · reservedPiArgument L85-92 · normalizePiBuiltInEqualsArguments L94-101 · resolvePiLaunchArgs L103-160 · bearerTokenFromAuthorizationHeader L162-164 · normalizedPiPath L166-168 · hasExplicitExtension L170-180 · withoutExplicitExtensions L182-195 · withoutToolSelectionArgs L197-221 · piT3McpExtensionDestPath L223-225 · materializePiT3McpExtension L227-247 · buildPiRpcLaunch L249-324

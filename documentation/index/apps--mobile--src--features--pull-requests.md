@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestEditParams L23-33 · PullRequestEditScreen L35-201
 - `PullRequestEntryRow.tsx` (18)
   PullRequestEntryRow L4-17
-- `PullRequestFiles.tsx` (527)
-  useChangedFiles L46-66 · ChangedFiles L68 · loadingRowCount L70-72 · describeFiles L74-111 · FileRowSkeleton L170-188 · FileFilterMenu L190-214 · NoVisibleFiles L216-234 · FilesFooter L236-262 · ChangeBreakdownLine L264-288 · usePullRequestFilesSection L289-380 · DirectoryRow L382-410 · PullRequestFilesSheet L411-526
+- `PullRequestFiles.tsx` (580)
+  useChangedFiles L47-73 · ChangedFiles L75 · loadingRowCount L77-79 · describeFiles L81-125 · FileRowSkeleton L184-202 · FileFilterMenu L204-240 · NoVisibleFiles L242-276 · FilesFooter L278-304 · ChangeBreakdownLine L306-330 · usePullRequestFilesSection L331-422 · DirectoryRow L424-452 · PullRequestFilesSheet L453-579
 - `PullRequestFilterSearchScreen.test.tsx` (108)
 - `PullRequestFilterSearchScreen.tsx` (194)
   PullRequestFilterSearchParams L31-41 · PullRequestFilterSearchScreen L58-193
@@ -37,8 +37,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestLabelDot L4-11
 - `PullRequestLabelsScreen.tsx` (194)
   PullRequestLabelsScreen L35-193
-- `PullRequestListFilters.tsx` (510)
-  choices L64-70 · ProjectOrder L72-76 · useProjectsInSidebarOrder L114-120 · PullRequestFilterMenu L122-132 · usePullRequestListFilters L133-423 · PullRequestListFilters L425-509
+- `PullRequestListFilters.tsx` (453)
+  choices L57-63 · PullRequestFilterMenu L65-75 · usePullRequestListFilters L76-366 · PullRequestListFilters L368-452
 - `PullRequestListRow.tsx` (264)
   ListRowLabel L37-55 · PullRequestListRow L57-263
 - `PullRequestMarkdown.tsx` (268)
@@ -57,8 +57,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useActionSubmission L29-60 · PullRequestReviewSheet L71-299
 - `PullRequestReviewersScreen.tsx` (404)
   PullRequestReviewersScreen L66-403
-- `PullRequestRouteScreen.tsx` (1543)
-  usePullRequestActivityRows L153-215 · PullRequestIdentity L217-300 · PullRequestLabels L302-353 · PullRequestOverview L355-410 · usePullRequestToolbarHeight L414-417 · PullRequestRouteScreen L419-1010 · PullRequestFileRouteProps L1012-1018 · PullRequestFileRouteScreen L1020-1035 · PullRequestFileRouteContent L1037-1542
+- `PullRequestRouteScreen.tsx` (1600)
+  usePullRequestActivityRows L153-215 · PullRequestIdentity L217-300 · PullRequestLabels L302-353 · PullRequestOverview L355-410 · usePullRequestToolbarHeight L414-417 · PullRequestRouteScreen L419-1010 · PullRequestFileRouteProps L1012-1018 · PullRequestFileRouteScreen L1020-1035 · PullRequestFileRouteContent L1037-1599
 - `PullRequestSearchSheet.tsx` (48) — A searchable picker over a pull request list or a pull request.
   PullRequestSearchSheet L10-47
 - `PullRequestSectionHeading.tsx` (7)
@@ -117,10 +117,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `pullRequestEnvironmentFallback.test.ts` (59)
 - `pullRequestEnvironmentFallback.ts` (50)
   PullRequestEnvironmentTarget L4-9 · pullRequestFallbackEnvironment L11-49
-- `pullRequestFileFilters.test.ts` (83)
-  patch L6-82
-- `pullRequestFileFilters.ts` (36)
-  filterPullRequestTestFiles L4-23 · shownPatchIndices L24-35
+- `pullRequestFileFilters.test.ts` (113)
+  patch L11-112
+- `pullRequestFileFilters.ts` (57)
+  keepFiles L4-15 · filterPullRequestTestFiles L17-26 · viewedFilePaths L27-35 · filterPullRequestViewedFiles L37-44 · shownPatchIndices L45-56
 - `pullRequestFileJump.test.ts` (26)
 - `pullRequestFileJump.ts` (27) — The changed-files sheet hands its pick to the diff screen beneath it. Picking the file the
   Listener L4 · requestPullRequestFileJump L9-16 · subscribePullRequestFileJump L18-26
@@ -183,10 +183,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   environment L34-49 · setup L51-150
 - `usePullRequestEnvironmentFallback.ts` (24)
   usePullRequestEnvironmentFallback L11-23
-- `usePullRequestFileFilter.ts` (36)
-  useHideTestFilesPreference L9-23 · usePullRequestFileFilter L25-35
-- `usePullRequestFilesViewed.ts` (94)
-  usePullRequestFilesViewed L20-93
+- `usePullRequestFileFilter.ts` (86)
+  useHideTestFilesPreference L16-30 · usePullRequestFileFilter L32-85
+- `usePullRequestFilesViewed.ts` (102)
+  usePullRequestFilesViewed L20-101
 - `usePullRequestList.test.tsx` (139)
   setup L74-138
 - `usePullRequestList.ts` (422)

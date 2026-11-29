@@ -8,39 +8,39 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/files/
 
-- `AttachmentFilePreview.browser.test.tsx` (2829) — Prepare the real worker before tests; Vite's worker transform adds a large inline source map.
-  planningPdf L1972-2005 · nextPdfLoad L2006-2243 · officeWorkerReply L2245-2828
+- `AttachmentFilePreview.browser.test.tsx` (3036) — Prepare the real worker before tests; Vite's worker transform adds a large inline source map.
+  planningPdf L2179-2212 · nextPdfLoad L2213-2450 · officeWorkerReply L2452-3035
 - `AttachmentFilePreview.office.browser.test.tsx` (1139) — The real source view highlights through a worker pool; the text it receives is what matters here.
   expandedWordFixture L483-1138
-- `AttachmentFilePreview.tsx` (530)
-  blobKey L73-77 · ReadOnlySourcePreview L79-85 · renderedToggleLabel L87-98 · AttachmentFilePreview L100-529
+- `AttachmentFilePreview.tsx` (537)
+  blobKey L74-78 · ReadOnlySourcePreview L80-86 · renderedToggleLabel L88-99 · AttachmentFilePreview L101-536
 - `AudioPreview.tsx` (213)
   AudioPreviewUnmountContext L10-12 · AudioPreviewProps L14-24 · AudioPreview L26-32 · StandardAudioPreview L34-70 · audioTime L72-74 · AudioChip L76-212
 - `BinaryFilePreview.tsx` (19)
   BinaryFilePreview L7-18
-- `BinaryViewer.tsx` (451) — oxlint-disable react/no-array-index-key -- Read-only cells retain their database row and column positions.
-  Archive L37 · Database L38 · Rows L39 · ArchiveFile L57-97 · BinaryViewer L99-450
+- `BinaryViewer.tsx` (463) — oxlint-disable react/no-array-index-key -- Read-only cells retain their database row and column positions.
+  Archive L39 · Database L40 · Rows L41 · ArchiveFile L59-99 · BinaryViewer L101-462
 - `BrowserDocumentFrame.browser.test.tsx` (456)
 - `BrowserDocumentFrame.tsx` (477)
   isPdfPreviewFile L79-80 · PdfDocument L85-107 · PdfDocumentRevision L108-153 · BrowserDocumentFrame L154-193 · FileDocumentRevision L195-198 · FileDocumentFrames L200-205 · FileDocument L217-302 · HtmlRenderDocument L303-476
-- `ChunkedMarkdown.tsx` (297)
-  ChunkItem L34-45 · findScopedFragmentTarget L47-57 · ChunkedMarkdown L58-296
-- `DelimitedTablePreview.tsx` (16)
-  DelimitedTablePreview L5-15
-- `DocumentPages.tsx` (164)
-  sanitizeDocumentHtml L9-75 · documentColors L77-82 · DocumentPages L84-163
+- `ChunkedMarkdown.tsx` (300)
+  ChunkItem L35-46 · findScopedFragmentTarget L48-58 · ChunkedMarkdown L59-299
+- `DelimitedTablePreview.tsx` (17)
+  DelimitedTablePreview L5-16
+- `DocumentPages.tsx` (167)
+  sanitizeDocumentHtml L9-78 · documentColors L80-85 · DocumentPages L87-166
 - `EpubMediaDialog.tsx` (81)
   EpubMediaDialog L6-80
-- `EpubNarration.tsx` (146)
-  EpubNarration L7-145
+- `EpubNarration.tsx` (157)
+  EpubNarration L7-156
 - `EpubViewer.tsx` (314)
   Book L29 · PageResponse L30 · goToAnchor L32-35 · ReadingFrame L37-168 · EpubViewer L170-313
 - `FileBreadcrumbs.tsx` (357)
   FileBreadcrumbsProps L34-46 · pathLabel L48-50 · BreadcrumbLabel L52-72 · BreadcrumbMenuContent L74-226 · FolderContentsMenu L228-276 · FolderBreadcrumb L278-304 · FileBreadcrumbs L305-356
-- `FileBrowserPanel.browser.test.tsx` (523)
-  findTreeRow L55-61 · findTreeScroller L63-71 · isTreeRowInView L73-82 · sizedContainer L84-88 · withDirectoryListing L90-522
-- `FileBrowserPanel.tsx` (766)
-  FileBrowserPanelProps L55-68 · treePath L70-72 · RefreshFilesButton L74-92 · FileSearchField L94-136 · buildTreeEntries L138-168 · FileBrowserPanel L171-765
+- `FileBrowserPanel.browser.test.tsx` (557)
+  findTreeRow L55-61 · findTreeScroller L63-71 · isTreeRowInView L73-82 · sizedContainer L84-88 · withDirectoryListing L90-556
+- `FileBrowserPanel.tsx` (778)
+  FileBrowserPanelProps L56-70 · treePath L72-74 · RefreshFilesButton L76-94 · FileSearchField L96-138 · buildTreeEntries L140-170 · FileBrowserPanel L173-777
 - `FileExplorerPane.browser.test.tsx` (46)
 - `FileExplorerPane.tsx` (117) — A persisted, resizable file-tree column; fills the row when resizing is disabled.
   FileExplorerPane L17-116
@@ -48,11 +48,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FileMarkdownPreview L8-41
 - `FilePasswordPrompt.tsx` (49)
   FilePasswordPrompt L7-48
-- `FilePreviewPanel.browser.test.tsx` (1443)
-  setup L186-209 · markdownPreview L211-223 · filePreview L225-252 · documentPreview L254-263 · deepActiveElement L265-921 · withAppCss L923-928 · sized L930-1129 · withPreviewAppCss L1131-1136 · opened L1138-1442
-- `FilePreviewPanel.test.ts` (1318)
-- `FilePreviewPanel.tsx` (2173)
-  FilePreviewPanelProps L154-175 · FilePostRender L185-189 · WorkspaceImagePreview L191-246 · HtmlPreviewFrame L248-253 · WorkspaceBrowserPreview L275-370 · WorkspacePdfSaveAction L372-412 · WorkspaceVideoPreview L414-469 · WorkspaceAudioPreview L471-522 · WorkspaceDocumentPreview L524-581 · clampFileLine L583-595 · updateFileLinkReveal L597-610 · FileRevealState L617-628 · useFileLineReveal L632-860 · FileEditor L869 · editableFileContents L871-882 · EditableFileSurfaceProps L884-897 · FileSelectionOverride L899-902 · EditableFileSurface L904-1178 · selectRenderedContentOnSelectAll L1180-1197 · RenderedMarkdownSurface L1199-1246 · renderedToggleLabel L1248-1259 · initialExplorerOpen L1261-1268 · FilePreviewPanel L1270-1284 · FilePreviewPanelContent L1286-2002 · largeFileResource L2003-2023 · LargeFileActions L2024-2087 · WorkspaceLargeTextPreview L2089-2172
+- `FilePreviewPanel.browser.test.tsx` (2228)
+  setup L214-239 · markdownPreview L241-253 · filePreview L255-282 · documentPreview L284-293 · deepActiveElement L295-1273 · stubWordDocumentWorker L1275-1522 · withAppCss L1524-1529 · sized L1531-1730 · withPreviewAppCss L1732-1737 · opened L1739-2227
+- `FilePreviewPanel.test.ts` (1749)
+- `FilePreviewPanel.tsx` (2190)
+  FilePreviewPanelProps L155-176 · FilePostRender L186-190 · WorkspaceImagePreview L192-247 · HtmlPreviewFrame L249-254 · withRefreshRevision L276-284 · WorkspaceBrowserPreview L286-383 · WorkspacePdfSaveAction L385-425 · WorkspaceVideoPreview L427-482 · WorkspaceAudioPreview L484-535 · WorkspaceDocumentPreview L537-594 · clampFileLine L596-608 · updateFileLinkReveal L610-623 · FileRevealState L630-641 · useFileLineReveal L645-873 · FileEditor L882 · editableFileContents L884-895 · EditableFileSurfaceProps L897-910 · FileSelectionOverride L912-915 · EditableFileSurface L917-1191 · RenderedMarkdownSurface L1193-1239 · renderedToggleLabel L1241-1252 · initialExplorerOpen L1254-1261 · FilePreviewPanel L1263-1277 · FilePreviewPanelContent L1279-2020 · largeFileResource L2021-2041 · LargeFileActions L2042-2105 · WorkspaceLargeTextPreview L2107-2189
 - `FontFilePreview.tsx` (14)
   FontFilePreview L7-13
 - `FontViewer.tsx` (107)
@@ -61,42 +61,42 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   InlineAudioPreview L8-60
 - `LargeFilePreview.tsx` (126)
   LargeFilePreview L19-41 · estimatedLines L45-50 · FullTextPreview L52-73 · MarkdownText L75-91 · CopyText L93-108 · PlainViewer L110-125
-- `LargeTextViewer.tsx` (320)
-  firstScreen L19-35 · Meta L37 · firstScreenState L39-59 · rememberFirstScreen L62-67 · LargeTextViewer L69-319
+- `LargeTextViewer.tsx` (381)
+  firstScreen L22-39 · Meta L41 · firstScreenState L43-63 · rememberFirstScreen L66-71 · LargeTextViewer L73-380
 - `MermaidFilePreview.tsx` (14)
   MermaidFilePreview L7-13
 - `MermaidViewer.tsx` (38) — Mermaid lays out DOM before sanitizing its SVG. Refuse resource and config
   MermaidViewer L7-37
-- `NotebookPreview.tsx` (229) — oxlint-disable react/no-array-index-key -- Notebook cells and outputs retain their saved source order.
-  NotebookSource L24-34 · NotebookPreview L36-228
+- `NotebookPreview.tsx` (249) — oxlint-disable react/no-array-index-key -- Notebook cells and outputs retain their saved source order.
+  notebookCellFileName L30-37 · NotebookSource L39-49 · NotebookPreview L51-248
 - `OfficeFilePreview.tsx` (20)
   OfficeFilePreview L8-19
-- `OfficeViewer.tsx` (387) — oxlint-disable react/no-array-index-key -- Spreadsheet rows and columns retain their source positions.
-  Workbook L31 · readOfficeFile L35-58 · OfficeViewer L60-73 · ExtendedOfficeViewer L75-386
+- `OfficeViewer.tsx` (389) — oxlint-disable react/no-array-index-key -- Spreadsheet rows and columns retain their source positions.
+  Workbook L31 · readOfficeFile L35-58 · OfficeViewer L60-73 · ExtendedOfficeViewer L75-388
 - `OpenXmlOfficeViewer.tsx` (172)
   readOfficeFile L17-40 · OfficeViewer L42-171
-- `PdfViewer.browser.test.tsx` (401) — Vite serves the worker module through its transform with an inline source map (6.8 MB for
-  setup L20-51 · testPdf L52-400
-- `PdfViewer.tsx` (663)
-  PdfPosition L44-45 · PdfLink L48-53 · pdfLinkPage L54-61 · PdfViewState L63-68 · PdfPage L70-243 · PdfViewer L245-662
+- `PdfViewer.browser.test.tsx` (441) — Vite serves the worker module through its transform with an inline source map (6.8 MB for
+  setup L21-52 · testPdf L53-440
+- `PdfViewer.tsx` (670)
+  PdfPosition L49-50 · PdfLink L53-58 · pdfLinkPage L59-66 · PdfViewState L68-73 · PdfPage L75-248 · PdfViewer L250-669
 - `PreviewImage.tsx` (19)
   PreviewImage L7-18
-- `PreviewImageContent.browser.test.tsx` (57)
-  png L7-56
-- `PreviewImageContent.tsx` (147)
-  PreviewImageContent L9-146
+- `PreviewImageContent.browser.test.tsx` (104)
+  png L16-103
+- `PreviewImageContent.tsx` (149)
+  PreviewImageContent L10-148
 - `ProjectFilePicker.logic.test.ts` (95)
   pathsForQuery L5-94
 - `ProjectFilePicker.logic.ts` (98)
   PROJECT_FILE_PICKER_RESULT_LIMIT L4 · ProjectFilePickerMatch L6-11 · fileName L13-17 · findMatchIndices L18-49 · groupMatchRanges L51-66 · getProjectFilePickerMatches L67-97
 - `ProjectFilePicker.tsx` (174)
   ProjectFilePickerProps L23-25 · HighlightedFuzzyText L27-48 · getEmptyStateMessage L50-63 · EmptyProjectFilePicker L65-82 · OpenProjectFilePicker L84-163 · ProjectFilePicker L165-173
-- `ReadOnlySourcePreview.browser.test.tsx` (290) — The pool starts its workers before showing any code, which can outlast a cold CI browser.
-  copiedText L21-289
-- `ReadOnlySourcePreview.tsx` (138) — The diff surface fades a file in as it mounts; a preview appears at once, as the editable view does.
-  ReadOnlySourcePreview L21-137
-- `VirtualTablePreview.tsx` (921) — oxlint-disable react/no-array-index-key -- Positions identify source rows and columns.
-  VirtualTablePreview L14-181 · RowPage L182-268 · ScrollModel L270-274 · logicalScrollTop L276-286 · pendingEndAt L288-293 · PendingReveal L295-299 · pendingRevealAt L301-305 · ScaledRows L307-711 · CachedRowHeight L724-727 · RowCellCandidate L729-735 · estimateUpperLines L736-784 · collectRowHeightCandidates L786-813 · measureProbeEntries L815-839 · measureRowsFullHeight L841-894 · sameRowCells L896-902 · sameRowHeightMap L904-913 · columnLabel L915-920
+- `ReadOnlySourcePreview.browser.test.tsx` (327) — The pool starts its workers before showing any code, which can outlast a cold CI browser.
+  copiedText L21-326
+- `ReadOnlySourcePreview.tsx` (169)
+  isEditableElement L14-19 · isEditableTarget L21-23 · isEditableOrSearchTarget L25-34 · ReadOnlySourcePreview L41-168
+- `VirtualTablePreview.tsx` (950) — oxlint-disable react/no-array-index-key -- Positions identify source rows and columns.
+  VirtualTablePreview L15-208 · RowPage L209-297 · ScrollModel L299-303 · logicalScrollTop L305-315 · pendingEndAt L317-322 · PendingReveal L324-328 · pendingRevealAt L330-334 · ScaledRows L336-740 · CachedRowHeight L753-756 · RowCellCandidate L758-764 · estimateUpperLines L765-813 · collectRowHeightCandidates L815-842 · measureProbeEntries L844-868 · measureRowsFullHeight L870-923 · sameRowCells L925-931 · sameRowHeightMap L933-942 · columnLabel L944-949
 - `archiveImageUrl.test.ts` (16)
 - `archiveImageUrl.ts` (21) — A URL an `<img>` can show for an image taken out of an archive. SVG uses a data: URL, which
   archiveImageUrl L8-20
@@ -108,17 +108,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BINARY_PREVIEW_MAX_BYTES L10 · SQLITE_PAGE_SIZE L11 · formatArchiveModifiedDate L13-24 · ArchiveEntry L26-31 · ArchiveRowOrder L33 · compareArchiveRows L36-40 · BinaryWorkerRequest L42-46 · BinaryWorkerResult L48-54
 - `decodeImagePreview.ts` (41)
   decodeImagePreview L9-40
-- `documentPreviewXml.ts` (185) — `text` and `attrs` hold decoded values: escaped text is decoded once, CDATA stays literal.
-  XmlNode L10-15 · OrderedXml L16 · escape L17-22 · parseXml L45-136 · find L137-145 · text L146-152 · archivePath L153-169 · previewImageSize L170-173 · imageFits L175-177 · repeat L179-184
+- `documentPreviewXml.ts` (186) — `text` and `attrs` hold decoded values: escaped text is decoded once, CDATA stays literal.
+  XmlNode L10-15 · OrderedXml L16 · escape L17-22 · parseXml L46-137 · find L138-146 · text L147-153 · archivePath L154-170 · previewImageSize L171-174 · imageFits L176-178 · repeat L180-185
 - `epubMedia.test.ts` (117)
 - `epubMedia.ts` (161)
   mediaTime L3-21 · mediaFragment L28-40 · vttTime L42-53 · ttmlCaptions L55-160
-- `epubPreview.ts` (936)
-  readXmlText L181-190 · readChapter L192-237 · localPath L239-244 · dimensions L246-250 · viewport L252-259 · svgViewport L261-272 · toBase64 L274-279 · openEpub L284-935
+- `epubPreview.ts` (944)
+  readXmlText L183-192 · readChapter L194-239 · localPath L241-246 · dimensions L248-252 · viewport L254-261 · svgViewport L263-274 · toBase64 L276-281 · openEpub L286-943
 - `epubSource.ts` (83)
   epubSource L5-25 · prepareEpubDocument L27-48 · expandMathFences L50-82
-- `extendedDocumentPreview.ts` (705)
-  base64ImageFits L28-40 · htmlImagesFit L41-48 · imageData L49-60 · reserveMarkup L63-66 · boundedMarkup L67-70 · odfListStart L71-76 · odfHtml L77-228 · openDocument L229-331 · record L332-336 · notebookText L337-347 · tracebackLines L348-356 · openNotebook L357-414 · openRtf L457-704
+- `extendedDocumentPreview.ts` (917)
+  base64ImageFits L25-37 · htmlImagesFit L38-45 · imageData L46-57 · reserveMarkup L60-63 · boundedMarkup L64-67 · odfListStart L68-77 · odfStyleHidden L78-93 · odfFieldHidden L94-102 · odfHtml L103-298 · withoutOdsDrawings L299-308 · odsCellText L309-316 · odsColumnRunEnd L317-321 · openDocument L322-484 · record L485-489 · notebookText L490-500 · tracebackLines L501-509 · openNotebook L510-578 · openRtf L621-916
 - `fileCommentAnnotations.ts` (71)
   FileCommentAnnotationEntry L5-11 · FileCommentAnnotationGroup L13-15 · FileCommentLineAnnotation L17 · nextFileCommentId L21-24 · normalizeFileCommentRange L26-34 · formatFileCommentRange L36-44 · remapFileCommentAnnotations L46-64 · promptFileCommentEntries L65-70
 - `fileContentRevision.test.ts` (12)
@@ -145,8 +145,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L18-261
 - `fileSaveSessions.ts` (179)
   FileSaveTarget L15-19 · FilePendingListener L21 · FileSaveSessionDeps L23-34 · FileSaveSession L36-51 · createFileSaveSessions L52-133 · fileSaveKey L135-137 · useFileSaveSession L165-174 · changeFileSaveSession L176-178
-- `fileSurfaceChrome.tsx` (153)
-  FILE_SURFACE_SUBHEADER_CLASS L11-12 · FILE_LINK_REVEAL_ATTRIBUTE L14 · FILE_LINK_REVEAL_UNSAFE_CSS L16-60 · FileSurfaceAction L62-102 · FileSurfaceNotice L104-113 · FileSurfaceLoading L115-129 · FileSurfaceFailure L131-152
+- `fileSurfaceChrome.tsx` (182)
+  FILE_SURFACE_SUBHEADER_CLASS L11-12 · FILE_LINK_REVEAL_ATTRIBUTE L14 · FILE_LINK_REVEAL_UNSAFE_CSS L16-60 · FileSurfaceAction L62-102 · FileSurfaceNotice L104-113 · FileSurfaceLoading L115-129 · FileSurfaceFailure L131-152 · isScopedSelectAllEvent L154-168 · selectRenderedContentOnSelectAll L169-181
 - `fileTreeDragMention.test.ts` (56)
 - `fileTreeDragMention.ts` (86)
   FileTreeDragTransfer L6-8 · FileTreeDragStartEvent L10-13 · FileTreeDragMentionHost L15-18 · FileTreeDragMentionController L20-25 · createFileTreeDragMentionController L35-85
@@ -163,12 +163,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `imageDecode.browser.test.ts` (53)
 - `imageDecode.worker.ts` (227)
   validateTiffMetadata L5-44 · dimensions L46-49 · validateHeif L51-86 · validateLzw L87-116 · validateTiffStrips L118-156 · decode L158-226
-- `largeText.worker.test.ts` (51)
-  openWorker L6-50
-- `largeText.worker.ts` (223)
-  reply L19-21 · meta L22-31 · at L32-34 · set L35-38 · read L39-56 · page L57-75 · open L76-222
-- `largeTextProtocol.ts` (28) — Browsers stop laying out an element near 33.5M px. Rendered Markdown measured about 22 px per
-  LARGE_TEXT_MAX_BYTES L2 · LARGE_TEXT_MAX_ROWS L3 · LARGE_TEXT_MAX_COLUMNS L4 · PREVIEW_PAGE_ROWS L5-7 · RENDERED_MAX_LINES L8-10 · FULL_TEXT_MAX_BYTES L11 · TextPreviewRequest L12-15 · TextPreviewResult L16-27
+- `largeText.worker.test.ts` (83)
+  openWorker L10-82
+- `largeText.worker.ts` (222)
+  reply L19-21 · meta L22-31 · at L32-34 · set L35-38 · read L39-56 · page L57-75 · open L76-221
+- `largeTextProtocol.ts` (35) — Browsers stop laying out an element near 33.5M px. Rendered Markdown measured about 22 px per
+  LARGE_TEXT_MAX_BYTES L2 · LARGE_TEXT_MAX_ROWS L3 · LARGE_TEXT_MAX_COLUMNS L4 · PREVIEW_PAGE_ROWS L5-7 · RENDERED_MAX_LINES L8-10 · FULL_TEXT_MAX_BYTES L11 · TextPreviewRequest L12-22 · TextPreviewResult L23-34
 - `loadFileAncestors.test.ts` (27)
   queuedLoader L4-26
 - `loadFileAncestors.ts` (16) — The loader owns deduplication and the shared request cap, including other tree loads.
@@ -183,8 +183,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Hash L15 · invalid L17-19 · unsupported L21-23 · wrongPassword L25-27 · uint32 L29-33 · equal L35-40 · pad L42-46 · passwordHash L48-60 · base64 L62-69 · agileParameters L71-86 · agileDecrypt L88-171 · standardDecrypt L173-209 · decryptOffice L211-222
 - `officePreview.worker.ts` (101)
   reply L14-16 · handle L17-96
-- `officePreviewProtocol.ts` (91) — Workbook settings used by the preview worker.
-  OFFICE_PREVIEW_MAX_BYTES L5 · OFFICE_PREVIEW_MAX_ROWS L6 · OFFICE_PREVIEW_MAX_COLUMNS L7-9 · WorkbookView L10-15 · OfficeWorkerRequest L17-21 · NotebookCell L23-27 · EpubLocation L29 · EpubNarrationCue L30-35 · EpubPage L36-45 · OfficeWorkerResult L47-90
+- `officePreviewProtocol.ts` (94) — Workbook settings used by the preview worker.
+  OFFICE_PREVIEW_MAX_BYTES L5 · OFFICE_PREVIEW_MAX_ROWS L6 · OFFICE_PREVIEW_MAX_COLUMNS L7-9 · WorkbookView L10-15 · OfficeWorkerRequest L17-21 · NotebookCell L23-27 · EpubLocation L29 · EpubNarrationCue L30-35 · EpubPage L36-45 · OfficeWorkerResult L47-93
 - `openDocumentEncryption.ts` (150)
   unsupported L15-17 · invalid L19-21 · decode L23-30 · inflate L32-52 · unlockOpenDocument L54-149
 - `pdfDocument.ts` (51)
@@ -212,10 +212,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   readBoundedDocument L3-28
 - `sourceSelection.ts` (302) — The rows the virtualizer has mounted, as offsets into the file's text.
   Point L1-4 · Ends L6-11 · Mounted L12-19 · lineStarts L20-24 · sameRange L26-34 · rowOf L36-46 · SourceSelection L47-301
-- `useDirectoryEntries.browser.test.tsx` (316)
-  setup L55-255 · ReconnectProbe L257-315
-- `useDirectoryEntries.ts` (230)
-  useDirectoryEntries L14-229
+- `useDirectoryEntries.browser.test.tsx` (356)
+  setup L55-295 · ReconnectProbe L297-355
+- `useDirectoryEntries.ts` (231)
+  useDirectoryEntries L14-230
 - `useEditableAfterHighlight.ts` (47)
   needsWorkerHighlight L11-26 · useEditableAfterHighlight L27-46
 - `useFileDownload.test.ts` (49)
@@ -226,12 +226,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `OfficePages.tsx` (202) — oxlint-disable react/no-array-index-key -- A page keeps its ordinal throughout incremental layout.
   PageSize L13-17 · PaintPage L18-23 · OfficePages L25-118 · OfficePage L120-201
-- `Presentation.tsx` (175) — oxlint-disable react/no-unstable-nested-components -- These callbacks return overlays, and are invoked as rend
-  Opened L16 · Presentation L17-174
+- `Presentation.tsx` (182) — oxlint-disable react/no-unstable-nested-components -- These callbacks return overlays, and are invoked as rend
+  Opened L17 · Presentation L18-181
 - `Spreadsheet.tsx` (780)
   Client L43 · Opened L44-49 · Spreadsheet L50-168 · SpreadsheetGrid L170-779
-- `WordDocument.tsx` (212) — oxlint-disable react/no-array-index-key -- Text spans retain their order within an immutable page.
-  Opened L20-24 · WordDocument L26-148 · WordTextLayer L150-211
+- `WordDocument.tsx` (218) — oxlint-disable react/no-array-index-key -- Text spans retain their order within an immutable page.
+  Opened L20-24 · WordDocument L26-154 · WordTextLayer L156-217
 - `document.worker.ts` (52) — Adapted from opencode (MIT). Copyright (c) 2025 opencode. See LICENSE.opencode.
   required L47-51
 - `fonts.browser.test.ts` (30)
@@ -254,7 +254,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   headerHeight L22-24 · Headers L25-30 · frozenSize L31-59 · Painted L60-66 · paintCells L67-138 · shiftGrid L139-191 · trackIndex L192-199 · paintHeaders L200-264 · paintSelection L265-310 · paintHeader L312-378 · line L379-393 · sameRect L395-397
 - `sheet-protocol.ts` (105) — Adapted from opencode (MIT). Copyright (c) 2025 opencode. See LICENSE.opencode.
   SheetTab L13-15 · SheetLayout L16-27 · SheetViewport L28-35 · SheetFrameRequest L36-53 · SheetFrame L54-67 · SheetMethods L68-104
-- `sheet-resize.browser.test.ts` (422)
+- `sheet-resize.browser.test.ts` (486)
 - `sheet-sizing.ts` (34) — BetterOffice's screen geometry uses these digit advances at 96 DPI. Its
   maximumColumnWidth L1 · maximumRowHeight L2 · minimumTrackSize L3-6 · columnDigitWidth L29-33
 - `sheet-viewport.test.ts` (55)
