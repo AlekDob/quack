@@ -139,6 +139,7 @@ function ThreadNavigationSidebarPane(props: ThreadNavigationSidebarProps) {
   const {
     archiveThread,
     confirmDeleteThread,
+    deleteThread,
     settleThread,
     snoozeThread,
     unsnoozeThread,
@@ -460,6 +461,7 @@ function ThreadNavigationSidebarPane(props: ThreadNavigationSidebarProps) {
             onSelectThread={handleSelectThread}
             onOpenThreadPullRequests={handleOpenThreadPullRequests}
             onDeleteThread={confirmDeleteThread}
+            onDeleteThreadNow={deleteThread}
             onArchiveThread={archiveThread}
             onRenameThread={renameThread}
             onRegenerateThreadTitle={regenerateThreadTitle}

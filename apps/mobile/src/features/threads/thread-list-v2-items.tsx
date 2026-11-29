@@ -80,12 +80,14 @@ import {
   threadHasUnseenCompletion,
   resolveThreadListV2RowStatus,
   resolveThreadListV2Status,
+  resolveThreadListV2MailSwipe,
   resolveThreadListV2SwipeActions,
   layoutThreadListV2RowMenuActions,
   threadListV2RowAccessibilityLabel,
   type ThreadListV2Status,
 } from "./threadListV2";
 import { QueuedMessageIcon } from "./queued-message-icon";
+import { ThreadUnreadDot } from "./thread-unread-dot";
 import { shouldRecedeThreadRow } from "./thread-row-emphasis";
 import { ThreadSearchMatchExcerpt } from "./thread-search-match";
 import {
@@ -166,13 +168,6 @@ const STATUS_LABEL_BY_STATUS: Partial<Record<ThreadListV2Status, StatusLabel>> =
     iconTintClassName: "accent-warning-foreground",
   },
 };
-const DONE_STATUS_LABEL: StatusLabel = {
-  label: msg("Done", { $context: "thread status, turn finished" }),
-  icon: "checkmark.circle",
-  className: "text-adaptive-emerald-700-300",
-  iconTintClassName: "accent-adaptive-emerald-700-300",
-};
-
 // DM Sans has no tabular figures, so a ticking timer in it reflows the row every second.
 const TABULAR_DURATION_STYLE = {
   fontFamily: Platform.OS === "ios" ? "System" : "sans-serif",
@@ -782,6 +777,8 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
     pr: ThreadPrPresentation,
   ) => void;
   readonly onDeleteThread: (thread: EnvironmentThreadShell) => void;
+  /** Quack: swipe-to-delete, without the confirmation. */
+  readonly onDeleteThreadNow: (thread: EnvironmentThreadShell) => void;
   readonly onNewThreadOnBranch: (thread: EnvironmentThreadShell) => void;
   readonly onRenameThread: (thread: EnvironmentThreadShell) => void;
   readonly onRegenerateThreadTitle: (thread: EnvironmentThreadShell) => void;
@@ -832,6 +829,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
     onSelectThread,
     onOpenThreadPullRequests,
     onDeleteThread,
+    onDeleteThreadNow,
     onRenameThread,
     onRegenerateThreadTitle,
     onNewThreadOnBranch,
@@ -882,12 +880,12 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   const workingLabel = STATUS_LABEL_BY_STATUS[status];
   const showsWoke = status === "ready" && props.wokeAt !== null;
   const statusEntry =
-    (status === "working" && workingLabel !== undefined && thread.goal?.status === "active"
+    status === "working" && workingLabel !== undefined && thread.goal?.status === "active"
       ? {
           ...workingLabel,
           label: msg("Goal", { $context: "thread status, working toward a goal" }),
         }
-      : workingLabel) ?? (isUnread ? DONE_STATUS_LABEL : undefined);
+      : workingLabel;
   const statusLabel = statusEntry && {
     ...statusEntry,
     label: statusEntry.label === null ? null : m(statusEntry.label),
@@ -923,10 +921,14 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
     },
     m,
   );
-  const rowAccessibilityLabel =
+  const hostPressureAccessibilityLabel =
     hostPressure === null
       ? baseAccessibilityLabel
       : `${baseAccessibilityLabel}, ${hostPressure.title}`;
+  // Quack: the unread dot replaces the Done label, so speak it first, like Mail.
+  const rowAccessibilityLabel = isUnread
+    ? `${gt("Unread", { $context: "thread has a reply the user has not seen" })}, ${hostPressureAccessibilityLabel}`
+    : hostPressureAccessibilityLabel;
 
   const visitThread = useAtomCommand(threadEnvironment.visit, { reportFailure: false });
   const markThreadUnread = useAtomCommand(threadEnvironment.markUnread, { reportFailure: false });
@@ -1385,16 +1387,131 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   );
   const canSwipe =
     canOperateThread || (triageOnly && TRIAGE_MENU_ACTION_IDS.has(swipeActions.primary));
+  // Quack: Mail-style swipes. Left: More (the old swipe actions) + Delete; right: read/unread.
+  const mailSwipe = resolveThreadListV2MailSwipe({
+    canOperate: canOperateThread,
+    unread: isUnread,
+    canMarkUnread: thread.latestRun?.completedAt != null && threadCanArchive(thread.runtime),
+  });
+  const handleDeleteNow = useCallback(() => onDeleteThreadNow(thread), [onDeleteThreadNow, thread]);
+  const handleToggleRead = useCallback(() => {
+    if (mailSwipe.leading === "mark-read") {
+      void visitThread({
+        environmentId: thread.environmentId,
+        input: {
+          threadId: thread.id,
+          visitedAt: new Date(toServerClock(thread.environmentId, Date.now())).toISOString(),
+        },
+      });
+    } else if (mailSwipe.leading === "mark-unread") {
+      void markThreadUnread({
+        environmentId: thread.environmentId,
+        input: { threadId: thread.id },
+      });
+    }
+  }, [mailSwipe.leading, markThreadUnread, thread.environmentId, thread.id, visitThread]);
+  const leadingSwipeAction = useMemo(
+    () =>
+      mailSwipe.leading === null
+        ? undefined
+        : mailSwipe.leading === "mark-read"
+          ? {
+              accessibilityLabel: gt("Mark {title} as read", { title: thread.title }),
+              icon: "envelope.open" as const,
+              label: gt("Read", { $context: "swipe action that marks a thread as read" }),
+              onPress: handleToggleRead,
+            }
+          : {
+              accessibilityLabel: gt("Mark {title} as unread", { title: thread.title }),
+              icon: "envelope.badge" as const,
+              label: gt("Unread", { $context: "swipe action that marks a thread as unread" }),
+              onPress: handleToggleRead,
+            },
+    [gt, handleToggleRead, mailSwipe.leading, thread.title],
+  );
+  const moreSwipeAction = useMemo(
+    () => ({
+      accessibilityLabel: gt("More actions for {title}", { title: thread.title }),
+      icon: "ellipsis" as const,
+      label: gt("More", { $context: "swipe action that opens more thread actions" }),
+      tone: "secondary" as const,
+      menu: {
+        actions: [
+          { id: swipeActions.primary, title: primaryAction.label, image: primaryAction.icon },
+          ...(secondaryAction === null
+            ? []
+            : [
+                {
+                  id: "snooze",
+                  title: secondaryAction.label,
+                  image: "clock",
+                  subactions: snoozePresetActions,
+                },
+              ]),
+        ],
+        onPressAction: handleMenuAction,
+      },
+      // A full swipe runs the old primary action when Delete is not offered.
+      onPress: primaryAction.onPress,
+    }),
+    [
+      gt,
+      handleMenuAction,
+      primaryAction,
+      secondaryAction,
+      snoozePresetActions,
+      swipeActions.primary,
+      thread.title,
+    ],
+  );
   const swipeAccessibilityHint = !canSwipe
     ? gt("Opens the thread")
-    : secondaryAction === null
-      ? primaryAction.swipeHint
-      : primaryAction.swipeSnoozeHint;
+    : !mailSwipe.delete
+      ? secondaryAction === null
+        ? primaryAction.swipeHint
+        : primaryAction.swipeSnoozeHint
+      : mailSwipe.leading === "mark-read"
+        ? gt(
+            "Opens the thread. Swipe left to delete or for more actions. Swipe right to mark as read.",
+          )
+        : mailSwipe.leading === "mark-unread"
+          ? gt(
+              "Opens the thread. Swipe left to delete or for more actions. Swipe right to mark as unread.",
+            )
+          : gt("Opens the thread. Swipe left to delete or for more actions.");
+  // VoiceOver users reach the swipe actions here.
+  const swipeAccessibilityActions = [
+    ...(mailSwipe.delete
+      ? [
+          {
+            name: "delete",
+            label: gt("Delete", { $context: "verb, swipe action that deletes a thread" }),
+          },
+        ]
+      : []),
+    ...(leadingSwipeAction
+      ? [{ name: "toggleRead", label: leadingSwipeAction.accessibilityLabel }]
+      : []),
+  ];
+  const handleRowAccessibilityAction = (event: {
+    readonly nativeEvent: { readonly actionName: string };
+  }) => {
+    if (event.nativeEvent.actionName === "openPullRequests") handleOpenPullRequests();
+    if (event.nativeEvent.actionName === "dismissWoke") handleAcknowledgeWoke();
+    if (event.nativeEvent.actionName === "hostPressure" && hostPressure) {
+      showThreadHostPressureNote(hostPressure);
+    }
+    if (event.nativeEvent.actionName === "delete") handleDeleteNow();
+    if (event.nativeEvent.actionName === "toggleRead") handleToggleRead();
+  };
 
   const titleTextInset = props.project ? projectIconSize + 8 : 0;
   const cardContent = (
     <>
       <View className="flex-row items-start gap-2">
+        {isUnread ? (
+          <ThreadUnreadDot sidebarPane={sidebarPane} in="content" centerY={titleLineHeight / 2} />
+        ) : null}
         {props.project ? (
           <View className="justify-center" style={{ height: titleLineHeight }}>
             <ProjectFavicon
@@ -1667,14 +1784,8 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
         accessibilityLabel={rowAccessibilityLabel}
         accessibilityRole="button"
         accessibilityState={{ selected }}
-        accessibilityActions={rowAccessibilityActions}
-        onAccessibilityAction={(event) => {
-          if (event.nativeEvent.actionName === "openPullRequests") handleOpenPullRequests();
-          if (event.nativeEvent.actionName === "dismissWoke") handleAcknowledgeWoke();
-          if (event.nativeEvent.actionName === "hostPressure" && hostPressure) {
-            showThreadHostPressureNote(hostPressure);
-          }
-        }}
+        accessibilityActions={[...rowAccessibilityActions, ...swipeAccessibilityActions]}
+        onAccessibilityAction={handleRowAccessibilityAction}
         onPress={() => {
           close();
           selectThread();
@@ -1701,6 +1812,8 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
         accessibilityLabel={rowAccessibilityLabel}
         accessibilityRole="button"
         accessibilityState={{ selected }}
+        accessibilityActions={swipeAccessibilityActions}
+        onAccessibilityAction={handleRowAccessibilityAction}
         className={rowAppearance.className}
         onPress={() => {
           close();
@@ -1715,6 +1828,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
             sidebarPane && "px-3",
           )}
         >
+          {isUnread ? <ThreadUnreadDot sidebarPane={sidebarPane} in="padded" /> : null}
           {props.project ? (
             <View className="opacity-40">
               <ProjectFavicon
@@ -1797,14 +1911,16 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
         compactActions={variant === "slim"}
         containerStyle={rowAppearance.swipeContainerStyle}
         enableTrackpadSwipe
-        fullSwipeAction="primary"
+        fullSwipeAction={mailSwipe.delete ? "delete" : "primary"}
         fullSwipeWidth={props.fullSwipeWidth ?? windowWidth - 32}
+        leadingAction={leadingSwipeAction}
         listAnimatesLayout
-        onDelete={handleDelete}
+        onDelete={handleDeleteNow}
         onSwipeableClose={props.onSwipeableClose}
         onSwipeableWillOpen={props.onSwipeableWillOpen}
-        primaryAction={primaryAction}
-        secondaryAction={secondaryAction}
+        primaryAction={moreSwipeAction}
+        // Undefined is the built-in Delete; null leaves More alone.
+        secondaryAction={mailSwipe.delete ? undefined : null}
         resetKey={`${thread.environmentId}:${thread.id}:${variant}:${snoozedRow}:${thread.settledAt}:${thread.unsettledAt}:${thread.snoozedUntil}:${thread.pinnedAt}`}
         simultaneousWith={props.simultaneousSwipeGesture}
         threadTitle={thread.title}

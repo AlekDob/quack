@@ -38,6 +38,7 @@ import {
   getThreadListV2OrderedSection,
   layoutThreadListV2RowMenuActions,
   resolveThreadListV2SnoozeMenuSelection,
+  resolveThreadListV2MailSwipe,
   resolveThreadListV2SwipeActions,
   resolveThreadListV2SnoozePresets,
   resolveThreadListV2RowStatus,
@@ -353,6 +354,23 @@ describe("threadListV2RowAccessibilityLabel", () => {
         snoozeWakeLabel: "in 2h",
       }),
     ).toBe("Fix login, in 2h, Codex");
+  });
+});
+
+describe("resolveThreadListV2MailSwipe", () => {
+  it("offers Delete and toggles read only when the user can operate the thread", () => {
+    expect(
+      resolveThreadListV2MailSwipe({ canOperate: true, unread: true, canMarkUnread: true }),
+    ).toEqual({ delete: true, leading: "mark-read" });
+    expect(
+      resolveThreadListV2MailSwipe({ canOperate: true, unread: false, canMarkUnread: true }),
+    ).toEqual({ delete: true, leading: "mark-unread" });
+    expect(
+      resolveThreadListV2MailSwipe({ canOperate: true, unread: false, canMarkUnread: false }),
+    ).toEqual({ delete: true, leading: null });
+    expect(
+      resolveThreadListV2MailSwipe({ canOperate: false, unread: true, canMarkUnread: true }),
+    ).toEqual({ delete: false, leading: null });
   });
 });
 

@@ -248,6 +248,8 @@ function confirmThreadDeletion(
 export function useThreadListActions(): {
   readonly archiveThread: (thread: EnvironmentThreadShell) => Promise<boolean>;
   readonly confirmDeleteThread: (thread: EnvironmentThreadShell) => void;
+  /** Quack: swipe-to-delete, without the confirmation (like Mail). */
+  readonly deleteThread: (thread: EnvironmentThreadShell) => void;
   readonly settleThread: (thread: EnvironmentThreadShell) => Promise<boolean>;
   readonly snoozeThread: (thread: EnvironmentThreadShell, snoozedUntil: string) => Promise<boolean>;
   readonly unsnoozeThread: (thread: EnvironmentThreadShell) => Promise<boolean>;
@@ -856,6 +858,9 @@ export function useThreadListActions(): {
     confirmDeleteThread: useStableCallback((thread: EnvironmentThreadShell) =>
       confirmDeleteThread(liveThread(thread)),
     ),
+    deleteThread: useStableCallback((thread: EnvironmentThreadShell) => {
+      void executeAction("delete", liveThread(thread));
+    }),
     settleThread: useStableCallback((thread: EnvironmentThreadShell) =>
       settleThread(liveThread(thread)),
     ),

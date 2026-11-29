@@ -95,6 +95,7 @@ export function HomeRouteScreen() {
   const {
     archiveThread,
     confirmDeleteThread,
+    deleteThread,
     settleThread,
     snoozeThread,
     unsnoozeThread,
@@ -194,6 +195,7 @@ export function HomeRouteScreen() {
           onAddConnection={() => openSettings(navigation, "SettingsEnvironmentNew")}
           onArchiveThread={archiveThread}
           onDeleteThread={confirmDeleteThread}
+          onDeleteThreadNow={deleteThread}
           onSettleThread={settleThread}
           onSnoozeThread={snoozeThread}
           onUnsnoozeThread={unsnoozeThread}

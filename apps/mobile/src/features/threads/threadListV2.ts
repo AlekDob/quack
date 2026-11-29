@@ -131,6 +131,22 @@ export function resolveThreadListV2SwipeActions(input: {
   };
 }
 
+/**
+ * Quack: Mail-style swipes. Left shows More plus Delete (a full swipe deletes) when the user may
+ * operate the thread; right toggles read. Triage-only rows keep More alone.
+ */
+export function resolveThreadListV2MailSwipe(input: {
+  readonly canOperate: boolean;
+  readonly unread: boolean;
+  readonly canMarkUnread: boolean;
+}): { readonly delete: boolean; readonly leading: "mark-read" | "mark-unread" | null } {
+  if (!input.canOperate) return { delete: false, leading: null };
+  return {
+    delete: true,
+    leading: input.unread ? "mark-read" : input.canMarkUnread ? "mark-unread" : null,
+  };
+}
+
 // Nested keeps iOS menus short: UIKit scrolls a taller menu, and that scroll
 // cancels press-drag-release selection.
 export function layoutThreadListV2RowMenuActions(
