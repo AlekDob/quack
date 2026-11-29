@@ -48,9 +48,14 @@ const textLeaves = (v, inText = true, key) => {
 const skeleton = (v, inText = true, key) => {
   if (typeof v === "string") return inText ? null : v;
   if (Array.isArray(v))
-    return v.filter((x) => typeof x !== "string").map((x) => JSON.stringify(skeleton(x))).sort();
+    return v
+      .filter((x) => typeof x !== "string")
+      .map((x) => JSON.stringify(skeleton(x)))
+      .sort();
   if (v && typeof v === "object")
-    return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, skeleton(x, isText(k, key), k)]));
+    return Object.fromEntries(
+      Object.entries(v).map(([k, x]) => [k, skeleton(x, isText(k, key), k)]),
+    );
   return v;
 };
 
@@ -66,7 +71,7 @@ const icuArgs = (text) => {
     return text.slice(start, i).trim();
   };
   const parseText = () => {
-    while (i < text.length && text[i] !== "}") (text[i++] === "{" ? parseArg() : null);
+    while (i < text.length && text[i] !== "}") text[i++] === "{" ? parseArg() : null;
   };
   const parseArg = () => {
     const name = readUntil(",}");
@@ -91,12 +96,19 @@ const placeholderSignature = (v) => {
   const all = texts.join("\u0000");
   // Other T3 services keep their name; only "T3 Code" becomes "Quack".
   const services = all.match(/T3 (Connect|Chat)/g)?.length ?? 0;
-  return JSON.stringify([texts.flatMap(icuArgs).sort(), services, all.split("{").length, all.split("}").length]);
+  return JSON.stringify([
+    texts.flatMap(icuArgs).sort(),
+    services,
+    all.split("{").length,
+    all.split("}").length,
+  ]);
 };
 
 const entryProblem = (source, target) => {
-  if (Array.isArray(source) !== Array.isArray(target) || typeof source !== typeof target) return "type changed";
-  if (JSON.stringify(skeleton(source)) !== JSON.stringify(skeleton(target))) return "structure changed";
+  if (Array.isArray(source) !== Array.isArray(target) || typeof source !== typeof target)
+    return "type changed";
+  if (JSON.stringify(skeleton(source)) !== JSON.stringify(skeleton(target)))
+    return "structure changed";
   if (placeholderSignature(source) !== placeholderSignature(target)) return "placeholders changed";
   return null;
 };
@@ -116,22 +128,38 @@ const batchProblems = (batch, result) => {
 // One headless CLI call, no tools, no MCP, no saved session: it only has to return JSON.
 const runClaude = (input) =>
   new Promise((resolve, reject) => {
-    const args = ["-p", "--model", MODEL, "--output-format", "json", "--system-prompt", SYSTEM_PROMPT,
-      "--tools", "", "--strict-mcp-config", "--no-session-persistence"];
+    const args = [
+      "-p",
+      "--model",
+      MODEL,
+      "--output-format",
+      "json",
+      "--system-prompt",
+      SYSTEM_PROMPT,
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--no-session-persistence",
+    ];
     const child = spawn("claude", args, { cwd: os.tmpdir(), stdio: ["pipe", "pipe", "pipe"] });
     let out = "";
     let err = "";
     child.stdout.on("data", (d) => (out += d));
     child.stderr.on("data", (d) => (err += d));
     child.on("error", reject);
-    child.on("close", (code) => (code === 0 ? resolve(out) : reject(new Error(`claude exited ${code}: ${err || out}`))));
+    child.on("close", (code) =>
+      code === 0 ? resolve(out) : reject(new Error(`claude exited ${code}: ${err || out}`)),
+    );
     child.stdin.end(JSON.stringify(input, null, 1));
   });
 
 const parseReply = (raw) => {
   const reply = JSON.parse(raw);
   if (reply.is_error) throw new Error(`claude error: ${reply.result}`);
-  const text = String(reply.result).trim().replace(/^```(?:json)?\s*/, "").replace(/\s*```$/, "");
+  const text = String(reply.result)
+    .trim()
+    .replace(/^```(?:json)?\s*/, "")
+    .replace(/\s*```$/, "");
   return JSON.parse(text);
 };
 
@@ -152,7 +180,9 @@ const translateBatch = async (batch, label) => {
 };
 
 const chunk = (list, size) =>
-  Array.from({ length: Math.ceil(list.length / size) }, (_, i) => list.slice(i * size, i * size + size));
+  Array.from({ length: Math.ceil(list.length / size) }, (_, i) =>
+    list.slice(i * size, i * size + size),
+  );
 
 // Small worker pool: CLI calls are slow, but too many at once hit rate limits.
 const runPool = async (tasks, limit) => {
@@ -170,7 +200,11 @@ const runPool = async (tasks, limit) => {
 
 // Keys in en.json order; keys en.json no longer has are dropped (i18n-check requires parity).
 const writeCatalog = (file, source, target) => {
-  const ordered = Object.fromEntries(Object.keys(source).filter((k) => k in target).map((k) => [k, target[k]]));
+  const ordered = Object.fromEntries(
+    Object.keys(source)
+      .filter((k) => k in target)
+      .map((k) => [k, target[k]]),
+  );
   fs.writeFileSync(file, `${JSON.stringify(ordered, null, 2)}\n`);
   return Object.keys(ordered).length;
 };
@@ -184,17 +218,23 @@ const translateApp = async (name, options) => {
   const batches = chunk(todo, BATCH_SIZE).slice(0, options.limitBatches);
   console.log(`${name}: ${todo.length} keys to translate, running ${batches.length} batches`);
   const failed = [];
-  await runPool(batches.map((keys, i) => async () => {
-    const label = `${name} batch ${i + 1}/${batches.length}`;
-    try {
-      Object.assign(target, await translateBatch(Object.fromEntries(keys.map((k) => [k, source[k]])), label));
-      writeCatalog(file, source, target); // save progress so a crash does not lose finished batches
-      console.log(`${label} ok`);
-    } catch (error) {
-      failed.push(label);
-      console.error(error.message);
-    }
-  }), CONCURRENCY);
+  await runPool(
+    batches.map((keys, i) => async () => {
+      const label = `${name} batch ${i + 1}/${batches.length}`;
+      try {
+        Object.assign(
+          target,
+          await translateBatch(Object.fromEntries(keys.map((k) => [k, source[k]])), label),
+        );
+        writeCatalog(file, source, target); // save progress so a crash does not lose finished batches
+        console.log(`${label} ok`);
+      } catch (error) {
+        failed.push(label);
+        console.error(error.message);
+      }
+    }),
+    CONCURRENCY,
+  );
   const total = writeCatalog(file, source, target);
   console.log(`${name}: it.json has ${total}/${Object.keys(source).length} keys`);
   return failed;
