@@ -83,6 +83,7 @@ import {
   resolveThreadListV2MailSwipe,
   resolveThreadListV2SwipeActions,
   layoutThreadListV2RowMenuActions,
+  threadListV2PreviewText,
   threadListV2RowAccessibilityLabel,
   type ThreadListV2Status,
 } from "./threadListV2";
@@ -752,6 +753,28 @@ export const ThreadListV2PendingRow = memo(function ThreadListV2PendingRow(props
   );
 });
 
+/** Quack: Mail's two-line preview under the title, in the secondary color. */
+function ThreadListV2Preview(props: {
+  readonly text: string;
+  readonly selected: boolean;
+  readonly className?: string;
+  readonly style?: ComponentProps<typeof Text>["style"];
+}) {
+  return (
+    <Text
+      className={cn(
+        "text-sm",
+        props.selected ? selectedThreadRowColors.mutedForegroundClassName : "text-foreground-muted",
+        props.className,
+      )}
+      numberOfLines={2}
+      style={props.style}
+    >
+      {props.text}
+    </Text>
+  );
+}
+
 export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   readonly thread: EnvironmentThreadShell;
   readonly variant: "card" | "slim";
@@ -873,6 +896,12 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   const sidebarPane = props.pane === "sidebar";
   const selected = props.selected === true;
   const rowAppearance = getThreadListV2RowAppearance(theme, sidebarPane, selected);
+  // Quack: Mail-style preview of the latest message; the iPad sidebar stays compact.
+  const latestVisibleMessage = thread.source.latestVisibleMessage;
+  const preview = useMemo(
+    () => (sidebarPane ? null : threadListV2PreviewText(latestVisibleMessage)),
+    [latestVisibleMessage, sidebarPane],
+  );
 
   const rawStatus = resolveThreadListV2Status(thread);
   const status = resolveThreadListV2RowStatus(thread);
@@ -904,6 +933,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   const baseAccessibilityLabel = threadListV2RowAccessibilityLabel(
     {
       title: thread.title,
+      preview,
       variant,
       woke: showsWoke,
       // Working and waiting rows show only an icon and a duration, so name them for speech.
@@ -1527,13 +1557,13 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
         <Text
           className={cn(
             "flex-1 text-base",
-            !recede && "font-t3-medium",
+            !recede && (sidebarPane ? "font-t3-medium" : "font-t3-semibold"),
             selected
               ? selectedThreadRowColors.foregroundClassName
               : rowAppearance.foregroundClassName,
             isRegeneratingTitle && "opacity-55",
           )}
-          numberOfLines={2}
+          numberOfLines={preview ? 1 : 2}
           onTextLayout={
             Platform.OS === "android"
               ? ({ nativeEvent }) => {
@@ -1643,6 +1673,14 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
           )}
         </View>
       </View>
+      {preview ? (
+        <ThreadListV2Preview
+          className="mt-0.5"
+          text={preview}
+          selected={selected}
+          style={{ paddingLeft: titleTextInset }}
+        />
+      ) : null}
       {props.searchMatch ? (
         <View className="mt-1" style={{ paddingLeft: titleTextInset }}>
           <ThreadSearchMatchExcerpt
@@ -1868,6 +1906,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
                 {providerNameLabel}
               </Text>
             ) : null}
+            {preview ? <ThreadListV2Preview text={preview} selected={selected} /> : null}
             {props.searchMatch ? (
               <ThreadSearchMatchExcerpt
                 sidebar={sidebarPane}

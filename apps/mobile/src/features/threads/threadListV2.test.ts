@@ -45,6 +45,7 @@ import {
   resolveThreadListV2Status,
   resolveThreadListV2WokeAt,
   threadListV2ListItemsAreEqual,
+  threadListV2PreviewText,
   threadListV2RowAccessibilityLabel,
   threadListV2ShowMoreAccessibilityLabel,
   threadHasUnseenCompletion,
@@ -354,6 +355,38 @@ describe("threadListV2RowAccessibilityLabel", () => {
         snoozeWakeLabel: "in 2h",
       }),
     ).toBe("Fix login, in 2h, Codex");
+  });
+});
+
+describe("threadListV2PreviewText", () => {
+  it("turns the latest message into one plain line", () => {
+    expect(
+      threadListV2PreviewText({
+        text: "## Done\n\n- Fixed **login** in `auth.ts`\n> see [the PR](https://x.y/1)\n```ts\nok()\n```",
+      }),
+    ).toBe("Done Fixed login in auth.ts see the PR ok()");
+  });
+
+  it("leaves no preview for a missing or blank message", () => {
+    expect(threadListV2PreviewText(null)).toBeNull();
+    expect(threadListV2PreviewText({ text: " \n ``` " })).toBeNull();
+  });
+
+  it("is spoken right after the title", () => {
+    expect(
+      threadListV2RowAccessibilityLabel({
+        title: "Fix login",
+        preview: "Fixed it",
+        variant: "card",
+        woke: false,
+        statusLabel: undefined,
+        timeLabel: "5m",
+        snoozeWakeLabel: undefined,
+        providerNameLabel: null,
+        hasQueuedMessages: false,
+        regeneratingTitle: false,
+      }),
+    ).toBe("Fix login, Fixed it, 5m");
   });
 });
 

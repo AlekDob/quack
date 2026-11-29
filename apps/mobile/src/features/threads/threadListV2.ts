@@ -331,6 +331,8 @@ export function threadListV2ShowMoreAccessibilityLabel(
 export function threadListV2RowAccessibilityLabel(
   input: {
     readonly title: string;
+    /** Quack: the Mail-style preview line, spoken right after the title. */
+    readonly preview?: string | null;
     readonly variant: "card" | "slim";
     readonly woke: boolean;
     readonly statusLabel: string | undefined;
@@ -351,6 +353,7 @@ export function threadListV2RowAccessibilityLabel(
         : (input.statusLabel ?? input.timeLabel);
   return [
     input.title,
+    input.preview ?? null,
     meta,
     input.providerNameLabel,
     input.hasQueuedMessages ? resolve(msg("messages queued to send")) : null,
@@ -358,6 +361,26 @@ export function threadListV2RowAccessibilityLabel(
   ]
     .filter((part) => part !== null)
     .join(", ");
+}
+
+// Long messages only need their first lines; cap the regex work per row render.
+const PREVIEW_SOURCE_MAX_LENGTH = 400;
+
+/**
+ * Quack: the latest message as one plain-text line for the Mail-style preview.
+ * Strips the common markdown marks cheaply (no parser: rows render often); null when empty.
+ */
+export function threadListV2PreviewText(message: { readonly text: string } | null): string | null {
+  if (message === null) return null;
+  const text = message.text
+    .slice(0, PREVIEW_SOURCE_MAX_LENGTH)
+    .replace(/```[^\n]*/g, "")
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/^[ \t]*(?:#{1,6}[ \t]+|>[ \t]?|[-*+][ \t]+|\d+[.)][ \t]+)/gm, "")
+    .replace(/\*\*|__|~~|`/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return text.length > 0 ? text : null;
 }
 
 /** Row status: a failure the user has already opened settles to ready, like Done. */
