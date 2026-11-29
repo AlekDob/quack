@@ -43,7 +43,7 @@ import { SidebarUpdateArchitectureWarning, SidebarUpdatePill } from "./SidebarUp
 import { PullRequestGlyph } from "~/components/pullRequest/pullRequestIcons";
 import { observeResize } from "~/lib/observeResize";
 import { SharedTooltipTrigger } from "../ui/shared-tooltip";
-import { QuackLogo } from "~/astro/QuackLogo";
+import { QuackLogo } from "~/duck/QuackLogo";
 
 export const SidebarChromeHeader = memo(function SidebarChromeHeader({
   isElectron,
@@ -80,7 +80,7 @@ export const SidebarChromeHeader = memo(function SidebarChromeHeader({
       <div className="relative z-10 flex h-8 min-w-0 flex-1 flex-wrap content-start items-center gap-x-2 overflow-hidden py-0.5">
         <div className="flex shrink-0 items-center gap-1">
           <SidebarBrand onBackdrop={backdropVariant !== null} />
-          {/* Quack: the rocket mark next to the wordmark. */}
+          {/* Quack: the duck mark next to the wordmark. */}
           <QuackLogo />
           {isElectron ? (
             <div className="hidden items-center md:flex">

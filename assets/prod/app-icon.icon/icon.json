@@ -7,8 +7,8 @@
       "layers": [
         {
           "glass": false,
-          "image-name": "rocket.png",
-          "name": "Rocket"
+          "image-name": "duck.png",
+          "name": "Duck"
         }
       ],
       "shadow": {
