@@ -105,6 +105,11 @@ import { useWorkspaceTabs } from "../layout/workspace/WorkspaceTabsContext";
 import { HostPressureBanner } from "./HostPressureBanner";
 import { ThreadListFilters } from "./ThreadListFilters";
 import { deriveHomeEmptyState } from "./home-empty-state";
+import {
+  endThreadSelection,
+  syncThreadSelectionVisible,
+  useThreadSelecting,
+} from "./thread-selection-store";
 
 interface HomeScreenProps {
   /** Whether this list is the one on screen; see `useHomeRouteVisible`. */
@@ -460,6 +465,23 @@ export function HomeScreen(props: HomeScreenProps) {
     onSelectThread(thread);
   };
   useThreadJumpShortcuts(threadListV2Items, selectThread, props.onSelectPendingTask);
+  // Quack: Edit mode follows the rows on screen, and ends when the list hides or unmounts.
+  const selecting = useThreadSelecting();
+  const visibleThreads = useMemo(
+    () =>
+      threadListV2Items.flatMap((item) => (item.type === "v2-thread" ? [item.item.thread] : [])),
+    [threadListV2Items],
+  );
+  // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- mirrors the rows into the selection store, for Select All and to drop threads that left the list
+  useEffect(() => {
+    if (selecting && props.visible) syncThreadSelectionVisible(visibleThreads);
+  }, [selecting, props.visible, visibleThreads]);
+  // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- ends the store's Edit mode when the list hides
+  useEffect(() => {
+    if (!props.visible) endThreadSelection();
+  }, [props.visible]);
+  // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- ends the store's Edit mode on unmount
+  useEffect(() => endThreadSelection, []);
   // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- reads the list's visible range after commit to enable swipe gestures on those rows
   useEffect(() => {
     if (swipeEnabled) activateVisibleRows(threadListV2Items);

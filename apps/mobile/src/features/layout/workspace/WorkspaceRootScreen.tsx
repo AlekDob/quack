@@ -37,6 +37,7 @@ import {
   useWorkspaceTabs,
 } from "./WorkspaceTabsContext";
 import { WorkspaceToolbar } from "./WorkspaceToolbar";
+import { useThreadSelectionCount } from "../../home/thread-selection-store";
 import {
   WORKSPACE_DOCK,
   workspaceDockBottomClearance,
@@ -136,6 +137,12 @@ function WorkspaceRootContent() {
                 : 16
               : WORKSPACE_DOCK.height + WORKSPACE_DOCK.bottomGap + 16);
   const context = { ...workspace, bottomClearance };
+  // Quack: Mail-style Edit mode titles the thread list "N selected"; its toolbar owns the left items.
+  const selectionCount = useThreadSelectionCount();
+  const selectionTitle =
+    selectionCount !== null && !settingsOpen && state.selectedTab === "threads"
+      ? gt("{count, plural, one {# selected} other {# selected}}", { count: selectionCount })
+      : null;
 
   return (
     <WorkspaceTabsContext value={context}>
@@ -147,15 +154,18 @@ function WorkspaceRootContent() {
             width,
             sidebarNavigation,
             enabled.length,
+            selectionTitle,
           ]}
           options={{
-            title: settingsOpen
-              ? gt("Settings")
-              : enabled.length
-                ? m(TAB_TITLES[state.selectedTab])
-                : gt("Navigation", {
-                    $context: "screen title when every navigation tab is hidden",
-                  }),
+            title:
+              selectionTitle ??
+              (settingsOpen
+                ? gt("Settings")
+                : enabled.length
+                  ? m(TAB_TITLES[state.selectedTab])
+                  : gt("Navigation", {
+                      $context: "screen title when every navigation tab is hidden",
+                    })),
             headerShown: true,
             headerTransparent: NATIVE_LIQUID_GLASS_SUPPORTED,
             headerStyle: NATIVE_LIQUID_GLASS_SUPPORTED
@@ -165,11 +175,12 @@ function WorkspaceRootContent() {
             ...(enabled.length === 0
               ? { headerSearchBarOptions: undefined, unstable_headerRightItems: () => [] }
               : {}),
-            unstable_headerLeftItems: () => [],
+            ...(selectionTitle === null ? { unstable_headerLeftItems: () => [] } : {}),
             // Beside a detail column the tab bar names the tab and the detail header the page,
             // so the sidebar keeps the brand.
             headerTitle:
-              sidebarNavigation || (!settingsOpen && workspaceUsesColumns(state.selectedTab))
+              selectionTitle === null &&
+              (sidebarNavigation || (!settingsOpen && workspaceUsesColumns(state.selectedTab)))
                 ? renderHeaderTitle
                 : undefined,
           }}

@@ -89,6 +89,14 @@ import {
 } from "./threadListV2";
 import { QueuedMessageIcon } from "./queued-message-icon";
 import { ThreadUnreadDot } from "./thread-unread-dot";
+import { ThreadSelectionCircle } from "./thread-selection-circle";
+import { threadSelectionKey } from "../home/thread-selection";
+import {
+  beginThreadSelection,
+  toggleThreadSelected,
+  useThreadSelected,
+  useThreadSelecting,
+} from "../home/thread-selection-store";
 import { shouldRecedeThreadRow } from "./thread-row-emphasis";
 import { ThreadSearchMatchExcerpt } from "./thread-search-match";
 import {
@@ -1001,6 +1009,9 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
     setBoundIdentity(rowIdentity);
     setCustomSnoozeOpen(false);
   }
+  // Quack: Mail-style Edit mode. Per-row selectors, so a toggle re-renders only its row.
+  const selecting = useThreadSelecting();
+  const checked = useThreadSelected(rowIdentity);
   const handleSnooze = useCallback(
     (snoozedUntil: string) => onSnoozeThread(thread, snoozedUntil),
     [onSnoozeThread, thread],
@@ -1166,6 +1177,16 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
             },
           ]
         : []),
+      // Quack: Mail's Select; the iOS list owns the Edit-mode toolbar.
+      ...(Platform.OS === "ios"
+        ? [
+            {
+              id: "select",
+              title: gt("Select", { $context: "verb, starts selecting threads" }),
+              image: "checkmark.circle",
+            },
+          ]
+        : []),
       { id: "copy-thread", title: gt("Copy thread"), image: "text.bubble" },
       { id: "copy-thread-id", title: gt("Copy thread ID"), image: "doc.on.doc" },
       ...(canShareWithGuest
@@ -1266,6 +1287,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   const handleMenuAction = useCallback(
     ({ nativeEvent }: { readonly nativeEvent: { readonly event: string } }) => {
       if (nativeEvent.event === "new-thread-on-branch") onNewThreadOnBranch(thread);
+      if (nativeEvent.event === "select") beginThreadSelection(threadSelectionKey(thread));
       if (nativeEvent.event === "settle") handleSettle();
       if (nativeEvent.event === "unsettle") handleUnsettle();
       if (nativeEvent.event === "unsnooze") handleUnsnooze();
@@ -1810,6 +1832,30 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   ) : (
     cardContent
   );
+  const selectionCircle = selecting ? <ThreadSelectionCircle checked={checked} /> : null;
+  // The gap matches the leading padding, so the unread dot sits between circle and text.
+  const cardBody = selecting ? (
+    <View className={cn("flex-row items-center", sidebarPane ? "gap-3" : "gap-5")}>
+      {selectionCircle}
+      <View className="min-w-0 flex-1">{fadedCardContent}</View>
+    </View>
+  ) : (
+    fadedCardContent
+  );
+  const handleRowPress = (close: () => void) => {
+    if (selecting) {
+      toggleThreadSelected(rowIdentity);
+      return;
+    }
+    close();
+    selectThread();
+  };
+  const rowAccessibility = selecting
+    ? {
+        accessibilityHint: gt("Selects or deselects the thread"),
+        accessibilityState: { selected: checked },
+      }
+    : { accessibilityHint: swipeAccessibilityHint, accessibilityState: { selected } };
 
   const rowContent = (close: () => void) =>
     variant === "card" ? (
@@ -1818,23 +1864,21 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
         interactionClassName={rowAppearance.interactionClassName}
         interactionOpacity={rowAppearance.interactionOpacity}
         className={rowAppearance.className}
-        accessibilityHint={swipeAccessibilityHint}
+        {...rowAccessibility}
         accessibilityLabel={rowAccessibilityLabel}
         accessibilityRole="button"
-        accessibilityState={{ selected }}
-        accessibilityActions={[...rowAccessibilityActions, ...swipeAccessibilityActions]}
+        accessibilityActions={
+          selecting ? undefined : [...rowAccessibilityActions, ...swipeAccessibilityActions]
+        }
         onAccessibilityAction={handleRowAccessibilityAction}
-        onPress={() => {
-          close();
-          selectThread();
-        }}
+        onPress={() => handleRowPress(close)}
         style={rowAppearance.cardStyle}
       >
         {sidebarPane ? (
-          fadedCardContent
+          cardBody
         ) : (
           <View>
-            <View className={THREAD_LIST_V2_ROW_CONTENT_CLASS_NAME}>{fadedCardContent}</View>
+            <View className={THREAD_LIST_V2_ROW_CONTENT_CLASS_NAME}>{cardBody}</View>
             {THREAD_LIST_V2_ROW_DIVIDERS && props.showTrailingDivider !== false ? (
               <View className="ml-5 h-px bg-border-subtle" />
             ) : null}
@@ -1846,17 +1890,13 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
         key={`${thread.environmentId}:${thread.id}`}
         interactionClassName={rowAppearance.interactionClassName}
         interactionOpacity={rowAppearance.interactionOpacity}
-        accessibilityHint={swipeAccessibilityHint}
+        {...rowAccessibility}
         accessibilityLabel={rowAccessibilityLabel}
         accessibilityRole="button"
-        accessibilityState={{ selected }}
-        accessibilityActions={swipeAccessibilityActions}
+        accessibilityActions={selecting ? undefined : swipeAccessibilityActions}
         onAccessibilityAction={handleRowAccessibilityAction}
         className={rowAppearance.className}
-        onPress={() => {
-          close();
-          selectThread();
-        }}
+        onPress={() => handleRowPress(close)}
         style={rowAppearance.style}
       >
         <View
@@ -1866,6 +1906,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
             sidebarPane && "px-3",
           )}
         >
+          {selectionCircle}
           {isUnread ? <ThreadUnreadDot sidebarPane={sidebarPane} in="padded" /> : null}
           {props.project ? (
             <View className="opacity-40">
@@ -1935,7 +1976,8 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
       </RowPressable>
     );
 
-  if (!canSwipe)
+  // Edit mode drops the swipe actions and the long-press menu; a tap toggles the row.
+  if (!canSwipe || selecting)
     return <View style={rowAppearance.swipeContainerStyle}>{rowContent(() => {})}</View>;
 
   return (

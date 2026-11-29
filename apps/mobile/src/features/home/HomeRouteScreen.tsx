@@ -34,6 +34,7 @@ import {
 } from "./homeThreadList";
 import { usePendingTaskListActions } from "./usePendingTaskListActions";
 import { useThreadListActions } from "./useThreadListActions";
+import { endThreadSelection } from "./thread-selection-store";
 import { useWorkspaceTabs } from "../layout/workspace/WorkspaceTabsContext";
 import { openSettings } from "../settings/settings-navigation";
 import { useSelectWorkspaceTab } from "../layout/workspace/useSelectWorkspaceTab";
@@ -117,9 +118,18 @@ export function HomeRouteScreen() {
   );
   const {
     options: listOptions,
-    setSelectedEnvironmentId,
-    setSelectedProjectKey,
+    setSelectedEnvironmentId: setListEnvironmentId,
+    setSelectedProjectKey: setListProjectKey,
   } = useHomeListOptions(availableEnvironmentIds);
+  // Quack: a new filter ends the thread list's Edit mode, like switching mailboxes in Mail.
+  const setSelectedEnvironmentId = (id: Parameters<typeof setListEnvironmentId>[0]) => {
+    endThreadSelection();
+    setListEnvironmentId(id);
+  };
+  const setSelectedProjectKey = (key: Parameters<typeof setListProjectKey>[0]) => {
+    endThreadSelection();
+    setListProjectKey(key);
+  };
   const selectedEnvironmentId = listOptions.selectedEnvironmentId;
   const projectScopes = useMemo(
     () =>

@@ -22,6 +22,8 @@ import { shouldRestoreNativeSearch } from "./workspace-tabs-state";
 import { useFloatingWorkspaceTabs, useSidebarWorkspaceTabs } from "./useSystemWorkspaceTabBar";
 import { WorkspaceTabToolbarButtons } from "./WorkspaceSectionToolbar";
 import { useWorkspaceCompose } from "./useWorkspaceCompose";
+import { ThreadSelectionToolbar } from "../../home/ThreadSelectionToolbar";
+import { beginThreadSelection, useThreadSelecting } from "../../home/thread-selection-store";
 
 const SEARCH_LABELS = {
   threads: msg("Search threads"),
@@ -56,6 +58,9 @@ export function WorkspaceToolbar(props: {
   // The Settings list takes the selected tab's place, so search follows it.
   const selectedTab = workspace.settingsOpen ? "settings" : workspace.state.selectedTab;
   const tab = workspace.state.tabs[selectedTab];
+  // Quack: Mail-style Edit mode swaps the thread list's bar items for the selection ones.
+  const threadList = selectedTab === "threads";
+  const selecting = useThreadSelecting() && threadList;
   const searchLabel = m(
     SEARCH_LABELS[selectedTab === "usage" || selectedTab === "workflows" ? "threads" : selectedTab],
   );
@@ -192,7 +197,9 @@ export function WorkspaceToolbar(props: {
         }}
       />
       {/* UIKit lays trailing items out from the edge inward. */}
-      {workspace.settingsOpen ? (
+      {selecting ? (
+        <ThreadSelectionToolbar />
+      ) : workspace.settingsOpen ? (
         <Toolbar placement="right">
           {searchButton}
           {createNativeHeaderMenu(settingsMenu)}
@@ -200,6 +207,13 @@ export function WorkspaceToolbar(props: {
       ) : (
         <Toolbar placement="right">
           {searchButton}
+          {threadList ? (
+            <Toolbar.Button
+              label={gt("Edit", { $context: "button, starts selecting threads" })}
+              accessibilityLabel={gt("Select threads")}
+              onPress={() => beginThreadSelection()}
+            />
+          ) : null}
           {nativeToolbarCompose && foldedSearch ? <Toolbar.Spacer width={8} /> : null}
           {composeButton}
           {compose === null ||
@@ -222,10 +236,12 @@ export function WorkspaceToolbar(props: {
           )}
         </Toolbar>
       )}
-      <Toolbar placement="bottom">
-        {sidebarTabs === "toolbar" ? <WorkspaceTabToolbarButtons /> : null}
-        {bottomSearch && searchVisible ? <Toolbar.SearchBarSlot /> : null}
-      </Toolbar>
+      {selecting ? null : (
+        <Toolbar placement="bottom">
+          {sidebarTabs === "toolbar" ? <WorkspaceTabToolbarButtons /> : null}
+          {bottomSearch && searchVisible ? <Toolbar.SearchBarSlot /> : null}
+        </Toolbar>
+      )}
     </>
   );
 }
