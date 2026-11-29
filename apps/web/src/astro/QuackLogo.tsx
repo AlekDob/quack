@@ -1,5 +1,5 @@
 /** The app mark next to the wordmark: a small rocket climbing at 45 degrees, one color. */
-export function AstronaveLogo() {
+export function QuackLogo() {
   return (
     <svg
       aria-hidden="true"

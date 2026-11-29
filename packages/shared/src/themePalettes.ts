@@ -917,11 +917,12 @@ export const IRIS_THEME: ThemeDefinition = {
   sidebarArtwork: true,
 };
 
-// Astronave (Studio Futuro): stock near-black/near-white neutrals, periwinkle-blue accent.
+// Quack (Studio Futuro): stock near-black/near-white neutrals, periwinkle-blue accent.
 // White on #2433ff is 7.0:1; the dark accent #4a55ff keeps white text at 5.2:1.
-const ASTRONAVE_THEME: ThemeDefinition = {
+// Quack: id stays "astronave", it is the theme saved by existing users.
+const QUACK_THEME: ThemeDefinition = {
   id: "astronave",
-  label: "Astronave",
+  label: "Quack",
   appearance: "light",
   colors: {
     ...T3_CODE_LIGHT_THEME_COLORS,
@@ -950,7 +951,7 @@ const ASTRONAVE_THEME: ThemeDefinition = {
 };
 
 export const BUILT_IN_THEMES: ReadonlyArray<ThemeDefinition> = [
-  ASTRONAVE_THEME,
+  QUACK_THEME,
   T3_CHAT_THEME,
   GROVE_THEME,
   OCEAN_THEME,

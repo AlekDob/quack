@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Nightly sync: merge pingdotgg/t3code into Astronave, refill Italian strings, check, push.
+# Nightly sync: merge pingdotgg/t3code into Quack, refill Italian strings, check, push.
 # Merge (not rebase) so origin/main history is never rewritten and the nightly push stays a fast-forward.
 set -euo pipefail
 
@@ -26,7 +26,7 @@ fi
 pnpm install --frozen-lockfile
 
 # Fill Italian keys for any new English strings upstream added.
-node scripts/astronave/translate-it.mjs
+node scripts/quack/translate-it.mjs
 
 # Cheapest checks that catch a broken merge: catalogs in sync, and typecheck of the packages we patch.
 pnpm run i18n:check

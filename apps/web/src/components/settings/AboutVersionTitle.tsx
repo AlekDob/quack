@@ -6,7 +6,7 @@ import { InlineButton } from "../ui/button";
 import { stackedThreadToast, toastManager } from "../ui/toast";
 import { SharedTooltipTrigger } from "../ui/shared-tooltip";
 
-// Astronave: MIT attribution to the upstream project, kept out of the i18n catalog on purpose.
+// Quack: MIT attribution to the upstream project, kept out of the i18n catalog on purpose.
 const UPSTREAM_URL = "https://github.com/pingdotgg/t3code";
 const UPSTREAM_CREDIT = "Basato su T3 Code (MIT)";
 

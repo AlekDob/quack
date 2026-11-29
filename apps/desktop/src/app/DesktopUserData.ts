@@ -39,6 +39,7 @@ export const resolveUserDataPath = Effect.fn("desktop.userData.resolveUserDataPa
   }) {
     const fs = yield* FileSystem.FileSystem;
     const path = yield* Path.Path;
+    // Quack: profile dir keeps the old "astronave" name so existing users keep their profile.
     const names = input.isDevelopment
       ? { current: "t3code-dev", legacy: "T3 Code (Dev)" }
       : { current: "astronave", legacy: "T3 Code (Alpha)" };

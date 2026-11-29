@@ -396,7 +396,7 @@ const make = Effect.gen(function* () {
     return claimed;
   });
 
-  // Astronave: agents other than Claude Code read AGENTS.md only from their cwd, so each new
+  // Quack: agents other than Claude Code read AGENTS.md only from their cwd, so each new
   // scratch folder gets a copy of the scratch root's one. Best-effort: never fails the launch.
   const seedScratchAgents = (root: string, folder: string) => {
     const source = path.join(root, "AGENTS.md");

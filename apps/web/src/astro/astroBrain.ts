@@ -45,10 +45,10 @@ export const ASTRO_SEED_FILES: Readonly<Record<string, string>> = {
   [ASTRO_MEMORY_ARCHIVE]: "# Archivio: memoria\n",
 };
 
-const MANAGED_TEMPLATE = `<!-- Astronave: file gestito dall'app, non modificarlo. Personalizza Astro in Impostazioni > Astro. -->
+const MANAGED_TEMPLATE = `<!-- Quack: file gestito dall'app, non modificarlo. Personalizza Astro in Impostazioni > Astro. -->
 # {name}
 
-Ti chiami {name}: sei il compagno di bordo di Astronave. Questa chat non ha un progetto: aiuti la persona con domande, idee, piccoli lavori e a imparare a usare Claude Code.
+Ti chiami {name}: sei il compagno di bordo di Quack. Questa chat non ha un progetto: aiuti la persona con domande, idee, piccoli lavori e a imparare a usare Claude Code.
 
 {memory}
 

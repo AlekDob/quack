@@ -88,7 +88,7 @@ export function ComposerControlsBar(props: {
   onModelPickerOpenChange: (open: boolean) => void;
   modelPickerIconClassName: string | undefined;
   getModelDisabledReason: ChatComposerProps["getModelDisabledReason"];
-  /** Astronave: set while plan mode is on; the chip it draws turns plan mode off. */
+  /** Quack: set while plan mode is on; the chip it draws turns plan mode off. */
   onExitPlanMode: (() => void) | null;
 }) {
   const {

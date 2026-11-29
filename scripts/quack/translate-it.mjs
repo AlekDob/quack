@@ -11,9 +11,9 @@ const ROOT = path.resolve(import.meta.dirname, "../..");
 const APPS = { web: "apps/web", desktop: "apps/desktop" };
 const BATCH_SIZE = 150;
 const CONCURRENCY = 4;
-const MODEL = process.env.ASTRONAVE_TRANSLATE_MODEL ?? "claude-sonnet-5-5";
+const MODEL = process.env.QUACK_TRANSLATE_MODEL ?? "claude-sonnet-5-5";
 
-// Style guide for Astronave: Italian-first product for beginners.
+// Style guide for Quack: Italian-first product for beginners.
 const SYSTEM_PROMPT = `You translate UI strings of a desktop code editor from English to Italian.
 Input: a JSON object {key: value}. Output: ONLY the same JSON object with every value translated. No prose, no code fences.
 Rules:
@@ -24,7 +24,7 @@ Rules:
 - Keep leading/trailing spaces and punctuation the way the source has them.
 Style: simple, friendly Italian for beginners. Use the "tu" form. Short UI labels (imperative for buttons: "Salva", "Apri"). Avoid jargon when a common Italian word works.
 Keep these well-known dev terms in English: commit, branch, push, pull, pull request, merge, worktree, diff, token, prompt, provider, repository, thread, chat, log, plugin, debug. "terminal" becomes "terminale".
-Product name: the app is "Astronave". Replace every "T3 Code" with "Astronave", and "T3" when it means this app. Keep "T3 Connect" and "T3 Chat" unchanged: they are separate services. Do not change URLs or package names (e.g. t3code, @t3tools, t3@1.2).`;
+Product name: the app is "Quack". Treat "Quack" as masculine (e.g. "Quack è aperto", "a Quack"). Replace every "T3 Code" with "Quack", and "T3" when it means this app. Keep "T3 Connect" and "T3 Chat" unchanged: they are separate services. Do not change URLs or package names (e.g. t3code, @t3tools, t3@1.2).`;
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
 const parseArgs = (argv) => ({
@@ -89,7 +89,7 @@ const icuArgs = (text) => {
 const placeholderSignature = (v) => {
   const texts = textLeaves(v);
   const all = texts.join("\u0000");
-  // Other T3 services keep their name; only "T3 Code" becomes "Astronave".
+  // Other T3 services keep their name; only "T3 Code" becomes "Quack".
   const services = all.match(/T3 (Connect|Chat)/g)?.length ?? 0;
   return JSON.stringify([texts.flatMap(icuArgs).sort(), services, all.split("{").length, all.split("}").length]);
 };

@@ -64,7 +64,7 @@ describe("planManagedWrites", () => {
 
   it("fills the name in CLAUDE.md, which imports the memory", () => {
     const claude = astroManagedText("Luna");
-    expect(claude.startsWith("<!-- Astronave:")).toBe(true);
+    expect(claude.startsWith("<!-- Quack:")).toBe(true);
     expect(claude).toContain("# Luna\n");
     expect(claude).toContain("Ti chiami Luna:");
     expect(claude).toContain("@astro/USER.md");

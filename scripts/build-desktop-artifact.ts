@@ -63,7 +63,7 @@ import { Command, Flag } from "effect/cli";
 import { ChildProcess, ChildProcessSpawner } from "effect/process";
 
 const LINUX_ICON_SIZES = [16, 22, 24, 32, 48, 64, 128, 256, 512] as const;
-const DESKTOP_APP_ID = "com.studiofuturo.astronave";
+const DESKTOP_APP_ID = "com.studiofuturo.quack";
 const APPLE_TEAM_ID_PATTERN = /^[A-Z0-9]{10}$/u;
 
 const BuildPlatform = Schema.Literals(["mac", "linux", "win"]);
@@ -983,7 +983,7 @@ interface StagePackageJson {
 }
 
 export const STAGE_INSTALL_ARGS = ["install", "--prod"] as const;
-// Astronave: "it" lets macOS hand Italian to the app, so the UI follows an Italian system.
+// Quack: "it" lets macOS hand Italian to the app, so the UI follows an Italian system.
 export const DESKTOP_ELECTRON_LANGUAGES = ["en-US", "it"] as const;
 export const DESKTOP_FILE_EXCLUSIONS = [
   // Cursor walks from argv[1] to platform assets; helpers and native addons need real paths outside ASAR.
@@ -2800,8 +2800,8 @@ export function resolvePackageManagerUserAgent(packageManager: string): string {
 
 export function resolveDesktopProductName(version: string): string {
   return resolveDesktopUpdateChannel(version) === "nightly"
-    ? "Astronave (Nightly)"
-    : (desktopPackageJson.productName ?? "Astronave");
+    ? "Quack (Nightly)"
+    : (desktopPackageJson.productName ?? "Quack");
 }
 
 export const createBuildConfig = Effect.fn("createBuildConfig")(function* (
@@ -3966,7 +3966,8 @@ const buildDesktopArtifactUnlocked = Effect.fn("buildDesktopArtifactUnlocked")(f
       ? path.join(stageAppDir, WINDOWS_SERVER_RESOURCE_SOURCE_DIR, WINDOWS_SERVER_ASAR_RESOURCE)
       : undefined;
   const stagePackageJson: StagePackageJson = {
-    // Astronave: Electron names the macOS keychain key "<name> Safe Storage"; "t3code" would reuse T3 Code's key.
+    // Quack: Electron names the macOS keychain key "<name> Safe Storage"; "t3code" would reuse T3 Code's key.
+    // Quack: keeps the old "astronave" name so existing users keep their keychain key.
     name: "astronave",
     version: appVersion,
     buildVersion: appVersion,

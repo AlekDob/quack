@@ -16,7 +16,8 @@ export function resolveDesktopBaseDir(input: {
   readonly t3Home: Option.Option<string>;
 }): string {
   return Option.getOrElse(normalizeConfiguredBaseDir(input.t3Home), () =>
-    // Astronave: own data dir, so it never shares ~/.t3 with an installed T3 Code.
+    // Own data dir, so it never shares ~/.t3 with an installed T3 Code.
+    // Quack: keeps the old ~/.astronave name so existing Astronave users keep their data.
     input.joinPath(input.homeDirectory, ".astronave"),
   );
 }

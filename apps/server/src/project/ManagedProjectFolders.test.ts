@@ -331,7 +331,7 @@ it.effect("gives each Scratch thread its own folder, named from its message", ()
   ),
 );
 
-// Astronave: agents that read AGENTS.md only from their cwd get the scratch root's copy.
+// Quack: agents that read AGENTS.md only from their cwd get the scratch root's copy.
 it.effect("seeds each new Scratch folder with the root AGENTS.md, best-effort", () =>
   withScratch(() =>
     Effect.gen(function* () {

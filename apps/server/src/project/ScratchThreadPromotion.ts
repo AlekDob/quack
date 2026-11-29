@@ -135,7 +135,7 @@ const make = Effect.gen(function* () {
 
   const randomId = random.uuidV4();
 
-  // Astronave: a scratch folder holds a copy of the scratch root's AGENTS.md (see
+  // Quack: a scratch folder holds a copy of the scratch root's AGENTS.md (see
   // ManagedProjectFolders.seedScratchAgents). The root's text changes over time, so the copy is
   // recognized by its first line, and removed so the new project does not inherit it.
   const dropSeededAgents = Effect.fn("ScratchThreadPromotion.dropSeededAgents")(

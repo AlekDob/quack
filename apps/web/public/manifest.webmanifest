@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Astronave",
-  "short_name": "Astronave",
+  "name": "Quack",
+  "short_name": "Quack",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

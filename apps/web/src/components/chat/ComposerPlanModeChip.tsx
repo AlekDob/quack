@@ -6,7 +6,7 @@ import { Tooltip, TooltipPopup, TooltipTrigger } from "../ui/tooltip";
 import { ComposerControl, ComposerControlIcon } from "./ComposerControl";
 
 /**
- * Astronave: shows only while plan mode is on, like the permissions chip off its default.
+ * Quack: shows only while plan mode is on, like the permissions chip off its default.
  * `data-composer-plan-mode` also tints the composer outline (see ComposerSurface.Shell).
  */
 export function ComposerPlanModeChip(props: { size: "sm" | "xs"; onToggle: () => void }) {

@@ -3,7 +3,7 @@ import type { ProviderInteractionMode, ServerProvider } from "@t3tools/contracts
 import { type ComposerThreadTarget, useComposerDraftStore } from "../../composerDraftStore";
 
 /**
- * Astronave: plan mode for the composer. Upstream removed the client toggle (#33131) but the
+ * Quack: plan mode for the composer. Upstream removed the client toggle (#33131) but the
  * server still honors `interactionMode: "plan"`, so this only restores the choice and Shift+Tab.
  * The draft's pick wins; otherwise the thread keeps the mode its last turn ran in.
  */

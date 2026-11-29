@@ -23,7 +23,7 @@ export type SettingsPath =
   | "/settings/diagnostics"
   | "/settings/voice"
   | "/settings/appearance"
-  // Astronave: settings page for the Astro companion.
+  // Quack: settings page for the Astro companion.
   | "/settings/astro"
   | "/settings/chat"
   | "/settings/diffs"

@@ -100,7 +100,7 @@ export function composerCommandKeyHandler(input: {
   /** Predicted next prompt that Tab fills into an empty composer; Escape dismisses it. */
   readonly promptSuggestion: string | null;
   readonly dismissPromptSuggestion: () => void;
-  /** Astronave: Shift+Tab outside a list toggles plan mode; null where the provider lacks it. */
+  /** Quack: Shift+Tab outside a list toggles plan mode; null where the provider lacks it. */
   readonly togglePlanMode: (() => void) | null;
 }) {
   const {

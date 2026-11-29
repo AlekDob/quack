@@ -19,9 +19,10 @@
         const THEME_FOLLOW_SYSTEM_STORAGE_KEY = "t3code:theme-follow-system";
         const THEME_APPEARANCE_MODE_STORAGE_KEY = "t3code:theme-appearance-mode";
         const THEME_HALVES_STORAGE_KEY = "t3code:theme-halves:v1";
-        // Astronave: new users start on the Astronave palette, following the OS appearance.
+        // Quack: new users start on the Quack palette, following the OS appearance.
         try {
           if (window.localStorage.getItem("t3code:theme") === null) {
+            // Quack: theme id keeps the old "astronave" name (saved by existing users).
             window.localStorage.setItem("t3code:theme", "astronave");
             window.localStorage.setItem(THEME_APPEARANCE_MODE_STORAGE_KEY, "system");
           }
