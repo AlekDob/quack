@@ -264,7 +264,7 @@ import {
 } from "./ui/combobox";
 import { SidebarContent, SidebarGroup, useSidebarMobile } from "./ui/sidebar";
 import { SidebarChromeFooter, SidebarChromeHeader } from "./sidebar/SidebarChrome";
-import { PaperiSidebarSection } from "../quack/PaperiSidebarSection"; // Quack
+import { PaperiSidebar } from "../quack/paperi/PaperiSidebar"; // Quack
 import { withoutPaperoThreads } from "../quack/paperoThreads"; // Quack
 import { usePaperoThreadKeys } from "../quack/state"; // Quack
 import { SidebarHeaderIconButton, SidebarThreadHeader } from "./sidebar/SidebarThreadHeader";
@@ -3444,7 +3444,7 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
           </SidebarGroup>
         }
       >
-        <PaperiSidebarSection /> {/* Quack: Paperi, tasks and calendar */}
+        <PaperiSidebar /> {/* Quack: Paperi and tasks */}
         <SidebarGroup className="flex-1" role="presentation">
           {isSearchingThreads ? (
             threadSearchResults.length > 0 ? (

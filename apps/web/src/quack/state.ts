@@ -22,14 +22,6 @@ export function usePaperi(environmentId: EnvironmentId | null) {
   return { paperi: query.data?.paperi ?? null, error: query.error };
 }
 
-export function useQuackTasks(environmentId: EnvironmentId | null, archived = false) {
-  const query = useEnvironmentQuery(
-    environmentId === null ? null : quackEnvironment.tasks({ environmentId, input: { archived } }),
-    useMessages(),
-  );
-  return { tasks: query.data?.tasks ?? null, error: query.error };
-}
-
 /** The permanent chats of the person's Paperi, as environment:thread keys. */
 export function usePaperoThreadKeys(): ReadonlySet<string> {
   const environmentId = useQuackEnvironmentId();

@@ -14,8 +14,9 @@ import {
   type QuackScheduleWriteResult,
   type QuackTaskCreateInput,
   type QuackTaskListInput,
+  type QuackTaskEditInput,
   type QuackTaskListResult,
-  type QuackTaskUpdateInput,
+  type QuackTaskPlacement,
   type ThreadId,
 } from "@t3tools/contracts";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
@@ -34,6 +35,7 @@ import {
   followTaskState,
   placementNeighbours,
   ranksBetween,
+  taskNeighbours,
 } from "./plannerRules.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
 import { liveRead } from "./quackQueries.ts";
@@ -57,7 +59,7 @@ export class PlannerService extends Context.Service<
       input: QuackTaskCreateInput,
       author: TaskAuthor,
     ) => Effect.Effect<QuackTask, QuackError>;
-    readonly updateTask: (input: QuackTaskUpdateInput) => Effect.Effect<QuackTask, QuackError>;
+    readonly updateTask: (input: QuackTaskEditInput) => Effect.Effect<QuackTask, QuackError>;
     readonly scheduleRange: (
       input: QuackScheduleRangeInput,
     ) => Effect.Effect<QuackScheduleRangeResult, QuackError>;
@@ -181,10 +183,33 @@ const make = Effect.gen(function* () {
     return yield* findTask(id);
   }, Effect.mapError(storageError));
 
-  const updateTask = Effect.fn("PlannerService.updateTask")(function* (
-    input: QuackTaskUpdateInput,
+  /** The rank that puts a task at `placement`, rebalancing every rank when the gap is used up. */
+  const rankAt = Effect.fn("PlannerService.rankAt")(function* (
+    id: QuackTaskId,
+    placement: QuackTaskPlacement,
+    at: string,
   ) {
-    const { id, archived, ...patch } = input;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const others = (yield* sql<{ readonly id: string; readonly rank: string }>`
+          SELECT id, rank FROM quack_tasks ORDER BY rank`).filter((row) => row.id !== id);
+      const neighbours = taskNeighbours(others, placement);
+      if (typeof neighbours === "string") return yield* fail(neighbours);
+      const rank = ranksBetween(neighbours.lower, neighbours.upper, 1)?.[0];
+      if (rank !== undefined) return rank;
+      const spread = centeredRanks(others.length);
+      yield* Effect.forEach(
+        others,
+        (row, index) =>
+          sql`UPDATE quack_tasks SET rank = ${spread[index]!}, updated_at = ${at}
+            WHERE id = ${row.id}`,
+        { discard: true },
+      );
+    }
+    return yield* fail("The task list is full. Archive some tasks first.");
+  });
+
+  const updateTask = Effect.fn("PlannerService.updateTask")(function* (input: QuackTaskEditInput) {
+    const { id, archived, placement, ...patch } = input;
     const before = yield* findTask(id);
     const { value, iso: at } = yield* now;
     const status = input.status ?? before.status;
@@ -211,6 +236,10 @@ const make = Effect.gen(function* () {
     const tagsJson = yield* encodeStrings(after.tags);
     yield* sql.withTransaction(
       Effect.gen(function* () {
+        if (placement !== undefined) {
+          const rank = yield* rankAt(id, placement, at);
+          yield* sql`UPDATE quack_tasks SET rank = ${rank} WHERE id = ${id}`;
+        }
         yield* sql`UPDATE quack_tasks SET title = ${after.title},
               description = ${after.description}, project_id = ${after.projectId},
               status = ${after.status}, kind = ${after.kind}, tags = ${tagsJson},
@@ -222,7 +251,7 @@ const make = Effect.gen(function* () {
       }),
     );
     yield* notify;
-    return after;
+    return placement === undefined ? after : yield* findTask(id);
   }, Effect.mapError(storageError));
 
   const scheduleRange = Effect.fn("PlannerService.scheduleRange")(function* (

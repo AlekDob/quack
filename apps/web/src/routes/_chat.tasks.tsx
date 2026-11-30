@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { TasksPage } from "../quack/TasksPage";
+import { PlannerView } from "../quack/planner/ui/PlannerView";
 
-export const Route = createFileRoute("/_chat/tasks")({ component: TasksPage });
+export const Route = createFileRoute("/_chat/tasks")({ component: PlannerView });

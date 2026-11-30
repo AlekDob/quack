@@ -28,9 +28,9 @@ import {
   QuackScheduleWriteResult,
   QuackTask,
   QuackTaskCreateInput,
+  QuackTaskEditInput,
   QuackTaskListInput,
   QuackTaskListResult,
-  QuackTaskUpdateInput,
 } from "./planner.ts";
 
 export class QuackError extends Schema.TaggedError<QuackError>()("QuackError", {
@@ -91,7 +91,7 @@ export const QUACK_WS_RPCS = [
     stream: true,
   }),
   Rpc.make(M.tasksCreate, { payload: QuackTaskCreateInput, success: QuackTask, error }),
-  Rpc.make(M.tasksUpdate, { payload: QuackTaskUpdateInput, success: QuackTask, error }),
+  Rpc.make(M.tasksUpdate, { payload: QuackTaskEditInput, success: QuackTask, error }),
   Rpc.make(M.scheduleSubscribe, {
     payload: QuackScheduleRangeInput,
     success: QuackScheduleRangeResult,

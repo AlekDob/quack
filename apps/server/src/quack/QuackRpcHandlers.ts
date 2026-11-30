@@ -12,7 +12,7 @@ import {
   type QuackScheduleUpdateInput,
   type QuackTaskCreateInput,
   type QuackTaskListInput,
-  type QuackTaskUpdateInput,
+  type QuackTaskEditInput,
 } from "@t3tools/contracts";
 import * as Effect from "effect/Effect";
 
@@ -38,7 +38,7 @@ export const make = Effect.gen(function* () {
       paperi.forget(input, "user").pipe(Effect.as({})),
     [M.tasksSubscribe]: (input: QuackTaskListInput) => planner.subscribeTasks(input),
     [M.tasksCreate]: (input: QuackTaskCreateInput) => planner.createTask(input, user),
-    [M.tasksUpdate]: (input: QuackTaskUpdateInput) => planner.updateTask(input),
+    [M.tasksUpdate]: (input: QuackTaskEditInput) => planner.updateTask(input),
     [M.scheduleSubscribe]: (input: QuackScheduleRangeInput) => planner.subscribeSchedule(input),
     [M.scheduleAdd]: (input: QuackScheduleAddInput) => planner.scheduleAdd(input),
     [M.scheduleMove]: (input: QuackScheduleMoveInput) => planner.scheduleMove(input),

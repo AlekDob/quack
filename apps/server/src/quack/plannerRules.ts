@@ -4,6 +4,7 @@ import type {
   QuackScheduleEntry,
   QuackSchedulePlacement,
   QuackTaskKind,
+  QuackTaskPlacement,
   QuackTaskStatus,
 } from "@t3tools/contracts";
 
@@ -71,6 +72,24 @@ export function placementNeighbours(
   const neighbourId = "before" in placement ? placement.before : placement.after;
   const index = dateEntries.findIndex((entry) => entry.id === neighbourId);
   if (index === -1) return `Entry ${neighbourId} is not on that date.`;
+  return "before" in placement
+    ? { lower: at(index - 1), upper: at(index) }
+    : { lower: at(index), upper: at(index + 1) };
+}
+
+/**
+ * The ranks a moved task goes between (`others` sorted by rank, without the task). A string is
+ * the reason the placement is invalid.
+ */
+export function taskNeighbours(
+  others: ReadonlyArray<{ readonly id: string; readonly rank: string }>,
+  placement: QuackTaskPlacement,
+): { readonly lower: string | null; readonly upper: string | null } | string {
+  const at = (index: number) => others[index]?.rank ?? null;
+  if ("at" in placement) return { lower: null, upper: at(0) };
+  const neighbourId = "before" in placement ? placement.before : placement.after;
+  const index = others.findIndex((task) => task.id === neighbourId);
+  if (index === -1) return `Task ${neighbourId} does not exist.`;
   return "before" in placement
     ? { lower: at(index - 1), upper: at(index) }
     : { lower: at(index), upper: at(index + 1) };

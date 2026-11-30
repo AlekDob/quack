@@ -67,6 +67,31 @@ layer("PlannerService", (it) => {
     }),
   );
 
+  it.effect("moves a task before, after or above every other task", () =>
+    Effect.gen(function* () {
+      const planner = yield* Planner.PlannerService;
+      const a = yield* planner.createTask({ title: "A" }, user);
+      const b = yield* planner.createTask({ title: "B" }, user);
+      const c = yield* planner.createTask({ title: "C" }, user);
+      const order = () =>
+        planner
+          .listTasks({})
+          .pipe(
+            Effect.map(({ tasks }) =>
+              tasks.map((task) => task.id).filter((id) => [a.id, b.id, c.id].includes(id)),
+            ),
+          );
+      assert.deepStrictEqual(yield* order(), [c.id, b.id, a.id]);
+      yield* planner.updateTask({ id: c.id, placement: { after: a.id } });
+      assert.deepStrictEqual(yield* order(), [b.id, a.id, c.id]);
+      yield* planner.updateTask({ id: a.id, placement: { before: b.id } });
+      assert.deepStrictEqual(yield* order(), [a.id, b.id, c.id]);
+      const moved = yield* planner.updateTask({ id: c.id, placement: { at: "top" } });
+      assert.deepStrictEqual((yield* order())[0], c.id);
+      assert.strictEqual(moved.title, "C");
+    }),
+  );
+
   it.effect("refuses ranges longer than 62 days", () =>
     Effect.gen(function* () {
       const planner = yield* Planner.PlannerService;

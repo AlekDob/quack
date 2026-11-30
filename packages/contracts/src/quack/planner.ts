@@ -96,6 +96,21 @@ export const QuackTaskUpdateInput = Schema.Struct({
 });
 export type QuackTaskUpdateInput = typeof QuackTaskUpdateInput.Type;
 
+/** Where a task goes in the list: first, or next to another task. */
+export const QuackTaskPlacement = Schema.Union([
+  Schema.Struct({ at: Schema.Literal("top") }),
+  Schema.Struct({ before: QuackTaskId }),
+  Schema.Struct({ after: QuackTaskId }),
+]);
+export type QuackTaskPlacement = typeof QuackTaskPlacement.Type;
+
+/** The app's task edit: an update that can also move the task (the MCP tools cannot). */
+export const QuackTaskEditInput = Schema.Struct({
+  ...QuackTaskUpdateInput.fields,
+  placement: Schema.optional(QuackTaskPlacement),
+});
+export type QuackTaskEditInput = typeof QuackTaskEditInput.Type;
+
 export const QuackTaskListInput = Schema.Struct({
   /** Archived tasks instead of the active ones. */
   archived: Schema.optional(Schema.Boolean),
