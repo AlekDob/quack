@@ -1,8 +1,8 @@
 import { Platform, PlatformColor, View } from "react-native";
 
 const DOT_SIZE = 8;
-// Leading padding of the row content: px-5 on the iPhone list, 12 px in the sidebar and on Android.
-const gutterWidth = (sidebarPane: boolean) => (sidebarPane || Platform.OS !== "ios" ? 12 : 20);
+// Leading padding of the row content: pl-7 on the iPhone list, 12 px in the sidebar and on Android.
+const gutterWidth = (sidebarPane: boolean) => (sidebarPane || Platform.OS !== "ios" ? 12 : 28);
 const UNREAD_BLUE = Platform.OS === "ios" ? PlatformColor("systemBlue") : "#007AFF";
 
 /**

@@ -866,7 +866,7 @@ export const ThreadListV2PendingRow = memo(function ThreadListV2PendingRow(props
                 <View>
                   <View className={THREAD_LIST_V2_ROW_CONTENT_CLASS_NAME}>{rowContent}</View>
                   {THREAD_LIST_V2_ROW_DIVIDERS && props.showTrailingDivider !== false ? (
-                    <View className="ml-5 h-px bg-border-subtle" />
+                    <View className="ml-7 h-px bg-border-subtle" />
                   ) : null}
                 </View>
               )}
@@ -1837,7 +1837,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   const selectionCircle = selecting ? <ThreadSelectionCircle checked={checked} /> : null;
   // The gap matches the leading padding, so the unread dot sits between circle and text.
   const cardBody = selecting ? (
-    <View className={cn("flex-row items-center", sidebarPane ? "gap-3" : "gap-5")}>
+    <View className={cn("flex-row items-center", sidebarPane ? "gap-3" : "gap-7")}>
       {selectionCircle}
       <View className="min-w-0 flex-1">{fadedCardContent}</View>
     </View>
@@ -1882,7 +1882,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
           <View>
             <View className={THREAD_LIST_V2_ROW_CONTENT_CLASS_NAME}>{cardBody}</View>
             {THREAD_LIST_V2_ROW_DIVIDERS && props.showTrailingDivider !== false ? (
-              <View className="ml-5 h-px bg-border-subtle" />
+              <View className="ml-7 h-px bg-border-subtle" />
             ) : null}
           </View>
         )}

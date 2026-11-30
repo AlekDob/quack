@@ -101,6 +101,8 @@ export function ThreadSelectionToolbar() {
           label={gt("Done", { $context: "button, leaves thread selection" })}
           accessibilityLabel={gt("Stop selecting threads")}
           variant="done"
+          // Beside the vertical tab bar the bottom actions join this bar; Done must not overflow.
+          visibilityPriority="high"
           onPress={endThreadSelection}
         />
       </Toolbar>
