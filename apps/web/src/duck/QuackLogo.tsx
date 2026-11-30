@@ -4,7 +4,7 @@ import lightMarkUrl from "./quack-mark-light.png";
 /** The Quack duck next to the wordmark: raster masters (the orange beak stays orange), swapped per theme. */
 export function QuackLogo() {
   return (
-    <span aria-hidden="true" className="relative z-10 inline-grid size-[18px] shrink-0">
+    <span aria-hidden="true" className="relative z-10 inline-grid size-5 shrink-0">
       <img
         src={lightMarkUrl}
         alt=""
