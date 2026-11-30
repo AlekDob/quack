@@ -411,6 +411,10 @@
       "types": "./src/state/issueTrackers.ts",
       "default": "./src/state/issueTrackers.ts"
     },
+    "./state/quack": {
+      "types": "./src/state/quack.ts",
+      "default": "./src/state/quack.ts"
+    },
     "./state/source-control": {
       "types": "./src/state/sourceControl.ts",
       "default": "./src/state/sourceControl.ts"

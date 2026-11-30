@@ -109,6 +109,10 @@ import { ToolSearchToolkit } from "./toolkits/toolSearch/tools.ts";
 import { PullRequestsToolkit } from "./toolkits/pullRequests/tools.ts";
 import * as IssuesHandlers from "./toolkits/issues/handlers.ts";
 import { IssuesToolkit } from "./toolkits/issues/tools.ts";
+// Quack: Paperi, tasks and calendar tools.
+import * as QuackHandlers from "../quack/mcp/handlers.ts";
+import { QuackToolkit } from "../quack/mcp/tools.ts";
+import * as QuackVisibility from "../quack/mcp/visibility.ts";
 import * as DeviceHandlers from "./toolkits/device/handlers.ts";
 import {
   DeviceScreenshotTool,
@@ -1881,6 +1885,12 @@ export const layerMilestoneEvents = Layer.effectDiscard(
   Layer.provide(layerWebhookTransport),
 );
 
+// Quack: outside layerTools, so upstream's context budget keeps measuring its own set.
+const layerQuackToolkit = Layer.merge(
+  toolkitRegistration(QuackToolkit, QuackHandlers.layer),
+  QuackVisibility.layer,
+);
+
 export const layer = layerMcpTransport(
-  Layer.mergeAll(layerTools, layerToolSearch, layerMilestoneEvents),
+  Layer.mergeAll(layerTools, layerToolSearch, layerMilestoneEvents, layerQuackToolkit),
 );
