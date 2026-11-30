@@ -11,6 +11,7 @@ import {
 /**
  * Quack's Paperi, tasks and calendar per environment. Lists are live subscriptions the server
  * re-sends after every change, so commands need no refresh of their own.
+ * @public until the web UI (phase 2) imports it.
  */
 export function createQuackEnvironmentAtoms<R, E>(
   runtime: Atom.AtomRuntime<EnvironmentRegistry | R, E>,

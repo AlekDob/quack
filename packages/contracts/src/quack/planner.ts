@@ -33,8 +33,8 @@ export const QuackDuration = Schema.Int.check(
   Schema.isLessThanOrEqualTo(1440),
 );
 
-export const QUACK_TASK_OPEN = "To Do";
-export const QUACK_TASK_DONE = "Done";
+const QUACK_TASK_OPEN = "To Do";
+const QUACK_TASK_DONE = "Done";
 export const QuackTaskStatus = Schema.Literals([QUACK_TASK_OPEN, QUACK_TASK_DONE]);
 export type QuackTaskStatus = typeof QuackTaskStatus.Type;
 

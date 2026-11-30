@@ -23,6 +23,7 @@ import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";
 import * as PubSub from "effect/PubSub";
+import * as Schema from "effect/Schema";
 import * as SqlClient from "effect/sql/SqlClient";
 import type * as Stream from "effect/Stream";
 
@@ -75,14 +76,15 @@ export class PaperiService extends Context.Service<
       author: PaperoMemoryOwner,
     ) => Effect.Effect<void, QuackError>;
   }
->()("quack/PaperiService") {}
+>()("t3/quack/PaperiService") {}
 
 const LOCKED =
   'This memory was written by the user (owner "user"): you cannot change or forget it. Ask the user to change it in the Papero\'s memory settings.';
 
 const fail = (message: string) => new QuackError({ message });
+const isQuackError = Schema.is(QuackError);
 const storageError = (cause: unknown) =>
-  cause instanceof QuackError
+  isQuackError(cause)
     ? cause
     : new QuackError({ message: "Quack could not read or save the Papero. Try again.", cause });
 

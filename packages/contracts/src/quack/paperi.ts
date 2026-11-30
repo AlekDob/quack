@@ -99,7 +99,7 @@ export const PaperoMemoryResult = Schema.Struct({ entries: Schema.Array(PaperoMe
 export type PaperoMemoryResult = typeof PaperoMemoryResult.Type;
 
 /** The size limit of the memory a turn shows the model, in characters of its JSON. */
-export const PAPERO_MEMORY_CONTEXT_BUDGET = 12_000;
+const PAPERO_MEMORY_CONTEXT_BUDGET = 12_000;
 
 // JSON never needs a raw "<", so escaping it keeps memory text from closing the block's tag.
 export const paperoMemoryJson = (value: unknown) =>

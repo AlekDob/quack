@@ -77,7 +77,7 @@ export class PlannerService extends Context.Service<
       input: QuackScheduleRemoveInput,
     ) => Effect.Effect<QuackScheduleWriteResult, QuackError>;
   }
->()("quack/PlannerService") {}
+>()("t3/quack/PlannerService") {}
 
 const TaskRow = Schema.Struct({
   ...QuackTask.fields,
@@ -94,17 +94,16 @@ const ENTRY_COLUMNS = `id, task_id AS "taskId", date, position, start_time AS "s
   duration_minutes AS "durationMinutes", status, created_at AS "createdAt", updated_at AS "updatedAt"`;
 
 const fail = (message: string) => new QuackError({ message });
+const isQuackError = Schema.is(QuackError);
 const storageError = (cause: unknown) =>
-  cause instanceof QuackError
+  isQuackError(cause)
     ? cause
     : new QuackError({ message: "Quack could not read or save the tasks. Try again.", cause });
 
-const pad = (value: number) => String(value).padStart(2, "0");
 /** The calendar's date now, in the server's time zone, which is the person's on a desktop. */
-const localDate = (now: DateTime.Utc) => {
-  const date = new Date(DateTime.toEpochMillis(now));
-  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
-};
+const localDate = (now: DateTime.Utc) =>
+  DateTime.formatIsoDate(DateTime.setZone(now, DateTime.zoneMakeLocal()));
+const encodeStrings = Schema.encodeEffect(Schema.fromJsonString(Schema.Array(Schema.String)));
 
 const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;
@@ -140,8 +139,11 @@ const make = Effect.gen(function* () {
   const removeEntries = (ids: ReadonlyArray<string>) =>
     ids.length === 0
       ? Effect.void
-      : sql`DELETE FROM quack_schedule_entries
-          WHERE id IN (SELECT value FROM json_each(${JSON.stringify(ids)}))`;
+      : Effect.flatMap(
+          encodeStrings(ids),
+          (json) => sql`DELETE FROM quack_schedule_entries
+          WHERE id IN (SELECT value FROM json_each(${json}))`,
+        );
 
   const listTasks = Effect.fn("PlannerService.listTasks")(function* (input: QuackTaskListInput) {
     const tasks = yield* selectTasks(
@@ -173,7 +175,7 @@ const make = Effect.gen(function* () {
           tags, not_before, due, created_by, source_thread_id, created_at, updated_at)
         VALUES (${id}, ${rank}, ${input.projectId ?? null}, ${input.title},
           ${input.description ?? ""}, 'To Do', ${input.kind ?? "task"},
-          ${JSON.stringify(input.tags ?? [])}, ${input.notBefore ?? null}, ${input.due ?? null},
+          ${yield* encodeStrings(input.tags ?? [])}, ${input.notBefore ?? null}, ${input.due ?? null},
           ${author.createdBy}, ${author.sourceThreadId}, ${at}, ${at})`;
     yield* notify;
     return yield* findTask(id);
@@ -206,11 +208,12 @@ const make = Effect.gen(function* () {
       at,
       doneAt: before.completedAt,
     });
+    const tagsJson = yield* encodeStrings(after.tags);
     yield* sql.withTransaction(
       Effect.gen(function* () {
         yield* sql`UPDATE quack_tasks SET title = ${after.title},
               description = ${after.description}, project_id = ${after.projectId},
-              status = ${after.status}, kind = ${after.kind}, tags = ${JSON.stringify(after.tags)},
+              status = ${after.status}, kind = ${after.kind}, tags = ${tagsJson},
               not_before = ${after.notBefore}, due = ${after.due}, updated_at = ${at},
               completed_at = ${completedAt}, archived_at = ${archivedAt}
             WHERE id = ${after.id}`;
@@ -235,7 +238,9 @@ const make = Effect.gen(function* () {
     const tasks =
       taskIds.length === 0
         ? []
-        : yield* selectTasks(`id IN (SELECT value FROM json_each(?))`, [JSON.stringify(taskIds)]);
+        : yield* selectTasks(`id IN (SELECT value FROM json_each(?))`, [
+            yield* encodeStrings(taskIds),
+          ]);
     return { entries, tasks };
   }, Effect.mapError(storageError));
 
@@ -308,7 +313,7 @@ const make = Effect.gen(function* () {
     ids: ReadonlyArray<QuackScheduleEntryId>,
   ) {
     const entries = yield* selectEntries(`id IN (SELECT value FROM json_each(?))`, [
-      JSON.stringify(ids),
+      yield* encodeStrings(ids),
     ]);
     const missing = ids.find((id) => !entries.some((entry) => entry.id === id));
     if (missing !== undefined) return yield* fail(`Calendar entry ${missing} does not exist.`);

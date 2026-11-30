@@ -70,6 +70,7 @@ const decodeAction = <S extends Schema.Top & { readonly DecodingServices: never 
   action: string,
   input: object,
 ) =>
+  // @effect-diagnostics-next-line preferTypedSchemaDecoder:off -- one loose tool input, checked per action.
   Schema.decodeUnknownEffect(schema)(input).pipe(
     Effect.mapError(
       (error) =>

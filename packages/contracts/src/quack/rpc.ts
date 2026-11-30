@@ -143,3 +143,8 @@ export const QUACK_RPC_SCOPES = {
   [M.tasksSubscribe]: AuthOrchestrationReadScope,
   [M.scheduleSubscribe]: AuthOrchestrationReadScope,
 } as const;
+
+/** Every method's metrics aggregate (server `RpcInstrumentation`). */
+export const QUACK_RPC_AGGREGATES = Object.fromEntries(
+  Object.values(M).map((method) => [method, "quack"]),
+) as Record<(typeof M)[keyof typeof M], "quack">;
