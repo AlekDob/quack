@@ -1837,8 +1837,11 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   const selectionCircle = selecting ? <ThreadSelectionCircle checked={checked} /> : null;
   // The gap matches the leading padding, so the unread dot sits between circle and text.
   const cardBody = selecting ? (
-    <View className={cn("flex-row items-center", sidebarPane ? "gap-3" : "gap-7")}>
-      {selectionCircle}
+    <View className={cn("flex-row items-start", sidebarPane ? "gap-3" : "gap-7")}>
+      {/* Like Mail, the circle lines up with the title, not the row's middle. */}
+      <View className="justify-center" style={{ height: rowItemContent.metrics.titleLineHeight }}>
+        {selectionCircle}
+      </View>
       <View className="min-w-0 flex-1">{fadedCardContent}</View>
     </View>
   ) : (
