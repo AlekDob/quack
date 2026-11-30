@@ -5,6 +5,7 @@ import { useMessages } from "gt-react";
 import { connectionAtomRuntime } from "../connection/runtime";
 import { usePrimaryEnvironmentId } from "../state/environments";
 import { useEnvironmentQuery } from "../state/query";
+import { paperoThreadKey } from "./paperoThreads";
 
 export const quackEnvironment = createQuackEnvironmentAtoms(connectionAtomRuntime);
 
@@ -27,4 +28,15 @@ export function useQuackTasks(environmentId: EnvironmentId | null, archived = fa
     useMessages(),
   );
   return { tasks: query.data?.tasks ?? null, error: query.error };
+}
+
+/** The permanent chats of the person's Paperi, as environment:thread keys. */
+export function usePaperoThreadKeys(): ReadonlySet<string> {
+  const environmentId = useQuackEnvironmentId();
+  const { paperi } = usePaperi(environmentId);
+  return new Set(
+    environmentId === null
+      ? []
+      : (paperi ?? []).map((papero) => paperoThreadKey(environmentId, papero.threadId)),
+  );
 }

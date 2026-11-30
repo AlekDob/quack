@@ -265,6 +265,8 @@ import {
 import { SidebarContent, SidebarGroup, useSidebarMobile } from "./ui/sidebar";
 import { SidebarChromeFooter, SidebarChromeHeader } from "./sidebar/SidebarChrome";
 import { PaperiSidebarSection } from "../quack/PaperiSidebarSection"; // Quack
+import { withoutPaperoThreads } from "../quack/paperoThreads"; // Quack
+import { usePaperoThreadKeys } from "../quack/state"; // Quack
 import { SidebarHeaderIconButton, SidebarThreadHeader } from "./sidebar/SidebarThreadHeader";
 import { TooltipScrollDismissArea } from "./ui/tooltip";
 import {
@@ -1173,6 +1175,8 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
         );
   const threads = useQuietThreadShells();
   const promotingDraftThreadKeys = usePromotingDraftThreadKeys();
+  // Quack: a Papero's permanent chat shows under Paperi, not in the thread list.
+  const paperoThreadKeys = usePaperoThreadKeys();
   const listedThreads =
     promotingDraftThreadKeys.length === 0
       ? threads
@@ -1423,7 +1427,7 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
     serverConfigs,
     connectedEnvironmentIds,
     optimisticDrop,
-    threads: listedThreads,
+    threads: withoutPaperoThreads(listedThreads, paperoThreadKeys), // Quack
     delegatedUnderParent,
     routeRowThreadKey,
     departingThreadKey,
