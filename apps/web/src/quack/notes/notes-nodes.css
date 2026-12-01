@@ -49,6 +49,12 @@
   height: calc(var(--size) * 0.6);
 }
 
+/* Outliner bullets: a plain dot is as big as the typed shapes next to it. */
+[data-n~="notes-root"] [data-n~="bullet"][data-shape="dot"]::before {
+  width: calc(var(--size) * 0.9);
+  height: calc(var(--size) * 0.9);
+}
+
 [data-n~="notes-root"] [data-shape="square"]::before {
   width: calc(var(--size) * 0.9);
   height: calc(var(--size) * 0.9);
