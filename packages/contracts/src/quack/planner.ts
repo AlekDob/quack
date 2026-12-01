@@ -67,6 +67,8 @@ export const QuackTask = Schema.Struct({
   updatedAt: IsoDateTime,
   completedAt: Schema.NullOr(IsoDateTime),
   archivedAt: Schema.NullOr(IsoDateTime),
+  /** The note the task lives in (tasks are notes); null only before its first save. */
+  notePath: Schema.optional(Schema.NullOr(Schema.String)),
 });
 export type QuackTask = typeof QuackTask.Type;
 

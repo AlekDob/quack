@@ -35,7 +35,7 @@ function unquote(value: string): string {
 }
 
 // YAML reads [[x]] as a nested list and "a: b" as a map: those values are quoted.
-const quote = (value: string) =>
+export const quote = (value: string) =>
   /^[[{#&*!|>'"%@`-]|: | #|:$/.test(value) ? JSON.stringify(value) : value;
 
 export function parseFrontmatter(body: string): Frontmatter {
@@ -97,6 +97,8 @@ const SUPERTAG_FOLDERS = {
   Info: "Info",
   Tool: "Cose",
   Bookmark: "Fonti",
+  Task: "Task",
+  Routine: "Routine",
 } as const;
 export type Supertag = keyof typeof SUPERTAG_FOLDERS;
 export const SUPERTAGS = Object.keys(SUPERTAG_FOLDERS) as ReadonlyArray<Supertag>;

@@ -42,6 +42,7 @@ import {
   titleFromPath,
 } from "./notes/noteText.ts";
 import { selectNotes, type StoredNote } from "./notes/paperoNotes.ts";
+import { syncTaskIndex, withTaskIds } from "./notes/taskIndex.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
 
 export type { NoteReader } from "./notes/noteAccess.ts";
@@ -51,6 +52,8 @@ export type { StoredNote } from "./notes/paperoNotes.ts";
 export interface NotesChange {
   readonly put: ReadonlyArray<StoredNote>;
   readonly removed: ReadonlyArray<string>;
+  /** A task note changed, so the planner's lists are stale. */
+  readonly tasksChanged: boolean;
 }
 
 /** Alek Notes' `remember` input, already checked by the tool's schema. */
@@ -184,23 +187,24 @@ const make = Effect.gen(function* () {
   const withLinks = selectNotes(sql, "instr(body, '[[') > 0", []);
 
   const commit = Effect.fn("NotesService.commit")(function* (
-    put: ReadonlyArray<StoredNote>,
+    puts: ReadonlyArray<StoredNote>,
     remove: ReadonlyArray<string>,
   ) {
-    yield* sql.withTransaction(
+    const put = yield* withTaskIds(sql, puts);
+    const removed = new Set(remove);
+    const kept = put.filter((note) => !removed.has(note.path));
+    const tasksChanged = yield* sql.withTransaction(
       Effect.gen(function* () {
         for (const note of put)
           yield* sql`INSERT INTO quack_notes (path, body, updated_at)
             VALUES (${note.path}, ${note.body}, ${note.updatedAt})
             ON CONFLICT (path) DO UPDATE SET body = excluded.body, updated_at = excluded.updated_at`;
         for (const path of remove) yield* sql`DELETE FROM quack_notes WHERE path = ${path}`;
+        return yield* syncTaskIndex(sql, kept, remove);
       }),
     );
-    const removed = new Set(remove);
-    yield* PubSub.publish(changes, {
-      put: put.filter((note) => !removed.has(note.path)),
-      removed: remove,
-    });
+    yield* PubSub.publish(changes, { put: kept, removed: remove, tasksChanged });
+    return put;
   });
 
   /** The note a reader may change, or the reason it may not. */
@@ -229,9 +233,8 @@ const make = Effect.gen(function* () {
   ) {
     const before = yield* get(path);
     if (before !== undefined) yield* editable(path, reader);
-    const note = { path, body, updatedAt: yield* Clock.currentTimeMillis };
-    yield* commit([note], []);
-    return note;
+    const [note] = yield* commit([{ path, body, updatedAt: yield* Clock.currentTimeMillis }], []);
+    return note!;
   }, Effect.mapError(storageError));
 
   const apply = Effect.fn("NotesService.apply")(function* (input: QuackNotesApplyInput) {
@@ -317,8 +320,11 @@ const make = Effect.gen(function* () {
     const day = romeDayId(now);
     const daily = yield* get(dailyPath(day));
     const linked = linkInDaily(daily?.body, day, titleFromPath(path));
-    yield* commit([note, { path: dailyPath(day), body: linked, updatedAt: now }], []);
-    return { note, created: true };
+    const [saved] = yield* commit(
+      [note, { path: dailyPath(day), body: linked, updatedAt: now }],
+      [],
+    );
+    return { note: saved!, created: true };
   }, Effect.mapError(storageError));
 
   const subscribeIndex: Stream.Stream<QuackNotesIndexEvent, QuackError> = Stream.unwrap(

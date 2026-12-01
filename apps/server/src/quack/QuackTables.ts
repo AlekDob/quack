@@ -3,6 +3,7 @@ import * as SqlClient from "effect/sql/SqlClient";
 
 import { ensureNotesTables } from "./notes/notesTables.ts";
 import { migratePaperoMemories } from "./notes/paperoNotes.ts";
+import { migrateTasksToNotes } from "./notes/taskIndex.ts";
 
 /**
  * Quack's tables, created on first use instead of by a numbered migration: the migrator refuses
@@ -55,6 +56,11 @@ export const ensureQuackTables = Effect.fn("QuackTables.ensure")(function* () {
     completed_at TEXT,
     archived_at TEXT
   )`;
+  // Tasks are notes now (notes/taskIndex.ts): the row is their index and points at the note.
+  const taskColumns = yield* sql<{ readonly name: string }>`PRAGMA table_info(quack_tasks)`;
+  if (!taskColumns.some((column) => column.name === "note_path"))
+    yield* sql`ALTER TABLE quack_tasks ADD COLUMN note_path TEXT`;
+  yield* sql`CREATE INDEX IF NOT EXISTS quack_tasks_note_idx ON quack_tasks(note_path)`;
   yield* sql`CREATE INDEX IF NOT EXISTS quack_tasks_rank_idx ON quack_tasks(archived_at, rank)`;
   yield* sql`CREATE TABLE IF NOT EXISTS quack_schedule_entries (
     id TEXT PRIMARY KEY,
@@ -71,4 +77,5 @@ export const ensureQuackTables = Effect.fn("QuackTables.ensure")(function* () {
   yield* sql`CREATE INDEX IF NOT EXISTS quack_schedule_task_idx ON quack_schedule_entries(task_id)`;
   yield* ensureNotesTables(sql);
   yield* migratePaperoMemories(sql);
+  yield* migrateTasksToNotes(sql);
 });

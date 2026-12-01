@@ -11,7 +11,7 @@ import { useZoomNav } from "../hooks/useZoomNav.ts";
 import { blockCrumbs, noteCrumbs } from "../lib/crumbs.ts";
 import { journalTitle } from "../lib/dates.ts";
 import { setProp } from "../lib/frontmatter.ts";
-import { asSupertag, SUPERTAGS, safeFileName } from "../lib/records.ts";
+import { asSupertag, SUPERTAGS, safeFileName, type Supertag } from "../lib/records.ts";
 import { noteTarget, TODAY_TARGET } from "../lib/routes.ts";
 import { blockLabel, indexOfAddress, noteBlocks } from "../lib/spatial.ts";
 import { collectTopics, noteTopics, setTopics } from "../lib/topics.ts";
@@ -26,6 +26,7 @@ import { NoteMeta } from "../ui/NoteMeta.tsx";
 import { useNotes } from "../ui/NotesContext.ts";
 import { OriginLink } from "../ui/OriginLink.tsx";
 import { ReadersControl } from "../ui/ReadersControl.tsx";
+import { TaskControl } from "../ui/TaskControl.tsx";
 import { TopicBar } from "../ui/TopicBar.tsx";
 
 export function NotePage({
@@ -75,6 +76,8 @@ export function NoteSkeleton({ label }: { readonly label: string }) {
     </div>
   );
 }
+
+const isTaskType = (type: Supertag | null) => type === "Task" || type === "Routine";
 
 // Note.folder holds only the first segment; moving needs the full directory.
 const dirOf = (path: string) => (path.includes("/") ? path.slice(0, path.lastIndexOf("/")) : "");
@@ -198,6 +201,9 @@ function NoteView({
             }}
             onClose={() => setDetailsOpen(false)}
           />
+        )}
+        {showHead && isTaskType(asSupertag(fm.props.tipo)) && (
+          <TaskControl props={fm.props} onChange={edit} />
         )}
         {showHead && <ReadersControl path={note.path} body={body} onChange={edit} />}
         {mode === "blocks" || place.zoomed ? (

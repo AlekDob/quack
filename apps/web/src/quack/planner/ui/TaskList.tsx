@@ -13,6 +13,7 @@ import { ListEmptyState } from "./ListEmptyState.tsx";
 import { usePlanner } from "./plannerContext.ts";
 import { PointMenu, type MenuPoint } from "./PointMenu.tsx";
 import { LIST_CLASS, LIST_SCROLL_CLASS, ROW_CLASS } from "./rowShell.ts";
+import { useOpenTaskNote } from "./openTaskNote.ts";
 import { MoveBelowDialog } from "./TaskDialogs.tsx";
 import { isFinished, TaskRow } from "./TaskRow.tsx";
 
@@ -95,6 +96,7 @@ export function TaskList(props: {
     data: { type: "list-bottom" },
   });
   const scrollRef = useRef<HTMLDivElement>(null);
+  const openNote = useOpenTaskNote();
 
   // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- restores and follows the scroller's DOM position in local storage
   useEffect(() => {
@@ -152,6 +154,10 @@ export function TaskList(props: {
       <PointMenu point={menu?.point ?? null} onClose={() => setMenu(null)}>
         {menu ? (
           <>
+            <MenuItem disabled={!menu.task.notePath} onClick={() => openNote(menu.task)}>
+              {gt("Open note")}
+            </MenuItem>
+            <MenuSeparator />
             <MenuItem onClick={() => createNear(menu.task, "above")}>
               {routine ? gt("Create routine above") : gt("Create task above")}
             </MenuItem>

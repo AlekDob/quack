@@ -1,9 +1,16 @@
-// Quack: /notes, Alek Notes inside Quack. The header switches Today / Search / Graph; the page
-// below is Alek Notes' sheet, scoped by `.notes-root` (notes.css).
+// Quack: /notes, Alek Notes inside Quack. The header switches Today / Tasks / Calendar / Search /
+// Graph; Tasks and Calendar are the planner (tasks are notes), the rest Alek Notes' sheet, scoped
+// by `.notes-root` (notes.css).
 import type { EnvironmentId } from "@t3tools/contracts";
 import { useNavigate, useSearch } from "@tanstack/react-router";
 import { useGT } from "gt-react";
-import { BookOpenIcon, NetworkIcon, SearchIcon } from "lucide-react";
+import {
+  BookOpenIcon,
+  CalendarDaysIcon,
+  ListChecksIcon,
+  NetworkIcon,
+  SearchIcon,
+} from "lucide-react";
 import { useState, type CSSProperties, type ReactNode } from "react";
 
 import { Skeleton } from "~/components/ui/skeleton";
@@ -13,6 +20,7 @@ import { WorkspaceBreadcrumb, WorkspaceBreadcrumbItem } from "~/components/Works
 import { WorkspacePageHeader } from "~/components/WorkspacePageHeader";
 import { isElectron } from "~/env";
 import { isQuackServerOff, LocalServerOff } from "../LocalServerOff";
+import { PlannerView } from "../planner/ui/PlannerView.tsx";
 import { usePaperi, useQuackEnvironmentId } from "../state";
 import { useNoteActions, useNoteSource, useVaultIndex } from "./data/notesData.ts";
 import type { NotesSearch } from "./lib/routes.ts";
@@ -29,22 +37,24 @@ import "./notes.css";
 import "./notes-sheet.css";
 import "./notes-nodes.css";
 
-type Section = "today" | "search" | "graph";
+const SECTIONS = ["today", "tasks", "calendar", "search", "graph"] as const;
+type Section = (typeof SECTIONS)[number];
+const isSection = (value: unknown): value is Section =>
+  SECTIONS.some((section) => section === value);
 
 const sectionOf = (search: NotesSearch): Section | null =>
-  search.view === undefined
-    ? "today"
-    : search.view === "search" || search.view === "graph"
-      ? search.view
-      : null;
+  search.view === undefined ? "today" : isSection(search.view) ? search.view : null;
 
 export function NotesPage() {
   const environmentId = useQuackEnvironmentId();
+  const section = sectionOf(useSearch({ from: "/_chat/notes" }));
   return (
     <SidebarInset className="h-dvh min-h-0 overflow-hidden overscroll-y-none">
       <div className="flex min-h-0 min-w-0 flex-1 flex-col bg-background">
         <NotesHeader />
-        {isQuackServerOff(environmentId) ? (
+        {section === "tasks" || section === "calendar" ? (
+          <PlannerView weekOnly={section === "calendar"} />
+        ) : isQuackServerOff(environmentId) ? (
           <LocalServerOff />
         ) : environmentId === null ? (
           <NotesFrame>
@@ -65,6 +75,8 @@ function NotesHeader() {
   const section = sectionOf(search);
   const labels: Record<Section, string> = {
     today: gt("Today", { $context: "Notes: the journal of the day" }),
+    tasks: gt("Tasks", { $context: "Notes: the to-do list, tasks are notes" }),
+    calendar: gt("Calendar", { $context: "Notes: the week calendar of the tasks" }),
     search: gt("Search", { $context: "Notes: search the notes" }),
     graph: gt("Graph", { $context: "Notes: the notes' link graph" }),
   };
@@ -88,12 +100,20 @@ function NotesHeader() {
         value={section === null ? [] : [section]}
         onValueChange={(value) => {
           const next = value[0];
-          if (next === "today" || next === "search" || next === "graph") go(next);
+          if (isSection(next)) go(next);
         }}
       >
         <ToggleGroupItem value="today" aria-label={labels.today}>
           <BookOpenIcon aria-hidden />
           {labels.today}
+        </ToggleGroupItem>
+        <ToggleGroupItem value="tasks" aria-label={labels.tasks}>
+          <ListChecksIcon aria-hidden />
+          {labels.tasks}
+        </ToggleGroupItem>
+        <ToggleGroupItem value="calendar" aria-label={labels.calendar}>
+          <CalendarDaysIcon aria-hidden />
+          {labels.calendar}
         </ToggleGroupItem>
         <ToggleGroupItem value="search" aria-label={labels.search}>
           <SearchIcon aria-hidden />

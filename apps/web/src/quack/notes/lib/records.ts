@@ -8,12 +8,23 @@ export const SUPERTAGS = {
   Project: { folder: "Progetti", plural: "Projects", fields: ["stato", "scadenza", "persone"] },
   Info: { folder: "Info", plural: "Info", fields: ["categoria"] },
   Bookmark: { folder: "Fonti", plural: "Bookmarks", fields: ["url", "fonte", "autore"] },
+  // Planner tasks: the server indexes these notes (frontmatter `task_id`, `stato`, `scadenza`…).
+  Task: { folder: "Task", plural: "Tasks", fields: ["stato", "scadenza", "progetto"] },
+  Routine: { folder: "Routine", plural: "Routines", fields: ["stato", "progetto"] },
 } as const;
 
 export type Supertag = keyof typeof SUPERTAGS;
 
 /** One rule when a node has several types: the most structural wins, never the written order. */
-export const TYPE_PRIORITY: readonly Supertag[] = ["Project", "Human", "Info", "Tool", "Bookmark"];
+export const TYPE_PRIORITY: readonly Supertag[] = [
+  "Project",
+  "Human",
+  "Info",
+  "Tool",
+  "Bookmark",
+  "Task",
+  "Routine",
+];
 
 const LEGACY_NAMES: Readonly<Record<string, string>> = {
   progetto: "project",

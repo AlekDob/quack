@@ -1,5 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
-import { PlannerView } from "../quack/planner/ui/PlannerView";
-
-export const Route = createFileRoute("/_chat/tasks")({ component: PlannerView });
+// Tasks are notes now: the planner is the Notes page's Task tab; old links land there.
+export const Route = createFileRoute("/_chat/tasks")({
+  beforeLoad: () => {
+    throw redirect({ to: "/notes", search: { view: "tasks" }, replace: true });
+  },
+});

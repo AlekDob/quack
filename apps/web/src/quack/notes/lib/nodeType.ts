@@ -32,6 +32,8 @@ const NODE_STYLES: Readonly<Record<Supertag, NodeStyle>> = {
   Info: typeStyle("Info", "#475569", "triangle"),
   Tool: typeStyle("Tool", "#0284c7", "diamond"),
   Bookmark: typeStyle("Bookmark", "#059669", "ring"),
+  Task: typeStyle("Task", "#dc2626", "square"),
+  Routine: typeStyle("Routine", "#0d9488", "ring"),
 };
 
 /** No supertag: a smaller grey-blue dot (Logseq-like), so it differs from Human by size too. */

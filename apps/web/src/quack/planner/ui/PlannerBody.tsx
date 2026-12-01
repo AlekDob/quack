@@ -90,6 +90,7 @@ export function PlannerBody(props: {
   readonly projects: readonly PlannerProject[];
   readonly kind: PlannerKind;
   readonly onKindChange: (kind: PlannerKind) => void;
+  readonly weekOnly: boolean;
 }) {
   const { wide, kind } = props;
   const today = useTodayKey();
@@ -169,6 +170,7 @@ export function PlannerBody(props: {
           listWidth={viewState.listWidth}
           onListWidthChange={(listWidth) => updateViewState({ listWidth })}
           weekHidden={weekHidden}
+          weekOnly={props.weekOnly}
           weekHeader={
             <WeekHeader
               startDate={viewState.startDate}
@@ -202,7 +204,6 @@ export function PlannerBody(props: {
                 void store.deleteEntries(selectedWeekIds);
                 exitWeekSelection();
               }}
-              leftEdge={!wide}
             />
           }
           week={
@@ -231,7 +232,6 @@ export function PlannerBody(props: {
               canHideWeek={wide}
               weekHidden={weekHidden}
               onToggleWeek={toggleWeek}
-              titleBar={wide}
             />
           }
           list={

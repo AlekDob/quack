@@ -1,7 +1,7 @@
 // Where Notes pages live: one route, /notes, and the page in search params (like /paperi), so a
 // note path or a block address never has to fit a URL segment.
 
-export type NotesView = "search" | "graph" | "note" | "folder" | "new";
+export type NotesView = "search" | "graph" | "note" | "folder" | "new" | "tasks" | "calendar";
 
 export interface NotesSearch {
   readonly view?: NotesView;
@@ -19,7 +19,15 @@ export interface NotesSearch {
   readonly papero?: string;
 }
 
-const VIEWS: ReadonlySet<string> = new Set(["search", "graph", "note", "folder", "new"]);
+const VIEWS: ReadonlySet<string> = new Set([
+  "search",
+  "graph",
+  "note",
+  "folder",
+  "new",
+  "tasks",
+  "calendar",
+]);
 
 // The router parses JSON-looking values ("0.1" → 0.1); every param here is text.
 const text = (value: unknown, max: number) =>

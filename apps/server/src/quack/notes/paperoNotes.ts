@@ -7,6 +7,7 @@ import type * as SqlClient from "effect/sql/SqlClient";
 
 import { canRead, isLocked, noteAgents, paperoFolder } from "./noteAccess.ts";
 import { joinFrontmatter, parseFrontmatter, safeFileName, titleFromPath } from "./noteText.ts";
+import { taskFromNote } from "./taskNotes.ts";
 
 export interface StoredNote {
   readonly path: string;
@@ -68,9 +69,10 @@ export const readPaperoMemory = Effect.fn("PaperoNotes.read")(function* (
     "instr(body, ?) > 0 AND substr(path, 1, ?) <> ? ORDER BY updated_at DESC, path",
     [papero.id, folder.length, folder],
   );
+  // Tasks have their own tools: in every turn's memory they would only cost tokens.
   const shared = named.filter((note) => {
     const agents = noteAgents(parseFrontmatter(note.body));
-    return Array.isArray(agents) && agents.includes(papero.id);
+    return Array.isArray(agents) && agents.includes(papero.id) && !taskFromNote(note);
   });
   return {
     own: own.map((note) => noteToMemory(note)),

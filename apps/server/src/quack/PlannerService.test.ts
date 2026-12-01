@@ -3,6 +3,7 @@ import * as NodeSqliteClient from "@t3tools/shared/nodeSqliteClient";
 import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";
 
+import * as Notes from "./NotesService.ts";
 import * as Planner from "./PlannerService.ts";
 
 const user = { createdBy: "user", sourceThreadId: null } as const;
@@ -10,7 +11,10 @@ const user = { createdBy: "user", sourceThreadId: null } as const;
 const LATER = "2999-01-10";
 
 const layer = it.layer(
-  Planner.layer.pipe(Layer.provideMerge(NodeSqliteClient.layer({ filename: ":memory:" }))),
+  Planner.layer.pipe(
+    Layer.provideMerge(Notes.layer),
+    Layer.provideMerge(NodeSqliteClient.layer({ filename: ":memory:" })),
+  ),
 );
 
 layer("PlannerService", (it) => {
