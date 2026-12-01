@@ -11,16 +11,16 @@ import { paperoThreadKey } from "./paperoThreads";
 export const quackEnvironment = createQuackEnvironmentAtoms(connectionAtomRuntime);
 
 /**
- * Paperi, tasks and the calendar live on one Quack server: this computer's when it runs one,
- * else the first connected server that serves them (a Quack server on a VPS).
+ * Paperi, tasks, the calendar and Notes live on one Quack server, shared by every device:
+ * a connected remote one (the VPS) first, else this computer's.
  */
 export function useQuackEnvironmentId(): EnvironmentId | null {
   const primary = usePrimaryEnvironmentId();
   const configs = useServerConfigs();
-  const serves = (id: EnvironmentId) =>
-    configs.get(id)?.environment.capabilities.quackPlanner === true;
-  if (primary !== null && serves(primary)) return primary;
-  return [...configs.keys()].find(serves) ?? null;
+  const serving = [...configs.keys()].filter(
+    (id) => configs.get(id)?.environment.capabilities.quackPlanner === true,
+  );
+  return serving.find((id) => id !== primary) ?? serving[0] ?? null;
 }
 
 export function usePaperi(environmentId: EnvironmentId | null) {
