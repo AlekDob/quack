@@ -13,6 +13,10 @@
   --size: 10px;
 }
 
+[data-n~="notes-root"] [data-n~="bullet"] {
+  --size: 13px;
+}
+
 [data-n~="notes-root"] [data-n~="node-link"] {
   --size: 8px;
 }
@@ -430,7 +434,7 @@
 [data-n~="notes-root"] [data-n~="chevron"] {
   position: absolute;
   width: 18px;
-  height: 28px;
+  height: var(--n-row);
   padding: 0;
   border: 0;
   background: transparent;

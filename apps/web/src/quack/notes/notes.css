@@ -5,6 +5,8 @@
  * Quack's theme tokens so light and dark both work. Everything is scoped by .notes-root.
  */
 [data-n~="notes-root"] {
+  /* Height of one outliner row: bullet, chevron, checkbox and text line up on it. */
+  --n-row: 34px;
   --n-ink: var(--foreground);
   --n-ink-soft: color-mix(in srgb, var(--foreground) 78%, var(--background));
   --n-ink-muted: var(--muted-foreground);

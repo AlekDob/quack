@@ -123,18 +123,18 @@
 
 [data-n~="notes-root"] [data-n~="blk"] {
   /* Vertical centre of the bullet: the active-block elbow ends here (notes-nodes.css). */
-  --mid: 14px;
+  --mid: calc(var(--n-row) / 2);
   position: relative;
   display: flex;
   align-items: flex-start;
   gap: 4px;
-  min-height: 28px;
+  min-height: var(--n-row);
 }
 
 [data-n~="notes-root"] [data-n~="bullet"] {
   flex: none;
   width: 18px;
-  height: 28px;
+  height: var(--n-row);
   padding: 0;
   border: 0;
   background: transparent;
@@ -156,7 +156,7 @@
 [data-n~="notes-root"] [data-n~="task-hit"] {
   display: grid;
   place-items: center;
-  height: 28px;
+  height: var(--n-row);
 }
 
 /* Drawn by hand so the empty box carries the Task colour too (set inline as `color`). */
@@ -233,8 +233,8 @@
 [data-n~="notes-root"] [data-n~="block-input"] {
   flex: 1;
   min-width: 0;
-  min-height: 28px;
-  padding: 2px 2px;
+  min-height: var(--n-row);
+  padding: 4px 2px;
   line-height: 1.6;
   overflow-wrap: anywhere;
   cursor: text;
