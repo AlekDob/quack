@@ -525,3 +525,71 @@
 [data-n~="notes-root"] [data-n~="readers-badge"][data-n~="is-none"] {
   color: var(--n-ink-muted);
 }
+
+/* ---------- #tag popup while typing (Alek Notes' TagMenu) ---------- */
+
+[data-n~="notes-root"] [data-n~="tag-menu"] {
+  top: 100%;
+  left: calc(var(--indent, 0) * 22px);
+  right: auto;
+  width: min(440px, calc(100% - var(--indent, 0) * 22px));
+  padding: 6px;
+  animation: notes-pop-in 150ms ease-out;
+}
+
+[data-n~="notes-root"] [data-n~="tag-option"] {
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: var(--n-ink-soft);
+  cursor: pointer;
+}
+
+[data-n~="notes-root"] [data-n~="tag-option"][aria-selected="true"] {
+  background: var(--n-wash);
+  color: var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="tag-option"] mark {
+  background: #fdf3a7;
+  color: inherit;
+  border-radius: 2px;
+}
+
+[data-n~="notes-root"] [data-n~="tag-hint"] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 6px 10px 4px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="tag-hint"] kbd {
+  flex: none;
+  min-width: 22px;
+  padding: 2px 5px;
+  border: 1px solid var(--n-line);
+  border-radius: 5px;
+  background: var(--n-wash);
+  font: inherit;
+  text-align: center;
+}
+
+[data-n~="notes-root"] [data-n~="tag-hint"] kbd + kbd {
+  margin-left: -6px;
+}
+
+/* Touch: no ⌘, the hint is noise. */
+@media (hover: none) {
+  [data-n~="notes-root"] [data-n~="tag-hint"] {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-n~="notes-root"] [data-n~="tag-menu"] {
+    animation: none !important;
+  }
+}

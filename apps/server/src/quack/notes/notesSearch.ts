@@ -5,6 +5,7 @@ import { canRead, type NoteReader } from "./noteAccess.ts";
 import {
   asSupertag,
   cleanTopic,
+  type Frontmatter,
   fold,
   noteTopics,
   parseFrontmatter,
@@ -45,7 +46,14 @@ function matchesFilter(note: StoredNote, { type, topic }: NoteFilter) {
   if (type === undefined && topic === undefined) return true;
   const frontmatter = parseFrontmatter(note.body);
   if (type !== undefined && asSupertag(frontmatter.props.tipo) !== asSupertag(type)) return false;
-  return topic === undefined || noteTopics(frontmatter).includes(cleanTopic(topic));
+  return topic === undefined || hasTopic(frontmatter, note.body, cleanTopic(topic));
+}
+
+/** Alek Notes' hasTopic: in the frontmatter, or written as an inline #tag in a block. */
+function hasTopic(frontmatter: Frontmatter, body: string, topic: string) {
+  if (noteTopics(frontmatter).includes(topic)) return true;
+  const escaped = topic.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`(^|\\s)#${escaped}(?![\\w-])`, "i").test(body);
 }
 
 /**

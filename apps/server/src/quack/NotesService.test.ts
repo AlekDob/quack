@@ -50,6 +50,18 @@ it.effect("finds notes by every word, ignoring case and accents, titles first", 
   }).pipe(Effect.provide(fresh())),
 );
 
+it("a topic filter also matches inline #tags, not URLs or longer tags", () => {
+  const notes = [
+    { path: "Front.md", body: "---\ntags: [design]\n---\n- x", updatedAt: 3 },
+    { path: "Inline.md", body: "- idea #Design", updatedAt: 2 },
+    { path: "Url.md", body: "- https://x.com/#design #design-system", updatedAt: 1 },
+  ];
+  assert.deepStrictEqual(paths(rankNotes(notes, "", { topic: "design" }, "alek", 10)), [
+    "Front.md",
+    "Inline.md",
+  ]);
+});
+
 it.effect("shows a Papero only the notes it may read", () =>
   Effect.gen(function* () {
     const notes = yield* Notes.NotesService;

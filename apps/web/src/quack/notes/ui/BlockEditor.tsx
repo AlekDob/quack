@@ -1,6 +1,6 @@
 // Adapted from Alek Notes, src/components/BlockEditor.tsx
 import { useGT } from "gt-react";
-import { useState, type KeyboardEvent } from "react";
+import { useRef, useState, type KeyboardEvent } from "react";
 
 import {
   appendItem,
@@ -9,6 +9,7 @@ import {
   insertChild,
   joinWithPrevious,
   parseBlocks,
+  removeEmptyBlock,
   serializeBlocks,
   shiftBlock,
   splitBlock,
@@ -63,12 +64,30 @@ export function BlockEditor({ content, onChange, title, zoom, onZoom }: Props) {
   // The zoomed block is always open: collapsing it would leave an empty page.
   const hidden = hiddenIds(blocks, new Set([...collapsed].filter((id) => id !== rootId)));
 
+  // Latest blocks for a removal that runs after a click, before React re-renders.
+  const latest = useRef<readonly Block[]>(blocks);
   const commit = (next: readonly Block[], nextFocus: Focus = focus) => {
+    latest.current = next;
     setBlocks([...next]);
     setFocus(nextFocus);
     onChange(serializeBlocks(next));
   };
-  const onKey = blockKeyHandler(blocks, hidden, view, commit, setFocus);
+  // Leaving a block (blur, arrows) drops it when it was left empty. Idempotent: a late blur is harmless.
+  const prune = (id: string) => {
+    const pruned = removeEmptyBlock(latest.current, id, viewOf(latest.current, zoom));
+    if (!pruned) return;
+    latest.current = pruned;
+    setBlocks([...pruned]);
+    onChange(serializeBlocks(pruned));
+  };
+  const afterPress = useAfterPress();
+  const moveTo = (from: string, next: Focus) => {
+    setFocus(next);
+    prune(from);
+  };
+  // Built inside the handler: moveTo reads a ref, which must not happen during render.
+  const onKey = (event: KeyboardEvent<HTMLTextAreaElement>, i: number) =>
+    blockKeyHandler(blocks, hidden, view, commit, moveTo)(event, i);
   const toggle = (id: string) => {
     const next = new Set(collapsed);
     if (!next.delete(id)) next.add(id);
@@ -80,7 +99,7 @@ export function BlockEditor({ content, onChange, title, zoom, onZoom }: Props) {
   };
 
   return (
-    <div data-n="blocks">
+    <div data-n="blocks" onPointerDownCapture={afterPress.onPress}>
       {blocks.slice(view.lo, view.hi).map((block, k) => {
         const i = view.lo + k;
         const address = addresses[i] ?? null;
@@ -92,10 +111,14 @@ export function BlockEditor({ content, onChange, title, zoom, onZoom }: Props) {
             root={i === view.root}
             indent={i === view.root ? 0 : block.depth - view.base}
             title={i === 0 && view.root < 0 ? title : undefined}
+            blocks={blocks}
             focus={focus?.id === block.id ? focus.caret : null}
             parent={hasChildren(blocks, i) ? (collapsed.has(block.id) ? "closed" : "open") : null}
             onFocus={(caret) => setFocus({ id: block.id, caret })}
-            onBlur={() => setFocus((current) => (current?.id === block.id ? null : current))}
+            onBlur={() => {
+              setFocus((current) => (current?.id === block.id ? null : current));
+              afterPress.run(() => prune(block.id));
+            }}
             onText={(text) => commit(updateText(blocks, block.id, text), focus)}
             onKey={(event) => onKey(event, i)}
             onToggle={() => toggle(block.id)}
@@ -119,7 +142,7 @@ function blockKeyHandler(
   hidden: ReadonlySet<string>,
   view: View,
   commit: (blocks: readonly Block[], focus: Focus) => void,
-  setFocus: (focus: Focus) => void,
+  moveTo: (from: string, focus: Focus) => void,
 ) {
   const visible = (from: number, step: 1 | -1) => {
     for (let j = from + step; j >= view.lo && j < view.hi; j += step) {
@@ -142,7 +165,7 @@ function blockKeyHandler(
     const move = (target: Block | null, toEnd: boolean) => {
       if (!target) return;
       event.preventDefault();
-      setFocus({ id: target.id, caret: toEnd ? target.text.length : 0 });
+      moveTo(block.id, { id: target.id, caret: toEnd ? target.text.length : 0 });
     };
     const isRoot = i === view.root;
     const shift = event.shiftKey ? -1 : 1;
@@ -159,4 +182,30 @@ function blockKeyHandler(
     else if (event.key === "ArrowDown" && atEnd) move(visible(i, 1), false);
     else if (event.key === "Escape") element.blur();
   };
+}
+
+/**
+ * Runs a removal now or, when the blur comes from a press inside the editor, after that press's
+ * click: removing a row on pointerdown would shift the block being clicked away from the pointer.
+ */
+function useAfterPress() {
+  const queued = useRef<(() => void)[] | null>(null);
+  const onPress = () => {
+    if (queued.current) return;
+    queued.current = [];
+    const stop = new AbortController();
+    const end = () => {
+      stop.abort();
+      const runs = queued.current ?? [];
+      queued.current = null;
+      window.setTimeout(() => runs.forEach((run) => run()));
+    };
+    window.addEventListener("pointerup", end, { signal: stop.signal });
+    window.addEventListener("pointercancel", end, { signal: stop.signal });
+  };
+  const run = (task: () => void) => {
+    if (queued.current) queued.current.push(task);
+    else task();
+  };
+  return { onPress, run };
 }

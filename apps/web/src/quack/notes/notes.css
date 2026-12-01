@@ -418,3 +418,13 @@
     opacity: 1;
   }
 }
+
+/* An inline #tag in a block reads as a topic chip, sized to the line. */
+[data-n~="notes-root"] [data-n~="block-text"] a[data-n~="inline-tag"],
+[data-n~="notes-root"] [data-n~="preview"] a[data-n~="inline-tag"] {
+  display: inline;
+  min-height: 0;
+  padding: 1px 7px;
+  color: color-mix(in srgb, var(--topic) 72%, var(--n-ink));
+  text-decoration: none;
+}

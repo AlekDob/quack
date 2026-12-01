@@ -51,9 +51,9 @@ export const dotProps = (style: NodeStyle) => ({
   style: { "--dot": style.color } as CSSProperties,
 });
 
-const CODE_RE = /`[^`\n]*`/g;
+export const CODE_RE = /`[^`\n]*`/g;
 // Hashtag at line start or after a space: "https://x.com/#tool" or "a#b" are not tags.
-const TAG_RE = /(?:^|\s)#([\p{L}][\p{L}\d_-]*)/gu;
+export const TAG_RE = /(?:^|\s)#([\p{L}][\p{L}\d_-]*)/gu;
 
 /** Supertag of a block from its inline #tags ("Mario #human"); several → TYPE_PRIORITY. */
 export function blockType(text: string): Supertag | null {

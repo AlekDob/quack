@@ -107,9 +107,13 @@ export interface Edit {
 export const updateText = (blocks: readonly Block[], id: string, text: string) =>
   blocks.map((block) => (block.id === id ? { ...block, text } : block));
 
+const ONLY_TAGS = /^(?:\s*#[\p{L}][\p{L}\d_-]*)+\s*$/u;
+
 /** Enter: split at the caret; the new block becomes the first child if the block has children (Logseq). */
-export function splitBlock(blocks: readonly Block[], index: number, caret: number): Edit {
+export function splitBlock(blocks: readonly Block[], index: number, at: number): Edit {
   const block = blocks[index]!;
+  // A tag picked from the menu sits after the caret: Enter must not carry it to the new block.
+  const caret = ONLY_TAGS.test(block.text.slice(at)) ? block.text.length : at;
   const depth = hasChildren(blocks, index) ? block.depth + 1 : block.depth;
   const next = makeItem(depth, block.text.slice(caret).trimStart());
   const out = [...blocks];
@@ -153,4 +157,23 @@ export function hiddenIds(blocks: readonly Block[], collapsed: ReadonlySet<strin
     for (let j = i + 1; j < subtreeEnd(blocks, i); j++) hidden.add(blocks[j]!.id);
   });
   return hidden;
+}
+
+/**
+ * Un blocco lasciato vuoto sparisce (Logseq/Tana). Kept when it has children, is the zoomed block
+ * (`root`) or is the only block in view (`lo`..`hi`). The new blocks, or null when nothing changes.
+ */
+export function removeEmptyBlock(
+  blocks: readonly Block[],
+  id: string,
+  { lo = 0, hi = blocks.length, root = -1 }: { lo?: number; hi?: number; root?: number } = {},
+): readonly Block[] | null {
+  const index = blocks.findIndex((block) => block.id === id);
+  const block = blocks[index];
+  if (!block || block.kind !== "item" || block.text.trim() || index === root) return null;
+  if (hasChildren(blocks, index)) return null;
+  const inView = blocks.filter(
+    (item, i) => item.kind === "item" && i >= lo && i < hi && i !== root,
+  );
+  return inView.length > 1 ? blocks.filter((item) => item.id !== id) : null;
 }

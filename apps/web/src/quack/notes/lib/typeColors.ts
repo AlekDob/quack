@@ -53,8 +53,10 @@ export const withTypeColor = (body: string | undefined, type: Supertag, color: s
   setProp(body ?? TYPES_BODY, type.toLowerCase(), color ?? "");
 
 /** Same topic, same colour, everywhere: picked from the palette by a hash of the name. */
-export function topicStyle(topic: string): CSSProperties {
+export function topicColor(topic: string) {
   let hash = 0;
   for (const char of topic) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
-  return { "--topic": PALETTE[hash % PALETTE.length] } as CSSProperties;
+  return PALETTE[hash % PALETTE.length]!;
 }
+
+export const topicStyle = (topic: string) => ({ "--topic": topicColor(topic) }) as CSSProperties;

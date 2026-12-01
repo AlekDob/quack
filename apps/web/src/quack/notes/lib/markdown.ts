@@ -3,7 +3,10 @@
 // ponytail: small renderer instead of `marked` (no new dependency); add a parser for tables.
 import { humanTitleFromUrl } from "./links.ts";
 import { nodeStyle } from "./nodeType.ts";
-import { newNoteTarget, noteTarget, type NotesSearch } from "./routes.ts";
+import { newNoteTarget, noteTarget, searchTarget, type NotesSearch } from "./routes.ts";
+import { isHexColor } from "./tags.ts";
+import { cleanTopic } from "./topics.ts";
+import { topicColor } from "./typeColors.ts";
 import { findNoteByTitle, type Vault, type VaultNote } from "./vault.ts";
 
 const INLINE_TOKEN =
@@ -42,12 +45,29 @@ function externalLink(href: string, label: string) {
   return `<a href="${safe}">${marks(escapeHtml(label))}</a>`;
 }
 
+// Same rule as TAG_RE: after a space or at the start, so "a#b" and URLs stay text.
+const INLINE_TAG = /(^|\s)#([\p{L}][\p{L}\d_-]*)/gu;
+
+/** Plain text with its #tags as topic chips; `atStart`: the text begins the line, not after a token. */
+function plain(text: string, atStart: boolean) {
+  let html = "";
+  let at = 0;
+  for (const match of text.matchAll(INLINE_TAG)) {
+    const [whole, space, tag] = match;
+    if (isHexColor(tag!) || (match.index === 0 && !space && !atStart)) continue;
+    html += marks(escapeHtml(text.slice(at, match.index) + space));
+    html += `<a href="#tag:${encodeURIComponent(tag!)}" data-n="topic inline-tag" style="--topic:${topicColor(cleanTopic(tag!))}">#${escapeHtml(tag!)}</a>`;
+    at = match.index + whole.length;
+  }
+  return html + marks(escapeHtml(text.slice(at)));
+}
+
 /** One line (or block) of inline markdown with [[links]], as HTML. */
 export function renderInline(text: string, vault: Vault): string {
   let html = "";
   let at = 0;
   for (const match of text.matchAll(INLINE_TOKEN)) {
-    html += marks(escapeHtml(text.slice(at, match.index)));
+    html += plain(text.slice(at, match.index), at === 0);
     const [whole, code, title, alias, label, href, url] = match;
     if (code) html += `<code>${escapeHtml(code.slice(1, -1))}</code>`;
     else if (title) html += wikiLink(vault, title, alias);
@@ -56,7 +76,7 @@ export function renderInline(text: string, vault: Vault): string {
     else if (url) html += externalLink(url, humanTitleFromUrl(url));
     at = match.index + whole.length;
   }
-  return html + marks(escapeHtml(text.slice(at)));
+  return html + plain(text.slice(at), at === 0);
 }
 
 const HEADING = /^(#{1,6})\s+(.*)$/;
@@ -133,5 +153,6 @@ export function linkOnlyTarget(
 export function wikiHrefToTarget(href: string): NotesSearch | null {
   if (href.startsWith("#wiki:")) return noteTarget(decodeURIComponent(href.slice(6)));
   if (href.startsWith("#wiki-new:")) return newNoteTarget(decodeURIComponent(href.slice(10)));
+  if (href.startsWith("#tag:")) return searchTarget(`#${decodeURIComponent(href.slice(5))}`);
   return null;
 }

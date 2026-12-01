@@ -53,6 +53,9 @@ describe("blocks", () => {
       "# T\n\n- ciaomondo\n  - figlio\n",
     );
     expect(serializeBlocks(splitBlock(parseBlocks("- a\n- b"), 0, 1).blocks)).toBe("- a\n- \n- b");
+    expect(serializeBlocks(splitBlock(parseBlocks("- leggere #res"), 0, 7).blocks)).toBe(
+      "- leggere #res\n- ",
+    );
     expect(serializeBlocks(appendItem(blocks).blocks)).toBe(
       "# T\n\n- ciao mondo\n  - figlio\n- \n",
     );

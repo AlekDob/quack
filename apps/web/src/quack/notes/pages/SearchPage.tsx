@@ -150,7 +150,8 @@ function rankRows(
   return hits
     .flatMap((hit) => {
       const note = vault.byPath.get(hit.path);
-      if (!note || !topics.every((topic) => note.topics.includes(topic))) return [];
+      // The server already matched the first topic, inline #tags included (bodies live there).
+      if (!note || !topics.slice(1).every((topic) => note.topics.includes(topic))) return [];
       return [
         {
           note,

@@ -16,6 +16,8 @@ import { SavedByBadge } from "./PaperoBadges.tsx";
 
 interface Props {
   readonly block: Block;
+  /** Every block of the note, for the #tag popup. */
+  readonly blocks: readonly Block[];
   readonly title?: string | undefined;
   /** Sibling-index address (null for raw markdown): the block's place in the URL and the DOM. */
   readonly address: string | null;
@@ -77,6 +79,7 @@ export function BlockRow(props: Props) {
       {props.focus !== null ? (
         <BlockInput
           block={block}
+          blocks={props.blocks}
           focus={props.focus}
           onText={props.onText}
           onKey={props.onKey}
