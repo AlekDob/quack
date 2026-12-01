@@ -17,6 +17,7 @@ import { ListChecksIcon, NotebookTextIcon, PlusIcon } from "lucide-react";
 import { useEffect } from "react";
 
 import { Collapsible, CollapsiblePanel } from "~/components/ui/collapsible";
+import { Separator } from "~/components/ui/separator";
 import {
   SidebarGroup,
   SidebarMenu,
@@ -53,6 +54,7 @@ const DRAG_MODIFIERS = [restrictToVerticalAxis, restrictToParentElement];
 export function PaperiSidebar() {
   const gt = useGT();
   const navigate = useNavigate();
+  const pathname = useLocation({ select: (location) => location.pathname });
   const environmentId = useQuackEnvironmentId();
   const { paperi } = usePaperi(environmentId);
   const [open, setOpen] = useLocalStorage(PAPERI_OPEN_STORAGE_KEY, true, Schema.Boolean);
@@ -107,6 +109,7 @@ export function PaperiSidebar() {
         <SidebarMenu>
           <SidebarMenuItem>
             <SidebarMenuButton
+              isActive={pathname === "/tasks"}
               onClick={() => {
                 closeMobile();
                 void navigate({ to: "/tasks" });
@@ -120,6 +123,7 @@ export function PaperiSidebar() {
           </SidebarMenuItem>
           <SidebarMenuItem>
             <SidebarMenuButton
+              isActive={pathname === "/notes"}
               onClick={() => {
                 closeMobile();
                 void navigate({ to: "/notes" });
@@ -133,6 +137,7 @@ export function PaperiSidebar() {
           </SidebarMenuItem>
         </SidebarMenu>
       </div>
+      <Separator className="mx-2 mt-2 w-auto!" />
     </SidebarGroup>
   );
 }
