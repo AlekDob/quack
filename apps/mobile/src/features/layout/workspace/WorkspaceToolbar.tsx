@@ -62,7 +62,11 @@ export function WorkspaceToolbar(props: {
   const threadList = selectedTab === "threads";
   const selecting = useThreadSelecting() && threadList;
   const searchLabel = m(
-    SEARCH_LABELS[selectedTab === "usage" || selectedTab === "workflows" ? "threads" : selectedTab],
+    SEARCH_LABELS[
+      selectedTab === "usage" || selectedTab === "workflows" || selectedTab === "notes"
+        ? "threads"
+        : selectedTab
+    ],
   );
   const { isTabActive: isListTabActive } = workspace;
   // A retained tab slot stays mounted while another is shown.

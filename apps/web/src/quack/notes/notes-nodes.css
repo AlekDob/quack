@@ -1,0 +1,619 @@
+/*
+ * Adapted from Alek Notes, src/nodes.css and src/spatial.css: node dots (colour --dot and
+ * data-shape come from lib/nodeType.ts), topics, the real path, link origins, zoom between nodes
+ * (View Transitions, 220ms) and the short highlight of the arriving node. Motion runs only on
+ * hover, touch, focus or arrival: never in a loop.
+ */
+
+/* --size = side of the dot. Typed dots well visible, neutral ones small, the open node bigger. */
+[data-n~="notes-root"] [data-n~="bullet"],
+[data-n~="notes-root"] [data-n~="node-dot"],
+[data-n~="notes-root"] [data-n~="node-link"],
+[data-n~="notes-root"] [data-n~="swatch"] {
+  --size: 10px;
+}
+
+[data-n~="notes-root"] [data-n~="node-link"] {
+  --size: 8px;
+}
+
+[data-n~="notes-root"] [data-n~="crumbs"] [data-n~="node-dot"] {
+  --size: 7px;
+}
+
+[data-n~="notes-root"] [data-n~="node-pick-btn"] [data-n~="node-dot"] {
+  --size: 16px;
+}
+
+[data-n~="notes-root"] [data-n~="swatch"] {
+  --size: 18px;
+}
+
+[data-n~="notes-root"] [data-n~="bullet"]::before,
+[data-n~="notes-root"] [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="node-link"]::before,
+[data-n~="notes-root"] [data-n~="swatch"]::before {
+  content: "";
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: var(--dot, var(--n-ink-faint));
+}
+
+[data-n~="notes-root"] [data-shape="dot"]::before {
+  width: calc(var(--size) * 0.6);
+  height: calc(var(--size) * 0.6);
+}
+
+[data-n~="notes-root"] [data-shape="square"]::before {
+  width: calc(var(--size) * 0.9);
+  height: calc(var(--size) * 0.9);
+  border-radius: calc(var(--size) * 0.22);
+}
+
+[data-n~="notes-root"] [data-shape="diamond"]::before {
+  width: calc(var(--size) * 0.78);
+  height: calc(var(--size) * 0.78);
+  border-radius: calc(var(--size) * 0.15);
+  transform: rotate(45deg);
+}
+
+[data-n~="notes-root"] [data-shape="triangle"]::before {
+  width: calc(var(--size) * 0.95);
+  height: calc(var(--size) * 0.85);
+  border-radius: 0;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+[data-n~="notes-root"] [data-shape="ring"]::before {
+  background: transparent;
+  box-shadow: inset 0 0 0 max(1.6px, calc(var(--size) * 0.2)) var(--dot);
+}
+
+/* A dot next to text: same line, no extra height. */
+[data-n~="notes-root"] [data-n~="node-dot"] {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: calc(var(--size) + 6px);
+  height: 0.7em;
+  margin-right: 5px;
+  vertical-align: 0;
+}
+
+[data-n~="notes-root"] [data-n~="node-link"]::before {
+  display: inline-block;
+  margin: 0 4px 0 1px;
+  vertical-align: 0.05em;
+}
+
+/* ---------- The open node's dot: type and colour ---------- */
+
+[data-n~="notes-root"] [data-n~="node-pick"] {
+  position: relative;
+  flex: none;
+}
+
+/* 44px target around a 16px dot: the dot stays the size you see. */
+[data-n~="notes-root"] [data-n~="node-pick-btn"] {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 -8px 0 -14px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+[data-n~="notes-root"] [data-n~="node-pick-btn"]:hover {
+  background: var(--n-wash);
+}
+
+[data-n~="notes-root"] [data-n~="node-pick-btn"] [data-n~="node-dot"] {
+  width: auto;
+  height: auto;
+  margin: 0;
+}
+
+[data-n~="notes-root"] [data-n~="note-head"] > [data-n~="node-pick"] {
+  align-self: center;
+}
+
+/* Centre on the first line of the zoomed block. */
+[data-n~="notes-root"] [data-n~="block-root"] > [data-n~="node-pick"] {
+  margin-top: -4px;
+}
+
+[data-n~="notes-root"] [data-n~="node-popover"] {
+  left: 0;
+  right: auto;
+  width: min(300px, calc(100vw - 32px));
+  gap: 6px;
+  padding: 12px;
+  animation: notes-pop-in 150ms ease-out;
+}
+
+[data-n~="notes-root"] [data-n~="pick-label"] {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--n-ink-muted);
+}
+
+[data-n~="notes-root"] [data-n~="pick-types"],
+[data-n~="notes-root"] [data-n~="pick-swatches"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+[data-n~="notes-root"] [data-n~="popover"] [data-n~="pick-types"] button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 10px 0 6px;
+  font-size: 0.86rem;
+}
+
+[data-n~="notes-root"] [data-n~="popover"] [data-n~="pick-types"] button[aria-pressed="true"] {
+  background: var(--n-wash);
+  font-weight: 600;
+}
+
+[data-n~="notes-root"] [data-n~="popover"] [data-n~="swatch"] {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  min-height: 0;
+  padding: 0;
+  border-radius: 50%;
+}
+
+[data-n~="notes-root"] [data-n~="popover"] [data-n~="swatch"][aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="pick-hint"] {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--n-ink-muted);
+}
+
+@keyframes notes-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+
+/* ---------- Motion by type ---------- */
+
+[data-n~="notes-root"] [data-shape="dot"],
+[data-n~="notes-root"] [data-shape="circle"] {
+  --motion: notes-dot-pulse;
+}
+
+[data-n~="notes-root"] [data-shape="square"] {
+  --motion: notes-dot-turn;
+}
+
+[data-n~="notes-root"] [data-shape="diamond"],
+[data-n~="notes-root"] [data-shape="triangle"] {
+  --motion: notes-dot-tilt;
+}
+
+[data-n~="notes-root"] [data-shape="ring"] {
+  --motion: notes-dot-fill;
+}
+
+[data-n~="notes-root"] [data-n~="bullet"]:hover::before,
+[data-n~="notes-root"] [data-n~="bullet"]:focus-visible::before,
+[data-n~="notes-root"] [data-n~="bullet"]:active::before,
+[data-n~="notes-root"] [data-n~="row"]:hover [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="row"]:focus-visible [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="row"]:active [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="backlink-title"]:hover [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="backlink-title"]:focus-visible [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="node-pick-btn"]:hover [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="node-pick-btn"]:focus-visible [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="node-pick-btn"]:active [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-n~="swatch"]:hover::before,
+[data-n~="notes-root"] [data-n~="swatch"]:focus-visible::before,
+[data-n~="notes-root"] [data-n~="node-link"]:hover::before,
+[data-n~="notes-root"] [data-n~="node-link"]:focus-visible::before,
+[data-n~="notes-root"] [data-arrive] > [data-n~="bullet"]::before,
+[data-n~="notes-root"] [data-arrive] > [data-n~="node-dot"]::before,
+[data-n~="notes-root"] [data-arrive] [data-n~="row"] [data-n~="node-dot"]::before {
+  animation: var(--motion) 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes notes-dot-pulse {
+  45% {
+    transform: scale(1.6);
+  }
+}
+
+@keyframes notes-dot-turn {
+  to {
+    transform: rotate(90deg);
+  }
+}
+
+@keyframes notes-dot-tilt {
+  0%,
+  100% {
+    transform: rotate(45deg);
+  }
+  35% {
+    transform: rotate(20deg) scale(1.25);
+  }
+  70% {
+    transform: rotate(60deg);
+  }
+}
+
+@keyframes notes-dot-fill {
+  45% {
+    background: var(--dot);
+    transform: scale(1.25);
+  }
+}
+
+/* ---------- Topics: a coloured hashtag (what the note is about) ---------- */
+
+/* Colour from the topic's name (topicStyle); the text mixes toward the ink to stay readable. */
+[data-n~="notes-root"] [data-n~="topic"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 24px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 999px;
+  color: color-mix(in srgb, var(--topic) 72%, var(--n-ink));
+  background: color-mix(in srgb, var(--topic) 12%, transparent);
+  font-size: 0.82rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+[data-n~="notes-root"] [data-n~="topic"]:hover {
+  background: color-mix(in srgb, var(--topic) 20%, transparent);
+}
+
+[data-n~="notes-root"] [data-n~="topic"][data-n~="active"] {
+  color: #fff;
+  background: color-mix(in srgb, var(--topic) 85%, black);
+}
+
+[data-n~="notes-root"] [data-n~="topic-count"] {
+  opacity: 0.6;
+}
+
+[data-n~="notes-root"] [data-n~="topic-bar"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: -10px 0 18px;
+}
+
+[data-n~="notes-root"] [data-n~="topic-item"] {
+  display: inline-flex;
+  align-items: center;
+}
+
+[data-n~="notes-root"] [data-n~="topic-remove"] {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--n-ink-faint);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+[data-n~="notes-root"] [data-n~="topic-remove"]:hover {
+  color: var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="topic-input"] {
+  width: 10em;
+  min-height: 24px;
+  padding: 0 9px;
+  border: 1px solid var(--n-line);
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.82rem;
+}
+
+[data-n~="notes-root"] [data-n~="topic-add"] {
+  min-height: 24px;
+  font-size: 0.82rem;
+}
+
+[data-n~="notes-root"] [data-n~="topic-filters"] {
+  gap: 6px;
+  margin-top: 10px;
+}
+
+/* ---------- Path ---------- */
+
+[data-n~="notes-root"] [data-n~="crumbs"] ol {
+  display: flex;
+  margin: 0 0 6px -4px;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+  font-size: 0.8rem;
+}
+
+[data-n~="notes-root"] [data-n~="crumbs"] ol::-webkit-scrollbar {
+  display: none;
+}
+
+[data-n~="notes-root"] [data-n~="crumbs"] li {
+  display: flex;
+  align-items: center;
+  flex: none;
+  color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="crumbs"] li + li::before {
+  content: "›";
+  padding: 0 2px;
+}
+
+[data-n~="notes-root"] [data-n~="crumbs"] a {
+  max-width: 14em;
+  padding: 2px 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-radius: 4px;
+  color: var(--n-ink-muted);
+  text-decoration: none;
+}
+
+[data-n~="notes-root"] [data-n~="crumbs"] a:hover {
+  background: var(--n-wash);
+  color: var(--n-ink);
+}
+
+/* Origin of a cross link: history, not parenthood. */
+[data-n~="notes-root"] [data-n~="origin"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0 0 4px -6px;
+  padding: 2px 6px;
+  border: 0;
+  border-radius: var(--n-radius);
+  background: transparent;
+  color: var(--n-ink-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+[data-n~="notes-root"] [data-n~="origin"] [data-n~="n-icon"] {
+  width: 14px;
+  height: 14px;
+}
+
+[data-n~="notes-root"] [data-n~="origin"]:hover {
+  background: var(--n-wash);
+  color: var(--n-ink);
+}
+
+/* ---------- Open block and handles ---------- */
+
+[data-n~="notes-root"] [data-n~="block-root"] {
+  margin-bottom: 10px;
+}
+
+[data-n~="notes-root"] [data-n~="block-root"] [data-n~="block-text"],
+[data-n~="notes-root"] [data-n~="block-root"] [data-n~="block-input"] {
+  font-size: 1.6rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+/* Absolute without left/top keeps its static place (before the bullet); the shift puts it in the indent. */
+[data-n~="notes-root"] [data-n~="chevron"] {
+  position: absolute;
+  width: 18px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--n-ink-faint);
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+/* A filled triangle like Logseq: down when open, right when collapsed. */
+[data-n~="notes-root"] [data-n~="chevron"]::before {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  margin: 0 auto;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid currentColor;
+  transition: transform 120ms ease-out;
+}
+
+[data-n~="notes-root"] [data-n~="chevron"][data-n~="closed"]::before {
+  transform: rotate(-90deg);
+}
+
+/*
+ * The list is flat (no wrapper for children): every row draws one line per ancestor, 22px each,
+ * at the bullet's centre. Adjacent rows = continuous lines. --mid = the bullet's vertical centre.
+ */
+[data-n~="notes-root"] [data-n~="blk"][data-n~="nested"]::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: calc(var(--indent) * 22px);
+  background: linear-gradient(
+      to right,
+      transparent 8.5px,
+      var(--n-guide) 8.5px,
+      var(--n-guide) 9.5px,
+      transparent 9.5px
+    )
+    0 0 / 22px 100% repeat-x;
+  pointer-events: none;
+}
+
+/* Active block: the parent's line bends in blue toward its bullet. */
+[data-n~="notes-root"] [data-n~="blk"][data-n~="nested"]:focus-within::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: calc((var(--indent) - 1) * 22px + 8px);
+  width: 14px;
+  height: calc(var(--mid) + 8px);
+  border-left: 2px solid var(--n-link);
+  border-bottom: 2px solid var(--n-link);
+  border-bottom-left-radius: 8px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+[data-n~="notes-root"] [data-n~="blk"]:hover > [data-n~="chevron"],
+[data-n~="notes-root"] [data-n~="chevron"]:focus-visible,
+[data-n~="notes-root"] [data-n~="chevron"][data-n~="closed"] {
+  opacity: 1;
+}
+
+/* Touch: no hover, the bullet opens the block instead of collapsing it. */
+@media (hover: none) {
+  [data-n~="notes-root"] [data-n~="chevron"] {
+    display: none;
+  }
+}
+
+/* ---------- Arrival ---------- */
+
+[data-n~="notes-root"] [data-arrive] {
+  border-radius: 6px;
+  animation: notes-arrive 1.4s ease-out;
+}
+
+@keyframes notes-arrive {
+  from {
+    background: color-mix(in srgb, var(--n-accent) 14%, transparent);
+  }
+  to {
+    background: transparent;
+  }
+}
+
+/* ---------- Zoom (View Transitions) ---------- */
+
+/* The shell stays out of the zoom: the app sidebar and the Notes header do not move. */
+html[data-nav] [data-sidebar="sidebar"] {
+  view-transition-name: quack-sidebar;
+}
+
+html[data-nav] [data-n~="notes-header"] {
+  view-transition-name: notes-header;
+}
+
+html[data-nav="in"] [data-n~="notes-root"] [data-n~="node-title"],
+html[data-nav="out"] [data-n~="notes-root"] [data-arrive] {
+  view-transition-name: node;
+}
+
+html[data-nav]::view-transition-group(*),
+html[data-nav]::view-transition-old(root),
+html[data-nav]::view-transition-new(root) {
+  animation-duration: 220ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html[data-nav]::view-transition-old(root),
+html[data-nav]::view-transition-new(root) {
+  transform-origin: 50% 30%;
+}
+
+html[data-nav="in"]::view-transition-old(root) {
+  animation-name: notes-zoom-leave-near;
+}
+
+html[data-nav="in"]::view-transition-new(root) {
+  animation-name: notes-zoom-enter-far;
+}
+
+html[data-nav="out"]::view-transition-old(root) {
+  animation-name: notes-zoom-leave-far;
+}
+
+html[data-nav="out"]::view-transition-new(root) {
+  animation-name: notes-zoom-enter-near;
+}
+
+/* Browser Back/Forward skip the View Transition: the page enters through CSS. */
+[data-n~="notes-scroll"][data-pop="in"] [data-n~="notes-main"] {
+  animation: notes-zoom-enter-far 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-n~="notes-scroll"][data-pop="out"] [data-n~="notes-main"] {
+  animation: notes-zoom-enter-near 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes notes-zoom-leave-near {
+  to {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes notes-zoom-enter-far {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes notes-zoom-leave-far {
+  to {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes notes-zoom-enter-near {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-n~="notes-root"] [data-n~="bullet"]::before,
+  [data-n~="notes-root"] [data-n~="node-dot"]::before,
+  [data-n~="notes-root"] [data-n~="node-link"]::before,
+  [data-n~="notes-root"] [data-n~="swatch"]::before,
+  [data-n~="notes-root"] [data-n~="node-popover"],
+  [data-n~="notes-scroll"][data-pop] [data-n~="notes-main"] {
+    animation: none !important;
+  }
+  [data-n~="notes-root"] [data-arrive] {
+    animation: none;
+    background: color-mix(in srgb, var(--n-accent) 10%, transparent);
+  }
+}

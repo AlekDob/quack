@@ -1,0 +1,420 @@
+/*
+ * Adapted from Alek Notes, src/index.css (page, fields, rows) and src/note.css (the sheet).
+ * A white sheet like Tana/Logseq: neutral ground, crisp text, almost no borders. Colour only
+ * marks state, focus and links. Sizes, spacing and timing are Alek Notes'; colours map to
+ * Quack's theme tokens so light and dark both work. Everything is scoped by .notes-root.
+ */
+[data-n~="notes-root"] {
+  --n-ink: var(--foreground);
+  --n-ink-soft: color-mix(in srgb, var(--foreground) 78%, var(--background));
+  --n-ink-muted: var(--muted-foreground);
+  --n-ink-faint: color-mix(in srgb, var(--muted-foreground) 62%, var(--background));
+  --n-paper: var(--background);
+  --n-wash: color-mix(in srgb, var(--foreground) 5%, var(--background));
+  --n-line: color-mix(in srgb, var(--foreground) 8%, var(--background));
+  --n-accent: var(--primary);
+  --n-danger: var(--error-foreground);
+  /* Logseq-like outliner: blue links, a neutral grey-blue bullet, faint halo and guides. */
+  --n-link: var(--info-foreground);
+  --n-bullet: color-mix(in srgb, var(--info-foreground) 35%, var(--muted-foreground));
+  --n-halo: color-mix(in srgb, var(--n-bullet) 28%, var(--background));
+  --n-guide: var(--n-line);
+  --n-radius: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--n-ink);
+  background: var(--n-paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+[data-n~="notes-root"] button,
+[data-n~="notes-root"] input,
+[data-n~="notes-root"] select,
+[data-n~="notes-root"] textarea {
+  font: inherit;
+  color: inherit;
+}
+
+[data-n~="notes-root"] button {
+  cursor: pointer;
+}
+
+[data-n~="notes-root"] a {
+  color: inherit;
+}
+
+[data-n~="notes-root"] :focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--n-accent) 55%, transparent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+[data-n~="notes-root"] [data-n~="n-icon"] {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+/* ---------- Shell ---------- */
+
+[data-n~="notes-main"] {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 20px 120px;
+}
+
+@media (min-width: 900px) {
+  [data-n~="notes-main"] {
+    padding: 56px 48px 96px;
+  }
+}
+
+[data-n~="notes-root"] [data-n~="icon-btn"] {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--n-radius);
+  background: transparent;
+  color: var(--n-ink-muted);
+}
+
+[data-n~="notes-root"] [data-n~="icon-btn"]:hover {
+  background: var(--n-wash);
+  color: var(--n-ink);
+}
+
+/* ---------- Pages ---------- */
+
+[data-n~="notes-root"] [data-n~="page-title"] {
+  margin: 0 0 4px;
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+[data-n~="notes-root"] [data-n~="page-sub"] {
+  margin: 0 0 20px;
+  color: var(--n-ink-muted);
+}
+
+[data-n~="notes-root"] [data-n~="section-label"] {
+  display: block;
+  margin: 28px 0 6px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="empty"] {
+  padding: 12px 0;
+  color: var(--n-ink-muted);
+}
+
+/* ---------- Fields and buttons ---------- */
+
+[data-n~="notes-root"] [data-n~="search-input"],
+[data-n~="notes-root"] textarea[data-n~="editor"] {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  outline: none;
+}
+
+[data-n~="notes-root"] [data-n~="search-input"] {
+  min-height: 48px;
+  padding: 8px 0;
+  font-size: 1.25rem;
+  border-bottom: 1px solid var(--n-line);
+}
+
+[data-n~="notes-root"] [data-n~="search-input"]:focus {
+  border-bottom-color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="btn"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--n-radius);
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+[data-n~="notes-root"] [data-n~="btn-primary"] {
+  background: var(--n-ink);
+  color: var(--n-paper);
+}
+
+[data-n~="notes-root"] [data-n~="btn-ghost"] {
+  background: var(--n-wash);
+  color: var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="btn-text"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 6px;
+  border: 0;
+  background: none;
+  color: var(--n-ink-muted);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+[data-n~="notes-root"] [data-n~="btn-text"]:hover {
+  color: var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="danger"] {
+  color: var(--n-danger);
+}
+
+[data-n~="notes-root"] [data-n~="row-actions"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+[data-n~="notes-root"] [data-n~="status"] {
+  font-size: 0.82rem;
+  color: var(--n-ink-faint);
+  min-height: 1.2em;
+}
+
+[data-n~="notes-root"] [data-n~="status"][data-n~="err"] {
+  color: var(--n-danger);
+}
+
+/* Filters: text, not pills. */
+[data-n~="notes-root"] [data-n~="filters"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin-top: 8px;
+}
+
+[data-n~="notes-root"] [data-n~="search-filter"] {
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--n-ink-faint);
+  font-size: 0.9rem;
+}
+
+[data-n~="notes-root"] [data-n~="search-filter"]:hover {
+  color: var(--n-ink-soft);
+}
+
+[data-n~="notes-root"] [data-n~="search-filter"][data-n~="active"] {
+  color: var(--n-ink);
+  font-weight: 550;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ---------- Rows ---------- */
+
+[data-n~="notes-root"] [data-n~="rows"] {
+  list-style: none;
+  margin: 0 -10px;
+  padding: 0;
+}
+
+[data-n~="notes-root"] [data-n~="row"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 12px;
+  min-height: 40px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+  -webkit-touch-callout: none;
+}
+
+[data-n~="notes-root"] [data-n~="row"]:hover {
+  background: var(--n-wash);
+}
+
+[data-n~="notes-root"] [data-n~="row-title"] {
+  overflow-wrap: anywhere;
+}
+
+[data-n~="notes-root"] [data-n~="row-side"] {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  justify-content: flex-end;
+  font-size: 0.82rem;
+  color: var(--n-ink-faint);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-n~="notes-root"] [data-n~="row-snippet"] {
+  grid-column: 1 / -1;
+  font-size: 0.86rem;
+  color: var(--n-ink-muted);
+}
+
+[data-n~="notes-root"] [data-n~="tag"] {
+  color: var(--n-ink-faint);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+/* ---------- Graph ---------- */
+
+/* Obsidian-like graph: the whole useful height, gestures handled by us (pan, zoom, drag). */
+[data-n~="notes-root"] [data-n~="graph"] {
+  display: block;
+  width: 100%;
+  height: max(360px, calc(100dvh - 260px));
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+}
+
+[data-n~="notes-root"] [data-n~="graph"]:active {
+  cursor: grabbing;
+}
+
+/* The graph's 0,0 sits at the svg centre, whatever its size. */
+[data-n~="notes-root"] [data-n~="graph-center"] {
+  transform-box: view-box;
+  transform: translate(50%, 50%);
+}
+
+[data-n~="notes-root"] [data-n~="graph-node"] {
+  cursor: pointer;
+  transition: opacity 0.2s;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+/* Focus ring on the circle, not the browser's box around the whole group. */
+[data-n~="notes-root"] [data-n~="graph-node"]:focus {
+  outline: none;
+}
+
+[data-n~="notes-root"] [data-n~="graph-node"]:focus-visible circle {
+  stroke: var(--n-accent);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+[data-n~="notes-root"] [data-n~="graph-node"] text {
+  font-size: 11px;
+  fill: var(--n-ink-muted);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+[data-n~="notes-root"] [data-n~="graph-node"][data-n~="has-label"] text {
+  opacity: 1;
+}
+
+[data-n~="notes-root"] [data-n~="graph-node"][data-n~="is-hot"] text {
+  fill: var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="graph-edge"] {
+  stroke: var(--n-ink-faint);
+  stroke-opacity: 0.45;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  transition:
+    opacity 0.2s,
+    stroke 0.2s;
+}
+
+[data-n~="notes-root"] [data-n~="graph-edge"][data-n~="is-hot"] {
+  stroke: var(--n-accent);
+  stroke-opacity: 1;
+  stroke-width: 1.5;
+}
+
+[data-n~="notes-root"] [data-n~="is-dim"] {
+  opacity: 0.15;
+}
+
+/* Quack: which colour is which, under the graph. */
+[data-n~="notes-root"] [data-n~="graph-legend"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.82rem;
+  color: var(--n-ink-muted);
+}
+
+[data-n~="notes-root"] [data-n~="graph-legend"] li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+[data-n~="notes-root"] [data-n~="graph-legend-dot"] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* ---------- Journal (home, Logseq-style) ---------- */
+
+/* Every day has air below, like Logseq; a thin line separates the days. */
+[data-n~="notes-root"] [data-n~="journal"] {
+  min-height: 240px;
+  padding-bottom: 40px;
+}
+
+[data-n~="notes-root"] [data-n~="journal"] + [data-n~="journal"] {
+  border-top: 1px solid var(--n-line);
+}
+
+/* Sticky date: it stays on top while you scroll its day, then the next date pushes it away. */
+[data-n~="notes-root"] [data-n~="journal-head"] {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin: 0 0 12px;
+  padding: 16px 0 10px;
+  background: var(--n-paper);
+}
+
+[data-n~="notes-root"] [data-n~="journal-head"] [data-n~="journal-title"] {
+  display: block;
+  color: var(--n-ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+[data-n~="notes-root"] [data-n~="journal-head"] [data-n~="journal-title"]:hover {
+  color: var(--n-ink-soft);
+}
+
+/* "+ New block" only while hovering the day: the journal stays clean like Logseq. */
+@media (hover: hover) {
+  [data-n~="notes-root"] [data-n~="journal"] [data-n~="add-block"] {
+    opacity: 0;
+  }
+  [data-n~="notes-root"] [data-n~="journal"]:hover [data-n~="add-block"],
+  [data-n~="notes-root"] [data-n~="journal"] [data-n~="add-block"]:focus-visible {
+    opacity: 1;
+  }
+}

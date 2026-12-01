@@ -439,6 +439,10 @@
       "types": "./src/devProxy.ts",
       "import": "./src/devProxy.ts"
     },
+    "./quackNotes": {
+      "types": "./src/quackNotes.ts",
+      "import": "./src/quackNotes.ts"
+    },
     "./usageMerge": {
       "types": "./src/usageMerge.ts",
       "import": "./src/usageMerge.ts"

@@ -1,0 +1,156 @@
+// Adapted from Alek Notes, src/lib/blocks.ts
+// A Logseq-style outliner on plain markdown: every list item is a nestable block; everything
+// else (headings, paragraphs, code) stays a "raw" block. Untouched blocks serialize byte for byte.
+
+const ITEM_RE = /^(\s*)([-*+]|\d+[.)])\s(.*)$/;
+const FENCE_RE = /^\s*(```|~~~)/;
+
+export interface Block {
+  readonly id: string;
+  readonly kind: "item" | "raw";
+  readonly depth: number;
+  readonly text: string;
+  /** Original leading whitespace + marker; null once the block is moved or created. */
+  readonly prefix: string | null;
+  readonly marker: string;
+}
+
+let seq = 0;
+const newId = () => `b${++seq}`;
+
+export function parseBlocks(content: string): Block[] {
+  const blocks: Block[] = [];
+  const indents: number[] = [];
+  let inFence = false;
+  for (const line of content.split("\n")) {
+    const match = inFence ? null : ITEM_RE.exec(line);
+    if (FENCE_RE.test(line)) inFence = !inFence;
+    if (!match) {
+      pushRaw(blocks, line);
+      continue;
+    }
+    const indent = match[1]!.replace(/\t/g, "    ").length;
+    while (indents.length > 0 && indents.at(-1)! > indent) indents.pop();
+    if (indents.length === 0 || indent > indents.at(-1)!) indents.push(indent);
+    const prefix = `${match[1]}${match[2]}`;
+    blocks.push({
+      id: newId(),
+      kind: "item",
+      depth: indents.length - 1,
+      text: match[3]!,
+      prefix,
+      marker: match[2]!,
+    });
+  }
+  return blocks;
+}
+
+function pushRaw(blocks: Block[], line: string) {
+  const last = blocks.at(-1);
+  if (last?.kind === "raw") blocks[blocks.length - 1] = { ...last, text: `${last.text}\n${line}` };
+  else blocks.push({ id: newId(), kind: "raw", depth: 0, text: line, prefix: null, marker: "" });
+}
+
+export const serializeBlocks = (blocks: readonly Block[]) => blocks.map(serializeBlock).join("\n");
+
+function serializeBlock(block: Block): string {
+  if (block.kind === "raw") return block.text;
+  const head =
+    block.prefix ?? `${"  ".repeat(block.depth)}${/^\d/.test(block.marker) ? block.marker : "-"}`;
+  return `${head} ${block.text}`;
+}
+
+const makeItem = (depth: number, text = ""): Block => ({
+  id: newId(),
+  kind: "item",
+  depth,
+  text,
+  prefix: null,
+  marker: "-",
+});
+
+/** End (exclusive) of the range covering a block and its nested children. */
+export function subtreeEnd(blocks: readonly Block[], index: number): number {
+  const depth = blocks[index]!.depth;
+  let end = index + 1;
+  while (end < blocks.length && blocks[end]!.kind === "item" && blocks[end]!.depth > depth) end++;
+  return end;
+}
+
+/** Indent (+1) or outdent (-1) a block with its children; minDepth keeps a zoomed view's children inside it. */
+export function shiftBlock(
+  blocks: readonly Block[],
+  index: number,
+  delta: 1 | -1,
+  minDepth = 0,
+): readonly Block[] {
+  const block = blocks[index]!;
+  if (block.kind !== "item") return blocks;
+  const prev = blocks[index - 1];
+  const maxDepth = prev?.kind === "item" ? prev.depth + 1 : 0;
+  const target = block.depth + delta;
+  if (target < minDepth || target > maxDepth) return blocks;
+  const end = subtreeEnd(blocks, index);
+  return blocks.map((item, i) =>
+    i >= index && i < end ? { ...item, depth: item.depth + delta, prefix: null } : item,
+  );
+}
+
+export const hasChildren = (blocks: readonly Block[], index: number) =>
+  subtreeEnd(blocks, index) > index + 1;
+
+export interface Edit {
+  readonly blocks: readonly Block[];
+  readonly focus: { readonly id: string; readonly caret: number } | null;
+}
+
+export const updateText = (blocks: readonly Block[], id: string, text: string) =>
+  blocks.map((block) => (block.id === id ? { ...block, text } : block));
+
+/** Enter: split at the caret; the new block becomes the first child if the block has children (Logseq). */
+export function splitBlock(blocks: readonly Block[], index: number, caret: number): Edit {
+  const block = blocks[index]!;
+  const depth = hasChildren(blocks, index) ? block.depth + 1 : block.depth;
+  const next = makeItem(depth, block.text.slice(caret).trimStart());
+  const out = [...blocks];
+  out.splice(index, 1, { ...block, text: block.text.slice(0, caret) }, next);
+  return { blocks: out, focus: { id: next.id, caret: 0 } };
+}
+
+/** Backspace at start: an empty block is removed, otherwise merged into the previous item. */
+export function joinWithPrevious(blocks: readonly Block[], index: number): Edit | null {
+  const prev = blocks[index - 1];
+  if (!prev || prev.kind !== "item") return null;
+  const block = blocks[index]!;
+  const out = blocks.filter((_, i) => i !== index);
+  out[index - 1] = { ...prev, text: prev.text + block.text };
+  return { blocks: out, focus: { id: prev.id, caret: prev.text.length } };
+}
+
+/** Append a top-level block, before a trailing blank line so no gap is added. */
+export function appendItem(blocks: readonly Block[]): Edit {
+  const item = makeItem(0);
+  const last = blocks.at(-1);
+  const at = last?.kind === "raw" && !last.text.trim() ? blocks.length - 1 : blocks.length;
+  const out = [...blocks];
+  out.splice(at, 0, item);
+  return { blocks: out, focus: { id: item.id, caret: 0 } };
+}
+
+/** Zoomed view: new last child of `parent` (or first child when `first`). */
+export function insertChild(blocks: readonly Block[], parent: number, first = false): Edit {
+  const item = makeItem(blocks[parent]!.depth + 1);
+  const out = [...blocks];
+  out.splice(first ? parent + 1 : subtreeEnd(blocks, parent), 0, item);
+  return { blocks: out, focus: { id: item.id, caret: 0 } };
+}
+
+/** Blocks hidden because an ancestor is collapsed. */
+export function hiddenIds(blocks: readonly Block[], collapsed: ReadonlySet<string>): Set<string> {
+  const hidden = new Set<string>();
+  blocks.forEach((block, i) => {
+    if (!collapsed.has(block.id) || hidden.has(block.id)) return;
+    for (let j = i + 1; j < subtreeEnd(blocks, i); j++) hidden.add(blocks[j]!.id);
+  });
+  return hidden;
+}

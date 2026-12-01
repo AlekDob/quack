@@ -240,6 +240,8 @@ function SavedPapero({
   readonly papero: Papero;
   readonly onBack: () => void;
 }) {
+  const gt = useGT();
+  const navigate = useNavigate();
   const form = usePaperoAutosaveForm(environmentId, papero);
   const threadRef = scopeThreadRef(environmentId, papero.threadId);
   const thread = useThreadShell(threadRef);
@@ -250,7 +252,21 @@ function SavedPapero({
     label: "change permissions",
   });
   return (
-    <PaperoPageFrame title={papero.name} onBack={onBack}>
+    <PaperoPageFrame
+      title={papero.name}
+      onBack={onBack}
+      action={
+        <Button
+          size="sm"
+          variant="outline"
+          onClick={() =>
+            void navigate({ to: "/notes", search: { view: "search", papero: papero.id } })
+          }
+        >
+          {gt("Memory in Notes")}
+        </Button>
+      }
+    >
       <PaperoAppearanceSection
         name={form.name}
         onNameChange={form.setName}

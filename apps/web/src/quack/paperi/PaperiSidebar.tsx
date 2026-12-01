@@ -13,7 +13,7 @@ import type { EnvironmentId, Papero } from "@t3tools/contracts";
 import { useLocation, useNavigate, useParams } from "@tanstack/react-router";
 import * as Schema from "effect/Schema";
 import { T, useGT } from "gt-react";
-import { ListChecksIcon, PlusIcon } from "lucide-react";
+import { ListChecksIcon, NotebookTextIcon, PlusIcon } from "lucide-react";
 import { useEffect } from "react";
 
 import { Collapsible, CollapsiblePanel } from "~/components/ui/collapsible";
@@ -49,7 +49,7 @@ const orderSchema = Schema.Array(Schema.String);
 const DRAG_SENSOR_OPTIONS = { activationConstraint: { distance: 6 } };
 const DRAG_MODIFIERS = [restrictToVerticalAxis, restrictToParentElement];
 
-/** Quack: the Paperi section (each row opens its permanent chat), then the Tasks page. */
+/** Quack: the Paperi section (each row opens its permanent chat), then the Tasks and Notes pages. */
 export function PaperiSidebar() {
   const gt = useGT();
   const navigate = useNavigate();
@@ -115,6 +115,19 @@ export function PaperiSidebar() {
               <ListChecksIcon />
               <span className="truncate">
                 <T context="Quack: the person's to-do list">Tasks</T>
+              </span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              onClick={() => {
+                closeMobile();
+                void navigate({ to: "/notes" });
+              }}
+            >
+              <NotebookTextIcon />
+              <span className="truncate">
+                <T context="Quack: the person's notes vault">Notes</T>
               </span>
             </SidebarMenuButton>
           </SidebarMenuItem>

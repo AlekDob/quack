@@ -1,0 +1,527 @@
+/*
+ * Adapted from Alek Notes, src/note.css: one sheet (title, meta, blocks, links), details only on
+ * request. Scoped by .notes-root; colours come from the --n-* tokens in notes.css.
+ */
+
+[data-n~="notes-root"] [data-n~="note-sheet"] {
+  min-width: 0;
+}
+
+[data-n~="notes-root"] [data-n~="note-head"] {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+/* A day's page: the date as title, lighter, like Logseq. */
+[data-n~="notes-root"] [data-n~="note-title"][data-n~="journal-title"] {
+  font-weight: 450;
+  font-size: 1.5rem;
+  color: var(--n-ink-soft);
+}
+
+[data-n~="notes-root"] [data-n~="note-title"] {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 1.9rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  outline: none;
+  text-overflow: ellipsis;
+}
+
+[data-n~="notes-root"] [data-n~="note-menu"] {
+  position: relative;
+  margin-top: 2px;
+}
+
+[data-n~="notes-root"] [data-n~="popover"] {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  min-width: 210px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--popover);
+  box-shadow:
+    0 0 0 1px var(--n-line),
+    0 8px 24px rgb(0 0 0 / 0.08);
+}
+
+[data-n~="notes-root"] [data-n~="popover"] button {
+  min-height: 36px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  text-align: left;
+}
+
+[data-n~="notes-root"] [data-n~="popover"] button:hover {
+  background: var(--n-wash);
+}
+
+[data-n~="notes-root"] [data-n~="note-meta"] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 2px 0 18px;
+}
+
+[data-n~="notes-root"] [data-n~="meta-btn"] {
+  min-height: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--n-ink-faint);
+  font-size: 0.86rem;
+  text-align: left;
+}
+
+[data-n~="notes-root"] [data-n~="meta-btn"]:hover {
+  color: var(--n-ink-muted);
+}
+
+/* The note's url in the head: whole, clickable, cut with … when long. */
+[data-n~="notes-root"] [data-n~="meta-url"] {
+  min-width: 0;
+  font-size: 0.86rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--n-ink-muted);
+  text-decoration: underline;
+  text-decoration-color: var(--n-ink-faint);
+  text-underline-offset: 3px;
+}
+
+[data-n~="notes-root"] [data-n~="meta-url"]:hover {
+  color: var(--n-ink);
+}
+
+[data-n~="notes-root"] textarea[data-n~="editor"] {
+  min-height: 60dvh;
+  resize: vertical;
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+/* ---------- Blocks ---------- */
+
+[data-n~="notes-root"] [data-n~="blocks"] {
+  padding-bottom: 4px;
+}
+
+[data-n~="notes-root"] [data-n~="blk"] {
+  /* Vertical centre of the bullet: the active-block elbow ends here (notes-nodes.css). */
+  --mid: 14px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  min-height: 28px;
+}
+
+[data-n~="notes-root"] [data-n~="bullet"] {
+  flex: none;
+  width: 18px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+[data-n~="notes-root"] [data-n~="bullet"]::before {
+  content: "";
+  display: block;
+  /* Buttons centre their content vertically: the button height sets the dot position. */
+  margin: 0 auto;
+}
+
+/* Logseq halo: always when collapsed, on hover otherwise. The type colour stays. */
+[data-n~="notes-root"] [data-n~="bullet"][data-n~="closed"]::before,
+[data-n~="notes-root"] [data-n~="bullet"]:hover::before {
+  outline: 4px solid var(--n-halo);
+}
+
+[data-n~="notes-root"] [data-n~="task-hit"] {
+  display: grid;
+  place-items: center;
+  height: 28px;
+}
+
+[data-n~="notes-root"] [data-n~="task"] {
+  margin: 0 4px 0 0;
+  accent-color: var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="block-text"],
+[data-n~="notes-root"] [data-n~="block-input"] {
+  flex: 1;
+  min-width: 0;
+  min-height: 28px;
+  padding: 2px 2px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  cursor: text;
+}
+
+[data-n~="notes-root"] [data-n~="block-text"][data-n~="empty"]::before {
+  content: var(--n-empty-text, "…");
+  color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="block-text"][data-n~="done"] {
+  color: var(--n-ink-faint);
+  text-decoration: line-through;
+}
+
+[data-n~="notes-root"] [data-n~="block-input"] {
+  display: block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  outline: none;
+  resize: none;
+  overflow: hidden;
+  background: transparent;
+  caret-color: var(--n-accent);
+}
+
+[data-n~="notes-root"] [data-n~="block-input"][data-n~="raw"] {
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 0.88rem;
+  background: var(--n-wash);
+  border-radius: 6px;
+  padding: 8px;
+}
+
+[data-n~="notes-root"] [data-n~="raw-block"] {
+  cursor: text;
+}
+
+/* A heading after a list still needs air, even as the first child of its own preview. */
+[data-n~="notes-root"] [data-n~="raw-block"] [data-n~="preview"] > :is(h1, h2, h3):first-child {
+  margin-top: 0.9em;
+}
+
+[data-n~="notes-root"] [data-n~="add-block"] {
+  min-height: 32px;
+  margin: 4px 0 0 18px;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: var(--n-ink-faint);
+  font-size: 0.88rem;
+  opacity: 0.7;
+}
+
+[data-n~="notes-root"] [data-n~="add-block"]:hover,
+[data-n~="notes-root"] [data-n~="add-block"]:focus-visible {
+  opacity: 1;
+  color: var(--n-ink-muted);
+}
+
+/* ---------- Markdown preview ---------- */
+
+[data-n~="notes-root"] [data-n~="preview"] {
+  line-height: 1.65;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] > :first-child {
+  margin-top: 0;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] h1,
+[data-n~="notes-root"] [data-n~="preview"] h2,
+[data-n~="notes-root"] [data-n~="preview"] h3 {
+  margin: 1.2em 0 0.3em;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] h1 {
+  font-size: 1.3rem;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] h2 {
+  font-size: 1.1rem;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] h3 {
+  font-size: 1rem;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] p {
+  margin: 0.4em 0;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] a,
+[data-n~="notes-root"] [data-n~="block-text"] a,
+[data-n~="notes-root"] [data-n~="backlink-line"] a {
+  color: var(--n-link);
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Plain text: the type's colour lives in the dot only. */
+[data-n~="notes-root"] [data-n~="preview"] a[href^="#wiki"],
+[data-n~="notes-root"] [data-n~="block-text"] a[href^="#wiki"],
+[data-n~="notes-root"] [data-n~="backlink-line"] a[href^="#wiki"] {
+  color: var(--n-ink);
+  text-decoration: none;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] a[href^="#wiki"]:hover,
+[data-n~="notes-root"] [data-n~="block-text"] a[href^="#wiki"]:hover,
+[data-n~="notes-root"] [data-n~="backlink-line"] a[href^="#wiki"]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* A block that is only a [[link]]: its bullet is already the note, no second dot. */
+[data-n~="notes-root"]
+  [data-n~="blk"]
+  > [data-n~="bullet"][data-n~="link-only"]
+  ~ [data-n~="block-text"]
+  [data-n~="node-link"]::before {
+  display: none;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] a[href^="#wiki-new:"],
+[data-n~="notes-root"] [data-n~="block-text"] a[href^="#wiki-new:"] {
+  color: var(--n-ink-muted);
+  text-decoration: underline dashed var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="preview"] code,
+[data-n~="notes-root"] [data-n~="block-text"] code {
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 0.86em;
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+  background: var(--n-wash);
+}
+
+[data-n~="notes-root"] [data-n~="preview"] pre {
+  padding: 12px;
+  overflow-x: auto;
+  border-radius: var(--n-radius);
+  background: var(--n-wash);
+}
+
+[data-n~="notes-root"] [data-n~="preview"] pre code {
+  padding: 0;
+  background: transparent;
+}
+
+[data-n~="notes-root"] [data-n~="preview"] blockquote {
+  margin: 0.6em 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--n-line);
+  color: var(--n-ink-muted);
+}
+
+/* ---------- Details and links ---------- */
+
+[data-n~="notes-root"] [data-n~="panel"] {
+  margin: 0 0 20px;
+  padding: 10px 14px 12px;
+  border-radius: 12px;
+  background: var(--n-wash);
+}
+
+[data-n~="notes-root"] [data-n~="panel-head"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+[data-n~="notes-root"] [data-n~="panel-title"] {
+  font-size: 0.82rem;
+  color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="props"] {
+  margin: 4px 0 0;
+}
+
+[data-n~="notes-root"] [data-n~="prop"] {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+[data-n~="notes-root"] [data-n~="prop"] dt {
+  font-size: 0.86rem;
+  color: var(--n-ink-muted);
+  text-transform: capitalize;
+}
+
+[data-n~="notes-root"] [data-n~="prop"] dd {
+  margin: 0;
+  min-width: 0;
+}
+
+[data-n~="notes-root"] [data-n~="prop"] input,
+[data-n~="notes-root"] [data-n~="prop"] select,
+[data-n~="notes-root"] [data-n~="add-prop"] input {
+  width: 100%;
+  min-height: 32px;
+  padding: 2px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  outline: none;
+}
+
+[data-n~="notes-root"] [data-n~="prop"] input:hover,
+[data-n~="notes-root"] [data-n~="prop"] select:hover,
+[data-n~="notes-root"] [data-n~="prop"] input:focus,
+[data-n~="notes-root"] [data-n~="prop"] select:focus,
+[data-n~="notes-root"] [data-n~="add-prop"] input:focus {
+  background: var(--n-paper);
+}
+
+[data-n~="notes-root"] [data-n~="prop-link"] {
+  display: block;
+  padding: 0 6px 4px;
+  font-size: 0.82rem;
+  color: var(--n-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+[data-n~="notes-root"] [data-n~="add-prop"] {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) auto;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+[data-n~="notes-root"] [data-n~="backlinks-section"] {
+  margin-top: 40px;
+}
+
+[data-n~="notes-root"] [data-n~="backlink"] {
+  padding: 8px 0;
+}
+
+[data-n~="notes-root"] [data-n~="backlink-title"] {
+  font-weight: 550;
+  font-size: 0.92rem;
+  color: var(--n-ink);
+  text-decoration: none;
+}
+
+[data-n~="notes-root"] [data-n~="backlink-line"] {
+  font-size: 0.9rem;
+  color: var(--n-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Quack: who reads the note ---------- */
+
+[data-n~="notes-root"] [data-n~="readers"] {
+  margin: -6px 0 18px;
+}
+
+[data-n~="notes-root"] [data-n~="readers-row"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+[data-n~="notes-root"] [data-n~="readers-label"],
+[data-n~="notes-root"] [data-n~="owner-line"],
+[data-n~="notes-root"] [data-n~="readers-empty"] {
+  font-size: 0.82rem;
+  color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="owner-line"] {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 6px;
+}
+
+[data-n~="notes-root"] [data-n~="readers-chips"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+[data-n~="notes-root"] [data-n~="papero-chip"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 0 10px 0 4px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--n-wash);
+  color: var(--n-ink-muted);
+  font-size: 0.82rem;
+}
+
+[data-n~="notes-root"] [data-n~="papero-chip"][aria-pressed="true"] {
+  background: color-mix(in srgb, var(--n-accent) 14%, var(--n-paper));
+  color: var(--n-ink);
+  font-weight: 550;
+}
+
+[data-n~="notes-root"] [data-n~="papero-duck"] {
+  width: 18px;
+  height: 18px;
+}
+
+[data-n~="notes-root"] [data-n~="papero-title"] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+[data-n~="notes-root"] [data-n~="papero-duck-lg"] {
+  width: 32px;
+  height: 32px;
+}
+
+[data-n~="notes-root"] [data-n~="papero-badge"],
+[data-n~="notes-root"] [data-n~="readers-badge"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--n-ink-faint);
+  white-space: nowrap;
+}
+
+[data-n~="notes-root"] [data-n~="papero-badge"] [data-n~="papero-duck"] {
+  width: 14px;
+  height: 14px;
+}
+
+[data-n~="notes-root"] [data-n~="blk"] > [data-n~="papero-badge"] {
+  flex: none;
+  align-self: center;
+  margin-left: auto;
+}
+
+[data-n~="notes-root"] [data-n~="readers-badge"][data-n~="is-none"] {
+  color: var(--n-ink-muted);
+}

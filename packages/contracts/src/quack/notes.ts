@@ -45,6 +45,8 @@ export const QuackNoteMeta = Schema.Struct({
   type: Schema.NullOr(Schema.String),
   topics: Schema.Array(Schema.String),
   agents: QuackNoteAgents,
+  /** Titles of the notes it [[links]] to: backlinks and the graph come from the index alone. */
+  links: Schema.optional(Schema.Array(Schema.String)),
 });
 export type QuackNoteMeta = typeof QuackNoteMeta.Type;
 

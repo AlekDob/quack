@@ -26,6 +26,7 @@ import {
   asSupertag,
   buildFrontmatter,
   dailyPath,
+  extractWikiLinks,
   freePath,
   joinFrontmatter,
   linkInDaily,
@@ -119,6 +120,7 @@ function toMeta(note: StoredNote): QuackNoteMeta {
     type: asSupertag(frontmatter.props.tipo),
     topics: noteTopics(frontmatter),
     agents: noteAgents(frontmatter),
+    links: extractWikiLinks(note.body),
   };
 }
 

@@ -141,7 +141,7 @@ export function freePath(base: string, taken: ReadonlySet<string>): string {
 
 export const supertagFolder = (tag: Supertag) => SUPERTAG_FOLDERS[tag];
 
-function extractWikiLinks(body: string): Array<string> {
+export function extractWikiLinks(body: string): Array<string> {
   const titles = new Set<string>();
   for (const match of body.matchAll(WIKI_LINK)) {
     const title = match[1]!.trim();
