@@ -1,4 +1,4 @@
-// Quack: MCP tools for Paperi, tasks and the calendar. Text adapted from Up.computer (MIT)
+// Quack: MCP tools for Paperi, tasks, the calendar and Notes (notesTools.ts). Text adapted from Up.computer (MIT)
 // BotToolDefinitions.ts, without background runs or delegation.
 import {
   ModelSelection,
@@ -34,6 +34,7 @@ import * as McpInvocationContext from "../../mcp/McpInvocationContext.ts";
 import * as ThreadManagementService from "../../orchestration-v2/ThreadManagementService.ts";
 import * as Paperi from "../PaperiService.ts";
 import * as Planner from "../PlannerService.ts";
+import { NOTES_TOOLS } from "./notesTools.ts";
 
 const shared = {
   failure: OrchestratorMcpFailure,
@@ -202,4 +203,5 @@ export const QuackToolkit = Toolkit.make(
   TaskCreateTool,
   TaskUpdateTool,
   TaskScheduleTool,
+  ...NOTES_TOOLS,
 );

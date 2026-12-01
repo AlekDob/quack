@@ -1,5 +1,10 @@
-import { QUACK_WS_METHODS } from "@t3tools/contracts";
+import {
+  QUACK_WS_METHODS,
+  type QuackNoteMeta,
+  type QuackNotesIndexEvent,
+} from "@t3tools/contracts";
 import type { Atom } from "effect/reactivity";
+import * as Stream from "effect/Stream";
 
 import type { EnvironmentRegistry } from "../connection/registry.ts";
 import {
@@ -7,6 +12,17 @@ import {
   createEnvironmentRpcCommand,
   createEnvironmentRpcSubscriptionAtomFamily,
 } from "./runtime.ts";
+
+/** The vault index after one more event: a reset replaces it, the rest are only changes. */
+export function foldNotesIndex(
+  index: ReadonlyMap<string, QuackNoteMeta>,
+  event: QuackNotesIndexEvent,
+): ReadonlyMap<string, QuackNoteMeta> {
+  const next = new Map(event.reset ? [] : index);
+  for (const path of event.removed) next.delete(path);
+  for (const note of event.notes) next.set(note.path, note);
+  return next;
+}
 
 /**
  * Quack's Paperi, tasks and calendar per environment. Lists are live subscriptions the server
@@ -47,6 +63,39 @@ export function createQuackEnvironmentAtoms<R, E>(
       label: "environment-data:quack:schedule",
       tag: QUACK_WS_METHODS.scheduleSubscribe,
     }),
+    notesIndex: createEnvironmentRpcSubscriptionAtomFamily(runtime, {
+      label: "environment-data:quack:notes-index",
+      tag: QUACK_WS_METHODS.notesSubscribeIndex,
+      transform: (stream) =>
+        stream.pipe(
+          Stream.scan((): ReadonlyMap<string, QuackNoteMeta> => new Map(), foldNotesIndex),
+          Stream.drop(1),
+        ),
+    }),
+    note: createEnvironmentRpcSubscriptionAtomFamily(runtime, {
+      label: "environment-data:quack:note",
+      tag: QUACK_WS_METHODS.notesSubscribeNote,
+    }),
+    writeNote: createEnvironmentRpcCommand(
+      runtime,
+      command("note:write", QUACK_WS_METHODS.notesWrite),
+    ),
+    applyNotes: createEnvironmentRpcCommand(
+      runtime,
+      command("notes:apply", QUACK_WS_METHODS.notesApply),
+    ),
+    removeNote: createEnvironmentRpcCommand(
+      runtime,
+      command("note:remove", QUACK_WS_METHODS.notesRemove),
+    ),
+    moveNote: createEnvironmentRpcCommand(
+      runtime,
+      command("note:move", QUACK_WS_METHODS.notesMove),
+    ),
+    searchNotes: createEnvironmentRpcCommand(
+      runtime,
+      command("notes:search", QUACK_WS_METHODS.notesSearch),
+    ),
     createPapero: createEnvironmentRpcCommand(
       runtime,
       command("papero:create", QUACK_WS_METHODS.paperiCreate),

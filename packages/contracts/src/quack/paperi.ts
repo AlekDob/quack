@@ -108,15 +108,20 @@ export const paperoMemoryJson = (value: unknown) =>
 const memoryRank = (entry: PaperoMemory) => (entry.owner === "user" ? 0 : 1);
 
 /**
- * The memories a turn sees: the user's, then the Papero's, each newest first, as many as fit the
- * budget. An entry too large to fit is skipped, not the end of the selection.
+ * The memories a turn sees: the user's, then the Papero's, each newest first, then notes shared
+ * with it (already newest first), as many as fit the budget. An entry too large to fit is
+ * skipped, not the end of the selection.
  */
-export function paperoMemoryContext(memories: ReadonlyArray<PaperoMemory>) {
-  const entries = [...memories].sort(
+export function paperoMemoryContext(
+  memories: ReadonlyArray<PaperoMemory>,
+  shared: ReadonlyArray<PaperoMemory> = [],
+) {
+  const own = [...memories].sort(
     (a, b) =>
       memoryRank(a) - memoryRank(b) ||
       (a.updatedAt === b.updatedAt ? (a.id < b.id ? -1 : 1) : a.updatedAt < b.updatedAt ? 1 : -1),
   );
+  const entries = [...own, ...shared];
   const selected: Array<PaperoMemory> = [];
   // The opening bracket, then each entry with the comma or closing bracket after it.
   let size = 1;

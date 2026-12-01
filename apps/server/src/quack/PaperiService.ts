@@ -29,8 +29,18 @@ import type * as Stream from "effect/Stream";
 
 import * as ThreadLaunch from "../orchestration-v2/ThreadLaunchService.ts";
 import * as ManagedProjectFolders from "../project/ManagedProjectFolders.ts";
+import { isLocked, paperoFolder } from "./notes/noteAccess.ts";
+import { parseFrontmatter } from "./notes/noteText.ts";
+import {
+  memoryNoteBody,
+  memoryPath,
+  noteToMemory,
+  readPaperoMemory,
+  selectFolder,
+} from "./notes/paperoNotes.ts";
+import * as Notes from "./NotesService.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
-import { liveRead, selectMemories, selectPaperi } from "./quackQueries.ts";
+import { liveRead, selectPaperi } from "./quackQueries.ts";
 
 interface PaperoCreator {
   readonly createdBy: OrchestrationV2Actor;
@@ -46,7 +56,7 @@ const fold = (text: string) =>
     .toLowerCase();
 
 /** Every word of the query in the entry's id or text, ignoring case and accents. */
-// ponytail: scans at most PAPERO_MEMORY_LIMIT rows in memory; SQLite FTS5 when Notes holds memory.
+// ponytail: scans at most PAPERO_MEMORY_LIMIT notes in memory; recall searches the vault with FTS5.
 export const matchesQuery = (query: string) => {
   const words = fold(query).split(/\s+/).filter(Boolean);
   return (entry: { readonly id: string; readonly text: string }) => {
@@ -67,7 +77,7 @@ export class PaperiService extends Context.Service<
       creator: PaperoCreator,
     ) => Effect.Effect<Papero, QuackError>;
     readonly update: (input: PaperoUpdateInput) => Effect.Effect<Papero, QuackError>;
-    /** Forgets the Papero and its memory; its chat stays as an ordinary thread. */
+    /** Forgets the Papero and its memory notes; its chat stays as an ordinary thread. */
     readonly remove: (id: PaperoId) => Effect.Effect<void, QuackError>;
     readonly memory: (id: PaperoId) => Effect.Effect<PaperoMemoryResult, QuackError>;
     readonly subscribeMemory: (id: PaperoId) => Stream.Stream<PaperoMemoryResult, QuackError>;
@@ -109,6 +119,7 @@ const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;
   const launches = yield* ThreadLaunch.ThreadLaunchService;
   const folders = yield* ManagedProjectFolders.ManagedProjectFolders;
+  const notes = yield* Notes.NotesService;
   yield* ensureQuackTables();
   const changes = yield* PubSub.sliding<void>(1);
   const notify = PubSub.publish(changes, undefined);
@@ -163,6 +174,20 @@ const make = Effect.gen(function* () {
     return yield* get(id);
   }, Effect.mapError(storageError));
 
+  // Its memory notes live in a folder named after it, so a rename moves them.
+  const moveMemoryFolder = Effect.fn("PaperiService.moveMemoryFolder")(function* (
+    from: string,
+    to: string,
+  ) {
+    if (from === to) return;
+    const moved = yield* selectFolder(sql, from);
+    if (moved.length === 0) return;
+    yield* notes.apply({
+      put: moved.map((note) => ({ ...note, path: to + note.path.slice(from.length) })),
+      remove: moved.map((note) => note.path),
+    });
+  });
+
   const update = Effect.fn("PaperiService.update")(function* (input: PaperoUpdateInput) {
     const before = yield* get(input.id);
     const after = {
@@ -175,16 +200,18 @@ const make = Effect.gen(function* () {
     yield* sql`UPDATE quack_paperi SET name = ${after.name},
           instructions = ${after.instructions}, duck = ${after.duck}, updated_at = ${after.updatedAt}
         WHERE id = ${after.id}`;
+    yield* moveMemoryFolder(paperoFolder(before.name), paperoFolder(after.name));
     yield* notify;
     return after;
   }, Effect.mapError(storageError));
 
   const remove = Effect.fn("PaperiService.remove")(function* (id: PaperoId) {
     const papero = yield* get(id);
+    const memory = yield* selectFolder(sql, paperoFolder(papero.name));
+    if (memory.length > 0) yield* notes.apply({ put: [], remove: memory.map((note) => note.path) });
     yield* sql.withTransaction(
       Effect.all(
         [
-          sql`DELETE FROM quack_papero_memories WHERE papero_id = ${id}`,
           sql`DELETE FROM quack_papero_context WHERE thread_id = ${papero.threadId}`,
           sql`DELETE FROM quack_paperi WHERE id = ${id}`,
         ],
@@ -194,9 +221,10 @@ const make = Effect.gen(function* () {
     yield* notify;
   }, Effect.mapError(storageError));
 
-  const readMemory = (id: PaperoId) => selectMemories(sql, id);
+  const readMemory = Effect.fn("PaperiService.readMemory")(function* (id: PaperoId) {
+    return (yield* readPaperoMemory(sql, yield* get(id))).own;
+  });
   const memory = Effect.fn("PaperiService.memory")(function* (id: PaperoId) {
-    yield* get(id);
     return { entries: yield* readMemory(id) };
   }, Effect.mapError(storageError));
 
@@ -219,53 +247,42 @@ const make = Effect.gen(function* () {
     };
   }, Effect.mapError(storageError));
 
-  const findEntry = (paperoId: PaperoId, id: string) =>
-    sql<{ readonly owner: string }>`SELECT owner FROM quack_papero_memories
-      WHERE papero_id = ${paperoId} AND id = ${id}`.pipe(Effect.map((rows) => rows[0]));
+  const memoryNote = Effect.fn("PaperiService.memoryNote")(function* (
+    paperoId: PaperoId,
+    id: string,
+  ) {
+    const papero = yield* get(paperoId);
+    const path = memoryPath(papero.name, id);
+    return { papero, path, note: yield* notes.read(path, "alek") };
+  });
+  const lockedFor = (author: PaperoMemoryOwner, note: Notes.StoredNote | undefined) =>
+    author === "bot" && note !== undefined && isLocked(parseFrontmatter(note.body));
 
   const remember = Effect.fn("PaperiService.remember")(function* (
     input: PaperoMemoryWriteInput,
     author: PaperoMemoryOwner,
   ) {
-    yield* get(input.paperoId);
-    const entry: PaperoMemory = {
-      id: input.id,
-      text: input.text,
-      owner: author,
-      updatedAt: yield* nowIso,
-    };
-    yield* sql.withTransaction(
-      Effect.gen(function* () {
-        const previous = yield* findEntry(input.paperoId, input.id);
-        if (author === "bot" && previous?.owner === "user") return yield* fail(LOCKED);
-        if (previous === undefined) {
-          const [count] = yield* sql<{ readonly total: number }>`SELECT COUNT(*) AS total
-              FROM quack_papero_memories WHERE papero_id = ${input.paperoId}`;
-          if ((count?.total ?? 0) >= PAPERO_MEMORY_LIMIT)
-            return yield* fail(
-              `Memory is full (${PAPERO_MEMORY_LIMIT} entries). Remove an entry first.`,
-            );
-        }
-        yield* sql`INSERT INTO quack_papero_memories (papero_id, id, text, owner, updated_at)
-            VALUES (${input.paperoId}, ${entry.id}, ${entry.text}, ${entry.owner}, ${entry.updatedAt})
-            ON CONFLICT (papero_id, id) DO UPDATE SET text = excluded.text,
-              owner = excluded.owner, updated_at = excluded.updated_at`;
-      }),
-    );
-    yield* notify;
-    return entry;
+    const { papero, path, note } = yield* memoryNote(input.paperoId, input.id);
+    if (lockedFor(author, note)) return yield* fail(LOCKED);
+    if (note === undefined) {
+      const count = (yield* selectFolder(sql, paperoFolder(papero.name))).length;
+      if (count >= PAPERO_MEMORY_LIMIT)
+        return yield* fail(
+          `Memory is full (${PAPERO_MEMORY_LIMIT} entries). Remove an entry first.`,
+        );
+    }
+    const saved = yield* notes.write(path, memoryNoteBody(papero.id, input.text, author), "alek");
+    return noteToMemory(saved);
   }, Effect.mapError(storageError));
 
   const forget = Effect.fn("PaperiService.forget")(function* (
     input: PaperoMemoryForgetInput,
     author: PaperoMemoryOwner,
   ) {
-    const previous = yield* findEntry(input.paperoId, input.id);
-    if (previous === undefined) return yield* fail(`There is no memory "${input.id}".`);
-    if (author === "bot" && previous.owner === "user") return yield* fail(LOCKED);
-    yield* sql`DELETE FROM quack_papero_memories
-        WHERE papero_id = ${input.paperoId} AND id = ${input.id}`;
-    yield* notify;
+    const { path, note } = yield* memoryNote(input.paperoId, input.id);
+    if (note === undefined) return yield* fail(`There is no memory "${input.id}".`);
+    if (lockedFor(author, note)) return yield* fail(LOCKED);
+    yield* notes.remove(path, "alek");
   }, Effect.mapError(storageError));
 
   const live = <A>(read: Effect.Effect<A, QuackError>) => liveRead(changes, read);
@@ -278,7 +295,8 @@ const make = Effect.gen(function* () {
     update,
     remove,
     memory,
-    subscribeMemory: (id) => live(memory(id)),
+    // Memory is notes: any vault change may touch it.
+    subscribeMemory: (id) => liveRead(notes.changes, memory(id)),
     memoryPage,
     remember,
     forget,

@@ -1,6 +1,9 @@
 import * as Effect from "effect/Effect";
 import * as SqlClient from "effect/sql/SqlClient";
 
+import { ensureNotesTables } from "./notes/notesTables.ts";
+import { migratePaperoMemories } from "./notes/paperoNotes.ts";
+
 /**
  * Quack's tables, created on first use instead of by a numbered migration: the migrator refuses
  * to start once a recorded id is above one upstream adds later, so a fork cannot own an id.
@@ -18,6 +21,7 @@ export const ensureQuackTables = Effect.fn("QuackTables.ensure")(function* () {
     created_at TEXT NOT NULL,
     updated_at TEXT NOT NULL
   )`;
+  // Memory moved to notes (paperoNotes.ts); the table stays for the one-time copy of old rows.
   yield* sql`CREATE TABLE IF NOT EXISTS quack_papero_memories (
     papero_id TEXT NOT NULL,
     id TEXT NOT NULL,
@@ -65,4 +69,6 @@ export const ensureQuackTables = Effect.fn("QuackTables.ensure")(function* () {
   )`;
   yield* sql`CREATE INDEX IF NOT EXISTS quack_schedule_date_idx ON quack_schedule_entries(date, position)`;
   yield* sql`CREATE INDEX IF NOT EXISTS quack_schedule_task_idx ON quack_schedule_entries(task_id)`;
+  yield* ensureNotesTables(sql);
+  yield* migratePaperoMemories(sql);
 });

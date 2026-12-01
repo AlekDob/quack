@@ -12,6 +12,7 @@ import * as Layer from "effect/Layer";
 
 import * as ThreadLaunch from "../orchestration-v2/ThreadLaunchService.ts";
 import * as ManagedProjectFolders from "../project/ManagedProjectFolders.ts";
+import * as Notes from "./NotesService.ts";
 import * as Paperi from "./PaperiService.ts";
 import * as PaperoTurnContext from "./PaperoTurnContext.ts";
 
@@ -20,6 +21,7 @@ const scratchProject = ProjectId.make("project:scratch");
 
 const layer = it.layer(
   Layer.mergeAll(Paperi.layer, PaperoTurnContext.layer).pipe(
+    Layer.provideMerge(Notes.layer),
     Layer.provide(
       Layer.mergeAll(
         Layer.mock(ThreadLaunch.ThreadLaunchService)({

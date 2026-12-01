@@ -13,6 +13,7 @@ import { liveThreadShell } from "../../mcp/McpToolAccess.testkit.ts";
 import * as ThreadLaunch from "../../orchestration-v2/ThreadLaunchService.ts";
 import * as ThreadManagement from "../../orchestration-v2/ThreadManagementService.ts";
 import * as ManagedProjectFolders from "../../project/ManagedProjectFolders.ts";
+import * as Notes from "../NotesService.ts";
 import * as Paperi from "../PaperiService.ts";
 import * as Planner from "../PlannerService.ts";
 import * as QuackHandlers from "./handlers.ts";
@@ -35,6 +36,7 @@ const invocation = (threadId: ThreadId) =>
   });
 
 const services = Layer.mergeAll(Paperi.layer, Planner.layer).pipe(
+  Layer.provideMerge(Notes.layer),
   Layer.provideMerge(
     Layer.mergeAll(
       Layer.mock(ThreadLaunch.ThreadLaunchService)({

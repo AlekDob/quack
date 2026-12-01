@@ -71,6 +71,7 @@ export * from "./scheduledTask.ts";
 // Quack: Paperi, tasks and calendar.
 export * from "./quack/paperi.ts";
 export * from "./quack/planner.ts";
+export * from "./quack/notes.ts";
 export * from "./quack/rpc.ts";
 export * from "./milestones.ts";
 export * from "./workflow.ts";

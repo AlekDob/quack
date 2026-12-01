@@ -18,6 +18,7 @@ import * as McpToolAccess from "../../mcp/McpToolAccess.ts";
 import { loadCaller, unavailable } from "../../mcp/threadAccess.ts";
 import * as Paperi from "../PaperiService.ts";
 import * as Planner from "../PlannerService.ts";
+import { notesHandlers } from "./notesHandlers.ts";
 import { QuackToolkit, TaskScheduleParameters } from "./tools.ts";
 
 const HISTORY_PAGE = 10;
@@ -113,6 +114,7 @@ const schedule = Effect.fn("QuackMcp.schedule")(function* ({
 });
 
 export const layer = McpToolAccess.toLayer(QuackToolkit, {
+  ...notesHandlers,
   bot_memory: McpToolAccess.readsAsCaller((input) =>
     Effect.gen(function* () {
       const papero = yield* callingPapero();
