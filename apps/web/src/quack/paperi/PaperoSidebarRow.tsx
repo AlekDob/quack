@@ -131,7 +131,8 @@ export function PaperoSidebarRow({
                   aria-hidden
                   className={cn(
                     "absolute -right-0.5 -bottom-0.5 size-2 rounded-full ring-2 ring-sidebar",
-                    status.dotClass,
+                    // Alek: a Papero at work shows yellow, not the threads' blue; done stays green.
+                    status.pulse ? "bg-warning" : status.dotClass,
                     status.pulse && "motion-safe:animate-status-pulse",
                   )}
                 />
