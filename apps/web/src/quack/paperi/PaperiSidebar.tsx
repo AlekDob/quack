@@ -26,6 +26,7 @@ import {
 } from "~/components/ui/sidebar";
 import { useLocalStorage } from "~/hooks/useLocalStorage";
 import { cn } from "~/lib/utils";
+import { isQuackServerOff, LocalServerOff } from "../LocalServerOff";
 import { usePaperi, useQuackEnvironmentId } from "../state";
 import { movePaperoInOrder, orderPaperi, PAPERI_ORDER_STORAGE_KEY } from "./paperoOrder";
 import { PaperoSidebarRow, SortablePaperoItem } from "./PaperoSidebarRow";
@@ -85,7 +86,9 @@ export function PaperiSidebar() {
         <CollapsiblePanel>
           <div className={cn(SIDEBAR_SECTION_HEADER_GAP, SIDEBAR_MENU_SCOPE)}>
             <SidebarMenu>
-              {environmentId === null || paperi === null ? (
+              {isQuackServerOff(environmentId) ? (
+                <LocalServerOff className="px-2 py-1 text-xs text-muted-foreground" />
+              ) : environmentId === null || paperi === null ? (
                 <PaperiSkeleton rows={count} label={gt("Loading your Paperi")} />
               ) : paperi.length === 0 ? (
                 <SidebarEmptyRow label={gt("New Papero")} onClick={createPapero} />

@@ -686,6 +686,7 @@ describe("sidebar settled pagination", () => {
           {
             scratchWorkspaceRoot: null,
             shellThreadFamilies: false,
+            environment: { capabilities: {} }, // Quack: the Paperi section reads capabilities
           } as unknown as EnvironmentServerConfig,
         ],
       ]),

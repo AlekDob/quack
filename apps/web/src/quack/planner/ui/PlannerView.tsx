@@ -6,6 +6,7 @@ import { useGT } from "gt-react";
 import { useLayoutEffect, useState } from "react";
 
 import { Skeleton } from "~/components/ui/skeleton";
+import { isQuackServerOff, LocalServerOff } from "../../LocalServerOff";
 import { SidebarInset } from "~/components/ui/sidebar";
 import { observeResize } from "~/lib/observeResize";
 import { useEnvironments } from "~/state/environments";
@@ -74,7 +75,9 @@ export function PlannerView() {
   return (
     <SidebarInset className="h-dvh min-h-0 overflow-hidden overscroll-y-none">
       <div ref={setPlannerElement} className="relative min-h-0 flex-1 bg-background">
-        {environmentId === null ? (
+        {isQuackServerOff(environmentId) ? (
+          <LocalServerOff />
+        ) : environmentId === null ? (
           <PlannerSkeleton />
         ) : plannerWidth === null ? null : (
           <PlannerBody

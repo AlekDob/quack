@@ -26,6 +26,7 @@ import { useThreadShell, waitForThreadShell } from "~/state/entities";
 import { threadEnvironment } from "~/state/threads";
 import { useAtomCommand } from "~/state/use-atom-command";
 import { useOrchestrationCommand } from "~/state/use-orchestration-command";
+import { isQuackServerOff, LocalServerOff } from "../LocalServerOff";
 import { paperoDuckId } from "../PaperoDuck";
 import { quackEnvironment, usePaperi, useQuackEnvironmentId } from "../state";
 import { usePaperoDefaults } from "../usePaperoDefaults";
@@ -51,6 +52,13 @@ export function PaperoPage() {
     if (canGoBack) window.history.back();
     else void navigate({ to: "/" });
   };
+  if (isQuackServerOff(environmentId)) {
+    return (
+      <PaperoPageFrame title={gt("Papero")} onBack={back}>
+        <LocalServerOff className="py-6 text-sm text-muted-foreground" />
+      </PaperoPageFrame>
+    );
+  }
   if (environmentId === null || (id !== undefined && paperi === null)) {
     return (
       <PaperoPageFrame title={gt("Papero")} onBack={back}>

@@ -3197,6 +3197,16 @@
   "5e4a0e56a0788d86": "Contenuto registrato dopo",
   "6d5a8b471a561b9d": "Esplora file",
   "83a174f9e78fe2f1": "File",
+  "24efc12cb640681f": [
+    "Paperi e Task hanno bisogno di un server Quack: accendi l'ambiente locale o collega il server Quack del VPS.",
+    " ",
+    {
+      "t": "Link",
+      "i": 1,
+      "c": "Apri Connessioni"
+    },
+    "."
+  ],
   "9c867852bab1ce60": "L'API degli appunti non è disponibile durante la copia del report degli errori.",
   "a270f51c3f95de49": "Impossibile copiare il report degli errori negli appunti.",
   "09675b4ac9f858dc": "Si è verificato un errore imprevisto del router.",

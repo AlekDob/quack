@@ -3,15 +3,24 @@ import type { EnvironmentId } from "@t3tools/contracts";
 import { useMessages } from "gt-react";
 
 import { connectionAtomRuntime } from "../connection/runtime";
+import { useServerConfigs } from "../state/entities";
 import { usePrimaryEnvironmentId } from "../state/environments";
 import { useEnvironmentQuery } from "../state/query";
 import { paperoThreadKey } from "./paperoThreads";
 
 export const quackEnvironment = createQuackEnvironmentAtoms(connectionAtomRuntime);
 
-/** Paperi, tasks and the calendar live on the primary environment, like the person's duck. */
+/**
+ * Paperi, tasks and the calendar live on one Quack server: this computer's when it runs one,
+ * else the first connected server that serves them (a Quack server on a VPS).
+ */
 export function useQuackEnvironmentId(): EnvironmentId | null {
-  return usePrimaryEnvironmentId();
+  const primary = usePrimaryEnvironmentId();
+  const configs = useServerConfigs();
+  const serves = (id: EnvironmentId) =>
+    configs.get(id)?.environment.capabilities.quackPlanner === true;
+  if (primary !== null && serves(primary)) return primary;
+  return [...configs.keys()].find(serves) ?? null;
 }
 
 export function usePaperi(environmentId: EnvironmentId | null) {

@@ -3201,6 +3201,16 @@
   "5e4a0e56a0788d86": "记录的内容（之后）",
   "6d5a8b471a561b9d": "文件资源管理器",
   "83a174f9e78fe2f1": "文件",
+  "24efc12cb640681f": [
+    "Paperi and tasks need a Quack server: turn on the local environment or connect the Quack server on your VPS.",
+    " ",
+    {
+      "t": "Link",
+      "i": 1,
+      "c": "Open Connections"
+    },
+    "."
+  ],
   "9c867852bab1ce60": "复制错误报告时剪贴板 API 不可用。",
   "a270f51c3f95de49": "无法将错误报告复制到剪贴板。",
   "09675b4ac9f858dc": "发生意外的路由错误。",
