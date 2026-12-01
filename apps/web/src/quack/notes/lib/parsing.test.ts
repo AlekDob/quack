@@ -56,6 +56,14 @@ describe("blocks", () => {
     expect(serializeBlocks(splitBlock(parseBlocks("- leggere #res"), 0, 7).blocks)).toBe(
       "- leggere #res\n- ",
     );
+    // The hidden task marker never moves to the new block, nor ends up mid-line on a join.
+    const task = parseBlocks("- [ ] chiamare #task ^t-abc\n- dopo");
+    expect(serializeBlocks(splitBlock(task, 0, 10).blocks)).toBe(
+      "- [ ] chiama ^t-abc\n- re #task\n- dopo",
+    );
+    expect(serializeBlocks(joinWithPrevious(task, 1)!.blocks)).toBe(
+      "- [ ] chiamare #taskdopo ^t-abc",
+    );
     expect(serializeBlocks(appendItem(blocks).blocks)).toBe(
       "# T\n\n- ciao mondo\n  - figlio\n- \n",
     );

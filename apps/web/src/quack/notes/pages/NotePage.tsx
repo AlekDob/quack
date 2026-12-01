@@ -1,4 +1,5 @@
 // Adapted from Alek Notes, src/pages/NotePage.tsx
+import type { QuackNote } from "@t3tools/contracts";
 import { useNavigate } from "@tanstack/react-router";
 import { useGT, useLocale } from "gt-react";
 import { useState } from "react";
@@ -43,7 +44,7 @@ export function NotePage({
   if (source === null) return <NoteNotFound />;
   const note = vault.byPath.get(path) ?? pendingNote(path, source.updatedAt);
   // key: switching note remounts the editor with fresh local state.
-  return <NoteView key={path} note={note} initialBody={source.body} block={block} />;
+  return <NoteView key={path} note={note} source={source} block={block} />;
 }
 
 function NoteNotFound() {
@@ -91,11 +92,11 @@ function folderOptions(vault: Vault): string[] {
 
 function NoteView({
   note,
-  initialBody,
+  source,
   block,
 }: {
   readonly note: VaultNote;
-  readonly initialBody: string;
+  readonly source: QuackNote;
   readonly block: string | undefined;
 }) {
   const gt = useGT();
@@ -107,7 +108,7 @@ function NoteView({
   const [detailsOpen, setDetailsOpen] = useState(false);
   const { body, fm, status, setStatus, autosave, update, updateContent, edit } = useNoteBody(
     note.path,
-    initialBody,
+    source,
   );
   const place = notePlace(note, body, block);
   const zoomNav = useZoomNav();

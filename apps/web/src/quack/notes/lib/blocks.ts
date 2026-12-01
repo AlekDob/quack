@@ -1,6 +1,7 @@
 // Adapted from Alek Notes, src/lib/blocks.ts
 // A Logseq-style outliner on plain markdown: every list item is a nestable block; everything
 // else (headings, paragraphs, code) stays a "raw" block. Untouched blocks serialize byte for byte.
+import { splitTaskMarker } from "@t3tools/shared/quackNotes";
 
 const ITEM_RE = /^(\s*)([-*+]|\d+[.)])\s(.*)$/;
 const FENCE_RE = /^\s*(```|~~~)/;
@@ -112,12 +113,14 @@ const ONLY_TAGS = /^(?:\s*#[\p{L}][\p{L}\d_-]*)+\s*$/u;
 /** Enter: split at the caret; the new block becomes the first child if the block has children (Logseq). */
 export function splitBlock(blocks: readonly Block[], index: number, at: number): Edit {
   const block = blocks[index]!;
+  // The hidden task marker stays with the block that owns the task, wherever the caret is.
+  const [text, marker] = splitTaskMarker(block.text);
   // A tag picked from the menu sits after the caret: Enter must not carry it to the new block.
-  const caret = ONLY_TAGS.test(block.text.slice(at)) ? block.text.length : at;
+  const caret = ONLY_TAGS.test(text.slice(at)) ? text.length : Math.min(at, text.length);
   const depth = hasChildren(blocks, index) ? block.depth + 1 : block.depth;
-  const next = makeItem(depth, block.text.slice(caret).trimStart());
+  const next = makeItem(depth, text.slice(caret).trimStart());
   const out = [...blocks];
-  out.splice(index, 1, { ...block, text: block.text.slice(0, caret) }, next);
+  out.splice(index, 1, { ...block, text: text.slice(0, caret) + marker }, next);
   return { blocks: out, focus: { id: next.id, caret: 0 } };
 }
 
@@ -127,8 +130,9 @@ export function joinWithPrevious(blocks: readonly Block[], index: number): Edit 
   if (!prev || prev.kind !== "item") return null;
   const block = blocks[index]!;
   const out = blocks.filter((_, i) => i !== index);
-  out[index - 1] = { ...prev, text: prev.text + block.text };
-  return { blocks: out, focus: { id: prev.id, caret: prev.text.length } };
+  const [text, marker] = splitTaskMarker(prev.text);
+  out[index - 1] = { ...prev, text: text + block.text + marker };
+  return { blocks: out, focus: { id: prev.id, caret: text.length } };
 }
 
 /** Append a top-level block, before a trailing blank line so no gap is added. */
@@ -176,4 +180,23 @@ export function removeEmptyBlock(
     (item, i) => item.kind === "item" && i >= lo && i < hi && i !== root,
   );
   return inView.length > 1 ? blocks.filter((item) => item.id !== id) : null;
+}
+
+/**
+ * The blocks of `content` (changed by the server), keeping the ids of the blocks that stayed in
+ * place, so focus and collapsed state survive. Same count: by position; else by equal text at the
+ * same distance from the start or the end.
+ */
+export function adoptBlocks(old: readonly Block[], content: string): Block[] {
+  const next = parseBlocks(content);
+  const shift = next.length - old.length;
+  return next.map((block, i) => {
+    const same =
+      shift === 0
+        ? old[i]
+        : [old[i], old[i - shift]].find(
+            (each) => each?.text === block.text && each.kind === block.kind,
+          );
+    return same ? { ...block, id: same.id } : block;
+  });
 }

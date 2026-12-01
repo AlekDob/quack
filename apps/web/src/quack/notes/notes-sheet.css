@@ -159,9 +159,74 @@
   height: 28px;
 }
 
+/* Drawn by hand so the empty box carries the Task colour too (set inline as `color`). */
 [data-n~="notes-root"] [data-n~="task"] {
+  appearance: none;
+  display: inline-grid;
+  place-content: center;
+  width: 14px;
+  height: 14px;
   margin: 0 4px 0 0;
-  accent-color: var(--n-ink);
+  border: 1.5px solid currentColor;
+  border-radius: 4px;
+  color: var(--n-ink);
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+[data-n~="notes-root"] [data-n~="task"]:checked {
+  background: currentColor;
+}
+
+[data-n~="notes-root"] [data-n~="task"]:checked::after {
+  content: "";
+  width: 7px;
+  height: 4px;
+  border: 2px solid var(--n-paper, #fff);
+  border-top: 0;
+  border-right: 0;
+  transform: rotate(-45deg) translate(1px, -1px);
+}
+
+/* A #task block: its text, then a row of field chips (calendar day, due date, status). */
+[data-n~="notes-root"] [data-n~="task-body"] {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+[data-n~="notes-root"] [data-n~="task-fields"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 2px 4px;
+  font-size: 12px;
+  color: var(--n-ink-faint);
+}
+
+[data-n~="notes-root"] [data-n~="task-field"] {
+  position: relative;
+  padding: 0 6px;
+  border: 1px solid var(--n-line);
+  border-radius: 4px;
+}
+
+[data-n~="notes-root"] [data-n~="task-field"] b {
+  font-weight: 500;
+  color: var(--n-ink);
+}
+
+[data-n~="notes-root"] [data-n~="task-field"][data-n~="late"] b {
+  color: var(--type-task, #dc2626);
+}
+
+/* The native date input covers the chip: a click opens its picker. */
+[data-n~="notes-root"] [data-n~="task-field"] input[type="date"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
 }
 
 [data-n~="notes-root"] [data-n~="block-text"],

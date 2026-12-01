@@ -20,6 +20,7 @@ import {
   type ThreadId,
 } from "@t3tools/contracts";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
+import { appendDailyBlock, taskBlockText } from "@t3tools/shared/quackNotes";
 import * as Context from "effect/Context";
 import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";
@@ -30,9 +31,9 @@ import * as SqlClient from "effect/sql/SqlClient";
 import * as Stream from "effect/Stream";
 
 import { decodeTasks, TASK_COLUMNS } from "./notes/taskIndex.ts";
-import { taskFolder, taskNoteBody, taskNotePath } from "./notes/taskNotes.ts";
+import { renamedTaskPath, taskNoteBody, taskNotePath, withOrigin } from "./notes/taskNotes.ts";
 import { NotesService } from "./NotesService.ts";
-import { safeFileName } from "./notes/noteText.ts";
+import { dailyPath, romeDayId, titleFromPath } from "./notes/noteText.ts";
 import {
   centeredRanks,
   daysInRange,
@@ -165,12 +166,30 @@ const make = Effect.gen(function* () {
     return row.path;
   });
 
+  /** A task note and its #task block at the end of today's journal, in one transaction. */
+  const writeWithDaily = Effect.fn("PlannerService.writeWithDaily")(function* (
+    path: string,
+    body: string,
+    id: QuackTaskId,
+    millis: number,
+  ) {
+    const day = romeDayId(millis);
+    const daily = dailyPath(day);
+    const current = yield* notes.read(daily, "alek");
+    const block = taskBlockText({ done: false, title: titleFromPath(path), tags: ["#task"], id });
+    const put = [
+      { path: daily, body: appendDailyBlock(current?.body, day, block) },
+      { path, body: withOrigin(body, daily) },
+    ];
+    yield* notes.apply({ put, remove: [] });
+  });
+
   /** Writes the task into its note; the index follows in the same transaction. */
   const createTask = Effect.fn("PlannerService.createTask")(function* (
     input: QuackTaskCreateInput,
     author: TaskAuthor,
   ) {
-    const at = (yield* now).iso;
+    const { value, iso: at } = yield* now;
     const id = QuackTaskId.make(yield* randomUuidV4);
     const kind = input.kind ?? "task";
     const path = taskNotePath(kind, input.title, yield* takenPaths);
@@ -194,21 +213,16 @@ const make = Effect.gen(function* () {
       // A Papero's task is read by that Papero (and the user); the user's by every agent.
       author.createdBy === "user" ? undefined : author.createdBy,
     );
-    yield* notes.write(path, body, "alek");
+    // The user's own tasks also land in today's journal; a Papero's do not.
+    if (author.createdBy === "user" && kind === "task")
+      yield* writeWithDaily(path, body, id, DateTime.toEpochMillis(value));
+    else yield* notes.write(path, body, "alek");
     return yield* findTask(id);
   }, Effect.mapError(storageError));
 
   /** The note path after a title or kind change: a rename, or the same path. */
-  const renamedPath = Effect.fn("PlannerService.renamedPath")(function* (
-    path: string,
-    task: QuackTask,
-  ) {
-    const wanted = `${taskFolder(task.kind)}/${safeFileName(task.title)}.md`;
-    if (wanted.toLowerCase() === path.toLowerCase()) return path;
-    const taken = yield* takenPaths;
-    taken.delete(path.toLowerCase());
-    return taskNotePath(task.kind, task.title, taken);
-  });
+  const renamedPath = (path: string, task: QuackTask) =>
+    Effect.map(takenPaths, (taken) => renamedTaskPath(path, task, taken));
 
   /** The rank that puts a task at `placement`, rebalancing every rank when the gap is used up. */
   const rankAt = Effect.fn("PlannerService.rankAt")(function* (

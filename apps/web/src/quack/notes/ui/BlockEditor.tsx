@@ -1,8 +1,18 @@
 // Adapted from Alek Notes, src/components/BlockEditor.tsx
 import { useGT } from "gt-react";
-import { useRef, useState, type KeyboardEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type Dispatch,
+  type KeyboardEvent,
+  type RefObject,
+  type SetStateAction,
+} from "react";
 
 import {
+  adoptBlocks,
   appendItem,
   hasChildren,
   hiddenIds,
@@ -18,6 +28,7 @@ import {
   type Block,
   type Edit,
 } from "../lib/blocks.ts";
+import { shiftCaret } from "../lib/rebase.ts";
 import { addressMap, indexOfAddress } from "../lib/spatial.ts";
 import { BlockRow } from "./BlockRow.tsx";
 
@@ -66,19 +77,26 @@ export function BlockEditor({ content, onChange, title, zoom, onZoom }: Props) {
 
   // Latest blocks for a removal that runs after a click, before React re-renders.
   const latest = useRef<readonly Block[]>(blocks);
+  // The content this editor last passed up: a different `content` was rewritten by the server.
+  const emittedRef = useRef(content);
+  const emit = (next: readonly Block[]) => {
+    emittedRef.current = serializeBlocks(next);
+    onChange(emittedRef.current);
+  };
   const commit = (next: readonly Block[], nextFocus: Focus = focus) => {
     latest.current = next;
     setBlocks([...next]);
     setFocus(nextFocus);
-    onChange(serializeBlocks(next));
+    emit(next);
   };
+  useServerContent(content, emittedRef, latest, focus, setBlocks);
   // Leaving a block (blur, arrows) drops it when it was left empty. Idempotent: a late blur is harmless.
   const prune = (id: string) => {
     const pruned = removeEmptyBlock(latest.current, id, viewOf(latest.current, zoom));
     if (!pruned) return;
     latest.current = pruned;
     setBlocks([...pruned]);
-    onChange(serializeBlocks(pruned));
+    emit(pruned);
   };
   const afterPress = useAfterPress();
   const moveTo = (from: string, next: Focus) => {
@@ -208,4 +226,39 @@ function useAfterPress() {
     else task();
   };
   return { onPress, run };
+}
+
+/**
+ * Takes in content the server rewrote (a #task block got its marker, the planner ticked a task)
+ * without remounting: blocks keep their ids, and the caret in the open block shifts with its text.
+ */
+function useServerContent(
+  content: string,
+  emittedRef: RefObject<string>,
+  latestRef: RefObject<readonly Block[]>,
+  focus: Focus,
+  setBlocks: Dispatch<SetStateAction<Block[]>>,
+) {
+  const caretRef = useRef<number | null>(null);
+  // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- adopts the server's rewrite of this note into the parsed blocks
+  useEffect(() => {
+    if (content === emittedRef.current) return;
+    emittedRef.current = content;
+    const next = adoptBlocks(latestRef.current, content);
+    const before = latestRef.current.find((block) => block.id === focus?.id)?.text;
+    const after = next.find((block) => block.id === focus?.id)?.text;
+    const input = document.activeElement;
+    const at = input instanceof HTMLTextAreaElement ? input.selectionStart : 0;
+    if (before !== undefined && after !== undefined && before !== after)
+      caretRef.current = shiftCaret(before, after, at);
+    latestRef.current = next;
+    setBlocks(next);
+  }, [content, emittedRef, latestRef, focus, setBlocks]);
+  // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- puts the caret back after React replaced the open textarea's value
+  useLayoutEffect(() => {
+    const input = document.activeElement;
+    if (caretRef.current !== null && input instanceof HTMLTextAreaElement)
+      input.setSelectionRange(caretRef.current, caretRef.current);
+    caretRef.current = null;
+  });
 }

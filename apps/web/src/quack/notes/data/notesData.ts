@@ -31,8 +31,8 @@ export function useNoteSource(
 }
 
 export interface NoteActions {
-  /** Saves a body; false when the server refused or could not be reached. */
-  readonly save: (path: string, body: string) => Promise<boolean>;
+  /** Saves a body; the stored note (the server may rewrite #task blocks), null on failure. */
+  readonly save: (path: string, body: string) => Promise<QuackNote | null>;
   readonly remove: (path: string) => Promise<boolean>;
   /** Moves or renames; [[links]] to the old title follow on the server. */
   readonly move: (from: string, to: string) => Promise<boolean>;
@@ -44,8 +44,10 @@ export function useNoteActions(environmentId: EnvironmentId): NoteActions {
   const removeNote = useAtomCommand(quackEnvironment.removeNote);
   const moveNote = useAtomCommand(quackEnvironment.moveNote);
   return {
-    save: async (path, body) =>
-      (await write({ environmentId, input: { path, body } }))._tag === "Success",
+    save: async (path, body) => {
+      const result = await write({ environmentId, input: { path, body } });
+      return result._tag === "Success" ? result.value : null;
+    },
     remove: async (path) =>
       (await removeNote({ environmentId, input: { path } }))._tag === "Success",
     move: async (from, to) =>

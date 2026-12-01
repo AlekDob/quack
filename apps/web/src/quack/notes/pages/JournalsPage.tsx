@@ -1,4 +1,5 @@
 // Adapted from Alek Notes, src/pages/JournalsPage.tsx
+import type { QuackNote } from "@t3tools/contracts";
 import { dailyNoteDay, dailyNotePath, romeDayId } from "@t3tools/shared/quackNotes";
 import { Link } from "@tanstack/react-router";
 import { useGT, useLocale } from "gt-react";
@@ -52,18 +53,18 @@ function JournalDay({ note }: { readonly note: VaultNote }) {
   const { environmentId } = useNotes();
   const source = useNoteSource(environmentId, note.path);
   if (!source) return <NoteSkeleton label={gt("Loading the day")} />;
-  return <JournalDayEditor note={note} initialBody={source.body} />;
+  return <JournalDayEditor note={note} source={source} />;
 }
 
 function JournalDayEditor({
   note,
-  initialBody,
+  source,
 }: {
   readonly note: VaultNote;
-  readonly initialBody: string;
+  readonly source: QuackNote;
 }) {
   const locale = useLocale();
-  const { fm, updateContent } = useNoteBody(note.path, initialBody);
+  const { fm, updateContent } = useNoteBody(note.path, source);
   const zoomNav = useZoomNav();
   const date = journalTitle(note.path, locale) ?? note.title;
   return (

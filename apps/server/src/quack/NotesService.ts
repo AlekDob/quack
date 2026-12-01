@@ -41,6 +41,7 @@ import {
   SUPERTAGS,
   titleFromPath,
 } from "./notes/noteText.ts";
+import { linkTaskBlocks } from "./notes/blockTasks.ts";
 import { selectNotes, type StoredNote } from "./notes/paperoNotes.ts";
 import { syncTaskIndex, withTaskIds } from "./notes/taskIndex.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
@@ -190,20 +191,21 @@ const make = Effect.gen(function* () {
     puts: ReadonlyArray<StoredNote>,
     remove: ReadonlyArray<string>,
   ) {
-    const put = yield* withTaskIds(sql, puts);
-    const removed = new Set(remove);
-    const kept = put.filter((note) => !removed.has(note.path));
-    const tasksChanged = yield* sql.withTransaction(
+    const withIds = yield* withTaskIds(sql, puts);
+    const now = yield* Clock.currentTimeMillis;
+    const { put, removed, tasksChanged } = yield* sql.withTransaction(
       Effect.gen(function* () {
-        for (const note of put)
+        const linked = yield* linkTaskBlocks(sql, withIds, remove, now);
+        for (const note of linked.put)
           yield* sql`INSERT INTO quack_notes (path, body, updated_at)
             VALUES (${note.path}, ${note.body}, ${note.updatedAt})
             ON CONFLICT (path) DO UPDATE SET body = excluded.body, updated_at = excluded.updated_at`;
-        for (const path of remove) yield* sql`DELETE FROM quack_notes WHERE path = ${path}`;
-        return yield* syncTaskIndex(sql, kept, remove);
+        for (const path of linked.remove) yield* sql`DELETE FROM quack_notes WHERE path = ${path}`;
+        const changed = yield* syncTaskIndex(sql, linked.put, linked.remove);
+        return { put: linked.put, removed: linked.remove, tasksChanged: changed };
       }),
     );
-    yield* PubSub.publish(changes, { put: kept, removed: remove, tasksChanged });
+    yield* PubSub.publish(changes, { put, removed, tasksChanged });
     return put;
   });
 

@@ -3,12 +3,17 @@ import { describe, expect, it } from "vite-plus/test";
 import {
   appendDailyBlock,
   dailyNoteDay,
+  markTaskBlock,
   parseNoteBlocks,
   parseNoteInline,
+  parseTaskBlock,
+  plainBlockText,
   readNoteReaders,
   romeDayId,
   serializeNoteBlocks,
   shiftNoteBlock,
+  taskBlockText,
+  withoutTaskMarker,
   writeNoteReaders,
 } from "./quackNotes.ts";
 
@@ -64,5 +69,30 @@ describe("daily", () => {
     expect(dailyNoteDay("Daily/2026-12-01.md")).toBe("2026-12-01");
     expect(appendDailyBlock(undefined, "2026-12-01", " hi ")).toBe("# 2026-12-01\n\n- hi\n");
     expect(appendDailyBlock("# d\n- a\n-", "d", "b")).toBe("# d\n- a\n- b\n");
+  });
+});
+
+describe("task blocks", () => {
+  it("reads #task, checkbox, title, tags and the marker", () => {
+    expect(parseTaskBlock("plain #home")).toBeNull();
+    expect(parseTaskBlock("#tasks are not #task-list")).toBeNull();
+    expect(parseTaskBlock("[x] Buy milk #Task #home ^t-abc-1")).toEqual({
+      tagged: true,
+      id: "abc-1",
+      done: true,
+      title: "Buy milk",
+      tags: ["#Task", "#home"],
+    });
+    expect(parseTaskBlock("[ ] Buy milk ^t-abc")?.tagged).toBe(false);
+  });
+
+  it("marks, rewrites, unlinks and hides the marker", () => {
+    expect(markTaskBlock("Buy milk #task", "a1")).toBe("[ ] Buy milk #task ^t-a1");
+    expect(markTaskBlock("[x] Buy #task ^t-old", "a1")).toBe("[x] Buy #task ^t-a1");
+    expect(taskBlockText({ done: true, title: "Bread", tags: ["#task"], id: "a1" })).toBe(
+      "[x] Bread #task ^t-a1",
+    );
+    expect(plainBlockText("[x] Buy milk ^t-a1")).toBe("Buy milk");
+    expect(withoutTaskMarker("[ ] Buy #task ^t-a1")).toBe("[ ] Buy #task");
   });
 });

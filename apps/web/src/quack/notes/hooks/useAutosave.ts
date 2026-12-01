@@ -35,6 +35,8 @@ export function useAutosave(save: (body: string) => Promise<unknown>, delay = 50
       window.clearTimeout(timer.current);
       timer.current = window.setTimeout(() => void flushRef.current(), delay);
     },
+    /** A change is waiting for its save. */
+    isPending: () => pending.current !== null,
     cancel: () => {
       window.clearTimeout(timer.current);
       pending.current = null;

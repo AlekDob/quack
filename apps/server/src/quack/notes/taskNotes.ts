@@ -66,12 +66,24 @@ function noteTaskKind(body: string): QuackTaskKind | null {
   return type === "Task" ? "task" : type === "Routine" ? "routine" : null;
 }
 
-export const taskFolder = (kind: QuackTaskKind) =>
-  supertagFolder(kind === "task" ? "Task" : "Routine");
+const taskFolder = (kind: QuackTaskKind) => supertagFolder(kind === "task" ? "Task" : "Routine");
 
 /** Where a task note with this title goes; `taken` holds lower-case paths. */
 export const taskNotePath = (kind: QuackTaskKind, title: string, taken: ReadonlySet<string>) =>
   freePath(`${taskFolder(kind)}/${safeFileName(title)}`, taken);
+
+/** The path after a title or kind change: the same one, or a free one in the task folder. */
+export function renamedTaskPath(
+  path: string,
+  task: Pick<QuackTask, "kind" | "title">,
+  taken: ReadonlySet<string>,
+) {
+  const wanted = `${taskFolder(task.kind)}/${safeFileName(task.title)}.md`;
+  if (wanted.toLowerCase() === path.toLowerCase()) return path;
+  const others = new Set(taken);
+  others.delete(path.toLowerCase());
+  return taskNotePath(task.kind, task.title, others);
+}
 
 /** Tags as the planner keeps them: trimmed, unique, at most 20 of 60 characters. */
 const plannerTags = (lines: ReadonlyArray<string>) =>
@@ -166,4 +178,11 @@ export function withTaskId(body: string, id: string): string {
     [...kept.slice(0, at + 1), `task_id: ${id}`, ...kept.slice(at + 1)],
     content,
   );
+}
+
+/** The body with `origine: <path>`, the note whose #task block is this task, or without it. */
+export function withOrigin(body: string, origin: string | null): string {
+  const { lines, content } = parseFrontmatter(body);
+  const kept = lines.filter((line) => PROP_KEY.exec(line)?.[1]?.toLowerCase() !== "origine");
+  return joinFrontmatter(origin === null ? kept : [...kept, `origine: ${quote(origin)}`], content);
 }
