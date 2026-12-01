@@ -60,8 +60,11 @@ const memoryId = Schema.String.check(Schema.isMinLength(1), Schema.isMaxLength(2
 const BotMemoryTool = Tool.make("bot_memory", {
   ...shared,
   description:
-    "Read your memories as a Papero, a page at a time, in the order your turn context selects them. inContext marks entries the context snapshot shows. Pass nextOffset as offset for the next page.",
-  parameters: Schema.Struct({ offset: Schema.optional(NonNegativeInt) }),
+    "Read your memories as a Papero, a page at a time, in the order your turn context selects them. inContext marks entries the context snapshot shows. Pass query to keep only entries containing every word of it (case and accents ignored); total then counts the matches. Pass nextOffset as offset for the next page.",
+  parameters: Schema.Struct({
+    offset: Schema.optional(NonNegativeInt),
+    query: Schema.optional(TrimmedNonEmptyString.check(Schema.isMaxLength(200))),
+  }),
   success: Schema.Struct({
     entries: Schema.Array(Schema.Struct({ ...PaperoMemory.fields, inContext: Schema.Boolean })),
     total: NonNegativeInt,

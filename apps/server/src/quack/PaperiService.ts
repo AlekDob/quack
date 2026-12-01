@@ -39,6 +39,22 @@ interface PaperoCreator {
 
 const MEMORY_PAGE_SIZE = 50;
 
+const fold = (text: string) =>
+  text
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase();
+
+/** Every word of the query in the entry's id or text, ignoring case and accents. */
+// ponytail: scans at most PAPERO_MEMORY_LIMIT rows in memory; SQLite FTS5 when Notes holds memory.
+export const matchesQuery = (query: string) => {
+  const words = fold(query).split(/\s+/).filter(Boolean);
+  return (entry: { readonly id: string; readonly text: string }) => {
+    const haystack = fold(`${entry.id} ${entry.text}`);
+    return words.every((word) => haystack.includes(word));
+  };
+};
+
 export class PaperiService extends Context.Service<
   PaperiService,
   {
@@ -59,6 +75,7 @@ export class PaperiService extends Context.Service<
     readonly memoryPage: (
       id: PaperoId,
       offset: number,
+      query?: string,
     ) => Effect.Effect<
       {
         readonly entries: ReadonlyArray<PaperoMemory & { readonly inContext: boolean }>;
@@ -186,8 +203,12 @@ const make = Effect.gen(function* () {
   const memoryPage = Effect.fn("PaperiService.memoryPage")(function* (
     id: PaperoId,
     offset: number,
+    query?: string,
   ) {
-    const { entries, selected } = paperoMemoryContext(yield* readMemory(id));
+    const context = paperoMemoryContext(yield* readMemory(id));
+    const { selected } = context;
+    const entries =
+      query === undefined ? context.entries : context.entries.filter(matchesQuery(query));
     const shown = new Set(selected.map((entry) => entry.id));
     const page = entries.slice(offset, offset + MEMORY_PAGE_SIZE);
     const next = offset + page.length;

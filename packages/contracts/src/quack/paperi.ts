@@ -66,7 +66,7 @@ export type PaperoUpdateInput = typeof PaperoUpdateInput.Type;
 export const PaperoMemoryOwner = Schema.Literals(["user", "bot"]);
 export type PaperoMemoryOwner = typeof PaperoMemoryOwner.Type;
 
-export const PAPERO_MEMORY_LIMIT = 200;
+export const PAPERO_MEMORY_LIMIT = 1000;
 const memoryKey = TrimmedNonEmptyString.check(Schema.isMaxLength(200));
 const memoryText = TrimmedNonEmptyString.check(Schema.isMaxLength(2000));
 

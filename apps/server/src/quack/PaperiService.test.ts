@@ -136,3 +136,9 @@ it("derives a stable duck for a Papero that never picked one", () => {
   assert.strictEqual(defaultPaperoDuck("papero-1"), duck);
   assert.isTrue((PAPERO_DUCK_IDS as ReadonlyArray<string>).includes(duck));
 });
+
+it("finds memories by every word of a query, ignoring case and accents", () => {
+  const matches = Paperi.matchesQuery("perché GMAIL");
+  assert.isTrue(matches({ id: "email", text: "Alek usa Gmail perche è comodo" }));
+  assert.isFalse(matches({ id: "email", text: "Alek usa Outlook perché sì" }));
+});

@@ -118,7 +118,7 @@ export const layer = McpToolAccess.toLayer(QuackToolkit, {
       const papero = yield* callingPapero();
       const paperi = yield* Paperi.PaperiService;
       return yield* paperi
-        .memoryPage(papero.id, input.offset ?? 0)
+        .memoryPage(papero.id, input.offset ?? 0, input.query)
         .pipe(Effect.mapError(toFailure));
     }),
   ),
