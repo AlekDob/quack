@@ -12553,6 +12553,8 @@
   "c91c01fe3601b4bb": "Scrivi la guida",
   "a28a72ca7a62c2a7": "Impossibile avviare la guida alla revisione.",
   "61bc8dbf32803cda": "Connect to your server to open your notes.",
+  "fa440278b5eff9ff": [["server"], " non è raggiungibile"],
+  "76478c74028bcff1": "Controllalo nelle Impostazioni o scegli un altro server Quack.",
   "5024d29976489c43": "Opening your notes",
   "0e8b2bc9c4698c2a": "Notes could not open",
   "db0c6f8cd03a4315": "Check the connection to your server and try again.",

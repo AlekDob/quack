@@ -1,6 +1,7 @@
 import { useAtomValue } from "@effect/atom-react";
 import {
   createQuackEnvironmentAtoms,
+  isQuackServerUnreachable,
   resolveQuackEnvironmentId,
 } from "@t3tools/client-runtime/state/quack";
 import type { EnvironmentId } from "@t3tools/contracts";
@@ -8,6 +9,7 @@ import { AsyncResult } from "effect/reactivity";
 
 import { connectionAtomRuntime } from "../connection/runtime";
 import { useEnvironments } from "./environments";
+import { environmentPresentations } from "./presentation";
 import { mobilePreferencesAtom } from "./preferences";
 import { useEnvironmentQuery } from "./query";
 
@@ -28,6 +30,14 @@ export function useQuackEnvironmentId(): EnvironmentId | null {
     ids[0] ?? null,
     AsyncResult.isSuccess(preferences) && isReady,
   );
+}
+
+/** The chosen Quack server when it is linked but cannot connect, so screens stop waiting on it. */
+export function useUnreachableQuackServer(environmentId: EnvironmentId | null) {
+  const presentations = useAtomValue(environmentPresentations.presentationsAtom);
+  const presentation = environmentId === null ? undefined : presentations.get(environmentId);
+  if (!presentation || !isQuackServerUnreachable(presentation.connection)) return null;
+  return { label: presentation.entry.target.label, error: presentation.connection.error };
 }
 
 export function usePaperi(environmentId: EnvironmentId | null) {

@@ -1,6 +1,7 @@
 import { QUACK_WS_METHODS } from "@t3tools/contracts";
 import type { Atom } from "effect/reactivity";
 
+import type { EnvironmentConnectionPresentation } from "../connection/presentation.ts";
 import type { EnvironmentRegistry } from "../connection/registry.ts";
 import {
   createAtomCommandScheduler,
@@ -138,4 +139,15 @@ export function resolveQuackEnvironmentId<Id extends string>(
 ): Id | null {
   if (!ready) return null;
   return linked.find((id) => id === chosen) ?? fallback;
+}
+
+/**
+ * The chosen Quack server is linked but cannot serve right now: Quack pages show why and a way out
+ * instead of a skeleton that never ends. A device waiting for approval is not a failure.
+ */
+export function isQuackServerUnreachable(connection: EnvironmentConnectionPresentation): boolean {
+  if (connection.awaitingApproval) return false;
+  if (connection.phase === "offline" || connection.phase === "error") return true;
+  if (connection.phase === "unsupported") return true;
+  return connection.phase === "reconnecting" && connection.error !== null;
 }

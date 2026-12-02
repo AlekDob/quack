@@ -27,7 +27,8 @@ import {
 } from "~/components/ui/sidebar";
 import { useLocalStorage } from "~/hooks/useLocalStorage";
 import { cn } from "~/lib/utils";
-import { usePaperi, useQuackEnvironmentId } from "../state";
+import { QuackServerNotice } from "../QuackServerNotice";
+import { usePaperi, useQuackEnvironmentId, useUnreachableQuackServer } from "../state";
 import { PaperoSidebarRow, SortablePaperoItem } from "./PaperoSidebarRow";
 import {
   SIDEBAR_FACE_SLOT,
@@ -55,6 +56,7 @@ export function PaperiSidebar() {
   const navigate = useNavigate();
   const environmentId = useQuackEnvironmentId();
   const { paperi } = usePaperi(environmentId);
+  const unreachable = useUnreachableQuackServer();
   const [open, setOpen] = useLocalStorage(PAPERI_OPEN_STORAGE_KEY, true, Schema.Boolean);
   const [count, setCount] = useLocalStorage(PAPERI_COUNT_STORAGE_KEY, 0, Schema.Number);
   const loadedCount = paperi?.length ?? null;
@@ -86,7 +88,9 @@ export function PaperiSidebar() {
         <CollapsiblePanel>
           <div className={cn(SIDEBAR_SECTION_HEADER_GAP, SIDEBAR_MENU_SCOPE)}>
             <SidebarMenu>
-              {environmentId === null || paperi === null ? (
+              {unreachable && paperi === null ? (
+                <QuackServerNotice server={unreachable} compact />
+              ) : environmentId === null || paperi === null ? (
                 <PaperiSkeleton rows={count} label={gt`Loading your agents`} />
               ) : paperi.length === 0 ? (
                 <SidebarEmptyRow label={gt`New agent`} onClick={createPapero} />

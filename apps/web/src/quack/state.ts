@@ -1,5 +1,6 @@
 import {
   createQuackEnvironmentAtoms,
+  isQuackServerUnreachable,
   resolveQuackEnvironmentId,
 } from "@t3tools/client-runtime/state/quack";
 import type { EnvironmentId } from "@t3tools/contracts";
@@ -8,6 +9,7 @@ import { useMessages } from "gt-react";
 import { connectionAtomRuntime } from "../connection/runtime";
 import { useClientSettings, useClientSettingsHydrated } from "../hooks/useSettings";
 import { useEnvironments, usePrimaryEnvironmentId } from "../state/environments";
+import { useEnvironmentPresentation } from "../state/presentation";
 import { useEnvironmentQuery } from "../state/query";
 import { paperoThreadKey } from "./paperoThreads";
 
@@ -28,6 +30,15 @@ export function useQuackEnvironmentId(): EnvironmentId | null {
     primary,
     settingsHydrated && isReady,
   );
+}
+
+/** The chosen Quack server when it is linked but unreachable, with its name and last error. */
+export function useUnreachableQuackServer() {
+  const environmentId = useQuackEnvironmentId();
+  const { presentation } = useEnvironmentPresentation(environmentId);
+  if (environmentId === null || !presentation) return null;
+  if (!isQuackServerUnreachable(presentation.connection)) return null;
+  return { label: presentation.entry.target.label, error: presentation.connection.error };
 }
 
 export function usePaperi(environmentId: EnvironmentId | null) {

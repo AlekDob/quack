@@ -9,7 +9,7 @@ import { View } from "react-native";
 import { AppText as Text } from "../../../components/ui/AppText";
 import { EmptyState } from "../../../components/ui/EmptyState";
 import { mobilePreferencesAtom, saveMobilePreferences } from "../../../state/preferences";
-import { usePaperi, useQuackEnvironmentId } from "../../../state/quack";
+import { usePaperi, useQuackEnvironmentId, useUnreachableQuackServer } from "../../../state/quack";
 import { useAtomCommand } from "../../../state/use-atom-command";
 import { useOpenWorkspaceDetail } from "../../layout/useOpenWorkspaceDetail";
 import { QuackSkeleton } from "../QuackSkeleton";
@@ -32,10 +32,20 @@ function usePaperiOrder() {
 export function PaperiList() {
   const gt = useGT();
   const environmentId = useQuackEnvironmentId();
+  const unreachable = useUnreachableQuackServer(environmentId);
   const { paperi, error } = usePaperi(environmentId);
   const { order } = usePaperiOrder();
   if (error !== null && paperi === null) {
     return <Text className="px-5 py-3 text-sm text-danger-foreground">{error}</Text>;
+  }
+  if (unreachable && paperi === null) {
+    return (
+      <EmptyState
+        variant="plain"
+        title={gt`${{ server: unreachable.label }} is not reachable`}
+        detail={unreachable.error ?? gt`Check it in Settings, or choose another Quack server.`}
+      />
+    );
   }
   if (environmentId === null || paperi === null) {
     // As many rows as the saved order names, so the list does not jump when it arrives.

@@ -7,7 +7,8 @@ import { CalendarDaysIcon, SearchIcon, WaypointsIcon } from "lucide-react";
 import { useEffect, useRef, type ReactNode } from "react";
 
 import { SidebarInset } from "~/components/ui/sidebar";
-import { useQuackEnvironmentId } from "../state";
+import { QuackServerNotice } from "../QuackServerNotice";
+import { useQuackEnvironmentId, useUnreachableQuackServer } from "../state";
 import { GraphView } from "./GraphView";
 import { JournalsView } from "./JournalsView";
 import { notesViewOf, type NotesSearch, type NotesView } from "./lib/notesSearch";
@@ -37,6 +38,7 @@ function NotesShell({ search }: { readonly search: NotesSearch }) {
   const gt = useGT();
   const environmentId = useQuackEnvironmentId();
   const { notes, error } = useNotesList(environmentId);
+  const unreachable = useUnreachableQuackServer();
   const scroller = useRef<HTMLDivElement>(null);
   useNotesArrival(scroller);
   useKeyboardInset();
@@ -47,6 +49,8 @@ function NotesShell({ search }: { readonly search: NotesSearch }) {
           <p className="status" role="alert">
             {error}
           </p>
+        ) : unreachable && notes === null ? (
+          <QuackServerNotice server={unreachable} />
         ) : environmentId === null || notes === null ? (
           <NoteListSkeleton label={gt`Loading your notes`} />
         ) : (

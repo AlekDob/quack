@@ -10,7 +10,8 @@ import { SidebarInset } from "~/components/ui/sidebar";
 import { observeResize } from "~/lib/observeResize";
 import { useEnvironments } from "~/state/environments";
 import { useProjects } from "~/state/entities";
-import { useQuackEnvironmentId } from "../../state.ts";
+import { QuackServerNotice } from "../../QuackServerNotice.tsx";
+import { useQuackEnvironmentId, useUnreachableQuackServer } from "../../state.ts";
 import { useStoredPlannerKind } from "../data/preferences.ts";
 import { plannerIsWide } from "@t3tools/shared/planner/plannerWidth";
 import { PlannerBody } from "./PlannerBody.tsx";
@@ -57,6 +58,7 @@ function PlannerSkeleton() {
  */
 export function PlannerView() {
   const environmentId = useQuackEnvironmentId();
+  const unreachable = useUnreachableQuackServer();
   const projects = usePlannerProjects(environmentId);
   const [kind, setKind] = useStoredPlannerKind();
   // The layout follows the planner's own width. The observer's first call lands
@@ -74,7 +76,9 @@ export function PlannerView() {
   return (
     <SidebarInset className="h-dvh min-h-0 overflow-hidden overscroll-y-none">
       <div ref={setPlannerElement} className="relative min-h-0 flex-1 bg-background">
-        {environmentId === null ? (
+        {unreachable ? (
+          <QuackServerNotice server={unreachable} />
+        ) : environmentId === null ? (
           <PlannerSkeleton />
         ) : plannerWidth === null ? null : (
           <PlannerBody

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vite-plus/test";
 
-import { resolveQuackEnvironmentId } from "./quack.ts";
+import { isQuackServerUnreachable, resolveQuackEnvironmentId } from "./quack.ts";
 
 describe("resolveQuackEnvironmentId", () => {
   const connected = ["local", "vps"];
@@ -23,5 +23,31 @@ describe("resolveQuackEnvironmentId", () => {
 
   it("returns null when nothing is connected", () => {
     expect(resolveQuackEnvironmentId("vps", [], null)).toBeNull();
+  });
+});
+
+describe("isQuackServerUnreachable", () => {
+  const connection = (
+    phase: "connected" | "connecting" | "reconnecting" | "offline",
+    error: string | null = null,
+  ) => ({ phase, error, traceId: null }) as const;
+
+  it("waits while connecting and on a retry without a failure", () => {
+    expect(isQuackServerUnreachable(connection("connecting"))).toBe(false);
+    expect(isQuackServerUnreachable(connection("reconnecting"))).toBe(false);
+  });
+
+  it("reports an offline server and a retry that keeps failing", () => {
+    expect(isQuackServerUnreachable(connection("offline"))).toBe(true);
+    expect(isQuackServerUnreachable(connection("reconnecting", "401"))).toBe(true);
+  });
+
+  it("does not count a device waiting for approval", () => {
+    expect(
+      isQuackServerUnreachable({
+        ...connection("reconnecting", "approve"),
+        awaitingApproval: true,
+      }),
+    ).toBe(false);
   });
 });

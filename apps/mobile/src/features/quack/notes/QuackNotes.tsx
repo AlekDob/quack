@@ -6,7 +6,7 @@ import { WebView } from "react-native-webview";
 import { Button } from "../../../components/ui/Button";
 import { EmptyState } from "../../../components/ui/EmptyState";
 import { webViewDecelerationRate } from "../../../lib/webViewDecelerationRate";
-import { useQuackEnvironmentId } from "../../../state/quack";
+import { useQuackEnvironmentId, useUnreachableQuackServer } from "../../../state/quack";
 import { QuackSkeleton } from "../QuackSkeleton";
 import { useNotesPageUrl } from "./useNotesPageUrl";
 
@@ -23,6 +23,7 @@ export function QuackNotes() {
 function NotesLoader(props: { readonly onRetry: () => void }) {
   const gt = useGT();
   const environmentId = useQuackEnvironmentId();
+  const unreachable = useUnreachableQuackServer(environmentId);
   const state = useNotesPageUrl(environmentId);
   if (environmentId === null) {
     return (
@@ -34,6 +35,15 @@ function NotesLoader(props: { readonly onRetry: () => void }) {
     );
   }
   if (state.status === "failed") return <NotesError onRetry={props.onRetry} />;
+  if (unreachable && state.status === "loading") {
+    return (
+      <EmptyState
+        variant="plain"
+        title={gt`${{ server: unreachable.label }} is not reachable`}
+        detail={unreachable.error ?? gt`Check it in Settings, or choose another Quack server.`}
+      />
+    );
+  }
   if (state.status === "loading") return <QuackSkeleton label={gt`Opening your notes`} rows={6} />;
   return <NotesWebView key={state.url} url={state.url} onRetry={props.onRetry} />;
 }

@@ -11415,6 +11415,8 @@
   "c91c01fe3601b4bb": "编写导览",
   "a28a72ca7a62c2a7": "无法开始审查导览。",
   "61bc8dbf32803cda": "Connect to your server to open your notes.",
+  "fa440278b5eff9ff": [["server"], " is not reachable"],
+  "76478c74028bcff1": "Check it in Settings, or choose another Quack server.",
   "5024d29976489c43": "Opening your notes",
   "0e8b2bc9c4698c2a": "Notes could not open",
   "db0c6f8cd03a4315": "Check the connection to your server and try again.",
