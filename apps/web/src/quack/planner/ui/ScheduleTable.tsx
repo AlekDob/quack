@@ -34,8 +34,8 @@ import {
 } from "~/components/ui/table";
 import { Skeleton } from "~/components/ui/skeleton";
 import type { PlannerEntry } from "../data/plannerData.ts";
-import { dateKeyOf, dateOfKey } from "../logic/dates.ts";
-import { formatDuration, formatTime } from "../logic/time.ts";
+import { dateKeyOf, dateOfKey } from "@t3tools/shared/planner/dates";
+import { formatDuration, formatTime } from "@t3tools/shared/planner/time";
 import { usePlanner } from "./plannerContext.ts";
 import { DurationField, TimeField } from "./TimeField.tsx";
 
@@ -108,13 +108,14 @@ function TimeCell(props: { readonly entry: PlannerEntry }) {
 
 function DurationCell(props: { readonly entry: PlannerEntry }) {
   const gt = useGT();
+  const m = useMessages();
   const { store } = usePlanner();
   const [open, setOpen] = useState(false);
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger render={<Button size="xs" variant="ghost" />}>
         {props.entry.durationMinutes !== null
-          ? formatDuration(props.entry.durationMinutes, gt)
+          ? formatDuration(props.entry.durationMinutes, m)
           : gt("Set", { $context: "button that sets a missing value" })}
       </PopoverTrigger>
       <PopoverPopup align="start" padding="compact">

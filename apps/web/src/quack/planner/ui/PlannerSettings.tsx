@@ -15,7 +15,7 @@ import {
 import { Switch } from "~/components/ui/switch";
 import { ToggleGroup, ToggleGroupItem } from "~/components/ui/toggle-group";
 import type { PlannerPreferences } from "../data/preferences.ts";
-import { formatDuration } from "../logic/time.ts";
+import { formatDuration } from "@t3tools/shared/planner/time";
 import { usePlanner } from "./plannerContext.ts";
 
 /** By `Date.getDay`, Sunday first. */
@@ -35,7 +35,7 @@ function DurationSelect(props: {
   readonly value: number;
   readonly onChange: (minutes: number) => void;
 }) {
-  const gt = useGT();
+  const m = useMessages();
   return (
     <div className="flex flex-col gap-1.5">
       <Label>{props.label}</Label>
@@ -46,14 +46,14 @@ function DurationSelect(props: {
         }}
       >
         <SelectTrigger size="sm">
-          <SelectValue>{formatDuration(props.value, gt)}</SelectValue>
+          <SelectValue>{formatDuration(props.value, m)}</SelectValue>
         </SelectTrigger>
         <SelectPopup>
           {[...new Set([...DEFAULT_DURATIONS, props.value])]
             .toSorted((a, b) => a - b)
             .map((minutes) => (
               <SelectItem key={minutes} value={String(minutes)}>
-                {formatDuration(minutes, gt)}
+                {formatDuration(minutes, m)}
               </SelectItem>
             ))}
         </SelectPopup>

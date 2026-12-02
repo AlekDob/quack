@@ -1,6 +1,6 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/bots/botAutosave.test.ts
 import { afterEach, describe, expect, it, vi } from "vite-plus/test";
-import { createAutosave } from "./paperoAutosave";
+import { createAutosave } from "./paperoAutosave.ts";
 
 interface Form {
   readonly name: string;

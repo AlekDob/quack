@@ -1,7 +1,5 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/bots/botOrder.ts
 
-export const PAPERI_ORDER_STORAGE_KEY = "quack:paperi-order";
-
 type Ordered = { readonly id: string };
 
 /** The Paperi in the saved order; ones it does not name yet, such as new ones, follow in list order. */
@@ -12,7 +10,7 @@ export function orderPaperi<T extends Ordered>(
   const ranks = new Map(order.map((id, index) => [id, index]));
   return paperi
     .map((item, index) => ({ item, index, rank: ranks.get(item.id) ?? Number.POSITIVE_INFINITY }))
-    .toSorted((a, b) => a.rank - b.rank || a.index - b.index)
+    .sort((a, b) => a.rank - b.rank || a.index - b.index)
     .map(({ item }) => item);
 }
 

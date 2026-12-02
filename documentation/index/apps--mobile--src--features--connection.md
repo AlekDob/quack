@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectDeviceApprovalCoordinator L30-62 · NewDeviceNotice L64-70 · NewConnectDeviceWatcher L130-171 · ApprovalAnswer L172 · QueuedApprovalPrompt L174-178 · EnvironmentApprovalWatcher L226-278
 - `ConnectionDiagnosisDetails.tsx` (113)
   useConnectionDiagnosis L27-52 · ConnectionDiagnosisDetails L54-112
-- `ConnectionEnvironmentRow.tsx` (345)
-  connectionStatusLabel L32-50 · ConnectionEnvironmentRow L52-344
+- `ConnectionEnvironmentRow.tsx` (342)
+  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-341
 - `ConnectionFormField.tsx` (29)
   ConnectionFormFieldProps L6-9 · ConnectionFormField L11-28
 - `ConnectionStatusDot.tsx` (88)
@@ -23,8 +23,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ConnectionTraceId.tsx` (56)
   ConnectionTraceId L6-55
 - `ConnectionsNewRouteScreen.test.tsx` (159) — The app-wide error slot other features (composer sends, branch refreshes) write to.
-- `ConnectionsNewRouteScreen.tsx` (457)
-  ConnectionsNewRouteParams L43-50 · ConnectionsNewRouteScreen L52-69 · PairingForm L71-298 · PairingScanCard L305-393 · T3ConnectSection L395-428 · PairingInputRow L430-456
+- `ConnectionsNewRouteScreen.tsx` (458)
+  ConnectionsNewRouteParams L43-50 · ConnectionsNewRouteScreen L52-69 · PairingForm L71-299 · PairingScanCard L306-394 · T3ConnectSection L396-429 · PairingInputRow L431-457
 - `ConnectionsRouteScreen.tsx` (85)
   ConnectionsRouteScreen L17-84
 - `EnvironmentConnectionNotice.tsx` (152)

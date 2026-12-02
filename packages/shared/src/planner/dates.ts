@@ -1,3 +1,4 @@
+// @effect-diagnostics globalDate:off -- Planner days are calendar dates in the viewer's zone, read from wall-clock Date.
 // Adapted from Up.computer (MIT), packages/tasks-web/src/planner/logic/dates.ts
 /**
  * Calendar days as the planner stores them: YYYY-MM-DD wall-clock dates in the

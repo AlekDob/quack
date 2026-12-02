@@ -6,13 +6,13 @@ import { useEffect, useRef, useState } from "react";
 import { cn } from "~/lib/utils";
 import type { PlannerEntry, PlannerTask } from "../data/plannerData.ts";
 import { scrollMemory } from "../data/preferences.ts";
-import { layoutDay } from "../logic/calendarLayout.ts";
+import { layoutDay } from "@t3tools/shared/planner/calendarLayout";
 import {
   SLOTS_IN_DAY,
   formatHourLabel,
   minutesToPixels,
   parseTimeToMinutes,
-} from "../logic/time.ts";
+} from "@t3tools/shared/planner/time";
 import { CalendarEntryCard, type EntryCardHandlers } from "./EntryCard.tsx";
 import { EntryMenuHost, type EntryMenuTarget } from "./EntryMenu.tsx";
 import { usePlanner } from "./plannerContext.ts";

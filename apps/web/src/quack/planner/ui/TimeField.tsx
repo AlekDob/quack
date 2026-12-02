@@ -1,5 +1,5 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TimeField.tsx
-import { useGT } from "gt-react";
+import { useGT, useMessages } from "gt-react";
 import { useId, useState } from "react";
 
 import { Button } from "~/components/ui/button";
@@ -19,7 +19,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "~/components/ui/select";
-import { DURATION_PRESETS, formatDuration } from "../logic/time.ts";
+import { DURATION_PRESETS, formatDuration } from "@t3tools/shared/planner/time";
 
 /** A wall-clock time, HH:MM, or empty for none . */
 export function TimeField(props: {
@@ -51,6 +51,7 @@ export function DurationField(props: {
   readonly onChange: (value: number | null) => void;
 }) {
   const gt = useGT();
+  const m = useMessages();
   const preset = props.value === null ? NONE : String(props.value);
   const isPreset =
     props.value === null || DURATION_PRESETS.some((minutes) => minutes === props.value);
@@ -75,7 +76,7 @@ export function DurationField(props: {
               ? gt("Custom", { $context: "a duration typed in minutes" })
               : props.value === null
                 ? gt("Default", { $context: "the default duration" })
-                : formatDuration(props.value, gt)}
+                : formatDuration(props.value, m)}
           </SelectValue>
         </SelectTrigger>
         <SelectPopup>
@@ -84,7 +85,7 @@ export function DurationField(props: {
           </SelectItem>
           {DURATION_PRESETS.map((minutes) => (
             <SelectItem key={minutes} value={String(minutes)}>
-              {formatDuration(minutes, gt)}
+              {formatDuration(minutes, m)}
             </SelectItem>
           ))}
           <SelectItem value={CUSTOM}>

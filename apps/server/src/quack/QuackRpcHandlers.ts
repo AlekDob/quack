@@ -1,5 +1,10 @@
 import {
   QUACK_WS_METHODS as M,
+  type NoteCreateInput,
+  type NoteMoveInput,
+  type NoteRef,
+  type NoteSearchInput,
+  type NoteUpdateInput,
   type PaperoCreateInput,
   type PaperoId,
   type PaperoMemoryForgetInput,
@@ -16,6 +21,7 @@ import {
 } from "@t3tools/contracts";
 import * as Effect from "effect/Effect";
 
+import * as Notes from "./NotesService.ts";
 import * as Paperi from "./PaperiService.ts";
 import * as Planner from "./PlannerService.ts";
 
@@ -23,6 +29,9 @@ import * as Planner from "./PlannerService.ts";
 export const make = Effect.gen(function* () {
   const paperi = yield* Paperi.PaperiService;
   const planner = yield* Planner.PlannerService;
+  const notes = yield* Notes.NotesService;
+  // The user reads and writes every note, whatever its visibility to agents.
+  const owner = { kind: "user" } as const;
   const user = { createdBy: "user", sourceThreadId: null } as const;
   return {
     [M.paperiSubscribe]: (_input: object) => paperi.subscribe,
@@ -44,5 +53,13 @@ export const make = Effect.gen(function* () {
     [M.scheduleMove]: (input: QuackScheduleMoveInput) => planner.scheduleMove(input),
     [M.scheduleUpdate]: (input: QuackScheduleUpdateInput) => planner.scheduleUpdate(input),
     [M.scheduleRemove]: (input: QuackScheduleRemoveInput) => planner.scheduleRemove(input),
+    [M.notesSubscribe]: (_input: object) => notes.subscribe,
+    [M.notesSubscribeNote]: (input: NoteRef) => notes.subscribeNote(input.path),
+    [M.notesCreate]: (input: NoteCreateInput) => notes.create(input, owner),
+    [M.notesUpdate]: (input: NoteUpdateInput) => notes.update(input, owner),
+    [M.notesDelete]: (input: NoteRef) => notes.remove(input.path, owner).pipe(Effect.as({})),
+    [M.notesMove]: (input: NoteMoveInput) => notes.move(input, owner),
+    [M.notesSearch]: (input: NoteSearchInput) => notes.search(input, owner),
+    [M.notesBacklinks]: (input: NoteRef) => notes.backlinks(input.path, owner),
   };
 });

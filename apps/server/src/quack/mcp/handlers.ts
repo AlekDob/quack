@@ -7,8 +7,8 @@ import {
   QuackScheduleUpdateInput,
   TurnItemId,
   type OrchestrationV2ProjectedTurnItem,
+  QuackError,
   type Papero,
-  type QuackError,
 } from "@t3tools/contracts";
 import * as Effect from "effect/Effect";
 import * as Schema from "effect/Schema";
@@ -16,6 +16,7 @@ import * as Schema from "effect/Schema";
 import * as McpInvocationContext from "../../mcp/McpInvocationContext.ts";
 import * as McpToolAccess from "../../mcp/McpToolAccess.ts";
 import { loadCaller, unavailable } from "../../mcp/threadAccess.ts";
+import * as Notes from "../NotesService.ts";
 import * as Paperi from "../PaperiService.ts";
 import * as Planner from "../PlannerService.ts";
 import { QuackToolkit, TaskScheduleParameters } from "./tools.ts";
@@ -53,6 +54,37 @@ const callingPapero = Effect.fn("QuackMcp.callingPapero")(function* () {
       message: "This tool works only in a Papero's own chat.",
     });
   return papero;
+});
+
+/** A Papero reads notes as itself; any other caller (Claude Code, Coro) as an outside agent. */
+const noteReader = Effect.fn("QuackMcp.noteReader")(function* () {
+  const scope = yield* McpInvocationContext.McpInvocationContext;
+  const threadId = scope.thread?.threadId;
+  const paperi = yield* Paperi.PaperiService;
+  const papero =
+    threadId === undefined
+      ? undefined
+      : yield* paperi.forThread(threadId).pipe(Effect.mapError(toFailure));
+  const reader: Notes.NoteReader =
+    papero === undefined ? { kind: "agent" } : { kind: "papero", id: papero.id };
+  return reader;
+});
+
+/** Runs a notes operation as the calling reader, its failure as a tool failure. */
+const withNotes = Effect.fn("QuackMcp.withNotes")(function* <A>(
+  run: (
+    notes: Notes.NotesService["Service"],
+    reader: Notes.NoteReader,
+  ) => Effect.Effect<A, QuackError>,
+) {
+  const notes = yield* Notes.NotesService;
+  const reader = yield* noteReader();
+  return yield* run(notes, reader).pipe(Effect.mapError(toFailure));
+});
+
+const saved = (note: { readonly path: string; readonly title: string }) => ({
+  path: note.path,
+  title: note.title,
 });
 
 const historyMessage = ({ item }: OrchestrationV2ProjectedTurnItem) =>
@@ -240,5 +272,39 @@ export const layer = McpToolAccess.toLayer(QuackToolkit, {
     (input) => input.action === "get",
     McpToolAccess.reads((input) => schedule(input)),
     McpToolAccess.writes((input) => schedule(input)),
+  ),
+  remember: McpToolAccess.writes((input) =>
+    withNotes((notes, reader) =>
+      Effect.map(notes.remember(input, reader), ({ note, created }) => ({
+        ...saved(note),
+        created,
+      })),
+    ),
+  ),
+  recall: McpToolAccess.reads((input) =>
+    withNotes((notes, reader) =>
+      notes.search({ query: input.query, tag: input.topic, limit: input.limit }, reader),
+    ),
+  ),
+  read_note: McpToolAccess.reads((input) =>
+    withNotes((notes, reader) =>
+      notes.get(input.path, reader).pipe(
+        Effect.filterOrFail(
+          (note) => note !== undefined,
+          () => new QuackError({ message: `There is no note at ${input.path}.` }),
+        ),
+      ),
+    ),
+  ),
+  write_note: McpToolAccess.writes((input) =>
+    withNotes((notes, reader) => Effect.map(notes.write(input.path, input.body, reader), saved)),
+  ),
+  delete_note: McpToolAccess.writes((input) =>
+    withNotes((notes, reader) =>
+      notes.remove(input.path, reader).pipe(Effect.as({ deleted: input.path })),
+    ),
+  ),
+  move_note: McpToolAccess.writes((input) =>
+    withNotes((notes, reader) => Effect.map(notes.move(input, reader), saved)),
   ),
 });

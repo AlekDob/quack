@@ -33,11 +33,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L65-68
 - `IssuesPage.tsx` (950)
   IssuesSearch L106-114 · getShortcutContext L143-153 · hostOptionsFor L155-192 · IssuesPage L194-910 · FilterMenu L912-949
-- `issueListPreferences.ts` (105) — What the issues page remembers between visits; the selection in the URL is not part of it.
-  IssueListPreferences L17-28 · IssueListPreferencesSchema L38-51 · PreferenceStorage L54 · storage L56-60 · issueListPreferences L61-83 · readIssueListPreferences L85-96 · writeIssueListPreferences L98-104
+- `issueListPreferences.ts` (110) — What the issues page remembers between visits; the selection in the URL is not part of it.
+  IssueListPreferences L18-29 · IssueListPreferencesSchema L43-56 · PreferenceStorage L59 · storage L61-65 · issueListPreferences L66-88 · readIssueListPreferences L90-101 · writeIssueListPreferences L103-109
 - `issuePresentation.tsx` (72) — Name and mark per standalone tracker kind; one missing here falls back to its kind and a ticket.
   IssueGlyph L12-14 · issueTrackerPresentation L21-33 · issueStatePresentation L34-54 · IssueStateGlyph L56-71
-- `issueSavedViews.test.ts` (53)
+- `issueSavedViews.test.ts` (64)
 - `issueSavedViews.ts` (44)
   issueViewMatches L12-25 · ISSUE_SAVED_VIEWS L27-43
 - `issuesSearch.logic.test.ts` (89) — The router lays the validated keys over the raw search, so a key left out keeps its raw value.

@@ -1,7 +1,7 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/bots/botOrder.test.ts
 import { describe, expect, it } from "vite-plus/test";
 
-import { movePaperoInOrder, orderPaperi } from "./paperoOrder";
+import { movePaperoInOrder, orderPaperi } from "./paperoOrder.ts";
 
 const list = (...ids: ReadonlyArray<string>) => ids.map((id) => ({ id }));
 const ids = (paperi: ReadonlyArray<{ id: string }>) => paperi.map(({ id }) => id);

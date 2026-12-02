@@ -8,7 +8,7 @@ import { Skeleton } from "~/components/ui/skeleton";
 import { cn } from "~/lib/utils";
 import type { PlannerTask } from "../data/plannerData.ts";
 import { scrollMemory } from "../data/preferences.ts";
-import type { ScheduleProgressCount } from "../logic/progress.ts";
+import type { ScheduleProgressCount } from "@t3tools/shared/planner/progress";
 import { ListEmptyState } from "./ListEmptyState.tsx";
 import { usePlanner } from "./plannerContext.ts";
 import { PointMenu, type MenuPoint } from "./PointMenu.tsx";

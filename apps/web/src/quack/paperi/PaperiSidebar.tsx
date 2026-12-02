@@ -11,9 +11,10 @@ import { restrictToParentElement, restrictToVerticalAxis } from "@dnd-kit/modifi
 import { SortableContext, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import type { EnvironmentId, Papero } from "@t3tools/contracts";
 import { useLocation, useNavigate, useParams } from "@tanstack/react-router";
+import { movePaperoInOrder, orderPaperi } from "@t3tools/shared/paperoOrder";
 import * as Schema from "effect/Schema";
 import { T, useGT } from "gt-react";
-import { ListChecksIcon, PlusIcon } from "lucide-react";
+import { ListChecksIcon, NotebookPenIcon, PlusIcon } from "lucide-react";
 import { useEffect } from "react";
 
 import { Collapsible, CollapsiblePanel } from "~/components/ui/collapsible";
@@ -27,7 +28,6 @@ import {
 import { useLocalStorage } from "~/hooks/useLocalStorage";
 import { cn } from "~/lib/utils";
 import { usePaperi, useQuackEnvironmentId } from "../state";
-import { movePaperoInOrder, orderPaperi, PAPERI_ORDER_STORAGE_KEY } from "./paperoOrder";
 import { PaperoSidebarRow, SortablePaperoItem } from "./PaperoSidebarRow";
 import {
   SIDEBAR_FACE_SLOT,
@@ -40,6 +40,7 @@ import {
   SidebarSectionHeaderAction,
 } from "./sidebarParts";
 
+const PAPERI_ORDER_STORAGE_KEY = "quack:paperi-order";
 const PAPERI_OPEN_STORAGE_KEY = "quack:paperi-open";
 const PAPERI_COUNT_STORAGE_KEY = "quack:paperi-count";
 const NO_ORDER: ReadonlyArray<string> = [];
@@ -112,6 +113,19 @@ export function PaperiSidebar() {
               <ListChecksIcon />
               <span className="truncate">
                 <T context="Quack: the person's to-do list">Tasks</T>
+              </span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              onClick={() => {
+                closeMobile();
+                void navigate({ to: "/notes", search: {} });
+              }}
+            >
+              <NotebookPenIcon />
+              <span className="truncate">
+                <T context="Quack: the person's notes vault">Notes</T>
               </span>
             </SidebarMenuButton>
           </SidebarMenuItem>

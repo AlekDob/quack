@@ -14,11 +14,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ClerkUserProfilePage L9-39 · ClerkUserProfileRefreshButton L41-64 · ClerkUserProfileRow L66-88
 - `ElectronManagedAuthShell.tsx` (23) — Load only lazily inside desktop; clerk-js is statically bundled and would otherwise enter every
   ElectronManagedAuthShell L10-22
-- `MobileClientsUserProfilePage.logic.test.ts` (15)
-- `MobileClientsUserProfilePage.logic.ts` (59)
-  mobileClientPlatformLabel L15-25 · mobileClientNotificationDetail L26-40 · mobileClientUpdatedAtLabel L42-58
-- `MobileClientsUserProfilePage.tsx` (175)
-  MobileClientStatusBadge L24-39 · MobileClientRow L41-75 · MobileClientsSkeleton L77-98 · EmptyMobileClients L100-119 · MobileClientsUserProfilePage L121-174
+- `MobileClientsUserProfilePage.logic.test.ts` (21)
+- `MobileClientsUserProfilePage.logic.ts` (62)
+  mobileClientPlatformLabel L16-26 · mobileClientNotificationDetail L27-41 · mobileClientUpdatedAtLabel L43-61
+- `MobileClientsUserProfilePage.tsx` (177)
+  MobileClientStatusBadge L25-40 · MobileClientRow L42-77 · MobileClientsSkeleton L79-100 · EmptyMobileClients L102-121 · MobileClientsUserProfilePage L123-176
 - `RemoveT3ConnectEnvironmentDialog.tsx` (105)
   RemoveT3ConnectEnvironmentDialog L19-104
 - `T3ChatUserProfilePage.tsx` (146)

@@ -1,4 +1,4 @@
-// Quack: WebSocket methods for Paperi, tasks and the calendar. rpc.ts adds them to WsRpcGroup.
+// Quack: WebSocket methods for Paperi, tasks, the calendar and notes. rpc.ts adds them to WsRpcGroup.
 import * as Schema from "effect/Schema";
 import * as Rpc from "effect/rpc/Rpc";
 
@@ -7,6 +7,18 @@ import {
   AuthOrchestrationReadScope,
   EnvironmentAuthorizationError,
 } from "../auth.ts";
+import {
+  Note,
+  NoteBacklinksResult,
+  NoteCreateInput,
+  NoteListResult,
+  NoteMoveInput,
+  NoteRef,
+  NoteResult,
+  NoteSearchInput,
+  NoteSearchResult,
+  NoteUpdateInput,
+} from "./notes.ts";
 import {
   Papero,
   PaperoCreateInput,
@@ -54,6 +66,14 @@ export const QUACK_WS_METHODS = {
   scheduleMove: "quack.schedule.move",
   scheduleUpdate: "quack.schedule.update",
   scheduleRemove: "quack.schedule.remove",
+  notesSubscribe: "quack.notes.subscribe",
+  notesSubscribeNote: "quack.notes.subscribeNote",
+  notesCreate: "quack.notes.create",
+  notesUpdate: "quack.notes.update",
+  notesDelete: "quack.notes.delete",
+  notesMove: "quack.notes.move",
+  notesSearch: "quack.notes.search",
+  notesBacklinks: "quack.notes.backlinks",
 } as const;
 
 /** The streaming methods; client-runtime keeps them out of its unary commands. */
@@ -61,7 +81,9 @@ export type QuackSubscriptionRpcTag =
   | typeof QUACK_WS_METHODS.paperiSubscribe
   | typeof QUACK_WS_METHODS.paperiSubscribeMemory
   | typeof QUACK_WS_METHODS.tasksSubscribe
-  | typeof QUACK_WS_METHODS.scheduleSubscribe;
+  | typeof QUACK_WS_METHODS.scheduleSubscribe
+  | typeof QUACK_WS_METHODS.notesSubscribe
+  | typeof QUACK_WS_METHODS.notesSubscribeNote;
 
 const error = Schema.Union([QuackError, EnvironmentAuthorizationError]);
 const M = QUACK_WS_METHODS;
@@ -118,6 +140,19 @@ export const QUACK_WS_RPCS = [
     success: QuackScheduleWriteResult,
     error,
   }),
+  Rpc.make(M.notesSubscribe, {
+    payload: Schema.Struct({}),
+    success: NoteListResult,
+    error,
+    stream: true,
+  }),
+  Rpc.make(M.notesSubscribeNote, { payload: NoteRef, success: NoteResult, error, stream: true }),
+  Rpc.make(M.notesCreate, { payload: NoteCreateInput, success: Note, error }),
+  Rpc.make(M.notesUpdate, { payload: NoteUpdateInput, success: Note, error }),
+  Rpc.make(M.notesDelete, { payload: NoteRef, success: Schema.Struct({}), error }),
+  Rpc.make(M.notesMove, { payload: NoteMoveInput, success: Note, error }),
+  Rpc.make(M.notesSearch, { payload: NoteSearchInput, success: NoteSearchResult, error }),
+  Rpc.make(M.notesBacklinks, { payload: NoteRef, success: NoteBacklinksResult, error }),
 ] as const;
 
 /** Writes: clients check them before sending (`CLIENT_GUARDED_RPC_SCOPES`). */
@@ -133,6 +168,10 @@ export const QUACK_CLIENT_GUARDED_RPC_SCOPES = {
   [M.scheduleMove]: AuthOrchestrationOperateScope,
   [M.scheduleUpdate]: AuthOrchestrationOperateScope,
   [M.scheduleRemove]: AuthOrchestrationOperateScope,
+  [M.notesCreate]: AuthOrchestrationOperateScope,
+  [M.notesUpdate]: AuthOrchestrationOperateScope,
+  [M.notesDelete]: AuthOrchestrationOperateScope,
+  [M.notesMove]: AuthOrchestrationOperateScope,
 } as const;
 
 /** Every method's scope, for the server's authorization. */
@@ -142,6 +181,10 @@ export const QUACK_RPC_SCOPES = {
   [M.paperiSubscribeMemory]: AuthOrchestrationReadScope,
   [M.tasksSubscribe]: AuthOrchestrationReadScope,
   [M.scheduleSubscribe]: AuthOrchestrationReadScope,
+  [M.notesSubscribe]: AuthOrchestrationReadScope,
+  [M.notesSubscribeNote]: AuthOrchestrationReadScope,
+  [M.notesSearch]: AuthOrchestrationReadScope,
+  [M.notesBacklinks]: AuthOrchestrationReadScope,
 } as const;
 
 /** Every method's metrics aggregate (server `RpcInstrumentation`). */

@@ -12,7 +12,7 @@ import { useEnvironments } from "~/state/environments";
 import { useProjects } from "~/state/entities";
 import { useQuackEnvironmentId } from "../../state.ts";
 import { useStoredPlannerKind } from "../data/preferences.ts";
-import { plannerIsWide } from "../logic/plannerWidth.ts";
+import { plannerIsWide } from "@t3tools/shared/planner/plannerWidth";
 import { PlannerBody } from "./PlannerBody.tsx";
 import type { PlannerProject } from "./ProjectChip.tsx";
 

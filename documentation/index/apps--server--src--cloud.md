@@ -54,9 +54,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `npmRelease.test.ts` (199)
 - `npmRelease.ts` (133)
   NpmRelease L31-38 · toRelease L40-56 · make L58-128 · layer L130-132
-- `pinnedRuntime.test.ts` (1057) — @effect-diagnostics nodeBuiltinImport:off - node:path.win32 stands in for a Windows host in one test.
-- `pinnedRuntime.ts` (961)
-  PinnedRuntimePaths L38-42 · pinnedRuntimeCommand L44-49 · pinnedRuntimeVersionsDir L51-53 · pinnedRuntimePaths L55-67 · PinnedRuntimeInstallError L69-86 · PinnedRuntimePreflightBlockedError L88-98 · PinnedRuntimeProgress L100-104 · PinnedRuntimeInstallInput L106-124 · isUnpublishedRelease L364-369 · ensurePinnedRuntimeInstalled L495-496 · launcherOwnsVersionsDir L520-529 · resolveLauncherPath L530-562 · recordPinnedRuntimeLauncher L563-580 · isVersionExecutable L581-591 · windowsShimTarget L592-594 · generatedWindowsShimTarget L595-601 · posixLauncherScript L602-605 · readPosixLauncherTarget L606-625 · findPosixLauncher L626-679 · writePosixLauncher L680-700 · prunePinnedRuntimes L932-960
+- `pinnedRuntime.test.ts` (1172) — @effect-diagnostics nodeBuiltinImport:off - node:path.win32 stands in for a Windows host in one test.
+- `pinnedRuntime.ts` (1101)
+  PinnedRuntimePaths L40-44 · pinnedRuntimeCommand L46-51 · pinnedRuntimeVersionsDir L53-55 · pinnedRuntimePaths L57-69 · PinnedRuntimeInstallError L71-88 · PinnedRuntimePreflightBlockedError L90-100 · PinnedRuntimeProgress L102-106 · PinnedRuntimeInstallInput L108-127 · isUnpublishedRelease L504-509 · ensurePinnedRuntimeInstalled L635-636 · launcherOwnsVersionsDir L660-669 · resolveLauncherPath L670-702 · recordPinnedRuntimeLauncher L703-720 · isVersionExecutable L721-731 · windowsShimTarget L732-734 · generatedWindowsShimTarget L735-741 · posixLauncherScript L742-745 · readPosixLauncherTarget L746-765 · findPosixLauncher L766-819 · writePosixLauncher L820-840 · prunePinnedRuntimes L1072-1100
 - `publicConfig.test.ts` (83)
 - `publicConfig.ts` (226)
   validateRelayUrl L26-39 · readBuildTimeValue L41-43 · normalizeSecureUrl L45-52 · resolveRelayClientTracingConfig L86-102 · makeRelayUrlConfig L104-109 · relayUrlConfig L111 · hostedAppUrlConfig L113-116 · agentApprovalAppUrlConfig L124-129 · validateHostedAppUrl L131-157 · makePublicValueConfig L159-164 · CloudCliOAuthConfig L166-173 · makeCloudCliOAuthConfig L175-217 · cloudCliOAuthConfig L219 · hasCloudPublicConfig L221-225

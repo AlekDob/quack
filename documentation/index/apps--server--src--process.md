@@ -8,9 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/process/
 
-- `NonBlockingSpawner.test.ts` (201) — @effect-diagnostics nodeBuiltinImport:off - the spawner's checks are node:fs/promises calls, which the test sp
-- `NonBlockingSpawner.ts` (179) — @effect-diagnostics nodeBuiltinImport:off - execvp's X_OK test has no Effect FileSystem equivalent.
-  layer L178
+- `NonBlockingSpawner.test.ts` (221) — @effect-diagnostics nodeBuiltinImport:off - the spawner's checks are node:fs/promises calls, which the test sp
+- `NonBlockingSpawner.ts` (193) — @effect-diagnostics nodeBuiltinImport:off - execvp's X_OK test has no Effect FileSystem equivalent.
+  layer L192
 - `ProcessLauncher.ts` (75) — Exposes the active Linux process-launcher helper PID so callers such as port discovery can
   ProcessLauncher L16-23 · make L24-71 · layerServer L72-74
 - `SpawnWorker.test.ts` (235) — @effect-diagnostics nodeBuiltinImport:off processEnvInEffect:off - fixtures need real paths, the process resou
@@ -20,10 +20,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FakeUnit L50-54
 - `agentScope.ts` (527) — @effect-diagnostics nodeBuiltinImport:off -- unit names and RAM size come from the host.
   ownedAgentSlice L32-35 · agentSliceMemoryLimits L44-49 · ScopeState L51-59 · classifyScope L60-77 · parseKeyValues L79-86 · parseCgroupCounter L88-94 · make L102-521 · layer L523-526
-- `externalLauncher.test.ts` (1604) — @effect-diagnostics nodeBuiltinImport:off - the Windows launch smoke tests use filesystem notifications to obs
+- `externalLauncher.test.ts` (1671) — @effect-diagnostics nodeBuiltinImport:off - the Windows launch smoke tests use filesystem notifications to obs
   MockSpawnResult L29-34 · makeMockDetachedHandle L36-58
-- `externalLauncher.ts` (1041)
-  EditorLaunch L46-53 · ProcessLaunch L55-60 · TargetPathAndPosition L62-68 · parseTargetPathAndPosition L127-138 · resolveCommandEditorArgs L140-193 · encodeUtf16LeBase64 L195-203 · escapePowerShellStringLiteral L205-208 · resolveWindowsRoot L210-212 · resolvePowerShellPath L214-216 · resolveWslPowerShellPath L218-222 · shouldUseWindowsHostFromWsl L225-236 · resolveWindowsBrowserLaunch L238-257 · hasGraphicalLinuxSession L259-263 · fileManagerCommandForPlatform L265-283 · wslUncFallbackPath L394-401 · resolveWslFileManagerPath L402-427 · buildBrowserLaunch L429-459 · ExternalLauncher L519-528 · buildFileManagerRevealPowerShellSource L633-638 · powerShellFileManagerLaunch L640-651 · normalizeWindowsFileManagerPath L653-655 · make L983-1038 · layer L1040
+- `externalLauncher.ts` (1064)
+  EditorLaunch L48-55 · ProcessLaunch L57-62 · TargetPathAndPosition L64-70 · parseTargetPathAndPosition L129-140 · resolveCommandEditorArgs L142-195 · encodeUtf16LeBase64 L197-205 · escapePowerShellStringLiteral L207-210 · resolveWindowsRoot L212-214 · resolvePowerShellPath L216-218 · resolveWslPowerShellPath L220-224 · shouldUseWindowsHostFromWsl L227-238 · resolveWindowsBrowserLaunch L240-259 · hasGraphicalLinuxSession L261-265 · fileManagerCommandForPlatform L267-285 · wslUncFallbackPath L396-403 · resolveWslFileManagerPath L404-429 · buildBrowserLaunch L431-461 · ExternalLauncher L521-530 · buildFileManagerRevealPowerShellSource L635-640 · powerShellFileManagerLaunch L642-653 · normalizeWindowsFileManagerPath L655-657 · make L1006-1061 · layer L1063
 - `providerProcesses.test.ts` (180) — @effect-diagnostics nodeBuiltinImport:off -- real processes stand in for servers and CLIs.
 - `providerProcesses.ts` (149) — @effect-diagnostics nodeBuiltinImport:off -- the SDK's synchronous spawn callback must record ownership before
   ProviderProcesses L40-43 · layer L148

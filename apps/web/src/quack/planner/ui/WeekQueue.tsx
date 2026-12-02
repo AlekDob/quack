@@ -7,7 +7,7 @@ import { useState } from "react";
 import { MenuItem } from "~/components/ui/menu";
 import { cn } from "~/lib/utils";
 import type { PlannerEntry, PlannerTask } from "../data/plannerData.ts";
-import { addDays, dateOfKey } from "../logic/dates.ts";
+import { addDays, dateOfKey } from "@t3tools/shared/planner/dates";
 import { DayTimingWindow } from "./DayTimingWindow.tsx";
 import { QueueEntryCard, type EntryCardHandlers } from "./EntryCard.tsx";
 import { EntryMenuHost, type EntryMenuTarget } from "./EntryMenu.tsx";

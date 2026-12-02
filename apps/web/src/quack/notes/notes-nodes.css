@@ -1,0 +1,247 @@
+/* Alek Notes node dots, rendered markdown, backlinks and the tag popup (see notes.css). */
+
+/* ---------- Node dots (colour and shape from the supertag) ---------- */
+
+.quack-notes :is(.bullet, .node-dot, .node-link) {
+  --size: 10px;
+}
+
+.quack-notes .node-link {
+  --size: 8px;
+}
+
+.quack-notes .crumbs .node-dot {
+  --size: 7px;
+}
+
+.quack-notes :is(.bullet, .node-dot, .node-link)::before {
+  content: "";
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: var(--dot, var(--ink-faint));
+}
+
+.quack-notes [data-shape="dot"]::before {
+  width: calc(var(--size) * 0.6);
+  height: calc(var(--size) * 0.6);
+}
+
+.quack-notes [data-shape="square"]::before {
+  width: calc(var(--size) * 0.9);
+  height: calc(var(--size) * 0.9);
+  border-radius: calc(var(--size) * 0.22);
+}
+
+.quack-notes [data-shape="diamond"]::before {
+  width: calc(var(--size) * 0.78);
+  height: calc(var(--size) * 0.78);
+  border-radius: calc(var(--size) * 0.15);
+  transform: rotate(45deg);
+}
+
+.quack-notes [data-shape="triangle"]::before {
+  width: calc(var(--size) * 0.95);
+  height: calc(var(--size) * 0.85);
+  border-radius: 0;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.quack-notes [data-shape="ring"]::before {
+  background: transparent;
+  box-shadow: inset 0 0 0 max(1.6px, calc(var(--size) * 0.2)) var(--dot);
+}
+
+.quack-notes .node-dot {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: calc(var(--size) + 6px);
+  height: 0.7em;
+  margin-right: 5px;
+}
+
+.quack-notes .node-link::before {
+  display: inline-block;
+  margin: 0 4px 0 1px;
+  vertical-align: 0.05em;
+}
+
+/* A block made of one [[link]]: its bullet is already the note, no second dot. */
+.quack-notes .block:has(> .bullet.link-only) .node-link::before {
+  display: none;
+}
+
+/* Short motion per shape, only on hover, touch, focus or arrival: never a loop. */
+.quack-notes :is([data-shape="dot"], [data-shape="circle"]) {
+  --motion: notes-dot-pulse;
+}
+.quack-notes [data-shape="square"] {
+  --motion: notes-dot-turn;
+}
+.quack-notes :is([data-shape="diamond"], [data-shape="triangle"]) {
+  --motion: notes-dot-tilt;
+}
+.quack-notes [data-shape="ring"] {
+  --motion: notes-dot-fill;
+}
+
+.quack-notes :is(.bullet:hover, .bullet:focus-visible, .bullet:active, .node-link:hover)::before,
+.quack-notes :is(.row:hover, .backlink-title:hover) .node-dot::before,
+.quack-notes [data-arrive] > .bullet::before {
+  animation: var(--motion) 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* ---------- Rendered markdown ---------- */
+
+.quack-notes .preview {
+  line-height: 1.65;
+}
+
+.quack-notes .preview > :first-child {
+  margin-top: 0;
+}
+
+.quack-notes .preview :is(h1, h2, h3, h4, h5, h6) {
+  margin: 1.2em 0 0.3em;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.quack-notes .preview h1 {
+  font-size: 1.3rem;
+}
+
+.quack-notes .preview h2 {
+  font-size: 1.1rem;
+}
+
+.quack-notes .preview p {
+  margin: 0.4em 0;
+}
+
+.quack-notes :is(.preview, .block-text, .backlink-line) a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* [[links]] read as plain text: the type's colour lives only in the dot. */
+.quack-notes :is(.preview, .block-text, .backlink-line) a.node-link {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.quack-notes a.node-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.quack-notes a.node-link[data-wiki-new] {
+  color: var(--ink-muted);
+  text-decoration: underline dashed var(--ink-faint);
+}
+
+.quack-notes :is(.preview, .block-text) code {
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+  background: var(--wash);
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+}
+
+.quack-notes .preview pre {
+  padding: 12px;
+  overflow-x: auto;
+  border-radius: var(--radius);
+  background: var(--wash);
+}
+
+.quack-notes .preview pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.quack-notes .preview blockquote {
+  margin: 0.6em 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--line);
+  color: var(--ink-muted);
+}
+
+.quack-notes .preview hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Backlinks, tag popup ---------- */
+
+.quack-notes .backlinks-section {
+  margin-top: 40px;
+}
+
+.quack-notes .backlink {
+  padding: 8px 0;
+}
+
+.quack-notes .backlink-title {
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 550;
+  text-decoration: none;
+}
+
+.quack-notes .backlink-line {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.quack-notes .popover.tag-menu {
+  top: 100%;
+  left: calc(var(--indent, 0) * 22px);
+  right: auto;
+  width: min(440px, calc(100% - var(--indent, 0) * 22px));
+  padding: 6px;
+}
+
+.quack-notes .tag-option {
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.quack-notes .tag-option[aria-selected="true"] {
+  background: var(--wash);
+  color: var(--ink);
+}
+
+.quack-notes .tag-hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 6px 10px 4px;
+  color: var(--ink-faint);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.quack-notes .tag-hint kbd {
+  min-width: 22px;
+  padding: 2px 5px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--wash);
+  font: inherit;
+  text-align: center;
+}
+
+@media (hover: none) {
+  .quack-notes .tag-hint {
+    display: none;
+  }
+}

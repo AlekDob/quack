@@ -148,10 +148,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `EnvironmentCredentials.test.ts` (204)
 - `EnvironmentCredentials.ts` (293)
   EnvironmentCredentialCreatePersistenceError L16-33 · EnvironmentCredentialAuthenticatePersistenceError L35-45 · EnvironmentCredentialRevokePersistenceError L47-57 · EnvironmentCredentialPrincipal L59-63 · EnvironmentCredentials L65-83 · layer L292
-- `EnvironmentLinker.test.ts` (402) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
-  signTestJwt L55-60 · layerTest L113-401
-- `EnvironmentLinker.ts` (392)
-  EnvironmentLinkProofExpired L28-39 · EnvironmentLinkProofInvalid L41-67 · EnvironmentLinkError L69-77 · EnvironmentLinker L79-97 · proofAuthorizesRequestedCapabilities L101-113 · isSecureManagedEndpoint L115-123 · normalizeHostname L125-130 · isLoopbackManagedTunnelOrigin L132-142 · layer L391
+- `EnvironmentLinker.test.ts` (407) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
+  signTestJwt L55-60 · layerTest L113-406
+- `EnvironmentLinker.ts` (398)
+  EnvironmentLinkProofExpired L28-39 · EnvironmentLinkProofInvalid L41-67 · EnvironmentLinkError L69-77 · EnvironmentLinker L79-97 · proofAuthorizesRequestedCapabilities L101-113 · isSecureManagedEndpoint L115-123 · normalizeHostname L125-130 · isLoopbackManagedTunnelOrigin L132-142 · layer L397
 - `EnvironmentLinks.test.ts` (206)
 - `EnvironmentLinks.ts` (539)
   RelayLinkedEnvironmentRecord L17-19 · AgentAwarenessDeliveryUserRecord L21-25 · EnvironmentLinkUpsertPersistenceError L27-39 · EnvironmentLinkUserListPersistenceError L41-51 · EnvironmentLinkListPersistenceError L53-63 · EnvironmentLinkLookupPersistenceError L65-76 · EnvironmentLinkEnvironmentLookupPersistenceError L78-88 · EnvironmentLinkRevokePersistenceError L90-101 · EnvironmentLinks L103-159 · agentAwarenessDeliveryUserKeyCondition L161-174 · layer L538

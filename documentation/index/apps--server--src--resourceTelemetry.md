@@ -11,9 +11,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopTelemetryReceiver.test.ts` (207) — @effect-diagnostics nodeBuiltinImport:off
 - `DesktopTelemetryReceiver.ts` (838) — @effect-diagnostics nodeBuiltinImport:off
   DesktopTelemetryDescriptorUnavailable L48-57 · DesktopTelemetryProtocolMismatch L59-69 · DesktopTelemetryDecodeFailed L71-80 · DesktopTelemetryStreamFailed L82-92 · DesktopTelemetryStreamClosed L94-103 · DesktopTelemetryStale L105-115 · DesktopTelemetryReceiverError L117-122 · DesktopTelemetryControlFailed L124-135 · DesktopTelemetryControlStalled L137-147 · DesktopTelemetryControlError L149-151 · DesktopTelemetryReceiverHealth L153-159 · DesktopTrackSwitch L160-163 · DesktopTelemetryReceiver L165-213 · DesktopShellCertificatesUpdateFailed L215-222 · makeApplyDesktopShellEnvironmentSnapshot L224-277 · isDesktopTelemetryContactStale L288-296 · resolveDesktopTelemetrySnapshotStaleAfterMs L298-306 · initialDesktopTelemetryContactAt L308-313 · normalizeReceiverError L331-341 · writeAllToFileDescriptor L343-390 · requireDesktopTelemetryWriteProgress L392-400 · makeDesktopShellEnvironmentUpdates L402-421 · make L422-776 · layer L778 · layerTest L780-837
-- `HostResources.test.ts` (606)
-- `HostResources.ts` (537) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect has no free-space query.
-  HostResources L28-39 · parseCpuList L40-50 · pinnedCpu L51-64 · readCpu L66-76 · darwinAvailableMemory L78-89 · psiAverage L90-97 · PressureSample L99-113 · PressureLevels L115-120 · CALM L122 · grade L132-143 · diskLevel L145-156 · nextPressureLevels L157-192 · roundCoarsely L200-206 · roundCores L207-212 · heaviestAgents L213-228 · cgroupNumber L230-233 · layer L536
+- `HostResources.test.ts` (693)
+- `HostResources.ts` (605) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect has no free-space query.
+  HostResources L29-40 · parseCpuList L41-51 · pinnedCpu L52-65 · readCpu L67-77 · darwinAvailableMemory L79-90 · psiAverage L91-98 · PressureSample L100-118 · PressureLevels L120-125 · CALM L127 · grade L139-152 · loadLevel L153-163 · diskLevel L165-176 · nextPressureLevels L177-219 · roundCoarsely L229-235 · roundCores L236-241 · heaviestAgents L242-257 · cgroupNumber L259-262 · layer L604
 - `Model.test.ts` (605)
   processSample L16-34 · nativeSnapshot L36-52 · electronMetric L54-65 · desktopSnapshot L67-93 · merge L95-604
 - `Model.ts` (614)

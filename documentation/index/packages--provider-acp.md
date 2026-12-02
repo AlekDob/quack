@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/provider-acp/src/server/
 
-- `AcpSessionRuntime.ts` (3266) — @effect-diagnostics nodeBuiltinImport:off
+- `AcpSessionRuntime.ts` (3270) — @effect-diagnostics nodeBuiltinImport:off
   AcpToolCallTrackedState L59-63 · formatConfigOptionValue L65-67 · AcpSessionEventStreamBarrier L69-72 · AcpSessionRuntimeEvent L74-86 · AcpSpawnInput L97-107 · AcpSessionRuntimeOptions L111-178 · AcpSessionRequestLogEvent L180-186 · AcpProcessGroupTerminationError L188-200 · AcpPosixProcessIdentity L204-212 · AcpPosixProcessTreeController L214-220 · AcpLinuxCgroupLease L222-230 · AcpLinuxCgroupController L232-234 · AcpPosixOwnershipRoot L236-239 · decodeMountInfoPath L241-245 · parseUnifiedCgroupPath L247-250 · isSafeCgroupPath L252-258 · parseCgroup2Mounts L260-275 · wrapCommandForLinuxCgroup L277-308 · resolveLinuxCgroupTargetCommand L310-339 · SweepStaleLinuxCgroupSiblingsOptions L343-348 · defaultCgroupOwnerIsAlive L350-357 · defaultReadCgroupPopulated L359-364 · sweepStaleLinuxCgroupSiblings L366-390 · tryCreateLinuxCgroupLease L392-459 · makeLinuxCgroupController L461-490 · terminateLinuxCgroupLease L495-554 · signalLinuxCgroupRootTerm L556-568 · readLinuxProcessIdentity L570-606 · posixProcessIsZombie L607-609 · readLinuxChildPids L611-633 · +28 more
 - `adapter.test.ts` (27)
-- `adapter.ts` (12372) — large file, probably generated
+- `adapter.ts` (12439) — large file, probably generated
 - `clientPolicy.test.ts` (627) — @effect-diagnostics nodeBuiltinImport:off
   permissionRequest L20-626
 - `clientPolicy.ts` (370) — @effect-diagnostics nodeBuiltinImport:off

@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `AgentSessionImporter.test.ts` (1320)
   candidate L70-105 · importId L113-117
-- `AgentSessionImporter.ts` (685)
-  AgentSessionUnresumableSessionError L55-65 · AgentSessionThreadProjectConflictError L67-78 · AgentSessionThreadModifiedError L80-90 · isNativeHistoryPending L98-103 · dateTime L105-107 · HistoryMessage L109-111 · messageEvents L113-196 · historyTruncatedEvent L198-228 · AgentSessionImporterShape L677 · AgentSessionImporter L679-682 · layer L684
+- `AgentSessionImporter.ts` (600)
+  AgentSessionUnresumableSessionError L53-63 · AgentSessionThreadProjectConflictError L65-76 · AgentSessionThreadModifiedError L78-88 · isNativeHistoryPending L96-101 · dateTime L103-105 · historyTruncatedEvent L113-143 · AgentSessionImporterShape L592 · AgentSessionImporter L594-597 · layer L599
 - `AgentSessionJson.test.ts` (61)
   read L5-60
 - `AgentSessionJson.ts` (203)

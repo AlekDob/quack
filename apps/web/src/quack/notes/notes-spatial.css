@@ -1,0 +1,485 @@
+/*
+ * Alek Notes spatial navigation: breadcrumb, origin of cross links, journal days, graph, the
+ * Journal/Search/Graph dock, zoom between nodes (View Transitions, ~220ms), arrival highlight,
+ * and the phone layout (container width < 900px, the sheet's width, not the window's).
+ */
+
+.quack-notes .crumbs ol {
+  display: flex;
+  margin: 0 0 6px -4px;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+  font-size: 0.8rem;
+}
+
+.quack-notes .crumbs li {
+  display: flex;
+  flex: none;
+  align-items: center;
+  color: var(--ink-faint);
+}
+
+.quack-notes .crumbs li + li::before {
+  content: "›";
+  padding: 0 2px;
+}
+
+.quack-notes .crumbs :is(a, span) {
+  max-width: 14em;
+  padding: 2px 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-radius: 4px;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+.quack-notes .crumbs a:hover {
+  background: var(--wash);
+  color: var(--ink);
+}
+
+.quack-notes .origin {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0 0 4px -6px;
+  padding: 2px 6px;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+}
+
+.quack-notes .origin svg {
+  width: 14px;
+  height: 14px;
+}
+
+.quack-notes .origin:hover {
+  background: var(--wash);
+  color: var(--ink);
+}
+
+/* ---------- Journal ---------- */
+
+.quack-notes .journal {
+  min-height: 240px;
+  padding-bottom: 40px;
+}
+
+.quack-notes .journal + .journal {
+  border-top: 1px solid var(--line);
+}
+
+/* The date sticks while you scroll its day, then the next date pushes it away. */
+.quack-notes .journal-head {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin: 0 0 12px;
+  padding: 16px 0 10px;
+  background: var(--paper);
+}
+
+.quack-notes .journal-head .journal-title {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.quack-notes .journal-head .journal-title:hover {
+  color: var(--ink-soft);
+}
+
+@media (hover: hover) {
+  .quack-notes .journal .add-block {
+    opacity: 0;
+  }
+  .quack-notes .journal:hover .add-block,
+  .quack-notes .journal .add-block:focus-visible {
+    opacity: 1;
+  }
+}
+
+/* ---------- Graph ---------- */
+
+.quack-notes .graph {
+  display: block;
+  width: 100%;
+  height: max(360px, calc(100dvh - 190px));
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.quack-notes .graph:active {
+  cursor: grabbing;
+}
+
+/* The graph's 0,0 is the svg's centre, whatever its size. */
+.quack-notes .graph-center {
+  transform-box: view-box;
+  transform: translate(50%, 50%);
+}
+
+.quack-notes .graph-node {
+  cursor: pointer;
+  transition: opacity 0.2s;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+.quack-notes .graph-node:focus {
+  outline: none;
+}
+
+.quack-notes .graph-node:focus-visible circle {
+  stroke: var(--accent);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.quack-notes .graph-node text {
+  font-size: 11px;
+  fill: var(--ink-muted);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.quack-notes .graph-node.has-label text {
+  opacity: 1;
+}
+
+.quack-notes .graph-node.is-hot text {
+  fill: var(--ink);
+}
+
+.quack-notes .graph-edge {
+  stroke: var(--ink-faint);
+  stroke-opacity: 0.45;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  transition:
+    opacity 0.2s,
+    stroke 0.2s;
+}
+
+.quack-notes .graph-edge.is-hot {
+  stroke: var(--accent);
+  stroke-opacity: 1;
+  stroke-width: 1.5;
+}
+
+.quack-notes .is-dim {
+  opacity: 0.15;
+}
+
+/* ---------- Dock: a quiet row at the top right on a wide sheet ---------- */
+
+.quack-notes .dock {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  z-index: 40;
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 14px;
+  view-transition-name: notes-dock;
+}
+
+.quack-notes .dock-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 10px;
+  border-radius: 10px;
+  color: var(--ink-faint);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.quack-notes .dock-item:hover {
+  color: var(--ink);
+}
+
+.quack-notes .dock-item.active {
+  background: var(--wash);
+  color: var(--ink);
+}
+
+/* ---------- Arrival and zoom ---------- */
+
+.quack-notes [data-arrive] {
+  border-radius: 6px;
+  animation: notes-arrive 1.4s ease-out;
+}
+
+html[data-nav="in"] .quack-notes .node-title,
+html[data-nav="out"] .quack-notes [data-arrive] {
+  view-transition-name: node;
+}
+
+html[data-nav]::view-transition-group(*),
+html[data-nav]::view-transition-old(root),
+html[data-nav]::view-transition-new(root) {
+  animation-duration: 220ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html[data-nav]::view-transition-old(root),
+html[data-nav]::view-transition-new(root) {
+  transform-origin: 50% 30%;
+}
+
+html[data-nav="in"]::view-transition-old(root) {
+  animation-name: notes-leave-near;
+}
+
+html[data-nav="in"]::view-transition-new(root) {
+  animation-name: notes-enter-far;
+}
+
+html[data-nav="out"]::view-transition-old(root) {
+  animation-name: notes-leave-far;
+}
+
+html[data-nav="out"]::view-transition-new(root) {
+  animation-name: notes-enter-near;
+}
+
+/* Back and Forward do not go through the view transition: the sheet enters with CSS. */
+.quack-notes[data-pop="in"] .main {
+  animation: notes-enter-far 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.quack-notes[data-pop="out"] .main {
+  animation: notes-enter-near 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes notes-arrive {
+  from {
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+  }
+  to {
+    background: transparent;
+  }
+}
+
+@keyframes notes-leave-near {
+  to {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes notes-enter-far {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes notes-leave-far {
+  to {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes notes-enter-near {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes notes-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+
+@keyframes notes-dot-pulse {
+  45% {
+    transform: scale(1.6);
+  }
+}
+
+@keyframes notes-dot-turn {
+  to {
+    transform: rotate(90deg);
+  }
+}
+
+@keyframes notes-dot-tilt {
+  0%,
+  100% {
+    transform: rotate(45deg);
+  }
+  35% {
+    transform: rotate(20deg) scale(1.25);
+  }
+  70% {
+    transform: rotate(60deg);
+  }
+}
+
+@keyframes notes-dot-fill {
+  45% {
+    background: var(--dot);
+    transform: scale(1.25);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quack-notes[data-pop] .main,
+  .quack-notes .popover,
+  .quack-notes :is(.bullet, .node-dot, .node-link)::before {
+    animation: none !important;
+  }
+  .quack-notes [data-arrive] {
+    animation: none;
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+}
+
+/* ---------- Phone: 44px targets, a floating dock, the block bar above the keyboard ---------- */
+
+@container notes (max-width: 899px) {
+  .main {
+    padding: calc(20px + env(safe-area-inset-top, 0px)) 18px
+      calc(110px + env(safe-area-inset-bottom, 0px));
+    font-size: 16px;
+  }
+  input,
+  textarea {
+    font-size: 16px;
+  }
+  .dock {
+    position: fixed;
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    border-radius: 18px;
+    background: var(--paper);
+    box-shadow:
+      0 0 0 1px var(--line),
+      0 4px 16px rgb(0 0 0 / 0.06);
+    transform: translateX(-50%);
+  }
+  .dock-item {
+    justify-content: center;
+    width: 48px;
+    height: 44px;
+    padding: 0;
+    border-radius: 14px;
+  }
+  .dock-item svg {
+    width: 20px;
+    height: 20px;
+  }
+  .dock-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .icon-btn,
+  .popover button,
+  .filter,
+  .origin,
+  .crumbs a {
+    min-height: 44px;
+  }
+  .icon-btn {
+    width: 44px;
+  }
+  .row {
+    min-height: 44px;
+    padding-block: 10px;
+  }
+  .row-meta,
+  .row-date {
+    display: none;
+  }
+  .note-title {
+    min-height: 44px;
+    font-size: 1.6rem;
+  }
+  .block {
+    --mid: 22px;
+    min-height: 44px;
+  }
+  .bullet {
+    width: 44px;
+    height: 44px;
+    margin: 0 -12px 0 -14px;
+  }
+  .block-text,
+  .block-input {
+    min-height: 44px;
+    padding: 9px 2px;
+  }
+  .block-root :is(.block-text, .block-input) {
+    font-size: 1.45rem;
+  }
+  .task-hit {
+    width: 32px;
+    height: 44px;
+  }
+  .add-block {
+    min-height: 44px;
+  }
+  .block-toolbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: var(--kb-inset, 0px);
+    z-index: 60;
+    display: flex;
+    gap: 4px;
+    padding: 4px 8px max(4px, env(safe-area-inset-bottom, 0px));
+    background: var(--paper);
+    box-shadow: 0 -1px 0 var(--line);
+  }
+  .block-toolbar button {
+    flex: 1;
+    min-height: 44px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--ink-soft);
+  }
+  .block-toolbar button:last-child {
+    flex: 0 0 auto;
+    padding: 0 18px;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .crumbs a {
+    display: inline-flex;
+    align-items: center;
+  }
+  .backlink-title {
+    display: flex;
+    align-items: flex-end;
+    min-height: 44px;
+  }
+}
+
+/* The keyboard is open: the dock leaves room for the text. */
+.quack-notes:has(:is(input, textarea):focus) .dock {
+  display: none;
+}

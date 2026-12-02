@@ -108,8 +108,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L26-38 · press L40-44
 - `contextMenuFallback.test.ts` (278)
   FakeListener L5 · FakeDomEvent L7-20 · FakeElement L22-132 · FakeBody L134-149 · FakeDocument L151-180 · findButton L182-277
-- `contextMenuFallback.ts` (647)
-  createIconElement L172-200 · clampMenuPosition L202-214 · isNodeWithinMenuStack L216-232 · isContextMenuOpen L236-238 · dismissContextMenu L240-243 · showContextMenuFallback L245-646
+- `contextMenuFallback.ts` (654)
+  createIconElement L179-207 · clampMenuPosition L209-221 · isNodeWithinMenuStack L223-239 · isContextMenuOpen L243-245 · dismissContextMenu L247-250 · showContextMenuFallback L252-653
 - `contextMenuSource.ts` (39) — Menus opened by openContextMenuFromKeyboard; a script-made event cannot keep button -1.
   contextMenuSourceOf L7-21 · openContextMenuFromKeyboard L22-38
 - `desktopAppActivation.test.ts` (71)
@@ -172,7 +172,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `markdown-clipboard.browser.test.ts` (93)
 - `markdown-clipboard.test.ts` (1046)
   FakeText L41-46 · FakeElement L48-142 · asNode L144-146 · shikiCodeLine L148-151 · renderedCodeBlock L153-540 · renderedFormula L542-548 · renderedTable L550-1045
-- `markdown-clipboard.ts` (1145)
+- `markdown-clipboard.ts` (1156)
   MarkdownClipboardPayload L19-22 · isSkippedElement L24-28 · wrapInlineMarker L30-37 · isBlockCodeElement L38-46 · wrapInlineCode L48-58 · codeFenceFor L60-66 · serializeCodeBlockToMarkdown L68-75 · verbatimBlock L91-95 · outsideCode L96-103 · serializeCodeBlock L105-107 · serializeTableCell L109-111 · tableSeparatorFor L113-123 · tableRows L124-129 · serializeTable L131-148 · serializeListItem L150-176 · numberedListItems L177-187 · serializeList L189-195 · serializeQuoteBody L197-208 · serializeBlockquote L210-219 · serializeInsight L221-225 · serializeDetails L227-239 · driveStartOf L244-250 · escapeProse L251-269 · restorePastedMarkdownLinks L270-350 · markdownAnchor L352-364 · serializeAnchor L366-386 · escapeTablePipes L387-389 · serializeChildren L391-397 · serializeNode L399-480 · SoleCodeBlockScan L482-485 · +32 more
 - `markdown-links.test.ts` (139)
 - `markdown-links.ts` (139)
@@ -223,15 +223,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `projectScripts.test.ts` (119)
 - `projectScripts.ts` (126)
   ProjectScriptInput L13-23 · buildProjectScript L25-42 · releaseClaimedRoles L44-56 · normalizeScriptId L58-71 · commandForProjectScript L73-76 · projectScriptIdFromCommand L78-87 · projectScriptIdsInEnvironment L88-99 · nextProjectScriptId L101-120 · primaryProjectScript L122-125
-- `promptStashStore.test.ts` (379)
-  makeEntry L21-44 · resetPromptStashStore L46-378
-- `promptStashStore.ts` (238) — A sanity bound; storage quota is the real limit and reports its own failure.
-  PROMPT_STASH_STORAGE_KEY L11 · MAX_STASH_ENTRIES L16-17 · MAX_STASH_ENTRY_ATTACHMENT_CHARS L18 · PromptStashEntry L31 · PersistedPromptStashState L36 · clearOrphanedPendingImages L41-54 · partitionStashAttachments L56-76 · resolveBaseStorage L77-86 · persistEntries L91-109 · readStoredEntries L111-122 · readPersistedEntries L124-131 · latestEntries L132-152 · PromptStashStoreState L154-175 · usePromptStashStore L177-232 · writePromptStashStorageForTest L234-237
+- `promptStashStore.test.ts` (402)
+  makeEntry L21-44 · resetPromptStashStore L46-401
+- `promptStashStore.ts` (245) — A sanity bound; storage quota is the real limit and reports its own failure.
+  PROMPT_STASH_STORAGE_KEY L11 · MAX_STASH_ENTRIES L16-17 · MAX_STASH_ENTRY_ATTACHMENT_CHARS L18 · PromptStashEntry L31 · PersistedPromptStashState L36 · clearOrphanedPendingImages L41-54 · partitionStashAttachments L56-76 · resolveBaseStorage L77-86 · persistEntries L91-109 · readStoredEntries L111-122 · readPersistedEntries L124-131 · latestEntries L132-152 · PromptStashStoreState L154-175 · usePromptStashStore L177-239 · writePromptStashStorageForTest L241-244
 - `proposedPlan.test.ts` (42)
 - `proposedPlan.ts` (100)
   buildCollapsedProposedPlanPreviewMarkdown L6-67 · sanitizePlanFileSegment L69-76 · PLAN_IMPLEMENTATION_PROMPT_PREFIX L78 · buildProposedPlanMarkdownFilename L80-83 · normalizePlanMarkdownForExport L85-87 · downloadPlanAsTextFile L89-99
-- `providerAuthDelivery.ts` (70) — Remove the code before the router, tracing, or welcome screen sees the incoming address,
-  ProviderAuthDelivery L11-17 · startProviderAuthDelivery L18-38 · completeProviderAuth L40-69
+- `providerAuthDelivery.ts` (86) — Remove the code before the router, tracing, or welcome screen sees the incoming address,
+  ProviderAuthDelivery L12-19 · startProviderAuthDelivery L20-46 · reportUnavailableEnvironment L48-54 · completeProviderAuth L56-85
 - `providerInstances.test.ts` (654)
   provider L21-51
 - `providerInstances.ts` (297)
@@ -254,25 +254,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `reopenClosedView.test.ts` (306)
 - `reopenClosedView.ts` (171)
   ReopenOwnerState L14-22 · planNextReopen L24-53 · pullRequestsSearchForRestore L55-70 · issuesSearchForRestore L72-88 · reopenClosedView L90-170
-- `reviewCommentContext.test.ts` (304)
-- `reviewCommentContext.ts` (537)
-  ReviewCommentSelection L13 · ReviewCommentContextSchema L15-28 · ReviewCommentContext L30-43 · DiffReviewLine L45-50 · formatReviewCommentFence L52-59 · buildFileReviewComment L61-86 · inferReviewCommentFenceLanguage L88-99 · stripTrailingNewline L101-103 · buildDiffReviewLines L105-207 · getDiffReviewSelectionPoint L209-222 · restoreDiffReviewCommentRange L224-252 · findDiffReviewLineIndex L254-336 · resolveDiffReviewPosition L338-378 · reviewHunkIndex L380-396 · resolveDiffReviewAnchor L397-418 · getDiffRange L420-429 · getDiffChangeMarker L431-435 · formatDiffReviewRangeLabel L437-455 · diffReviewSelectionId L457-459 · buildDiffReviewComment L461-515 · buildReviewCommentRenderablePatch L517-536
+- `reviewCommentContext.test.ts` (336)
+- `reviewCommentContext.ts` (538)
+  ReviewCommentSelection L13 · ReviewCommentContextSchema L15-28 · ReviewCommentContext L30-43 · DiffReviewLine L45-50 · formatReviewCommentFence L52-59 · buildFileReviewComment L61-86 · inferReviewCommentFenceLanguage L88-99 · stripTrailingNewline L101-103 · buildDiffReviewLines L105-207 · getDiffReviewSelectionPoint L209-222 · restoreDiffReviewCommentRange L224-252 · findDiffReviewLineIndex L254-336 · resolveDiffReviewPosition L338-378 · reviewHunkIndex L380-396 · resolveDiffReviewAnchor L397-418 · getDiffRange L420-429 · getDiffChangeMarker L431-435 · formatDiffReviewRangeLabel L437-455 · diffReviewSelectionId L457-459 · buildDiffReviewComment L461-516 · buildReviewCommentRenderablePatch L518-537
 - `rightPanelLayout.ts` (4)
   RIGHT_PANEL_INLINE_LAYOUT_MEDIA_QUERY L1 · ThreadPanelPresentation L3
 - `rightPanelStore.test.ts` (1471)
   reloadRightPanelStore L33-1470
 - `rightPanelStore.ts` (1529)
   RightPanelKind L36 · PullRequestDetailTab L38 · DeviceTabTarget L40-45 · RightPanelSurface L47-112 · ThreadSurface L114 · decodeThreadSurface L126-130 · PULL_REQUESTS_PANEL_REF L135-140 · ISSUES_PANEL_REF L141-149 · ThreadRightPanelState L153-160 · ThreadPanelVisibility L162-165 · RightPanelStoreState L167-276 · PullRequestSurface L341 · pullRequestSurfaceId L343-354 · IssueSurface L356 · IssueSurfaceTarget L358-366 · issueSurfaceId L368-373 · issueSurface L375-387 · pullRequestSurface L389-411 · RightPanelStoreData L469-472 · hostRightPanel L516-524 · rightPanelHostRef L525-527 · normalizeRevealLine L589-592 · migratePersistedRightPanelState L594-778 · useRightPanelStore L781-1477 · selectThreadRightPanelState L1479-1485 · selectThreadPanelVisibility L1487-1493 · selectThreadPanelOpen L1495-1502 · selectActiveRightPanel L1504-1511 · selectActiveRightPanelSurface L1513-1520 · selectSelectedRightPanelSurface L1522-1528
-- `routeTree.gen.ts` (1053) — noinspection JSUnusedGlobalSymbols
-  FileRoutesByFullPath L304-351 · FileRoutesByTo L352-399 · FileRoutesById L400-449 · FileRouteTypes L450-597 · RootRouteChildren L598-942 · ChatSettingsRouteChildren L944-973 · ChatRouteChildren L1010-1021 · routeTree L1050-1052
+- `routeTree.gen.ts` (1116) — noinspection JSUnusedGlobalSymbols
+  FileRoutesByFullPath L322-372 · FileRoutesByTo L373-423 · FileRoutesById L424-476 · FileRouteTypes L477-633 · RootRouteChildren L634-999 · ChatSettingsRouteChildren L1001-1030 · ChatRouteChildren L1067-1081 · routeTree L1113-1115
 - `router.ts` (21)
   getRouter L5-12 · AppRouter L14-20
 - `session-logic.runtime-diagnostics.test.ts` (150)
   workEntry L31-46 · errorItem L48-149
 - `session-logic.test.ts` (2118)
   streamingPlanArtifact L53-2117
-- `session-logic.ts` (1229)
-  WorkLogToolLifecycleStatus L63-69 · WorkLogEntry L71-98 · PendingApproval L100 · PendingUserInput L101 · TimelineAttempt L103-106 · TimelineEntry L108-160 · workLogEntryIsToolLike L162-170 · workEntrySignalsSevereFailure L172-174 · workEntryIndicatesToolSuccess L176-192 · workEntryIndicatesToolNeutralStatus L194-200 · isLatestRunSettled L202-216 · deriveActiveWorkStartedAt L218-228 · derivePendingApprovals L230-234 · derivePendingUserInputs L236-240 · TaskListPlan L242-244 · findLatestTaskList L245-261 · timelineEntryIsPersistentResourceCard L283-287 · projectedItemCreatedAt L289-291 · projectedWorkEntryStatus L293-311 · projectedWorkEntryTone L313-330 · providerErrorPresentation L332-389 · projectedWorkEntry L391-563 · TimelineEntriesInput L564-573 · TimelineEntriesProjection L575-578 · deriveTimelineEntriesFromVisibleTurnItems L580-820 · AttachmentResource L822 · selectMessageImageResources L825-838 · selectHandoffImageResources L840-855 · createMessageAttachmentPreviewProjector L857-902 · isStreamingMessageTextUpdate L904-916 · +11 more
+- `session-logic.ts` (1231)
+  WorkLogToolLifecycleStatus L63-69 · WorkLogEntry L71-98 · PendingApproval L100 · PendingUserInput L101 · TimelineAttempt L103-106 · TimelineEntry L108-160 · workLogEntryIsToolLike L162-170 · workEntrySignalsSevereFailure L172-174 · workEntryIndicatesToolSuccess L176-192 · workEntryIndicatesToolNeutralStatus L194-200 · isLatestRunSettled L202-216 · deriveActiveWorkStartedAt L218-228 · derivePendingApprovals L230-234 · derivePendingUserInputs L236-240 · TaskListPlan L242-244 · findLatestTaskList L245-261 · timelineEntryIsPersistentResourceCard L285-289 · projectedItemCreatedAt L291-293 · projectedWorkEntryStatus L295-313 · projectedWorkEntryTone L315-332 · providerErrorPresentation L334-391 · projectedWorkEntry L393-565 · TimelineEntriesInput L566-575 · TimelineEntriesProjection L577-580 · deriveTimelineEntriesFromVisibleTurnItems L582-822 · AttachmentResource L824 · selectMessageImageResources L827-840 · selectHandoffImageResources L842-857 · createMessageAttachmentPreviewProjector L859-904 · isStreamingMessageTextUpdate L906-918 · +11 more
 - `settleAndAdvance.test.ts` (25)
 - `settleAndAdvance.ts` (20) — False means no sidebar is mounted; settle in place.
   SettleAndAdvance L3 · registerSettleAndAdvance L7-14 · settleAndAdvance L15-19
@@ -297,13 +297,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadTerminalUiState L13-20 · PersistedTerminalUiStateStoreState L24-27 · migratePersistedTerminalUiStateStoreState L29-47 · createTerminalUiStateStorage L49-51 · normalizeTerminalIds L53-63 · fallbackGroupId L65-67 · assignUniqueGroupId L69-78 · findGroupIndexByTerminalId L80-85 · normalizeTerminalGroupIds L87-89 · normalizeTerminalGroups L91-134 · arraysEqual L136-142 · terminalGroupsEqual L144-159 · threadTerminalUiStateEqual L161-173 · createDefaultThreadTerminalUiState L184-190 · getDefaultThreadTerminalUiState L192-194 · normalizeThreadTerminalUiState L196-223 · isDefaultThreadTerminalUiState L225-228 · isValidTerminalId L230-232 · terminalThreadKey L234-236 · copyTerminalGroups L238-244 · upsertTerminalIntoGroups L246-340 · setThreadTerminalOpen L342-349 · setThreadTerminalHeight L351-360 · splitThreadTerminal L362-368 · newThreadTerminal L370-375 · setThreadActiveTerminal L377-399 · closeThreadTerminal L401-450 · reconcileThreadTerminalSessionIds L452-481 · selectThreadTerminalUiState L483-493 · updateTerminalUiStateByThreadKey L495-523 · +6 more
 - `test-fixtures.ts` (273)
   ThreadFixtureOverrides L21-24 · makeThreadProjectionFixture L26-72 · makeThreadFixture L74-139 · makeStreamingTimelineFixture L141-226 · makeStreamingWorkTimelineFixture L227-252 · withStreamedText L253-272
-- `textDirection.test.ts` (96)
+- `textDirection.test.ts` (104)
 - `textDirection.ts` (2)
 - `textGenerators.test.ts` (41)
 - `textGenerators.ts` (342)
   TextGeneratorPreset L32-38 · TEXT_GENERATOR_PRESETS L40-60 · textGeneratorDisplayName L62-81 · textGeneratorBrand L82-101 · nextTextGeneratorId L102-118 · ModelsKey L120-127 · rereadTextGeneratorModels L157-165 · refreshTextGeneratorModels L166-182 · checkTextGeneratorConfig L183-202 · testTextGeneratorModel L203-217 · useTextGeneratorModels L218-234 · toProviderModel L236-240 · textGeneratorSnapshot L241-280 · useTextGenerationTargets L281-341
-- `themeBackground.test.ts` (176)
-  setup L53-175
+- `themeBackground.test.ts` (192)
+  setup L55-191
 - `themeBackground.ts` (128) — The editor's draft preview replaces the root's theme id, so retries track this instead.
   show L21-27 · loadBackground L29-57 · applyThemeBackground L58-114 · startThemeBackground L115-127
 - `themeBoot.test.ts` (409)
@@ -317,7 +317,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   paintedChannels L9-51
 - `themePalette.test.ts` (811)
   asHex L40-44 · canonical L46-50 · contrastRatio L52-810
-- `themePalette.ts` (1859)
+- `themePalette.ts` (1861)
   THEME_FILE_VERSION L47 · CUSTOM_THEMES_STORAGE_KEY L48 · THEME_FOLLOW_SYSTEM_STORAGE_KEY L49 · THEME_APPEARANCE_MODE_STORAGE_KEY L50 · THEME_HALVES_STORAGE_KEY L51 · ENVIRONMENT_THEMES_STORAGE_KEY L52 · ThemePreference L56 · ThemePreference L57 · ThemeColorOverrides L60 · ThemeVariantOverrides L61 · ThemePreferenceMode L62 · ThemeCollection L63 · ThemeFile L64-74 · CustomThemeLibrarySnapshot L77-84 · getThemePreviewAppearance L90-92 · getThemePreviewSidebarArtwork L94-96 · subscribeToThemePreview L98-101 · setThemePreviewAppearance L103-107 · isRecord L109-111 · isThemeAppearance L113-115 · isThemeColor L117-119 · isThemeId L121-123 · isThemeLabel L125-127 · isThemeCss L129-131 · parseThemeCollection L133-140 · lenientThemeColorOverrides L142-153 · parseStoredThemeColors L155-158 · parseStoredThemeVariants L160-177 · parseStoredTheme L179-199 · parseStoredThemes L201-210 · +90 more
 - `threadNotifications.test.ts` (105)
   FakeAudioContext L7-28 · loadUnlocked L30-104
@@ -351,10 +351,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   VersionMismatch L16-20 · isServerUpdateFailureDismissed L26-28 · dismissServerUpdateFailure L30-32 · VersionMismatchDismissals L38 · normalizeVersion L40-43 · versionCore L45-47 · resolveVersionMismatch L49-83 · resolveServerConfigVersionMismatch L85-90 · resolveServerSelfUpdateCapability L92-96 · supportsDesktopAppUpdate L98-102 · manualServerUpdateCommand L104-119 · buildVersionMismatchDismissalKey L121-126 · readVersionMismatchDismissals L128-140 · writeVersionMismatchDismissals L142-152 · isVersionMismatchDismissed L154-159 · dismissVersionMismatch L161-172
 - `vite-env.d.ts` (35) — <reference types="vite-plus/client" />
   ImportMetaEnv L5-19 · ImportMeta L21-34
-- `vscodeThemeImport.test.ts` (645)
-  asHex L18-22 · contrastRatio L24-38 · oklchParts L40-43
-- `vscodeThemeImport.ts` (518)
-  VsCodeRgba L23 · VsCodeRgb L24 · isRecord L26-28 · decodeGamma L30-32 · encodeGamma L34-37 · parseColorFunction L39-73 · parseVsCodeColor L75-97 · toHex L99-107 · flattenOver L108-115 · relativeLuminance L117-123 · contrastRatio L125-129 · hexToRgb L131-133 · isVsCodeThemeFile L135-141 · parseThemeImport L143-150 · resolveAppearance L152-157 · humanizeThemeName L159-167 · resolveName L169-178 · parseVsCodeThemeFile L180-396 · pairVsCodeThemes L398-458 · numberedThemeName L460-473 · resolveThemeLabelCollisions L475-517
+- `vscodeThemeImport.test.ts` (673)
+  asHex L19-23 · contrastRatio L25-39 · oklchParts L41-44
+- `vscodeThemeImport.ts` (525)
+  VsCodeRgba L22 · VsCodeRgb L23 · isRecord L25-27 · decodeGamma L29-31 · encodeGamma L33-36 · parseColorFunction L38-72 · parseVsCodeColor L74-96 · toHex L98-106 · flattenOver L107-114 · relativeLuminance L116-122 · contrastRatio L124-128 · hexToRgb L130-132 · isVsCodeThemeFile L134-140 · parseThemeImport L142-149 · resolveAppearance L151-156 · humanizeThemeName L158-166 · truncateThemeName L169-176 · resolveName L178-185 · parseVsCodeThemeFile L187-403 · pairVsCodeThemes L405-465 · numberedThemeName L467-480 · resolveThemeLabelCollisions L482-524
 - `workspaceBasenameLookup.test.ts` (279)
 - `workspaceTitlebar.ts` (4) — Match the sidebar gap during a drag, before pointer-up commits its visibility.
   COLLAPSED_SIDEBAR_TITLEBAR_INSET_CLASS L2-3

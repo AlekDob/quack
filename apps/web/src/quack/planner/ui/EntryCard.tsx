@@ -1,6 +1,6 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/EntryCard.tsx
 import { useDraggable, type DraggableSyntheticListeners } from "@dnd-kit/core";
-import { useGT, useLocale } from "gt-react";
+import { useGT, useLocale, useMessages } from "gt-react";
 import {
   CheckIcon,
   CircleCheckIcon,
@@ -20,8 +20,8 @@ import {
 import { Skeleton } from "~/components/ui/skeleton";
 import { cn } from "~/lib/utils";
 import type { PlannerEntry, PlannerTask } from "../data/plannerData.ts";
-import type { CalendarPosition } from "../logic/calendarLayout.ts";
-import { entryTimingLabel, minutesToPixels, resizedDuration } from "../logic/time.ts";
+import type { CalendarPosition } from "@t3tools/shared/planner/calendarLayout";
+import { entryTimingLabel, minutesToPixels, resizedDuration } from "@t3tools/shared/planner/time";
 import { IconAction } from "./IconAction.tsx";
 import { usePlanner } from "./plannerContext.ts";
 import { pointBelow, type MenuPoint } from "./PointMenu.tsx";
@@ -87,11 +87,11 @@ function EntryBody(props: {
   readonly compact?: boolean;
   readonly trailing?: ReactNode;
 }) {
-  const gt = useGT();
+  const m = useMessages();
   const locale = useLocale();
   const { preferences, projectById } = usePlanner();
   const modern = preferences.cardStyle === "modern";
-  const timing = entryTimingLabel(props.entry, locale, gt);
+  const timing = entryTimingLabel(props.entry, locale, m);
   const taskFinished = props.task ? isFinished(props.task) : false;
   const muted = handled(props.entry) || taskFinished;
   return (

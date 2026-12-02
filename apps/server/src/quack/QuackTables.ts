@@ -65,4 +65,42 @@ export const ensureQuackTables = Effect.fn("QuackTables.ensure")(function* () {
   )`;
   yield* sql`CREATE INDEX IF NOT EXISTS quack_schedule_date_idx ON quack_schedule_entries(date, position)`;
   yield* sql`CREATE INDEX IF NOT EXISTS quack_schedule_task_idx ON quack_schedule_entries(task_id)`;
+  yield* ensureNoteTables();
+});
+
+// Notes: the body is the truth; links, tags and the search index are rebuilt from it on each write.
+const ensureNoteTables = Effect.fn("QuackTables.ensureNotes")(function* () {
+  const sql = yield* SqlClient.SqlClient;
+  yield* sql`CREATE TABLE IF NOT EXISTS quack_notes (
+    id TEXT PRIMARY KEY,
+    path TEXT NOT NULL UNIQUE COLLATE NOCASE,
+    title TEXT NOT NULL,
+    body TEXT NOT NULL,
+    visibility TEXT NOT NULL,
+    author TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL
+  )`;
+  yield* sql`CREATE INDEX IF NOT EXISTS quack_notes_title_idx ON quack_notes(title COLLATE NOCASE)`;
+  yield* sql`CREATE TABLE IF NOT EXISTS quack_note_agents (
+    note_id TEXT NOT NULL,
+    papero_id TEXT NOT NULL,
+    PRIMARY KEY (note_id, papero_id)
+  )`;
+  yield* sql`CREATE TABLE IF NOT EXISTS quack_note_links (
+    note_id TEXT NOT NULL,
+    target TEXT NOT NULL,
+    PRIMARY KEY (note_id, target)
+  )`;
+  yield* sql`CREATE INDEX IF NOT EXISTS quack_note_links_target_idx ON quack_note_links(target)`;
+  yield* sql`CREATE TABLE IF NOT EXISTS quack_note_tags (
+    note_id TEXT NOT NULL,
+    tag TEXT NOT NULL,
+    PRIMARY KEY (note_id, tag)
+  )`;
+  yield* sql`CREATE INDEX IF NOT EXISTS quack_note_tags_tag_idx ON quack_note_tags(tag)`;
+  // node:sqlite ships FTS5; remove_diacritics makes "perche" find "perché", as Alek Notes does.
+  yield* sql`CREATE VIRTUAL TABLE IF NOT EXISTS quack_notes_fts USING fts5(
+    note_id UNINDEXED, title, body, tokenize = 'unicode61 remove_diacritics 2'
+  )`;
 });

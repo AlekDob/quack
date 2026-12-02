@@ -11,10 +11,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopIpc.test.ts` (68)
 - `DesktopIpc.ts` (323)
   DesktopIpcInvokeEvent L10-13 · DesktopIpcSyncEvent L15-17 · DesktopIpcSenderGuard L19 · DesktopIpcHandleListener L21-24 · DesktopIpcSyncListener L26 · DesktopIpcMain L28-33 · DesktopIpcRegistrationError L35-46 · DesktopIpcUnregistrationError L48-59 · DesktopIpcUntrustedSenderError L61-68 · DesktopIpcError L70-73 · DesktopIpcError L74 · DesktopIpcMethod L76-79 · DesktopSyncIpcMethod L81-84 · DesktopIpc L86-98 · make L99-180 · layer L182-197 · layerTest L199-203 · DesktopIpcMethodRegistration L205-231 · makeIpcMethod L233-273 · DesktopSyncIpcMethodRegistration L275-291 · makeSyncIpcMethod L293-322
-- `DesktopIpcHandlers.ts` (197)
-  installDesktopIpcHandlers L97-196
-- `channels.ts` (158)
-  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · CONTEXT_MENU_CHANNEL L7 · OPEN_EXTERNAL_CHANNEL L8 · READ_MEDIA_CHANNEL L9 · OPEN_SYSTEM_SETTINGS_CHANNEL L10 · PROBE_REMOTE_EDITORS_CHANNEL L11 · MENU_ACTION_CHANNEL L12 · PASTE_AS_TEXT_CHANNEL L13 · REVEAL_WINDOW_CHANNEL L14 · SNAP_SHOT_EVENT_CHANNEL L15 · WEB_LINK_OPEN_CHANNEL L16 · WEB_LINK_READY_CHANNEL L17 · QUIT_SHORTCUT_CHANNEL L18 · TRACKPAD_SCROLL_BEGIN_CHANNEL L19 · TRACKPAD_SCROLL_END_CHANNEL L20 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L21 · WINDOW_FULLSCREEN_STATE_CHANNEL L22 · SYNC_HTML_FULLSCREEN_CHANNEL L23 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L24 · DESKTOP_APP_ACTIVATION_COMPLETE_CHANNEL L25 · DESKTOP_APP_ACTIVATION_REQUEST_CHANNEL L26 · UPDATE_STATE_CHANNEL L27 · UPDATE_GET_STATE_CHANNEL L28 · UPDATE_SET_CHANNEL_CHANNEL L29 · UPDATE_DOWNLOAD_CHANNEL L30 · +116 more
+- `DesktopIpcHandlers.ts` (199)
+  installDesktopIpcHandlers L98-198
+- `SshOnboardingClaims.test.ts` (87)
+  openRenderer L9-86
+- `SshOnboardingClaims.ts` (83)
+  Renderer L4 · Claim L6-9 · watchDocument L13-37 · track L39-50 · finish L52-61 · save L63-82
+- `channels.ts` (159)
+  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · CONTEXT_MENU_CHANNEL L7 · OPEN_EXTERNAL_CHANNEL L8 · READ_MEDIA_CHANNEL L9 · OPEN_SYSTEM_SETTINGS_CHANNEL L10 · PROBE_REMOTE_EDITORS_CHANNEL L11 · MENU_ACTION_CHANNEL L12 · PASTE_AS_TEXT_CHANNEL L13 · REVEAL_WINDOW_CHANNEL L14 · SNAP_SHOT_EVENT_CHANNEL L15 · WEB_LINK_OPEN_CHANNEL L16 · WEB_LINK_READY_CHANNEL L17 · QUIT_SHORTCUT_CHANNEL L18 · TRACKPAD_SCROLL_BEGIN_CHANNEL L19 · TRACKPAD_SCROLL_END_CHANNEL L20 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L21 · WINDOW_FULLSCREEN_STATE_CHANNEL L22 · SYNC_HTML_FULLSCREEN_CHANNEL L23 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L24 · DESKTOP_APP_ACTIVATION_COMPLETE_CHANNEL L25 · DESKTOP_APP_ACTIVATION_REQUEST_CHANNEL L26 · UPDATE_STATE_CHANNEL L27 · UPDATE_GET_STATE_CHANNEL L28 · UPDATE_SET_CHANNEL_CHANNEL L29 · UPDATE_DOWNLOAD_CHANNEL L30 · +117 more
 
 ## apps/desktop/src/ipc/methods/
 
@@ -26,8 +30,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   getCliCommandState L9-16 · installCliCommand L18-25 · uninstallCliCommand L27-34 · addCliCommandToPath L36-43
 - `clientSettings.ts` (34)
   getClientSettings L12-20 · setClientSettings L22-33
-- `connectionCatalog.ts` (28)
-  getConnectionCatalog L9-17 · setConnectionCatalog L19-27
+- `connectionCatalog.ts` (37)
+  getConnectionCatalog L11-19 · setConnectionCatalog L21-36
 - `fileDrag.test.ts` (56)
 - `fileDrag.ts` (38)
   startFileDrag L13-37
@@ -51,8 +55,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SnapShotIpcUnauthorizedSenderError L27-34 · snapShotScreenFrame L50-61 · snapShotRelativeFrame L63-75 · getSnapShotState L77-84 · requestSnapShotPermissions L86-96 · setupSnapShot L98-106 · previewSnapShotConfig L108-134 · applySnapShotConfig L136-144 · checkSnapShotShortcut L146-154 · setSnapShotShortcutSuppressed L156-164 · listPendingSnapShots L166-174 · readSnapShot L176-184 · setSnapShotAnimationDestination L186-221 · dismissSnapShotAnimation L223-231 · acknowledgeSnapShot L233-241
 - `sshEnvironment.test.ts` (63)
   jsonResponse L15-23 · layerHttpClient L25-62
-- `sshEnvironment.ts` (218)
-  DesktopSshEnvironmentRequestOperation L42 · DesktopSshEnvironmentRequestCause L44 · readSshHttpStatus L56-76 · DesktopSshEnvironmentRequestError L78-91 · discoverSshHosts L111-119 · resolveSshHost L121-129 · ensureSshEnvironment L131-149 · disconnectSshEnvironment L151-159 · fetchSshEnvironmentDescriptor L161-170 · bootstrapSshBearerSession L172-187 · fetchSshSessionState L189-204 · resolveSshPasswordPrompt L206-217
+- `sshEnvironment.ts` (243)
+  DesktopSshEnvironmentRequestOperation L44 · DesktopSshEnvironmentRequestCause L46 · readSshHttpStatus L58-78 · DesktopSshEnvironmentRequestError L80-93 · discoverSshHosts L113-121 · resolveSshHost L123-131 · ensureSshEnvironment L133-164 · releaseSshTunnelClaim L166-174 · disconnectSshEnvironment L176-184 · fetchSshEnvironmentDescriptor L186-195 · bootstrapSshBearerSession L197-212 · fetchSshSessionState L214-229 · resolveSshPasswordPrompt L231-242
 - `updates.ts` (69)
   getUpdateState L14-22 · setUpdateChannel L24-35 · downloadUpdate L37-45 · installUpdate L47-58 · checkForUpdate L60-68
 - `webLinks.ts` (17)

@@ -8,18 +8,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/usage/
 
-- `ChatGptUsageSummary.tsx` (54)
-  ChatGptUsageSummary L12-53
+- `ChatGptUsageSummary.tsx` (59)
+  ChatGptUsageSummary L14-58
 - `UsageAccessCard.tsx` (177)
   UsageAccessPrompt L32-35 · UsageAccessCard L40-176
 - `UsageDailyChart.ios.tsx` (40)
   UsageDailyChartProps L9-14 · UsageDailyChart L16-39
 - `UsageDailyChart.tsx` (43)
   UsageDailyChartProps L8-13 · UsageDailyChart L15-42
-- `UsageLimitsPooled.tsx` (756)
-  accountName L45-51 · emailInitials L53-56 · accountHue L58-66 · AccountChip L67-81 · PaceGap L82-126 · AccountSegment L128-171 · PoolWindowCard L173-467 · UsageLimitsSection L469-611 · AccountScreenProps L613-618 · UsageLimitAccountScreen L620-755
-- `UsageLimitsSection.tsx` (418)
-  Driver L50 · useBarColor L52-56 · WindowRow L58-147 · AccountInstanceLabel L149-171 · AccountLimits L173-238 · ResetCredits L247-326 · useRefreshLimits L330-375 · resetLabels L377-394 · refillLabel L396-417
+- `UsageLimitsPooled.tsx` (761)
+  accountName L47-53 · emailInitials L55-58 · accountHue L60-68 · AccountChip L69-83 · PaceGap L84-128 · AccountSegment L130-173 · PoolWindowCard L175-469 · UsageLimitsSection L471-616 · AccountScreenProps L618-623 · UsageLimitAccountScreen L625-760
+- `UsageLimitsSection.tsx` (426)
+  Driver L51 · useBarColor L53-57 · WindowRow L59-148 · AccountInstanceLabel L150-172 · AccountLimits L174-239 · ResetCredits L248-327 · useRefreshLimits L331-383 · resetLabels L385-402 · refillLabel L404-425
 - `UsageRouteScreen.tsx` (957)
   UsageView L53 · UsageRouteScreen L90-93 · UsageScreen L95-420 · UsageUpdating L422-460 · ChartCard L462-545 · UsageSummary L547-571 · ProviderSection L573-652 · TotalsSection L654-725 · CostSection L727-795 · ShareBar L797-833 · MetricCell L835-848 · ModelsSection L850-920 · usageEnvironmentStatus L922-956
 - `providerColors.ts` (15)
@@ -31,9 +31,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `usageEnvironmentSelection.test.ts` (33)
 - `usageEnvironmentSelection.ts` (17) — Null follows all environments, including ones connected after the menu opened.
   toggleUsageEnvironment L4-16
-- `usageLimitsRefresh.test.ts` (116)
-  RefreshResult L7 · setup L48-115
-- `usageLimitsRefresh.ts` (70) — Whether the last finished limits refresh for an environment failed. Not kept
-  refreshEnvironmentLimits L16-39 · environmentIdsKey L46-48 · splitEnvironmentIds L50-54 · limitsAutoRefreshSetAtom L55-61 · limitsRefreshFailuresAtom L63-69
+- `usageLimitsRefresh.test.ts` (135)
+  RefreshResult L7 · setup L48-134
+- `usageLimitsRefresh.ts` (66) — Whether the last finished limits refresh for an environment failed. Not kept
+  refreshEnvironmentLimits L16-39 · splitEnvironmentIds L46-50 · limitsAutoRefreshSetAtom L51-57 · limitsRefreshFailuresAtom L59-65
 - `usageProviders.ts` (50)
   PROVIDER_ORDER L5-14 · usageProviderKind L16-19 · PROVIDER_LABEL L21-30 · useProviderColors L32-34 · useUsageMixColors L36-49

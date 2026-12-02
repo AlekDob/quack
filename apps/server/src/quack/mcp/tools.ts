@@ -2,7 +2,12 @@
 // BotToolDefinitions.ts, without background runs or delegation.
 import {
   ModelSelection,
+  NOTE_BODY_MAX,
   NonNegativeInt,
+  Note,
+  NotePath,
+  NoteRememberInput,
+  NoteSearchResult,
   OrchestratorMcpFailure,
   ProjectId,
   Papero,
@@ -32,6 +37,7 @@ import { McpSchema, Tool, Toolkit } from "effect/ai";
 
 import * as McpInvocationContext from "../../mcp/McpInvocationContext.ts";
 import * as ThreadManagementService from "../../orchestration-v2/ThreadManagementService.ts";
+import * as Notes from "../NotesService.ts";
 import * as Paperi from "../PaperiService.ts";
 import * as Planner from "../PlannerService.ts";
 
@@ -41,6 +47,7 @@ const shared = {
   dependencies: [
     Paperi.PaperiService,
     Planner.PlannerService,
+    Notes.NotesService,
     McpInvocationContext.McpInvocationContext,
     ThreadManagementService.ThreadManagementService,
   ],
@@ -187,6 +194,63 @@ const TaskScheduleTool = Tool.make("task_schedule", {
   success: Schema.Union([QuackScheduleRangeResult, QuackScheduleWriteResult]),
 }).annotate(Tool.Destructive, true);
 
+// Notes: same names and inputs as the Alek Notes MCP server, so agents need no new habits.
+const NoteSaved = Schema.Struct({ path: NotePath, title: Schema.String });
+
+const RememberTool = Tool.make("remember", {
+  ...shared,
+  description:
+    "Save something the user asked you to remember (a fact, preference, decision, person, link) as a note in Quack Notes. One memory per fact: short title, details in body. Same url = same memory. Call recall first if it may already exist. A Papero's memories are visible only to it.",
+  parameters: NoteRememberInput,
+  success: Schema.Struct({ ...NoteSaved.fields, created: Schema.Boolean }),
+}).annotate(Tool.Destructive, false);
+
+const RecallTool = Tool.make("recall", {
+  ...shared,
+  description:
+    "Search the user's Quack Notes you may read (title and body; every word must start a word, accents ignored). No query = most recent. topic: only notes with that tag. Use it before asking the user something they may have already told you.",
+  parameters: Schema.Struct({
+    query: Schema.optional(Schema.String.check(Schema.isMaxLength(200))),
+    topic: Schema.optional(TrimmedNonEmptyString),
+    limit: Schema.optional(Schema.Int.check(Schema.isBetween({ minimum: 1, maximum: 100 }))),
+  }),
+  success: NoteSearchResult,
+}).annotate(Tool.Readonly, true);
+
+const ReadNoteTool = Tool.make("read_note", {
+  ...shared,
+  description:
+    'Read one whole note of Quack Notes by path (paths come from recall), e.g. "Daily/2026-10-18.md".',
+  parameters: Schema.Struct({ path: NotePath }),
+  success: Note,
+}).annotate(Tool.Readonly, true);
+
+const WriteNoteTool = Tool.make("write_note", {
+  ...shared,
+  description:
+    'Create or replace one note of Quack Notes (markdown, blocks as "- " lines, [[Title]] links a note). Read it first and keep what you do not mean to change. Daily pages are Daily/YYYY-MM-DD.md.',
+  parameters: Schema.Struct({
+    path: NotePath,
+    body: Schema.String.check(Schema.isMaxLength(NOTE_BODY_MAX)),
+  }),
+  success: NoteSaved,
+}).annotate(Tool.Destructive, true);
+
+const DeleteNoteTool = Tool.make("delete_note", {
+  ...shared,
+  description: "Delete one note of Quack Notes by path. No undo: do it only when the user asks.",
+  parameters: Schema.Struct({ path: NotePath }),
+  success: Schema.Struct({ deleted: NotePath }),
+}).annotate(Tool.Destructive, true);
+
+const MoveNoteTool = Tool.make("move_note", {
+  ...shared,
+  description:
+    "Move or rename one note of Quack Notes (new folder and/or file name). If the title changes, [[links]] in other notes are updated too.",
+  parameters: Schema.Struct({ from: NotePath, to: NotePath }),
+  success: NoteSaved,
+}).annotate(Tool.Destructive, false);
+
 export const QuackToolkit = Toolkit.make(
   BotMemoryTool,
   BotRememberTool,
@@ -199,4 +263,10 @@ export const QuackToolkit = Toolkit.make(
   TaskCreateTool,
   TaskUpdateTool,
   TaskScheduleTool,
+  RememberTool,
+  RecallTool,
+  ReadNoteTool,
+  WriteNoteTool,
+  DeleteNoteTool,
+  MoveNoteTool,
 );

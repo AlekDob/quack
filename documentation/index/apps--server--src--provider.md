@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/provider/
 
-- `AcpRegistryProbe.test.ts` (669) — @effect-diagnostics nodeBuiltinImport:off
-- `AcpRegistrySessions.ts` (274)
-  importedThreadId L30-39 · AcpRegistrySessions L41-65 · layer L273
-- `AgentContextBudget.test.ts` (178)
+- `AcpRegistryProbe.test.ts` (705) — @effect-diagnostics nodeBuiltinImport:off
+- `AcpRegistrySessions.ts` (275)
+  importedThreadId L30-39 · AcpRegistrySessions L41-65 · layer L274
+- `AgentContextBudget.test.ts` (193)
 - `AntigravityAuth.test.ts` (686)
 - `AntigravityAuth.ts` (723)
   AuthSnapshot L55-59 · AuthFlow L61-73 · OwnedProcess L75-78 · AntigravityAuth L80-90 · AntigravityCodeLogin L91-95 · AntigravityAuthRuntime L97-100 · AntigravityAuthOptions L102-124 · visibleSnapshot L126-139 · safeAuthFailure L141-179 · makeAntigravityAuth L181-722
@@ -127,8 +127,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProviderOrchestrationAdapterInfrastructure.test.ts` (80)
 - `ProviderOrchestrationAdapterInfrastructure.ts` (77)
   ProviderOrchestrationAdapterInfrastructure L16-23 · layerIdAllocator L24-39 · layer L62-76
-- `ProviderRegistry.test.ts` (5345)
-  selectDescriptor L299-313 · booleanDescriptor L315-321 · TestClaudeCapabilities L323-331 · claudeCapabilities L333-344 · mockHandle L346-360 · layerMockSpawner L362-378 · makeCodexProbeSnapshot L402-426 · makeMutableServerSettingsService L428-471
+- `ProviderRegistry.test.ts` (5346)
+  selectDescriptor L299-313 · booleanDescriptor L315-321 · TestClaudeCapabilities L323-331 · claudeCapabilities L333-344 · mockHandle L346-360 · layerMockSpawner L362-378 · makeCodexProbeSnapshot L402-426 · makeMutableServerSettingsService L428-472
 - `ProviderRegistry.ts` (1560)
   ProviderMaintenanceActionKind L60 · ProviderRegistry L62-151 · dropProviderWorkspaceSnapshot L178-185 · upsertProviderWorkspaceSnapshot L187-216 · mergeProviderSnapshot L378-436 · layer L477-1559
 - `ProviderUsageLimitsIngestion.ts` (4)
@@ -163,8 +163,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `codexUsageLimits.ts` (252)
   CodexRateLimitWindow L13-17 · CodexRateLimitSnapshot L19-29 · CodexResetCreditsSummary L31-37 · isoFromEpochSeconds L43-47 · kindForDuration L49-53 · labelForKind L55-59 · codexRateLimitsToWindows L60-98 · codexResetCreditsToContract L100-114 · codexRateLimitsToLimits L116-134 · codexRateLimitsToUpdate L136-153 · codexRateLimitsFailureMessage L155-168 · mergeCodexRateLimits L169-189 · codexUsageLimitResetAt L190-203 · codexTimeZone L210-224 · codexMessageResetAt L225-251
 - `documentTextWorker.test.ts` (47) — @effect-diagnostics nodeBuiltinImport:off
-- `documentTextWorker.ts` (2160) — @effect-diagnostics nodeBuiltinImport:off -- isolated CLI worker; no server runtime is loaded here.
-  TextPart L60-71 · Truncation L109 · XmlNode L111-139 · collapseOdfWhitespace L140-166 · separateRubyReadings L168-182 · namespaceOf L184-188 · odfAttribute L190-199 · OdfTextStyle L201-207 · OdfStyleFamily L208-211 · OdfTextStyles L212 · odfTextStyleHidden L214-221 · odfCommonTextStyleHidden L223-240 · isHiddenOdfField L242-244 · isHiddenOdfSection L246-260 · isXhtmlElement L262-272 · hasImportantDisplayNone L274-302 · WordStyleRunHidden L304 · xml L306-656 · childNamed L661-665 · wordStyleChild L667-672 · slideRelationshipId L674-686 · retainCompatibilityFallback L688-702 · hasInlineTab L704-709 · all L710-719 · text L720-755 · decodeXstring L756-762 · normalizeNumberFormatId L764-768 · xstringText L770-777 · hasXstringText L779-782 · wordStyleOutlineLevel L784-799 · +27 more
+- `documentTextWorker.ts` (2282) — @effect-diagnostics nodeBuiltinImport:off -- isolated CLI worker; no server runtime is loaded here.
+  TextPart L64-75 · Truncation L113 · XmlNode L115-145 · collapseOdfWhitespace L146-176 · separateRubyReadings L178-192 · namespaceOf L194-198 · isSpreadsheetElement L200-202 · odfAttribute L204-213 · OdfTextStyle L215-221 · OdfStyleFamily L222-225 · OdfTextStyles L226 · odfTextStyleHidden L228-235 · odfCommonTextStyleHidden L237-254 · isHiddenOdfField L256-258 · isHiddenOdfSection L260-274 · isXhtmlElement L276-286 · hasImportantDisplayNone L288-316 · WordStyleRunHidden L318 · xml L320-742 · childNamed L747-751 · worksheetColumnChildren L753-762 · wordStyleChild L764-769 · slideRelationshipId L771-783 · retainCompatibilityFallback L785-799 · hasInlineTab L801-806 · all L807-816 · text L817-852 · decodeXstring L853-859 · normalizeNumberFormatId L861-865 · xstringText L867-874 · +29 more
 - `managedRelease.ts` (29) — A non-semver installed version counts any other release as an update.
   selectManagedRelease L15-28
 - `providerCompatibility.test.ts` (338)
@@ -189,7 +189,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AccountRedemptionState L12-15 · ResetCreditCoordinator L17-29 · make L30-72 · UsageSnapshot L74-80 · refreshAfterRedemption L81-102 · layer L104 · layerTest L106-120
 - `unavailableProviderSnapshot.ts` (56)
   UnavailableProviderSnapshotInput L11-18 · buildUnavailableProviderSnapshot L22-55
-- `userInputAttachments.test.ts` (2808) — @effect-diagnostics nodeBuiltinImport:off
+- `userInputAttachments.test.ts` (2922) — @effect-diagnostics nodeBuiltinImport:off
 - `userInputAttachments.ts` (70)
   UserInputAttachmentError L7-14 · appendUserInputAttachmentPaths L19-69
 
@@ -226,9 +226,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CodexDriver.test.ts` (957) — @effect-diagnostics nodeBuiltinImport:off
 - `CodexDriver.ts` (450)
   codexStandaloneHome L74-87 · makeCodexMaintenanceResolver L88-107 · withCodexNativeLatestVersion L111-130 · CodexDriverEnv L132-150 · CodexDriver L152-449
-- `CodexHomeLayout.test.ts` (368)
-- `CodexHomeLayout.ts` (469)
-  CodexHomeLayout L11-16 · resolveHomePath L43-47 · resolveCodexHomeLayout L49-75 · codexHomeLaunchArgs L80-88 · CodexShadowHomeFileSystemError L95-110 · CodexShadowHomePathConflictError L112-119 · CodexShadowHomeEntryConflictError L121-133 · CodexShadowHomePrivateEntrySymlinkError L135-146 · CodexShadowHomeError L148-153 · CodexShadowHomeError L154 · LinkState L156-166 · isNotSymlinkError L168-177 · materializeCodexShadowHome L366-461 · codexContinuationIdentity L463-468
+- `CodexHomeLayout.test.ts` (423)
+- `CodexHomeLayout.ts` (482)
+  CodexHomeLayout L11-16 · isPrivateEntryName L37-41 · resolveHomePath L50-54 · resolveCodexHomeLayout L56-82 · codexHomeLaunchArgs L87-95 · CodexShadowHomeFileSystemError L102-117 · CodexShadowHomePathConflictError L119-126 · CodexShadowHomeEntryConflictError L128-140 · CodexShadowHomePrivateEntrySymlinkError L142-153 · CodexShadowHomeError L155-160 · CodexShadowHomeError L161 · LinkState L163-173 · isNotSymlinkError L175-184 · materializeCodexShadowHome L373-474 · codexContinuationIdentity L476-481
 - `CodexManagedProvider.ts` (347)
   makeManagedCodexProvider L35-346
 - `antigravityUsageReader.test.ts` (749) — @effect-diagnostics-next-line nodeBuiltinImport:off - Effect's File.Info has no ctime or sub-millisecond mtime
@@ -265,10 +265,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ANTIGRAVITY_EDIT_DIFF_OMITTED L16 · isAntigravitySnippetPatch L20-24 · readAntigravityPreEditFile L65-76 · uniqueStartLine L77-104 · snippetHunks L106-118 · antigravityEditPatch L132-226
 - `AntigravityProfilePaths.ts` (38) — @effect-diagnostics nodeBuiltinImport:off -- lstat proves no managed component is a link.
   antigravityManagedPath L11-34 · antigravityProfileRoot L36-37
-- `AntigravityProtocol.test.ts` (987)
-  parseToolUpdate L186-986
-- `AntigravityProtocol.ts` (1055)
-  antigravityToolOutlivesPrompt L70-75 · antigravityCommandOutlivesPrompt L76-82 · isAntigravityUserInputRequest L83-89 · antigravitySecurityWarning L100-109 · antigravityApprovalOptions L111-136 · copyBoundedText L138-140 · boundQuestionText L142-146 · questionLabel L148-150 · extractAntigravityUserInputQuestion L152-178 · extractAntigravityElicitationForm L188-208 · makeAntigravityUserInputResponse L210-229 · boundText L231-235 · boundCommandText L237-248 · boundCommandLine L249-258 · isCutAntigravityToolText L274 · ToolPayloadBudget L276-280 · sanitizeToolValue L291-351 · sanitizeAntigravityToolPayload L353-359 · antigravityClientReadPath L367-382 · makeAntigravityReadRepair L383-441 · stripAntigravityToolSummary L467-483 · withoutT3McpToolSummary L484-512 · namesSamePaths L515-528 · withSentRawInputPaths L529-538 · normalizeAntigravitySessionUpdate L540-579 · antigravityUpdateSteps L581-609 · makeAntigravityUpdateStepsPlans L610-633 · localImagePath L635-654 · hasTruncatedText L656-661 · withAntigravityEditPatches L662-702 · +11 more
+- `AntigravityProtocol.test.ts` (1060)
+  parseToolUpdate L187-1059
+- `AntigravityProtocol.ts` (1095)
+  antigravityToolOutlivesPrompt L70-75 · antigravityCommandOutlivesPrompt L76-82 · isAntigravityUserInputRequest L83-89 · antigravitySecurityWarning L100-109 · antigravityApprovalOptions L111-136 · copyBoundedText L138-140 · boundQuestionText L142-146 · questionLabel L148-150 · extractAntigravityUserInputQuestion L152-178 · extractAntigravityElicitationForm L196-248 · makeAntigravityUserInputResponse L250-269 · boundText L271-275 · boundCommandText L277-288 · boundCommandLine L289-298 · isCutAntigravityToolText L314 · ToolPayloadBudget L316-320 · sanitizeToolValue L331-391 · sanitizeAntigravityToolPayload L393-399 · antigravityClientReadPath L407-422 · makeAntigravityReadRepair L423-481 · stripAntigravityToolSummary L507-523 · withoutT3McpToolSummary L524-552 · namesSamePaths L555-568 · withSentRawInputPaths L569-578 · normalizeAntigravitySessionUpdate L580-619 · antigravityUpdateSteps L621-649 · makeAntigravityUpdateStepsPlans L650-673 · localImagePath L675-694 · hasTruncatedText L696-701 · withAntigravityEditPatches L702-742 · +11 more
 - `AntigravitySessionFiles.test.ts` (280) — @effect-diagnostics nodeBuiltinImport:off -- fixtures write a native session database.
   encodeTrajectoryMetadata L35-44 · writeNativeSessionDb L46-58
 - `AntigravitySessionFiles.ts` (202) — @effect-diagnostics nodeBuiltinImport:off -- node:sqlite reads the native session database read-only.

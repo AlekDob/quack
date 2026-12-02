@@ -8,8 +8,8 @@ import * as Schema from "effect/Schema";
 import { useEffect, useState } from "react";
 
 import { useLocalStorage } from "~/hooks/useLocalStorage";
-import { DAY_COUNT_OPTIONS, todayKey } from "../logic/dates.ts";
-import { MIN_LIST_WIDTH } from "../logic/plannerWidth.ts";
+import { DAY_COUNT_OPTIONS, todayKey } from "@t3tools/shared/planner/dates";
+import { MIN_LIST_WIDTH } from "@t3tools/shared/planner/plannerWidth";
 
 const PlannerPreferencesSchema = Schema.Struct({
   weekViewMode: Schema.optional(Schema.Literals(["queue", "calendar"])),

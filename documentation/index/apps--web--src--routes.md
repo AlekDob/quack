@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/routes/
 
-- `__root.tsx` (424)
-  Route L67-118 · RootRouteNotFoundView L120-139 · RootRouteView L141-155 · RootRouteBranch L157-251 · RootRouteErrorView L253-290 · CopyErrorButton L292-308 · errorMessage L310-320 · errorDetails L322-337 · errorReport L342-356 · EventRouter L358-423
+- `__root.tsx` (428)
+  Route L69-120 · RootRouteNotFoundView L122-141 · RootRouteView L143-157 · RootRouteBranch L159-255 · RootRouteErrorView L257-294 · CopyErrorButton L296-312 · errorMessage L314-324 · errorDetails L326-341 · errorReport L346-360 · EventRouter L362-427
 - `_chat.$environmentId.$threadId.tsx` (7) — The _chat layout owns ChatView so draft promotion keeps it mounted.
   Route L4-6
 - `_chat.draft.$draftId.tsx` (7) — The _chat layout owns ChatView so draft promotion keeps it mounted.
@@ -18,10 +18,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ChatIndexRouteView L25-35 · IndexDraftLanding L37-92 · DraftStartError L94-122 · Route L124-126
 - `_chat.issues.tsx` (10)
   Route L6-9
-- `_chat.linked.$viaEnvironmentId.$linkedEnvironmentId.$linkedThreadId.tsx` (22) — A thread on a linked environment this client is not connected to, read through `viaEnvironmentId`.
-  Route L8-21
+- `_chat.linked.$viaEnvironmentId.$linkedEnvironmentId.$linkedThreadId.tsx` (28) — A thread on a linked environment this client is not connected to, read through `viaEnvironmentId`.
+  Route L8-27
 - `_chat.new.tsx` (33) — The query is read raw: the router's own search parsing turns `prompt=123` into a number.
   NewThreadLinkRoute L9-28 · Route L30-32
+- `_chat.notes.tsx` (10)
+  Route L6-9
+- `_chat.paperi.tsx` (10)
+  Route L5-9
 - `_chat.pull-requests.tsx` (83)
   sliceSearchText L12-14 · pullRequestSearchLabels L16-33 · Route L35-82
 - `_chat.settings.about.tsx` (5)
@@ -82,6 +86,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L5-7
 - `_chat.settings.worktrees.tsx` (7)
   Route L4-6
+- `_chat.tasks.tsx` (6)
+  Route L5
 - `_chat.tsx` (60) — Render both routes here so draft promotion keeps the same ChatView mounted.
   ChatRouteLayout L12-31 · Route L33-48 · retainThreadFindForRouteMatch L50-59
 - `_chat.usage.tsx` (8)

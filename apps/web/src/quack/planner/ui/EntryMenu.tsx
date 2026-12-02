@@ -13,8 +13,8 @@ import { useState, type ReactNode } from "react";
 import { MenuItem, MenuSeparator, MenuShortcut } from "~/components/ui/menu";
 import { Popover, PopoverPopup } from "~/components/ui/popover";
 import type { PlannerEntry } from "../data/plannerData.ts";
-import { addDays } from "../logic/dates.ts";
-import { entryTimingLabel } from "../logic/time.ts";
+import { addDays } from "@t3tools/shared/planner/dates";
+import { entryTimingLabel } from "@t3tools/shared/planner/time";
 import { usePlanner } from "./plannerContext.ts";
 import { pointAnchor, PointMenu, type MenuPoint } from "./PointMenu.tsx";
 import { TimingForm } from "./TimeField.tsx";
@@ -53,7 +53,7 @@ export function EntryMenuHost(props: {
   const { store } = usePlanner();
   const [timing, setTiming] = useState<EntryMenuTarget | null>(null);
   const entry = props.target?.entry ?? null;
-  const label = entry ? entryTimingLabel(entry, locale, gt) : "";
+  const label = entry ? entryTimingLabel(entry, locale, m) : "";
   const nextDay = (entry: PlannerEntry) => addDays(entry.date, 1);
   return (
     <>

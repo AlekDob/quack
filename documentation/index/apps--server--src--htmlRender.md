@@ -8,9 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/htmlRender/
 
-- `HtmlRender.test.ts` (702) — @effect-diagnostics nodeBuiltinImport:off - plain local servers stand in for LAN services.
-- `HtmlRender.ts` (671)
-  HtmlRenderFileError L51-58 · HtmlRenderFileTooLargeError L60-67 · HtmlRenderImagesNotFoundError L69-76 · HtmlRenderImageTooLargeError L78-85 · HtmlRenderPageTooLargeError L87-94 · HtmlRenderViewportHeightError L96-106 · HtmlRenderStoreError L162-169 · HtmlRenderPrepareError L171-175 · HtmlRenderSource L177 · HtmlPreview L179-186 · HtmlRender L188-222 · layer L670
+- `HtmlRender.test.ts` (717) — @effect-diagnostics nodeBuiltinImport:off - plain local servers stand in for LAN services.
+- `HtmlRender.ts` (685)
+  HtmlRenderFileError L52-59 · HtmlRenderFileTooLargeError L61-68 · HtmlRenderImagesNotFoundError L70-77 · HtmlRenderImageTooLargeError L79-86 · HtmlRenderPageTooLargeError L88-95 · HtmlRenderViewportHeightError L97-107 · HtmlRenderStoreError L163-170 · HtmlRenderPrepareError L172-176 · HtmlRenderSource L178 · HtmlPreview L180-187 · HtmlRender L189-223 · layer L684
 - `headlessChrome.ts` (639)
   HtmlRenderBrowserError L16-35 · BrowserFailure L37 · ConsoleMessage L39-42 · PageEvents L170-178 · captureHtmlScreenshot L572-611 · measureHtmlHeights L612-638
 - `publicProxy.test.ts` (184) — @effect-diagnostics nodeBuiltinImport:off - raw sockets speak SOCKS5 to the proxy.

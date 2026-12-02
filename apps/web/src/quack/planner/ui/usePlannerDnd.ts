@@ -32,7 +32,7 @@ import {
   type DragSource,
   type DropPlan,
   type DropTarget,
-} from "../logic/dndPlanning.ts";
+} from "@t3tools/shared/planner/dndPlanning";
 import type { ListDropIndicator } from "./TaskList.tsx";
 import type { CalendarDropIndicator } from "./WeekCalendar.tsx";
 import type { QueueDropIndicator, WeekSelection } from "./WeekQueue.tsx";

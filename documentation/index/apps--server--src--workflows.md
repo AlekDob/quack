@@ -16,18 +16,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layer L349
 - `WorkflowAgents.ts` (120)
   WorkflowAgentError L15-22 · AgentModel L24-31 · AgentLaunch L32-37 · AgentTurn L39-48 · AgentTurn L49 · AgentResult L51-61 · AgentResult L62-64 · launchOnContinue L65-70 · isProjectPath L71-74 · WorkflowAgents L75-119
-- `WorkflowEngine.ts` (1428) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
-  Sent L87-90 · layer L1400-1427
+- `WorkflowEngine.ts` (1444) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
+  Sent L87-90 · layer L1416-1443
 - `WorkflowForge.test.ts` (135)
 - `WorkflowForge.ts` (549) — Issues and pull requests for workflows: the same trackers and hosts the app's own Issues and
   WorkflowForgeError L39-48 · Issue L49 · Issue L50-51 · PullRequest L52 · PullRequest L53-56 · IssueAddress L57-60 · PullRequestAddress L61-65 · PullRequestStanding L66-72 · PullRequestStanding L73 · PullRequestUntil L74-75 · PullRequestWatch L76-89 · standingOf L93-117 · isSettled L118-127 · IssueQuery L129-140 · PullRequestQuery L141-147 · PullRequestSeen L149-150 · pullRequestReferenceOf L151-168 · linkedPullRequestReferences L169-196 · SubjectInput L197-207 · subjectReference L231-280 · WorkflowForge L282-322 · unavailable L338-352 · layer L354-548
 - `WorkflowRuntime.test.ts` (571)
 - `WorkflowRuntime.ts` (994) — Workflows in the running server: every file in one folder defines some, and the folder can
   WorkflowDefinitionsLoadError L56-65 · WorkflowDefinitions L66-79 · Evaluation L101-104 · loadDefinitions L188-222 · make L293-787 · gate L788-954 · layer L955-993
-- `WorkflowStore.test.ts` (1272)
+- `WorkflowStore.test.ts` (1291)
 - `WorkflowStore.ts` (1653)
-  SignalAddress L27-34 · SignalSender L35-41 · RunParent L42-47 · RunSummaryRow L48-70 · RunRow L71-73 · StepRow L74-88 · WaitRow L89-102 · ReferenceInput L103-111 · ReferenceRow L112-123 · jsonText L124 · jsonValue L125-126 · subjectOf L127 · WorkflowMilestone L131-132 · WorkflowMilestoneNews L133-151 · detailCut L161-164 · WorkflowStore L208-485 · PlaceRow L486-492 · make L494-1650 · layer L1652
-- `Workflows.test.ts` (4074)
+  SignalAddress L27-34 · SignalSender L35-41 · RunParent L42-47 · RunSummaryRow L48-70 · RunRow L71-73 · StepRow L74-88 · WaitRow L89-102 · ReferenceInput L103-111 · ReferenceRow L112-123 · jsonText L124 · jsonValue L125-126 · subjectOf L127 · WorkflowMilestone L131-132 · WorkflowMilestoneNews L133-151 · detailCut L161-164 · prefixUpperBound L193-206 · WorkflowStore L208-485 · PlaceRow L486-492 · make L494-1650 · layer L1652
+- `Workflows.test.ts` (4233)
   Latch L67-75 · Started L616-618
 - `Workflows.ts` (291)
   HOOK_PREFIX L23-25 · hookId L28-29 · WorkflowNotRegisteredError L31-40 · WorkflowRunNotFoundError L42-49 · WorkflowInputError L51-60 · WorkflowHookBusyError L61-70 · WorkflowError L72-76 · Workflows L78-205 · disabled L215-248 · layerDisabled L249-251 · wholeLists L252-261 · OFF L263-264 · off L274-290
@@ -38,10 +38,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   durationOf L5-17 · checkOptions L18-28
 - `runReferences.ts` (99) — What a run touched, for a person reading the run: the issue that started it, the pull request a
   StepReferences L18-23 · noteFor L24-42 · noteReference L43-48 · subjectSet L49-54 · stepReferences L56-63 · issueReference L64-82 · pullRequestReference L83-98
-- `stepServices.ts` (535) — What a step's own code may use besides plain Effect: state shared between runs, and a way to
-  KeyValues L28-39 · SendSignal L41-47 · EveryoneAt L48-51 · SendSignalToAll L52-54 · RunSummary L55-67 · RunFilter L68-78 · Signals L79-89 · StartRun L91-101 · CancelRun L103 · WithdrawQuestion L104-108 · ListRuns L109-111 · Runs L112-124 · InStep L126-131 · EngineLink L132-163 · InFlight L164-175 · layerEngineLink L204-207 · forStep L219-286 · layerKeyValues L288-327 · StoreValueError L328-341 · store L404-406 · WorkflowName L407 · signal L415-442 · start L443-464 · signalAll L465-484 · cancel L485-492 · withdraw L493-507 · runs L508-534
-- `triggers.ts` (186) — What starts a run by itself. A trigger hands its workflow one value, so a workflow that lists
-  Tick L11 · Tick L12-14 · WebhookRequest L15-20 · WebhookRequest L21 · ScheduleTrigger L23-34 · WebhookTrigger L35-40 · OpenedTrigger L41-49 · Trigger L50-54 · every L55-63 · currentScheduleId L79-91 · daily L92-121 · webhook L122-130 · checkTriggers L131-147 · issuesOpened L166-178 · pullRequestsOpened L179-185
+- `stepServices.ts` (537) — What a step's own code may use besides plain Effect: state shared between runs, and a way to
+  KeyValues L29-40 · SendSignal L42-48 · EveryoneAt L49-52 · SendSignalToAll L53-55 · RunSummary L56-68 · RunFilter L69-79 · Signals L80-90 · StartRun L92-102 · CancelRun L104 · WithdrawQuestion L105-109 · ListRuns L110-112 · Runs L113-125 · InStep L127-132 · EngineLink L133-164 · InFlight L165-176 · layerEngineLink L205-208 · forStep L220-287 · layerKeyValues L289-329 · StoreValueError L330-343 · store L406-408 · WorkflowName L409 · signal L417-444 · start L445-466 · signalAll L467-486 · cancel L487-494 · withdraw L495-509 · runs L510-536
+- `triggers.ts` (191) — What starts a run by itself. A trigger hands its workflow one value, so a workflow that lists
+  Tick L11 · Tick L12-14 · WebhookRequest L15-20 · WebhookRequest L21 · ScheduleTrigger L23-34 · WebhookTrigger L35-40 · OpenedTrigger L41-49 · Trigger L50-54 · every L55-66 · currentScheduleId L82-94 · daily L95-124 · webhook L125-133 · checkTriggers L134-156 · issuesOpened L171-183 · pullRequestsOpened L184-190
 - `workflow.ts` (1213) — The author-facing primitives. A workflow body is replayed after a restart, so anything that
   StepFailed L45-54 · WorkflowStop L55-65 · RunContext L66-88 · InRun L89-95 · claim L96-125 · text L126-146 · journaled L195-239 · ChildEnd L240-244 · StepRetry L246-251 · StepAttempt L260-262 · step L277-316 · sleep L369-398 · Woke L400-407 · wakeOf L415 · jsonSchemaOf L472-480 · waitAs L481-487 · WaitOptions L489-505 · answerStamped L506-530 · wait L670-682 · within L747-768 · stop L769-776 · skip L777-780 · title L781-803 · tags L804-833 · subject L834-853 · AskKinds L854-856 · WorkflowDefinition L874-899 · RunEnd L900-910 · invoke L911-932 · END_STEP L976 · +5 more
 - `workflowAgent.ts` (664) — The steps that involve someone else: an agent that returns data, and a person who answers.

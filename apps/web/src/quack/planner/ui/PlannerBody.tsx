@@ -17,8 +17,8 @@ import {
   useTodayKey,
   type PlannerKind,
 } from "../data/preferences.ts";
-import { addDays, dateRange, viewStartFor } from "../logic/dates.ts";
-import { weekRangeOf } from "../logic/progress.ts";
+import { addDays, dateRange, viewStartFor } from "@t3tools/shared/planner/dates";
+import { weekRangeOf } from "@t3tools/shared/planner/progress";
 import { usePlannerWindows, windowStoreFor, type WindowStore } from "../windows/windowStore.ts";
 import type { EntryCardHandlers } from "./EntryCard.tsx";
 import type { EntryMenuTarget } from "./EntryMenu.tsx";

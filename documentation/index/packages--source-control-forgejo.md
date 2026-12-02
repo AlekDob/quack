@@ -11,14 +11,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ForgejoCheckout.test.ts` (206)
 - `ForgejoCli.ts` (961) — @effect-diagnostics-next-line nodeBuiltinImport:off - fj storage paths use explicit Windows and POSIX layouts,
   nodeErrorCode L35-50 · describeFjRequestFailure L51-61 · ForgejoCliError L66-85 · ForgejoLoginSchema L87-95 · GT_ACCOUNT_FIELDS L96 · parseGtAccounts L109-112 · parseForgejoLogins L114-121 · ForgejoKeysSchema L123-132 · forgejoKeysPaths L136-171 · ForgejoRepositoryInput L173-179 · ForgejoRepository L181-186 · ForgejoApiInput L188-192 · ForgejoCli L194-222 · NO_DEFAULT_GT_SERVER L224-230 · defaultGtLogin L231-243 · gtAccountArgs L244-248 · parseForgejoRemote L250-274 · matchForgejoLogin L276-314 · make L321-958 · layer L960
-- `ForgejoIssueTracker.test.ts` (506)
-  answer L30-138 · tracker L140-505
-- `ForgejoIssueTracker.ts` (660) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
-  parseNumber L81-83 · parsePage L85-88 · reasonFor L90-110 · permissions L111-126 · make L128-659
-- `ForgejoPullRequestProvider.test.ts` (328)
-- `ForgejoPullRequestProvider.ts` (821)
-  forgejoActionSummary L93-106 · make L108-820
-- `ForgejoSourceControlProvider.test.ts` (3157)
+- `ForgejoIssueTracker.test.ts` (559)
+  answer L30-139 · tracker L141-558
+- `ForgejoIssueTracker.ts` (683) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
+  parseNumber L81-83 · parsePage L85-88 · reasonFor L90-110 · permissions L111-126 · make L128-682
+- `ForgejoPullRequestProvider.test.ts` (408)
+- `ForgejoPullRequestProvider.ts` (869)
+  forgejoActionSummary L109-122 · make L124-868
+- `ForgejoSourceControlProvider.test.ts` (3166)
 - `ForgejoSourceControlProvider.ts` (725)
   gtAuth L38-72 · discovery L74-110 · makeDiscovery L112-281 · repositoryNameFromRemoteUrl L283-290 · ForgejoPull L363 · UnfilteredPulls L369-375 · make L377-724
 - `driver.ts` (28)
@@ -29,8 +29,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `forgejoIssueJson.ts` (170) — Forgejo's issue shapes, beside the pull request ones they share users, labels and comments
   ForgejoIssue L21-37 · ForgejoIssueRepository L39-44 · ForgejoTimelineEntry L45-67 · ForgejoIssueTemplate L69-77 · ForgejoIssueConfig L79-81 · toIsoUtc L83-85 · ISSUE_STATES L91 · forgejoIssue L93-108 · forgejoIssueComment L110-120 · forgejoIssueEvent L121-154 · forgejoIssueTemplate L155-169
 - `forgejoPullRequestJson.test.ts` (107)
-- `forgejoPullRequestJson.ts` (296)
-  ForgejoUser L17-21 · ForgejoLabel L22-27 · ForgejoRepository L28-38 · ForgejoPullRequest L45-72 · ForgejoComment L73-80 · ForgejoReview L81-90 · ForgejoReviewComment L91-99 · ForgejoCommit L100-111 · ForgejoStatus L112-119 · ForgejoReaction L120-123 · forgejoActor L125-131 · forgejoChangeRequest L133-159 · forgejoComment L161-175 · forgejoReview L177-195 · forgejoReviewThread L197-211 · forgejoCommit L213-228 · forgejoCheckStatus L229-243 · forgejoChecks L245-264 · FORGEJO_REACTIONS L266-275 · forgejoReactions L276-295
+- `forgejoPullRequestJson.ts` (312)
+  ForgejoUser L17-21 · ForgejoLabel L22-27 · ForgejoRepository L28-38 · ForgejoPullRequest L45-72 · ForgejoTimelineEvent L73-78 · forgejoAutoMergeScheduled L79-88 · ForgejoComment L89-96 · ForgejoReview L97-106 · ForgejoReviewComment L107-115 · ForgejoCommit L116-127 · ForgejoStatus L128-135 · ForgejoReaction L136-139 · forgejoActor L141-147 · forgejoChangeRequest L149-175 · forgejoComment L177-191 · forgejoReview L193-211 · forgejoReviewThread L213-227 · forgejoCommit L229-244 · forgejoCheckStatus L245-259 · forgejoChecks L261-280 · FORGEJO_REACTIONS L282-291 · forgejoReactions L292-311
 - `forgejoPullRequests.test.ts` (47)
 - `forgejoPullRequests.ts` (67)
   forgejoHeadBranch L20-30 · ForgejoPullRequestSchema L31-44 · toForgejoChangeRequest L45-66
@@ -40,7 +40,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/source-control-forgejo/src/shared/
 
 - `definition.test.ts` (186)
-- `definition.ts` (167)
-  isForgejoHost L32-39 · resolvedWebUrl L47-57 · changeRequestHost L58-70 · definition L72-166
+- `definition.ts` (174)
+  isForgejoHost L32-39 · resolvedWebUrl L47-57 · changeRequestHost L58-70 · definition L72-173
 - `icon.ts` (14) — The view box starts at -6 to move the mark 6 units in, as the published artwork's group does.
   icon L4-13

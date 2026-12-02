@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `App.tsx` (338)
   getAppStateFromPath L128-139 · appLinkAction L168-172 · linkToAppPath L174-176 · handleNavigationStateChange L180-193 · handleNavigationReady L195-200 · SplashScreenCoordinator L230-260 · QuickActionsLanguage L262-273 · App L275-287 · AppContent L289-337
-- `Stack.tsx` (967)
-  workspaceLocationFromState L447-460 · rootPathnameFromState L462-465 · RootStackLayout L467-516 · NotFoundScreen L518-557 · GuardedScreenLayout L877-891 · ScreenRenderFallback L893-917 · RootStack L919-956 · RootStackType L958
+- `Stack.tsx` (987)
+  workspaceLocationFromState L458-471 · rootPathnameFromState L473-476 · RootStackLayout L478-527 · NotFoundScreen L529-568 · GuardedScreenLayout L897-911 · ScreenRenderFallback L913-937 · RootStack L939-976 · RootStackType L978
 - `dependency-graph.test.ts` (210) — Dynamic imports cannot create Metro initialization cycles: they resolve after both modules initialize.
   Platform L14 · isRelevantForPlatform L24-30 · collectSourceFiles L32-42 · resolveRelative L44-64 · ParsedImport L66-69 · parseImports L71-86 · Layer L88 · layerOf L90-96 · PlatformGraph L98-103 · buildPlatformGraph L105-139 · findCycles L141-199
 - `reactCompilerCoverage.test.ts` (207) — @effect-diagnostics nodeBuiltinImport:off - compiles real source files on disk.

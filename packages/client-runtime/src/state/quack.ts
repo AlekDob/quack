@@ -9,7 +9,7 @@ import {
 } from "./runtime.ts";
 
 /**
- * Quack's Paperi, tasks and calendar per environment. Lists are live subscriptions the server
+ * Quack's Paperi, tasks, calendar and notes per environment. Lists are live subscriptions the server
  * re-sends after every change, so commands need no refresh of their own.
  */
 export function createQuackEnvironmentAtoms<R, E>(
@@ -46,6 +46,14 @@ export function createQuackEnvironmentAtoms<R, E>(
     schedule: createEnvironmentRpcSubscriptionAtomFamily(runtime, {
       label: "environment-data:quack:schedule",
       tag: QUACK_WS_METHODS.scheduleSubscribe,
+    }),
+    notes: createEnvironmentRpcSubscriptionAtomFamily(runtime, {
+      label: "environment-data:quack:notes",
+      tag: QUACK_WS_METHODS.notesSubscribe,
+    }),
+    note: createEnvironmentRpcSubscriptionAtomFamily(runtime, {
+      label: "environment-data:quack:note",
+      tag: QUACK_WS_METHODS.notesSubscribeNote,
     }),
     createPapero: createEnvironmentRpcCommand(
       runtime,
@@ -91,5 +99,42 @@ export function createQuackEnvironmentAtoms<R, E>(
       runtime,
       command("schedule:remove", QUACK_WS_METHODS.scheduleRemove),
     ),
+    createNote: createEnvironmentRpcCommand(
+      runtime,
+      command("note:create", QUACK_WS_METHODS.notesCreate),
+    ),
+    updateNote: createEnvironmentRpcCommand(
+      runtime,
+      command("note:update", QUACK_WS_METHODS.notesUpdate),
+    ),
+    deleteNote: createEnvironmentRpcCommand(
+      runtime,
+      command("note:delete", QUACK_WS_METHODS.notesDelete),
+    ),
+    moveNote: createEnvironmentRpcCommand(
+      runtime,
+      command("note:move", QUACK_WS_METHODS.notesMove),
+    ),
+    searchNotes: createEnvironmentRpcCommand(
+      runtime,
+      command("note:search", QUACK_WS_METHODS.notesSearch),
+    ),
+    noteBacklinks: createEnvironmentRpcCommand(
+      runtime,
+      command("note:backlinks", QUACK_WS_METHODS.notesBacklinks),
+    ),
   };
+}
+
+/**
+ * The environment Quack reads and writes: the one this device chose, else the fallback (the primary
+ * on web, the first linked server on mobile). A choice that is no longer connected falls back too,
+ * so an unlinked server never leaves the pages empty.
+ */
+export function resolveQuackEnvironmentId<Id extends string>(
+  chosen: string | null | undefined,
+  connected: ReadonlyArray<Id>,
+  fallback: Id | null,
+): Id | null {
+  return connected.find((id) => id === chosen) ?? fallback;
 }

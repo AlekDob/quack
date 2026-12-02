@@ -22,7 +22,12 @@ import {
 } from "~/components/ui/select";
 import { ToggleGroup, ToggleGroupItem } from "~/components/ui/toggle-group";
 import type { PlannerPreferences } from "../data/preferences.ts";
-import { DAY_COUNT_OPTIONS, dateKeyOf, dateOfKey, type DayCount } from "../logic/dates.ts";
+import {
+  DAY_COUNT_OPTIONS,
+  dateKeyOf,
+  dateOfKey,
+  type DayCount,
+} from "@t3tools/shared/planner/dates";
 import { IconAction } from "./IconAction.tsx";
 import { usePlanner } from "./plannerContext.ts";
 import { PlannerHeader } from "./PlannerHeader.tsx";

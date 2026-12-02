@@ -20,8 +20,8 @@ import { useMessages } from "gt-react";
 import { useEnvironmentQuery } from "~/state/query";
 import { useAtomCommand } from "~/state/use-atom-command";
 import { quackEnvironment } from "../../state";
-import { addDays } from "../logic/dates.ts";
-import { countProgress, type ScheduleProgressCount } from "../logic/progress.ts";
+import { addDays } from "@t3tools/shared/planner/dates";
+import { countProgress, type ScheduleProgressCount } from "@t3tools/shared/planner/progress";
 import type { PlannerKind } from "./preferences.ts";
 
 export type PlannerTask = QuackTask;

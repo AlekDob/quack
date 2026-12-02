@@ -90,6 +90,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CompressionHold L7-23 · holdImageCompression L24-74 · pasteWideScreenshot L75-94 · finishImageCompression L95-110 · expectHeldImageCompressions L111-114 · finishNextImageCompression L115-130
 - `indented-code-keeps-file-link-label-short.e2e.ts` (28)
 - `issue-link-picker-finds-accented-thread.e2e.ts` (88) — <reference lib="dom" />
+- `issues-failed-next-page-waits-for-retry.e2e.ts` (154) — Stand in for the Azure CLI upstream: 60 open work items, so the list's first 50 have a next
 - `issues-failed-refresh-keeps-loaded-comments.e2e.ts` (156) — <reference lib="dom" />
 - `issues-invalid-host-keeps-page.e2e.ts` (12)
 - `issues-refresh-discards-pending-older-comments.e2e.ts` (176) — <reference lib="dom" />
@@ -128,6 +129,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fakeOpenCode L21-249
 - `orphan-worktree-cleanup-refreshes-size.e2e.ts` (86) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - the scenario seeds an 8 MB file and rewrite
 - `overlapping-image-pastes-keep-order.e2e.ts` (63) — Copies a PNG over the 2000 px limit, so pasting it compresses; noise keeps it large.
+- `overlapping-project-action-imports-both-persist.e2e.ts` (75) — <reference lib="dom" />
 - `oversized-markdown-block-has-no-footnote-backlink.e2e.ts` (30)
 - `pairing-completion-keeps-reopened-dialog.e2e.ts` (49)
 - `panel-conditioned-enter-still-sends.e2e.ts` (60) — A saved rule that binds Enter to the command palette only while the right panel is closed.

@@ -4,8 +4,12 @@ import { useRef, useState, type ReactNode } from "react";
 
 import { useSidebar } from "~/components/ui/sidebar";
 import { cn } from "~/lib/utils";
-import { LIST_HEADER_WIDTH, MIN_LIST_WIDTH, MIN_WEEK_WIDTH } from "../logic/plannerWidth.ts";
-import { snapStackedWeek, type StackedWeek } from "../logic/stackedWeek.ts";
+import {
+  LIST_HEADER_WIDTH,
+  MIN_LIST_WIDTH,
+  MIN_WEEK_WIDTH,
+} from "@t3tools/shared/planner/plannerWidth";
+import { snapStackedWeek, type StackedWeek } from "@t3tools/shared/planner/stackedWeek";
 
 /**
  * The height of the week with its header, which fold away together; the list

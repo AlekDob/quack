@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `AgentAwarenessRelay.test.ts` (1255)
   shell L52-95 · waitingChild L99-120
-- `AgentAwarenessRelay.ts` (1008)
-  AgentAwarenessRelay L58-66 · eventThreadId L68-70 · isTurnItemPayload L72-78 · shouldPublishAgentAwarenessEvent L80-151 · makeAgentAwarenessPublishWorker L153-168 · agentAwarenessPublishIdentity L170-183 · hasLivePublishedState L188-194 · resolveAgentActivityPublishingStartupState L196-204 · sanitizeRelayAgentActivityState L212-224 · relayEnvironmentClient L226-228 · deliveryStats L230-267 · describeThreadShellForAwareness L293-309 · SubagentRequest L311-314 · SubagentAlert L316-319 · resolveAgentAwarenessRelayPublishSnapshot L326-376 · snoozedCompletion L377-387 · terminalWorkSinceStart L389-394 · resolveAgentAwarenessRelayActiveThreadIds L396-426 · make L427-1005 · layer L1007
+- `AgentAwarenessRelay.ts` (1009)
+  AgentAwarenessRelay L58-66 · eventThreadId L68-70 · isTurnItemPayload L72-78 · shouldPublishAgentAwarenessEvent L80-152 · makeAgentAwarenessPublishWorker L154-169 · agentAwarenessPublishIdentity L171-184 · hasLivePublishedState L189-195 · resolveAgentActivityPublishingStartupState L197-205 · sanitizeRelayAgentActivityState L213-225 · relayEnvironmentClient L227-229 · deliveryStats L231-268 · describeThreadShellForAwareness L294-310 · SubagentRequest L312-315 · SubagentAlert L317-320 · resolveAgentAwarenessRelayPublishSnapshot L327-377 · snoozedCompletion L378-388 · terminalWorkSinceStart L390-395 · resolveAgentAwarenessRelayActiveThreadIds L397-427 · make L428-1006 · layer L1008
 - `HeldHooksWaker.ts` (43)
   layer L22-42
 - `relayEnvironmentClient.ts` (18)

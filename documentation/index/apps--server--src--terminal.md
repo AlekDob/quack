@@ -9,12 +9,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/terminal/
 
 - `Manager.clear.test.ts` (124)
-- `Manager.startup.test.ts` (191) — @effect-diagnostics-next-line nodeBuiltinImport:off -- this test substitutes real stalled children for selecte
-  fakePtyProcess L26-190
-- `Manager.test.ts` (3787)
-  FakePtyProcess L79-146 · FakePtyAdapter L148-192 · GatedPtyAdapter L211-228 · openInput L230-239 · CreateManagerOptions L246-272 · ManagerFixture L274-280 · retainedHistory L352-3786
-- `Manager.ts` (4305) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto digest is effectful; a sync hash keeps
-  TerminalSubprocessCheckError L151-171 · TerminalProcessSignalError L173-184 · TerminalCwdRecovery L186-188 · TerminalManager L190-269 · TerminalSubprocessInspectResult L271-275 · TerminalSubprocessInspector L277-282 · ShellCandidate L303-306 · TerminalStartInput L308-313 · TerminalSessionState L315-343 · TerminalGrid L345-350 · TerminalViewer L351-355 · PersistHistoryRequest L357-360 · PendingProcessEvent L362-364 · DrainProcessEventAction L366-384 · TerminalManagerState L386-389 · truncateTerminalWireLabel L391-394 · normalizeChildCommandName L396-411 · terminalWireLabel L413-421 · snapshot L423-445 · summary L447-461 · shouldPublishTerminalMetadataEvent L463-476 · terminalEventToAttachEvent L478-494 · isDuplicateAttachSnapshotEvent L496-506 · advanceEventSequence L508-516 · terminalActivityMark L518-520 · QuietTerminalSession L522-527 · cleanupProcessHandles L529-534 · enqueueProcessEvent L536-552 · defaultShellResolver L554-559 · basenameForPlatform L592-597 · +49 more
+- `Manager.metadata.test.ts` (189)
+- `Manager.startup.test.ts` (275) — @effect-diagnostics-next-line nodeBuiltinImport:off -- this test substitutes real stalled children for selecte
+  fakePtyProcess L26-274
+- `Manager.test.ts` (3870)
+  FakePtyProcess L79-146 · FakePtyAdapter L148-192 · GatedPtyAdapter L211-228 · openInput L230-239 · CreateManagerOptions L246-272 · ManagerFixture L274-280 · retainedHistory L352-3869
+- `Manager.ts` (4322) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto digest is effectful; a sync hash keeps
+  TerminalSubprocessCheckError L153-173 · TerminalProcessSignalError L175-186 · TerminalCwdRecovery L188-190 · TerminalManager L192-273 · TerminalSubprocessInspectResult L275-279 · TerminalSubprocessInspector L281-286 · ShellCandidate L307-310 · TerminalStartInput L312-317 · TerminalSessionState L319-347 · TerminalGrid L349-354 · TerminalViewer L355-359 · PersistHistoryRequest L361-364 · PendingProcessEvent L366-368 · DrainProcessEventAction L370-388 · TerminalManagerState L390-393 · TerminalMetadataChange L395-399 · truncateTerminalWireLabel L401-404 · normalizeChildCommandName L406-421 · terminalWireLabel L423-431 · snapshot L433-455 · summary L457-471 · shouldPublishTerminalMetadataEvent L473-487 · terminalEventToAttachEvent L489-505 · isDuplicateAttachSnapshotEvent L507-517 · advanceEventSequence L519-527 · terminalActivityMark L529-531 · QuietTerminalSession L533-538 · cleanupProcessHandles L540-545 · enqueueProcessEvent L547-563 · defaultShellResolver L565-570 · +50 more
 - `NodePtyAdapter.test.ts` (313)
   makeNativeProcess L18-45 · preparePendingProcess L49-57
 - `NodePtyAdapter.ts` (384)

@@ -21,13 +21,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## scripts/metrics/mobile/
 
-- `cases.ts` (366) — @effect-diagnostics globalDate:off globalJsonInEffect:off - probe windows are wall-clock; the probe types its
-  CaseFailure L16-20 · Fixtures L21-26 · CaseContext L28-37 · CaseRun L201-203 · CASES L205-362 · CaseName L364 · CASE_NAMES L365
-- `mobile-metrics.ts` (722) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalJsonInEffect:off - leases go through mobile-beh
-  MeasureOptions L125-139
+- `cases.ts` (487) — @effect-diagnostics globalDate:off globalJsonInEffect:off - probe windows are wall-clock; the probe types its
+  CaseFailure L16-20 · Fixtures L21-26 · CaseContext L28-38 · SCROLL_HOME_THREAD_COUNT L201 · CaseRun L203-205 · CASES L320-483 · CaseName L485 · CASE_NAMES L486
+- `mobile-metrics.ts` (822) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalJsonInEffect:off - leases go through mobile-beh
+  Platform L132 · MeasureOptions L134-149 · BenchmarkDriver L357-360
 - `report.test.ts` (121)
-- `report.ts` (373) — The pure half of mobile-metrics.ts: what one probe window measured, the JSON a run
-  PerfWindow L9-28 · Step L60 · Memory L69-71 · SoakSample L79 · Run L90 · MobileMetrics L92-98 · MobileMetrics L99-101 · WORKLOAD_KEYS L102-103 · PROBE_KEYS L104-109 · inputAt L110-120 · stepOf L121-182 · flatten L198-226 · soakGrowth L227-247 · soakCaseDeltas L248-264 · workloadDifferences L265-280 · summaryTable L290-372
+- `report.ts` (385) — The pure half of mobile-metrics.ts: what one probe window measured, the JSON a run
+  PerfWindow L9-28 · Step L63 · Memory L72-74 · SoakSample L82 · Run L93 · MobileMetrics L95-101 · MobileMetrics L102-104 · WORKLOAD_KEYS L105-113 · PROBE_KEYS L114-119 · inputAt L120-130 · stepOf L131-192 · flatten L209-237 · soakGrowth L238-258 · soakCaseDeltas L259-275 · workloadDifferences L276-291 · summaryTable L301-384
 
 ## scripts/metrics/server/
 

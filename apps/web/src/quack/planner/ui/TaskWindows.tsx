@@ -15,7 +15,7 @@ import { Menu, MenuItem, MenuPopup, MenuSeparator, MenuTrigger } from "~/compone
 import { Skeleton } from "~/components/ui/skeleton";
 import { toastManager } from "~/components/ui/toast";
 import type { PlannerSnapshot } from "../data/plannerData.ts";
-import { countProgress, progressLabel, weekRangeOf } from "../logic/progress.ts";
+import { countProgress, progressLabel, weekRangeOf } from "@t3tools/shared/planner/progress";
 import { clearDraft, readDraft, useDraft } from "../windows/draftStore.ts";
 import type { PlannerWindow } from "../windows/windowStore.ts";
 import { DescriptionField } from "./DescriptionField.tsx";

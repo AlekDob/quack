@@ -8,14 +8,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## documentation/decisions/
 
-- `001-fork-leggero.md` (18) — 001: fork leggero, non prodotto pesante
+- `001-fork-leggero.md` (19) — 001: fork leggero, non prodotto pesante
 - `002-plan-mode-minimo.md` (16) — 002: plan mode minimo, senza annullare il commit di T3
 
 ## documentation/features/
 
-- `001-astronave-italiano.md` (18) — 001: Astronave in italiano
+- `001-astronave-italiano.md` (18) — 001: Quack in italiano
 - `002-sync-notturno.md` (17) — 002: allineamento notturno a T3
-- `003-astro-companion.md` (29) — 003: Astro, il compagno delle chat
+- `003-papero.md` (25) — 003: il tuo Papero, il compagno delle chat
 
 ## documentation/gotchas/
 
@@ -26,3 +26,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `005-merge-che-perde-upstream.md` (18) — 005: centinaia di conflitti su file che Astronave non tocca
 - `006-conflitti-cataloghi-lingua-generati.md` (14) — 006: il sync va in conflitto sui cataloghi lingua (en, de, es...)
 - `007-gt-config-locales-e-test-upstream.md` (14) — 007: `gt.config.json` in conflitto e test di upstream che non compila
+- `008-conflitti-mobile-lista-thread-e-swipe.md` (14) — 008: il sync va in conflitto sulla lista thread mobile (swipe, riga, contesto tab)
+- `009-iphone-build-dev-vs-release-e-abbinamento.md` (17) — 009: su iPhone compare "Searching for development servers" e il QR non si può scansionare
