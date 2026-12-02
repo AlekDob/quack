@@ -1,12 +1,14 @@
 // The markdown Alek Notes renders (it used `marked`), parsed to tokens that React renders as elements:
 // no HTML strings, so text from agents can never run in the page. Raw HTML stays plain text.
 // ponytail: inline marks, links and the block kinds notes use; tables and nested lists show as text.
+import { parseMentionHref, type MentionRef } from "./mentions";
 
 export type Inline =
   | { readonly kind: "text"; readonly text: string }
   | { readonly kind: "code"; readonly text: string }
   | { readonly kind: "wiki"; readonly title: string; readonly label: string }
   | { readonly kind: "link"; readonly href: string; readonly label: string }
+  | { readonly kind: "mention"; readonly ref: MentionRef; readonly label: string }
   | { readonly kind: "strong" | "em" | "del"; readonly children: readonly Inline[] }
   | { readonly kind: "break" };
 
@@ -63,8 +65,10 @@ function wiki(title: string, alias: string | undefined): Inline {
   return { kind: "wiki", title: clean, label: (alias ?? clean).trim() };
 }
 
-/** Links that are not http or mailto (javascript:, data:) stay text. */
+/** Links that are not http, mailto or a Quack mention (javascript:, data:) stay text. */
 function link(href: string, label: string, raw: string): Inline {
+  const mention = parseMentionHref(href);
+  if (mention) return { kind: "mention", ref: mention, label: label.replace(/^@/, "") };
   return SAFE_HREF.test(href) ? { kind: "link", href, label } : { kind: "text", text: raw };
 }
 

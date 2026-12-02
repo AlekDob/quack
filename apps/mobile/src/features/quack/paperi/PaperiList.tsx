@@ -39,13 +39,13 @@ export function PaperiList() {
   }
   if (environmentId === null || paperi === null) {
     // As many rows as the saved order names, so the list does not jump when it arrives.
-    return <QuackSkeleton label={gt`Loading your Paperi`} rows={order.length || 3} />;
+    return <QuackSkeleton label={gt`Loading your agents`} rows={order.length || 3} />;
   }
   if (paperi.length === 0) {
     return (
       <EmptyState
         variant="plain"
-        title={gt`No Paperi yet`}
+        title={gt`No agents yet`}
         detail={gt`Create one in Quack on your computer, then talk to it from here.`}
       />
     );

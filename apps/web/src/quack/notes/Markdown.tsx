@@ -7,10 +7,12 @@ import { useGT } from "gt-react";
 import type { MouseEvent, ReactNode } from "react";
 
 import { parseInline, parseMarkdownBlocks, type Inline, type MdBlock } from "./lib/markdown";
+import { mentionHref, parseMentionHref } from "./lib/mentions";
 import { asSupertag, dotProps, nodeStyle } from "./lib/nodeType";
 import { noteSearch, type NotesSearch } from "./lib/notesSearch";
 import { findByTitle } from "./notesData";
 import { useNotesContext } from "./notesContext";
+import { useOpenMention } from "./useMentions";
 import { pageLabel, plainClick, useZoomNav } from "./zoom";
 
 /** Plain URL of a Notes place, for new tabs and the anchors' href. */
@@ -41,6 +43,13 @@ function renderInline(
     if (token.kind === "break") return <br key={i} />;
     if (token.kind === "code") return <code key={i}>{token.text}</code>;
     if (token.kind === "wiki") return <WikiLink key={i} {...{ token, notes, embed }} />;
+    if (token.kind === "mention") {
+      return (
+        <a key={i} href="#" className="node-mention" data-mention={mentionHref(token.ref)}>
+          @{token.label}
+        </a>
+      );
+    }
     if (token.kind === "link") {
       return (
         <a key={i} href={token.href} target="_blank" rel="noopener noreferrer">
@@ -74,16 +83,25 @@ function WikiLink(props: {
 }
 
 /**
- * Click handler for rendered markdown: [[links]] zoom into the linked note, web links open in a
- * new tab on their own; both stop the click so the block does not start editing.
+ * Click handler for rendered markdown: [[links]] zoom into the linked note, @mentions open their
+ * Papero or project, web links open in a new tab on their own; all stop the click so the block does
+ * not start editing.
  */
 export function useLinkClick() {
   const open = useOpenNote();
-  const { notes } = useNotesContext();
+  const openMention = useOpenMention();
+  const { notes, embed } = useNotesContext();
   return (e: MouseEvent) => {
     const anchor = (e.target as HTMLElement).closest("a");
     if (!anchor) return;
     e.stopPropagation();
+    const mention = parseMentionHref(anchor.dataset.mention ?? "");
+    if (mention) {
+      e.preventDefault();
+      // The phone shows Notes in a WebView: a chat opened there would be stuck inside it.
+      if (!embed) openMention(mention);
+      return;
+    }
     const path = anchor.dataset.wiki;
     if (path === undefined) return;
     e.preventDefault();

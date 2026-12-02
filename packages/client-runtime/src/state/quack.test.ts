@@ -17,6 +17,10 @@ describe("resolveQuackEnvironmentId", () => {
     expect(resolveQuackEnvironmentId("gone", connected, "local")).toBe("local");
   });
 
+  it("waits instead of falling back while the choice or the linked list is loading", () => {
+    expect(resolveQuackEnvironmentId("vps", ["local"], "local", false)).toBeNull();
+  });
+
   it("returns null when nothing is connected", () => {
     expect(resolveQuackEnvironmentId("vps", [], null)).toBeNull();
   });

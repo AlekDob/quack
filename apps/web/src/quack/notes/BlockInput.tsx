@@ -13,6 +13,7 @@ import {
   type TagOption,
   type TagQuery,
 } from "./lib/tags";
+import { PickerMenu, useMentionMenu, useWikiMenu } from "./PickerMenu";
 import { useNotesContext } from "./notesContext";
 
 interface Props {
@@ -29,10 +30,20 @@ export function BlockInput({ block, focus, onText, onKey, onBlur }: Props) {
   const ref = useRef<HTMLTextAreaElement>(null);
   // Caret to put back after a tag rewrites the text (React would leave it at the end).
   const caret = useRef<number | null>(null);
-  const tags = useTagMenu((text, at) => {
+  const applyPicked = (text: string, at: number) => {
     caret.current = at;
     onText(text);
-  });
+  };
+  const tags = useTagMenu(applyPicked);
+  const mentions = useMentionMenu(applyPicked);
+  const links = useWikiMenu(applyPicked);
+  // "#", "@" and "[[" never both sit right before the caret, so at most one popup is open.
+  const open = tags.query ? tags : mentions.query ? mentions : links.query ? links : null;
+  const syncAll = (el: HTMLTextAreaElement) => {
+    tags.sync(el);
+    mentions.sync(el);
+    links.sync(el);
+  };
   const listId = useId();
   // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- focuses the textarea and puts the caret back on focus changes only
   useLayoutEffect(() => {
@@ -57,15 +68,15 @@ export function BlockInput({ block, focus, onText, onKey, onBlur }: Props) {
         value={block.text}
         aria-label={gt`Block text`}
         aria-autocomplete="list"
-        aria-controls={tags.query ? listId : undefined}
-        aria-activedescendant={tags.query ? `${listId}-${tags.active}` : undefined}
+        aria-controls={open ? listId : undefined}
+        aria-activedescendant={open ? `${listId}-${open.active}` : undefined}
         onChange={(e) => {
           onText(e.target.value);
-          tags.sync(e.target);
+          syncAll(e.target);
         }}
-        onSelect={(e) => tags.sync(e.currentTarget)}
+        onSelect={(e) => syncAll(e.currentTarget)}
         onKeyDown={(e) => {
-          if (tags.onKey(e)) e.preventDefault();
+          if (tags.onKey(e) || mentions.onKey(e) || links.onKey(e)) e.preventDefault();
           else onKey(e);
         }}
         onBlur={onBlur}
@@ -78,6 +89,28 @@ export function BlockInput({ block, focus, onText, onKey, onBlur }: Props) {
           active={tags.active}
           onHover={tags.setActive}
           onPick={(i, inline) => ref.current && tags.pick(ref.current, i, inline)}
+        />
+      ) : null}
+      {mentions.query ? (
+        <PickerMenu
+          id={listId}
+          label={gt`Mentions`}
+          empty={gt`No project or agent with this name.`}
+          rows={mentions.rows}
+          active={mentions.active}
+          onHover={mentions.setActive}
+          onPick={(i) => ref.current && mentions.pick(ref.current, i)}
+        />
+      ) : null}
+      {links.query ? (
+        <PickerMenu
+          id={listId}
+          label={gt`Notes`}
+          empty={gt`Type a title to link a note.`}
+          rows={links.rows}
+          active={links.active}
+          onHover={links.setActive}
+          onPick={(i) => ref.current && links.pick(ref.current, i)}
         />
       ) : null}
     </>

@@ -219,6 +219,33 @@
   color: var(--ink);
 }
 
+/* @mentions: a Papero or a project, drawn as a small chip in the text. */
+.quack-notes .node-mention {
+  padding: 0 5px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--link) 14%, transparent);
+  color: var(--link);
+  text-decoration: none;
+}
+
+.quack-notes .node-mention:hover {
+  background: color-mix(in srgb, var(--link) 22%, transparent);
+}
+
+.quack-notes .picker-option {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.quack-notes .picker-detail {
+  overflow: hidden;
+  color: var(--ink-faint);
+  font-size: 0.85rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .quack-notes .tag-hint {
   display: flex;
   align-items: center;

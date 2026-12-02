@@ -127,14 +127,15 @@ export function createQuackEnvironmentAtoms<R, E>(
 }
 
 /**
- * The environment Quack reads and writes: the one this device chose, else the fallback (the primary
- * on web, the first linked server on mobile). A choice that is no longer connected falls back too,
- * so an unlinked server never leaves the pages empty.
+ * The chosen environment while it is linked (even if still connecting), else the fallback.
+ * Null until the choice and the linked list load, so startup never shows the fallback's data.
  */
 export function resolveQuackEnvironmentId<Id extends string>(
   chosen: string | null | undefined,
-  connected: ReadonlyArray<Id>,
+  linked: ReadonlyArray<Id>,
   fallback: Id | null,
+  ready = true,
 ): Id | null {
-  return connected.find((id) => id === chosen) ?? fallback;
+  if (!ready) return null;
+  return linked.find((id) => id === chosen) ?? fallback;
 }

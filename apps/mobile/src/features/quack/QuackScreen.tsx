@@ -14,10 +14,13 @@ import { TaskQueue } from "./planner/TaskQueue";
 type QuackSection = "paperi" | "tasks" | "calendar" | "notes";
 
 const SECTIONS = [
-  { value: "paperi", label: msg({ context: "Quack section, the person's bots" })`Paperi` },
+  { value: "paperi", label: msg({ context: "Quack section, the person's bots" })`Agents` },
   { value: "tasks", label: msg({ context: "Quack section, the person's to-do list" })`Tasks` },
   { value: "calendar", label: msg({ context: "Quack section, the planner week" })`Calendar` },
-  { value: "notes", label: msg({ context: "Quack section, the person's notes" })`Notes` },
+  {
+    value: "notes",
+    label: msg({ context: "Quack section, the person's notes vault, named Brain" })`Brain`,
+  },
 ] as const satisfies ReadonlyArray<{ readonly value: QuackSection; readonly label: string | Msg }>;
 
 /**

@@ -20,8 +20,14 @@ export const quackEnvironment = createQuackEnvironmentAtoms(connectionAtomRuntim
 export function useQuackEnvironmentId(): EnvironmentId | null {
   const preferences = useAtomValue(mobilePreferencesAtom);
   const chosen = AsyncResult.isSuccess(preferences) ? preferences.value.quackEnvironmentId : null;
-  const ids = useEnvironments().environments.map((environment) => environment.environmentId);
-  return resolveQuackEnvironmentId(chosen, ids, ids[0] ?? null);
+  const { environments, isReady } = useEnvironments();
+  const ids = environments.map((environment) => environment.environmentId);
+  return resolveQuackEnvironmentId(
+    chosen,
+    ids,
+    ids[0] ?? null,
+    AsyncResult.isSuccess(preferences) && isReady,
+  );
 }
 
 export function usePaperi(environmentId: EnvironmentId | null) {

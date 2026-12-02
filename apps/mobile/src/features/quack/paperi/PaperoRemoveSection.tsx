@@ -35,7 +35,7 @@ export function PaperoRemoveSection(props: {
   };
   const confirm = () =>
     Dialog.confirm({
-      title: gt`Delete Papero and its memory?`,
+      title: gt`Delete agent and its memory?`,
       message: gt`Deleting ${{ name: props.papero.name }} also deletes its ${plural(
         { count: memories },
         { one: part`${{ count: memories }} memory`, other: part`${{ count: memories }} memories` },
@@ -46,12 +46,12 @@ export function PaperoRemoveSection(props: {
     });
   return (
     <ListSection
-      title={gt({ context: "settings section that removes a Papero" })`Remove`}
-      footer={gt`Deletes the Papero and its memory.`}
+      title={gt({ context: "settings section that removes an agent" })`Remove`}
+      footer={gt`Deletes the agent and its memory.`}
     >
       <View className="p-3">
         <Button
-          label={gt`Remove Papero`}
+          label={gt`Remove agent`}
           tone="danger"
           loading={busy}
           disabled={busy}

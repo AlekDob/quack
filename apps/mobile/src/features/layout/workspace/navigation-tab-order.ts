@@ -39,7 +39,7 @@ export const NAVIGATION_TAB_LABELS: Readonly<Record<NavigationTab, string | Msg>
   issues: msg({ context: "navigation tab, issues from an issue tracker" })`Issues`,
   workflows: msg({ context: "navigation tab, durable workflow runs" })`Workflows`,
   usage: msg({ context: "navigation tab, provider usage limits" })`Usage`,
-  quack: msg({ context: "navigation tab, Paperi, tasks, calendar and notes" })`Quack`,
+  quack: msg({ context: "navigation tab, Agents, tasks, calendar and notes" })`Quack`,
 };
 
 function isNavigationTab(value: unknown): value is NavigationTab {

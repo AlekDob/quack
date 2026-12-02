@@ -6,7 +6,7 @@ import type { EnvironmentId } from "@t3tools/contracts";
 import { useMessages } from "gt-react";
 
 import { connectionAtomRuntime } from "../connection/runtime";
-import { useClientSettings } from "../hooks/useSettings";
+import { useClientSettings, useClientSettingsHydrated } from "../hooks/useSettings";
 import { useEnvironments, usePrimaryEnvironmentId } from "../state/environments";
 import { useEnvironmentQuery } from "../state/query";
 import { paperoThreadKey } from "./paperoThreads";
@@ -19,12 +19,14 @@ export const quackEnvironment = createQuackEnvironmentAtoms(connectionAtomRuntim
  */
 export function useQuackEnvironmentId(): EnvironmentId | null {
   const chosen = useClientSettings((settings) => settings.quackEnvironmentId);
+  const settingsHydrated = useClientSettingsHydrated();
   const primary = usePrimaryEnvironmentId();
-  const { environments } = useEnvironments();
+  const { environments, isReady } = useEnvironments();
   return resolveQuackEnvironmentId(
     chosen,
     environments.map((environment) => environment.environmentId),
     primary,
+    settingsHydrated && isReady,
   );
 }
 

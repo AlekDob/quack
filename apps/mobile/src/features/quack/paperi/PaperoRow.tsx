@@ -36,7 +36,7 @@ function useRenamePapero(environmentId: EnvironmentId, papero: Papero) {
   const commit = (name: string) => {
     const trimmed = name.trim();
     if (trimmed.length === 0) {
-      Dialog.alert(gt`Papero name cannot be empty`);
+      Dialog.alert(gt`Agent name cannot be empty`);
       return;
     }
     if (trimmed !== papero.name)
@@ -44,7 +44,7 @@ function useRenamePapero(environmentId: EnvironmentId, papero: Papero) {
   };
   return () =>
     Dialog.prompt({
-      title: gt`Rename Papero`,
+      title: gt`Rename agent`,
       initialValue: papero.name,
       confirmText: gt`Rename`,
       onConfirm: commit,

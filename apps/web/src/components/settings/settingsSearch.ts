@@ -803,7 +803,7 @@ export const SETTINGS_SEARCH_ITEMS = [
     id: "quack-server",
     title: msg("Quack server"),
     to: "/settings/general",
-    searchTerms: [msg("paperi tasks calendar notes environment vps primary device")],
+    searchTerms: [msg("paperi agents tasks calendar notes environment vps primary device")],
   },
   {
     id: "time-format",

@@ -14,7 +14,7 @@ import { useLocation, useNavigate, useParams } from "@tanstack/react-router";
 import { movePaperoInOrder, orderPaperi } from "@t3tools/shared/paperoOrder";
 import * as Schema from "effect/Schema";
 import { T, useGT } from "gt-react";
-import { ListChecksIcon, NotebookPenIcon, PlusIcon } from "lucide-react";
+import { BrainIcon, ListChecksIcon, PlusIcon } from "lucide-react";
 import { useEffect } from "react";
 
 import { Collapsible, CollapsiblePanel } from "~/components/ui/collapsible";
@@ -74,11 +74,11 @@ export function PaperiSidebar() {
     <SidebarGroup>
       <Collapsible open={open}>
         <SidebarSectionHeader
-          title={gt`Paperi`}
+          title={gt`Agents`}
           open={open}
           onToggle={() => setOpen(!open)}
           action={
-            <SidebarSectionHeaderAction label={gt`New Papero`} onClick={createPapero}>
+            <SidebarSectionHeaderAction label={gt`New agent`} onClick={createPapero}>
               <PlusIcon />
             </SidebarSectionHeaderAction>
           }
@@ -87,9 +87,9 @@ export function PaperiSidebar() {
           <div className={cn(SIDEBAR_SECTION_HEADER_GAP, SIDEBAR_MENU_SCOPE)}>
             <SidebarMenu>
               {environmentId === null || paperi === null ? (
-                <PaperiSkeleton rows={count} label={gt`Loading your Paperi`} />
+                <PaperiSkeleton rows={count} label={gt`Loading your agents`} />
               ) : paperi.length === 0 ? (
-                <SidebarEmptyRow label={gt`New Papero`} onClick={createPapero} />
+                <SidebarEmptyRow label={gt`New agent`} onClick={createPapero} />
               ) : (
                 <PaperiRows
                   environmentId={environmentId}
@@ -123,9 +123,9 @@ export function PaperiSidebar() {
                 void navigate({ to: "/notes", search: {} });
               }}
             >
-              <NotebookPenIcon />
+              <BrainIcon />
               <span className="truncate">
-                <T context="Quack: the person's notes vault">Notes</T>
+                <T context="Quack: the person's notes vault, named Brain">Brain</T>
               </span>
             </SidebarMenuButton>
           </SidebarMenuItem>
