@@ -69,8 +69,26 @@ export const ensureQuackTables = Effect.fn("QuackTables.ensure")(function* () {
 });
 
 // Notes: the body is the truth; links, tags and the search index are rebuilt from it on each write.
+/**
+ * Builds before the Notes vault kept a path/body `quack_notes` (with its own search table and
+ * triggers). Its rows are kept under another name so the vault's table can take the name.
+ */
+const setAsideLegacyNotes = Effect.fn("QuackTables.setAsideLegacyNotes")(function* () {
+  const sql = yield* SqlClient.SqlClient;
+  const columns = yield* sql<{
+    readonly name: string;
+  }>`SELECT name FROM pragma_table_info('quack_notes')`;
+  if (columns.length === 0 || columns.some((column) => column.name === "title")) return;
+  yield* sql`DROP TRIGGER IF EXISTS quack_notes_search_insert`;
+  yield* sql`DROP TRIGGER IF EXISTS quack_notes_search_update`;
+  yield* sql`DROP TRIGGER IF EXISTS quack_notes_search_delete`;
+  yield* sql`DROP TABLE IF EXISTS quack_notes_search`;
+  yield* sql`ALTER TABLE quack_notes RENAME TO quack_notes_legacy`;
+});
+
 const ensureNoteTables = Effect.fn("QuackTables.ensureNotes")(function* () {
   const sql = yield* SqlClient.SqlClient;
+  yield* setAsideLegacyNotes();
   yield* sql`CREATE TABLE IF NOT EXISTS quack_notes (
     id TEXT PRIMARY KEY,
     path TEXT NOT NULL UNIQUE COLLATE NOCASE,
