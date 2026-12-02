@@ -109,6 +109,7 @@ import {
   useWorkspaceTabsSelector,
 } from "../layout/workspace/WorkspaceTabsContext";
 import { ThreadListFilters } from "./ThreadListFilters";
+import { PaperiStories } from "../quack/paperi/PaperiStories";
 import { deriveHomeEmptyState } from "./home-empty-state";
 import {
   endThreadSelection,
@@ -735,6 +736,8 @@ export function HomeScreen(props: HomeScreenProps) {
   const v2ListHeader = (
     <>
       {listHeader}
+      {/* Agents ride above the threads like stories; search hides them to keep results first. */}
+      {props.searchQuery.trim().length === 0 ? <PaperiStories /> : null}
       {Platform.OS === "ios" && workspace ? (
         <ThreadListFilters
           gutter={sidebarSurface ? 8 : 0}

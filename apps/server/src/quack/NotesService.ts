@@ -36,6 +36,7 @@ import {
   unindexNote,
   type NoteReader,
 } from "./notesQueries.ts";
+import { importLegacyNotes } from "./importLegacyNotes.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
 import { liveRead } from "./quackQueries.ts";
 
@@ -143,6 +144,7 @@ const appendBlock = (body: string, block: string) => {
 const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;
   yield* ensureQuackTables();
+  yield* importLegacyNotes(sql);
   const changes = yield* PubSub.sliding<void>(1);
   const notify = PubSub.publish(changes, undefined);
   const nowIso = Effect.map(DateTime.now, DateTime.formatIso);

@@ -52,13 +52,21 @@ export function paperoDuckId(papero: Pick<Papero, "id" | "duck">): string {
 }
 
 /** An id no longer shipped falls back to the first duck instead of a broken image. */
-export function DuckImage(props: { readonly duck: string; readonly size: number }) {
+export function DuckImage(props: {
+  readonly duck: string;
+  readonly size: number;
+  readonly circle?: boolean;
+}) {
   return (
     <Image
       source={DUCK_IMAGES[props.duck as keyof typeof DUCK_IMAGES] ?? DUCK_IMAGES.duck1}
       accessibilityIgnoresInvertColors
       contentFit="cover"
-      style={{ width: props.size, height: props.size, borderRadius: props.size / 5 }}
+      style={{
+        width: props.size,
+        height: props.size,
+        borderRadius: props.circle ? props.size / 2 : props.size / 5,
+      }}
     />
   );
 }
