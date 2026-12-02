@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vite-plus/test";
 
-import { paperoThreadKey, withoutPaperoThreads } from "./paperoThreads";
+import { paperoThreadKey, withoutPaperoThreads } from "./paperoThreads.ts";
 
 describe("withoutPaperoThreads", () => {
   const threads = [

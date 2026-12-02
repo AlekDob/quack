@@ -5,6 +5,7 @@ import {
   resolveQuackEnvironmentId,
 } from "@t3tools/client-runtime/state/quack";
 import type { EnvironmentId } from "@t3tools/contracts";
+import { paperoThreadKey } from "@t3tools/shared/paperoThreads";
 import { AsyncResult } from "effect/reactivity";
 
 import { connectionAtomRuntime } from "../connection/runtime";
@@ -45,4 +46,15 @@ export function usePaperi(environmentId: EnvironmentId | null) {
     environmentId === null ? null : quackEnvironment.paperi({ environmentId, input: {} }),
   );
   return { paperi: query.data?.paperi ?? null, error: query.error };
+}
+
+/** The permanent chats of the person's agents, as environment:thread keys. */
+export function usePaperoThreadKeys(): ReadonlySet<string> {
+  const environmentId = useQuackEnvironmentId();
+  const { paperi } = usePaperi(environmentId);
+  return new Set(
+    environmentId === null
+      ? []
+      : (paperi ?? []).map((papero) => paperoThreadKey(environmentId, papero.threadId)),
+  );
 }

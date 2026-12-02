@@ -750,6 +750,10 @@
     "./paperoAutosave": {
       "types": "./src/paperoAutosave.ts",
       "import": "./src/paperoAutosave.ts"
+    },
+    "./paperoThreads": {
+      "types": "./src/paperoThreads.ts",
+      "import": "./src/paperoThreads.ts"
     }
   },
   "scripts": {

@@ -266,7 +266,7 @@ import {
 import { SidebarContent, SidebarGroup, useSidebarMobile } from "./ui/sidebar";
 import { SidebarChromeFooter, SidebarChromeHeader } from "./sidebar/SidebarChrome";
 import { PaperiSidebar } from "../quack/paperi/PaperiSidebar"; // Quack
-import { withoutPaperoThreads } from "../quack/paperoThreads"; // Quack
+import { withoutPaperoThreads } from "@t3tools/shared/paperoThreads"; // Quack
 import { usePaperoThreadKeys } from "../quack/state"; // Quack
 import { SidebarHeaderIconButton, SidebarThreadHeader } from "./sidebar/SidebarThreadHeader";
 import { TooltipScrollDismissArea } from "./ui/tooltip";

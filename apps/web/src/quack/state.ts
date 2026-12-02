@@ -11,7 +11,7 @@ import { useClientSettings, useClientSettingsHydrated } from "../hooks/useSettin
 import { useEnvironments, usePrimaryEnvironmentId } from "../state/environments";
 import { useEnvironmentPresentation } from "../state/presentation";
 import { useEnvironmentQuery } from "../state/query";
-import { paperoThreadKey } from "./paperoThreads";
+import { paperoThreadKey } from "@t3tools/shared/paperoThreads";
 
 export const quackEnvironment = createQuackEnvironmentAtoms(connectionAtomRuntime);
 
