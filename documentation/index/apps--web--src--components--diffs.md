@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/diffs/
 
-- `AnnotatableCodeView.browser.test.tsx` (164)
-  ViewerProps L11-51 · file L57-76 · view L78-99 · click L101-107 · editor L109-113 · typeComment L115-123 · setup L125-163
-- `AnnotatableCodeView.tsx` (342)
-  DiffCommentAnnotationEntry L25-31 · DiffCommentAnnotationGroup L33-36 · DiffCommentLineAnnotation L38 · AnnotatableCodeViewHandle L39 · annotationSide L42-44 · appendAnnotationEntry L46-73 · AnnotatableCodeViewProps L75-107 · DiffSelectionContext L109-111 · AnnotatableCodeView L113-341
+- `AnnotatableCodeView.browser.test.tsx` (201)
+  ViewerProps L11-54 · file L61-81 · view L83-104 · click L106-112 · editor L114-118 · typeComment L120-128 · setup L130-200
+- `AnnotatableCodeView.tsx` (345)
+  DiffCommentAnnotationEntry L25-31 · DiffCommentAnnotationGroup L33-36 · DiffCommentLineAnnotation L38 · AnnotatableCodeViewHandle L39 · annotationSide L42-44 · appendAnnotationEntry L46-73 · AnnotatableCodeViewProps L75-107 · DiffSelectionContext L109-111 · AnnotatableCodeView L113-344
 - `DiffCommentAnnotation.browser.test.tsx` (92)
 - `DiffCommentAnnotation.tsx` (219)
   DiffCommentSecondaryAction L21-26 · DiffCommentAnnotationProps L28-47 · DiffCommentAnnotation L49-218
@@ -38,8 +38,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DiffFileTreeEntry L12-15 · toGitStatus L17-29 · diffFileTreeEntries L31-45 · diffFileTreeModel L46-73 · collectDirectoryPaths L75-86 · compareDiffFileTreeEntries L88-100 · pathDepth L102-104 · buildDiffFileTreeUpdates L106-135
 - `diffHeaderClick.ts` (24) — Controls own their actions; handling the chevron here too would toggle twice.
   getDiffHeaderClickAction L1-23
-- `useCodeViewFileReveal.test.ts` (189)
-  viewer L6-188
+- `useCodeViewFileReveal.test.ts` (225)
+  viewer L6-224
 - `useCodeViewFileReveal.ts` (182)
   FileRevealHandle L9-30 · expandPartialDiffToLine L31-53 · createCodeViewFileReveal L63-176 · useCodeViewFileReveal L178-181
 - `useCodeViewScrollRestore.test.ts` (82)

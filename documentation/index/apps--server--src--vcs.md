@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GitContractError L76-209 · CaptureIndexChange L211-225
 - `GitVcsDriver.ts` (2885)
   ExecuteGitInput L56-73 · ExecuteGitResult L75-81 · GitNothingToCommitError L83-94 · GitStatusDetails L96-110 · GitLocalStatusOptions L112-115 · GitRemoteStatusDetails L117-128 · GitPreparedCommitContext L130-133 · ExecuteGitProgress L135-144 · CreateWorktreeProgress L146-166 · CreateWorktreeOptions L168-180 · GitCommitProgress L182-193 · GitCommitOptions L195-203 · GitDeleteLocalBranchInput L205-209 · GitPushResult L211-218 · GitPushTarget L220-225 · GitRangeContext L227-231 · GitRenameBranchInput L233-238 · GitRenameBranchResult L240-242 · GitFetchRefInput L244-248 · GitResolveCommitInput L250-253 · GitResolveCommitResult L255-257 · GitRefreshCheckedOutBranchInput L259-264 · GitRefreshCheckedOutBranchResult L266-270 · GitEnsureRemoteInput L272-276 · GitFetchRemoteBranchInput L278-283 · GitFetchRemoteTrackingBranchInput L285-289 · GitFetchRemoteInput L291-295 · GitRemoteExistsInput L297-300 · GitRemoteBranchExistsInput L302-304 · GitResolveRemoteTrackingCommitInput L306-310 · +24 more
-- `GitVcsDriverCore.test.ts` (12169) — large file, probably generated
-- `GitVcsDriverCore.ts` (7954) — large file, probably generated
+- `GitVcsDriverCore.test.ts` (12177) — large file, probably generated
+- `GitVcsDriverCore.ts` (7969) — large file, probably generated
 - `VcsAutomaticFetchInterval.ts` (27)
   VcsAutomaticFetchInterval L10-13 · layer L15-26
 - `VcsDriver.ts` (151)

@@ -18,8 +18,8 @@ const SYSTEM_PROMPT = `You translate UI strings of a desktop code editor from En
 Input: a JSON object {key: value}. Output: ONLY the same JSON object with every value translated. No prose, no code fences.
 Rules:
 - Same keys, same order. Never change keys.
-- A value is either a string or an array (rich text). In arrays translate only the plain string items; keep every object item byte-identical (you may move object items to fit Italian word order). Inside objects, translate only string values under "c" (child text) and under "b" (branch labels); keep all other fields as is.
-- Keep placeholders exactly: {name}, {count}, and ICU syntax like {n, plural, one {...} other {...}} or {x, select, ...}: keep variable names, the words plural/select/selectordinal, the case keys (one, other, =0, yes...) and #; translate only the human text inside the cases.
+- A value is either a string or an array of parts. In an array, translate only the plain string items. Keep every non-string part byte-identical: a variable like ["count"], a plural or select like ["n", "plural", {"one": ..., "other": ...}] (keep the variable name, the word plural/select and the case keys such as one, other, =0, yes; translate only the strings in the case values, which are strings or arrays of parts), and objects like {"t": "code", "i": 1, "c": "..."}. You may move non-string parts to fit Italian word order. Inside objects, translate only string values under "c" (child text) and under "b" (branch labels); keep all other fields as is.
+- Never invent placeholders and never turn a variable into text.
 - Never translate URLs, file paths, code, commands, CLI flags, env vars, keyboard shortcuts (Cmd+K, Ctrl, Shift, Enter...), model or package names.
 - Keep leading/trailing spaces and punctuation the way the source has them.
 Style: simple, friendly Italian for beginners. Use the "tu" form. Short UI labels (imperative for buttons: "Salva", "Apri"). Avoid jargon when a common Italian word works.
@@ -34,81 +34,84 @@ const parseArgs = (argv) => ({
   limitBatches: Number(argv[argv.indexOf("--limit-batches") + 1]) || Infinity,
 });
 
-// Text lives in plain strings, array string items, strings under "c" (children) and branch labels in "b".
-const isText = (key, parentKey) => key === "c" || parentKey === "b";
-const textLeaves = (v, inText = true, key) => {
-  if (typeof v === "string") return inText ? [v] : [];
-  if (Array.isArray(v)) return v.flatMap((x) => textLeaves(x));
-  if (v && typeof v === "object")
-    return Object.entries(v).flatMap(([k, x]) => textLeaves(x, isText(k, key), k));
-  return [];
-};
-
-// Structure with text removed; array object items are sorted since Italian may reorder them.
-const skeleton = (v, inText = true, key) => {
-  if (typeof v === "string") return inText ? null : v;
-  if (Array.isArray(v))
-    return v
-      .filter((x) => typeof x !== "string")
-      .map((x) => JSON.stringify(skeleton(x)))
-      .sort();
-  if (v && typeof v === "object")
+// General Translation v12 entries: a string, or an array of parts. A part is text (a string),
+// a variable ["name"], a plural/select ["name", "plural", {case: string | parts}], or a rich-text
+// element {t, i, c, b} whose children "c" and branch labels "b" are text.
+// One walker for both uses: `text` handles a text string, `part` handles any non-text part.
+const walkValue = (v, text, part) =>
+  typeof v === "string"
+    ? text(v)
+    : Array.isArray(v)
+      ? v.map((x) => (typeof x === "string" ? text(x) : part(x)))
+      : part(v);
+const mapEntries = (obj, fn) => Object.fromEntries(Object.entries(obj).map(([k, x]) => [k, fn(x)]));
+const mapPart = (x, text, part) => {
+  const sub = (y) => walkValue(y, text, part);
+  if (Array.isArray(x)) {
+    const [name, kind, cases] = x;
+    return cases && typeof cases === "object" ? [name, kind, mapEntries(cases, sub)] : x;
+  }
+  if (x && typeof x === "object")
     return Object.fromEntries(
-      Object.entries(v).map(([k, x]) => [k, skeleton(x, isText(k, key), k)]),
+      Object.entries(x).map(([k, y]) => [
+        k,
+        k === "c"
+          ? sub(y)
+          : k === "b"
+            ? mapEntries(y, sub)
+            : k === "d"
+              ? mapPart(y, text, part)
+              : y,
+      ]),
     );
-  return v;
+  return x;
 };
 
-// Minimal ICU walk: returns "name" / "name,type,caseKeys" for each argument. Case bodies ({minute})
-// are text, not arguments, so a plain regex would flag translated plural words as broken placeholders.
-// shortcut: ignores ICU apostrophe escaping; no catalog entry uses it today.
-const icuArgs = (text) => {
-  const args = [];
-  let i = 0;
-  const readUntil = (stops) => {
-    const start = i;
-    while (i < text.length && !stops.includes(text[i])) i++;
-    return text.slice(start, i).trim();
-  };
-  const parseText = () => {
-    while (i < text.length && text[i] !== "}") text[i++] === "{" ? parseArg() : null;
-  };
-  const parseArg = () => {
-    const name = readUntil(",}");
-    if (text[i++] === "}") return args.push(name);
-    const type = readUntil(",}");
-    if (text[i++] === "}") return args.push(`${name},${type}`);
-    const keys = [];
-    while (i < text.length && text[i] !== "}") {
-      keys.push(readUntil("{}"));
-      if (text[i] === "{") (i++, parseText(), i++);
-    }
-    i++;
-    args.push(`${name},${type},${keys.filter(Boolean).sort()}`);
-  };
-  parseText();
-  return args.sort();
+const textLeaves = (v) => {
+  const out = [];
+  const part = (x) => mapPart(x, text, part);
+  const text = (s) => (out.push(s), s);
+  walkValue(v, text, part);
+  return out;
 };
 
-// ICU arguments, brace count and other T3 service names must survive translation.
+// JSON with sorted object keys: key order carries no meaning in a catalog entry.
+const stableJson = (v) =>
+  JSON.stringify(v, (_k, x) =>
+    x && typeof x === "object" && !Array.isArray(x)
+      ? Object.fromEntries(Object.entries(x).sort(([a], [b]) => a.localeCompare(b)))
+      : x,
+  );
+
+// Structure with text removed. Parts are sorted at every level since Italian may reorder them: in
+// the walked tree a parts array starts with null/array/object, a variable or plural with its name.
+const skeleton = (v) => {
+  const text = () => null;
+  const part = (x) => mapPart(x, text, part);
+  const norm = (x) => {
+    if (Array.isArray(x) && typeof x[0] !== "string")
+      return x
+        .filter((y) => y !== null)
+        .map((y) => stableJson(norm(y)))
+        .sort();
+    if (Array.isArray(x)) return x.length > 2 && x[2] ? [x[0], x[1], norm(x[2])] : x;
+    if (x && typeof x === "object") return mapEntries(x, norm);
+    return x;
+  };
+  return norm(walkValue(v, text, part));
+};
+
+// Other T3 service names must survive translation (placeholders are checked by the skeleton).
 const placeholderSignature = (v) => {
-  const texts = textLeaves(v);
-  const all = texts.join("\u0000");
+  const all = textLeaves(v).join("\u0000");
   // Other T3 services keep their name; only "T3 Code" becomes "Quack".
-  const services = all.match(/T3 (Connect|Chat)/g)?.length ?? 0;
-  return JSON.stringify([
-    texts.flatMap(icuArgs).sort(),
-    services,
-    all.split("{").length,
-    all.split("}").length,
-  ]);
+  return String(all.match(/T3 (Connect|Chat)/g)?.length ?? 0);
 };
 
 const entryProblem = (source, target) => {
   if (Array.isArray(source) !== Array.isArray(target) || typeof source !== typeof target)
     return "type changed";
-  if (JSON.stringify(skeleton(source)) !== JSON.stringify(skeleton(target)))
-    return "structure changed";
+  if (stableJson(skeleton(source)) !== stableJson(skeleton(target))) return "structure changed";
   if (placeholderSignature(source) !== placeholderSignature(target)) return "placeholders changed";
   return null;
 };
@@ -166,20 +169,30 @@ const parseReply = (raw) => {
   return JSON.parse(text);
 };
 
-// Retry once: a single bad batch is usually a model slip, twice means the prompt or input is wrong.
+// Keep the entries that pass and retry only the bad ones (smaller each time): one slip must not
+// throw away a whole batch of 150.
 const translateBatch = async (batch, label) => {
-  let last = [];
-  for (let attempt = 1; attempt <= 2; attempt++) {
+  const done = {};
+  let pending = Object.keys(batch);
+  for (let attempt = 1; attempt <= 3 && pending.length > 0; attempt++) {
+    const part = Object.fromEntries(pending.map((k) => [k, batch[k]]));
+    let problems = [];
     try {
-      const result = parseReply(await runClaude(batch));
-      last = batchProblems(batch, result);
-      if (last.length === 0) return result;
+      const result = parseReply(await runClaude(part));
+      problems = batchProblems(part, result);
+      const bad = new Set(problems.map((p) => p.split(":")[0]));
+      for (const k of pending) if (!bad.has(k) && k in result) done[k] = result[k];
     } catch (error) {
-      last = [String(error.message ?? error).slice(0, 500)];
+      problems = [String(error.message ?? error).slice(0, 500)];
     }
-    console.warn(`${label} attempt ${attempt} failed:\n  ${last.slice(0, 10).join("\n  ")}`);
+    pending = pending.filter((k) => !(k in done));
+    if (pending.length > 0)
+      console.warn(
+        `${label} attempt ${attempt}: ${pending.length} left\n  ${problems.slice(0, 5).join("\n  ")}`,
+      );
   }
-  throw new Error(`${label} failed twice`);
+  if (pending.length > 0) console.warn(`${label}: gave up on ${pending.length} keys`);
+  return done;
 };
 
 const chunk = (list, size) =>

@@ -91,7 +91,7 @@ function DuckPicker() {
           <button
             key={duck}
             type="button"
-            aria-label={gt("Duck {number}", { number: index + 1 })}
+            aria-label={gt`Duck ${{ number: index + 1 }}`}
             aria-pressed={prefs.duck === duck}
             onClick={() => setPrefs((current) => ({ ...current, duck }))}
             className={cn(

@@ -45,8 +45,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Which API L5-21 · Writing strings L23-30 · What stays English L32-34 · Dates and numbers L36-38 · Regenerating catalogs L40-46
 - `15_testing.md` (61) — Testing
   What to test L5-13 · Waiting for work L15-25 · Web browser tests L27-44 · Scenarios L46-60
-- `16_performance-regressions.md` (157) — Performance regression checks
-  Wire and payload budgets L22-45 · Server process metrics L47-63 · Client switch metrics L65-107 · Mobile switch metrics L109-138 · Persistence and background work invariants L140-147 · Mobile looping animations L149-156
+- `16_performance-regressions.md` (170) — Performance regression checks
+  Wire and payload budgets L22-45 · Server process metrics L47-63 · Client switch metrics L65-107 · Mobile switch metrics L109-151 · Persistence and background work invariants L153-160 · Mobile looping animations L162-169
 - `17_scripts.md` (26) — Scripts
   Rules L5-21 · Exceptions L23-25
 - `adding-a-provider.md` (7) — Adding a provider
@@ -69,14 +69,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## docs/user/
 
-- `README.md` (115) — T3 Code User Guide
-  How T3 Code works L5-7 · Core concepts L9-15 · Prerequisites and expectations L17-24 · Quickstart L26-33 · Documentation index L35 · Getting started L37-42 · Everyday workflow L44-55 · Workspace tools & media L57-66 · Projects, automation & customization L68-77 · Providers L79-91 · Remote, mobile & integrations L93-102 · Operations, monitoring & admin L104-114
+- `README.md` (116) — T3 Code User Guide
+  How T3 Code works L5-7 · Core concepts L9-15 · Prerequisites and expectations L17-24 · Quickstart L26-33 · Documentation index L35 · Getting started L37-42 · Everyday workflow L44-55 · Workspace tools & media L57-66 · Projects, automation & customization L68-78 · Providers L80-92 · Remote, mobile & integrations L94-103 · Operations, monitoring & admin L105-115
 - `activity-log.md` (39) — Activity log
   Inspect tool calls L5-9 · Hide tool calls L11-22 · Screen reader announcements L24-32 · Screen reader window title L34-38
 - `appearance.md` (92) — Appearance and themes
   Switch themes and appearance L5-11 · Composer context L13-15 · Math L17-23 · Motion L25-27 · Custom themes L29-31 · Custom CSS L33-40 · Ask an agent L42-44 · Environment themes L46-58 · Publish a theme L60-79 · Background image L81-91
-- `background-service.md` (94) — Running T3 Code in the background
-  Manage the service L5-21 · Local network access L23-25 · Configure the service environment L27-37 · Platform support L39-45 · Keep the server responsive under memory pressure (Linux) L47-64 · Troubleshooting L66-78 · Reclaim database space L80-93
+- `background-service.md` (103) — Running T3 Code in the background
+  Manage the service L5-21 · Local network access L23-25 · Configure the service environment L27-37 · Platform support L39-45 · Keep the server responsive under memory pressure (Linux) L47-73 · Troubleshooting L75-87 · Reclaim database space L89-102
 - `browser-import.md` (18) — Import browser sessions
   Import a profile L5-11 · Platform notes L13-17
 - `browser.md` (32) — Built-in browser
@@ -146,8 +146,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Set up Pi L5-12 · Features and extensions L14-19 · Permission modes L21-27 · Troubleshooting L29-33
 - `question-attachments.md` (15) — Files in question answers
   Behavior and limits L8-14
-- `remote-access.md` (102) — Remote access
-  T3 Connect (recommended) L5-11 · Approve new devices L13-15 · More machines with T3 Chat L17-19 · Pair over a LAN or private network L21-26 · Reach one machine several ways L28-30 · Tailscale HTTPS L32-37 · Balance new threads across machines L39-41 · Desktop-managed SSH L43-49 · Browser on a remote environment L51-60 · Browser host setup L62-70 · Link another environment L72-81 · Read a linked machine's threads L83-85 · Manage or revoke access L87-93 · Desktop app as a remote only L95-97 · Troubleshooting L99-101
+- `remote-access.md` (116) — Remote access
+  T3 Connect (recommended) L5-11 · Approve new devices L13-15 · More machines with T3 Chat L17-19 · Pair over a LAN or private network L21-26 · Reach one machine several ways L28-30 · Tailscale HTTPS L32-37 · Balance new threads across machines L39-41 · Desktop-managed SSH L43-49 · Browser on a remote environment L51-60 · Browser host setup L62-70 · Link another environment L72-81 · Read a linked machine's threads L83-85 · Continue a thread on another machine L87-99 · Manage or revoke access L101-107 · Desktop app as a remote only L109-111 · Troubleshooting L113-115
 - `secrets-1password-connect.md` (28) — 1Password Connect on a remote server
   Set it up L5-11 · Verify L13-21 · Notes L23-27
 - `secrets-1password-service-account.md` (26) — 1Password service account on a remote server
@@ -174,6 +174,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   What migrates L5-8 · Continuing a migrated thread L10-12 · Keeping a recovery copy L14-38
 - `thread-sidebar.md` (97) — Working with threads
   Start a thread L5-9 · Start without a project L11-17 · Start in the background and multi-model runs L19-22 · Sidebar layout and organization L24-30 · Working section (beta) L32-36 · Group threads by project (beta) L38-40 · Settle, snooze, and archive L42-50 · Settlement rules and hooks L52-58 · Snooze options L60-62 · Link a pull request L64-66 · Find and reference work L68-71 · Usage limits, subagents, and thread details L73-78 · Open a thread beside the one you are in L80-87 · Side chats L89-96
+- `tools.md` (80) — MCP servers and skills
+  MCP servers L13-49 · Skills L51-55 · Per project L57-79
 - `triage.md` (21) — Triage an issue
   In the app L5-7 · In a terminal L9-20
 - `updating.md` (54) — Updating T3 Code

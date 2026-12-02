@@ -1099,7 +1099,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
       : `${baseAccessibilityLabel}, ${hostPressure.title}`;
   // Quack: the unread dot replaces the Done label, so speak it first, like Mail.
   const rowAccessibilityLabel = isUnread
-    ? `${gt("Unread", { $context: "thread has a reply the user has not seen" })}, ${hostPressureAccessibilityLabel}`
+    ? `${gt({ context: "thread has a reply the user has not seen" })`Unread`}, ${hostPressureAccessibilityLabel}`
     : hostPressureAccessibilityLabel;
 
   const visitThread = useAtomCommand(threadEnvironment.visit, { reportFailure: false });
@@ -1623,24 +1623,24 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
         ? undefined
         : mailSwipe.leading === "mark-read"
           ? {
-              accessibilityLabel: gt("Mark {title} as read", { title: thread.title }),
+              accessibilityLabel: gt`Mark ${{ title: thread.title }} as read`,
               icon: "envelope.open" as const,
-              label: gt("Read", { $context: "swipe action that marks a thread as read" }),
+              label: gt({ context: "swipe action that marks a thread as read" })`Read`,
               onPress: handleToggleRead,
             }
           : {
-              accessibilityLabel: gt("Mark {title} as unread", { title: thread.title }),
+              accessibilityLabel: gt`Mark ${{ title: thread.title }} as unread`,
               icon: "envelope.badge" as const,
-              label: gt("Unread", { $context: "swipe action that marks a thread as unread" }),
+              label: gt({ context: "swipe action that marks a thread as unread" })`Unread`,
               onPress: handleToggleRead,
             },
     [gt, handleToggleRead, mailSwipe.leading, thread.title],
   );
   const moreSwipeAction = useMemo(
     () => ({
-      accessibilityLabel: gt("More actions for {title}", { title: thread.title }),
+      accessibilityLabel: gt`More actions for ${{ title: thread.title }}`,
       icon: "ellipsis" as const,
-      label: gt("More", { $context: "swipe action that opens more thread actions" }),
+      label: gt({ context: "swipe action that opens more thread actions" })`More`,
       tone: "secondary" as const,
       menu: {
         actions: [
@@ -1672,27 +1672,23 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
     ],
   );
   const swipeAccessibilityHint = !canSwipe
-    ? gt("Opens the thread")
+    ? gt`Opens the thread`
     : !mailSwipe.delete
       ? secondaryAction === null
         ? primaryAction.swipeHint
         : primaryAction.swipeSnoozeHint
       : mailSwipe.leading === "mark-read"
-        ? gt(
-            "Opens the thread. Swipe left to delete or for more actions. Swipe right to mark as read.",
-          )
+        ? gt`Opens the thread. Swipe left to delete or for more actions. Swipe right to mark as read.`
         : mailSwipe.leading === "mark-unread"
-          ? gt(
-              "Opens the thread. Swipe left to delete or for more actions. Swipe right to mark as unread.",
-            )
-          : gt("Opens the thread. Swipe left to delete or for more actions.");
+          ? gt`Opens the thread. Swipe left to delete or for more actions. Swipe right to mark as unread.`
+          : gt`Opens the thread. Swipe left to delete or for more actions.`;
   // VoiceOver users reach the swipe actions here.
   const swipeAccessibilityActions = [
     ...(mailSwipe.delete
       ? [
           {
             name: "delete",
-            label: gt("Delete", { $context: "verb, swipe action that deletes a thread" }),
+            label: gt({ context: "verb, swipe action that deletes a thread" })`Delete`,
           },
         ]
       : []),
@@ -1874,7 +1870,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   };
   const rowAccessibility = selecting
     ? {
-        accessibilityHint: gt("Selects or deselects the thread"),
+        accessibilityHint: gt`Selects or deselects the thread`,
         accessibilityState: { selected: checked },
       }
     : { accessibilityHint: swipeAccessibilityHint, accessibilityState: { selected } };

@@ -6,7 +6,7 @@ import { WorkspaceExtraTab } from "./WorkspaceExtraTab";
 import { WorkspaceSettingsList } from "../../settings/SettingsRouteScreen";
 import { WorkspaceSectionToolbar } from "./WorkspaceSectionToolbar";
 import { useNavigation } from "@react-navigation/native";
-import { useGT, useMessages } from "gt-react-native";
+import { part, plural, useGT, useMessages } from "gt-react-native";
 import { use } from "react";
 import { View, useWindowDimensions } from "react-native";
 import { useKeyboardState } from "react-native-keyboard-controller";
@@ -143,7 +143,13 @@ function WorkspaceRootContent() {
   const selectionCount = useThreadSelectionCount();
   const selectionTitle =
     selectionCount !== null && !settingsOpen && state.selectedTab === "threads"
-      ? gt("{count, plural, one {# selected} other {# selected}}", { count: selectionCount })
+      ? gt`${plural(
+          { count: selectionCount },
+          {
+            one: part`${{ count: selectionCount }} selected`,
+            other: part`${{ count: selectionCount }} selected`,
+          },
+        )}`
       : null;
 
   return (
@@ -165,7 +171,9 @@ function WorkspaceRootContent() {
                 ? gt`Settings`
                 : enabled.length
                   ? m(TAB_TITLES[state.selectedTab])
-                  : gt({ context: "screen title when every navigation tab is hidden" })`Navigation`),
+                  : gt({
+                      context: "screen title when every navigation tab is hidden",
+                    })`Navigation`),
             headerShown: true,
             headerTransparent: NATIVE_LIQUID_GLASS_SUPPORTED,
             headerStyle: NATIVE_LIQUID_GLASS_SUPPORTED

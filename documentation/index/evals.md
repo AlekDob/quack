@@ -15,8 +15,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `README.md` (385) — MCP tool use
   Run L7-21 · Add a case L23-33 · Device manager cases L35-81 · Results L83-129 · Threads vs tasks cases L131-143 · Secrets cases L145-225 · Results L227-244 · Browser routing cases L246-291 · File links cases L293-297 · Results L299-310 · PR tools vs raw CLIs L312-329 · Results L331-367 · Where T3's text lives L369-375 · Templates L377-384
-- `backgroundWait.ts` (155) — @effect-diagnostics nodeBuiltinImport:off
-  makeBackgroundWait L51-153 · BackgroundWait L154
+- `backgroundWait.ts` (161) — @effect-diagnostics nodeBuiltinImport:off
+  makeBackgroundWait L52-159 · BackgroundWait L160
 - `compare-arms.ts` (194) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off
   Usage L43 · Call L44 · Row L45-56 · Stats L105-116
 - `device-grading.ts` (1089)

@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `accessibilityAnnouncements.ts` (41) — Alternating atomic live regions allow repeated user actions to be announced, as in VS Code aria.ts.
   announceSidebarVisibility L9-40
-- `addProjectToMachine.ts` (214)
-  COPYABLE_FILE_MAX_BYTES L25-27 · COPIED_FILES_MAX_COUNT L28 · isDefaultCopiedFile L33-36 · AddProjectToMachineInput L38-48 · failureMessage L50-58 · waitForClone L59-78 · ProjectFileCopy L80-89 · setFileCopy L94-101 · useProjectFileCopy L102-104 · dismissProjectFileCopy L106-114 · addProjectToMachine L115-213
+- `addProjectToMachine.ts` (226)
+  COPYABLE_FILE_MAX_BYTES L25-27 · COPIED_FILES_MAX_COUNT L28 · isDefaultCopiedFile L33-36 · AddProjectToMachineInput L38-48 · failureMessage L50-58 · waitForClone L59-84 · ProjectFileCopy L86-95 · setFileCopy L100-107 · useProjectFileCopy L108-110 · dismissProjectFileCopy L112-119 · addProjectToMachine L120-225
 - `annotationStroke.ts` (73) — Same geometry as apps/desktop/src/preview/AnnotationStroke.ts: the preview preload bundle
   StrokeGeometry L10-20 · startStroke L22-34 · addStrokePoint L35-58 · openStrokePath L60-63 · strokeBounds L65-72
 - `announce.browser.test.ts` (86)

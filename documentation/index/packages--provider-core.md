@@ -72,8 +72,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `managedProvider.ts` (610)
   ProviderSnapshotState L27-33 · withUsageLimits L35-47 · keepKnownLatestVersion L48-58 · DeferringFailedCheck L66-68 · UsageLimitsProbeResult L70-79 · unpackUsageLimitsProbe L81-86 · makeManagedServerProvider L88-609
 - `mcpSession.test.ts` (31)
-- `mcpSession.ts` (51) — Sent by MCP clients that cannot defer tools themselves. `"deferred"` lists a core set plus
-  MCP_TOOL_EXPOSURE_HEADER L10 · McpToolExposureMode L12 · parseMcpToolExposureMode L14-19 · McpProviderSessionConfig L21-34 · withAgentDeviceEnvironment L36-50
+- `mcpSession.ts` (81) — Sent by MCP clients that cannot defer tools themselves. `"deferred"` lists a core set plus
+  MCP_TOOL_EXPOSURE_HEADER L15 · McpToolExposureMode L17 · parseMcpToolExposureMode L19-30 · McpProviderSessionTools L31-41 · EMPTY_MCP_PROVIDER_SESSION_TOOLS L43-47 · McpProviderSessionConfig L49-64 · withAgentDeviceEnvironment L66-80
 - `mcpToolPresentation.test.ts` (24)
 - `mcpToolPresentation.ts` (71)
   normalizeMcpText L4-8 · normalizeMcpHttpUrl L10-20 · mcpToolPresentation L22-70
@@ -83,8 +83,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `notification.ts` (254)
   NotificationOutcome L10 · BackgroundWork L12-19 · BackgroundWorkReport L21 · reportLabel L25-36 · outcomeVerb L45-57 · combinedOutcome L59-66 · exitSuffix L68-72 · namedReport L74-79 · groupVerb L83-94 · joinNames L96-99 · reportsSummary L101-134 · reportsSource L136-151 · backgroundWorkNotification L153-155 · backgroundWorkNotification L156-158 · backgroundWorkNotification L159-170 · delegatedTaskReport L172-189 · delegatedCompletionNotification L191-227 · notificationTurnItem L229-253
 - `orchestrationInstructions.test.ts` (108)
-- `orchestrationInstructions.ts` (160) — Codex truncates entries over 4,000 bytes; keep each section self-contained and below that limit.
-  t3CodeOrchestrationSections L5-30 · T3_CODE_ORCHESTRATION_INSTRUCTIONS L32-35 · T3_CODE_BROWSER_TOOL_INSTRUCTIONS L37-42 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS L56-58 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS_WITH_TOOL_SEARCH L59-61 · T3AcpInstructionState L78-85 · t3AcpPromptWithInstructions L86-118 · prependT3OrchestrationInstructions L125-129 · t3OrchestrationPrompt L130-152 · t3OrchestrationSystemPrompt L154-159
+- `orchestrationInstructions.ts` (161) — Codex truncates entries over 4,000 bytes; keep each section self-contained and below that limit.
+  t3CodeOrchestrationSections L5-31 · T3_CODE_ORCHESTRATION_INSTRUCTIONS L33-36 · T3_CODE_BROWSER_TOOL_INSTRUCTIONS L38-43 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS L57-59 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS_WITH_TOOL_SEARCH L60-62 · T3AcpInstructionState L79-86 · t3AcpPromptWithInstructions L87-119 · prependT3OrchestrationInstructions L126-130 · t3OrchestrationPrompt L131-153 · t3OrchestrationSystemPrompt L155-160
 - `pathExpansion.ts` (19) — @effect-diagnostics nodeBuiltinImport:off
   expandHomePath L5-12 · expandHomeVariable L16-18
 - `processGroup.test.ts` (44) — @effect-diagnostics nodeBuiltinImport:off

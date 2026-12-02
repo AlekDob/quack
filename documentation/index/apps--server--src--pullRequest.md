@@ -10,17 +10,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `PullRequestProviderRegistry.ts` (36)
   PullRequestProviderRegistry L9-15 · fromProviders L17-27 · make L28-31 · layer L33-35
-- `PullRequestReadCache.test.ts` (272)
+- `PullRequestReadCache.test.ts` (274)
 - `PullRequestReadCache.ts` (266)
   ReadError L40 · Read L47-71 · PullRequestReadCache L73-83 · make L85-208 · pruneExpiredEntryFiles L209-235 · layer L237-265
 - `PullRequestReviewGuideService.test.ts` (663)
   Repositories L230-233
 - `PullRequestReviewGuideService.ts` (539)
   PullRequestReviewGuideService L44-57 · layer L538
-- `PullRequestService.test.ts` (5687)
-  project L45-78 · changeRequest L80-98 · hostedChangeRequest L100-271 · unusable L273-280 · makeService L323-650 · batchedChangeRequest L652-4591
-- `PullRequestService.ts` (4338)
-  PullRequestMergeEvent L107-109 · PullRequestReading L111-114 · supersedesReading L116-123 · PullRequestError L170 · CredentialRef L177 · PullRequestService L179-328 · SupportedProject L361-371 · WorkspaceProjects L373-385 · RepositoryBatch L391-397 · ListCursor L399-401 · parseListCursor L406-416 · listCursorKey L418-422 · nextListCursor L423-435 · listCursorAt L437-450 · isProviderUnusable L452-454 · UnavailableRequirementOf L456-458 · unavailableRequirement L460-467 · providerDetail L469-475 · toPullRequestErrorWith L477-497 · withRateLimitBackoff L499-696 · rankFilterOptions L704-746 · httpRemoteHost L752-763 · isHeadSha L764-769 · make L775-4335 · layer L4337
+- `PullRequestService.test.ts` (5762)
+  project L46-79 · changeRequest L81-99 · hostedChangeRequest L101-272 · unusable L274-281 · makeService L324-651 · batchedChangeRequest L653-4666
+- `PullRequestService.ts` (4357)
+  PullRequestMergeEvent L107-109 · PullRequestReading L111-114 · supersedesReading L116-123 · PullRequestError L170 · CredentialRef L177 · PullRequestService L179-328 · SupportedProject L361-371 · WorkspaceProjects L373-385 · RepositoryBatch L391-397 · ListCursor L399-401 · parseListCursor L406-416 · listCursorKey L418-422 · nextListCursor L423-435 · listCursorAt L437-450 · isProviderUnusable L452-454 · UnavailableRequirementOf L456-458 · unavailableRequirement L460-467 · providerDetail L469-475 · toPullRequestErrorWith L477-497 · withRateLimitBackoff L499-696 · rankFilterOptions L704-746 · httpRemoteHost L752-763 · isHeadSha L764-769 · make L775-4354 · layer L4356
 - `PullRequestWatchService.test.ts` (318)
   makeProject L32-56 · makeThread L58-76 · makeLink L78-108 · HarnessOptions L110-116
 - `PullRequestWatchService.ts` (192)

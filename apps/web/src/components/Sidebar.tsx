@@ -3740,11 +3740,14 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                               className={cn("size-4 shrink-0", !collapsed && "rotate-180")}
                             />
                             {collapsed
-                              ? gt(
-                                  "{count, plural, one {Show {count} delegated task} other {Show {count} delegated tasks}}",
+                              ? gt`${plural(
                                   { count: children.length },
-                                )
-                              : gt("Hide delegated tasks")}
+                                  {
+                                    one: part`Show ${{ count: children.length }} delegated task`,
+                                    other: part`Show ${{ count: children.length }} delegated tasks`,
+                                  },
+                                )}`
+                              : gt`Hide delegated tasks`}
                           </button>
                         </li>,
                       );

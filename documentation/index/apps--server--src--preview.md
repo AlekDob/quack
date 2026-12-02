@@ -33,10 +33,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PreviewTunnel.test.ts` (297)
 - `PreviewTunnel.ts` (218) — Carries a remote desktop's preview traffic to this machine's loopback ports, one TCP
   PREVIEW_TUNNEL_PORT_REFUSED_HEADER L27-28 · PREVIEW_TUNNEL_DISABLED_HEADER L29 · PreviewTunnelPortRefusedError L33-40 · PreviewTunnelDisabledError L42-49 · PreviewTunnelConnectError L51-58 · PreviewTunnel L60-78 · layer L124 · routeLayer L217
-- `ServerBrowser.test.ts` (4873) — @effect-diagnostics-next-line nodeBuiltinImport:off - Playwright download mocks perform real file operations o
+- `ServerBrowser.test.ts` (4916) — @effect-diagnostics-next-line nodeBuiltinImport:off - Playwright download mocks perform real file operations o
   makeFrame L87-95 · makeSession L105-166 · fileChooserElement L168-178 · makeContext L180-319 · makeEncoderPage L320-392
-- `ServerBrowser.ts` (3933) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
-  ServerBrowserTabNotFoundError L268-275 · ServerBrowserDownloadsCleanupError L286-293 · ServerBrowserLaunchError L295-302 · ServerBrowserViewerOutput L304-362 · ServerBrowserViewer L364-367 · ProfileReporter L369 · ServerBrowser L371-407 · ViewerState L409-428 · EncoderWindow L430-438 · Recording L440-445 · DialogResponse L447-453 · PendingDialog L455-462 · ServerTab L464-543 · ServerDownload L545-554 · layer L3932
+- `ServerBrowser.ts` (3934) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
+  ServerBrowserTabNotFoundError L270-277 · ServerBrowserDownloadsCleanupError L288-295 · ServerBrowserLaunchError L297-304 · ServerBrowserViewerOutput L306-364 · ServerBrowserViewer L366-369 · ProfileReporter L371 · ServerBrowser L373-409 · ViewerState L411-430 · EncoderWindow L432-440 · Recording L442-447 · DialogResponse L449-455 · PendingDialog L457-464 · ServerTab L466-545 · ServerDownload L547-556 · layer L3933
 - `ServerBrowserContexts.test.ts` (485) — @effect-diagnostics nodeBuiltinImport:off - Hands a real file on disk to a real desktop browser.
 - `ServerBrowserContexts.ts` (352) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off -- Owns Playwright resources and their idle timer o
   CdpSession L19-26 · Options L54-71 · presentAsChrome L127-134 · ServerBrowserContexts L136-351

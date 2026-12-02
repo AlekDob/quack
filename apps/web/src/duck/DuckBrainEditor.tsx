@@ -163,7 +163,7 @@ function VersionItems(props: {
   const label = useVersionLabel();
   if (props.versions === null) {
     return (
-      <div role="status" aria-label={gt("Loading versions")} className="grid gap-1 p-1">
+      <div role="status" aria-label={gt`Loading versions`} className="grid gap-1 p-1">
         <Skeleton className="h-7 w-32" />
         <Skeleton className="h-7 w-32" />
       </div>
@@ -190,7 +190,7 @@ function useVersionLabel() {
   return (at: string) => {
     const date = new Date(at);
     const time = date.toLocaleTimeString(locale, { hour: "2-digit", minute: "2-digit" });
-    if (date.toDateString() === new Date().toDateString()) return gt("today {time}", { time });
+    if (date.toDateString() === new Date().toDateString()) return gt`today ${{ time }}`;
     return `${date.toLocaleDateString(locale, { day: "numeric", month: "short" })} ${time}`;
   };
 }

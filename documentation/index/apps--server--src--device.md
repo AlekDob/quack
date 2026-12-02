@@ -26,7 +26,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DeviceHubProxy.ts` (271) — Loopback-only hubs expose shell execution or unauthenticated actions.
   upstreamWebSocketConstructor L89-99 · layer L270
 - `DeviceMultiHost.test.ts` (159)
-- `DeviceService.test.ts` (2474)
+- `DeviceService.test.ts` (2475)
 - `DeviceService.ts` (1724)
   DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L142-145 · DeviceReadiness L147-149 · DeviceAgentReadiness L151-154 · DeviceHostAmbiguousError L159-166 · DeviceOnOtherHostError L168-175 · DeviceService L177-270 · ServiceState L272-274 · AgentDeviceLaunchers L276-285 · makeWithHosts L287-1285 · make L1286-1708 · layer L1710-1713 · stateStream L1715-1723
 - `DeviceToolchain.test.ts` (100)

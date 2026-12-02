@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/platform/
 
-- `capabilities.ts` (96)
-  PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-23 · CloudSessionIdentity L24-26 · CloudSession L28-34 · RelayDeviceIdentity L36-47 · AnalyticsDevice L48-52 · ClientPresentation L54-59 · PrimaryEnvironmentAuth L61-66 · SshEnvironmentGateway L68-95
+- `capabilities.ts` (98)
+  PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-25 · CloudSessionIdentity L26-28 · CloudSession L30-36 · RelayDeviceIdentity L38-49 · AnalyticsDevice L50-54 · ClientPresentation L56-61 · PrimaryEnvironmentAuth L63-68 · SshEnvironmentGateway L70-97
 - `hostYield.ts` (12) — Effect's own yield resumes through `setImmediate` where the host defines it and a
   yieldToHostTimer L7-11
 - `index.ts` (11) — Flat so consumers' inferred types can name it.
@@ -17,8 +17,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TestCacheDecodeError L30-123
 - `orchestrationCache.ts` (53) — Older caches may contain human turns that bypassed server history budgets.
   ORCHESTRATION_CACHE_SCHEMA_VERSION L12-13 · ORCHESTRATION_THREAD_CACHE_SCHEMA_VERSION L14-19 · ShellCacheOrigin L20-27 · ShellCacheOrigin L28 · StoredOrchestrationShellSnapshot L30-35 · StoredOrchestrationThreadSnapshot L37-45 · decodeOrDiscardOrchestrationCache L47-52
-- `persistence.ts` (158)
-  CachedShellSnapshot L21-23 · ConnectionPersistenceError L25-50 · ConnectionTargetStore L52-58 · ConnectionRegistrationStore L60-85 · EnvironmentCacheStore L87-149 · EnvironmentOwnedDataCleanup L151-157
+- `persistence.ts` (159)
+  CachedShellSnapshot L21-23 · ConnectionPersistenceError L25-50 · ConnectionTargetStore L52-58 · ConnectionRegistrationStore L60-86 · EnvironmentCacheStore L88-150 · EnvironmentOwnedDataCleanup L152-158
 - `shellCacheEncoding.test.ts` (252)
 - `shellCacheEncoding.ts` (78)
   makeStoredShellSnapshotEncoder L32-77

@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/scripts/
 
-- `acp-mock-agent.ts` (2331) — @effect-diagnostics nodeBuiltinImport:off
-  promptIdFromRequestMeta L149-158 · writeJsonRpcNotification L160-170 · configOptions L172-376 · modelConfigOptionsFor L378-388 · availableModels L390-405 · modeState L442-449 · modelState L469-480 · emitGrokKillTaskScenario L482-545
+- `acp-mock-agent.ts` (2341) — @effect-diagnostics nodeBuiltinImport:off
+  promptIdFromRequestMeta L151-160 · writeJsonRpcNotification L162-172 · configOptions L174-378 · modelConfigOptionsFor L380-390 · availableModels L392-407 · modeState L444-451 · modelState L471-482 · emitGrokKillTaskScenario L484-547
 - `acp-replay-agent.ts` (330) — @effect-diagnostics nodeBuiltinImport:off
   ReplayEntry L6-12 · ReplayTranscript L14-17 · LogicalFrame L19-25 · JsonRpcMessage L27-35 · resumedCursor L58-72 · writeStatus L83-96 · stableStringify L98-110 · expandExpectedString L112-114 · matchesExpected L116-149 · stopWithFailure L151-165 · send L167-169 · pendingClientRequestId L171-176 · logicalIncoming L178-198 · materializeInbound L200-207 · inboundMessage L209-247 · flushInbound L248-280 · handleMessage L282-312
 - `acp-thread-spawn-helper.c` (38)

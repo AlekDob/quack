@@ -55,8 +55,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   issueTrackerEnvironment L5
 - `issues.ts` (109)
   issueEnvironment L21 · useLinkedIssueDetail L31-42 · useSidebarLinkedIssueState L46-76 · useIssueList L81-95 · refreshIssueLists L96-98 · useIssueFilterCandidates L106-108
-- `linkedThreadView.ts` (287)
-  useLinkedThreadOpener L29-83 · TabKey L85-93 · useLinkedThreadView L131-155 · AddEnvironmentPrefill L156-160 · addEnvironmentPrefillAtom L162-164 · LinkedEnvironmentConnectState L166-172 · useConnectLinkedEnvironment L186-277 · linkedThreadItemSource L278-286
+- `linkedThreadView.ts` (288)
+  useLinkedThreadOpener L29-83 · TabKey L85-93 · useLinkedThreadView L131-155 · AddEnvironmentPrefill L156-160 · addEnvironmentPrefillAtom L162-164 · LinkedEnvironmentConnectState L166-172 · useConnectLinkedEnvironment L186-278 · linkedThreadItemSource L279-287
 - `managedPolicy.test.ts` (46)
 - `managedPolicy.ts` (77) — The policy an environment's administrator applies, or undefined when it is unmanaged.
   useManagedPolicy L10-15 · usePrimaryManagedPolicy L17-24 · firstManagedDenial L25-36 · managedTelemetryOffMessage L37-48 · ManagedInstanceLocks L50-60 · managedInstanceLocks L61-76
@@ -102,9 +102,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   summary L86-104
 - `pullRequests.ts` (837)
   ObservedPullRequestSummary L52-56 · compareSummaries L58-65 · newestPullRequestSummary L67-76 · newestDisplayedPullRequestSummary L77-92 · pullRequestListEntryToSummary L94-115 · pullRequestSummaryKey L116-123 · newestPullRequestObservation L125-157 · ObservedPullRequestChecks L159-171 · PullRequestObservations L172-175 · observePullRequestChecks L186-197 · observePullRequestMetadata L199-213 · observedPullRequestSummary L221-232 · recordObservation L234-243 · observePullRequestSummary L245-256 · snapshotStorage L257-264 · ListAnswerStorage L266 · readListScope L297-305 · sweepLegacySnapshots L306-322 · rememberPullRequestListAnswer L323-371 · restorePullRequestList L372-396 · restoredPullRequestList L398-402 · filesViewedAnswerKey L409-419 · subscribePullRequestFilesViewedAnswers L421-435 · pullRequestEnvironment L436-506 · linkedPullRequestDetailAtom L508-520 · threadPullRequestLinkToSummary L522-539 · savedPullRequestKey L541-548 · observedPullRequestTitle L570-581 · useSharedPullRequestSummary L582-601 · pullRequestStackAtom L602-605 · +12 more
+- `queries.branches.browser.test.tsx` (69)
+  pageAtom L31-37 · Refs L39-68
 - `queries.filesystem.test.ts` (189)
-- `queries.ts` (532)
-  useDebouncedValue L92-112 · useThreadSearch L113-179 · vcsRefPageAtom L181-192 · usePaginatedBranches L206-287 · ProjectPathSearchTarget L289-292 · areProjectPathSearchTargetsEqual L294-305 · useProjectPathSearch L307-362 · useComposerPathSearch L364-374 · ProjectContentSearchTarget L376-383 · useProjectContentSearch L385-460 · useCheckpointDiff L462-504 · TurnItemDetailSource L505-509 · useTurnItemDetail L511-531
+- `queries.ts` (547)
+  useDebouncedValue L92-112 · useThreadSearch L113-179 · vcsRefPageAtom L181-192 · usePaginatedBranches L206-302 · ProjectPathSearchTarget L304-307 · areProjectPathSearchTargetsEqual L309-320 · useProjectPathSearch L322-377 · useComposerPathSearch L379-389 · ProjectContentSearchTarget L391-398 · useProjectContentSearch L400-475 · useCheckpointDiff L477-519 · TurnItemDetailSource L520-524 · useTurnItemDetail L526-546
 - `query.ts` (108)
   EnvironmentQueryView L15-23 · formatEnvironmentQueryError L25-34 · queryUpdatedAt L36-42 · useEnvironmentQuery L44-63 · useEnvironmentQuerySelector L64-69 · QueryResultAtom L71 · queryIsNewerAtom L76-88 · useEnvironmentQueryIsNewer L90-99 · useEnvironmentQueryRefresh L100-107
 - `relay.ts` (7)
@@ -142,6 +144,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   summary L47-162
 - `terminalSessions.ts` (323)
   TerminalMetadataIndex L37-41 · knownSession L57-78 · terminalMetadataIndex L80-95 · selectKnownTerminalSessions L97-135 · attachedTerminalSessionAtom L198-204 · knownTerminalSessionsAtom L223-228 · useKnownTerminalSessions L230-240 · TerminalDrawerSessions L242-245 · useTerminalDrawerSessions L267-274 · useThreadRunningTerminalIds L276-284 · useTerminalLabelsByThreadKey L301-322
+- `threadHandoff.ts` (44) — Whether `environmentId` offers links and this client may move its threads over one.
+  threadHandoffEnvironment L10-12 · canMoveThreadsAtom L13-20 · readCanMoveThreads L22-29 · threadHandoffDialogThreadAtom L30-33 · openThreadHandoffDialog L35-39 · dismissedThreadHandoffsAtom L40-43
 - `threads.test.ts` (170)
   Status L22 · shell L23-28 · detail L29-64 · makeHarness L66-169
 - `threads.ts` (138)

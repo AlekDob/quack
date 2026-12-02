@@ -7666,6 +7666,17 @@
   "90ed733a01d81862": ["No hay hilos activos en ", ["project"]],
   "88ebc386a522f422": "Aún no hay hilos en estos proyectos",
   "cbe7b2d6bc34a814": ["Aún no hay hilos en ", ["project"]],
+  "03f979b30218cffb": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Show ", ["count"], " delegated task"],
+        "other": ["Show ", ["count"], " delegated tasks"]
+      }
+    ]
+  ],
+  "2bdc591dcb70b4a9": "Hide delegated tasks",
   "9d9449dceadb1b2c": [
     [
       "count",
@@ -8437,6 +8448,63 @@
   "95f022c48452dc26": "Error de eliminación desconocido de IndexedDB",
   "209af684ae725118": "Error de cursor desconocido de IndexedDB",
   "3d972ff4e82a7a4a": "El almacenamiento seguro del escritorio no está disponible en este contexto del sistema.",
+  "aa9de22e6979bf06": "No se pudo guardar",
+  "f04b9d70f8c787e9": "Loading versions",
+  "0603cea023e843a2": ["today ", ["time"]],
+  "e08c4c8e9372b056": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " / ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " ",
+    "characters. Older lines move to the archive on their own."
+  ],
+  "29bbb0dedc5efc1b": "Your duck changed this file while you were editing it.",
+  "c8e5d8e9e51be6fb": "Recargar",
+  "b0bed5a1bb26e874": "Overwrite anyway",
+  "f52a93c7232fdd60": "Versions",
+  "a45c1cbbdfc3c133": "No saved versions",
+  "90325d8537c543ec": "Loading your duck's memory",
+  "e17971eb6eb66adc": "Learned skills",
+  "4bfe55708af43c1a": "Loading your duck's skills",
+  "2ae4a28e32b44219": "Loading the archive",
+  "6bf0a4240e2ad1a9": "Could not read this file. Try again later.",
+  "0d76f2d60994e724": "Could not read the skills. Try again.",
+  "b4df06c5aacbbc80": "No skills yet. Your duck creates one when it learns to do something new.",
+  "efd04b56c29d089e": "Some skills could not be read.",
+  "9bbecec926c3b695": "Reintentar",
+  "c6e1d4f94545dc5a": "Archive",
+  "b0543326ed7de656": "Could not read the archive. Try again.",
+  "15a53e5fcf2b2fdb": "Nothing in the archive yet.",
+  "11666893decb8089": ["Duck ", ["number"]],
+  "84bfc77296ef854e": "Your duck",
+  "bafdef150d106b42": "Pick your duck",
+  "d2bbafbd1f0b3c3f": "Personalizar",
+  "b32d1182833b16cc": [
+    "Hi, I'm ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ". Where do we start?"
+  ],
+  "142c466c2bbe063a": "E.g. I'm a teacher and I want to make a website for my class.",
+  "4bd4776384d58da5": "Two lines about you (optional)",
+  "e0958269e822a1f5": "Create your duck",
+  "cbdd573f3ad4ed61": "Your companion for chats without a project. You can change it later in Settings.",
+  "75efb408d444b91d": "Look",
+  "a30ee0abdbd1205a": "Who your duck is",
+  "6329bc94a17ae684": "How your duck talks and behaves in chats without a project. Only you write this.",
+  "86f41b94f81b8e5d": "What your duck knows about you",
+  "acfdfe165bfb057a": "Your duck adds what it learns about you. You can correct it whenever you want.",
+  "37d94b4339822ee7": "Memory",
+  "0ecafd1db9d49057": "Your duck updates it on its own when it learns something. You can correct it whenever you want.",
+  "35e9e6a5226f0640": "Your duck's memory is not available right now. Start a chat without a project, then come back here.",
   "fc37d0dc21caa8aa": [
     [
       "count",
@@ -8616,6 +8684,8 @@
   "d76787f796274a3c": ["¿Desfijar el hilo \"", ["title"], "\"?"],
   "6695b76e97426e7a": "Esto sacará el hilo de tu sección de fijados.",
   "705d2c620bd5c963": "Hilo eliminado, pero falló la navegación",
+  "a2ce778b0500a3a2": "Some delegated tasks could not be unarchived",
+  "c9661c4cb1601f34": "Some delegated tasks could not be archived",
   "e7948a6f2bea1555": "No se pudo deshacer el archivado",
   "99a1e8b0fadf39c2": "Este hilo es el único vinculado a este worktree:",
   "82c8341b89d7abbf": "¿Eliminar también el worktree?",
@@ -9338,6 +9408,18 @@
   "6c11f1262e9345cf": "Mostrar la pregunta y sus opciones",
   "8d81f55316b149aa": "Ocultar la pregunta y sus opciones",
   "2b5e43938bc6c7cf": "Descartar la pregunta sin responder",
+  "346fddb23d2a6f27": "Plan mode is on. Click to return to build mode.",
+  "040aa8e39252c816": "Plan",
+  "d2fc7f216d9cea79": "Plan mode",
+  "b81fae188617ed4a": "The agent proposes a plan without editing files.",
+  "82e322fbbb02bbc8": [
+    {
+      "t": "Kbd",
+      "i": 1,
+      "c": "⇧ Tab"
+    },
+    " returns to build mode"
+  ],
   "22fd06b218d9da8a": "Enviando...",
   "90fb00d7799dd2a1": "Enviar",
   "41f80cd5e5ee9ff2": "Siguiente",
@@ -9762,7 +9844,6 @@
       "v": "v"
     }
   ],
-  "9bbecec926c3b695": "Reintentar",
   "de5331276861cb54": "Copiar mensaje",
   "e9425ec49c42b470": "Razonamiento",
   "eb3d2650a8b6632a": "Búsqueda web",
@@ -13070,7 +13151,6 @@
   "6ed1357c34d130ae": "Confirmar que el servidor de desarrollo se está ejecutando",
   "8dde65fb15633837": "Abrirlo en el navegador del entorno, que accede a su red",
   "a7cc5ea7388fc0bd": "Revisar el proxy y el firewall",
-  "c8e5d8e9e51be6fb": "Recargar",
   "765a5bd90b0d110e": "Perfil eliminado",
   "3e2baa73d40b4fe6": "No se pudo abrir esta dirección",
   "c51251c6922d0597": "Introduce una URL http o https.",
@@ -18967,7 +19047,6 @@
   "8d4e9fe160369a13": "Mac del estudio",
   "52d8225fa570dd7e": "Misma altura",
   "51b6768e2444e508": "Ajustar a cada hilo",
-  "d2bbafbd1f0b3c3f": "Personalizar",
   "d09966287c279086": "Filas de hilos de la barra lateral",
   "7d30d1a52baa9b9e": "Elige qué muestra cada fila de hilo y dónde.",
   "6d49999f19231b80": "Restablecer",
@@ -20493,6 +20572,7 @@
   "a1b1741582304d10": "Este proyecto no tiene checkout en este entorno.",
   "0ece23c84a555473": "El entorno de este checkout ya no está disponible.",
   "236a3358c0e50ed0": "General",
+  "5dcc21b5ffee7a5f": "Duck",
   "009cca2f3dd7fb4d": "Chat",
   "057b5e3a90013be0": "Diffs y pull requests",
   "6cc80e231e32f6d3": "Atajos de teclado",
@@ -21697,7 +21777,6 @@
   "b02e4541d711fc02": "El archivo en disco no se carga. Sigue en ejecución la última versión que sí cargó.",
   "9bede76932d0f612": "Guardado, pero todavía no se ejecuta.",
   "a452844ccad82afd": "No se guardó. No cambió nada en el servidor.",
-  "aa9de22e6979bf06": "No se pudo guardar",
   "eb70fb86f07d8766": [["name"], " no está conectado"],
   "afa988b92bfd930b": "Sus flujos de trabajo vuelven a mostrarse cuando se reconecta. Elige otro entorno para ver sus ejecuciones.",
   "a35e203303a6dbf6": "No se pudieron leer los archivos de flujos de trabajo",

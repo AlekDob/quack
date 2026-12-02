@@ -54,8 +54,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsProviderAccountsRouteScreen L42-88 · EnvironmentProviders L90-129 · managedProviders L130-137 · canManageProvider L139-143 · ProviderAccount L145-542 · ProviderAccountSummary L544-587
 - `SettingsRouteScreen.logic.ts` (16)
   resolveAgentAwarenessPlatformPresentation L5-15
-- `SettingsRouteScreen.tsx` (321)
-  SettingsRouteScreen L38-43 · WorkspaceSettingsList L44-53 · useSettingsListPlacement L55-67 · SettingsListContent L69-71 · SettingsListScreen L73-103 · SettingsListRow L105 · SettingsListSection L107-110 · ConfiguredSettingsRouteScreen L112-145 · LocalSettingsRouteScreen L147-155 · environmentsRow L157-166 · SettingsList L168-227 · useSettingsIndexSections L229-304 · useOverflowRows L306-320
+- `SettingsRouteScreen.tsx` (326)
+  SettingsRouteScreen L41-46 · WorkspaceSettingsList L47-56 · useSettingsListPlacement L58-70 · SettingsListContent L72-74 · SettingsListScreen L76-107 · SettingsListRow L109 · SettingsListSection L111-114 · ConfiguredSettingsRouteScreen L116-149 · LocalSettingsRouteScreen L151-159 · environmentsRow L161-170 · SettingsList L172-231 · useSettingsIndexSections L233-309 · useOverflowRows L311-325
 - `SettingsScheduledTasksRouteScreen.test.tsx` (329)
   button L214-328
 - `SettingsScheduledTasksRouteScreen.tsx` (1793)
@@ -66,6 +66,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsPage L49 · planServerSettingsWrites L152-168 · SettingsThreadsRouteScreen L170-172 · SettingsEnvironmentSourceControlRouteScreen L174-176 · SettingsWorktreesRouteScreen L178-180 · SettingsEnvironmentMaintenanceRouteScreen L182-184 · ServerSettingsDetail L186-606 · MixedValuesLabel L608-624 · ManagedPolicyNotice L625-645
 - `SettingsSourceControlDetailRouteScreens.tsx` (246)
   useDetailEnvironment L42-55 · DetailPage L57-73 · SettingsSourceControlProviderRouteScreen L81-164 · SettingsIssueTrackerRouteScreen L166-245
+- `SettingsThreadRowsRouteScreen.tsx` (479)
+  useSampleContent L58-145 · PictureChoice L146-189 · HeightSketch L198-221 · SettingsThreadRowsRouteScreen L223-396 · ItemFormSheet L400-478
 - `SettingsVoiceModelsRouteScreen.tsx` (115)
   SettingsVoiceModelsRouteScreen L20-114
 - `SettingsVoiceRouteScreen.tsx` (518)
@@ -74,6 +76,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsWorkspaceLayout L15-65
 - `SettingsWorkspaceLayout.tsx` (6)
   SettingsWorkspaceLayout L3-5
+- `ThreadRowLayoutLanes.tsx` (452)
+  ViewRef L25 · Rect L27-32 · DropTarget L34-39 · measure L41-51 · ThreadRowLayoutLanes L52-352 · LaneChip L354-411 · LayoutChip L412-451
 - `ThreadSettingsSections.tsx` (417)
   SettingsLabsRouteScreen L37-72 · AutoSettleSettingsRows L80-213 · WorkingSectionSettings L215-243 · NewThreadSettingsSection L245-265 · MachineBetaSetting L267 · AgentFeedbackSection L288-351 · MachineBetaSection L352-416
 - `VoiceModelSection.tsx` (354)
@@ -117,8 +121,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ScopedMobileSettingsTarget L21-31 · managedSettingReason L32-43 · resolveMobileSettingsTargets L45-68 · planMobileScopedSettingsPatch L70-109 · uniformMobileSetting L111-119 · planMobileScopedSettingsClear L121-140
 - `settings-search.test.ts` (75)
   visible L32-74
-- `settings-search.ts` (229) — What each page holds besides its row's label, so search finds a setting by its own name.
-  SettingsSearchRow L187-190 · SettingsSearchSection L192-200 · filterSettingsSections L201-228
+- `settings-search.ts` (237) — What each page holds besides its row's label, so search finds a setting by its own name.
+  SettingsSearchRow L195-198 · SettingsSearchSection L200-208 · filterSettingsSections L209-236
 - `useSettingsPageBack.ts` (26) — The page's Back action, or undefined for the first page beside the Settings list on wide
   useSettingsPageBack L12-25
 - `useSettingsWriter.ts` (50)
@@ -193,8 +197,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   sourceControlProviderReady L46-49 · sourceControlProviderSummary L50-91 · SourceControlProvidersSection L92-113 · EnvironmentProviders L115-189 · SourceControlTokenForm L191-331 · HostSettings L333-335 · hostSettingsFields L336-359 · SourceControlHostFieldsForm L360-472
 - `SourceControlSignInSection.tsx` (154)
   AppSignInRow L30-153
-- `settings-page-targets.ts` (32) — Settings pages a Settings row opens.
-  SETTINGS_PAGE_TARGETS L2-27 · SettingsPageTarget L29 · SettingsLegalDocumentTarget L31
+- `settings-page-targets.ts` (33) — Settings pages a Settings row opens.
+  SETTINGS_PAGE_TARGETS L2-28 · SettingsPageTarget L30 · SettingsLegalDocumentTarget L32
 
 ## apps/mobile/src/features/settings/lib/
 

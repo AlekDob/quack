@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/desktop/src/ssh/
 
 - `DesktopSshEnvironment.test.ts` (48)
-- `DesktopSshEnvironment.ts` (223)
-  DesktopSshEnvironmentRuntimeServices L38-44 · DesktopSshEnvironmentOperationError L46-53 · DesktopSshEnvironmentDiscoverError L55 · DesktopSshEnvironment L57-75 · DesktopSshEnvironmentLayerOptions L77-80 · resolveDesktopSshCliRunner L82-101 · readOrCreateLauncherId L102-119 · discoverDesktopSshHostsEffect L121-123 · isDesktopSshPasswordPromptCancellation L127-134 · unexpectedPasswordPromptError L136-138 · toSshPasswordPromptError L140-168 · make L179-208 · layer L210-222
+- `DesktopSshEnvironment.ts` (227)
+  DesktopSshEnvironmentRuntimeServices L39-46 · DesktopSshEnvironmentOperationError L48-55 · DesktopSshEnvironmentDiscoverError L57 · DesktopSshEnvironment L59-78 · DesktopSshEnvironmentLayerOptions L80-83 · resolveDesktopSshCliRunner L85-104 · readOrCreateLauncherId L105-122 · discoverDesktopSshHostsEffect L124-126 · isDesktopSshPasswordPromptCancellation L130-137 · unexpectedPasswordPromptError L139-141 · toSshPasswordPromptError L143-171 · make L182-212 · layer L214-226
 - `DesktopSshPasswordPrompts.test.ts` (225)
   SentMessage L17-20 · makeTestWindow L22-90 · layerElectronWindow L92-109 · layer L111-224
 - `DesktopSshPasswordPrompts.ts` (486)

@@ -37,9 +37,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Probe L6-25
 - `useDeadline.ts` (24) — Re-renders once when `deadlineMs` (epoch ms) is reached; `null` never passes.
   useDeadlinePassed L5-13 · useNowAfter L14-23
-- `useDefaultTheme.test.ts` (45)
-- `useDefaultTheme.ts` (129)
-  defaultThemeGeneration L11-13 · defaultThemeToApply L15-34 · themeSetsOwnMode L35-42 · readAppliedGeneration L44-51 · writeAppliedGeneration L53-57 · adoptDefaultTheme L59-89 · adoptDefaultAppearance L90-105 · adoptDefaults L107-117 · startDefaultThemeAdoption L118-128
+- `useDefaultTheme.test.ts` (173)
+- `useDefaultTheme.ts` (134)
+  defaultThemeGeneration L11-13 · defaultThemeToApply L15-34 · themeSetsOwnMode L35-42 · readAppliedGeneration L44-51 · writeAppliedGeneration L53-60 · adoptDefaultTheme L62-92 · adoptDefaultAppearance L93-108 · adoptDefaults L110-122 · startDefaultThemeAdoption L123-133
 - `useDelayedStatus.ts` (19)
   useDelayedStatus L10-18
 - `useEnvironmentDisconnectDelay.browser.test.tsx` (39)
@@ -148,15 +148,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3ProjectFileState L13-18 · useT3ProjectFileState L20-41
 - `useTheme.ts` (670)
   Theme L29 · ThemeSnapshot L30-37 · DesktopThemeBridge L39 · readThemeHalves L52-56 · readThemeHalvesRaw L57-60 · readStoredThemeHalves L62-71 · readStoredThemeHalvesRaw L72-87 · themeHalvesSignature L89-91 · ThemeStorageError L96-108 · DesktopThemeSyncError L112-122 · emitChange L133-136 · getSystemDark L138-144 · readStoredFollowSystem L146-156 · isThemePreferenceMode L158-160 · readAppearanceModePreference L162-172 · writeAppearanceModePreference L174-185 · readThemePreference L187-203 · writeThemePreference L205-218 · getStored L220-242 · ensureThemeColorMetaTag L244-255 · normalizeThemeColor L257-269 · resolveBrowserChromeSurface L271-277 · syncBrowserChromeTheme L279-304 · applyTheme L306-348 · syncDesktopThemePreference L350-362 · syncDesktopTheme L364-396 · getSnapshot L398-430 · getServerSnapshot L432-434 · handleSystemAppearanceChange L436-442 · handleStorageChange L444-462 · +11 more
-- `useThreadActionMenu.test.ts` (214)
-  deferred L12-18 · recordEffect L33-147
-- `useThreadActionMenu.ts` (399)
-  failureToast L58-66 · useThreadActionMenu L68-398
-- `useThreadActions.permissions.test.ts` (502)
-  deferred L18-24 · seedThreadPanelState L207-211 · threadPanelStatePresence L213-220 · ThreadActions L227
+- `useThreadActionMenu.test.ts` (218)
+  deferred L12-18 · recordEffect L33-151
+- `useThreadActionMenu.ts` (406)
+  failureToast L60-68 · useThreadActionMenu L70-405
+- `useThreadActions.permissions.test.ts` (550)
+  deferred L18-24 · seedThreadPanelState L213-217 · threadPanelStatePresence L219-226 · ThreadActions L233
 - `useThreadActions.test.ts` (25)
-- `useThreadActions.ts` (1089)
-  ThreadArchiveBlockedError L68-78 · ThreadSettlementUnsupportedError L80-94 · ThreadSnoozeUnsupportedError L96-110 · ThreadSnoozeBlockedError L112-124 · topOfPinnedRunOrderKey L126-133 · ThreadAutoSettleOptOutUnsupportedError L135-149 · ThreadPinningUnsupportedError L151-163 · ThreadPinReorderUnsupportedError L165-179 · ThreadActiveReorderUnsupportedError L181-191 · requestThreadUnpinConfirmation L193-213 · navigateAfterThreadDeletion L215-227 · useMarkThreadUnread L229-245 · useAcknowledgeThreadWoke L247-262 · expireThreadUndos L265-267 · clearDeletedThreadPanelState L269-276 · canTurnThreadIntoProject L277-288 · threadOperationFailure L290-301 · useThreadActions L303-1088
+- `useThreadActions.ts` (1186)
+  ThreadArchiveBlockedError L72-82 · ThreadSettlementUnsupportedError L84-98 · ThreadSnoozeUnsupportedError L100-114 · ThreadSnoozeBlockedError L116-128 · topOfPinnedRunOrderKey L130-137 · ThreadAutoSettleOptOutUnsupportedError L139-153 · ThreadPinningUnsupportedError L155-167 · ThreadPinReorderUnsupportedError L169-183 · ThreadActiveReorderUnsupportedError L185-195 · requestThreadUnpinConfirmation L197-217 · navigateAfterThreadDeletion L219-231 · useMarkThreadUnread L233-249 · useAcknowledgeThreadWoke L251-266 · expireThreadUndos L269-271 · clearDeletedThreadPanelState L273-280 · canTurnThreadIntoProject L281-292 · threadOperationFailure L294-305 · useThreadActions L307-1185
 - `useThreadActions.undo.test.ts` (478)
   currentUndo L112-477
 - `useThreadRouteTarget.ts` (25)

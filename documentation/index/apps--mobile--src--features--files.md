@@ -28,8 +28,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   cachedFileTree L26-34 · FileTreeBrowser L105-298
 - `SourceFileSurface.tsx` (468)
   SourceFileSurfaceProps L49-58 · SourceHighlightStatus L60 · useSourceFileModel L153-175 · SourceHighlightStatusView L177-191 · useSourceFileRefresh L193-205 · NativeSourceFileSurface L207-265 · JavaScriptSourceFileSurface L267-455 · SourceFileSurface L457-467
+- `ThreadFilesRouteScreen.test.tsx` (138)
+  fileMenuIds L119-137
 - `ThreadFilesRouteScreen.tsx` (1189)
-  FilesBrowserHeader L92-117 · FileHeader L119-191 · FileViewMode L195 · firstRouteParam L197-200 · normalizeRoutePath L202-208 · normalizeRouteLine L210-216 · defaultViewMode L218-231 · FileSourceSurface L232-255 · FileContent L257-392 · ThreadFilesRouteScreenProps L394-399 · ThreadFileRouteScreenProps L401-408 · useThreadFilesWorkspace L410-441 · FilesUnavailable L443-471 · FilesToolbarBottomFade L473-499 · ThreadFilesTreeScreen L501-662 · ThreadFileScreen L664-1188
+  FilesBrowserHeader L91-116 · FileHeader L118-190 · FileViewMode L194 · firstRouteParam L196-199 · normalizeRoutePath L201-207 · normalizeRouteLine L209-215 · defaultViewMode L217-230 · FileSourceSurface L231-254 · FileContent L256-391 · ThreadFilesRouteScreenProps L393-398 · ThreadFileRouteScreenProps L400-407 · useThreadFilesWorkspace L409-440 · FilesUnavailable L442-470 · FilesToolbarBottomFade L472-498 · ThreadFilesTreeScreen L500-661 · ThreadFileScreen L663-1188
 - `WorkspaceFileImagePreview.tsx` (95)
   ResolvedWorkspaceFileImagePreview L14-75 · WorkspaceFileImagePreview L77-94
 - `WorkspaceFilePreviewError.tsx` (58)

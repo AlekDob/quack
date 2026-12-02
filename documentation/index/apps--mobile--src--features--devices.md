@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/devices/
 
-- `DevicePreviewRouteScreen.tsx` (453)
-  DevicePreviewRouteScreenProps L53-57 · DevicePreviewRouteScreen L59-77 · DevicePreviewScreen L79-377 · DeviceOptionsMenu L379-394 · OpenDevicePreview L396-452
+- `DevicePreviewRouteScreen.tsx` (447)
+  DevicePreviewRouteScreenProps L53-57 · DevicePreviewRouteScreen L59-77 · DevicePreviewScreen L79-371 · DeviceOptionsMenu L373-388 · OpenDevicePreview L390-446
 - `DeviceStreamWebView.tsx` (249)
   streamDetailText L28-43 · DeviceStreamRef L45-50 · NativeStreamBridge L52-56 · DeviceStreamWebView L58-102 · DeviceStreamDocumentView L104-248
 - `device-preview-button.tsx` (56)

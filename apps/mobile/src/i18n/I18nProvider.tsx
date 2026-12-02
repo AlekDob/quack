@@ -19,7 +19,6 @@ const CATALOGS: Readonly<Record<string, () => unknown>> = {
   fr: () => require("./translations/fr.json"),
   de: () => require("./translations/de.json"),
   it: () => require("./translations/it.json"),
-  it: () => require("./translations/it.json"),
   ja: () => require("./translations/ja.json"),
   ko: () => require("./translations/ko.json"),
   pl: () => require("./translations/pl.json"),

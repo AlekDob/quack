@@ -27,8 +27,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ReusableDevAuth.ts` (34) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Digest is effectful; this resolves the dev tok
   REUSABLE_DEV_SESSION_PREFIX L10-11 · REUSABLE_DEV_SESSION_EXPIRES_AT L12 · resolveReusableDevAuth L14-33
 - `RpcAuthorization.test.ts` (1032)
-- `RpcAuthorization.ts` (388)
-  WsRpcMethod L43 · RPC_REQUIRED_SCOPES L45-254 · requiredScopeForRpcMethod L256-265 · rpcAuthorizationError L267-271 · layer L370-383 · requiredScopeForDeviceList L384-387
+- `RpcAuthorization.ts` (394)
+  WsRpcMethod L43 · RPC_REQUIRED_SCOPES L45-260 · requiredScopeForRpcMethod L262-271 · rpcAuthorizationError L273-277 · layer L376-389 · requiredScopeForDeviceList L390-393
 - `ServerSecretStore.test.ts` (276)
 - `ServerSecretStore.ts` (378)
   SecretStoreSecureError L21-30 · SecretStoreNameError L32-41 · SecretStoreReadError L43-52 · SecretStoreTemporaryPathError L54-63 · SecretStorePersistError L65-74 · SecretStoreRandomGenerationError L76-85 · SecretStoreConcurrentReadError L87-96 · SecretStoreRemoveError L98-107 · SecretStoreDecodeError L109-118 · SecretStoreEncodeError L120-129 · SecretStoreError L131-142 · SecretStoreError L143 · isSecretStoreError L144 · isSecretAlreadyExistsError L149-150 · ServerSecretStore L152-167 · make L168-375 · layer L377

@@ -50,6 +50,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FreshSessionNotice L8-24
 - `GitActionProgressOverlay.tsx` (64)
   GitActionProgressOverlay L9-63
+- `HandoffRequestCard.tsx` (346)
+  HandoffRequestCard L49-71 · PendingHandoffRequest L73-345
 - `HtmlRenderWebView.test.tsx` (108)
   Children L14-107
 - `HtmlRenderWebView.tsx` (307)
@@ -58,9 +60,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LINK_ACCESS_CHOICES L47-58 · LinkRequestCard L75-103 · PendingLinkRequest L105-195 · LinkRequestSheet L197-494 · MachineRow L495-545
 - `LinkedPullRequestList.tsx` (228)
   useLinkedPullRequestLines L36-48 · isOpenLink L50-52 · linkedPullRequestKey L54-56 · LinkedPullRequestRow L58-227
-- `LinkedThreadSheet.test.tsx` (135)
-- `LinkedThreadSheet.tsx` (460)
-  ActivityRow L47-148 · LinkedThreadEntry L149-178 · FailureCard L180-208 · LinkedThreadComposer L209-238 · LinkedThreadView L251-444 · LinkedThreadSheet L445-459
+- `LinkedThreadSheet.test.tsx` (250)
+  openLinkedRow L146-249
+- `LinkedThreadSheet.tsx` (466)
+  ActivityRow L47-154 · LinkedThreadEntry L155-184 · FailureCard L186-214 · LinkedThreadComposer L215-244 · LinkedThreadView L257-450 · LinkedThreadSheet L451-465
 - `ManagedRuntimeModeNotice.tsx` (55)
   ManagedRuntimeModeNotice L22-54
 - `McpAppFullscreenScreen.tsx` (187)
@@ -119,10 +122,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   COMPOSER_COLLAPSED_CHROME L135 · THREAD_COMPOSER_BOTTOM_GUTTER L136 · ThreadComposerProps L140-199 · SendActionButton L218-261 · ThreadComposer L263-1184
 - `ThreadCreationFailedCard.tsx` (29)
   ThreadCreationFailedCard L7-28
-- `ThreadDetailScreen.tsx` (2037)
-  ThreadDetailScreenProps L229-338 · ThreadStreamHaptics L343-353 · ColumnWidth L354-361 · ThreadDetailScreen L407-419 · ThreadDetailBody L421-2036
-- `ThreadFeed.tsx` (4568)
-  isFreshTimestamp L370-373 · ThreadFeedHistoryControls L375-382 · ThreadFeedProps L384-426 · UserMessageCopyButton L432-465 · AssistantForkButton L467-558 · AssistantShareButton L560-594 · MessageImage L596-655 · MessageAttachmentImage L657-726 · isImageAttachment L728-730 · isFileAttachment L732-734 · isMediaAttachment L736-741 · MessageAttachmentFile L743-951 · UserMessageMedia L955-1090 · PendingMessageImage L1092-1133 · UserMessageVideo L1134-1185 · MessageAttachmentList L1186-1215 · MessageAttachmentUnknown L1217-1228 · ThreadFeedScrollView L1233-1239 · ThreadMediaVisibility L1241-1263 · MarkdownLinkReply L1264 · MarkdownLinkHandlers L1266-1282 · MarkdownStyleSets L1284-1287 · MarkdownStyleSet L1289-1291 · ArtifactTemplateCard L1309-1347 · AssistantMarkdownBlocks L1466-1547 · MarkdownDetailsFold L1549-1582 · useMarkdownStyles L1584-1659 · AgentMessageFoldHeader L1660-1716 · OpenSenderThreadButton L1718-1745 · ThreadAutomationMessageRow L1746-1864 · +16 more
+- `ThreadDetailScreen.tsx` (2052)
+  ThreadDetailScreenProps L231-340 · ThreadStreamHaptics L345-355 · ColumnWidth L356-363 · ThreadDetailScreen L409-421 · ThreadDetailBody L423-2051
+- `ThreadFeed.tsx` (4590)
+  isFreshTimestamp L374-377 · ThreadFeedHistoryControls L379-386 · ThreadFeedProps L388-430 · UserMessageCopyButton L436-469 · AssistantForkButton L471-562 · AssistantShareButton L564-598 · MessageImage L600-659 · MessageAttachmentImage L661-730 · isImageAttachment L732-734 · isFileAttachment L736-738 · isMediaAttachment L740-745 · MessageAttachmentFile L747-955 · UserMessageMedia L959-1094 · PendingMessageImage L1096-1137 · UserMessageVideo L1138-1189 · MessageAttachmentList L1190-1219 · MessageAttachmentUnknown L1221-1232 · ThreadFeedScrollView L1237-1243 · ThreadMediaVisibility L1245-1267 · MarkdownLinkReply L1268 · MarkdownLinkHandlers L1270-1286 · MarkdownStyleSets L1288-1291 · MarkdownStyleSet L1293-1295 · ArtifactTemplateCard L1313-1351 · AssistantMarkdownBlocks L1470-1551 · MarkdownDetailsFold L1553-1586 · useMarkdownStyles L1588-1663 · AgentMessageFoldHeader L1664-1720 · OpenSenderThreadButton L1722-1749 · ThreadAutomationMessageRow L1750-1868 · +16 more
 - `ThreadGitControls.logic.test.ts` (10)
 - `ThreadGitControls.logic.ts` (18)
   truncateMiddle L3-13 · compactMenuBranchLabel L15-17
@@ -133,6 +136,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ThreadGuestShareSheet.test.tsx` (191)
 - `ThreadGuestShareSheet.tsx` (266)
   CreateState L36-40 · GuestShareTarget L42 · ThreadGuestShareSheet L44-265
+- `ThreadHandoffCard.tsx` (234)
+  AdoptMovedThread L30-79 · ThreadHandoffCard L80-233
+- `ThreadHandoffSheet.tsx` (173)
+  HandoffTarget L28-33 · ThreadHandoffSheet L34-172
 - `ThreadHeader.tsx` (70)
   ThreadHeader L17-69
 - `ThreadHostPressureIcon.tsx` (85)
@@ -145,12 +152,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MarkdownImageAvailableWidthContext L34 · ImageSize L36 · SvgLoadError L38-40 · readSvgXml L42-58 · SvgDocument L60-64 · ThreadMarkdownImageView L92-226 · ThreadMarkdownImageRequest L228-253 · ThreadMarkdownImageLoading L255-266 · ThreadMarkdownSvg L268-274 · ThreadMarkdownImage L276-351 · ThreadMarkdownImageUnavailable L353-363
 - `ThreadMarkdownVideo.tsx` (62) — Asks the feed to keep this row out of list recycling while its media holds playback state.
   ThreadMediaVisibleContext L11-12 · ThreadMediaRetainContext L13 · ThreadMarkdownVideo L15-61
-- `ThreadNavigationSidebar.tsx` (718)
-  SidebarListItem L85-92 · ThreadNavigationSidebarProps L94-111 · ThreadNavigationSidebar L113-121 · ThreadNavigationSidebarPane L123-708
+- `ThreadNavigationSidebar.tsx` (740)
+  SidebarListItem L89-96 · ThreadNavigationSidebarProps L98-117 · ThreadNavigationSidebar L119-127 · ThreadNavigationSidebarPane L129-730
 - `ThreadPullRequestsSheet.tsx` (121)
   ThreadPullRequestsSheet L21-120
-- `ThreadQueueControl.tsx` (573)
-  QueueTarget L58 · QueueAction L59 · useThreadQueueWorkflow L61-63 · useThreadQueuedCount L65-69 · QueuedRunMessage L71-75 · QueuedRunSender L76-129 · ThreadQueueSheet L131-428 · QueueRowSwipeable L430-477 · QueueAttachmentThumbnails L479-513 · queueAttachmentResource L515-523 · queueImagePreview L525-540 · QueueAttachmentThumbnail L542-572
+- `ThreadQueueControl.tsx` (574)
+  QueueTarget L58 · QueueAction L59 · useThreadQueueWorkflow L61-63 · useThreadQueuedCount L65-69 · QueuedRunMessage L71-75 · QueuedRunSender L76-129 · ThreadQueueSheet L131-429 · QueueRowSwipeable L431-478 · QueueAttachmentThumbnails L480-514 · queueAttachmentResource L516-524 · queueImagePreview L526-541 · QueueAttachmentThumbnail L543-573
 - `ThreadRouteScreen.tsx` (1180)
   firstRouteParam L138-141 · ThreadRouteFallbackLayout L148-163 · OpeningThreadLoadingScreen L165-172 · ThreadRouteScreenRouteProps L174-180 · ThreadRouteScreenProps L182-186 · ThreadUnavailableScreen L188-216 · UnavailableThreadDraftRedirect L217-239 · ThreadRouteScreen L241-254 · LiveThreadRouteController L256-361 · ThreadRouteContent L363-1156 · FullscreenThreadRouteScreen L1158-1175 · ThreadInspectorPreviewWhileVisible L1176-1179
 - `ThreadScreenHost.test.tsx` (105)
@@ -163,8 +170,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ModelRowProps L9-20 · ChoiceRowProps L22-29 · RowSelectionProps L31-35 · ModelRowContent L37-165 · ChoiceRowContent L167-191
 - `ThreadSettingsRows.tsx` (39)
   SelectedCheckmark L9-19 · ModelRow L21-29 · ChoiceRow L31-38
-- `ThreadSettingsSheet.tsx` (1621)
-  ProviderHeader L152-227 · DisclosureRow L229-260 · SwitchRow L262-283 · ThreadSettingsSubmenuPage L285-287 · ThreadSettingsSessionProps L289-308 · ExistingThreadSettingsRouteParams L309-313 · ThreadSettingsSessionValue L315-352 · ThreadSettingsSessionProvider L356-706 · ProviderWorkspaceSnapshotScan L707-714 · useThreadSettingsSession L716-722 · ThreadSettingsProviderCatalog L724-733 · ThreadSettingsCatalogItem L735-769 · ThreadSettingsModelListRow L771-797 · ThreadSettingsProviderListHeader L799-816 · ThreadSettingsSubProviderListHeader L818-837 · subProviderCatalogItems L853-898 · buildThreadSettingsCatalogItems L900-972 · ThreadSettingsOptionsItem L974-1071 · ThreadSettingsMainContent L1073-1218 · ThreadSettingsChoiceContent L1220-1322 · ThreadSettingsPickerStackParams L1324-1327 · ThreadSettingsPickerPresentation L1329-1331 · useThreadSettingsPickerPresentation L1337-1345 · ThreadSettingsModelsScreen L1347-1450 · ThreadSettingsChoiceScreen L1452-1467 · ThreadSettingsPickerNavigator L1469-1495 · ThreadSettingsPickerScreen L1497-1505 · ExistingThreadSettingsRouteScreen L1507-1592 · NewTaskThreadSettingsRouteScreen L1593-1620
+- `ThreadSettingsSheet.tsx` (1612)
+  ProviderHeader L150-225 · DisclosureRow L227-258 · SwitchRow L260-281 · ThreadSettingsSubmenuPage L283-285 · ThreadSettingsSessionProps L287-306 · ExistingThreadSettingsRouteParams L307-311 · ThreadSettingsSessionValue L313-350 · ThreadSettingsSessionProvider L354-704 · ProviderWorkspaceSnapshotScan L705-712 · useThreadSettingsSession L714-720 · ThreadSettingsProviderCatalog L722-731 · ThreadSettingsCatalogItem L733-767 · ThreadSettingsModelListRow L769-795 · ThreadSettingsProviderListHeader L797-814 · ThreadSettingsSubProviderListHeader L816-835 · subProviderCatalogItems L851-896 · buildThreadSettingsCatalogItems L898-970 · ThreadSettingsOptionsItem L972-1069 · ThreadSettingsMainContent L1071-1209 · ThreadSettingsChoiceContent L1211-1313 · ThreadSettingsPickerStackParams L1315-1318 · ThreadSettingsPickerPresentation L1320-1322 · useThreadSettingsPickerPresentation L1328-1336 · ThreadSettingsModelsScreen L1338-1441 · ThreadSettingsChoiceScreen L1443-1458 · ThreadSettingsPickerNavigator L1460-1486 · ThreadSettingsPickerScreen L1488-1496 · ExistingThreadSettingsRouteScreen L1498-1583 · NewTaskThreadSettingsRouteScreen L1584-1611
 - `ThreadSideChatsRow.tsx` (107) — The thread's side chats. Each opens as a normal thread, so its approvals and questions can be
   ThreadSideChatsRow L17-106
 - `ThreadWorkflowGroup.tsx` (319)
@@ -226,9 +233,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MCP_APP_INLINE_MAX_HEIGHT L3 · mcpAppInlineHeight L5-8
 - `messageImageGallery.ts` (27)
   messageImageGallery L8-26
-- `messageTimestamp.test.ts` (65)
-- `messageTimestamp.ts` (66) — Formatters pin the default zone when built, and Hermes keeps Date's local offset until a cold
-  buildFormatters L3-18 · currentFormatters L22-31 · formatMessageTimestamp L32-47 · createMessageTimeFormatter L48-65
+- `messageTimestamp.test.ts` (71)
+- `messageTimestamp.ts` (60) — Formatters pin the default zone when built, and Hermes keeps Date's local offset until a cold
+  buildFormatters L3-23 · currentFormatters L27-36 · formatMessageTimestamp L37-51 · createMessageTimeFormatter L52-59
 - `new-task-branch-checkout.test.ts` (133)
   request L13-22 · setup L24-40
 - `new-task-branch-checkout.ts` (127) — The draft route's flow key; the checkout is abandoned once it leaves the stack.
@@ -277,8 +284,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-feed-scroll-position.test.ts` (98)
 - `thread-feed-scroll-position.ts` (34)
   ThreadWorkGroupScrollPosition L1-5 · resolveThreadWorkGroupInitialScroll L7-13 · resolveThreadFeedSubmissionAnchor L15-33
-- `thread-handoff-row.tsx` (218)
-  HandoffProvider L34-37 · handoffEndpointsAtom L39-55 · ThreadModelSwitchDivider L56-80 · ThreadHandoffRow L82-107 · ThreadHandoffDivider L109-164 · HandoffEndpoint L166-217
+- `thread-handoff-row.tsx` (277)
+  HandoffProvider L37-40 · handoffEndpointsAtom L42-61 · ThreadMovedDivider L62-114 · ThreadModelSwitchDivider L115-139 · ThreadHandoffRow L141-166 · ThreadHandoffDivider L168-223 · HandoffEndpoint L225-276
 - `thread-inspector-header.tsx` (39) — A thread shown outside its route: in the inspector pane, or presented full screen with a close.
   ThreadInspectorPresentation L7-9 · ThreadInspectorHeader L11-38
 - `thread-inspector-navigation.test.tsx` (395)
@@ -287,12 +294,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadInspectorMode L8 · ThreadInspectorTarget L10-23 · ThreadInspectorNavigationContext L25-27 · useOpenThreadInspector L29-52 · useReturnToThread L53-63 · isNearestThreadRoute L64-78
 - `thread-inspector-preview.tsx` (139)
   InspectorContentScope L22-30 · ThreadInspectorPreview L32-109 · LinkedThread L110-138
-- `thread-list-v2-items.tsx` (1830)
-  StatusLabel L100-106 · ThreadListV2Duration L183-203 · ThreadListV2Section L253-328 · ThreadListV2ShelfHeaderProps L337-343 · ThreadListV2ShelfHeader L368-389 · ThreadListV2WorkingShelfHeader L391-395 · ThreadListV2SnoozedShelfHeader L397-401 · ThreadListV2SettledShelfHeader L403-407 · ThreadListV2ShowMoreRow L409-451 · ThreadListV2PendingRow L471-758 · ThreadListV2Row L760-1829
+- `thread-list-v2-items.tsx` (2413)
+  StatusLabel L130-136 · ThreadListV2Duration L213-235 · threadRowStatusLabel L236-245 · ThreadRowStatusValue L247-256 · ThreadRowStatus L257-324 · ThreadListV2Section L374-449 · ThreadListV2ShelfHeaderProps L458-464 · ThreadListV2ShelfHeader L489-510 · ThreadListV2WorkingShelfHeader L512-516 · ThreadListV2SnoozedShelfHeader L518-522 · ThreadListV2SettledShelfHeader L524-528 · ThreadListV2ShowMoreRow L530-572 · ThreadListV2PendingRow L592-881 · ThreadListV2Preview L882-901 · ThreadListV2Row L903-2031 · ThreadRowMetrics L2033 · useThreadRowMetrics L2035-2062 · ThreadRowItemContent L2063-2102 · threadRowItemNode L2103-2282 · ThreadRowLines L2290-2412
 - `thread-list-v2-row-appearance.android.ts` (69)
   THREAD_LIST_V2_ROW_CONTENT_CLASS_NAME L7 · THREAD_LIST_V2_ROW_DIVIDERS L8 · THREAD_LIST_V2_SIDEBAR_ROW_STYLE L9-13 · THREAD_LIST_V2_SIDEBAR_ROW_CONTAINER_STYLE L14-19 · selectedThreadRowColors L21-26 · getThreadListV2NewBranchMenuTitle L28-30 · getThreadListV2RowAppearance L32-68
-- `thread-list-v2-row-appearance.ts` (74)
-  THREAD_LIST_V2_ROW_CONTENT_CLASS_NAME L7 · THREAD_LIST_V2_ROW_DIVIDERS L8 · THREAD_LIST_V2_SIDEBAR_ROW_STYLE L9-13 · THREAD_LIST_V2_SIDEBAR_ROW_CONTAINER_STYLE L14-17 · selectedThreadRowColors L19-24 · getThreadListV2NewBranchMenuTitle L26-28 · getThreadListV2RowAppearance L30-73
+- `thread-list-v2-row-appearance.ts` (75) — Quack: a wider leading inset than upstream, so the unread dot clears the screen edge.
+  THREAD_LIST_V2_ROW_CONTENT_CLASS_NAME L8 · THREAD_LIST_V2_ROW_DIVIDERS L9 · THREAD_LIST_V2_SIDEBAR_ROW_STYLE L10-14 · THREAD_LIST_V2_SIDEBAR_ROW_CONTAINER_STYLE L15-18 · selectedThreadRowColors L20-25 · getThreadListV2NewBranchMenuTitle L27-29 · getThreadListV2RowAppearance L31-74
 - `thread-preview-route.tsx` (101)
   ThreadPreviewNavigator L27-57 · ThreadPreviewTypeBag L59-62 · createThreadPreviewNavigator L64-70 · ThreadPreviewParams L72 · ThreadPreviewRoute L81-100
 - `thread-provider-instance.test.ts` (310)
@@ -307,8 +314,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NewTaskDraftRouteParams L1-11 · isDraftThreadRoute L13-24 · submittedThreadParams L26-28 · draftRouteIdentity L30-41
 - `thread-row-emphasis.ts` (9)
   shouldRecedeThreadRow L3-8
+- `thread-row-layout.ts` (31) — The thread list card layout saved on this device, resolved against mobile's defaults.
+  useThreadRowLayout L15-30
 - `thread-search-match.tsx` (73)
   ThreadSearchMatchExcerpt L9-72
+- `thread-selection-circle.tsx` (19) — Quack: the leading circle of a row in Mail-style Edit mode (iOS only).
+  ThreadSelectionCircle L9-18
 - `thread-settings-options.test.ts` (133)
 - `thread-settings-options.ts` (112)
   RUNTIME_MODE_CHOICES L14-39 · runtimeModeChoicesForSupportedModes L41-47 · RuntimeModeChoice L49-57 · withManagedRuntimeModeLimits L58-74 · withProviderRuntimeModeLimits L75-91 · resolveNewThreadRuntimeMode L92-100 · compatibleRuntimeModeForChoices L102-111
@@ -322,6 +333,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   buildThreadTitleRegenerationMenuItems L6-25
 - `thread-title-rename.ts` (15)
   ThreadTitleRenameResolution L1-4 · resolveThreadTitleRename L6-14
+- `thread-unread-dot.tsx` (36) — Leading padding of the row content: pl-7 on the iPhone list, 12 px in the sidebar and on Android.
+  ThreadUnreadDot L14-35
 - `thread-work-log.tsx` (1713)
   THREAD_DISCLOSURE_TRANSITION_MS L121 · WorkContentIcon L125-131 · WorkLogIcon L133-170 · ThreadDisclosureChevron L172-211 · ShimmerWorkContent L213-264 · ShimmeringWorkContent L266-389 · workRowSymbolName L391-432 · isFreshRow L434-439 · WORK_GROUP_TOGGLE_HEIGHT L446 · workLogRowsHeight L448-453 · collapsedWorkLogHeight L455-471 · ThreadWorkLogProps L473-492 · ThreadWorkLog L494-565 · ThreadReasoningGroup L567-614 · ThreadWorkGroupList L621-755 · EdgeFade L756-777 · workLogRowKey L779-781 · WorkspacePreparationRetryButton L783-818 · ToolCodeText L820-831 · CommandCodeText L833-846 · HighlightedCodeText L848-876 · ThreadWorkGroupToggle L1421-1528 · ThreadThinkingRow L1530-1564 · ToolActivityIconView L1566-1614 · NativeAppToolActivityIcon L1616-1638 · ToolActivityImage L1640-1673 · toolGroupSummarySymbolName L1675-1712
 - `thread-workflow-opening.tsx` (212)
@@ -341,10 +354,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   waitForThreadShell L10-20
 - `threadListAnimations.ts` (6)
   THREAD_LIST_ROW_LAYOUT L3-5
-- `threadListV2.test.ts` (1989)
-  makeThread L56-63 · makePendingTask L884-1445 · buildTickList L1451-1488 · itemsByThreadKey L1490-1988
-- `threadListV2.ts` (988)
-  threadListInboxReturns L52 · ThreadListV2Status L54-65 · ThreadListV2SwipeAction L66-72 · resolveThreadListV2SnoozePresets L73-84 · presetOptions L86-88 · resolveThreadListV2SnoozeMenuSelection L90-108 · resolveThreadListV2SwipeActions L110-135 · layoutThreadListV2RowMenuActions L136-171 · resolveThreadListV2SnoozeGateExpiryMs L173-193 · nextSnoozeWakeAfter L194-207 · threadListV2LayoutTime L208-226 · THREAD_LIST_V2_SETTLED_INITIAL_COUNT L228 · THREAD_LIST_V2_SETTLED_PAGE_COUNT L229 · threadHasUnseenCompletion L231-244 · resolveThreadListV2WokeAt L246-258 · resolveThreadListV2Status L260-301 · threadListV2ShowMoreAccessibilityLabel L303-313 · threadListV2RowAccessibilityLabel L315-347 · resolveThreadListV2RowStatus L348-356 · parseTimestampMs L358-361 · sortThreadsForListV2 L363-373 · getThreadListV2OrderedSection L375-411 · ThreadListV2Item L413-420 · ThreadListV2Layout L422-437 · ThreadListV2ThreadListItem L439-451 · ThreadListV2PendingListItem L453-459 · ThreadListV2WorkingShelfListItem L461-467 · ThreadListV2SnoozedShelfListItem L469-476 · ThreadListV2SettledShelfListItem L478-484 · ThreadListV2ListItem L486-491 · +6 more
+- `threadListV2.test.ts` (2059)
+  makeThread L60-67 · makePendingTask L954-1515 · buildTickList L1521-1558 · itemsByThreadKey L1560-2058
+- `threadListV2.ts` (1068)
+  threadListInboxReturns L56 · resolveThreadListV2ProviderStack L58-69 · ThreadListV2Status L71-82 · ThreadListV2SwipeAction L83-89 · resolveThreadListV2SnoozePresets L90-101 · resolveThreadListV2SnoozePresetsByEnvironment L103-125 · presetOptions L127-129 · resolveThreadListV2SnoozeMenuSelection L131-149 · resolveThreadListV2SwipeActions L151-178 · resolveThreadListV2MailSwipe L179-192 · layoutThreadListV2RowMenuActions L193-228 · resolveThreadListV2SnoozeGateExpiryMs L230-250 · nextSnoozeWakeAfter L251-264 · threadListV2LayoutTime L265-283 · THREAD_LIST_V2_SETTLED_INITIAL_COUNT L285 · THREAD_LIST_V2_SETTLED_PAGE_COUNT L286 · threadHasUnseenCompletion L288-301 · resolveThreadListV2WokeAt L303-315 · resolveThreadListV2Status L317-358 · threadListV2ShowMoreAccessibilityLabel L360-370 · threadListV2RowAccessibilityLabel L372-407 · threadListV2PreviewText L414-427 · resolveThreadListV2RowStatus L428-436 · parseTimestampMs L438-441 · sortThreadsForListV2 L443-453 · getThreadListV2OrderedSection L455-491 · ThreadListV2Item L493-500 · ThreadListV2Layout L502-517 · ThreadListV2ThreadListItem L519-531 · ThreadListV2PendingListItem L533-539 · +10 more
 - `threadMessageJump.test.ts` (16)
 - `threadMessageJump.ts` (43) — A palette message result opens its thread at that message. The thread
   notify L15-17 · requestThreadMessageJump L19-24 · pendingThreadMessageJump L25-29 · finishThreadMessageJump L31-35 · subscribeThreadMessageJump L37-42
@@ -389,10 +402,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useCanShareWithGuest L12-17
 - `useFileChipShare.ts` (70)
   useFileChipShare L16-69
+- `useHandoffProject.tsx` (89)
+  useHandoffProject L20-88
 - `useLinkedPullRequestActions.ts` (221)
   MenuAction L34 · useLinkedPullRequestActions L36-218 · LinkedPullRequestActions L220
-- `useMessageTimeFormatter.ts` (23) — oxlint-disable-next-line t3code/no-unreasoned-state-sync -- Refresh the native clock preference when Android r
-  systemUses24HourClock L6-9 · useMessageTimeFormatter L11-22
+- `useMessageTimeFormatter.ts` (25) — oxlint-disable-next-line t3code/no-unreasoned-state-sync -- Refresh the native clock preference when Android r
+  systemUses24HourClock L7-10 · useMessageTimeFormatter L12-24
 - `useOpenLinkedThread.ts` (89)
   useOpenLinkedThread L13-45 · useOpenLinkedThreadRead L46-88
 - `useOpenThreadLink.ts` (39) — Opens a thread that a link or chip in `viaEnvironmentId` points at: in place when this app is
@@ -411,8 +426,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `useThreadListSearchMatches.ts` (59) — A thread list's message matches by thread key, ranked across environments
   useThreadListSearchMatches L20-58
 - `useThreadListV2.test.tsx` (245)
-- `useThreadListV2.ts` (266)
-  useKeySet L23-28 · LayoutInput L30-35 · observeInbox L36-46 · useThreadListV2 L47-250 · olderSettledScopes L251-265
+- `useThreadListV2.ts` (287)
+  useKeySet L26-31 · useThreadListV2SnoozePresets L33-45 · threadListMinute L47-49 · LayoutInput L51-56 · observeInbox L57-67 · useThreadListV2 L68-271 · olderSettledScopes L272-286
 - `useThreadStatusAnnouncements.ts` (87)
   useThreadStatusAnnouncements L18-86
 - `userMessageIntentBadge.ts` (43)

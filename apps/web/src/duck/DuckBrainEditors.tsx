@@ -24,7 +24,7 @@ import {
 function BrainEditorSkeleton() {
   const gt = useGT();
   return (
-    <div role="status" aria-label={gt("Loading your duck's memory")} className="grid gap-2">
+    <div role="status" aria-label={gt`Loading your duck's memory`} className="grid gap-2">
       <Skeleton shape="card" className="h-[152px] w-full" />
       <Skeleton className="ml-auto h-8 w-16" />
     </div>
@@ -111,7 +111,7 @@ export function SkillsSection({ target }: { target: DuckBrainTarget | null }) {
   // Retry remounts the body, which reloads the list.
   const [attempt, setAttempt] = useState(0);
   return (
-    <SettingsSection title={gt("Learned skills")}>
+    <SettingsSection title={gt`Learned skills`}>
       {target === null ? (
         <SkillsSkeleton />
       ) : (
@@ -124,7 +124,7 @@ export function SkillsSection({ target }: { target: DuckBrainTarget | null }) {
 function SkillsSkeleton() {
   const gt = useGT();
   return (
-    <div role="status" aria-label={gt("Loading your duck's skills")} className="px-4 py-3">
+    <div role="status" aria-label={gt`Loading your duck's skills`} className="px-4 py-3">
       <Skeleton className="h-10 w-full" />
     </div>
   );
@@ -281,7 +281,7 @@ function ArchiveContents(props: { target: DuckBrainTarget; onRetry: () => void }
 function ArchiveSkeleton() {
   const gt = useGT();
   return (
-    <div role="status" aria-label={gt("Loading the archive")}>
+    <div role="status" aria-label={gt`Loading the archive`}>
       <Skeleton shape="card" className="h-24 w-full" />
     </div>
   );

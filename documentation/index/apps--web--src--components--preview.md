@@ -94,9 +94,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `useDiscoveredLocalServers.test.ts` (100)
 - `useDiscoveredLocalServers.ts` (94) — Pre-resolution loopback URL used as the history key; remote navigation URLs are volatile.
   PreviewableServer L8-12 · UseDiscoveredLocalServersInput L14-17 · useDiscoveredLocalServers L19-33 · mergeServers L35-71 · canonicalKey L73-76 · parseLocalUrl L78-93
-- `usePreviewBridge.test.ts` (129)
-  state L14-128
-- `usePreviewBridge.ts` (202)
-  originOf L19-30 · createCaptureActivity L31-43 · usePreviewBridge L44-113 · shouldClearBrowserPointer L115-123 · projectDesktopNavStatus L125-142 · projectDesktopState L144-160 · buildReportInput L162-201
+- `usePreviewBridge.test.ts` (151)
+  state L21-150
+- `usePreviewBridge.ts` (203)
+  originOf L20-31 · createCaptureActivity L32-44 · usePreviewBridge L45-114 · shouldClearBrowserPointer L116-124 · projectDesktopNavStatus L126-143 · projectDesktopState L145-161 · buildReportInput L163-202
 - `usePreviewSession.ts` (149)
   PreviewSessionThreadKeyParseError L20-27 · usePreviewSession L95-97 · useDesktopHostedPreviewSessions L142-148

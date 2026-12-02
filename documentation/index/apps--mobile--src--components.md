@@ -8,12 +8,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/components/
 
-- `AssistantCitationSheet.tsx` (132)
-  contextBefore L17-22 · contextAfter L24-29 · AssistantCitationSheet L31-131
-- `BrandMark.tsx` (52)
-  BrandMark L17-51
-- `CompactBrandTitle.tsx` (98)
-  brandTitleOffset L16-19 · CompactBrandTitle L21-97
+- `AssistantCitationSheet.tsx` (133)
+  contextBefore L17-22 · contextAfter L24-29 · AssistantCitationSheet L31-132
+- `BrandMark.tsx` (43)
+  BrandMark L16-42
+- `CompactBrandTitle.tsx` (97)
+  brandTitleOffset L15-18 · CompactBrandTitle L20-96
 - `ComposerAttachmentStrip.tsx` (380)
   ComposerAttachmentStripProps L35-50 · ComposerAttachmentThumbnailProps L52-64 · ComposerAttachmentThumbnail L66-115 · useComposerImagePreviewUri L122-144 · ComposerImageAttachment L146-192 · ComposerAttachmentContent L194-217 · ComposerFileAttachment L219-264 · ComposerVideoAttachment L266-297 · ComposerAttachmentStrip L299-379
 - `ComposerContextAttachment.tsx` (145)
@@ -59,6 +59,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProjectFavicon L38-106 · ProjectFaviconSource L108-111 · FallbackProjectFavicon L113-133 · ProjectIconGlyphView L135-183 · ProjectFaviconImage L185-271
 - `ProviderIcon.tsx` (223)
   ProviderIconProps L16-20 · AcpRegistryFallbackIcon L22-31 · AcpRegistryProviderIcon L33-69 · ProviderIcon L71-156 · providerInstanceNameLabel L157-168 · ProviderInstanceIcon L170-222
+- `QuackMark.tsx` (23) — Quack: the duck mark, dark strokes on light themes and light strokes on dark ones.
+  QuackMark L12-22
 - `RelativeTime.tsx` (24) — The React Compiler caches inline relativeTime calls on the timestamp alone.
   RelativeTime L6-23
 - `RenderErrorBoundary.logic.test.ts` (10)
@@ -76,8 +78,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   VideoAttachmentTile L14-83
 - `VideoThumbnailImage.tsx` (67)
   VideoThumbnailTarget L14-19 · VideoThumbnailImage L39-66
-- `brandAssets.ts` (11)
-  T3_CODE_BRAND_MARK_SOURCE L5-10
 
 ## apps/mobile/src/components/ui/
 
@@ -97,8 +97,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   iosIcon L28-30 · MailMenu L32 · mailMenuItems L33-45 · AppBar L47-333
 - `AppBar.types.ts` (132) — Android overflow menu: the row's second line.
   AppBarAction L5-22 · AppBarMenuItem L24-43 · AppBarMenu L45-51 · AppBarConfirm L53-58 · AppBarSearch L60-75 · AppBarProps L77-131
-- `AppSymbol.android.tsx` (401) — Package-root imports eagerly register the entire Tabler icon set in Metro.
-  AppSymbolName L360-365 · AppSymbolViewProps L367 · isAppSymbolName L369-371 · AppSymbolView L373-398 · SymbolView L400
+- `AppSymbol.android.tsx` (403) — Package-root imports eagerly register the entire Tabler icon set in Metro.
+  AppSymbolName L362-367 · AppSymbolViewProps L369 · isAppSymbolName L371-373 · AppSymbolView L375-400 · SymbolView L402
 - `AppSymbol.tabler.d.ts` (8) — Tabler 3.44 exports per-icon runtime modules but points their declarations at missing files.
 - `AppSymbol.tsx` (51)
   AppSymbolView L31-48 · SymbolView L50
@@ -257,8 +257,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Progress L9-38
 - `Progress.types.ts` (19) — Accept a fraction or a display percentage. Omit both for indeterminate progress.
   ProgressProps L1-9 · resolveProgress L10-18
-- `RadioIndicator.android.tsx` (29) — The enclosing radio row owns selection, touch and accessibility.
-  RadioIndicator L8-28
+- `RadioIndicator.android.tsx` (26) — Material's radio, drawn with views: a Compose RadioButton needs a Compose host per row, and
+  RadioIndicator L8-25
 - `RadioIndicator.tsx` (9) — The enclosing radio row owns selection, touch and accessibility.
   RadioIndicator L4-8
 - `RefreshControl.android.tsx` (23) — oxlint-disable-next-line eslint/no-restricted-imports -- The wrapper every screen must use.
@@ -332,8 +332,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SplitButtonProps L4-14
 - `ThemedSwitch.tsx` (22)
   ThemedSwitch L8-21
-- `Toast.tsx` (234)
-  ToastProps L27-37 · Toast L39-45 · ToastContent L47-141 · SwipeableToast L150-233
+- `Toast.tsx` (335)
+  ToastProps L35-49 · Toast L51-57 · ToastContent L59-171 · Disclosure L173-202 · ToastExpansion L221-250 · SwipeableToast L251-334
 - `Toolbar.android.tsx` (38)
   ToolbarRoot L8-27 · Toolbar L29-37
 - `Toolbar.tsx` (23)
@@ -344,8 +344,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PlaybackState L27-34 · useMediaPlayback L36-60 · useLocalPlayback L62-78 · MediaPreviewModal L80-92 · LocalPreviewModal L94-106 · OpenVideoPreviewModal L108-177 · VideoPreviewModal L179-202
 - `VideoPreviewModal.tsx` (172)
   NativeVideoPreview L39-159 · VideoPreviewModal L161-171
-- `WorkspaceAppBar.android.tsx` (238)
-  WorkspaceAppBarProps L29-46 · createWorkspaceAppBarStore L48-75 · WorkspaceAppBarScope L86-99 · WorkspaceAppBarHost L101-105 · useHasWorkspaceAppBar L107-111 · WorkspaceAppBar L112-129 · WorkspaceAppBarView L130-237
+- `WorkspaceAppBar.android.tsx` (242)
+  WorkspaceAppBarProps L30-47 · createWorkspaceAppBarStore L49-76 · WorkspaceAppBarScope L86-99 · WorkspaceAppBarHost L101-105 · useHasWorkspaceAppBar L107-111 · WorkspaceAppBar L112-133 · WorkspaceAppBarView L134-241
 - `headerMenu.android.ts` (13)
   splitAndroidHeaderActions L1-12
 - `listMetrics.android.ts` (11) — Material's 48dp touch target and 56dp one-line list item.

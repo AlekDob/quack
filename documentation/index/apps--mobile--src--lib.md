@@ -16,9 +16,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   resolveAndroidControlSizing L3-21
 - `androidNavigationStyle.ts` (13)
   AndroidNavigationStyle L1 · resolveAndroidNavigationStyle L3-12
-- `appLinking.test.ts` (194)
-- `appLinking.ts` (126) — The Expo dev client launches the app via
-  shouldHandleAppLink L9-25 · restoreDraftLinkState L30-50 · LinkState L52 · LinkRoute L53 · isLinkState L55-59 · findLinkedRoute L60-76 · findStackRoute L77-104 · updateLinkedRoute L105-125
+- `appLinking.test.ts` (228)
+- `appLinking.ts` (132) — The Expo dev client launches the app via
+  shouldHandleAppLink L9-25 · FILE_PATH_LINK_PARAM L33-35 · restoreDraftLinkState L36-56 · LinkState L58 · LinkRoute L59 · isLinkState L61-65 · findLinkedRoute L66-82 · findStackRoute L83-110 · updateLinkedRoute L111-131
 - `appState.test.ts` (46)
 - `appState.ts` (88) — Runs `onActive` each time the app returns to the foreground.
   Listener L4 · subscribeAppState L6-9 · isAppActive L11-15 · subscribeAppActive L16-21 · useAppActive L23-25 · isAppForeground L27-35 · useAppForeground L36-41 · setReduceMotionEnabled L46-50 · subscribeReduceMotion L52-79 · readReduceMotionEnabled L81-83 · useReduceMotionEnabled L85-87
@@ -49,17 +49,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UploadedMobileAttachment L42-45 · withUploadedMobileAttachmentReferences L47-71 · releasePendingAttachmentUploads L73-104 · releaseCreatedUploadsQuietly L106-115 · PreparedTurnAttachments L117-122 · PrepareTurnAttachmentsResult L124-128 · composerAttachmentWireMimeType L129-132 · supportedImageWireMimeType L134-145 · uploadedReference L147-164 · attachmentUploadInput L166-171 · toUploadChatImageAttachments L173-185 · composerImageAttachmentDataUrl L187-207 · uploadFileBytes L209-265 · requireUploadAccess L267-277 · uploadComposerAttachment L278-356 · prepareTurnAttachments L357-427
 - `audioSession.ts` (162) — Native session calls are async. Finish an old activation before releasing it
   AudioSessionToken L3-8 · enqueue L15-22 · pauseAudioPlayer L24-29 · disposeAudioPlayer L31-42 · acquireAudioSession L44-57 · isAudioSessionOwner L59-61 · activateAudioSession L63-84 · releaseAudioSession L86-105 · createAudioPlaybackSession L107-161
-- `authClientMetadata.ts` (25) — oxlint-disable-next-line t3code/no-untranslated-copy -- product name
-  authClientMetadata L5-24
-- `backHandler.ts` (24) — Android hardware back while `active` and the owning screen is focused.
-  useHardwareBack L12-23
+- `authClientMetadata.ts` (24)
+  authClientMetadata L5-23
+- `backHandler.ts` (27) — Android hardware back while `active` and the owning screen is focused.
+  useHardwareBack L13-26
 - `base64.ts` (5)
   estimateBase64ByteSize L1-4
 - `changeRequestTerm.ts` (13) — Selects the noun in translated sentences, so each language writes the whole sentence per host term.
   ChangeRequestTermKind L4 · changeRequestTermKind L6-12
 - `clock.test.ts` (10)
-- `clock.ts` (39) — Re-renders once when `deadlineMs` (epoch ms) is reached; `null` never passes.
-  useDeadlinePassed L5-13 · useNowAfter L14-28 · minuteTickToEpochMs L29-33 · useNowMinuteMs L34-38
+- `clock.ts` (45) — Re-renders once when `deadlineMs` (epoch ms) is reached; `null` never passes.
+  useDeadlinePassed L5-13 · useNowAfter L14-28 · minuteTickToEpochMs L29-31 · useNowMinuteMs L36-44
 - `cn.ts` (7)
   cn L4-6
 - `coalescedRun.test.ts` (58)
@@ -128,13 +128,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `enrichedLinkPresentation.test.ts` (182)
 - `enrichedLinkPresentation.ts` (207)
   enrichedContextLinkPresentation L23-41 · enrichedThreadLinkPresentation L43-52 · ThreadChipTarget L54-59 · threadChipTargets L61-91 · enrichedLinkVariantPattern L93-95 · ENRICHED_INLINE_FILE_LINK_REGEX L102-105 · enrichedSkillLinkRegex L107-116 · enrichedSkillReference L118-124 · enrichedSkillInstructionsPath L126-128 · buildEnrichedModelReferences L130-172 · enrichedModelLinkRegex L174-185 · enrichedModelReference L187-192 · enrichedModelDetails L194-196 · enrichedTextLinkRegex L198-206
-- `filePreview.test.ts` (1590)
-  previewPath L266-1589
+- `filePreview.test.ts` (1591)
+  previewPath L267-1590
 - `filePreview.ts` (12)
   inlineFilePreviewKind L3-5 · isPdfFile L7-11
-- `filePreviewGallery.test.ts` (162)
-- `filePreviewGallery.ts` (76)
-  remoteAttachmentImageSource L5-23 · filePreviewKey L25-37 · filePreviewSourceIdentifier L38-40 · filePreviewGallery L42-56 · filePreviewName L58-75
+- `filePreviewGallery.test.ts` (174)
+- `filePreviewGallery.ts` (77)
+  remoteAttachmentImageSource L5-23 · filePreviewKey L25-37 · filePreviewSourceIdentifier L38-40 · filePreviewGallery L42-56 · filePreviewName L58-76
 - `followUpBehavior.ts` (6)
   FollowUpBehavior L3 · DEFAULT_FOLLOW_UP_BEHAVIOR L5
 - `fontFamilies.ts` (50) — A system family has one name for every weight, so text picks its weight with fontWeight;
@@ -311,8 +311,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `storage.test.ts` (234)
 - `threadActivity.test.ts` (2297)
   base L383-401 · projected L403-415 · userMessage L417-428 · command L430-438 · assistantMessage L440-2296
-- `threadActivity.ts` (2795)
-  PendingApproval L94 · PendingUserInput L95 · ThreadFeedActivity L97-138 · ThreadFeedMessage L140-160 · LocalThreadMessage L162-171 · RawThreadFeedEntry L173-211 · ThreadFeedEntry L213-215 · ThreadFeedEntryContent L217-273 · ThreadFeedLatestRun L275-286 · compactWorkEntryText L289-291 · workEntryRowLabel L293-353 · ThreadFeedActivityGroup L355-357 · isContextCompactionActivityGroup L391-395 · threadFeedCompactionLabels L397-434 · isResumeCompactionAnswerGroup L436-441 · isContextHandoffActivityGroup L443-447 · isSecretRequestActivityGroup L449-454 · isFeedbackRequestActivityGroup L456-461 · isLinkRequestActivityGroup L463-467 · isUserInputActivityGroup L469-471 · capitalizePhrase L473-476 · memoizeValue L478-488 · itemIsToolLike L490-502 · itemIsProminent L504-514 · itemStatus L516-526 · itemLifecycleStatus L528-544 · itemWorkLogTone L546-560 · itemIcon L562-639 · itemToolPresentation L641-652 · itemSummary L654-741 · +51 more
+- `threadActivity.ts` (2809)
+  PendingApproval L94 · PendingUserInput L95 · ThreadFeedActivity L97-138 · ThreadFeedMessage L140-160 · LocalThreadMessage L162-171 · RawThreadFeedEntry L173-211 · ThreadFeedEntry L213-215 · ThreadFeedEntryContent L217-273 · ThreadFeedLatestRun L275-286 · compactWorkEntryText L289-291 · workEntryRowLabel L293-353 · ThreadFeedActivityGroup L355-357 · isContextCompactionActivityGroup L391-395 · threadFeedCompactionLabels L397-434 · isResumeCompactionAnswerGroup L436-441 · isContextHandoffActivityGroup L443-447 · isSecretRequestActivityGroup L449-454 · isFeedbackRequestActivityGroup L456-461 · isHandoffRequestActivityGroup L463-468 · isLinkRequestActivityGroup L470-474 · isUserInputActivityGroup L476-478 · capitalizePhrase L480-483 · memoizeValue L485-495 · itemIsToolLike L497-509 · itemIsProminent L511-522 · itemStatus L524-534 · itemLifecycleStatus L536-552 · itemWorkLogTone L554-568 · itemIcon L570-649 · itemToolPresentation L651-662 · +52 more
 - `time.test.ts` (72)
 - `time.ts` (63) — Host timestamps may carry UTC offsets or mixed fractions, so text order is not time order.
   compareTimestamps L6-8 · byTimestamp L10-15 · relativeTime L17-50 · msUntilRelativeTimeChange L51-62
@@ -351,5 +351,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `webViewDecelerationRate.ts` (5) — react-native-webview on Fabric leaves an unset rate at 0, which UIKit clamps to "fast"; Android crashes on the
   webViewDecelerationRate L4
 - `wideMarkdownBlocks.test.ts` (27)
-- `wideMarkdownBlocks.ts` (105) — Android never repositions children after maxWidth clamps; wide blocks and ordered lists need definite width.
-  WideMarkdownBlockOptions L9-12 · stripBlockquotePrefixes L14-20 · hasIndentedCodeBlock L22-42 · hasBlockquote L44-46 · hasOrderedListItem L48-74 · isTableDelimiterRow L76-82 · hasWideMarkdownBlock L84-104
+- `wideMarkdownBlocks.ts` (104) — Android never repositions children after maxWidth clamps; wide blocks and ordered lists need definite width.
+  WideMarkdownBlockOptions L9-12 · stripBlockquotePrefixes L14-20 · hasIndentedCodeBlock L22-42 · hasOrderedListItem L44-72 · isTableDelimiterRow L74-80 · hasWideMarkdownBlock L82-103

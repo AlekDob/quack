@@ -50,16 +50,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `handoff.test.ts` (273)
 - `handoff.ts` (139)
   HandoffTimelineRun L19-22 · HandoffEndpoints L24 · resolvePendingHandoff L26-50 · resolveHandoffEndpoints L52-76 · latestRunModelBefore L78-90 · ModelSwitchChange L92-101 · resolveModelSwitchChange L102-118 · resolveEffort L119-138
+- `handoffRequest.ts` (81)
+  HandoffRequestItem L11-14 · HandoffRequestDisplay L16-20 · handoffRequestDisplay L22-48 · HANDOFF_LINK_DEFAULT_ACCESS L49-55 · handoffLinkCandidates L56-65 · handoffRequestTarget L66-80
+- `hostPressureDismissals.test.ts` (84)
+- `hostPressureDismissals.ts` (113) — One machine's warning of one kind, hidden on this device.
+  HostPressureDismissal L10-17 · HostPressureDismissal L18 · HostPressureDismissals L20 · HostPressureDismissals L21 · HostPressureHide L23 · HostPressureTarget L25-28 · shownHostPressureKinds L39-57 · canHideHostPressureUntilClear L58-62 · tomorrowMorning L63-71 · ShownHostPressure L72-79 · hideHostPressure L80-112
 - `imageAttachmentSize.test.ts` (49)
 - `imageAttachmentSize.ts` (29) — Anthropic rejects an image over 2000px on a side once a request holds more than 20 images, and
   IMAGE_ATTACHMENT_MAX_EDGE L6 · DownscalableImageMimeType L8 · downscalableImageMimeType L10-15 · fitImageAttachmentSize L17-28
 - `issueLinks.test.ts` (181)
 - `issueLinks.ts` (195)
   LinkProject L17 · projectIssueBindings L25-35 · linkAuthority L37-45 · parseIssueLink L46-62 · parseStandaloneIssueLink L64-73 · isStandaloneIssueLink L74-76 · mayContainStandaloneIssueLink L84-92 · resolveStandaloneIssueLink L93-145 · resolveIssueLinkTarget L146-194
-- `issueList.test.ts` (357)
-  entry L25-45 · answer L47-49 · hold L51-356
-- `issueList.ts` (304)
-  EnvironmentIssueEntry L17-21 · HeldIssuePage L22-40 · issueTrackerKey L42-44 · freshIssuePage L46-64 · holdIssuePages L65-87 · rereadIssuePage L88-108 · createIssuePageRereader L109-133 · issueCursorsForHost L134-142 · continueIssuePage L143-170 · issueOrder L171-175 · groupIssues L177-240 · issueFilterScopes L241-303
+- `issueList.test.ts` (360)
+  entry L25-45 · answer L47-49 · hold L51-359
+- `issueList.ts` (309)
+  EnvironmentIssueEntry L17-21 · HeldIssuePage L22-42 · issueTrackerKey L44-46 · freshIssuePage L48-67 · holdIssuePages L68-90 · rereadIssuePage L91-111 · createIssuePageRereader L112-136 · issueCursorsForHost L137-145 · continueIssuePage L146-175 · issueOrder L176-180 · groupIssues L182-245 · issueFilterScopes L246-308
 - `issuePresentation.test.ts` (43)
   issue L15-42
 - `issuePresentation.ts` (83) — completed" → "Completed"; a reason the tracker spells with a dash reads as words.
@@ -133,9 +138,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `pullRequestLinkInput.test.ts` (206)
 - `pullRequestLinkInput.ts` (142)
   parsePullRequestReference L10-40 · pullRequestLinkProject L41-62 · ResolvedLink L64-69 · resolveLinkPullRequestInput L71-141
-- `pullRequestMarkdown.test.ts` (719)
-- `pullRequestMarkdown.ts` (540) — `id` is positional on purpose: the same attachment can be embedded twice in one body.
-  PullRequestBodySegment L8-30 · PullRequestBodyTableCell L32-39 · indentColumns L44-53 · videoTagSource L72-81 · webUrl L102-111 · codeSpanEnd L112-126 · standaloneMarkdownLink L128-151 · attachmentFromLine L153-171 · makePullRequestMediaKindAtom L173-197 · TableRows L199-204 · tableRows L205-253 · mediaTableAt L254-281 · withDefinitions L282-310 · FindReferenceDefinitions L311-313 · segmentsWithReferences L316-326 · splitPullRequestBody L328-354 · splitBodyAt L355-504 · githubEmojiAliases L509-529 · expandGithubEmojiAliases L531-539
+- `pullRequestMarkdown.test.ts` (765)
+- `pullRequestMarkdown.ts` (555) — `id` is positional on purpose: the same attachment can be embedded twice in one body.
+  PullRequestBodySegment L9-31 · PullRequestBodyTableCell L33-40 · indentColumns L45-54 · videoTagSource L73-82 · webUrl L103-112 · codeSpanEnd L113-127 · standaloneMarkdownLink L129-152 · attachmentFromLine L154-172 · makePullRequestMediaKindAtom L174-198 · TableRows L200-205 · tableRows L206-254 · mediaTableAt L255-282 · withDefinitions L283-311 · FindReferenceDefinitions L312-314 · segmentsWithReferences L317-327 · splitPullRequestBody L329-355 · splitBodyAt L356-519 · githubEmojiAliases L524-544 · expandGithubEmojiAliases L546-554
 - `pullRequestProjectFilter.ts` (53)
   FilterProject L3-9 · distinguishTitles L11-24 · pullRequestFilterProjects L26-52
 - `pullRequestQuery.test.ts` (233)
@@ -199,13 +204,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadReference.test.ts` (116)
 - `threadReference.ts` (76) — The plain text: a PR URL, or a link that opens the thread from anywhere.
   ThreadReferenceCopyTarget L13-29 · threadChipCopyTarget L30-46 · resolveThreadReferenceCopyTarget L48-75
+- `threadRowLayout.test.ts` (166)
+  random L94-165
+- `threadRowLayout.ts` (331) — Ids are stored in client settings, so never rename one.
+  SidebarRowLine L4-6 · SIDEBAR_ROW_ITEMS L7-30 · SidebarRowItemId L32 · SidebarRowItemForm L33-39 · sidebarRowItemForms L48-50 · SidebarRowToken L52-59 · SidebarRowCollapsibleLine L60 · SidebarRowLayout L62-65 · MutableLayout L67-69 · StoredSidebarRowLayout L71 · DefaultStoredLayout L72-78 · parseToken L96-106 · MOBILE_DEFAULT_STORED_LAYOUT L107-113 · resolveSidebarRowLayout L115-162 · DEFAULT_SIDEBAR_ROW_LAYOUT L164 · storedLines L166-176 · isDefaultSidebarRowLayout L178-191 · storedSidebarRowLayout L192-197 · findSidebarRowToken L199-206 · mapLines L208-219 · withoutToken L221-228 · moveSidebarRowToken L229-241 · setSidebarRowTokenForm L243-255 · setSidebarRowLineKept L257-264 · insertSidebarRowSpacer L266-284 · withoutSidebarRowItem L285-290 · SidebarRowVisibleLine L292-299 · resolveSidebarRowLines L300-330
 - `userMessage.test.ts` (237)
 - `userMessage.ts` (141)
   IDLE_COMPACTING_LABELS L22-27 · IDLE_COMPACTION_TITLES L28-31 · resolveUserMessageFileCards L36-60 · resolveUserMessagePresentation L62-119 · GroupableUserMessage L121-123 · resolveUserMessageGrouping L125-140
 - `webhookAddress.test.ts` (43)
 - `webhookAddress.ts` (40)
   WebhookAddress L6-10 · webhookAddress L12-39
-- `workflows.test.ts` (837)
+- `workflows.test.ts` (846)
 - `workflows.ts` (1065)
   WorkflowQuestionChoice L23-29 · WorkflowQuestionLink L31-34 · WorkflowQuestionView L36-41 · field L43-47 · readWorkflowQuestion L61-95 · workflowRunRefreshKey L96-102 · WorkflowRunNode L104-112 · WorkflowSection L113-123 · WorkflowRunGroups L125-130 · listedWorkflowRuns L145-152 · groupWorkflowRuns L154-220 · flattenWorkflowRunNodes L221-227 · allWorkflowRunNodes L228-235 · defaultWorkflowRunId L236-252 · workflowTriggerLine L253-262 · WorkflowListTab L264-269 · workflowRunLists L270-284 · workflowRunInvolves L285-295 · WORKFLOW_OTHER_KIND L296 · WorkflowQuestionKind L298-310 · workflowListedKind L311-322 · workflowRunAskingKind L323-339 · workflowQuestionKinds L340-376 · workflowRunAsksKind L377-385 · defaultWorkflowListTab L386-389 · workflowChip L394-403 · WorkflowRunTone L405-407 · workflowRunState L408-466 · workflowRunNow L471-527 · workflowResultLines L528-540 · +24 more
 - `workspaceBasenameLookup.ts` (270)

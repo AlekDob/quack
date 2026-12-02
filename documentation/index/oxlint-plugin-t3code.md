@@ -80,7 +80,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `no-unscoped-has.test.ts` (164) — oxlint-disable t3code/no-unscoped-has -- the fixtures are invalid on purpose
 - `no-unscoped-has.ts` (169) — A class, id, attribute, or leading tag narrows a compound. Negated ones don't,
   variantGroups L18-35 · closingParen L37-44 · isWrapperSubject L46-63 · hasCompounds L65-97 · withoutNegations L99-116 · findUnscopedHasVariants L118-168
-- `no-untranslated-copy.ts` (453) — Props and object keys whose string values users read.
+- `no-untranslated-copy.ts` (455) — Props and object keys whose string values users read.
 - `no-wall-clock-in-tests.test.ts` (95)
 - `no-wall-clock-in-tests.ts` (108)
 - `prefer-catch-tags.test.ts` (65)

@@ -96,19 +96,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L17-75
 - `project-has-threads.ts` (49) — Whether a project has any thread, loaded or only counted as older settled.
   makeProjectHasThreadsAtom L12-29 · useProjectHasThreads L40-48
-- `projectClones.ts` (48) — pending means the clone stream has not loaded; treating it as absent would briefly enable Start.
-  ProjectCloneState L10 · environmentProjectCloneListAtom L28-33 · useProjectClone L45-47
+- `projectClones.test.ts` (65)
+- `projectClones.ts` (80) — pending means the clone stream has not loaded; treating it as absent would briefly enable Start.
+  ProjectCloneState L16 · environmentProjectCloneListAtom L34-39 · useProjectClone L51-53 · waitForHandoffClone L55-79
 - `projects.ts` (17)
   environmentProjects L9-13 · projectEnvironment L14-16
 - `provider-workspace-snapshot-refresh.ts` (10) — Shared by the composer and the model picker so one cwd scans once.
   providerWorkspaceSnapshotRefresh L6-9
 - `pull-requests.ts` (132)
   pullRequestListPagesKey L22-27 · pullRequestListPagesFamily L33-39 · pullRequestListStatsFamily L40-44 · filesViewedReadsKey L46-51 · filesViewedReadsFamily L52-54 · composerPullRequests L56-127 · pullRequestStackAtom L128-131
-- `queries.debounce.test.tsx` (240)
+- `queries.debounce.test.tsx` (298)
   setup L54-77
 - `queries.filesystem.test.ts` (97)
-- `queries.ts` (512)
-  ComposerPathSearchTarget L91-95 · useDebouncedValue L97-111 · useComposerPullRequestSearch L113-219 · useThreadSearch L220-287 · useBranches L289-307 · usePaginatedBranches L309-419 · useComposerPathSearch L421-478 · useCheckpointDiff L480-491 · useTurnItemDetail L493-511
+- `queries.ts` (527)
+  ComposerPathSearchTarget L91-95 · useDebouncedValue L97-111 · useComposerPullRequestSearch L113-219 · useThreadSearch L220-287 · useBranches L289-307 · usePaginatedBranches L309-434 · useComposerPathSearch L436-493 · useCheckpointDiff L495-506 · useTurnItemDetail L508-526
 - `query.ts` (54)
   EnvironmentQueryView L12-22 · ENVIRONMENT_REQUEST_INTERRUPTED L23 · formatEnvironmentQueryError L25-34 · useEnvironmentQuery L36-53
 - `queryTargets.ts` (52)
@@ -189,6 +190,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-task-permissions.test.ts` (807)
 - `thread-triage-outbox-storage.ts` (21) — A file outside the client cache, so clearing cached data keeps unsynced settles and snoozes.
   mobileThreadTriageOutboxStore L10-20
+- `threadHandoff.ts` (21) — Whether `environmentId` offers links and this app may move its threads over one.
+  threadHandoffEnvironment L9-11 · useCanMoveThreads L12-20
 - `threadOutboxDelivery.permissions.test.ts` (795)
   setOperateGrant L203-207 · runDrain L209-218 · startDelivery L219-794
 - `threadOutboxDelivery.test.ts` (1046)
@@ -198,8 +201,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threads.test.ts` (111)
 - `threads.ts` (118)
   threadFamilies L30-33 · olderSettledThreads L34-37 · threadEnvironment L38-42 · environmentThreads L43 · environmentThreadDetails L44-46 · environmentThreadShells L47-52 · steadyShellsHoldingAtom L64 · steadyNavigationThreadShellsAtom L65-70 · childThreadApprovalsAtom L71-76 · startOpeningEnvironmentThread L83-97 · useEnvironmentThread L103-117
-- `usage.ts` (216)
-  EnvironmentUsageStatus L27-37 · UsageView L109-118 · useUsage L120-215
+- `usage.ts` (220)
+  EnvironmentUsageStatus L28-38 · UsageView L110-119 · useUsage L121-219
 - `use-atom-command.ts` (22)
   useAtomCommand L10-21
 - `use-atom-query-runner.ts` (31)
@@ -235,8 +238,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `use-thread-detail.ts` (110)
   ThreadDetailTarget L26-29 · useSelectedThreadDetailState L31-37 · useThreadProjection L39-50 · useQuietThreadStructure L51-57 · useSelectedThreadProjection L59-65 · useThreadVisibleTurnItems L67-78 · useSelectedThreadVisibleTurnItems L80-86 · useThreadWorktreePath L91-95 · useSelectedThreadWorktreePath L97-100 · useSelectedThreadPendingRequests L102-109
 - `use-thread-outbox.test.ts` (81)
-- `use-thread-outbox.ts` (76)
-  threadOutboxShellStatusesAtom L10-23 · editingQueuedMessageIdsAtom L24-29 · dispatchingQueuedMessageIdsAtom L30-34 · retryingQueuedMessageIdsAtom L35-37 · holdEditingQueuedMessage L39-45 · releaseEditingQueuedMessage L47-55 · useThreadOutboxMessages L57-59 · queuedThreadKeysAtom L61-71 · useQueuedThreadKeys L73-75
+- `use-thread-outbox.ts` (81)
+  threadOutboxShellStatusesAtom L10-23 · editingQueuedMessageIdsAtom L24-29 · dispatchingQueuedMessageIdsAtom L30-34 · retryingQueuedMessageIdsAtom L35-37 · holdEditingQueuedMessage L39-45 · releaseEditingQueuedMessage L47-55 · useThreadOutboxMessages L57-59 · queuedThreadKeysAtom L61-73 · threadHasQueuedMessages L74-76 · useQueuedThreadKeys L78-80
 - `use-thread-pr.demand.test.tsx` (349)
   thread L79-88
 - `use-thread-pr.test.ts` (178)

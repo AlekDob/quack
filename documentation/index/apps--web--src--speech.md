@@ -34,10 +34,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   requestMicrophone L1-38
 - `runEnvironmentSpeech.ts` (23) — Relay (DPoP) environments authorize through services only the connection runtime provides.
   inEnvironmentSpeechRuntime L9-15 · runEnvironmentSpeech L17-22
-- `useDictationShortcut.browser.test.tsx` (297)
-  ShortcutInput L12 · Probe L14-33 · actions L48-121 · SubmissionProbe L266-296
-- `useDictationShortcut.ts` (211)
-  shouldFinishDictationOnRelease L12-14 · SpeechActions L16-22 · DictationKeyHandlers L24-28 · ShortcutInput L30-46 · ownsShortcut L49-61 · inOtherShortcutTarget L72-90 · useDictationShortcut L92-210
+- `useDictationShortcut.browser.test.tsx` (327)
+  ShortcutInput L12 · Probe L14-33 · actions L48-151 · SubmissionProbe L296-326
+- `useDictationShortcut.ts` (216)
+  shouldFinishDictationOnRelease L12-14 · SpeechActions L16-22 · DictationKeyHandlers L24-28 · ShortcutInput L30-46 · ownsShortcut L49-61 · inOtherShortcutTarget L72-90 · useDictationShortcut L92-215
 - `useDictationSubmissionShortcut.ts` (46) — Keep submission shortcuts reachable when the frozen composer loses focus to the page.
   isFrozenComposerTarget L6-14 · useDictationSubmissionShortcut L15-45
 - `useEnvironmentSpeechInput.browser.test.tsx` (1018)

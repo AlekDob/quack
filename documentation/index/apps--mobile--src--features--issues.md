@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueListRow L19-117
 - `IssueRouteScreen.tsx` (845)
   IssueAccess L72 · IssueReactions L74-105 · IssueStateControl L107-147 · IssueIdentity L149-248 · LinkedPullRequests L250-309 · LinkedThreads L310-376 · IssueCommentCard L378-419 · IssueEventRow L421-491 · IssueLoadingBody L493-522 · IssueRouteScreen L523-525 · IssueRoute L527-844
-- `IssuesScreen.tsx` (535)
-  choices L82-94 · IssuesScreen L105-534
+- `IssuesScreen.tsx` (542)
+  choices L85-97 · IssuesScreen L108-541
 - `issueListFilters.test.ts` (29)
 - `issueListFilters.ts` (36) — Kept with the name the picker showed, so the chip can say who without the candidates.
   IssueListFilters L4-10 · issueListFiltersAtom L11-16 · unofferedIssueFilters L17-31 · issueSearchQuery L32-35

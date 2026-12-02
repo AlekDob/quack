@@ -7727,6 +7727,17 @@
   "90ed733a01d81862": ["Keine aktiven Threads in ", ["project"]],
   "88ebc386a522f422": "Noch keine Threads in diesen Projekten",
   "cbe7b2d6bc34a814": ["Noch keine Threads in ", ["project"]],
+  "03f979b30218cffb": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Show ", ["count"], " delegated task"],
+        "other": ["Show ", ["count"], " delegated tasks"]
+      }
+    ]
+  ],
+  "2bdc591dcb70b4a9": "Hide delegated tasks",
   "9d9449dceadb1b2c": [
     [
       "count",
@@ -8505,6 +8516,63 @@
   "95f022c48452dc26": "Unbekannter IndexedDB-Fehler beim Entfernen",
   "209af684ae725118": "Unbekannter IndexedDB-Cursorfehler",
   "3d972ff4e82a7a4a": "Der sichere Desktop-Speicher ist in diesem Systemkontext nicht verfügbar.",
+  "aa9de22e6979bf06": "Speichern fehlgeschlagen",
+  "f04b9d70f8c787e9": "Loading versions",
+  "0603cea023e843a2": ["today ", ["time"]],
+  "e08c4c8e9372b056": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " / ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " ",
+    "characters. Older lines move to the archive on their own."
+  ],
+  "29bbb0dedc5efc1b": "Your duck changed this file while you were editing it.",
+  "c8e5d8e9e51be6fb": "Neu laden",
+  "b0bed5a1bb26e874": "Overwrite anyway",
+  "f52a93c7232fdd60": "Versions",
+  "a45c1cbbdfc3c133": "No saved versions",
+  "90325d8537c543ec": "Loading your duck's memory",
+  "e17971eb6eb66adc": "Learned skills",
+  "4bfe55708af43c1a": "Loading your duck's skills",
+  "2ae4a28e32b44219": "Loading the archive",
+  "6bf0a4240e2ad1a9": "Could not read this file. Try again later.",
+  "0d76f2d60994e724": "Could not read the skills. Try again.",
+  "b4df06c5aacbbc80": "No skills yet. Your duck creates one when it learns to do something new.",
+  "efd04b56c29d089e": "Some skills could not be read.",
+  "9bbecec926c3b695": "Wiederholen",
+  "c6e1d4f94545dc5a": "Archive",
+  "b0543326ed7de656": "Could not read the archive. Try again.",
+  "15a53e5fcf2b2fdb": "Nothing in the archive yet.",
+  "11666893decb8089": ["Duck ", ["number"]],
+  "84bfc77296ef854e": "Your duck",
+  "bafdef150d106b42": "Pick your duck",
+  "d2bbafbd1f0b3c3f": "Anpassen",
+  "b32d1182833b16cc": [
+    "Hi, I'm ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ". Where do we start?"
+  ],
+  "142c466c2bbe063a": "E.g. I'm a teacher and I want to make a website for my class.",
+  "4bd4776384d58da5": "Two lines about you (optional)",
+  "e0958269e822a1f5": "Create your duck",
+  "cbdd573f3ad4ed61": "Your companion for chats without a project. You can change it later in Settings.",
+  "75efb408d444b91d": "Look",
+  "a30ee0abdbd1205a": "Who your duck is",
+  "6329bc94a17ae684": "How your duck talks and behaves in chats without a project. Only you write this.",
+  "86f41b94f81b8e5d": "What your duck knows about you",
+  "acfdfe165bfb057a": "Your duck adds what it learns about you. You can correct it whenever you want.",
+  "37d94b4339822ee7": "Memory",
+  "0ecafd1db9d49057": "Your duck updates it on its own when it learns something. You can correct it whenever you want.",
+  "35e9e6a5226f0640": "Your duck's memory is not available right now. Start a chat without a project, then come back here.",
   "fc37d0dc21caa8aa": [
     [
       "count",
@@ -8703,6 +8771,8 @@
   "d76787f796274a3c": ["Thread „", ["title"], "“ loslösen?"],
   "6695b76e97426e7a": "Dadurch wird der Thread aus deinem Bereich „Angeheftet“ entfernt.",
   "705d2c620bd5c963": "Thread gelöscht, aber die Navigation ist fehlgeschlagen",
+  "a2ce778b0500a3a2": "Some delegated tasks could not be unarchived",
+  "c9661c4cb1601f34": "Some delegated tasks could not be archived",
   "e7948a6f2bea1555": "Archivieren konnte nicht rückgängig gemacht werden",
   "99a1e8b0fadf39c2": "Dieser Thread ist der einzige, der mit diesem Worktree verknüpft ist:",
   "82c8341b89d7abbf": "Den Worktree auch löschen?",
@@ -9427,6 +9497,18 @@
   "6c11f1262e9345cf": "Frage und Optionen anzeigen",
   "8d81f55316b149aa": "Frage und Optionen ausblenden",
   "2b5e43938bc6c7cf": "Frage ohne Antwort schließen",
+  "346fddb23d2a6f27": "Plan mode is on. Click to return to build mode.",
+  "040aa8e39252c816": "Plan",
+  "d2fc7f216d9cea79": "Plan mode",
+  "b81fae188617ed4a": "The agent proposes a plan without editing files.",
+  "82e322fbbb02bbc8": [
+    {
+      "t": "Kbd",
+      "i": 1,
+      "c": "⇧ Tab"
+    },
+    " returns to build mode"
+  ],
   "22fd06b218d9da8a": "Wird gesendet...",
   "90fb00d7799dd2a1": "Senden",
   "41f80cd5e5ee9ff2": "Weiter",
@@ -9858,7 +9940,6 @@
       "v": "v"
     }
   ],
-  "9bbecec926c3b695": "Wiederholen",
   "de5331276861cb54": "Nachricht kopieren",
   "e9425ec49c42b470": "Gedanke",
   "eb3d2650a8b6632a": "Websuche",
@@ -13204,7 +13285,6 @@
   "6ed1357c34d130ae": "Bestätigen, dass der Dev-Server läuft",
   "8dde65fb15633837": "Im Browser der Umgebung öffnen, der ihr Netzwerk erreicht",
   "a7cc5ea7388fc0bd": "Proxy und Firewall prüfen",
-  "c8e5d8e9e51be6fb": "Neu laden",
   "765a5bd90b0d110e": "Profil entfernt",
   "3e2baa73d40b4fe6": "Diese Adresse konnte nicht geöffnet werden",
   "c51251c6922d0597": "Gib eine http- oder https-URL ein.",
@@ -19026,7 +19106,6 @@
   "8d4e9fe160369a13": "Studio-Mac",
   "52d8225fa570dd7e": "Gleiche Höhe",
   "51b6768e2444e508": "An jeden Thread anpassen",
-  "d2bbafbd1f0b3c3f": "Anpassen",
   "d09966287c279086": "Thread-Zeilen der Seitenleiste",
   "7d30d1a52baa9b9e": "Wähle, was jede Thread-Zeile zeigt und wo.",
   "6d49999f19231b80": "Zurücksetzen",
@@ -20575,6 +20654,7 @@
   "a1b1741582304d10": "Dieses Projekt hat keinen Checkout in dieser Umgebung.",
   "0ece23c84a555473": "Die Umgebung dieses Checkouts ist nicht mehr verfügbar.",
   "236a3358c0e50ed0": "Allgemein",
+  "5dcc21b5ffee7a5f": "Duck",
   "009cca2f3dd7fb4d": "Chat",
   "057b5e3a90013be0": "Diffs & Pull Requests",
   "6cc80e231e32f6d3": "Tastenkürzel",
@@ -21775,7 +21855,6 @@
   "b02e4541d711fc02": "Die Datei auf der Festplatte lässt sich nicht laden. Die letzte funktionierende Version läuft weiter.",
   "9bede76932d0f612": "Gespeichert, läuft aber noch nicht.",
   "a452844ccad82afd": "Nicht gespeichert. Auf dem Server hat sich nichts geändert.",
-  "aa9de22e6979bf06": "Speichern fehlgeschlagen",
   "eb70fb86f07d8766": [["name"], " ist nicht verbunden"],
   "afa988b92bfd930b": "Ihre Workflows erscheinen wieder, sobald sie sich neu verbindet. Wähle eine andere Umgebung, um deren Läufe zu sehen.",
   "a35e203303a6dbf6": "Die Workflow-Dateien konnten nicht gelesen werden",

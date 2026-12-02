@@ -31,8 +31,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   panelWidthTransitions L14-30 · measureTransitionWidths L31-47 · ChatCanvas L49-212
 - `ChatCanvasContext.ts` (28) — The inline details card's measured full-density height at a card width.
   DetailsCardMeasurement L7-11 · ChatCanvasContext L13-25 · useChatCanvas L27
-- `ChatComposer.tsx` (4347)
-  consumePasteAsTextShortcut L331-335 · ChatComposerHandle L337-396 · ChatComposerProps L398-546 · ChatComposer L551-4346
+- `ChatComposer.tsx` (4363)
+  consumePasteAsTextShortcut L331-335 · ChatComposerHandle L337-396 · ChatComposerProps L398-547 · ChatComposer L552-4362
 - `ChatGptSharingControl.tsx` (40)
   ChatGptSharingControl L9-39
 - `ChatHeader.browser.test.tsx` (106)
@@ -171,6 +171,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GuestMessageAttachments L19-106
 - `GuestShareControls.tsx` (354)
   useThreadGuestShare L45-47 · GuestShareDialogHost L49-59 · CreateState L61-65 · GuestShareDialog L67-188 · GuestShareIndicator L189-217 · GuestShareStatus L219-242 · GuestPendingMessages L243-353
+- `HandoffRequestCard.tsx` (311)
+  HandoffRequestCard L41-64 · PendingHandoffRequest L66-310
 - `HighlightedCodeLines.tsx` (47)
   HighlightedRoot L8 · HighlightedNode L9 · elementShell L12-18 · HighlightedCodeLines L28-46
 - `HighlightedTokens.test.ts` (36)
@@ -189,10 +191,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AnnotationTool L20-22 · EditedImage L23-26 · ImageAnnotationTarget L28-34 · ImageAnnotationStatus L36-39 · DrawnStroke L41-47 · ActiveStroke L49-57 · resolveColor L65-70 · annotatedFileName L72-78 · flattenAnnotatedImage L79-120 · ImageAnnotationOverlay L121-394
 - `LinkRequestCard.tsx` (541)
   LinkRequestCard L56-87 · PendingLinkRequest L89-174 · LinkStep L175 · LinkRequestDialog L177-497 · MachinePicker L498-540
-- `LinkedThreadPage.tsx` (68)
-  LinkedThreadPage L20-67
-- `LinkedThreadPane.tsx` (269)
-  LinkedThreadComposer L33-68 · LinkedThread L79-259 · LinkedThreadPane L260-268
+- `LinkedThreadPage.tsx` (71)
+  LinkedThreadPage L20-70
+- `LinkedThreadPane.tsx` (281)
+  LinkedThreadComposer L33-70 · LinkedThread L82-271 · LinkedThreadPane L272-280
 - `MarkdownCodeBlock.browser.test.tsx` (57)
 - `MarkdownCodeBlock.logic.test.ts` (20)
 - `MarkdownCodeBlock.logic.ts` (122) — Shiki doesn't bundle a gitignore grammar; ini is a close match.
@@ -260,8 +262,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PanelLayoutControlsProps L22-40 · PanelLayoutControls L42-151 · RightPanelMaximizeControl L153-189 · ThreadPanelHeaderControl L190-205 · WorkspaceTitlebarControls L206-272
 - `PierreEntryIcon.tsx` (96)
   PierreEntryIcon L65-95
-- `ProposedPlanCard.tsx` (337)
-  ProposedPlanCard L42-267 · SavePlanToWorkspaceForm L269-336
+- `ProposedPlanCard.browser.test.tsx` (57)
+- `ProposedPlanCard.tsx` (343)
+  ProposedPlanCard L42-267 · SavePlanToWorkspaceForm L269-342
 - `ProviderInstanceIcon.test.ts` (24)
 - `ProviderInstanceIcon.tsx` (195)
   providerLogoColor L56-60 · providerTextColor L62-75 · resolveProviderInstanceAcpRegistryIconUrl L77-87 · ProviderInstanceIcon L89-194
@@ -285,10 +288,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProviderSubagentBar L20-91
 - `PushHooksApprovalDetails.tsx` (26) — The branch and hooks a push hooks approval names, under its question.
   PushHooksApprovalDetails L6-25
-- `QueuedRunsControl.browser.test.tsx` (492)
-  setup L97-100 · renderQueue L115-491
-- `QueuedRunsControl.tsx` (631)
-  EditQueuedRunRequest L55-62 · QueuedRunsControlHandle L65-68 · ThreadQueueProjection L70 · queuedImageResources L72-81 · QueuedRunsControl L83-465 · QueuedRunMessage L467-469 · QueuedMessage L470-630
+- `QueuedRunsControl.browser.test.tsx` (519)
+  setup L101-105 · renderQueue L120-518
+- `QueuedRunsControl.tsx` (636)
+  EditQueuedRunRequest L55-62 · QueuedRunsControlHandle L65-68 · ThreadQueueProjection L70 · queuedImageResources L72-81 · QueuedRunsControl L83-470 · QueuedRunMessage L472-474 · QueuedMessage L475-635
 - `ReadOnlyComposerBar.tsx` (38) — What stands where the composer would for a thread that takes no messages. `children` say what
   ReadOnlyComposerBar L7-24 · ReadOnlyComposerLead L25-29 · ReadOnlyComposerStatus L30-37
 - `ReadOnlyThreadTimeline.tsx` (147)
@@ -321,23 +324,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   taskScheduleLine L46-74 · ThreadAutomationsPanel L76-288
 - `ThreadContextDragGhost.tsx` (26)
   ThreadContextDragGhost L6-25
-- `ThreadDetailsCard.browser.test.tsx` (279)
-  setup L30-39 · Card L48-278
-- `ThreadDetailsCard.tsx` (202)
-  ThreadDetailsCard L23-201
+- `ThreadDetailsBlocks.browser.test.tsx` (45)
+- `ThreadDetailsBlocks.tsx` (283)
+  Block L28-31 · sameIdsAsBefore L33-42 · ThreadDetailsBlocks L43-225
+- `ThreadDetailsCard.browser.test.tsx` (296)
+  setup L30-39 · Card L48-295
+- `ThreadDetailsCard.tsx` (213)
+  ThreadDetailsCard L23-212
 - `ThreadDetailsControl.tsx` (142)
   ThreadDetailsControl L34-110 · ThreadDetailsMoreButton L112-141
 - `ThreadDetailsIssueRows.tsx` (189)
   LinkedIssueRow L26-143 · ThreadDetailsIssueRows L145-188
-- `ThreadDetailsItemsMenu.tsx` (50)
-  ThreadDetailsItemsMenuItems L17-49
+- `ThreadDetailsItemsMenu.tsx` (55)
+  ThreadDetailsItemsMenuItems L19-54
 - `ThreadDetailsMachineLoad.browser.test.tsx` (88)
 - `ThreadDetailsMachineLoad.tsx` (113)
   ThreadDetailsMachineLoad L23-112
-- `ThreadDetailsPanel.browser.test.tsx` (319)
-  setup L149-167 · Panel L177-318
-- `ThreadDetailsPanel.tsx` (389)
-  ThreadDetailsPanelProps L52-96 · ThreadDetailsPanel L98-388
+- `ThreadDetailsPanel.browser.test.tsx` (474)
+  setup L198-251 · Panel L261-473
+- `ThreadDetailsPanel.tsx` (375)
+  ThreadDetailsPanelProps L57-101 · ThreadDetailsPanel L103-374
 - `ThreadDetailsPrRow.browser.test.tsx` (506)
   setup L262-310
 - `ThreadDetailsPrRow.tsx` (625)
@@ -361,18 +367,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadFindBarProps L14-31 · THREAD_FIND_BAR_RESERVED_HEIGHT L33 · ThreadFindBar L35-156
 - `ThreadFindProvider.tsx` (49)
   Find L6 · ThreadFindTimelineContext L7 · ThreadFindCanvas L10-23 · ThreadFindProvider L24-34 · ThreadFind L36-48
+- `ThreadHandoffBanner.tsx` (250)
+  HandoffShell L33-37 · threadHandoffSendBlockReason L38-53 · ThreadHandoffFollower L54-78 · useThreadHandoffBannerItem L79-249
+- `ThreadHandoffDialog.tsx` (188)
+  ThreadHandoffDialogHost L33-43 · ThreadHandoffDialog L45-187
 - `ThreadLineageWorkflowRow.tsx` (303)
   phaseElapsed L29-43 · phaseStatusLabel L53-62 · WorkflowMemberRow L64-132 · ThreadLineageWorkflowRow L134-302
 - `ThreadNow.tsx` (100) — A line of thread state for the end of the timeline.
   ThreadNowItem L9-17 · ThreadNowLine L26-59 · ThreadSyncLine L61-78 · ThreadNow L79-99
 - `ThreadRelationshipIcon.tsx` (113)
   threadRelationshipStatusLabel L13-53 · ThreadRelationshipIcon L55-112
-- `ThreadRelationshipsControl.browser.test.tsx` (626)
-  setup L80-625
+- `ThreadRelationshipsControl.browser.test.tsx` (798)
+  setup L113-797
 - `ThreadRelationshipsControl.remote-parent.browser.test.tsx` (139) — The panel reads only identity, lineage and delegation from the current thread.
   renderChild L71-84
-- `ThreadRelationshipsControl.tsx` (1163)
-  resolveThreadLineageWindow L111-117 · ThreadLineageRowList L119-157 · RemoteSubagent L159-163 · LineageRow L164 · ThreadLineageGroup L172-226 · relationshipHint L228-244 · relationshipThreadTitle L246-254 · LineageTooltipContent L255-262 · currentSubagent L264-298 · RemoteSubagentRow L299-386 · DelegatedFromRow L387-486 · ThreadRelationshipsPanel L488-1162
+- `ThreadRelationshipsControl.tsx` (1205)
+  resolveThreadLineageWindow L111-117 · ThreadLineageRowList L119-157 · RemoteSubagent L159-163 · LineageRow L164 · ThreadLineageGroup L172-226 · relationshipHint L228-244 · relationshipThreadTitle L246-254 · LineageTooltipContent L255-262 · LineageSubagentTooltip L264-293 · currentSubagent L295-329 · RemoteSubagentRow L330-428 · DelegatedFromRow L429-528 · ThreadRelationshipsPanel L530-1204
 - `ThreadRepositorySections.tsx` (375)
   ThreadRepositorySectionsProps L53-71 · OtherRepositoryItems L175-228 · ThreadRepositorySections L229-374
 - `ThreadServersPanel.browser.test.tsx` (106)
@@ -394,20 +404,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceFileDropOverlay L6-26 · ScrollToEndButton L27-56
 - `TimelinePendingApprovalRow.tsx` (143)
   TimelinePendingApprovalRow L47-142
-- `TimelineRowParts.tsx` (64)
-  MESSAGE_HEADING_LEVEL L8 · MessageAuthorHeading L10-12 · TimelineRowTimestamp L14-42 · ActivityShimmerOverlay L44-63
+- `TimelineRowParts.tsx` (65)
+  MESSAGE_HEADING_LEVEL L8 · MessageAuthorHeading L10-12 · TimelineRowTimestamp L14-43 · ActivityShimmerOverlay L45-64
 - `TimelineSystemDivider.tsx` (84)
   TimelineSystemDivider L7-83
 - `TimelineToolActivityIcon.tsx` (277)
   failedToolIconClassName L30 · toolIconAcceptsTint L32-34 · WorkEntryIconName L36-57 · BrowserAppIcon L59-77 · ToolActivityIconView L79-129 · NativeAppToolActivityIcon L131-165 · ToolActivityImageIcon L169-230 · WorkEntryIcon L232-276
 - `TimelineUserMessageRow.logic.ts` (35)
   userMessageFileLabel L7-12 · resolvePreviewAnnotationImage L14-34
-- `TimelineUserMessageRow.tsx` (1307)
-  UserFileCard L106-193 · UserVideoAttachment L195-265 · UserMessageRow L267-280 · UserMessageContent L282-299 · AutomationMessageRow L300-391 · useScheduledTaskTitle L393-401 · FoldedMessageHeader L403-440 · UserMessageProjectedStatus L442-458 · UserTimelineRow L460-1134 · UserMessageIntentMarker L1139-1171 · RevertUserMessageButton L1173-1205
+- `TimelineUserMessageRow.tsx` (1360)
+  UserFileCard L111-198 · UserVideoAttachment L200-270 · UserMessageRow L272-285 · UserMessageContent L287-312 · ThreadMovedRow L313-352 · AutomationMessageRow L353-444 · useScheduledTaskTitle L446-454 · FoldedMessageHeader L456-493 · UserMessageProjectedStatus L495-511 · UserTimelineRow L513-1187 · UserMessageIntentMarker L1192-1224 · RevertUserMessageButton L1226-1258
 - `TimelineV2EventRow.logic.ts` (35)
   subagentGroupTiming L4-34
-- `TimelineV2EventRow.tsx` (182)
-  V2EventTimelineRow L21-63
+- `TimelineV2EventRow.tsx` (192)
+  V2EventTimelineRow L22-73
 - `TimelineWorkEntryRow.logic.ts` (232)
   toolGroupSummaryIconName L14-55 · workToneIcon L57-83 · workEntryRawCommand L85-93 · buildToolCallExpandedBody L95-152 · workEntryIconName L154-208 · THOUGHT_PREVIEW_SOURCE_MAX_LENGTH L209 · THOUGHT_PREVIEW_MAX_LENGTH L210 · sliceThoughtPreviewSource L212-219 · thoughtPreviewMarkdown L224-231
 - `TimelineWorkEntryRow.tsx` (820)
@@ -469,8 +479,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `chatCanvasLayout.test.ts` (422)
 - `chatCanvasLayout.ts` (197)
   ChatCanvasPreview L13-19 · DETAILS_CARD_CLEARANCE L22 · resolveChatCanvasLayout L24-196
-- `chatViewSend.ts` (437)
-  draftFanoutSelectionsAtom L55-57 · draftSendState L65-79 · startFanoutThread L80-167 · rewindToMessage L168-290 · withRestored L292-305 · restoreComposerDraft L306-345 · MultipleModelTarget L347-355 · resolveMultipleModelTargets L356-398 · prepareTurnAttachments L399-436
+- `chatViewSend.ts` (461)
+  draftFanoutSelectionsAtom L57-59 · draftSendState L67-81 · startFanoutThread L82-169 · rewindToMessage L170-314 · withRestored L316-329 · restoreComposerDraft L330-369 · MultipleModelTarget L371-379 · resolveMultipleModelTargets L380-422 · prepareTurnAttachments L423-460
 - `citationProcedure.test.ts` (215)
   scriptedHistory L12-31
 - `citationProcedure.ts` (256) — Whether the cited response is in the loaded history, after paging toward it.
@@ -514,8 +524,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerModelItem L8 · matchComposerModelItems L10-43
 - `composerPromptHistory.test.ts` (227)
   backward L23-25 · forward L27-226
-- `composerPromptHistory.ts` (219)
-  ComposerPromptHistoryMessage L22-27 · ComposerPromptHistoryMentions L28-31 · ComposerPromptHistoryEntry L35-39 · ComposerPromptHistoryPosition L41-44 · findActive L46-53 · ComposerPromptHistoryStep L55-59 · stripTrailingReviewComments L61-69 · escapeRegExp L71-73 · stripInlineTerminalLabels L75-91 · recallableComposerPrompt L93-144 · recallComposerMessage L145-166 · buildComposerPromptHistoryEntries L168-187 · recall L189-195 · stepComposerPromptHistory L197-218
+- `composerPromptHistory.ts` (230)
+  ComposerPromptHistoryMessage L23-28 · ComposerPromptHistoryMentions L29-32 · ComposerPromptHistoryEntry L36-40 · ComposerPromptHistoryPosition L42-45 · findActive L47-54 · ComposerPromptHistoryStep L56-60 · stripTrailingReviewComments L62-70 · escapeRegExp L72-74 · stripInlineTerminalLabels L76-92 · recallableComposerPrompt L94-148 · recallComposerMessage L149-177 · buildComposerPromptHistoryEntries L179-198 · recall L200-206 · stepComposerPromptHistory L208-229
 - `composerProviderState.test.tsx` (402)
   selectDescriptor L15-31 · booleanDescriptor L33-43 · modelWith L45-51 · selections L53-401
 - `composerProviderState.tsx` (200)
@@ -621,10 +631,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `runtimeModeConfig.test.ts` (69)
 - `runtimeModeConfig.ts` (156)
   runtimeModeConfig L20-45 · runtimeModeOptions L47-49 · resolveCompatibleRuntimeMode L50-64 · draftSupportedRuntimeModes L65-89 · draftRuntimeModeLimitsInstance L90-99 · resolveRuntimeModeOption L101-120 · runtimeModeDenial L121-141 · resolveRuntimeModeOptions L142-155
-- `tablePng.browser.test.ts` (191) — Whether any pixel inside a viewport rect differs from the backdrop.
-  Pixels L8-17 · readPng L19-52 · mountTable L53-62 · textRects L64-190
-- `tablePng.ts` (631) — Paints a rendered table onto a canvas from the layout the browser has already computed: one
-  Box L22-27 · DrawOp L29-45 · Ellipsis L47-51 · Scope L53-61 · isTransparent L65-67 · isOpaque L69-71 · canvasFont L73-77 · transformText L79-88 · cornerRadius L90-95 · isReadable L96-107 · paintOps L108-193 · renderTablePng L194-630
+- `tablePng.browser.test.ts` (214) — Whether any pixel inside a viewport rect differs from the backdrop.
+  Pixels L8-17 · readPng L19-52 · mountTable L53-62 · textRects L64-213
+- `tablePng.ts` (662) — Paints a rendered table onto a canvas from the layout the browser has already computed: one
+  Box L22-27 · DrawOp L29-46 · Ellipsis L48-52 · Scope L54-62 · isTransparent L66-68 · isOpaque L70-72 · canvasFont L74-78 · transformText L80-89 · cornerRadius L91-96 · isReadable L97-108 · paintOps L109-208 · renderTablePng L209-661
 - `threadContextDrag.browser.test.tsx` (85) — ChatComposer is memoized and reused across thread navigation; each render's
 - `threadContextDrag.ts` (107) — oxlint-disable-next-line t3code/no-unreasoned-state-sync -- subscribes the target element to thread-context dr
   THREAD_CONTEXT_DROP_EVENT L6 · useThreadContextDrop L8-33 · ThreadContextDragGhost L38-43 · setGhost L48-52 · useThreadContextDragGhost L54-63 · findDropTarget L67-73 · moveThreadContextDrag L75-86 · endThreadContextDrag L88-92 · dropThreadContext L94-102 · threadContextDropTargetProps L104-106
@@ -633,9 +643,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadContextDropRef L4 · droppedThreadContextRecord L6-12
 - `threadDetailsCardLayout.ts` (55) — Keep in sync with --thread-details-panel-width.
   THREAD_DETAILS_CARD_GAP L4-5 · resolveThreadDetailsCardDensity L8-15 · resolveThreadDetailsCardLayout L17-54
-- `threadDetailsItems.test.ts` (37)
-- `threadDetailsItems.ts` (84) — Ids are stored in client settings, so never rename one.
-  THREAD_DETAILS_ITEMS L5-36 · ThreadDetailsItemId L38 · ThreadDetailsVisibility L39 · ThreadDetailsItem L41 · ThreadDetailsItemSettings L42-47 · defaultVisible L48-52 · resolveThreadDetailsVisibility L54-65 · setThreadDetailsItem L66-73 · isDefaultThreadDetailsVisibility L75-79 · RESET_THREAD_DETAILS_ITEMS L80-83
+- `threadDetailsItems.test.ts` (78)
+- `threadDetailsItems.ts` (149) — Ids are stored in client settings, so never rename one.
+  THREAD_DETAILS_ITEMS L6-37 · ThreadDetailsItemId L39 · ThreadDetailsVisibility L40 · ThreadDetailsItem L42 · ThreadDetailsItemSettings L43-48 · defaultVisible L49-53 · resolveThreadDetailsVisibility L55-66 · setThreadDetailsItem L67-74 · isDefaultThreadDetailsVisibility L76-81 · THREAD_DETAILS_BLOCKS L82-104 · ThreadDetailsBlockId L106 · resolveThreadDetailsOrder L111-129 · moveThreadDetailsBlock L130-137 · isDefaultThreadDetailsOrder L139-143 · RESET_THREAD_DETAILS_ITEMS L144-148
 - `threadDetailsPanelStyles.ts` (48)
   THREAD_DETAILS_PANEL_ROW_CONTENT_CLASS L13 · THREAD_DETAILS_PANEL_LABEL_CLASS L15-16 · THREAD_DETAILS_PANEL_ROW_CLASS L20 · THREAD_DETAILS_PANEL_SELECT_ROW_CLASS L22-24 · THREAD_DETAILS_PANEL_SELECT_LABEL_CLASS L25 · THREAD_DETAILS_PANEL_SELECT_ICON_CLASS L27 · THREAD_DETAILS_PANEL_LOCKED_ROW_CLASS L29 · THREAD_DETAILS_PANEL_ICON_CLASS L31 · THREAD_DETAILS_PANEL_CHEVRON_CLASS L33 · THREAD_DETAILS_PANEL_ICON_ACTION_CLASS L35 · THREAD_DETAILS_PANEL_META_ACTION_CLASS L37 · THREAD_DETAILS_PANEL_SPLIT_GROUP_CLASS L39 · THREAD_DETAILS_PANEL_SPLIT_PRIMARY_CLASS L41 · THREAD_DETAILS_PANEL_SPLIT_SECONDARY_CLASS L43-45 · THREAD_DETAILS_PANEL_SPLIT_SEPARATOR_CLASS L46-47
 - `threadFind.test.ts` (54)
@@ -727,8 +737,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L51-55 · cursorThread L78-80 · Picker L82-231
 - `useComposerSelection.ts` (295)
   ComposerSelectionInput L38-67 · useComposerSelection L68-294
-- `useComposerSend.ts` (1871)
-  readEnvironmentPresentation L169-171 · liveAttachmentCapabilities L173-192 · withReplyReference L193-197 · draftHasNonPromptContent L199-202 · PendingThreadRequests L204 · LocalDispatchState L205 · DraftEnvironmentRouting L206 · UsageLimitsPanel L207 · TimelineFollow L208 · ComposerSendInput L210-312 · useComposerSend L313-1870
+- `useComposerSend.ts` (1912)
+  readEnvironmentPresentation L170-172 · liveAttachmentCapabilities L174-193 · withReplyReference L194-198 · draftHasNonPromptContent L200-203 · PendingThreadRequests L205 · LocalDispatchState L206 · DraftEnvironmentRouting L207 · UsageLimitsPanel L208 · TimelineFollow L209 · ComposerSendInput L211-315 · useComposerSend L316-1911
 - `useComposerStash.browser.test.tsx` (254)
   StashInput L21 · Harness L23-155 · queuedEditInput L157-190 · pressStashShortcut L192-253
 - `useComposerStash.ts` (825)
@@ -749,6 +759,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useFocusComposerOnThreadOpen L7-40
 - `useForceStopThread.ts` (68)
   useForceStopThread L18-67
+- `useHandoffProject.tsx` (77)
+  useHandoffProject L11-76
 - `useLocalDispatchState.ts` (78)
   useLocalDispatchState L16-77
 - `useMultipleModelSend.ts` (318)
@@ -759,8 +771,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PendingUserInputDraftScope L75-80 · pendingUserInputDraftKeys L82-98 · deriveActivePendingDraft L130-192 · usePendingUserInputDraft L193-220 · readPendingUserInputDraft L221-238 · makePendingCustomAnswerSetter L240-273 · usePendingThreadRequests L275-682
 - `useProjectCloneBanner.tsx` (138)
   useProjectCloneBanner L25-137
-- `useProjectScriptEditing.ts` (302)
-  useProjectScriptEditing L44-301
+- `useProjectScriptEditing.ts` (346)
+  useProjectScriptEditing L46-345
 - `usePromptSuggestion.test.ts` (72)
 - `usePromptSuggestion.ts` (93) — Dismissed suggestions, keyed by environment and run, shared by every mounted composer and kept
   offeredPromptSuggestion L28-54 · promptSuggestionToAccept L55-62 · usePromptSuggestion L63-92
@@ -768,10 +780,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useProviderWorkspaceSnapshotRefresh L26-40
 - `usePullRequestDraftThread.ts` (152)
   PullRequestDraftThreadInput L23-37 · usePullRequestDraftThread L38-151
-- `useQueuedRunEdit.browser.test.tsx` (851)
-  RunStatus L38-43 · HookResult L125 · projection L127-135 · setRuns L137-139 · ComposerRefs L141-144 · Harness L146-200 · view L202-220 · setup L222-231 · requireHook L233-236 · beginChangedEdit L238-250
-- `useQueuedRunEdit.ts` (595)
-  EditingQueuedRun L80-92 · QueuedRunEditContent L98-109 · submitQueuedRunEdit L114-206 · useEditQueuedRunCommand L208-212 · useQueuedRunEdit L213-594
+- `useQueuedRunEdit.browser.test.tsx` (852)
+  RunStatus L38-43 · HookResult L126 · projection L128-136 · setRuns L138-140 · ComposerRefs L142-145 · Harness L147-201 · view L203-221 · setup L223-232 · requireHook L234-237 · beginChangedEdit L239-251
+- `useQueuedRunEdit.ts` (596)
+  EditingQueuedRun L80-92 · QueuedRunEditContent L98-109 · submitQueuedRunEdit L114-206 · useEditQueuedRunCommand L208-212 · useQueuedRunEdit L213-595
 - `useRestingComposerControlsLayout.ts` (86)
   useRestingComposerControlsLayout L6-85
 - `useRightPanelActions.ts` (365)

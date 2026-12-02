@@ -38,5 +38,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `OtlpExportFailures.ts` (55) — Re-provides the HttpClient and OtlpSerialization one OTLP exporter uses, counting its failed
   layer L17-54
 - `RpcInstrumentation.test.ts` (43)
-- `RpcInstrumentation.ts` (326) — Trace queries and dashboards depend on these labels, including deviations from method prefixes.
-  WsRpcMethod L11-13 · RpcInstrumentation L291-293 · rpcInstrumentationLayer L295-325
+- `RpcInstrumentation.ts` (331) — Trace queries and dashboards depend on these labels, including deviations from method prefixes.
+  WsRpcMethod L11-13 · RpcInstrumentation L296-298 · rpcInstrumentationLayer L300-330

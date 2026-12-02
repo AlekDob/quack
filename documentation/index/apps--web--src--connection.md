@@ -17,18 +17,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   desktopLocalConnectionId L10-12 · isDesktopLocalConnectionTarget L14-21 · desktopLocalBackendId L23-27 · DesktopSecondaryBootstrapsRead L29-37 · DesktopSecondaryBootstrapsReader L39-44 · createDesktopSecondaryBootstrapsReader L45-90 · readDesktopSecondaryBootstrapsResult L96-98 · readDesktopSecondaryBootstraps L100-102
 - `onboarding.ts` (46)
   connectPairing L13-24 · connectSshEnvironment L26-37 · reachesEnvironment L39-45
-- `platform.test.ts` (453)
-  pendingSetup L47-60 · makeBridge L62-452
-- `platform.ts` (893)
-  currentNetworkStatus L71-76 · NetworkInformationLike L98-102 · currentClientMetadata L175-186 · sshPreparationError L188-203 · provisionDesktopSshEnvironment L232-298 · prepareDesktopSshEnvironment L299-350 · secondaryBearerExpiresAtEpochMs L543-548 · secondaryBearerRefreshAtEpochMs L550-559 · CachedPlatformRegistration L561-567 · PrimaryEnvironmentTargetRead L569-577 · readPrimaryEnvironmentTargetResult L579-587 · primaryRegistrationToRetainAfterTopologyRead L589-594 · canReuseCachedPlatformRegistration L596-605 · canRetainCachedPlatformRegistrationAfterRefreshFailure L607-617 · RejectedSecondaryBootstrap L622-628 · isRejectedSecondaryBootstrap L629-639 · nextRejectedSecondaryBootstrap L641-651 · isRejectedBootstrapCredentialError L653-655 · secondaryRegistrationsToRetainAfterTopologyRead L657-670 · ConnectionPlatformLayerSource L871-878 · layer L880-892
+- `platform.test.ts` (501)
+  pendingSetup L47-60 · makeBridge L62-500
+- `platform.ts` (946)
+  currentNetworkStatus L72-77 · NetworkInformationLike L99-103 · currentClientMetadata L176-187 · sshPreparationError L189-204 · provisionDesktopSshEnvironment L254-283 · prepareDesktopSshEnvironment L351-402 · secondaryBearerExpiresAtEpochMs L596-601 · secondaryBearerRefreshAtEpochMs L603-612 · CachedPlatformRegistration L614-620 · PrimaryEnvironmentTargetRead L622-630 · readPrimaryEnvironmentTargetResult L632-640 · primaryRegistrationToRetainAfterTopologyRead L642-647 · canReuseCachedPlatformRegistration L649-658 · canRetainCachedPlatformRegistrationAfterRefreshFailure L660-670 · RejectedSecondaryBootstrap L675-681 · isRejectedSecondaryBootstrap L682-692 · nextRejectedSecondaryBootstrap L694-704 · isRejectedBootstrapCredentialError L706-708 · secondaryRegistrationsToRetainAfterTopologyRead L710-723 · ConnectionPlatformLayerSource L924-931 · layer L933-945
 - `runtime.browser.test.ts` (30)
   visit L7-29
 - `runtime.ts` (74)
   ConnectionLayerSource L27-33 · connectionAtomRuntime L70-73
 - `storage.browser.test.ts` (73)
 - `storage.test.ts` (288)
-- `storage.ts` (1153)
-  catalogError L114-119 · persistenceError L142-147 · DatabaseHandle L197-200 · withDatabase L240-263 · readDatabaseValueOnConnection L265-283 · writeDatabaseValueOnConnection L285-310 · removeDatabaseValueOnConnection L312-335 · removeDatabaseValuesInRangeOnConnection L337-381 · saveQueryOnConnection L382-450 · readDatabaseValue L452-454 · writeDatabaseValue L456-465 · removeDatabaseValue L467-471 · removeDatabaseValuesInRange L473-481 · threadCacheKey L483-485 · queryCacheKey L487-489 · queryBatchKey L491-493 · vcsRefsCacheKey L495-497 · CatalogBackend L513-517 · makeCatalogBackend L519-554 · CatalogStore L556-561 · makeCatalogStore L563-626 · makeBrowserPullRequestRoutingPermissions L635-729 · layer L746-1152
+- `storage.ts` (1160)
+  catalogError L114-119 · persistenceError L142-147 · DatabaseHandle L197-200 · withDatabase L240-263 · readDatabaseValueOnConnection L265-283 · writeDatabaseValueOnConnection L285-310 · removeDatabaseValueOnConnection L312-335 · removeDatabaseValuesInRangeOnConnection L337-381 · saveQueryOnConnection L382-450 · readDatabaseValue L452-454 · writeDatabaseValue L456-465 · removeDatabaseValue L467-471 · removeDatabaseValuesInRange L473-481 · threadCacheKey L483-485 · queryCacheKey L487-489 · queryBatchKey L491-493 · vcsRefsCacheKey L495-497 · CatalogBackend L513-520 · makeCatalogBackend L522-557 · CatalogStore L559-565 · makeCatalogStore L567-630 · makeBrowserPullRequestRoutingPermissions L639-733 · layer L750-1159
 - `threadTriageOutboxStore.ts` (19) — In localStorage, so tabs share it and clearing the environment cache keeps unsynced changes.
   browserThreadTriageOutboxStore L10-18
 - `useDesktopLocalBootstraps.ts` (27) — The bridge exposes no change event, so this re-reads on an interval while

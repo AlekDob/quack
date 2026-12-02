@@ -125,9 +125,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-github/src/shared/
 
-- `definition.test.ts` (235)
-- `definition.ts` (168)
-  isGitHubHost L35-38 · isRepositoryPath L40-50 · APP_SIGN_IN L51-56 · settings L58 · GitHubSettings L59 · definition L61-167
+- `definition.test.ts` (248)
+- `definition.ts` (169)
+  isGitHubHost L35-38 · isRepositoryPath L40-50 · APP_SIGN_IN L51-56 · settings L58 · GitHubSettings L59 · definition L61-168
 - `gitHubMedia.ts` (90) — Only hosts where a credential is what decides the answer belong here. `objects.githubusercontent.com`
   GITHUB_CREDENTIALED_MEDIA_HOSTS L11-15 · fileName L24-34 · media L36-43 · rawFile L44-49 · gitHubLfsMediaUrl L50-55 · gitHubMediaUrl L57-73 · gitHubRawFileUrl L75-89
 - `icon.ts` (13)

@@ -9,6 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/orchestration-v2/testkit/
 
 - `AcpRegistryReplayFixtures.integration.test.ts` (209)
+- `CapturingCodexAdapter.ts` (207)
+  CapturedTurn L23-27 · makeCapturingCodexAdapter L39-206
 - `ClaudeReplayFixtures.integration.test.ts` (410)
   readClaudeTranscriptFixture L44-46 · runClaudeReplayFixture L48-409
 - `CodexReplayFixtures.integration.test.ts` (118) — A transcript borrowed from another scenario names the thread after that scenario's title.
@@ -28,8 +30,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `OrchestratorReplayRecovery.integration.test.ts` (617)
   splitAfterFirstIdle L166-180
 - `OrchestratorReplayRestartBackgroundNote.integration.test.ts` (321)
-- `OrchestratorScenario.ts` (791)
-  OrchestratorV2ScenarioStep L31-107 · OrchestratorV2Scenario L109-114 · OrchestratorV2ScenarioResult L116-124 · OrchestratorV2ScenarioStepError L126-136 · commandThreadIds L138-202 · scenarioSteps L204-215 · scenarioCommands L217-221 · collectProjectionThreadIds L252-264 · runOrchestratorV2Scenario L266-790
+- `OrchestratorScenario.ts` (792)
+  OrchestratorV2ScenarioStep L31-107 · OrchestratorV2Scenario L109-114 · OrchestratorV2ScenarioResult L116-124 · OrchestratorV2ScenarioStepError L126-136 · commandThreadIds L138-203 · scenarioSteps L205-216 · scenarioCommands L218-222 · collectProjectionThreadIds L253-265 · runOrchestratorV2Scenario L267-791
 - `PiReplayFixtures.integration.test.ts` (11)
 - `ProjectionReplay.ts` (183)
   ProjectionReplayVerification L13-21 · ProjectionReplayError L23-31 · ProjectionReplay L32-38 · ProjectionMetadataRow L40-43 · layer L45-182
@@ -38,7 +40,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProviderReplayHarness.test.ts` (20)
 - `ProviderReplayHarness.ts` (664)
   makeReplayServerConfig L86-174 · OrchestratorV2ProviderReplayScenario L176-181 · OrchestratorV2ProviderReplayHarness L183-199 · runOrchestratorV2ProviderReplayScenario L201-248 · layerProviderReplay L250-281 · layerWithRegistry L283-663
-- `ProviderSwitch.integration.test.ts` (7577) — large file, probably generated
+- `ProviderSwitch.integration.test.ts` (7602) — large file, probably generated
 - `ReplayRuntimeInstructions.ts` (362)
   materializeReplayTranscriptRuntimeInstructions L5-331 · promptPartText L333-342 · ReplayFrame L344-353 · isRecord L355-357 · asFrame L359-361
 - `ThreadFork.integration.test.ts` (878)

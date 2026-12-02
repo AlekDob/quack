@@ -11,12 +11,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PeerClientPairing.test.ts` (301)
 - `PeerClientPairing.ts` (265)
   PeerClientPairingRefused L37-48 · PeerClientPairingIssuer L49-65 · PeerClientPairing L66-85 · layerIssuer L157 · layer L264
-- `PeerForwarding.test.ts` (841)
-  Seen L57-66
+- `PeerForwarding.test.ts` (855)
+  Seen L59-68
 - `PeerForwarding.ts` (324)
   Scope L36-43 · PeerForwarding L44-82 · linkedEnvironmentsOff L83-87 · remoteTarget L95-98 · refusesBeforePosition L101-106 · readNewestOrRetry L107-113 · layer L323
-- `PeerLinkRequests.test.ts` (1568)
-  Laptop L209-211
+- `PeerLinkRequests.test.ts` (1571)
+  Laptop L212-214
 - `PeerLinkRequests.ts` (495) — Links an agent asks the user to make. The user picks the machine and access in a card, and
   LinkRequestItem L37-39 · LinkRequestAsk L40-45 · LinkRequestWake L46-52 · LinkRequestOutcome L53-56 · PeerLinkRequests L61-82 · layer L494
 - `PeerLinks.test.ts` (969) — @effect-diagnostics-next-line nodeBuiltinImport:off - The HTTPS test server needs certificate bytes.
@@ -30,11 +30,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PeerThreadRelay.test.ts` (331)
 - `PeerThreadRelay.ts` (274)
   PeerThreadRelay L43-59 · layer L273
-- `RemoteDelegation.test.ts` (2856)
-  LaunchedWith L87-92 · TimelineEntry L93-98 · BoxThread L100-157
-- `RemoteDelegation.ts` (1116)
-  FollowRetrySchedule L63-73 · ThreadScope L75-77 · RemoteDelegation L91-143 · layer L1115
+- `RemoteDelegation.test.ts` (3104)
+  LaunchedWith L91-96 · TimelineEntry L97-102 · BoxThread L104-163
+- `RemoteDelegation.ts` (1154)
+  FollowRetrySchedule L63-73 · ThreadScope L75-77 · RemoteDelegation L91-143 · layer L1153
 - `http.ts` (77) — The response is a credential.
   layer L26-76
 - `linkThreadHttp.ts` (163)
   layer L162
+
+## apps/server/src/peer/handoff/
+
+- `HandoffGit.test.ts` (528) — A thread's git work moves from the laptop's checkout to the box's clone of
+- `HandoffGit.ts` (450) — A bundle larger than one upload can carry is refused; push the branch first.
+  MAX_HANDOFF_BUNDLE_BYTES L12-14 · HandoffPackage L15-29 · HandoffNotARepositoryError L30-39 · HandoffTooLargeError L40-49 · HandoffMissingBaseError L50-59 · HandoffBranchCheckedOutError L60-69 · HandoffBranchDivergedError L70-82 · HandoffGitStepError L83-94 · HandoffGitError L96-108 · HandoffGit L109-136 · layer L449
+- `HandoffImport.ts` (130)
+  HandoffImport L25-39 · layer L129
+- `ThreadHandoff.test.ts` (927)
+- `ThreadHandoff.testkit.ts` (11) — For toolkit tests that never move a thread: the services its tools declare.
+  layerUnused L7-10
+- `ThreadHandoff.ts` (967)
+  HandoffState L47-54 · ThreadHandoff L55-113 · layer L966

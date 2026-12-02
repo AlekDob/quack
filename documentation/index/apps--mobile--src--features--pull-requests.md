@@ -45,8 +45,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestMarkdownRepository L50-83 · MarkdownImage L85-111 · PullRequestMarkdown L113-157 · PullRequestBodySegmentView L159-229 · PullRequestMarkdownContent L231-267
 - `PullRequestMedia.tsx` (185)
   PullRequestMediaVisibleContext L30 · PullRequestMediaContext L32 · usePullRequestMediaUrl L36-49 · PullRequestMedia L51-149 · PullRequestImageAttachment L151-184
-- `PullRequestMergeControls.tsx` (388)
-  PullRequestMergeControls L39-387
+- `PullRequestMergeControls.tsx` (385)
+  PullRequestMergeControls L43-384
 - `PullRequestOverviewLoading.tsx` (121)
   PullRequestOverviewLoading L13-120
 - `PullRequestPresentation.tsx` (96)
@@ -74,8 +74,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   collapsedTimelineCommentMarkdown L3-5
 - `PullRequestTimeline.tsx` (387)
   TimelineEvent L32-72 · CommentActions L74-77 · TimelineComment L79-241 · pullRequestTimelineRows L243-386
-- `PullRequestsScreen.tsx` (438)
-  PullRequestListError L55-88 · PullRequestsScreen L90-437
+- `PullRequestsScreen.tsx` (442)
+  PullRequestListError L58-91 · PullRequestsScreen L93-441
 - `SourceControlAppAccessNotice.tsx` (68)
   SourceControlAppAccessNotice L19-67
 - `botBadgeImages.test.ts` (26)
@@ -151,9 +151,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestSavedViewScope L3-6 · pullRequestViewMatches L8-33 · pullRequestSavedViewPreferences L34-44
 - `pullRequestSelection.ts` (32)
   selectedPullRequestKey L4-31
-- `pullRequestStack.test.ts` (171)
-- `pullRequestStack.ts` (102)
-  pullRequestStackMerge L8-45 · savedPullRequestStack L46-86 · pullRequestLayerParams L87-93 · singlePullRequestMergeAllowed L95-101
+- `pullRequestStack.test.ts` (180)
+- `pullRequestStack.ts` (116)
+  pullRequestStackMerge L8-43 · pullRequestStackMergeLabel L45-59 · savedPullRequestStack L60-100 · pullRequestLayerParams L101-107 · singlePullRequestMergeAllowed L109-115
 - `pullRequestStatus.test.ts` (116)
   review L10-21 · activity L22-26 · check L27-115
 - `pullRequestStatus.ts` (325)
@@ -189,8 +189,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   usePullRequestFilesViewed L20-101
 - `usePullRequestList.test.tsx` (139)
   setup L74-138
-- `usePullRequestList.ts` (422)
-  ListTarget L41 · Read L42-44 · currentHead L45-50 · currentPages L52-57 · continuations L82-88 · loadNextPages L90-128 · refreshHeads L130-165 · usePullRequestList L191-376 · requestErrors L378-392 · StatsAnswer L394-399 · answeredStats L400-421
+- `usePullRequestList.ts` (426)
+  ListTarget L42 · Read L43-45 · currentHead L46-51 · currentPages L53-58 · continuations L86-92 · loadNextPages L94-132 · refreshHeads L134-169 · usePullRequestList L195-380 · requestErrors L382-396 · StatsAnswer L398-403 · answeredStats L404-425
 - `usePullRequestListActions.ts` (233)
   usePullRequestListActions L31-232
 - `usePullRequestListControls.ts` (60)
@@ -223,7 +223,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GuideDiffFocus L3-8 · guideFocusedRows L10-43
 - `reviewGuideState.ts` (88)
   reviewGuideState L6-17 · guideNoticeState L19-87
-- `useReviewGuide.test.tsx` (303)
-  createNavigation L63-81 · setup L83-302
-- `useReviewGuide.ts` (66)
-  useReviewGuidesEnabled L16-21 · useReviewGuide L23-65
+- `useReviewGuide.test.tsx` (320)
+  createNavigation L64-82 · setup L84-319
+- `useReviewGuide.ts` (67)
+  useReviewGuidesEnabled L16-21 · useReviewGuide L23-66

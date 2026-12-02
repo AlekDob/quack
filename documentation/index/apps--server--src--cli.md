@@ -37,15 +37,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `consoleStdin.ts` (77) — @effect-diagnostics nodeBuiltinImport:off - Runs before the Effect runtime starts, on raw file descriptors.
   needsConsoleStdin L12-25 · attachConsoleStdin L36-72 · interactiveStdin L76
 - `deferredImports.test.ts` (176) — @effect-diagnostics nodeBuiltinImport:off - CLI integration uses temporary Node paths.
-- `doctor.test.ts` (277)
+- `doctor.test.ts` (278)
 - `doctor.ts` (221)
   runDoctor L65-193 · doctorCommand L195-220
 - `environment.test.ts` (144) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises the filesystem boundary.
 - `environment.ts` (329)
   EnvironmentLinkUsageError L101-108 · EnvironmentLinkBatchError L110-119 · environmentCommand L321-328
-- `feedback.test.ts` (223)
-- `feedback.ts` (154)
-  FeedbackListError L41-48 · feedbackCommand L121-153
+- `feedback.test.ts` (238)
+- `feedback.ts` (156)
+  FeedbackListError L41-48 · feedbackCommand L123-155
 - `install.test.ts` (328)
 - `install.ts` (383)
   CliInstallError L24-33 · installCli L47-197 · installCommand L224-229 · isForegroundProcStat L259-264 · isForegroundPs L265-273 · inTerminalForeground L274-301 · offerCliInstall L302-375 · confirmCliInstall L377-382
@@ -57,9 +57,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `pair.test.ts` (1007) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises Node HTTP and filesystem boundaries.
 - `pair.ts` (623)
   PairStateVariant L59-61 · NoRunningServerError L64-83 · IncompatibleServerProtocolError L85-99 · TailscaleUnavailableError L101-108 · MagicDnsNameMissingError L110-117 · TailscaleServeNotEnabledError L119-126 · ServesOtherEnvironmentError L128-135 · TailscaleServeFailedError L137-144 · TailscaleOperatorRequiredError L146-153 · TailscaleServeTargetRefusedError L155-162 · ServePortOccupiedError L164-171 · DevServerNotProxiableError L183-190 · resolveTailscaleLocalTarget L195-212 · EnvironmentProbeResult L235-238 · DiscoveredPairTarget L265-270 · pairCommand L531-622
-- `policy.test.ts` (119)
-- `policy.ts` (187)
-  describeRunningServer L46-69 · policyCommand L183-186
+- `policy.test.ts` (146)
+- `policy.ts` (194)
+  describeRunningServer L46-69 · policyCommand L190-193
 - `project.test.ts` (716) — @effect-diagnostics nodeBuiltinImport:off - CLI integration uses temporary Node paths.
 - `project.ts` (603)
   ProjectMutationTarget L44-48 · ProjectCliDispatchCommand L50 · ProjectCommandIdGenerationError L54-64 · ProjectLiveServerDeclaredResponseError L66-78 · ProjectLiveServerUndeclaredStatusError L80-91 · ProjectTitleEmptyError L93-103 · ProjectIdentifierEmptyError L105-115 · ProjectNotFoundError L117-130 · ProjectAlreadyExistsError L132-143 · ProjectTooManyTrackedFoldersError L145-156 · ProjectTrackedFolderEmptyError L158-165 · ProjectPathEmptyError L167-174 · ProjectCommandError L176-187 · ProjectCommandError L188-190 · projectCommandErrorFromServerAnswer L191-208 · projectCommand L599-602
@@ -101,9 +101,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `up.test.ts` (447)
 - `up.ts` (567)
   Route L34 · Routes L35-37 · Setup L38-53 · connectEnabled L54-61 · planRoutes L99-119 · Hints L144 · upCommand L458-493 · connectCommand L495-510 · statusCommand L532-566
-- `update.test.ts` (855)
-- `update.ts` (642)
-  CliUpdateError L55-62 · resolveNewestVersion L75-110 · resolveMirrorVersion L111-155 · repointLauncher L156-207 · findWindowsShim L208-246 · updateCommand L276-308 · runUpdate L353-641
+- `update.test.ts` (1033)
+- `update.ts` (749)
+  CliUpdateError L62-69 · resolveNewestVersion L111-172 · resolveMirrorVersion L173-217 · repointLauncher L218-269 · findWindowsShim L270-308 · updateCommand L344-377 · runUpdate L422-748
 - `updateProgress.ts` (72)
   createUpdateProgress L3-71
 - `workflow.test.ts` (267)

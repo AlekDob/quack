@@ -8,23 +8,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/home/
 
-- `AndroidHomeFab.android.tsx` (96)
-  AndroidHomeFabLayout L26-95
+- `AndroidHomeFab.android.tsx` (99)
+  AndroidHomeFabLayout L29-98
 - `AndroidHomeFab.shared.tsx` (23) — The filter button stacks on the New thread FAB from this same origin so the two
   AndroidHomeFabLayout L3-16 · androidHomeFabPosition L17-22
 - `AndroidHomeFab.tsx` (2)
 - `FabScrollContext.ts` (14) — The New thread FAB's top edge, so the undo toast can sit above it instead of covering it.
   FabScrollContext L4-6 · useFabScroll L8-12 · FabTopContext L13
-- `HomeRouteScreen.tsx` (242)
-  HomeRouteScreen L45-241
-- `HomeScreen.tsx` (849)
-  HomeScreenProps L109-157 · HomeTopContentSpacer L165-167 · HomeScrollView L169-190 · renderHomeScrollView L192-195 · HomeScreen L197-848
-- `HostPressureBanner.tsx` (305)
-  GT L28 · Strained L29-36 · HostPressureBanner L37-72 · WarningTitle L74-89 · machinesTitle L92-106 · kindTitle L108-124 · kindExplanation L125-143 · SingleMachineDetails L145-166 · MachinesDetails L167-206 · AgentRows L208-219 · HostPressureAgentRow L221-304
+- `HomeRouteScreen.tsx` (256)
+  HomeRouteScreen L49-255
+- `HomeScreen.tsx` (884)
+  HomeScreenProps L117-168 · HomeTopContentSpacer L175-177 · HomeScrollView L179-200 · renderHomeScrollView L202-205 · HomeScreen L207-883
+- `HostPressurePill.tsx` (408)
+  GT L36 · OpenThread L37-40 · Strained L41-54 · HostPressurePill L55-130 · Details L132-170 · HideOption L171-186 · machinesTitle L191-203 · kindTitle L205-221 · kindExplanation L222-240 · SingleMachineDetails L242-268 · MachinesDetails L269-308 · AgentRows L310-322 · HostPressureAgentRow L324-407
 - `ThreadListFilters.tsx` (106)
   ThreadListFilters L11-105
-- `ThreadUndoNotice.tsx` (111)
-  ThreadUndoNotice L23-110
+- `ThreadSelectionToolbar.tsx` (149)
+  ThreadSelectionToolbar L43-148
+- `ThreadUndoNotice.tsx` (124)
+  ThreadUndoNotice L28-123
 - `WorkspaceConnectionTitle.tsx` (159)
   ConnectionStatus L19-22 · WorkspaceConnectionStatusProvider L32-58 · StatusFadeIn L59-95 · WorkspaceConnectionTitle L97-158
 - `fab-scroll.ts` (17)
@@ -62,8 +64,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-dismissal.test.ts` (61)
 - `thread-dismissal.ts` (34)
   ThreadDismissal L1-4 · registerThreadDismissal L8-16 · withThreadDismissal L18-33
-- `thread-swipe-actions.tsx` (887)
-  ThreadSwipeAction L69-80 · ThreadSwipeSecondaryAction L82-84 · swipeActionsWidth L86-88 · fullActionStackHeight L90-96 · resolveSecondaryAction L98-139 · SwipeableScrollGateProvider L145-159 · useSwipeableScrollGate L160-231 · ThreadSwipeableProps L233-256 · ThreadSwipeable L260-583 · SwipeActionButton L585-812 · ThreadSwipeActions L814-886
+- `thread-selection-store.ts` (46) — Quack: `null` when the thread list is not in Edit mode. Rows read it through per-row selectors.
+  threadSelectionAtom L14 · updateSelection L16-19 · beginThreadSelection L21-26 · endThreadSelection L28-32 · toggleThreadSelected L34-35 · toggleAllThreadsSelected L36 · syncThreadSelectionVisible L37-38 · useThreadSelecting L40-41 · useThreadSelected L42-43 · useThreadSelectionCount L44-45
+- `thread-selection.test.ts` (89)
+- `thread-selection.ts` (76) — Quack: the thread list's Mail-style Edit mode. `visible` is the list's rows, for Select All.
+  ThreadSelection L7-10 · ThreadBulkAction L12 · threadSelectionKey L14-16 · toggleThreadSelection L18-22 · allThreadsSelected L24-31 · toggleAllThreads L32-41 · syncThreadSelection L42-49 · selectedThreads L51-55 · threadAllowsBulkAction L56-67 · planThreadBulkAction L69-75
+- `thread-swipe-actions.tsx` (1018)
+  ThreadSwipeAction L71-84 · ThreadSwipeSecondaryAction L86-88 · swipeActionsWidth L90-92 · fullActionStackHeight L94-100 · closingMenu L102-115 · resolveSecondaryAction L117-149 · SwipeableScrollGateProvider L155-169 · useSwipeableScrollGate L170-241 · ThreadSwipeableProps L243-268 · ThreadSwipeable L272-634 · SwipeActionSlot L636-660 · SwipeActionButton L662-894 · ThreadSwipeActions L896-973 · ThreadLeadingSwipeAction L975-1017
 - `thread-undo-notice.ts` (57)
   UndoNotice L4-8 · notify L14-16 · readThreadUndoNotice L18-20 · dismissThreadUndoNotice L22-32 · showThreadUndoNotice L34-47 · useThreadUndoNotice L49-56
 - `threadArchive.ts` (9)
@@ -72,8 +79,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   usePendingTaskListActions L19-118
 - `useThreadListActions.test.ts` (703)
   makeThread L206-215
-- `useThreadListActions.ts` (906)
-  environmentConfigLoaded L47-49 · environmentSupportsAutoSettleOptOut L51-58 · ThreadListAction L60 · actionFailureMessage L70-76 · selectionHaptic L78-80 · actionFailureTitle L82-93 · checkThreadOperationPermission L94-114 · liveThread L115-121 · useThreadActionExecutor L123-225 · confirmThreadDeletion L226-246 · useThreadListActions L248-886 · useArchivedThreadListActions L888-905
+- `useThreadListActions.ts` (911)
+  environmentConfigLoaded L47-49 · environmentSupportsAutoSettleOptOut L51-58 · ThreadListAction L60 · actionFailureMessage L70-76 · selectionHaptic L78-80 · actionFailureTitle L82-93 · checkThreadOperationPermission L94-114 · liveThread L115-121 · useThreadActionExecutor L123-225 · confirmThreadDeletion L226-246 · useThreadListActions L248-891 · useArchivedThreadListActions L893-910
 - `workspace-connection-status.test.ts` (82)
   workspaceState L6-81
 - `workspace-connection-status.ts` (68)

@@ -33,10 +33,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   watchDiscoveredCompatibility L19-72 · layerWithOptions L74-102 · layer L104
 - `model.ts` (231)
   PrimaryConnectionTarget L12-19 · BearerConnectionTarget L21-27 · RelayConnectionTarget L29-34 · SshConnectionTarget L36-42 · ConnectionTarget L44-49 · ConnectionTarget L50 · PersistedConnectionTarget L52-56 · PersistedConnectionTarget L57 · NetworkStatus L59 · ConnectionTransientReason L61-70 · ConnectionTransientReason L71 · ConnectionBlockedReason L73-78 · ConnectionBlockedReason L79-81 · ConnectionHop L82 · ConnectionHop L83-85 · ConnectionFailureCause L86-94 · ConnectionFailureCause L95-101 · ConnectionTransientError L109-124 · ConnectionBlockedError L126-141 · ConnectionAttemptError L143 · DPOP_ACCESS_TOKEN_REFRESH_SKEW_MS L145 · PreparedHttpAuthorization L147-158 · DirectDpopConnection L160-164 · PreparedConnection L166-175 · SupervisorConnectionPhase L177-183 · ConnectionAttemptStage L185 · SupervisorConnectionState L187-198 · NO_REFUSED_ROUTES L200 · ConnectionProjectionPhase L202 · connectionProjectionPhase L204-218 · +1 more
+- `onboarding.ssh.test.ts` (113)
 - `onboarding.test.ts` (839)
   layerPairingHttp L57-169 · layerPairingOnboarding L171-208
-- `onboarding.ts` (424)
-  PairingConnectionInput L49-54 · SshConnectionInput L56-60 · BearerConnectionUpdateInput L62-66 · ConnectionOnboarding L68-92 · bearerConnectionId L109-111 · differentMachineError L113-123 · preparePairingRegistration L125-211 · prepareBearerConnectionUpdate L277-339 · prepareSshRegistration L341-363 · make L383-421 · layer L423
+- `onboarding.ts` (448)
+  PairingConnectionInput L50-55 · SshConnectionInput L57-61 · BearerConnectionUpdateInput L63-67 · ConnectionOnboarding L69-93 · bearerConnectionId L110-112 · differentMachineError L114-124 · preparePairingRegistration L126-212 · prepareBearerConnectionUpdate L278-340 · prepareSshRegistration L371-372 · make L407-445 · layer L447
 - `outdatedHostUpdate.test.ts` (439)
   Listener L93 · OutdatedHostSocket L95-438
 - `outdatedHostUpdate.ts` (259)
@@ -49,10 +50,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectionProfileStore L8-17 · make L19-20
 - `pullRequestRoutingPermissions.ts` (176)
   PullRequestRoutingPermission L15 · PullRequestRoutingPermission L16 · StoredPullRequestRoutingPermission L17-21 · StoredPullRequestRoutingPermission L22-28 · pullRequestRoutingConnectionKey L29-40 · routeConnectionKey L42-78 · pullRequestRoutingPermissionFor L80-88 · PullRequestRoutingPermissions L90-113 · makePullRequestRoutingPermissions L115-175
-- `registry.test.ts` (2468)
-  SessionControl L144-146 · routesOf L499-501 · hasRoutes L503-505 · replaceRoutes L507-520 · registrySpanNames L522-531 · awaitConnectionState L533-2467
-- `registry.ts` (1273)
-  unsupportedState L65-74 · EnvironmentNotRegisteredError L76-85 · PlatformEnvironmentRemovalError L87-96 · EnvironmentRegistry L98-216 · EnvironmentServiceScope L218-224 · make L225-1270 · layer L1272
+- `registry.test.ts` (2732)
+  SessionControl L146-148 · routesOf L513-515 · hasRoutes L517-519 · replaceRoutes L521-534 · registrySpanNames L536-545 · awaitConnectionState L547-2731
+- `registry.ts` (1284)
+  unsupportedState L65-74 · EnvironmentNotRegisteredError L76-85 · PlatformEnvironmentRemovalError L87-96 · EnvironmentRegistry L98-220 · EnvironmentServiceScope L222-228 · make L229-1281 · layer L1283
 - `resolver.test.ts` (362)
   catalogEntry L49-54
 - `resolver.ts` (348)
@@ -61,9 +62,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   direct L32-49 · learned L59-475
 - `routes.ts` (536)
   ConnectionRouteKind L25-32 · RELAY_ROUTE_ID L34 · connectionRouteId L36-46 · connectionRoutes L48-50 · entryWithRoutes L52-67 · routeEntry L69-74 · targetWithLabel L76-87 · routeHttpBaseUrl L89-93 · routeHostname L95-103 · directAddressKind L105-110 · connectionRouteKind L112-136 · routeKeepsItsHost L137-142 · isNearbyAddress L143-150 · insertRoute L162-176 · upsertRoute L178-188 · findRouteToSameAddress L190-196 · routeAddressKey L198-208 · connectionRouteLabel L213-240 · connectionRouteLabelText L241-253 · connectionRouteAddress L255-263 · hasSavedBearerRoute L264-265 · hasRelayRoute L267-273 · mergeLearnedRoutes L275-385 · tokenAllowsPlainHttp L386-403 · sendsTokenInClear L404-422 · usableRoutes L423-426 · ReportedEndpoint L428-431 · withNetwork L433-452 · learnedConnectionId L454-462 · credentialConnectionId L464-469 · +6 more
-- `supervisor.test.ts` (3106)
+- `supervisor.test.ts` (3149)
   preparedFor L138-140 · transient L142-147 · blocked L149-154 · hostRefusal L156-162 · awaitState L164-173 · recordLogs L175-185
-- `supervisor.ts` (1481)
-  SupervisorIntent L86-89 · SupervisorSignal L91-100 · ConnectedLeaseSignal L101 · PendingRetryTrace L103-108 · ConnectedLease L110-113 · mergeRefusedRoutes L115-124 · TracedAttemptFailure L126-129 · AttemptOutcome L131-143 · EstablishmentEvent L145-157 · EnvironmentSupervisorOptions L159-165 · retryDelayMs L167-170 · SilentRoute L172-175 · backOffSilentRoute L177-184 · annotateTarget L186-192 · availableState L194-206 · offlineState L208-225 · connectingState L227-245 · failureFromCause L247-259 · unexpectedFailure L261-269 · EnvironmentSupervisor L271-282 · make L284-1480
+- `supervisor.ts` (1518)
+  SupervisorIntent L89-92 · SupervisorSignal L94-103 · ConnectedLeaseSignal L104 · PendingRetryTrace L106-111 · ConnectedLease L113-116 · mergeRefusedRoutes L118-127 · TracedAttemptFailure L129-132 · AttemptOutcome L134-146 · EstablishmentEvent L148-160 · EnvironmentSupervisorOptions L162-171 · retryDelayMs L173-176 · SilentRoute L178-181 · backOffSilentRoute L183-190 · annotateTarget L192-198 · availableState L200-212 · offlineState L214-231 · connectingState L233-251 · failureFromCause L253-265 · unexpectedFailure L267-275 · EnvironmentSupervisor L277-288 · make L290-1517
 - `wakeups.ts` (54)
   ConnectionWakeup L5-11 · isApplicationActiveWakeup L13-19 · resetsRetryBackoff L21-23 · shouldResubscribeAfterWakeup L25-29 · shouldRelistAccountAfterWakeup L30-38 · reachesConnectionSupervisor L39-41 · ConnectionWakeups L43-48 · layer L52-53

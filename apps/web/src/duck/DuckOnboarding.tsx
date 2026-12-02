@@ -57,7 +57,7 @@ function AboutField(props: { value: string; onChange: (value: string) => void })
         id="duck-about"
         rows={2}
         maxLength={500}
-        placeholder={gt("E.g. I'm a teacher and I want to make a website for my class.")}
+        placeholder={gt`E.g. I'm a teacher and I want to make a website for my class.`}
         value={props.value}
         onChange={(event) => props.onChange(event.target.value)}
       />

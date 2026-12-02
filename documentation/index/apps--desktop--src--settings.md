@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layerEnvironment L44-64 · writeSettingsPatch L89-500
 - `DesktopAppSettings.ts` (670)
   DesktopSettings L30-44 · DesktopSettingsChange L46-49 · MIN_MAIN_WINDOW_SIZE L55-58 · DesktopWindowBoundsSchema L59-64 · DesktopWindowBounds L65 · DEFAULT_MAIN_WINDOW_SIZE L66-69 · DEFAULT_DESKTOP_SETTINGS L71-84 · DesktopSettingsDocument L114 · Mutable L115 · DesktopSettingsWriteOperation L136 · DesktopSettingsWriteError L138-149 · DesktopAppSettings L151-188 · resolveDefaultDesktopSettings L190-195 · normalizeTailscaleServePort L197-201 · normalizeWslDistro L203-205 · normalizeMainWindowBounds L207-209 · normalizeDesktopSettingsDocument L211-244 · toDesktopSettingsDocument L246-291 · setServerExposureMode L293-303 · setMainWindowBounds L305-319 · setTailscaleServe L321-336 · setUpdateChannel L338-349 · setWslBackendEnabled L351-358 · setWslDistro L360-368 · setWslOnly L370-377 · setLocalEnvironmentEnabled L379-383 · applyWslWindowsFallback L385-389 · readSettings L390-414 · make L485-609 · layer L611 · +1 more
-- `DesktopClientSettings.test.ts` (293)
-  layer L78-103
+- `DesktopClientSettings.test.ts` (295)
+  layer L80-105
 - `DesktopClientSettings.ts` (231)
   DesktopClientSettingsReadError L30-41 · DesktopClientSettingsWriteError L52-63 · DesktopClientSettings L65-73 · make L189-214 · layer L216 · layerTest L218-230
 - `DesktopSavedEnvironments.test.ts` (221)

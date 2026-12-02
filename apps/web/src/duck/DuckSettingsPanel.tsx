@@ -43,7 +43,7 @@ export function DuckSettingsPanel() {
   const target = typeof brain === "string" ? null : brain;
   return (
     <SettingsPageContainer>
-      <SettingsSection title={gt("Look", { $context: "the duck's appearance" })}>
+      <SettingsSection title={gt({ context: "the duck's appearance" })`Look`}>
         <div className="px-4 py-4">
           <DuckCustomizerFields />
         </div>
@@ -69,25 +69,21 @@ function DuckBrainSections({ target }: { target: DuckBrainTarget | null }) {
       <BrainFileSection
         target={target}
         relativePath={DUCK_PERSONA_FILE}
-        title={gt("Who your duck is")}
-        help={gt(
-          "How your duck talks and behaves in chats without a project. Only you write this.",
-        )}
+        title={gt`Who your duck is`}
+        help={gt`How your duck talks and behaves in chats without a project. Only you write this.`}
       />
       <BrainFileSection
         target={target}
         relativePath={DUCK_USER_FILE}
-        title={gt("What your duck knows about you")}
-        help={gt("Your duck adds what it learns about you. You can correct it whenever you want.")}
+        title={gt`What your duck knows about you`}
+        help={gt`Your duck adds what it learns about you. You can correct it whenever you want.`}
         counter
       />
       <BrainFileSection
         target={target}
         relativePath={DUCK_MEMORY_FILE}
-        title={gt("Memory", { $context: "the duck's notes" })}
-        help={gt(
-          "Your duck updates it on its own when it learns something. You can correct it whenever you want.",
-        )}
+        title={gt({ context: "the duck's notes" })`Memory`}
+        help={gt`Your duck updates it on its own when it learns something. You can correct it whenever you want.`}
         counter
       >
         <ArchiveView target={target} />

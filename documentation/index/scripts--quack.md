@@ -9,4 +9,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## scripts/quack/
 
 - `sync-upstream.sh` (43) — Nightly sync: merge pingdotgg/t3code into Quack, refill Italian strings, check, push.
-- `translate-it.mjs` (237) — Fills apps/{web,desktop} it.json from en.json with the local Claude Code CLI (no GT API key).
+- `translate-it.mjs` (280) — Fills apps/{web,desktop,mobile} it.json from en.json with the local Claude Code CLI (no GT API key).

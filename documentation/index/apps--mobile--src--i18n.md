@@ -8,9 +8,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/i18n/
 
-- `I18nProvider.tsx` (94)
-  useFormattingLocale L14-20 · readSystemLocales L44-56 · useLanguagePreference L58-65 · I18nProvider L66-86 · ActiveLocale L88-93
-- `intl-polyfills.ts` (20) — GT validates every locale with Intl.Locale and English Intl.DisplayNames, and selects every plural
+- `I18nProvider.tsx` (93) — Committed catalogs, so forks and offline installs never reach GT's CDN. English is the source.
+  readSystemLocales L40-54 · useLanguagePreference L57-64 · I18nProvider L65-85 · ActiveLocale L87-92
+- `formattingLocale.ts` (10)
+  FormattingLocaleContext L5 · useFormattingLocale L7-9
+- `intl-polyfills.test.ts` (48)
+- `intl-polyfills.ts` (102) — GT validates every locale with Intl.Locale and English Intl.DisplayNames, and selects every plural
 - `locales.ts` (5)
   DEFAULT_LOCALE L3 · SUPPORTED_LOCALES L4
 - `messages.ts` (40) — I18nProvider calls this once the locale's catalog is in GT's cache.

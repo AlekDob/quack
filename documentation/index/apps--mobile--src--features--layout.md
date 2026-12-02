@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/layout/
 
-- `AdaptiveWorkspaceLayout.tsx` (1211)
-  Inspector L141-215 · useStableActions L216-238 · AdaptiveWorkspaceLayout L240-263 · AdaptiveWorkspaceLayoutContent L265-1210
+- `AdaptiveWorkspaceLayout.tsx` (1213)
+  Inspector L144-218 · useStableActions L219-241 · AdaptiveWorkspaceLayout L243-266 · AdaptiveWorkspaceLayoutContent L268-1212
 - `WorkspaceEmptyDetail.tsx` (98)
   WorkspaceEmptyDetail L12-97
 - `adaptive-workspace-context.ts` (109) — The workspace's actions; their identities never change.
@@ -54,8 +54,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceInspectorPane L23-123
 - `workspace-inspector-sheet.tsx` (76) — Closes the inspector sheet around the inspector, then runs `then` once it is gone: a route
   InspectorSheetContext L15-17 · WorkspaceInspectorSheet L18-75
-- `workspace-overlay-routes.ts` (65) — Root routes listed as presented over the workspace, including ones that are plain cards on
-  registerPresentedRoutes L46-50 · isWorkspaceOverlayRoute L51-55 · workspaceRoutesOf L56-64
+- `workspace-overlay-routes.ts` (66) — Root routes listed as presented over the workspace, including ones that are plain cards on
+  registerPresentedRoutes L47-51 · isWorkspaceOverlayRoute L52-56 · workspaceRoutesOf L57-65
 - `workspace-pane-animation.ts` (9) — Panes can open and close together; matching duration and easing prevents the center pane from wobbling.
   WORKSPACE_PANE_TIMING L4-8
 - `workspace-pane-divider.tsx` (97)
@@ -65,12 +65,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/layout/workspace/
 
-- `AndroidWorkspaceNavigation.android.tsx` (215)
-  ANDROID_WORKSPACE_RAIL_WIDTH L37 · NativeNavigationProps L39-64 · nativeColor L74-77 · AndroidWorkspaceNavigation L79-191 · FloatingWorkspaceTabs L193-214
+- `AndroidWorkspaceNavigation.android.tsx` (221)
+  ANDROID_WORKSPACE_RAIL_WIDTH L37 · NativeNavigationProps L39-64 · nativeColor L74-77 · AndroidWorkspaceNavigation L79-197 · FloatingWorkspaceTabs L199-220
 - `AndroidWorkspaceNavigation.tsx` (23)
   AndroidWorkspaceNavigation L1-11 · ANDROID_WORKSPACE_RAIL_WIDTH L13 · FloatingWorkspaceTabs L15-22
-- `AndroidWorkspaceSidebar.android.tsx` (96)
-  AndroidWorkspaceSidebar L26-95
+- `AndroidWorkspaceSidebar.android.tsx` (100)
+  AndroidWorkspaceSidebar L30-99
 - `AndroidWorkspaceTabsProvider.tsx` (49) — The rail's `useNavigation()` dispatches to the focused navigator, which may be nested Settings.
   AndroidWorkspaceRoot L8-18 · useAndroidWorkspaceRoot L22-26 · AndroidWorkspaceTabsProvider L27-48
 - `ListFilterMenu.tsx` (40)
@@ -93,14 +93,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceListHeader L14-16 · SidebarColumnHeader L18-75
 - `WorkspaceListHeader.types.ts` (37) — The header of the workspace thread list, on Home and in the sidebar column.
   WorkspaceListHeaderProps L4-30 · workspaceListFilterIcon L32-36
-- `WorkspaceNativeTabs.ios.tsx` (287)
-  RetainedWorkspaceTab L43-135 · SlotWorkspace L137 · WorkspaceNativeTabs L139-286
+- `WorkspaceNativeTabs.ios.tsx` (307)
+  RetainedWorkspaceTab L46-152 · SlotWorkspace L154 · WorkspaceNativeTabs L156-306
 - `WorkspaceNoTabs.tsx` (22)
   WorkspaceNoTabs L7-21
-- `WorkspaceRootScreen.android.tsx` (165)
-  WorkspaceRootScreen L34-36 · WorkspaceRoot L38-153 · WorkspacePageFrame L154-164
-- `WorkspaceRootScreen.tsx` (217)
-  WorkspaceRootTitle L55-87 · WorkspaceRootContent L89-205 · WorkspaceRootScreen L207-216
+- `WorkspaceRootScreen.android.tsx` (180)
+  WorkspaceRootScreen L38-40 · WorkspaceRoot L42-168 · WorkspacePageFrame L169-179
+- `WorkspaceRootScreen.tsx` (230)
+  WorkspaceRootTitle L57-89 · WorkspaceRootContent L91-218 · WorkspaceRootScreen L220-229
 - `WorkspaceSectionToolbar.tsx` (92)
   WorkspaceTabToolbarButtons L19-60 · WorkspaceSectionToolbar L62-91
 - `WorkspaceSidebarColumn.android.tsx` (10) — Android draws the sidebar's bar in-tree, so the column needs no stack of its own.
@@ -111,14 +111,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceTabDock L31-96
 - `WorkspaceTabDock.tsx` (4)
   WorkspaceTabDock L1-3
-- `WorkspaceTabPanes.tsx` (27) — Top-level tabs swap in a single frame. A tab mounts on its first visit and then stays mounted
-  WorkspaceTabPanes L10-26
-- `WorkspaceTabsContext.tsx` (114)
-  WorkspaceTabsContext L24-34 · useWorkspaceTabs L36-38 · MobilePreferencesResult L40-42 · resolveWorkspaceTabsSelection L43-62 · createWorkspaceTabsModel L63-83 · WorkspaceTabsProvider L85-113
-- `WorkspaceThreadSidebar.tsx` (96)
-  Route L17 · selectedThreadKey L19-42 · WorkspaceThreadSidebar L43-95
-- `WorkspaceToolbar.tsx` (232)
-  WorkspaceToolbar L33-231
+- `WorkspaceTabPanes.tsx` (65) — A tab mounts on first visit, then stays a live native view under the shown one, like iOS's
+  WorkspaceTabPanes L11-37 · WorkspaceTabPane L38-62
+- `WorkspaceTabsContext.tsx` (136)
+  WorkspaceTabsContext L26-36 · useWorkspaceTabControls L40-44 · useWorkspaceTabsSelector L45-54 · useWorkspaceTabs L55-59 · MobilePreferencesResult L61-63 · resolveWorkspaceTabsSelection L64-83 · createWorkspaceTabsModel L84-104 · WorkspaceTabsProvider L106-135
+- `WorkspaceThreadSidebar.tsx` (101)
+  Route L19 · selectedThreadKey L21-44 · WorkspaceThreadSidebar L45-100
+- `WorkspaceToolbar.tsx` (248)
+  WorkspaceToolbar L35-247
 - `android-workspace-navigation-colors.test.ts` (111)
   luminance L10-17 · contrast L19-26 · expectVisibleSelection L28-110
 - `android-workspace-navigation-colors.ts` (57) — A dark page swallows the native shadow, so the fill alone has to lift the pill off the page
@@ -144,8 +144,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   startOpeningDetail L15-27 · useSelectWorkspaceDetail L28-38
 - `useSelectWorkspaceTab.ts` (17) — Opens a workspace tab, Settings included, from a tab bar, rail, toolbar or command.
   useSelectWorkspaceTab L8-16
-- `useSystemWorkspaceTabBar.ts` (66)
-  useWorkspacePage L9-14 · useSidebarWorkspaceTabs L16-27 · useCompactWorkspaceTabs L29-42 · useFloatingWorkspaceTabs L43-51 · useSystemWorkspaceTabBar L53-65
+- `useSystemWorkspaceTabBar.ts` (67)
+  useWorkspacePage L9-15 · useSidebarWorkspaceTabs L17-28 · useCompactWorkspaceTabs L30-43 · useFloatingWorkspaceTabs L44-52 · useSystemWorkspaceTabBar L54-66
 - `useWorkspaceCompose.ts` (15) — What the compose button starts on the selected tab; null where the tab has nothing to start.
   useWorkspaceCompose L7-14
 - `workspace-detail-selection.test.ts` (142)
@@ -162,7 +162,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `workspace-tab-navigation.test.ts` (270)
 - `workspace-tab-navigation.ts` (309)
   RouteLike L9-13 · ThreadSelection L14 · PullRequestSelection L15 · IssueSelection L16-18 · DEFAULT_SETTINGS_PAGE L19 · workspaceTabColumns L21-30 · rememberedSettingsPage L35-42 · WorkspaceSelectionCheck L43-47 · stringParam L49-52 · pullRequestSelection L54-73 · samePullRequest L75-86 · issueSelection L90-102 · sameIssue L104-115 · workspaceSelectionsIn L116-165 · identityOf L167-172 · keyed L177-183 · keyedPage L184-188 · detailRoute L190-253 · workspaceTabNavigationState L254-293 · workspaceTabPage L294-308
-- `workspace-tabs-state.test.ts` (339)
-  setup L282-290 · selected L292-296 · pressBack L297-338
-- `workspace-tabs-state.ts` (173) — Lists with their own search: the searchable tabs and the Settings list.
-  resolveWorkspaceTabOrder L8-12 · WorkspaceTab L14-15 · WorkspaceSearchTab L16 · WorkspaceSearchMode L17-19 · workspaceUsesColumns L20-22 · WorkspaceTabState L24-29 · WorkspaceTabsState L31-35 · emptyTab L37-41 · workspaceTabOf L42-45 · initialWorkspaceTabsState L47-62 · WorkspaceTabsAction L64-70 · workspaceTabsReducer L72-124 · shouldRestoreNativeSearch L125-128 · WORKSPACE_TOOLBAR L130 · WORKSPACE_DOCK L131 · workspaceDockBottomClearance L133-138 · workspaceSearchBottomClearance L140-152 · workspaceToolbarHeight L154-158 · NATIVE_WORKSPACE_TAB_SLOTS L160-166 · workspaceTabForNativeSlot L168-172
+- `workspace-tabs-state.test.ts` (357)
+  setup L300-308 · selected L310-314 · pressBack L315-356
+- `workspace-tabs-state.ts` (182)
+  resolveWorkspaceTabOrder L9-13 · WorkspaceTab L15-16 · WorkspaceSearchTab L17 · WorkspaceSearchMode L18-20 · workspaceUsesColumns L21-23 · WorkspaceTabState L25-30 · WorkspaceTabsState L32-41 · pinnedWorkspaceTabsAtom L42-44 · emptyTab L46-50 · workspaceTabOf L51-54 · initialWorkspaceTabsState L56-71 · WorkspaceTabsAction L73-79 · workspaceTabsReducer L81-133 · shouldRestoreNativeSearch L134-137 · WORKSPACE_TOOLBAR L139 · WORKSPACE_DOCK L140 · workspaceDockBottomClearance L142-147 · workspaceSearchBottomClearance L149-161 · workspaceToolbarHeight L163-167 · NATIVE_WORKSPACE_TAB_SLOTS L169-175 · workspaceTabForNativeSlot L177-181

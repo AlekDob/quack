@@ -209,8 +209,8 @@ export function WorkspaceToolbar(props: {
           {searchButton}
           {threadList ? (
             <Toolbar.Button
-              label={gt("Edit", { $context: "button, starts selecting threads" })}
-              accessibilityLabel={gt("Select threads")}
+              label={gt({ context: "button, starts selecting threads" })`Edit`}
+              accessibilityLabel={gt`Select threads`}
               onPress={() => beginThreadSelection()}
             />
           ) : null}

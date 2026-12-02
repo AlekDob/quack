@@ -18,14 +18,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   projectPath L86-90 · parseNumber L91-95 · parsePage L96-104 · parseCommentsCursor L105-110 · commentsCursor L112-121 · splitPagedResponse L122-135 · query L137-139 · involvementParams L141-157 · reasonFor L159-170 · make L172-810
 - `GitLabPullRequestCli.legacy.test.ts` (165)
   output L32-40 · failure L41-164
-- `GitLabPullRequestCli.test.ts` (3183)
-  output L22-31 · mergeRequests L33-45 · diffPage L47-55 · notes L57-66 · mergeRequestJson L76-88 · commitJson L90-92 · sourceBranchJson L94-109 · argsOfCall L111-113 · callAt L115-119 · graphqlListPage L121-146 · graphqlRequestOf L148-3182
-- `GitLabPullRequestCli.ts` (3089)
-  GitLabMergeRequestReadError L104-120 · GitLabViewerUnavailableError L122-136 · GitLabDiffRefsUnavailableError L138-153 · GitLabRevertUnavailableError L155-173 · GitLabDiffCursorError L175-189 · GitLabDiffCommitError L191-205 · GitLabDiffCommitParentUnavailableError L207-222 · GitLabDiffFileContentsUnavailableError L224-242 · GitLabMutationRefusedError L244-260 · GitLabBranchDeletionRefusedError L272-305 · GitLabUnknownLabelError L307-322 · GitLabPullRequestCliError L324-338 · GitLabDiscussionThreads L360-365 · GitLabMergeRequestListBatch L367-375 · GitLabMergeRequestDiffSlice L377-383 · GitLabPullRequestCli L385-695 · projectPath L697-699 · gitLabReviewPositionLines L701-715 · gitLabDiffHeader L717-725 · gitLabLineCounters L726-767 · gitLabLineRangeEnd L768-781 · stateParam L801-803 · involvementParams L805-824 · listableLabels L825-834 · filterParams L836-870 · graphqlListQuery L871-941 · diffCursorPage L944-946 · searchParams L948-954 · hostSearchParams L955-957 · referenceSearches L965-991 · +6 more
+- `GitLabPullRequestCli.test.ts` (3188)
+  output L22-31 · mergeRequests L33-45 · diffPage L47-55 · notes L57-66 · mergeRequestJson L76-88 · commitJson L90-92 · sourceBranchJson L94-109 · argsOfCall L111-113 · callAt L115-119 · graphqlListPage L121-146 · graphqlRequestOf L148-3187
+- `GitLabPullRequestCli.ts` (3199)
+  GitLabMergeRequestReadError L110-126 · GitLabViewerUnavailableError L128-142 · GitLabDiffRefsUnavailableError L144-159 · GitLabRevertUnavailableError L161-179 · GitLabDiffCursorError L181-195 · GitLabDiffCommitError L197-211 · GitLabDiffCommitParentUnavailableError L213-228 · GitLabDiffFileContentsUnavailableError L230-248 · GitLabMutationRefusedError L250-266 · GitLabBranchDeletionRefusedError L278-311 · GitLabUnknownLabelError L313-328 · GitLabPullRequestCliError L330-344 · GitLabDiscussionThreads L368-373 · GitLabMergeRequestListBatch L375-383 · GitLabMergeRequestDiffSlice L385-391 · GitLabPullRequestCli L393-714 · projectPath L716-718 · checkJobPath L720-725 · gitLabReviewPositionLines L727-741 · gitLabDiffHeader L743-751 · gitLabLineCounters L752-793 · gitLabLineRangeEnd L794-807 · stateParam L827-829 · involvementParams L831-850 · listableLabels L851-860 · filterParams L862-896 · graphqlListQuery L897-967 · diffCursorPage L970-972 · searchParams L974-980 · hostSearchParams L981-983 · +7 more
 - `GitLabPullRequestProvider.rateLimit.test.ts` (58)
-- `GitLabPullRequestProvider.test.ts` (1055)
-- `GitLabPullRequestProvider.ts` (697)
-  gitLabViewerPermissions L74-100 · gitLabProviderFailure L108-118 · make L129-688 · withListState L690-696
+- `GitLabPullRequestProvider.test.ts` (1412)
+- `GitLabPullRequestProvider.ts` (712)
+  gitLabViewerPermissions L74-100 · gitLabProviderFailure L108-118 · make L129-703 · withListState L705-711
 - `GitLabSourceControlProvider.git.test.ts` (282) — @effect-diagnostics nodeBuiltinImport:off
 - `GitLabSourceControlProvider.test.ts` (374)
   makeProvider L18-373
@@ -41,10 +41,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `gitLabIssueJson.test.ts` (69)
 - `gitLabIssueJson.ts` (517) — Decoders for GitLab issues as `glab api` answers them. REST enums are decoded as plain strings
   PAGE_SIZE L28 · DecodeFailure L120-121 · trimmed L123-126 · toActor L128-133 · toLabels L135-148 · ISSUE_STATES L154 · toSummary L156-172 · GitLabIssueList L174-178 · decodeIssueListJson L180-188 · GitLabIssueDetail L190-194 · decodeIssueDetailListJson L195-203 · decodeUserIdsJson L204-213 · decodeCreatedIssueJson L215-219 · toSystemEvent L227-267 · legacyNewTitle L268-290 · withMentionReference L297-323 · GitLabIssueNotes L325-331 · decodeIssueNotesJson L332-364 · decodeLabelEventsJson L366-386 · toPullRequestState L388-398 · decodeLinkedMergeRequestsJson L400-426 · decodeProjectLabelsJson L428-453 · decodeProjectMembersJson L454-465 · GitLabTemplateEntry L467-470 · decodeTemplateEntriesJson L472-485 · decodeTemplateJson L486-505 · ISSUE_AWARD_EMOJI_GRAPHQL_QUERY L506-516
-- `gitLabMergeRequestJson.test.ts` (1432)
-  listJson L25-38 · detailJson L40-51 · expectSuccess L53-1431
-- `gitLabMergeRequestJson.ts` (2317)
-  GitLabMergeRequestListItem L212-229 · GitLabMergeRequestDetail L231-258 · toActor L260-265 · toState L267-279 · toMergeability L281-293 · toLabels L295-308 · toChangedFiles L310-313 · toPipelineStatus L315-331 · toChecks L333-346 · PIPELINE_STAGES_GRAPHQL_QUERY L348-371 · decodePipelineStageChecksJson L451-502 · toListItem L504-534 · toDetail L536-583 · DecodeFailure L607 · GitLabProjectUsers L609-613 · GitLabMergeRequestListBatch L615-619 · decodeMergeRequestListJson L621-638 · decodeMergeRequestDetailJson L640-647 · GitLabTriggerJobChecks L649-658 · decodeTriggerJobChecksJson L659-683 · decodeViewerJson L685-690 · decodeProjectUsersJson L692-713 · decodeReferenceCandidatesJson L723-747 · decodeLabelNameJson L758-760 · GitLabProjectLabel L762-765 · GitLabProjectLabels L767-770 · decodeProjectLabelsJson L772-794 · decodeProjectMergeCapabilitiesJson L796-811 · GitLabDiffRefs L813-817 · GitLabDiscussions L819-826 · +55 more
+- `gitLabMergeRequestJson.test.ts` (1470)
+  listJson L25-38 · detailJson L40-51 · expectSuccess L53-1469
+- `gitLabMergeRequestJson.ts` (2330)
+  GitLabMergeRequestListItem L215-232 · GitLabMergeRequestDetail L234-261 · toActor L263-268 · toState L270-282 · toMergeability L284-296 · toLabels L298-311 · toChangedFiles L313-316 · toPipelineStatus L318-334 · toChecks L336-349 · PIPELINE_STAGES_GRAPHQL_QUERY L351-375 · decodePipelineStageChecksJson L457-515 · toListItem L517-547 · toDetail L549-596 · DecodeFailure L620 · GitLabProjectUsers L622-626 · GitLabMergeRequestListBatch L628-632 · decodeMergeRequestListJson L634-651 · decodeMergeRequestDetailJson L653-660 · GitLabTriggerJobChecks L662-671 · decodeTriggerJobChecksJson L672-696 · decodeViewerJson L698-703 · decodeProjectUsersJson L705-726 · decodeReferenceCandidatesJson L736-760 · decodeLabelNameJson L771-773 · GitLabProjectLabel L775-778 · GitLabProjectLabels L780-783 · decodeProjectLabelsJson L785-807 · decodeProjectMergeCapabilitiesJson L809-824 · GitLabDiffRefs L826-830 · GitLabDiscussions L832-839 · +55 more
 - `gitLabMergeRequests.ts` (182)
   NormalizedGitLabMergeRequestRecord L11-28 · normalizeGitLabMergeRequestState L63-74 · projectPathWithNamespace L76-91 · ownerLoginFromPathWithNamespace L93-96 · normalizeGitLabMergeRequestRecord L98-133 · withSourceProjectPath L135-146 · decodeGitLabMergeRequestListJson L152-171 · decodeGitLabMergeRequestJson L173-181
 

@@ -7011,6 +7011,17 @@
   "90ed733a01d81862": [["project"], " 中没有活跃会话"],
   "88ebc386a522f422": "这些项目中暂无会话",
   "cbe7b2d6bc34a814": [["project"], " 中暂无会话"],
+  "03f979b30218cffb": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Show ", ["count"], " delegated task"],
+        "other": ["Show ", ["count"], " delegated tasks"]
+      }
+    ]
+  ],
+  "2bdc591dcb70b4a9": "Hide delegated tasks",
   "9d9449dceadb1b2c": [
     [
       "count",
@@ -7687,6 +7698,63 @@
   "95f022c48452dc26": "未知的 IndexedDB 移除错误",
   "209af684ae725118": "未知的 IndexedDB 游标错误",
   "3d972ff4e82a7a4a": "此系统环境下无法使用桌面安全存储。",
+  "aa9de22e6979bf06": "无法保存",
+  "f04b9d70f8c787e9": "Loading versions",
+  "0603cea023e843a2": ["today ", ["time"]],
+  "e08c4c8e9372b056": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " / ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " ",
+    "characters. Older lines move to the archive on their own."
+  ],
+  "29bbb0dedc5efc1b": "Your duck changed this file while you were editing it.",
+  "c8e5d8e9e51be6fb": "重新加载",
+  "b0bed5a1bb26e874": "Overwrite anyway",
+  "f52a93c7232fdd60": "Versions",
+  "a45c1cbbdfc3c133": "No saved versions",
+  "90325d8537c543ec": "Loading your duck's memory",
+  "e17971eb6eb66adc": "Learned skills",
+  "4bfe55708af43c1a": "Loading your duck's skills",
+  "2ae4a28e32b44219": "Loading the archive",
+  "6bf0a4240e2ad1a9": "Could not read this file. Try again later.",
+  "0d76f2d60994e724": "Could not read the skills. Try again.",
+  "b4df06c5aacbbc80": "No skills yet. Your duck creates one when it learns to do something new.",
+  "efd04b56c29d089e": "Some skills could not be read.",
+  "9bbecec926c3b695": "重试",
+  "c6e1d4f94545dc5a": "Archive",
+  "b0543326ed7de656": "Could not read the archive. Try again.",
+  "15a53e5fcf2b2fdb": "Nothing in the archive yet.",
+  "11666893decb8089": ["Duck ", ["number"]],
+  "84bfc77296ef854e": "Your duck",
+  "bafdef150d106b42": "Pick your duck",
+  "d2bbafbd1f0b3c3f": "自定义",
+  "b32d1182833b16cc": [
+    "Hi, I'm ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ". Where do we start?"
+  ],
+  "142c466c2bbe063a": "E.g. I'm a teacher and I want to make a website for my class.",
+  "4bd4776384d58da5": "Two lines about you (optional)",
+  "e0958269e822a1f5": "Create your duck",
+  "cbdd573f3ad4ed61": "Your companion for chats without a project. You can change it later in Settings.",
+  "75efb408d444b91d": "Look",
+  "a30ee0abdbd1205a": "Who your duck is",
+  "6329bc94a17ae684": "How your duck talks and behaves in chats without a project. Only you write this.",
+  "86f41b94f81b8e5d": "What your duck knows about you",
+  "acfdfe165bfb057a": "Your duck adds what it learns about you. You can correct it whenever you want.",
+  "37d94b4339822ee7": "Memory",
+  "0ecafd1db9d49057": "Your duck updates it on its own when it learns something. You can correct it whenever you want.",
+  "35e9e6a5226f0640": "Your duck's memory is not available right now. Start a chat without a project, then come back here.",
   "fc37d0dc21caa8aa": [
     "已收尾 ",
     [
@@ -7851,6 +7919,8 @@
   "d76787f796274a3c": ["取消置顶会话“", ["title"], "”？"],
   "6695b76e97426e7a": "这会将会话移出置顶区域。",
   "705d2c620bd5c963": "会话已删除，但跳转失败",
+  "a2ce778b0500a3a2": "Some delegated tasks could not be unarchived",
+  "c9661c4cb1601f34": "Some delegated tasks could not be archived",
   "e7948a6f2bea1555": "无法撤销归档",
   "99a1e8b0fadf39c2": "此会话是唯一关联到该工作树的会话：",
   "82c8341b89d7abbf": "同时删除工作树？",
@@ -8549,6 +8619,18 @@
   "6c11f1262e9345cf": "显示问题及其选项",
   "8d81f55316b149aa": "隐藏问题及其选项",
   "2b5e43938bc6c7cf": "不回答并关闭问题",
+  "346fddb23d2a6f27": "Plan mode is on. Click to return to build mode.",
+  "040aa8e39252c816": "Plan",
+  "d2fc7f216d9cea79": "Plan mode",
+  "b81fae188617ed4a": "The agent proposes a plan without editing files.",
+  "82e322fbbb02bbc8": [
+    {
+      "t": "Kbd",
+      "i": 1,
+      "c": "⇧ Tab"
+    },
+    " returns to build mode"
+  ],
   "22fd06b218d9da8a": "正在提交…",
   "90fb00d7799dd2a1": "提交",
   "41f80cd5e5ee9ff2": "下一题",
@@ -8952,7 +9034,6 @@
       "v": "v"
     }
   ],
-  "9bbecec926c3b695": "重试",
   "de5331276861cb54": "复制消息",
   "e9425ec49c42b470": "已思考",
   "eb3d2650a8b6632a": "网络搜索",
@@ -12097,7 +12178,6 @@
   "6ed1357c34d130ae": "确认开发服务器正在运行",
   "8dde65fb15633837": "在环境的浏览器中打开，它可以访问该环境的网络",
   "a7cc5ea7388fc0bd": "检查代理和防火墙",
-  "c8e5d8e9e51be6fb": "重新加载",
   "765a5bd90b0d110e": "已移除的配置",
   "3e2baa73d40b4fe6": "无法打开此地址",
   "c51251c6922d0597": "请输入 http 或 https URL。",
@@ -17713,7 +17793,6 @@
   "8d4e9fe160369a13": "工作室 Mac",
   "52d8225fa570dd7e": "相同高度",
   "51b6768e2444e508": "适应每个线程",
-  "d2bbafbd1f0b3c3f": "自定义",
   "d09966287c279086": "侧边栏线程行",
   "7d30d1a52baa9b9e": "选择每个线程行显示的内容及位置。",
   "6d49999f19231b80": "重置",
@@ -19185,6 +19264,7 @@
   "a1b1741582304d10": "此项目在此环境中没有工作副本。",
   "0ece23c84a555473": "此工作副本的环境已不可用。",
   "236a3358c0e50ed0": "通用",
+  "5dcc21b5ffee7a5f": "Duck",
   "009cca2f3dd7fb4d": "聊天",
   "057b5e3a90013be0": "差异与 PR",
   "6cc80e231e32f6d3": "快捷键",
@@ -20255,7 +20335,6 @@
   "b02e4541d711fc02": "磁盘上的文件无法加载。上一个可加载的版本会继续运行。",
   "9bede76932d0f612": "已保存，但尚未运行。",
   "a452844ccad82afd": "未保存。服务器上没有任何更改。",
-  "aa9de22e6979bf06": "无法保存",
   "eb70fb86f07d8766": [["name"], " 未连接"],
   "afa988b92bfd930b": "重新连接后，它的工作流会再次显示。选择其他环境可查看其运行。",
   "a35e203303a6dbf6": "无法读取工作流文件",

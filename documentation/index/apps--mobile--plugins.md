@@ -27,10 +27,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   insertAfter L25-77
 - `withAndroidTabletOrientation.test.ts` (103)
   MainActivity L28-36 · prebuildAndroid L44-102
-- `withAndroidWindowDisplayMetrics.cjs` (88) — React Native measures text with application-display density, which differs
-  insertAfter L15-24 · addImport L26-87
-- `withAndroidWindowDisplayMetrics.test.mjs` (90)
-  prebuildMainActivity L26-46 · methodBody L48-89
+- `withAndroidWindowDisplayMetrics.cjs` (115) — React Native converts touches and measures text at the display's density, which can differ
+  insertAfter L36-45 · addImport L47-114
+- `withAndroidWindowDisplayMetrics.test.mjs` (111)
+  prebuildMainActivity L26-46 · methodBody L48-110
 - `withIosCocoaPodsUuidCache.cjs` (53)
 - `withShareExtensionDisplayName.cjs` (88) — Expo replaces the empty signing team with appleTeamId. Reverse-ordered mods run after extension creation.
   stripComments L11-15 · findByName L17-19 · escapeXml L21-28 · withDisplayNamePlist L30-52 · withExtensionDisplayNameBuildSetting L54-87

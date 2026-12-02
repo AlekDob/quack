@@ -2,7 +2,7 @@ import { useAtomValue } from "@effect/atom-react";
 import { toServerClock } from "@t3tools/client-runtime/clock";
 import type { EnvironmentThreadShell } from "@t3tools/client-runtime/state/shell";
 import { AuthOrchestrationOperateScope } from "@t3tools/contracts";
-import { useGT } from "gt-react-native";
+import { part, plural, useGT } from "gt-react-native";
 import { PlatformColor } from "react-native";
 
 import * as Dialog from "../../components/ui/Dialog";
@@ -69,18 +69,21 @@ export function ThreadSelectionToolbar() {
       endThreadSelection();
       if (plan.skipped === 0) return;
       Dialog.alert(
-        gt("Some threads were skipped"),
-        gt(
-          "{count, plural, one {# thread was skipped: its connection cannot change threads.} other {# threads were skipped: their connection cannot change threads.}}",
+        gt`Some threads were skipped`,
+        gt`${plural(
           { count: plan.skipped },
-        ),
+          {
+            one: part`${{ count: plan.skipped }} thread was skipped: its connection cannot change threads.`,
+            other: part`${{ count: plan.skipped }} threads were skipped: their connection cannot change threads.`,
+          },
+        )}`,
       );
     };
     if (action !== "delete" || plan.targets.length < 2) return perform();
     Dialog.confirm({
-      title: gt("Delete {count} threads?", { count: plan.targets.length }),
-      message: gt("They will be permanently deleted, including their terminal history."),
-      confirmText: gt("Delete", { $context: "verb, confirms deleting a thread" }),
+      title: gt`Delete ${{ count: plan.targets.length }} threads?`,
+      message: gt`They will be permanently deleted, including their terminal history.`,
+      confirmText: gt({ context: "verb, confirms deleting a thread" })`Delete`,
       destructive: true,
       onConfirm: perform,
     });
@@ -91,15 +94,15 @@ export function ThreadSelectionToolbar() {
     <>
       <Toolbar placement="left">
         <Toolbar.Button
-          label={allSelected ? gt("Deselect All") : gt("Select All")}
-          accessibilityLabel={allSelected ? gt("Deselect all threads") : gt("Select all threads")}
+          label={allSelected ? gt`Deselect All` : gt`Select All`}
+          accessibilityLabel={allSelected ? gt`Deselect all threads` : gt`Select all threads`}
           onPress={toggleAllThreadsSelected}
         />
       </Toolbar>
       <Toolbar placement="right">
         <Toolbar.Button
-          label={gt("Done", { $context: "button, leaves thread selection" })}
-          accessibilityLabel={gt("Stop selecting threads")}
+          label={gt({ context: "button, leaves thread selection" })`Done`}
+          accessibilityLabel={gt`Stop selecting threads`}
           variant="done"
           // Beside the vertical tab bar the bottom actions join this bar; Done must not overflow.
           visibilityPriority="high"
@@ -108,8 +111,8 @@ export function ThreadSelectionToolbar() {
       </Toolbar>
       <Toolbar placement="bottom">
         <Toolbar.Menu
-          title={gt("Mark", { $context: "button, marks selected threads as read or unread" })}
-          accessibilityLabel={gt("Mark selected threads")}
+          title={gt({ context: "button, marks selected threads as read or unread" })`Mark`}
+          accessibilityLabel={gt`Mark selected threads`}
           disabled={unavailable("read") && unavailable("unread")}
         >
           <Toolbar.MenuAction
@@ -117,27 +120,27 @@ export function ThreadSelectionToolbar() {
             disabled={unavailable("read")}
             onPress={() => run("read")}
           >
-            {gt("Mark as Read")}
+            {gt`Mark as Read`}
           </Toolbar.MenuAction>
           <Toolbar.MenuAction
             icon="envelope.badge"
             disabled={unavailable("unread")}
             onPress={() => run("unread")}
           >
-            {gt("Mark as Unread")}
+            {gt`Mark as Unread`}
           </Toolbar.MenuAction>
         </Toolbar.Menu>
         <Toolbar.Spacer flexible />
         <Toolbar.Button
-          label={gt("Archive", { $context: "verb, thread action" })}
-          accessibilityLabel={gt("Archive selected threads")}
+          label={gt({ context: "verb, thread action" })`Archive`}
+          accessibilityLabel={gt`Archive selected threads`}
           disabled={unavailable("archive")}
           onPress={() => run("archive")}
         />
         <Toolbar.Spacer flexible />
         <Toolbar.Button
-          label={gt("Delete", { $context: "verb, swipe action that deletes a thread" })}
-          accessibilityLabel={gt("Delete selected threads")}
+          label={gt({ context: "verb, swipe action that deletes a thread" })`Delete`}
+          accessibilityLabel={gt`Delete selected threads`}
           disabled={unavailable("delete")}
           tintColor={DESTRUCTIVE_TINT}
           onPress={() => run("delete")}

@@ -29,10 +29,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `OpenCodeServerOwner.test.ts` (209)
 - `OpenCodeServerOwner.ts` (189)
   OpenCodeServerOwnerState L13-18 · OpenCodeServerOwner L20-27 · make L29-181 · layer L182-188
-- `adapter.test.ts` (5495) — @effect-diagnostics-next-line nodeBuiltinImport:off - Exercise HTTP authentication with the real SDK.
-  promiseGate L68-74 · asyncEventStream L76-112 · runtimePolicy L116-126 · permissionAction L128-131 · providerTurn L133-154 · trackProviderTurns L155-187
-- `adapter.ts` (4573)
-  OPENCODE_PROVIDER L91 · OPENCODE_DEFAULT_INSTANCE_ID L92 · OPENCODE_SDK_PROTOCOL L93 · TerminalTurnStatus L214-217 · OpenCodeStepUsage L219-222 · OpenCodeTurnTokenUsageAccumulator L224-237 · makeOpenCodeTurnTokenUsageAccumulator L239-254 · accumulateOpenCodeStepUsage L256-270 · openCodeContextUsage L271-290 · ActiveOpenCodeTurn L292-332 · OpenCodeAdmissionSignal L334-339 · OpenCodeAdmissionAction L340 · advanceOpenCodePromptAdmission L342-366 · cancelOpenCodePromptAdmission L368-374 · reconcileOpenCodePromptAdmissionStatus L376-395 · OpenCodeSubagentContext L397-414 · OpenCodeWake L415-422 · OpenCodeThreadState L424-442 · OpenCodeRequestOwner L444-448 · topLevelRequestOwner L450-458 · PendingOpenCodeRequest L460-473 · OpenCodeAdapterV2Options L475-480 · OpenCodeProtocolLogEvent L482-487 · formatOpenCodeProtocolLogPayload L489-496 · makeOpenCodeProtocolLogger L498-543 · protocolError L545-554 · nativeThreadId L556-562 · dateTimeFromEpoch L564-567 · nonEmptyString L569-571 · recordValue L573-577 · +28 more
+- `adapter.test.ts` (5573) — @effect-diagnostics-next-line nodeBuiltinImport:off - Exercise HTTP authentication with the real SDK.
+  promiseGate L73-79 · asyncEventStream L81-117 · runtimePolicy L121-131 · permissionAction L133-136 · skillAction L138-144 · providerTurn L163-184 · trackProviderTurns L185-217
+- `adapter.ts` (4649)
+  OPENCODE_PROVIDER L92 · OPENCODE_DEFAULT_INSTANCE_ID L93 · OPENCODE_SDK_PROTOCOL L94 · TerminalTurnStatus L215-218 · OpenCodeStepUsage L220-223 · OpenCodeTurnTokenUsageAccumulator L225-238 · makeOpenCodeTurnTokenUsageAccumulator L240-255 · accumulateOpenCodeStepUsage L257-271 · openCodeContextUsage L272-291 · ActiveOpenCodeTurn L293-333 · OpenCodeAdmissionSignal L335-340 · OpenCodeAdmissionAction L341 · advanceOpenCodePromptAdmission L343-367 · cancelOpenCodePromptAdmission L369-375 · reconcileOpenCodePromptAdmissionStatus L377-396 · OpenCodeSubagentContext L398-415 · OpenCodeWake L416-423 · OpenCodeThreadState L425-443 · OpenCodeRequestOwner L445-449 · topLevelRequestOwner L451-459 · PendingOpenCodeRequest L461-474 · OpenCodeAdapterV2Options L476-481 · OpenCodeProtocolLogEvent L483-488 · formatOpenCodeProtocolLogPayload L490-497 · makeOpenCodeProtocolLogger L499-544 · protocolError L546-555 · nativeThreadId L557-563 · dateTimeFromEpoch L565-568 · nonEmptyString L570-572 · recordValue L574-578 · +29 more
 - `driver.test.ts` (1770) — @effect-diagnostics nodeBuiltinImport:off
 - `driver.ts` (934)
   isLocalOpenCodeServerUrl L100-108 · isOpenCodeNativeCommandPath L110-116 · openCodeNativeHome L118-125 · openCodeUpdateFor L126-147 · OpenCodeRuntimeProbe L149-151 · byOpenCodeRuntime L153-163 · workspaceModelsFor L164-174 · selectOpenCodeRuntimeAdapter L175-206 · selectOpenCodeRuntimeTextGeneration L208-245 · OpenCodeDriverEnv L247-257 · OpenCodeDriver L259-933
@@ -76,8 +76,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `OpenCode2Service.test.ts` (97)
 - `OpenCode2Service.ts` (119)
   isRegisteredService L19-41 · replaceOutdatedService L42-118
-- `adapter.ts` (5733)
-  EventOf L229 · Tokens L230 · TurnOwner L232-240 · ActiveTurn L242-291 · SubagentCall L293-313 · Wake L315-331 · OpenBlock L333-338 · ThreadState L340-402 · TurnTerminal L404-406 · Rule L408 · RulesPolicy L409-412 · NativeForm L413 · PendingRequest L415-432 · t3McpServerName L437-447 · OpenCode2ServerExitedError L698-701 · OPENCODE_2_STILL_STOPPING L716-717 · ModelRef L728-731 · make L814-5732
+- `adapter.ts` (5909)
+  EventOf L232 · Tokens L233 · TurnOwner L235-243 · ActiveTurn L245-294 · SubagentCall L296-316 · Wake L318-334 · OpenBlock L336-341 · ThreadState L343-407 · TurnTerminal L409-411 · Rule L413 · RulesPolicy L414-417 · NativeForm L418 · PendingRequest L420-437 · t3McpServerName L442-456 · UserToolRules L495-501 · OpenCode2ServerExitedError L752-755 · OPENCODE_2_STILL_STOPPING L770-771 · ModelRef L782-785 · make L868-5908
 - `textGeneration.ts` (213) — Generate endpoints return 403 on the free tier; use and remove a temporary prompt session.
   Outcome L25-27 · make L187-212
 - `usageLimits.ts` (204)

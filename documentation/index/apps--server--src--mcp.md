@@ -19,8 +19,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `McpHttpServer.ts` (1887)
   McpClientAuthenticator L164-171 · AuthenticatedHttpEffect L173-177 · McpAuthMiddleware L179-185 · MAX_SNAPSHOT_TEXT_BYTES L449 · SnapshotMetadata L481-489 · PreviewScreenshotSaveError L590-597 · ImageToolResult L857-867 · screenshotToolOutput L1258-1281 · toolkitRegistration L1456-1478 · layerHtmlToolkit L1488-1491 · layerPreviewToolkit L1503-1506 · layerOrchestratorToolkit L1508-1511 · layerThreadToolkit L1513 · layerMessageToolkit L1516 · layerProjectRegistration L1537-1539 · layerAttachmentToolkit L1550-1553 · layerPullRequestsToolkit L1555-1558 · layerDeviceToolkit L1572-1580 · layerInProcessMcpServer L1581-1594 · layerMcpTransport L1596-1606 · layerTools L1607-1624 · layerToolSearch L1817-1827 · layerMilestoneEvents L1863-1882 · layer L1884-1886
 - `McpInvocationContext.test.ts` (108)
-- `McpInvocationContext.ts` (321)
-  McpCapability L30 · McpThreadCaller L32-38 · McpClientCaller L40-67 · MODE_LIMIT_HEADER L68-73 · LINK_EXPIRES_AT_HEADER L74-80 · SENDER_THREAD_HEADER L81 · ClientModes L83-86 · clientModeCeiling L102-125 · withRuntimeModeCeiling L126-149 · McpInvocationScope L150-180 · threadLinkFor L181-191 · McpInvocationContext L193-201 · hiddenFromSubagents L202-212 · hiddenFromOutsideClients L213-219 · hiddenWithoutBackgroundWait L220-228 · hiddenFromThreads L229-235 · hiddenWhileLinksOff L236-242 · hiddenWhileFeedbackOff L243-249 · hiddenUnlessWorkflowEvents L250-256 · hiddenWithoutForge L257-261 · McpCapabilityError L263-265 · requireMcpCapability L286-295 · requireThreadMcpCapability L297-307 · McpThreadInvocationScope L315 · requireThreadScope L317-320
+- `McpInvocationContext.ts` (331)
+  McpCapability L30 · McpThreadCaller L32-38 · McpClientCaller L40-67 · MODE_LIMIT_HEADER L68-73 · LINK_EXPIRES_AT_HEADER L74-80 · SENDER_THREAD_HEADER L81 · ClientModes L83-86 · clientModeCeiling L102-125 · withRuntimeModeCeiling L126-149 · McpInvocationScope L150-180 · threadLinkFor L181-191 · McpInvocationContext L193-201 · hiddenFromSubagents L202-212 · hiddenFromOutsideClients L213-219 · hiddenWithoutBackgroundWait L220-228 · hiddenFromThreads L229-238 · linkedCallersOnly L239-245 · hiddenWhileLinksOff L246-252 · hiddenWhileFeedbackOff L253-259 · hiddenUnlessWorkflowEvents L260-266 · hiddenWithoutForge L267-271 · McpCapabilityError L273-275 · requireMcpCapability L296-305 · requireThreadMcpCapability L307-317 · McpThreadInvocationScope L325 · requireThreadScope L327-330
 - `McpSessionRegistry.test.ts` (264)
 - `McpSessionRegistry.testkit.ts` (29)
   layer L7-28
@@ -38,14 +38,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `McpWebhookTransport.test.ts` (67)
 - `McpWebhookTransport.ts` (129) — Hosts that may receive webhooks although they are private or plain `http:`, for testing
   ALLOWED_HOSTS_ENV L13 · allowedHosts L15-18 · WebhookAddressRejected L20-27 · isGloballyRoutable L60-66 · make L82-128
-- `OrchestratorMcpService.activity.test.ts` (1835)
-  baseThread L75-106 · makeRun L108-1834
+- `OrchestratorMcpService.activity.test.ts` (1848)
+  baseThread L75-106 · makeRun L108-1847
 - `OrchestratorMcpService.schedules.test.ts` (92)
 - `OrchestratorMcpService.test.ts` (6207)
-- `OrchestratorMcpService.ts` (4026)
-  ResolvedTarget L172-175 · TerminalTaskStatus L177-180 · OrchestratorMcpServiceShape L182-244 · OrchestratorMcpService L246-249 · isThreadManagementError L251 · failure L253-255 · threadManagementFailure L257-285 · agentStopReason L286-288 · errorMessage L290-292 · scheduledTaskSummary L294-320 · listCapabilityModels L328-373 · advertisedModelsHint L374-393 · capabilityModelOption L394-402 · antigravitySuffixedModel L411-427 · withWorkspaceModels L428-439 · requireAdvertisedModel L444-460 · providerConstraints L462-489 · knownOptions L490-498 · invalidOptionSelections L499-533 · validateModelOptions L534-551 · taskStatusForRun L553-577 · delegatedTaskRun L579-597 · hasPendingChildRuns L599-609 · isTerminalTaskStatus L611-620 · endsTaskWait L622-628 · pendingTaskApproval L632-669 · directChildTaskIds L670-682 · directAppOwnedChildTasks L684-716 · taskResultTransfer L717-741 · pageIncludesTerminalTaskResult L743-783 · +27 more
-- `OrchestratorMcpToolkit.integration.test.ts` (816)
-  makeProviderSnapshot L127-156
+- `OrchestratorMcpService.ts` (4038)
+  ResolvedTarget L172-175 · TerminalTaskStatus L177-180 · OrchestratorMcpServiceShape L182-244 · OrchestratorMcpService L246-249 · isThreadManagementError L251 · failure L253-255 · threadManagementFailure L257-285 · agentStopReason L286-288 · errorMessage L290-292 · scheduledTaskSummary L294-320 · listCapabilityModels L328-373 · advertisedModelsHint L374-393 · capabilityModelOption L394-402 · antigravitySuffixedModel L411-427 · withWorkspaceModels L428-439 · requireAdvertisedModel L444-460 · providerConstraints L462-489 · knownOptions L490-498 · invalidOptionSelections L499-533 · validateModelOptions L534-551 · taskStatusForRun L553-577 · delegatedTaskRun L579-597 · hasPendingChildRuns L599-609 · isTerminalTaskStatus L611-620 · endsTaskWait L622-628 · pendingTaskApproval L632-669 · directChildTaskIds L670-682 · directAppOwnedChildTasks L684-716 · taskResultTransfer L717-741 · pageIncludesTerminalTaskResult L743-783 · +28 more
+- `OrchestratorMcpToolkit.integration.test.ts` (822)
+  makeProviderSnapshot L128-157
 - `PreviewAutomationBroker.test.ts` (1287)
   RoutedRequest L52-54
 - `PreviewAutomationBroker.ts` (738)
@@ -66,9 +66,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   runtimeModeRank L16-29 · interactionModeRank L30-38 · resolveRuntimeMode L39-77 · resolveInteractionMode L78-93 · refuseAgentModePick L107-129 · withoutAgentModePicks L130-136 · providerOptionDescriptors L137-151 · taskPrompt L152-156
 - `firstLineTitle.ts` (7) — Thread and scheduled-task lists render titles on one line.
   firstLineTitle L2-6
-- `linkOrigin.test.ts` (430)
+- `linkOrigin.test.ts` (440)
 - `linkOrigin.ts` (78) — Below full access, work a link starts here (all of it carries that session in `linkOrigin`)
   callerLinkOrigin L19-31 · fencingLinkOrigin L32-35 · assertSameLink L47-57 · assertNotLinked L58-65 · assertFullAccessNamingLink L66-77
+- `mcpEnvironmentReferences.ts` (69) — `${NAME}` and `${NAME:-default}` as in Claude Code's .mcp.json, and `${env:NAME}` as in Cursor's.
+  environmentReferenceNames L16-29 · expandEnvironmentReferences L30-68
+- `resolveAgentTools.test.ts` (111)
+- `resolveAgentTools.ts` (114)
+  resolveAgentTools L23-37 · agentTools L39-49 · listAgentTools L59-113
 - `threadAccess.test.ts` (154)
 - `threadAccess.ts` (304)
   threadNotFound L67-103 · unavailable L105-109 · dispatchFailure L111-126 · CallerLimits L128-131 · Caller L133-138 · readCaller L140-149 · loadCaller L151-177 · assertTargetWithinLimits L179-195 · isLiveCallerShell L196-209 · assertLiveCaller L210-220 · assertFullAccess L222-230 · assertBroadestAccess L231-242 · resolveProjectId L244-254 · readThread L268-298 · newCommandId L300-303
@@ -84,8 +89,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/
 
-- `core.test.ts` (1781)
-  scheduledTask L1328-1618
+- `core.test.ts` (1812)
+  scheduledTask L1339-1644
 
 ## apps/server/src/mcp/toolkits/device/
 
@@ -97,11 +102,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/environment/
 
-- `handlers.test.ts` (162)
-- `handlers.ts` (104)
-  preferences L12-32 · layer L71-103
-- `tools.ts` (92)
-  EnvironmentToolkit L91
+- `handlers.test.ts` (343)
+- `handlers.ts` (307)
+  preferences L24-44 · McpServerEntry L45-47 · mcpServersView L48-73 · McpValue L75-78 · McpServerInput L79-86 · layer L224-306
+- `tools.ts` (151)
+  EnvironmentToolkit L145-150
 
 ## apps/server/src/mcp/toolkits/feedback/
 
@@ -135,11 +140,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/orchestrator/
 
-- `handlers.ts` (244)
-  layer L243
+- `handlers.ts` (282)
+  layer L281
 - `tools.test.ts` (30) — Oversized page sizes clamp on decode, so the schema has no `maximum`; Codex also drops
-- `tools.ts` (387)
-  OrchestratorToolkit L365-386
+- `tools.ts` (405)
+  OrchestratorToolkit L382-404
 
 ## apps/server/src/mcp/toolkits/preview/
 
@@ -160,19 +165,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/project/
 
-- `handlers.test.ts` (1519) — @effect-diagnostics nodeBuiltinImport:off - a directory junction needs no privilege on Windows.
-- `handlers.ts` (672)
-  projectFailure L55-66 · worktreeCheckHint L68-99 · layer L225-671
-- `tools.ts` (205)
-  ProjectToolkit L196-204
+- `handlers.test.ts` (1676) — @effect-diagnostics nodeBuiltinImport:off - a directory junction needs no privilege on Windows.
+- `handlers.ts` (772)
+  projectFailure L57-68 · worktreeCheckHint L70-101 · layer L227-771
+- `tools.ts` (230)
+  ProjectToolkit L220-229
 
 ## apps/server/src/mcp/toolkits/pullRequests/
 
-- `handlers.test.ts` (2279)
+- `handlers.test.ts` (2308)
   makeProject L71-95 · makeThread L97-115 · makeLink L117-147 · HarnessOptions L149-163
-- `handlers.ts` (1435)
-  ReadCursor L86 · conversationPage L124-165 · checksSummary L167-179 · entryOf L181-209 · pullRequestListPosition L215-219 · listThreadPullRequests L221-251 · projectForPullRequest L253-273 · layer L1434
-- `tools.ts` (904)
+- `handlers.ts` (1442)
+  ReadCursor L86 · conversationPage L124-165 · checksSummary L167-179 · entryOf L181-209 · pullRequestListPosition L215-219 · listThreadPullRequests L221-251 · projectForPullRequest L253-273 · layer L1441
+- `tools.ts` (905)
   PullRequestTargetInput L62-85 · PullRequestTargetInput L86 · PullRequestThreadRequiredError L88-95 · PullRequestLinkFailedError L97-104 · PullRequestUnlinkFailedError L106-113 · PullRequestListFailedError L115-122 · PullRequestProjectNotFoundError L124-131 · PullRequestGuideFailedError L133-140 · PullRequestForgeError L142-149 · PullRequestBranchHasNoneError L151-158 · PullRequestCursorInvalidError L160-167 · PullRequestNothingToDoError L169-176 · PullRequestToolError L178-199 · PullRequestToolError L200 · CHILD_PULL_REQUEST_REPORT_NEXT L210-211 · LinkPullRequestResult L213-217 · LinkPullRequestResult L218 · LinkPullRequestsResult L228-234 · LinkPullRequestsResult L235 · UnlinkPullRequestResult L237-242 · UnlinkPullRequestResult L243 · UnlinkPullRequestsResult L245-256 · UnlinkPullRequestsResult L257 · WatchPullRequestResult L259-270 · WatchPullRequestResult L271 · alreadyEndedWatchNext L273-274 · CHECKS_ALREADY_PASSED_WATCH_NEXT L276-277 · ThreadPullRequestEntry L279-296 · ThreadPullRequestEntry L297 · ListThreadPullRequestsResult L299-310 · +26 more
 
 ## apps/server/src/mcp/toolkits/theme/
