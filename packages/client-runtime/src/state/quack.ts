@@ -142,3 +142,15 @@ export function createQuackEnvironmentAtoms<R, E>(
     ),
   };
 }
+
+/**
+ * The environment that holds a device's Paperi, tasks, calendar and notes: the one chosen in
+ * Settings while it is still connected, otherwise the fallback (the device's own environment).
+ */
+export function resolveQuackEnvironmentId<Id extends string>(
+  chosen: string | null | undefined,
+  connected: ReadonlyArray<Id>,
+  fallback: Id | null,
+): Id | null {
+  return connected.find((id) => id === chosen) ?? fallback;
+}
