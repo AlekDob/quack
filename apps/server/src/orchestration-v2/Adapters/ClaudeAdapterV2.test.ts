@@ -11,6 +11,7 @@ import type {
   ElicitationRequest,
   ElicitationResult,
   Query as ClaudeQuery,
+  SDKControlGetContextUsageResponse,
   SDKMessage,
   SDKResultMessage,
   SDKUserMessage,
@@ -4088,6 +4089,7 @@ describe("ClaudeAdapterV2 background wake turns", () => {
       "mcpServerStatus" | "readMcpResource" | "callMcpTool"
     > &
       Partial<Pick<ClaudeAdapterV2.ClaudeAgentSdkQuerySession, "listPermissionRules">>;
+    readonly contextUsage?: ClaudeAdapterV2.ClaudeAgentSdkQuerySession["contextUsage"];
     readonly environment?: NodeJS.ProcessEnv;
     readonly onSessionInit?: (cwd: string) => Effect.Effect<void>;
     readonly subagentLaunchToolUseId?: string;
@@ -4225,6 +4227,9 @@ describe("ClaudeAdapterV2 background wake turns", () => {
                     }).pipe(Effect.andThen(() => options?.renameSession?.(title) ?? Effect.void)),
                   backgroundTasks: options?.backgroundTasks ?? (() => Effect.succeed(false)),
                   mcpServerStatus: options?.mcp?.mcpServerStatus ?? Effect.succeed([]),
+                  ...(options?.contextUsage === undefined
+                    ? {}
+                    : { contextUsage: options.contextUsage }),
                   readMcpResource: () => Effect.die("unexpected MCP resource read"),
                   callMcpTool: () => Effect.die("unexpected MCP tool call"),
                   mcpAuthenticate: () => Effect.die("unexpected MCP sign-in"),
@@ -4268,6 +4273,9 @@ describe("ClaudeAdapterV2 background wake turns", () => {
                   }).pipe(Effect.andThen(() => options?.renameSession?.(title) ?? Effect.void)),
                 backgroundTasks: options?.backgroundTasks ?? (() => Effect.succeed(false)),
                 mcpServerStatus: options?.mcp?.mcpServerStatus ?? Effect.succeed([]),
+                ...(options?.contextUsage === undefined
+                  ? {}
+                  : { contextUsage: options.contextUsage }),
                 readMcpResource:
                   options?.mcp?.readMcpResource ??
                   (() => Effect.die("unexpected MCP resource read")),
@@ -12107,6 +12115,64 @@ describe("ClaudeAdapterV2 background wake turns", () => {
         ),
         [followUp],
       );
+    }).pipe(
+      Effect.provide(
+        Layer.mergeAll(
+          IdAllocator.layer,
+          McpProviderSessions.layer,
+          NodeServices.layer,
+          NodeCrypto.layer,
+        ),
+      ),
+    ),
+  );
+
+  it.effect("attaches Claude's /context breakdown to the settled turn's usage", () =>
+    Effect.gen(function* () {
+      const harness = yield* makeWakeHarnessWithOptions({
+        contextUsage: Effect.succeed({
+          categories: [
+            { id: "system_prompt", name: "System prompt", tokens: 3_100, color: "", kind: "used" },
+            { id: "messages", name: "Messages", tokens: 900.4, color: "", kind: "used" },
+            { name: "Future row", tokens: 5, color: "", kind: "future" },
+            { id: "free_space", name: "Free space", tokens: 150_000, color: "", kind: "free" },
+          ],
+        } as unknown as SDKControlGetContextUsageResponse),
+      });
+      yield* harness.runtime.startTurn(
+        makeClaudeTestTurnInput({
+          threadId: harness.threadId,
+          providerThread: harness.providerThread,
+          now: yield* DateTime.now,
+          attemptId: RunAttemptId.make("attempt-context-breakdown"),
+          text: "Continue.",
+          attachments: [],
+        }),
+      );
+      const usage = { input_tokens: 10, output_tokens: 1, cache_read_input_tokens: 1_000 };
+      yield* Queue.offer(
+        harness.sdkMessages,
+        usageSnapshotFrame("msg_native", "00000000-0000-4000-8000-000000000690", usage),
+      );
+      yield* Queue.offer(
+        harness.sdkMessages,
+        makeResultFrame({ uuid: "00000000-0000-4000-8000-000000000691", result: "Done." }),
+      );
+      const terminal = yield* Queue.take(harness.terminalReceipts);
+      assert.equal(terminal.status, "completed");
+      const categories = harness.events.flatMap((event) =>
+        event.type === "provider_turn.updated" && event.providerTurn.tokenUsage
+          ? [event.providerTurn.tokenUsage.contextCategories]
+          : [],
+      );
+      assert.deepEqual(categories, [
+        undefined,
+        [
+          { id: "system_prompt", name: "System prompt", tokens: 3_100, kind: "used" },
+          { id: "messages", name: "Messages", tokens: 900, kind: "used" },
+          { id: "free_space", name: "Free space", tokens: 150_000, kind: "free" },
+        ],
+      ]);
     }).pipe(
       Effect.provide(
         Layer.mergeAll(

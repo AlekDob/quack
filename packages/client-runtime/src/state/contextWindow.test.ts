@@ -14,7 +14,11 @@ import {
 import * as DateTime from "effect/DateTime";
 import { describe, expect, it } from "vite-plus/test";
 
-import { compactBeforeSendTokens, deriveContextWindowGauge } from "./contextWindow.ts";
+import {
+  compactBeforeSendTokens,
+  deriveContextBreakdown,
+  deriveContextWindowGauge,
+} from "./contextWindow.ts";
 import type { ThreadStructure } from "./models.ts";
 import { v2Projection } from "./orchestrationV2TestFixtures.ts";
 
@@ -286,5 +290,29 @@ describe("deriveContextWindowGauge", () => {
       tick: null,
       tone: null,
     });
+  });
+});
+
+describe("deriveContextBreakdown", () => {
+  it("orders used rows, then the reserve, then free space, and drops deferred or empty rows", () => {
+    const rows = deriveContextBreakdown([
+      { id: "free_space", name: "Free space", tokens: 50, kind: "free" },
+      { id: "messages", name: "Messages", tokens: 30, kind: "used" },
+      { id: "mcp_tools_deferred", name: "MCP tools (deferred)", tokens: 999, kind: "deferred" },
+      { id: "autocompact_buffer", name: "Autocompact buffer", tokens: 10, kind: "buffer" },
+      { id: "skills", name: "Skills", tokens: 0, kind: "used" },
+      { name: "Something new", tokens: 10, kind: "used" },
+    ]);
+    expect(rows?.map((row) => [row.name, row.group, row.share])).toEqual([
+      ["Messages", "messages", 30],
+      ["Something new", "other", 10],
+      ["Autocompact buffer", "buffer", 10],
+      ["Free space", "free", 50],
+    ]);
+  });
+
+  it("has nothing to show without used rows", () => {
+    expect(deriveContextBreakdown(null)).toBeNull();
+    expect(deriveContextBreakdown([{ name: "Free space", tokens: 10, kind: "free" }])).toBeNull();
   });
 });

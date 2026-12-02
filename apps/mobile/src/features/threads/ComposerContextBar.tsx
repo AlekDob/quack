@@ -1,5 +1,6 @@
 import {
   type ContextWindowSnapshot,
+  deriveContextBreakdown,
   deriveContextWindowGauge,
   formatContextWindowTokens,
 } from "@t3tools/client-runtime/state/context-window";
@@ -11,6 +12,7 @@ import Animated, { FadeIn, FadeOut, ReduceMotion } from "react-native-reanimated
 
 import { AppText as Text } from "../../components/ui/AppText";
 import { useThreadContextWindow } from "../../state/use-thread-detail";
+import { AutoCompactTick, ContextBreakdownList, ContextBreakdownTrack } from "./ContextBreakdown";
 
 const FILL_TONE_CLASS = {
   error: "bg-danger",
@@ -33,9 +35,9 @@ export function ComposerContextBar(props: { readonly threadRef: ScopedThreadRef 
         <Animated.View
           entering={FadeIn.duration(160).reduceMotion(ReduceMotion.System)}
           exiting={FadeOut.duration(120).reduceMotion(ReduceMotion.System)}
-          className="gap-0.5 px-4 pb-2.5 pt-1"
+          className="gap-2 px-4 pb-3 pt-1"
         >
-          <ContextBarDetails usage={usage} used={gauge?.used ?? null} />
+          <ContextBarDetails usage={usage} used={gauge?.used ?? null} tick={gauge?.tick ?? null} />
         </Animated.View>
       ) : null}
       <Pressable
@@ -48,11 +50,14 @@ export function ComposerContextBar(props: { readonly threadRef: ScopedThreadRef 
         onPress={() => setOpen((current) => !current)}
         className="absolute inset-x-5 bottom-0 h-1 justify-end"
       >
-        <View className="h-0.5 overflow-hidden rounded-full bg-border">
-          <View
-            className={`h-full rounded-full ${FILL_TONE_CLASS[gauge?.tone ?? "normal"]}`}
-            style={{ width: `${gauge?.used ?? 0}%` }}
-          />
+        <View className="relative h-0.5 rounded-full bg-border">
+          <View className="absolute inset-0 overflow-hidden rounded-full">
+            <View
+              className={`h-full rounded-full ${FILL_TONE_CLASS[gauge?.tone ?? "normal"]}`}
+              style={{ width: `${gauge?.used ?? 0}%` }}
+            />
+          </View>
+          <AutoCompactTick tick={gauge?.tick ?? null} />
         </View>
       </Pressable>
     </>
@@ -62,6 +67,7 @@ export function ComposerContextBar(props: { readonly threadRef: ScopedThreadRef 
 function ContextBarDetails(props: {
   readonly usage: ContextWindowSnapshot | null;
   readonly used: number | null;
+  readonly tick: number | null;
 }) {
   const gt = useGT();
   if (props.usage === null) {
@@ -72,13 +78,21 @@ function ContextBarDetails(props: {
   const usedTokens = formatContextWindowTokens(props.usage.usedTokens);
   const maxTokens = props.usage.maxTokens ?? null;
   const threshold = props.usage.autoCompactThreshold;
+  const breakdown = deriveContextBreakdown(props.usage.contextCategories);
   return (
     <>
-      <Text className="text-xs font-medium text-foreground">
-        {props.used !== null
-          ? gt`Context: ${{ used: props.used }}% used · ${{ usedTokens }} of ${{ max: formatContextWindowTokens(maxTokens) }} tokens`
-          : gt`Context: ${{ usedTokens }} tokens used`}
-      </Text>
+      <View className="flex-row items-baseline justify-between gap-3">
+        <Text className="text-xs font-medium text-foreground tabular-nums">
+          {maxTokens !== null
+            ? gt`${{ used: usedTokens }} / ${{ max: formatContextWindowTokens(maxTokens) }} tokens`
+            : gt`${{ usedTokens }} tokens used`}
+        </Text>
+        {props.used !== null ? (
+          <Text className="text-xs text-foreground-muted tabular-nums">{`${props.used}%`}</Text>
+        ) : null}
+      </View>
+      <ContextBreakdownTrack rows={breakdown} used={props.used} tick={props.tick} />
+      {breakdown ? <ContextBreakdownList rows={breakdown} /> : null}
       <Text className="text-xs text-foreground-muted">
         {threshold != null && threshold > 0
           ? gt`Compacts automatically at about ${{ tokens: formatContextWindowTokens(threshold) }} tokens.`

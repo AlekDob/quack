@@ -27,6 +27,16 @@ export function isToolLifecycleItemType(value: string): value is ToolLifecycleIt
   return TOOL_LIFECYCLE_ITEM_TYPES.includes(value as ToolLifecycleItemType);
 }
 
+// One row of Claude's /context breakdown. Only Claude reports it; other providers omit it.
+export const ContextUsageCategory = Schema.Struct({
+  // Stable row id such as "messages" or "system_prompt"; absent from older CLIs.
+  id: Schema.optional(TrimmedNonEmptyStringSchema.check(Schema.isMaxLength(64))),
+  name: TrimmedNonEmptyStringSchema.check(Schema.isMaxLength(120)),
+  tokens: NonNegativeInt,
+  kind: Schema.Literals(["used", "free", "buffer", "deferred"]),
+});
+export type ContextUsageCategory = typeof ContextUsageCategory.Type;
+
 export const ThreadTokenUsageSnapshot = Schema.Struct({
   usedTokens: NonNegativeInt,
   totalProcessedTokens: Schema.optional(NonNegativeInt),
@@ -44,6 +54,7 @@ export const ThreadTokenUsageSnapshot = Schema.Struct({
   durationMs: Schema.optional(NonNegativeInt),
   compactsAutomatically: Schema.optional(Schema.Boolean),
   autoCompactThreshold: Schema.optional(PositiveInt),
+  contextCategories: Schema.optional(Schema.Array(ContextUsageCategory)),
   cost: Schema.optional(
     Schema.Struct({
       amount: Schema.Number.check(Schema.isFinite()),

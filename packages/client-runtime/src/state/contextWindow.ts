@@ -1,4 +1,5 @@
 import {
+  type ContextUsageCategory,
   resolveIdleCompaction,
   type ModelSelection,
   type OrchestrationV2ProviderTurn,
@@ -119,6 +120,7 @@ function compactionSnapshot(
     durationMs: null,
     compactsAutomatically: true,
     autoCompactThreshold: null,
+    contextCategories: null,
     cost: null,
     updatedAt,
   };
@@ -183,6 +185,7 @@ export function deriveLatestContextWindowSnapshot(
       durationMs: null,
       compactsAutomatically: true,
       autoCompactThreshold: liveUsage.autoCompactThreshold ?? null,
+      contextCategories: liveUsage.contextCategories ?? null,
       cost: null,
       updatedAt: liveUsage.updatedAt,
     };
@@ -219,6 +222,7 @@ export function deriveLatestContextWindowSnapshot(
       compactsAutomatically: providerUsage.compactsAutomatically ?? null,
       cost: providerUsage.cost ?? null,
       autoCompactThreshold: providerUsage.autoCompactThreshold ?? null,
+      contextCategories: providerUsage.contextCategories ?? null,
       updatedAt: DateTime.formatIso(providerUsageUpdatedAt),
     };
   }
@@ -421,4 +425,85 @@ export function formatContextWindowTokens(value: number | null): string {
     return `${Math.round(value / 1_000)}k`;
   }
   return `${(value / 1_000_000).toFixed(1).replace(/\.0$/, "")}m`;
+}
+
+export type ContextCategoryGroup =
+  | "system"
+  | "tools"
+  | "mcp"
+  | "agents"
+  | "memory"
+  | "skills"
+  | "messages"
+  | "other"
+  | "buffer"
+  | "free";
+
+const CONTEXT_CATEGORY_GROUP_BY_ID: Readonly<Record<string, ContextCategoryGroup>> = {
+  system_prompt: "system",
+  system_tools: "tools",
+  mcp_tools: "mcp",
+  mcp_instructions: "mcp",
+  custom_agents: "agents",
+  memory_files: "memory",
+  skills: "skills",
+  messages: "messages",
+};
+
+/** Mid-tone colours that read on light and dark surfaces alike; web and mobile share them. */
+export const CONTEXT_CATEGORY_COLORS: Readonly<
+  Record<Exclude<ContextCategoryGroup, "buffer" | "free">, string>
+> = {
+  messages: "#6366f1",
+  system: "#64748b",
+  tools: "#8b5cf6",
+  mcp: "#0ea5e9",
+  agents: "#f59e0b",
+  memory: "#10b981",
+  skills: "#ec4899",
+  other: "#a3a3a3",
+};
+
+export interface ContextBreakdownRow {
+  readonly key: string;
+  readonly id: string | null;
+  readonly name: string;
+  readonly tokens: number;
+  readonly group: ContextCategoryGroup;
+  /** Share of the whole window, 0 to 100. */
+  readonly share: number;
+}
+
+function contextCategoryGroup(category: ContextUsageCategory): ContextCategoryGroup {
+  if (category.kind === "free") return "free";
+  if (category.kind === "buffer") return "buffer";
+  return (category.id && CONTEXT_CATEGORY_GROUP_BY_ID[category.id]) || "other";
+}
+
+/**
+ * Claude's /context rows as window segments: what is used, the compaction reserve, then free
+ * space. Deferred tool schemas sit outside the window and empty rows say nothing, so both drop.
+ */
+export function deriveContextBreakdown(
+  categories: ReadonlyArray<ContextUsageCategory> | null | undefined,
+): ReadonlyArray<ContextBreakdownRow> | null {
+  const rows = (categories ?? []).filter((row) => row.kind !== "deferred" && row.tokens > 0);
+  const total = rows.reduce((sum, row) => sum + row.tokens, 0);
+  if (total <= 0 || !rows.some((row) => row.kind === "used")) return null;
+  const order = { used: 0, buffer: 1, free: 2 } as const;
+  return rows
+    .map((row, index) => ({ row, index }))
+    .sort(
+      (a, b) =>
+        order[a.row.kind as keyof typeof order] - order[b.row.kind as keyof typeof order] ||
+        a.index - b.index,
+    )
+    .map(({ row, index }) => ({
+      key: row.id ?? `${row.name}-${index}`,
+      id: row.id ?? null,
+      name: row.name,
+      tokens: row.tokens,
+      group: contextCategoryGroup(row),
+      share: (row.tokens / total) * 100,
+    }));
 }

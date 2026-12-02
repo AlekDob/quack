@@ -63,6 +63,7 @@ import {
   type SpawnOptions as ClaudeSpawnOptions,
   type SpawnedProcess as ClaudeSpawnedProcess,
   type SDKAssistantMessage,
+  type SDKControlGetContextUsageResponse,
   type SDKAPIRetryMessage,
   type SDKMessage,
   type SDKRateLimitInfo,
@@ -143,6 +144,7 @@ import {
   type ProviderThreadId,
   type RunId,
   type ResolvedMcpServer,
+  type ContextUsageCategory,
   type ThreadId,
   resolveIdleCompaction,
   isDelegatedAppThread,
@@ -294,6 +296,31 @@ function claudePromptCacheTtlMs(
 // Below that, Claude compacts 33,000 tokens short of the window: Claude Code 2.1.305's
 // getContextUsage reports a 150,000 window as a 117,000 threshold, for every catalog model.
 const CLAUDE_AUTO_COMPACT_RESERVE_TOKENS = 33_000;
+
+// A /context read runs inside result handling, so a silent CLI must never hold the turn open.
+const CLAUDE_CONTEXT_USAGE_TIMEOUT = Duration.seconds(2);
+const CLAUDE_CONTEXT_USAGE_KINDS = new Set(["used", "free", "buffer", "deferred"]);
+
+function claudeContextCategories(
+  response: SDKControlGetContextUsageResponse,
+): ReadonlyArray<ContextUsageCategory> {
+  return response.categories.flatMap((row) => {
+    const name = row.name.trim();
+    // A later CLI may add kinds; an unknown one would fail the contract.
+    if (name.length === 0 || name.length > 120 || !CLAUDE_CONTEXT_USAGE_KINDS.has(row.kind)) {
+      return [];
+    }
+    const id = row.id?.trim();
+    return [
+      {
+        ...(id ? { id: id.slice(0, 64) } : {}),
+        name,
+        tokens: Number.isFinite(row.tokens) ? Math.max(0, Math.round(row.tokens)) : 0,
+        kind: row.kind,
+      },
+    ];
+  });
+}
 
 // Claude Code's isEnvTruthy.
 function isClaudeEnvTruthy(value: string | undefined): boolean {
@@ -848,6 +875,11 @@ export interface ClaudeAgentSdkQuerySession {
   ) => Effect.Effect<boolean, ClaudeAgentSdkQueryRunnerError>;
   readonly mcpServerStatus: Effect.Effect<
     ReadonlyArray<ClaudeMcpServerStatus>,
+    ClaudeAgentSdkQueryRunnerError
+  >;
+  /** Claude's /context breakdown; optional so test sessions can leave it out. */
+  readonly contextUsage?: Effect.Effect<
+    SDKControlGetContextUsageResponse,
     ClaudeAgentSdkQueryRunnerError
   >;
   readonly readMcpResource: (input: {
@@ -2199,6 +2231,11 @@ export const layerQueryRunner: Layer.Layer<
         mcpServerStatus: Effect.tryPromise({
           try: () => queryRuntime.mcpServerStatus(),
           catch: (cause) => queryRunnerError(cause, "mcpServerStatus"),
+        }),
+        // Summary mode answers from local estimates, without per-row token-count API calls.
+        contextUsage: Effect.tryPromise({
+          try: () => queryRuntime.getContextUsage({ detail: "summary" }),
+          catch: (cause) => queryRunnerError(cause, "getContextUsage"),
         }),
         readMcpResource: ({ server, uri }) =>
           Effect.tryPromise({
@@ -5796,6 +5833,8 @@ interface ActiveClaudeTurnContext {
     usage: ClaudeMessageUsage | null;
   } | null;
   compactionTokens: number | undefined;
+  // The latest /context breakdown, read when a result settles.
+  contextCategories?: ReadonlyArray<ContextUsageCategory>;
   readonly toolCalls: Map<string, ActiveClaudeToolCall>;
   // A successful status can precede the boundary that supplies its token counts.
   compaction: Extract<OrchestrationV2TurnItem, { type: "compaction" }> | null;
@@ -5890,6 +5929,8 @@ interface ClaudeLiveQueryContext {
   readonly launchArgSettings: ClaudeSdkSettings | undefined;
   readonly query: ClaudeAgentSdkQuerySession;
   readonly queryPolicyKey: string;
+  // Set when a /context request times out, so later turns never wait on it again.
+  contextUsageDisabled?: boolean;
   selection: CompiledClaudeModelSelection;
   // A model change made during a turn; applied when the turn settles, before a wake can start.
   pendingSelection: CompiledClaudeModelSelection | undefined;
@@ -7249,6 +7290,10 @@ export const makeClaudeAdapterV2 = Effect.fn("makeClaudeAdapterV2")(function* (
             if (tokenUsage.inputTokens <= 0) return;
             context.compactionTokens = undefined;
           }
+          const tokenUsageWithCategories =
+            context.contextCategories === undefined
+              ? tokenUsage
+              : { ...tokenUsage, contextCategories: context.contextCategories };
           yield* emitProviderEvent({
             type: "provider_turn.updated",
             driver: CLAUDE_PROVIDER,
@@ -7267,7 +7312,7 @@ export const makeClaudeAdapterV2 = Effect.fn("makeClaudeAdapterV2")(function* (
               status: "running",
               startedAt: context.startedAt,
               completedAt: null,
-              tokenUsage,
+              tokenUsage: tokenUsageWithCategories,
               ...(context.executedModel === undefined ? {} : { model: context.executedModel }),
             },
           });
@@ -9578,6 +9623,23 @@ export const makeClaudeAdapterV2 = Effect.fn("makeClaudeAdapterV2")(function* (
         });
 
         /** Claude reports a server that needs a sign-in only in its status, which settles after start. */
+        const readContextCategories = Effect.fnUntraced(function* (
+          liveQuery: ClaudeLiveQueryContext,
+        ) {
+          const read = liveQuery.query.contextUsage;
+          if (read === undefined || liveQuery.contextUsageDisabled === true) return undefined;
+          const response = yield* read.pipe(
+            Effect.map((value): SDKControlGetContextUsageResponse | null => value),
+            Effect.orElseSucceed(() => null),
+            Effect.timeoutOption(CLAUDE_CONTEXT_USAGE_TIMEOUT),
+          );
+          if (Option.isNone(response)) {
+            liveQuery.contextUsageDisabled = true;
+            return undefined;
+          }
+          return response.value === null ? undefined : claudeContextCategories(response.value);
+        });
+
         const announceMcpSignIns = Effect.fn("ClaudeAdapterV2.announceMcpSignIns")(function* (
           liveQuery: ClaudeLiveQueryContext,
           context: ActiveClaudeTurnContext,
@@ -13202,8 +13264,13 @@ export const makeClaudeAdapterV2 = Effect.fn("makeClaudeAdapterV2")(function* (
             if (context === (yield* Ref.get(activeTurn))) {
               yield* announceMcpSignIns(liveQuery, context);
             }
+            const contextCategories = yield* readContextCategories(liveQuery);
+            if (contextCategories !== undefined) context.contextCategories = contextCategories;
             const contextUsage = context.streamUsage?.usage ?? context.compactionTokens;
-            if (resultsReportingNewContextWindow.has(message) && contextUsage !== undefined) {
+            if (
+              (resultsReportingNewContextWindow.has(message) || contextCategories !== undefined) &&
+              contextUsage !== undefined
+            ) {
               yield* emitContextUsage(context, contextUsage);
             }
             const completedAt = yield* DateTime.now;
