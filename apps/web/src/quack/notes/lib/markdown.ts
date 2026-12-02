@@ -9,6 +9,7 @@ export type Inline =
   | { readonly kind: "wiki"; readonly title: string; readonly label: string }
   | { readonly kind: "link"; readonly href: string; readonly label: string }
   | { readonly kind: "mention"; readonly ref: MentionRef; readonly label: string }
+  | { readonly kind: "tag"; readonly tag: string }
   | { readonly kind: "strong" | "em" | "del"; readonly children: readonly Inline[] }
   | { readonly kind: "break" };
 
@@ -39,9 +40,30 @@ export function parseInline(text: string): Inline[] {
   let last = 0;
   for (const match of text.matchAll(INLINE_RE)) {
     const at = match.index ?? 0;
-    if (at > last) out.push({ kind: "text", text: text.slice(last, at) });
+    if (at > last) out.push(...textWithTags(text.slice(last, at), last === 0));
     out.push(...inlineFromMatch(match));
     last = at + match[0].length;
+  }
+  if (last < text.length) out.push(...textWithTags(text.slice(last), last === 0));
+  return out;
+}
+
+// Same rule as TAG_RE: "#" at the start or after a space, so "a#b" and URL anchors stay text.
+const TAG_IN_TEXT = /(^|\s)#([\p{L}][\p{L}\d_-]*)/gu;
+
+/** Plain text with its #tags as tokens; `lineStart`: nothing came before it on the line. */
+function textWithTags(text: string, lineStart: boolean): Inline[] {
+  const out: Inline[] = [];
+  let last = 0;
+  for (const match of text.matchAll(TAG_IN_TEXT)) {
+    const at = match.index ?? 0;
+    const [whole, space = "", tag = ""] = match;
+    // Right after a link or mark ("[x](y)#z") the "#" is glued to it, not a tag.
+    if (at === 0 && !space && !lineStart) continue;
+    if (at + space.length > last)
+      out.push({ kind: "text", text: text.slice(last, at + space.length) });
+    out.push({ kind: "tag", tag });
+    last = at + whole.length;
   }
   if (last < text.length) out.push({ kind: "text", text: text.slice(last) });
   return out;

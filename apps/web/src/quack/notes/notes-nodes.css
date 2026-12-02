@@ -232,6 +232,19 @@
   background: color-mix(in srgb, var(--link) 22%, transparent);
 }
 
+/* An inline #tag reads as a coloured chip; a click searches the vault for it. */
+.quack-notes .node-tag {
+  padding: 0 5px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--tag) 14%, transparent);
+  color: color-mix(in srgb, var(--tag) 75%, var(--ink, currentColor));
+  text-decoration: none;
+}
+
+.quack-notes .node-tag:hover {
+  background: color-mix(in srgb, var(--tag) 24%, transparent);
+}
+
 .quack-notes .picker-option {
   display: flex;
   justify-content: space-between;

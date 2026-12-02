@@ -4,7 +4,7 @@
 // supertag; a click zooms into the linked note as a cross link, so it records where it came from.
 import type { NoteSummary } from "@t3tools/contracts";
 import { useGT } from "gt-react";
-import type { MouseEvent, ReactNode } from "react";
+import type { CSSProperties, MouseEvent, ReactNode } from "react";
 
 import { parseInline, parseMarkdownBlocks, type Inline, type MdBlock } from "./lib/markdown";
 import { mentionHref, parseMentionHref } from "./lib/mentions";
@@ -28,6 +28,13 @@ const targetSearch = (title: string, note: NoteSummary | undefined, embed: boole
     ? noteSearch(note.path, undefined, embed)
     : { create: title, ...(embed ? { embed: true as const } : {}) };
 
+/** A steady hue per tag name, so the same tag has the same colour in every note. */
+function tagColor(tag: string): string {
+  let hash = 0;
+  for (const char of tag.toLowerCase()) hash = (hash * 31 + char.charCodeAt(0)) % 360;
+  return `hsl(${hash} 62% 52%)`;
+}
+
 export function InlineMarkdown({ text }: { readonly text: string }) {
   const { notes, embed } = useNotesContext();
   return <>{renderInline(parseInline(text), notes, embed)}</>;
@@ -47,6 +54,23 @@ function renderInline(
       return (
         <a key={i} href="#" className="node-mention" data-mention={mentionHref(token.ref)}>
           @{token.label}
+        </a>
+      );
+    }
+    if (token.kind === "tag") {
+      return (
+        <a
+          key={i}
+          href={notesHref({
+            view: "search",
+            q: `#${token.tag}`,
+            ...(embed ? { embed: true } : {}),
+          })}
+          className="node-tag"
+          data-tag={token.tag}
+          style={{ "--tag": tagColor(token.tag) } as CSSProperties}
+        >
+          #{token.tag}
         </a>
       );
     }
@@ -89,6 +113,7 @@ function WikiLink(props: {
  */
 export function useLinkClick() {
   const open = useOpenNote();
+  const zoom = useZoomNav();
   const openMention = useOpenMention();
   const { notes, embed } = useNotesContext();
   return (e: MouseEvent) => {
@@ -101,6 +126,17 @@ export function useLinkClick() {
       // The phone shows Notes in a WebView: a chat opened there would be stuck inside it.
       if (!embed) openMention(mention);
       return;
+    }
+    const tag = anchor.dataset.tag;
+    if (tag !== undefined) {
+      e.preventDefault();
+      const search = {
+        view: "search" as const,
+        q: `#${tag}`,
+        ...(embed ? { embed: true as const } : {}),
+      };
+      if (!plainClick(e)) return void window.open(notesHref(search), "_blank", "noopener");
+      return zoom(search, { dir: "in", source: anchor });
     }
     const path = anchor.dataset.wiki;
     if (path === undefined) return;

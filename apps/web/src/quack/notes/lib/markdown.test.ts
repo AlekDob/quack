@@ -77,3 +77,23 @@ describe("helpers", () => {
     expect(isNotesEmbed({ pathname: "/tasks", search: { embed: 1 } })).toBe(false);
   });
 });
+
+describe("inline #tags", () => {
+  it("turns #tags after a space or at the start into tag tokens", () => {
+    expect(parseInline("#idea e [x](https://a.it) #resource")).toEqual([
+      { kind: "tag", tag: "idea" },
+      { kind: "text", text: " e " },
+      { kind: "link", href: "https://a.it", label: "x" },
+      { kind: "text", text: " " },
+      { kind: "tag", tag: "resource" },
+    ]);
+  });
+
+  it("leaves a#b and a # glued to a link as text", () => {
+    expect(parseInline("a#b")).toEqual([{ kind: "text", text: "a#b" }]);
+    expect(parseInline("[x](https://a.it)#z")).toEqual([
+      { kind: "link", href: "https://a.it", label: "x" },
+      { kind: "text", text: "#z" },
+    ]);
+  });
+});

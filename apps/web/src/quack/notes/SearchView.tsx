@@ -22,7 +22,8 @@ export function SearchView({ search }: { readonly search: NotesSearch }) {
   const navigate = useNavigate();
   const q = search.q ?? "";
   const tokens = q.split(/\s+/).filter(Boolean);
-  const tag = tokens.find((t) => SUPERTAGS.some((s) => `#${s}` === t));
+  // Any "#word" filters by that tag (a chip click lands here), the supertags just have buttons.
+  const tag = tokens.find((t) => /^#\p{L}/u.test(t));
   const words = tokens.filter((t) => t !== tag).join(" ");
   const hits = useSearchHits(words, tag?.slice(1));
   const setQ = (value: string) => {
