@@ -2,13 +2,8 @@
 import { useGT } from "gt-react";
 import { useRef, useState, type ReactNode } from "react";
 
-import { useSidebar } from "~/components/ui/sidebar";
 import { cn } from "~/lib/utils";
-import {
-  LIST_HEADER_WIDTH,
-  MIN_LIST_WIDTH,
-  MIN_WEEK_WIDTH,
-} from "@t3tools/shared/planner/plannerWidth";
+import { MIN_LIST_WIDTH, MIN_WEEK_WIDTH } from "@t3tools/shared/planner/plannerWidth";
 import { snapStackedWeek, type StackedWeek } from "@t3tools/shared/planner/stackedWeek";
 
 /**
@@ -35,18 +30,24 @@ export function PlannerLayout(props: {
   readonly onListWidthChange: (width: number) => void;
   readonly weekHidden: boolean;
   readonly wide: boolean;
+  /** Brain's Calendar view: the week alone, full width. */
+  readonly weekOnly: boolean;
 }) {
   const gt = useGT();
   const { wide } = props;
-  // With the sidebar collapsed the page's list header starts after the sidebar
-  // toggle (and the macOS traffic lights), so the column grows to keep its controls.
-  const clearsSidebar = useSidebar().state === "collapsed";
   const container = useRef<HTMLDivElement>(null);
   const listHeaderRow = useRef<HTMLDivElement>(null);
   const [dragWidth, setDragWidth] = useState<number | null>(null);
   const [stacked, setStacked] = useState<StackedWeek>("split");
   const [dragHeight, setDragHeight] = useState<number | null>(null);
 
+  if (props.weekOnly)
+    return (
+      <div className="absolute inset-0 flex min-h-0 flex-col overflow-hidden">
+        {props.weekHeader}
+        <div className="relative min-h-0 flex-1">{props.week}</div>
+      </div>
+    );
   if (wide)
     return (
       <div ref={container} className="absolute inset-0 flex min-h-0">
@@ -57,9 +58,7 @@ export function PlannerLayout(props: {
               ? undefined
               : {
                   width: dragWidth ?? props.listWidth,
-                  minWidth: clearsSidebar
-                    ? `max(${MIN_LIST_WIDTH}px, calc(var(--workspace-titlebar-content-left) + var(--workspace-gutter-end) + ${LIST_HEADER_WIDTH}px))`
-                    : MIN_LIST_WIDTH,
+                  minWidth: MIN_LIST_WIDTH,
                   maxWidth: `calc(100% - ${MIN_WEEK_WIDTH}px)`,
                 }
           }

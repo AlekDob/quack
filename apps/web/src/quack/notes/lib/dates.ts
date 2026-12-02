@@ -26,3 +26,12 @@ export const journalTitle = (path: string, locale: string): string | null =>
     month: "short",
     year: "numeric",
   }) ?? null;
+
+/** "2026-12-02" → "2 dic" in the UI language. */
+export function shortDay(day: string, locale: string): string {
+  const [year, month, date] = day.split("-").map(Number);
+  return new Date(year ?? 0, (month ?? 1) - 1, date ?? 1).toLocaleDateString(locale, {
+    day: "numeric",
+    month: "short",
+  });
+}

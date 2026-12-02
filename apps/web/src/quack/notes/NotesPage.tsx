@@ -1,12 +1,22 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // /notes: Alek Notes inside Quack. The journal, a note, search and the graph share one scrolling
-// sheet; the same page runs in the iPhone app's WebView with ?embed=1 (no app sidebar).
+// sheet; the same page runs in the iPhone app's WebView with ?embed=1 (no app sidebar). Task and
+// Calendar are the planner, shown here because tasks are notes.
 import { getRouteApi } from "@tanstack/react-router";
 import { useGT } from "gt-react";
-import { CalendarDaysIcon, SearchIcon, WaypointsIcon } from "lucide-react";
+import {
+  CalendarDaysIcon,
+  CalendarRangeIcon,
+  ListChecksIcon,
+  SearchIcon,
+  WaypointsIcon,
+} from "lucide-react";
 import { useEffect, useRef, type ReactNode } from "react";
 
 import { SidebarInset } from "~/components/ui/sidebar";
+import { WorkspacePageHeader } from "~/components/WorkspacePageHeader";
+import { isElectron } from "~/env";
+import { PlannerView } from "../planner/ui/PlannerView";
 import { QuackServerNotice } from "../QuackServerNotice";
 import { useQuackEnvironmentId, useUnreachableQuackServer } from "../state";
 import { GraphView } from "./GraphView";
@@ -29,6 +39,13 @@ const route = getRouteApi("/_chat/notes");
 export function NotesPage() {
   const search = route.useSearch();
   const embed = search.embed === true;
+  const view = notesViewOf(search);
+  if (view === "tasks" || view === "calendar")
+    return (
+      <SidebarInset className="h-dvh min-h-0 overflow-hidden overscroll-y-none">
+        <PlannerShell view={view} />
+      </SidebarInset>
+    );
   const content = <NotesShell search={search} />;
   if (embed) return <div className="h-dvh min-h-0 bg-background">{content}</div>;
   return <SidebarInset className="h-dvh min-h-0 overflow-hidden">{content}</SidebarInset>;
@@ -96,13 +113,47 @@ function ShellWithData(props: {
   );
 }
 
-/** Journal, Search, Graph: a row on a wide sheet, a floating dock on a phone (notes.css). */
+/** Task and Calendar: the planner under a title bar row that holds Brain's dock. */
+function PlannerShell({ view }: { readonly view: "tasks" | "calendar" }) {
+  return (
+    <div className="flex min-h-0 flex-1 flex-col bg-background">
+      <WorkspacePageHeader electron={isElectron} className="justify-end border-b border-border">
+        <div className="quack-notes planner-nav">
+          <NotesNav view={view} embed={false} />
+        </div>
+      </WorkspacePageHeader>
+      <PlannerView weekOnly={view === "calendar"} />
+    </div>
+  );
+}
+
+type NavItem = readonly [NotesView, NotesSearch, string, ReactNode];
+
+/** Journal, Task, Calendar, Search, Graph: a row on a wide sheet, a floating dock on a phone. */
 function NotesNav({ view, embed }: { readonly view: NotesView; readonly embed: boolean }) {
   const gt = useGT();
   const zoom = useZoomNav();
   const flag = embed ? { embed: true as const } : {};
-  const items: ReadonlyArray<readonly [NotesView, NotesSearch, string, ReactNode]> = [
+  // The iPhone app shows its own Tasks and Calendar next to the WebView.
+  const planner: ReadonlyArray<NavItem> = embed
+    ? []
+    : [
+        [
+          "tasks",
+          { view: "tasks" },
+          gt({ context: "Brain view: the to-do list" })`Tasks`,
+          <ListChecksIcon key="t" />,
+        ],
+        [
+          "calendar",
+          { view: "calendar" },
+          gt({ context: "Brain view: the week calendar of the tasks" })`Calendar`,
+          <CalendarRangeIcon key="c" />,
+        ],
+      ];
+  const items: ReadonlyArray<NavItem> = [
     ["journals", flag, gt`Journal`, <CalendarDaysIcon key="j" />],
+    ...planner,
     ["search", { view: "search", ...flag }, gt`Search`, <SearchIcon key="s" />],
     ["graph", { view: "graph", ...flag }, gt`Graph`, <WaypointsIcon key="g" />],
   ];

@@ -22,6 +22,7 @@ import { DescriptionField } from "./DescriptionField.tsx";
 import { FloatingWindow } from "./FloatingWindow.tsx";
 import { IconAction } from "./IconAction.tsx";
 import { usePlanner } from "./plannerContext.ts";
+import { useOpenTaskNote } from "./openTaskNote.ts";
 import { ProjectChip } from "./ProjectChip.tsx";
 import { ScheduleTable } from "./ScheduleTable.tsx";
 import { AddToQueueAction, isFinished, TaskStateActions } from "./TaskRow.tsx";
@@ -82,6 +83,7 @@ function TaskDetailWindow(
 ) {
   const gt = useGT();
   const { store, windows, projects, preferences, today } = usePlanner();
+  const openNote = useOpenTaskNote();
   const window = props.window;
   const viewMode = window.kind === "detail" ? window.viewMode : "description";
   const task = props.snapshot.view.tasks.get(props.taskId);
@@ -159,6 +161,9 @@ function TaskDetailWindow(
                 }}
               >
                 {gt`Open full screen`}
+              </MenuItem>
+              <MenuItem disabled={!task?.notePath} onClick={() => task && openNote(task)}>
+                {gt`Open note`}
               </MenuItem>
               <MenuSeparator />
               {task && isFinished(task) ? (

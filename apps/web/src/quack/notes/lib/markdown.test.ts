@@ -73,6 +73,8 @@ describe("helpers", () => {
     expect(search).toEqual({ path: "Daily/2026-12-01.md", b: "0.1", embed: true });
     expect(notesViewOf(search)).toBe("note");
     expect(notesViewOf({ view: "graph" })).toBe("graph");
+    expect(notesViewOf(validateNotesSearch({ view: "tasks" }))).toBe("tasks");
+    expect(notesViewOf({ view: "calendar", embed: true })).toBe("journals");
     expect(isNotesEmbed({ pathname: "/notes", search: { embed: "1" } })).toBe(true);
     expect(isNotesEmbed({ pathname: "/tasks", search: { embed: 1 } })).toBe(false);
   });

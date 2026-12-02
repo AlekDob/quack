@@ -1,6 +1,7 @@
 // Ported from Alek Notes (src/lib/spatial.ts). Every block has a stable address in the URL (?b=0.2):
 // the real hierarchy is the nesting of blocks inside a note. [[links]] and backlinks are not parents.
 import { noteLinks } from "@t3tools/contracts";
+import { withoutTaskMarker } from "@t3tools/shared/quackTaskBlocks";
 
 import { parseBlocks, subtreeEnd, type Block } from "./blocks";
 import { parseFrontmatter } from "./frontmatter";
@@ -60,7 +61,7 @@ export function blockAncestors(blocks: readonly Block[], index: number): number[
 
 /** Short plain label for a block: no markdown, no [[ ]], about 40 characters. */
 export function blockLabel(text: string, empty: string): string {
-  const plain = text
+  const plain = withoutTaskMarker(text)
     .replace(/^\[[ xX]\]\s+/, "")
     .replace(
       /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g,

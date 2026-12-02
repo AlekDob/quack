@@ -1,6 +1,7 @@
 // Ported from Alek Notes (src/lib/blocks.ts). A Logseq-style outliner over plain markdown: every
 // list item is a nestable block, everything else (headings, paragraphs, code) stays one "raw" block.
 // Untouched blocks serialize back byte for byte, so agents' notes are never reformatted.
+import { splitTaskMarker } from "@t3tools/shared/quackTaskBlocks";
 
 const ITEM_RE = /^(\s*)([-*+]|\d+[.)])\s(.*)$/;
 const FENCE_RE = /^\s*(```|~~~)/;
@@ -108,10 +109,13 @@ export function updateText(blocks: readonly Block[], id: string, text: string): 
 export function splitBlock(blocks: readonly Block[], index: number, caret: number): Edit {
   const block = blocks[index];
   if (!block) return { blocks: [...blocks], focus: null };
+  // The hidden task marker stays with the block that owns the task, wherever the caret is.
+  const [text, marker] = splitTaskMarker(block.text);
+  const at = Math.min(caret, text.length);
   const depth = hasChildren(blocks, index) ? block.depth + 1 : block.depth;
-  const next = makeItem(depth, block.text.slice(caret).trimStart());
+  const next = makeItem(depth, text.slice(at).trimStart());
   const out = [...blocks];
-  out.splice(index, 1, { ...block, text: block.text.slice(0, caret) }, next);
+  out.splice(index, 1, { ...block, text: text.slice(0, at) + marker }, next);
   return { blocks: out, focus: { id: next.id, caret: 0 } };
 }
 
@@ -121,8 +125,9 @@ export function joinWithPrevious(blocks: readonly Block[], index: number): Edit 
   const block = blocks[index];
   if (!block || prev?.kind !== "item") return null;
   const out = blocks.filter((_, i) => i !== index);
-  out[index - 1] = { ...prev, text: prev.text + block.text };
-  return { blocks: out, focus: { id: prev.id, caret: prev.text.length } };
+  const [text, marker] = splitTaskMarker(prev.text);
+  out[index - 1] = { ...prev, text: text + block.text + marker };
+  return { blocks: out, focus: { id: prev.id, caret: text.length } };
 }
 
 /** New top-level block, before a trailing blank line so no gap is added. */
@@ -152,4 +157,23 @@ export function hiddenIds(blocks: readonly Block[], collapsed: ReadonlySet<strin
     for (let j = i + 1; j < end; j++) hidden.add(blocks[j]?.id ?? "");
   });
   return hidden;
+}
+
+/**
+ * The blocks of `content` (rewritten by the server), keeping the ids of the blocks that stayed in
+ * place so focus and folding survive. Same count: by position; else by equal text at the same
+ * distance from the start or the end.
+ */
+export function adoptBlocks(old: readonly Block[], content: string): Block[] {
+  const next = parseBlocks(content);
+  const shift = next.length - old.length;
+  return next.map((block, i) => {
+    const same =
+      shift === 0
+        ? old[i]
+        : [old[i], old[i - shift]].find(
+            (each) => each?.text === block.text && each.kind === block.kind,
+          );
+    return same ? { ...block, id: same.id } : block;
+  });
 }

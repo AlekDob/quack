@@ -86,19 +86,11 @@ export function ListHeader(
     readonly selected: readonly PlannerTask[];
     readonly queueDate: string | null;
     readonly onMoveUnder: () => void;
-    /** Left of the week in the title bar row; off when stacked under the week. */
-    readonly titleBar: boolean;
   },
 ) {
   const { kind } = usePlanner();
-  const weekBeside = props.canHideWeek && !props.weekHidden;
   return (
-    <PlannerHeader
-      titleBar={props.titleBar}
-      clearCollapsedSidebar={props.titleBar}
-      reserveNativeControls={props.titleBar && !weekBeside}
-      className={TASKS_HEADER_CONTAINER_CLASS}
-    >
+    <PlannerHeader className={TASKS_HEADER_CONTAINER_CLASS}>
       {props.selectMode ? (
         <BulkActions
           selected={props.selected}

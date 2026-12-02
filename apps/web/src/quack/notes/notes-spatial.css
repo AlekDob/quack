@@ -483,3 +483,17 @@ html[data-nav="out"]::view-transition-new(root) {
 .quack-notes:has(:is(input, textarea):focus) .dock {
   display: none;
 }
+
+/* ---------- Task and Calendar: the dock sits in the title bar row above the planner ---------- */
+
+.quack-notes.planner-nav {
+  container: none;
+  height: auto;
+  overflow: visible;
+  background: transparent;
+}
+
+.quack-notes.planner-nav .dock {
+  position: static;
+  padding: 0;
+}

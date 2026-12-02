@@ -6,7 +6,6 @@ import { useGT } from "gt-react";
 import { useLayoutEffect, useState } from "react";
 
 import { Skeleton } from "~/components/ui/skeleton";
-import { SidebarInset } from "~/components/ui/sidebar";
 import { observeResize } from "~/lib/observeResize";
 import { useEnvironments } from "~/state/environments";
 import { useProjects } from "~/state/entities";
@@ -52,11 +51,10 @@ function PlannerSkeleton() {
 }
 
 /**
- * /tasks: the person's tasks and routines with the week beside them, or on
- * top on a narrow window. It has no page header: the list and week headers
- * are the title bar row.
+ * Brain's Task view: the person's tasks and routines with the week beside them, or on top on a
+ * narrow window. `weekOnly` is the Calendar view: the week alone. Brain's header is the title bar.
  */
-export function PlannerView() {
+export function PlannerView({ weekOnly = false }: { readonly weekOnly?: boolean }) {
   const environmentId = useQuackEnvironmentId();
   const unreachable = useUnreachableQuackServer();
   const projects = usePlannerProjects(environmentId);
@@ -74,24 +72,23 @@ export function PlannerView() {
     });
   }, [plannerElement]);
   return (
-    <SidebarInset className="h-dvh min-h-0 overflow-hidden overscroll-y-none">
-      <div ref={setPlannerElement} className="relative min-h-0 flex-1 bg-background">
-        {unreachable ? (
-          <QuackServerNotice server={unreachable} />
-        ) : environmentId === null ? (
-          <PlannerSkeleton />
-        ) : plannerWidth === null ? null : (
-          <PlannerBody
-            key={environmentId}
-            environmentId={environmentId}
-            wide={plannerIsWide(plannerWidth)}
-            plannerRoot={plannerElement}
-            projects={projects}
-            kind={kind}
-            onKindChange={setKind}
-          />
-        )}
-      </div>
-    </SidebarInset>
+    <div ref={setPlannerElement} className="relative min-h-0 flex-1 bg-background">
+      {unreachable ? (
+        <QuackServerNotice server={unreachable} />
+      ) : environmentId === null ? (
+        <PlannerSkeleton />
+      ) : plannerWidth === null ? null : (
+        <PlannerBody
+          key={environmentId}
+          environmentId={environmentId}
+          wide={plannerIsWide(plannerWidth)}
+          plannerRoot={plannerElement}
+          projects={projects}
+          kind={kind}
+          onKindChange={setKind}
+          weekOnly={weekOnly}
+        />
+      )}
+    </div>
   );
 }

@@ -36,14 +36,8 @@ import { PlannerSettings } from "./PlannerSettings.tsx";
 export type WeekNavigation = "previous-week" | "previous-day" | "today" | "next-day" | "next-week";
 type Weekday = 0 | 1 | 2 | 3 | 4 | 5 | 6;
 
-/** The week header's frame: the title bar row's right half, or its first row when stacked. */
-const headerFrame = (leftEdge: boolean) => ({
-  titleBar: true,
-  clearCollapsedSidebar: leftEdge,
-  reserveNativeControls: true,
-  // A container, so the day steps give way when its full row does not fit.
-  className: "@container justify-between",
-});
+/** The week header's frame. A container, so the day steps give way when its full row does not fit. */
+const HEADER_CLASS = "@container justify-between";
 
 function CopyPopover(props: {
   readonly disabled: boolean;
@@ -125,7 +119,6 @@ function CopyPopover(props: {
 
 /** The week header in selection mode: Move, Copy and Delete for the selected entries. */
 function SelectionHeader(props: {
-  readonly leftEdge: boolean;
   readonly selectedCount: number;
   readonly onExit: () => void;
   readonly onMoveSelected: (date: string) => void;
@@ -138,7 +131,7 @@ function SelectionHeader(props: {
   const weekStartsOn = preferences.weekStartDay as Weekday;
   const none = props.selectedCount === 0;
   return (
-    <PlannerHeader {...headerFrame(props.leftEdge)}>
+    <PlannerHeader className={HEADER_CLASS}>
       <h2 className="text-sm font-semibold text-foreground">
         {gt({ context: "heading of the selected entries" })`Selected`}{" "}
         <span className="font-medium text-muted-foreground tabular-nums">
@@ -287,8 +280,6 @@ export function WeekHeader(props: {
   readonly onMoveSelected: (date: string) => void;
   readonly onCopySelected: (dates: readonly string[], at: "top" | "bottom") => void;
   readonly onDeleteSelected: () => void;
-  /** Stacked: the planner's first row, so it clears the collapsed sidebar. */
-  readonly leftEdge: boolean;
 }) {
   const gt = useGT();
   const locale = useLocale();
@@ -296,7 +287,6 @@ export function WeekHeader(props: {
   if (props.selectionMode)
     return (
       <SelectionHeader
-        leftEdge={props.leftEdge}
         selectedCount={props.selectedCount}
         onExit={() => props.onSelectionModeChange(false)}
         onMoveSelected={props.onMoveSelected}
@@ -316,7 +306,7 @@ export function WeekHeader(props: {
     </IconAction>
   );
   return (
-    <PlannerHeader {...headerFrame(props.leftEdge)}>
+    <PlannerHeader className={HEADER_CLASS}>
       <h2 className="truncate text-sm font-semibold text-foreground">
         {first.toLocaleDateString(locale, { month: "long" })}{" "}
         <span className="text-muted-foreground">{first.getFullYear()}</span>

@@ -60,7 +60,7 @@ function JournalDay({ summary }: { readonly summary: NoteSummary }) {
 function JournalEditor({ note }: { readonly note: Note }) {
   const locale = useLocale();
   const { embed } = useNotesContext();
-  const { content, updateContent } = useNoteBody(note.path, note.body);
+  const { content, updateContent } = useNoteBody(note.path, note);
   const zoom = useZoomNav();
   const date = journalTitle(note.path, locale) ?? note.title;
   const search = noteSearch(note.path, undefined, embed);

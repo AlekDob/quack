@@ -1,11 +1,22 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // Ported from Alek Notes (BlockEditor.tsx): the Logseq-style block editor. It parses once on mount
-// (the parent keys it by note), then every edit serializes the markdown back and passes it up.
+// (the parent keys it by note), then every edit serializes the markdown back and passes it up; a
+// `content` it did not pass up (the server marked a #task block) is merged into the parsed blocks.
 import { useGT } from "gt-react";
-import { useState, type KeyboardEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type Dispatch,
+  type KeyboardEvent,
+  type RefObject,
+  type SetStateAction,
+} from "react";
 
 import { BlockRow } from "./BlockRow";
 import {
+  adoptBlocks,
   appendItem,
   hasChildren,
   hiddenIds,
@@ -20,6 +31,7 @@ import {
   type Block,
   type Edit,
 } from "./lib/blocks";
+import { shiftCaret } from "./lib/rebase";
 import { addressMap, indexOfAddress } from "./lib/spatial";
 
 type Focus = Edit["focus"];
@@ -62,12 +74,20 @@ export function BlockEditor({ content, onChange, title, zoom, onZoom }: Props) {
   // The zoomed block stays open: folding it would leave an empty page.
   const hidden = hiddenIds(blocks, new Set([...collapsed].filter((id) => id !== rootId)));
 
+  // The content this editor last passed up: any other `content` was rewritten by the server.
+  const emittedRef = useRef(content);
+  const latestRef = useRef<readonly Block[]>(blocks);
   function commit(next: Block[], nextFocus: Focus = focus) {
+    latestRef.current = next;
     setBlocks(next);
     setFocus(nextFocus);
-    onChange(serializeBlocks(next));
+    emittedRef.current = serializeBlocks(next);
+    onChange(emittedRef.current);
   }
-  const onKey = blockKeys(blocks, hidden, view, commit, setFocus);
+  useServerContent({ content, emittedRef, latestRef, focusId: focus?.id, setBlocks });
+  // Built on key press, not in render: `commit` writes the refs that track the server's content.
+  const onKey = (e: KeyboardEvent<HTMLTextAreaElement>, i: number) =>
+    blockKeys(blocks, hidden, view, commit, setFocus)(e, i);
   const focused = blocks.find((b) => b.id === focus?.id);
 
   // A phone keyboard has no Tab: indent and outdent come from the bar above it.
@@ -213,4 +233,40 @@ function keyEdit(
   const atStart = el.selectionStart === 0 && el.selectionEnd === 0;
   if (e.key === "Backspace" && atStart && !isRoot) return joinWithPrevious(blocks, i);
   return undefined;
+}
+
+/**
+ * Takes in content the server rewrote (a #task block got its marker, the planner ticked a task)
+ * without remounting: blocks keep their ids, and the caret in the open block moves with its text.
+ */
+function useServerContent(input: {
+  readonly content: string;
+  readonly emittedRef: RefObject<string>;
+  readonly latestRef: RefObject<readonly Block[]>;
+  readonly focusId: string | undefined;
+  readonly setBlocks: Dispatch<SetStateAction<Block[]>>;
+}) {
+  const { content, emittedRef, latestRef, focusId, setBlocks } = input;
+  const caretRef = useRef<number | null>(null);
+  // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- adopts the server's rewrite of this note into the parsed blocks
+  useEffect(() => {
+    if (content === emittedRef.current) return;
+    emittedRef.current = content;
+    const next = adoptBlocks(latestRef.current, content);
+    const before = latestRef.current.find((block) => block.id === focusId)?.text;
+    const after = next.find((block) => block.id === focusId)?.text;
+    const input = document.activeElement;
+    const at = input instanceof HTMLTextAreaElement ? input.selectionStart : 0;
+    if (before !== undefined && after !== undefined && before !== after)
+      caretRef.current = shiftCaret(before, after, at);
+    latestRef.current = next;
+    setBlocks(next);
+  }, [content, emittedRef, latestRef, focusId, setBlocks]);
+  // oxlint-disable-next-line t3code/no-unreasoned-state-sync -- puts the caret back after React replaced the open textarea's value
+  useLayoutEffect(() => {
+    const input = document.activeElement;
+    if (caretRef.current !== null && input instanceof HTMLTextAreaElement)
+      input.setSelectionRange(caretRef.current, caretRef.current);
+    caretRef.current = null;
+  });
 }

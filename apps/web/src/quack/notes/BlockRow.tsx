@@ -1,6 +1,12 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // Ported from Alek Notes (BlockRow.tsx): one block of the outliner. Tapping the text edits it,
-// the bullet zooms into it (Logseq), the chevron folds its children on a desktop.
+// the bullet zooms into it (Logseq), the chevron folds its children on a desktop. A #task block is a
+// planner task: a checkbox instead of the bullet, its fields under it, its `^t-` marker hidden.
+import {
+  parseTaskBlock,
+  splitTaskMarker,
+  withoutTaskMarker,
+} from "@t3tools/shared/quackTaskBlocks";
 import { useGT } from "gt-react";
 import { useLayoutEffect, useRef, type CSSProperties, type KeyboardEvent } from "react";
 
@@ -13,6 +19,7 @@ import { InlineMarkdown, MarkdownPreview, useLinkClick, useOpenNote } from "./Ma
 import { NodeDot } from "./NodeParts";
 import { findByTitle } from "./notesData";
 import { useNotesContext } from "./notesContext";
+import { TaskFields } from "./TaskFields";
 
 export interface BlockRowProps {
   readonly block: Block;
@@ -38,10 +45,11 @@ export interface BlockRowProps {
 const TASK_RE = /^\[( |x|X)\]\s/;
 
 export function BlockRow(props: BlockRowProps) {
-  const gt = useGT();
   const { block } = props;
   if (block.kind === "raw") return <RawBlock {...props} />;
   const task = TASK_RE.exec(block.text);
+  const linked = parseTaskBlock(block.text);
+  const typed = linked?.tagged === true;
   // The open block is the title: no bullet, you are already "inside" it. --indent draws the
   // parents' guide lines and places the active block's elbow (notes.css).
   const node = props.root
@@ -58,36 +66,85 @@ export function BlockRow(props: BlockRowProps) {
           <NodeDot type={blockType(block.text)} />
         </span>
       ) : (
-        <BlockHandles {...props} />
+        <BlockHandles {...props} bullet={!typed} />
       )}
-      {task ? (
-        <label className="task-hit">
-          <input
-            type="checkbox"
-            className="task"
-            checked={task[1] !== " "}
-            aria-label={gt`Done`}
-            onChange={(e) =>
-              props.onText(block.text.replace(TASK_RE, e.target.checked ? "[x] " : "[ ] "))
-            }
-          />
-        </label>
-      ) : null}
-      {props.focus !== null ? (
-        <BlockInput {...props} />
-      ) : (
-        <InlineText
-          text={task ? block.text.replace(TASK_RE, "") : block.text}
+      {task || typed ? (
+        <TaskCheckbox
+          text={block.text}
           done={!!task && task[1] !== " "}
-          onEdit={() => props.onFocus(block.text.length)}
+          typed={typed}
+          onText={props.onText}
         />
+      ) : null}
+      {typed && linked.id !== null ? (
+        <div className="task-body">
+          <BlockText {...props} task={task} />
+          <TaskFields id={linked.id} />
+        </div>
+      ) : (
+        <BlockText {...props} task={task} />
       )}
     </div>
   );
 }
 
-/** Chevron (fold, desktop only) and bullet (zoom into the block). */
-function BlockHandles({ block, parent, onToggle, onZoom }: BlockRowProps) {
+/** The textarea while editing, else the rendered text; the task marker never shows. */
+function BlockText(props: BlockRowProps & { readonly task: RegExpExecArray | null }) {
+  const { block, task } = props;
+  if (props.focus !== null) {
+    // The marker sits at the end of the line: hiding it leaves every caret offset as it is.
+    const [text, marker] = splitTaskMarker(block.text);
+    if (!marker) return <BlockInput {...props} />;
+    return (
+      <BlockInput
+        {...props}
+        block={{ ...block, text }}
+        onText={(next) => props.onText(next + marker)}
+      />
+    );
+  }
+  return (
+    <InlineText
+      text={withoutTaskMarker(task ? block.text.replace(TASK_RE, "") : block.text)}
+      done={!!task && task[1] !== " "}
+      onEdit={() => props.onFocus(block.text.length)}
+    />
+  );
+}
+
+/** `[ ]` / `[x]` in the block text; a #task block without one gets it on the first tick. */
+function TaskCheckbox(props: {
+  readonly text: string;
+  readonly done: boolean;
+  readonly typed: boolean;
+  readonly onText: (text: string) => void;
+}) {
+  const gt = useGT();
+  const toggle = (checked: boolean) => {
+    const box = checked ? "[x] " : "[ ] ";
+    props.onText(TASK_RE.test(props.text) ? props.text.replace(TASK_RE, box) : box + props.text);
+  };
+  return (
+    <label className="task-hit">
+      <input
+        type="checkbox"
+        className={`task${props.typed ? " typed" : ""}`}
+        checked={props.done}
+        aria-label={gt`Done`}
+        onChange={(e) => toggle(e.target.checked)}
+      />
+    </label>
+  );
+}
+
+/** Chevron (fold, desktop only) and bullet (zoom into the block); a task block has no bullet. */
+function BlockHandles({
+  block,
+  parent,
+  onToggle,
+  onZoom,
+  bullet,
+}: BlockRowProps & { readonly bullet: boolean }) {
   const gt = useGT();
   const open = useOpenNote();
   const { notes } = useNotesContext();
@@ -109,20 +166,24 @@ function BlockHandles({ block, parent, onToggle, onZoom }: BlockRowProps) {
           onClick={onToggle}
         />
       ) : null}
-      <button
-        type="button"
-        className={`bullet${parent === "closed" ? " closed" : ""}${linkTitle ? " link-only" : ""}`}
-        {...dotProps(style)}
-        aria-label={
-          linkTitle
-            ? gt`Open note${{ kind }}: ${{ title: linkTitle }}`
-            : gt`Open block${{ kind }}: ${{ title: blockLabel(block.text, gt`Empty block`) }}`
-        }
-        onClick={(e) => {
-          if (linkTitle) return open(linkTitle, linked, e.currentTarget, e);
-          onZoom(e.currentTarget.parentElement?.querySelector(".block-text, .block-input") ?? null);
-        }}
-      />
+      {bullet ? (
+        <button
+          type="button"
+          className={`bullet${parent === "closed" ? " closed" : ""}${linkTitle ? " link-only" : ""}`}
+          {...dotProps(style)}
+          aria-label={
+            linkTitle
+              ? gt`Open note${{ kind }}: ${{ title: linkTitle }}`
+              : gt`Open block${{ kind }}: ${{ title: blockLabel(block.text, gt`Empty block`) }}`
+          }
+          onClick={(e) => {
+            if (linkTitle) return open(linkTitle, linked, e.currentTarget, e);
+            onZoom(
+              e.currentTarget.parentElement?.querySelector(".block-text, .block-input") ?? null,
+            );
+          }}
+        />
+      ) : null}
     </>
   );
 }

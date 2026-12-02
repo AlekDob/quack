@@ -16,6 +16,7 @@
   --danger: var(--color-destructive);
   --link: var(--color-primary);
   --notes-bullet: #9fb3c8;
+  --task: #dc2626;
   --halo: color-mix(in srgb, var(--notes-bullet) 30%, transparent);
   --guide: var(--color-border);
   --radius: 8px;
@@ -308,6 +309,52 @@
 .quack-notes .task {
   margin: 0 4px 0 0;
   accent-color: var(--ink);
+}
+
+/* A #task block is a planner task: its checkbox carries the Task colour. */
+.quack-notes .task.typed {
+  accent-color: var(--task);
+}
+
+/* A #task block: its text, then a row of field chips (calendar day, due date, status). */
+.quack-notes .task-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.quack-notes .task-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 2px 4px;
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+
+.quack-notes .task-field {
+  position: relative;
+  padding: 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.quack-notes .task-field b {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.quack-notes .task-field.late b {
+  color: var(--task);
+}
+
+/* The native date input covers the chip: a click opens its picker. */
+.quack-notes .task-field input[type="date"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
 }
 
 .quack-notes .block-text,

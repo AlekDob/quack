@@ -19,6 +19,7 @@ import { Breadcrumb, NodeDot, NoteMenu, OriginLink } from "./NodeParts";
 import { findByTitle, useNote } from "./notesData";
 import { useNotesContext } from "./notesContext";
 import { NotePageSkeleton } from "./Skeletons";
+import { TaskControl } from "./TaskControl";
 import { useNoteBody } from "./useNoteBody";
 import { useZoomNav } from "./zoom";
 
@@ -59,10 +60,7 @@ function NoteSheet(props: {
   const locale = useLocale();
   const [markdown, setMarkdown] = useState(false);
   const [rev, setRev] = useState(0);
-  const { body, content, status, autosave, update, updateContent } = useNoteBody(
-    note.path,
-    note.body,
-  );
+  const { body, content, status, autosave, update, updateContent } = useNoteBody(note.path, note);
   const place = useNotePlace(note, body, props.zoom, asSupertag(props.summary.tags));
   const zoomNav = useZoomNav();
   const { embed } = useNotesContext();
@@ -109,6 +107,7 @@ function NoteSheet(props: {
           </header>
         ) : null}
         {!place.zoomed ? <p className="note-meta status">{status || actions.error}</p> : null}
+        {!place.zoomed ? <TaskControl body={body} onChange={update} /> : null}
         {markdown && !place.zoomed ? (
           <textarea
             className="editor"

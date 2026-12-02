@@ -26,3 +26,25 @@ export function withContent(body: string, content: string): string {
   const { lines } = parseFrontmatter(body);
   return lines ? joinFrontmatter(lines, content) : content;
 }
+
+const PROP_RE = /^([A-Za-zÀ-ÿ0-9_-]+):\s?(.*)$/;
+const unquote = (value: string) => value.trim().replace(/^(["'])(.*)\1$/, "$2");
+
+/** The frontmatter's `key: value` lines, keys in lower case. */
+export function readProps(body: string): Readonly<Record<string, string>> {
+  const props: Record<string, string> = {};
+  for (const line of parseFrontmatter(body).lines ?? []) {
+    const match = PROP_RE.exec(line);
+    if (match) props[match[1]!.toLowerCase()] = unquote(match[2]!);
+  }
+  return props;
+}
+
+/** Sets `key: value` in the frontmatter (an empty value removes the line). */
+export function setProp(body: string, key: string, value: string): string {
+  const { lines, content } = parseFrontmatter(body);
+  const kept = (lines ?? []).filter((line) => PROP_RE.exec(line)?.[1]?.toLowerCase() !== key);
+  const at = (lines ?? []).findIndex((line) => PROP_RE.exec(line)?.[1]?.toLowerCase() === key);
+  if (value !== "") kept.splice(at < 0 ? kept.length : at, 0, `${key}: ${value}`);
+  return joinFrontmatter(kept, content);
+}
