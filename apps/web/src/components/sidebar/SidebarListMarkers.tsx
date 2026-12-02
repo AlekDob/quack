@@ -1,3 +1,4 @@
+import { AlarmClockIcon, CircleCheckIcon, CircleDashedIcon } from "lucide-react";
 import { CollapsibleSectionHeader } from "../ui/collapsible-section-header";
 import { useSortable } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
@@ -110,6 +111,13 @@ export function SidebarDragBoundary(props: {
   );
 }
 
+// Each shelf reuses its thread status colour and icon so the sections read apart at a glance.
+const SHELF_LOOKS = {
+  working: { tone: "info", Icon: CircleDashedIcon },
+  snoozed: { tone: "warning", Icon: AlarmClockIcon },
+  settled: { tone: "success", Icon: CircleCheckIcon },
+} as const;
+
 export function SidebarSectionHeader(props: {
   marker: "working-header" | "snoozed-header" | "settled-header";
   label: string;
@@ -126,17 +134,23 @@ export function SidebarSectionHeader(props: {
       : props.marker === "snoozed-header"
         ? "snoozed"
         : "settled";
+  const look = SHELF_LOOKS[shelf];
   return (
     <SortableSidebarMarker
       marker={props.marker}
       data-testid={`sidebar-${props.marker}`}
-      className={cn("relative mx-0.5 h-8", props.className)}
+      // The top rule separates each shelf from the rows above it.
+      className={cn(
+        "relative mx-0.5 mt-3 border-t border-sidebar-foreground/25 pt-3",
+        props.className,
+      )}
     >
       <CollapsibleSectionHeader
         data-sidebar-row={`shelf:${shelf}`}
         onClick={props.toggle.onToggle}
         expanded={props.toggle.expanded}
-        tone={props.isDropTarget ? "accent" : props.dragging ? "emphasized" : "muted"}
+        tone={props.isDropTarget ? "accent" : props.dragging ? "emphasized" : look.tone}
+        icon={<look.Icon aria-hidden className="size-3.5 shrink-0" />}
         data-testid={`sidebar-${shelf}-shelf-toggle`}
         accessory={<span className="font-normal tabular-nums">{props.count}</span>}
       >

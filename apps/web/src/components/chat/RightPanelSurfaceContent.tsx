@@ -7,6 +7,7 @@ import type {
   ProjectId,
   ResolvedKeybindingsConfig,
   ScopedThreadRef,
+  ServerProviderSkill,
   ThreadLinkedPullRequest,
   ThreadPullRequestLink,
 } from "@t3tools/contracts";
@@ -37,6 +38,9 @@ const DevicePanel = lazy(() =>
   import("../device/DevicePanel").then((module) => ({ default: module.DevicePanel })),
 );
 const FilePreviewPanel = lazy(() => import("../files/FilePreviewPanel"));
+const SkillsPanel = lazy(() =>
+  import("../skills/SkillsPanel").then((module) => ({ default: module.SkillsPanel })),
+);
 
 type RightPanelTerminalProps = Omit<
   PersistentThreadTerminalPanelProps,
@@ -86,6 +90,8 @@ export function RightPanelSurfaceContent(props: {
   readonly issuesSupported: boolean;
   readonly files: RightPanelFileProps;
   readonly sideChatParentPanel: SideChatParentPanel;
+  /** Null until the thread's provider reports its skills. */
+  readonly skills: ReadonlyArray<ServerProviderSkill> | null;
 }) {
   const { surface, threadRef, visible, onCloseSurface } = props;
   const gt = useGT();
@@ -232,6 +238,18 @@ export function RightPanelSurfaceContent(props: {
       );
     case "pull-requests":
       return <ThreadPullRequestsPanel threadRef={threadRef} />;
+    case "skills":
+      return (
+        <Suspense fallback={null}>
+          <SkillsPanel
+            key={scopedThreadKey(threadRef)}
+            skills={props.skills}
+            environmentId={props.environmentId}
+            threadRef={threadRef}
+            workspaceRoot={props.files.workspaceRoot}
+          />
+        </Suspense>
+      );
     case "thread":
       // Not lazy: revealing a suspended tiptap editor tears down its view and crashes the composer.
       return (

@@ -299,7 +299,7 @@ it.effect("reopens a stalled MCP registration before delivering the resumed prom
     const runner = yield* ClaudeAgentSdkQueryRunner;
     const opening = yield* runner.open(resumedMcpQueryInput).pipe(Effect.forkChild);
     yield* Effect.promise(() => registrationStarted.promise);
-    yield* TestClock.adjust("90 seconds");
+    yield* TestClock.adjust("3 minutes");
     yield* Effect.promise(() => disposalStarted.promise);
     assert.equal(querySpy.mock.calls.length, 1);
     finishDisposal.resolve();
@@ -414,7 +414,7 @@ it.effect.each([true, false])("only retries after confirmed process exit: %s", (
       })
       .pipe(Effect.exit, Effect.forkChild);
     yield* Effect.promise(() => registrationStarted.promise);
-    yield* TestClock.adjust("90 seconds");
+    yield* TestClock.adjust("3 minutes");
 
     assert.equal(yield* Effect.promise(() => cleanupProgress.promise), "kill");
     assert.equal(querySpy.mock.calls.length, 1);
@@ -449,9 +449,9 @@ it.effect("stops retrying MCP registration after two timeouts and reports the ca
     const runner = yield* ClaudeAgentSdkQueryRunner;
     const opening = yield* runner.open(resumedMcpQueryInput).pipe(Effect.result, Effect.forkChild);
     yield* Effect.promise(() => firstRegistration.promise);
-    yield* TestClock.adjust("90 seconds");
+    yield* TestClock.adjust("3 minutes");
     yield* Effect.promise(() => secondRegistration.promise);
-    yield* TestClock.adjust("90 seconds");
+    yield* TestClock.adjust("3 minutes");
     const result = yield* Fiber.join(opening);
 
     assert.equal(result._tag, "Failure");
@@ -558,7 +558,7 @@ it.effect("retries a fresh session once after MCP registration times out", () =>
       })
       .pipe(Effect.result, Effect.forkChild);
     yield* Effect.promise(() => registrationStarted.promise);
-    yield* TestClock.adjust("90 seconds");
+    yield* TestClock.adjust("3 minutes");
     const result = yield* Fiber.join(opening);
     // The replacement CLI boots without the timed-out attempt's phase.
     assert.deepEqual(phases, ["mcp", "ended", "mcp", "ended"]);
