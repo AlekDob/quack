@@ -63,6 +63,7 @@ import { scopeProjectRef } from "@t3tools/client-runtime/environment";
 import { SymbolView } from "../../components/ui/AppSymbol";
 import { AppText as Text } from "../../components/ui/AppText";
 import { ComposerAttachmentButton } from "./ComposerAttachmentButton";
+import { ComposerContextBar } from "./ComposerContextBar";
 import {
   ComposerAttachmentStrip,
   ComposerAttachmentThumbnail,
@@ -302,6 +303,10 @@ export const ThreadComposer = function ThreadComposer(props: ThreadComposerProps
   const [previewFile, setPreviewFile] = useState<FilePreviewSource | null>(null);
   const [previewVideo, setPreviewVideo] = useState<VideoPreviewSource | null>(null);
   const composerOwnerKey = scopedThreadKey(props.environmentId, props.selectedThread.id);
+  const contextThreadRef = {
+    environmentId: props.environmentId,
+    threadId: props.selectedThread.id,
+  };
   const composerDraftKey = props.draftKey ?? composerOwnerKey;
   const readResetGeneration = useComposerDraftResetGeneration(composerDraftKey);
   const {
@@ -1170,6 +1175,7 @@ export const ThreadComposer = function ThreadComposer(props: ThreadComposerProps
               </ComposerToolbarRow>
             </ComposerDictationToolbar>
           </Animated.View>
+          <ComposerContextBar threadRef={contextThreadRef} />
         </ComposerSurface>
 
         {props.connectionState === "connected" && operateDenied ? (

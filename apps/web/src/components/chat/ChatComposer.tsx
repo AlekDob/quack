@@ -136,6 +136,7 @@ import {
   useRetainedContextPayloads,
 } from "./composerContextUndo";
 import { ComposerBanner } from "./ComposerBanner";
+import { ComposerContextBar } from "./ComposerContextBar";
 import { ComposerSurface } from "./ComposerSurface";
 import { CollapsedComposerPromptPreview } from "./CollapsedComposerPromptPreview";
 import { ComposerBannerStack, type ComposerBannerStackItem } from "./ComposerBannerStack";
@@ -284,6 +285,7 @@ import {
   type ComposerDispatchMode,
 } from "@t3tools/client-runtime/state/composer-dispatch";
 import { parseCodexFeedbackCommand } from "@t3tools/client-runtime/state/threads";
+import type { ContextWindowSnapshot } from "@t3tools/client-runtime/state/context-window";
 import {
   resolveProviderSkillsForCwd,
   resolveProviderSlashCommandsForCwd,
@@ -474,6 +476,7 @@ export interface ChatComposerProps {
 
   compactThreadUnavailable: boolean;
   compactDisabled: boolean;
+  contextWindow: ContextWindowSnapshot | null;
 
   resolvedTheme: "light" | "dark";
   settings: UnifiedSettings;
@@ -612,6 +615,7 @@ export const ChatComposer = memo(function ChatComposer(props: ChatComposerProps)
     projectName,
     compactThreadUnavailable,
     compactDisabled,
+    contextWindow,
     resolvedTheme,
     settings,
     keybindings,
@@ -4407,6 +4411,13 @@ export const ChatComposer = memo(function ChatComposer(props: ChatComposerProps)
               </div>
             ) : null}
           </div>
+          {activeThreadId ? (
+            <ComposerContextBar
+              contextWindow={contextWindow}
+              compactDisabled={compactDisabled}
+              onCompact={compactThreadContextStable}
+            />
+          ) : null}
         </ComposerSurface.Main>
       </div>
     </form>

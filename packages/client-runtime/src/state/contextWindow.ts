@@ -364,3 +364,61 @@ export function compactBeforeSendTokens(input: {
     ? contextWindow.usedTokens
     : null;
 }
+
+export type ContextWindowTone = "error" | "warning" | null;
+
+export interface ContextWindowGauge {
+  /** Used share of the window, 0 to 100, or null when the limit is unknown. */
+  readonly used: number | null;
+  readonly maxTokens: number | null;
+  /** Auto-compaction threshold as a share of the window, 0 to 100. */
+  readonly tick: number | null;
+  readonly tone: ContextWindowTone;
+}
+
+/** One reading of a context window for every gauge (thread details, composer bar, mobile). */
+export function deriveContextWindowGauge(usage: ContextWindowSnapshot): ContextWindowGauge {
+  const maxTokens = usage.maxTokens != null && usage.maxTokens > 0 ? usage.maxTokens : null;
+  const used =
+    maxTokens !== null && usage.usedPercentage !== null
+      ? Math.round(Math.max(0, Math.min(100, usage.usedPercentage)))
+      : null;
+  const threshold = usage.autoCompactThreshold ?? null;
+  const tick =
+    maxTokens !== null && threshold !== null && threshold > 0 && threshold < maxTokens
+      ? (threshold / maxTokens) * 100
+      : null;
+  const tone = used === null ? null : used >= 90 ? "error" : used >= 80 ? "warning" : null;
+  return { used, maxTokens, tick, tone };
+}
+
+/** The thread's current context window, read from its quiet structure. */
+export function deriveThreadContextWindow(
+  projection: ThreadStructure | null,
+): ContextWindowSnapshot | null {
+  if (projection === null) return null;
+  const providerThread = projection.providerThreads.find(
+    (thread) => thread.id === projection.thread.activeProviderThreadId,
+  );
+  return deriveLatestContextWindowSnapshot(
+    projection.visibleTurnItems,
+    latestProviderTurnTokenUsage(projection.providerTurns, projection, providerThread),
+    providerThread,
+  );
+}
+
+export function formatContextWindowTokens(value: number | null): string {
+  if (value === null || !Number.isFinite(value)) {
+    return "0";
+  }
+  if (value < 1_000) {
+    return `${Math.round(value)}`;
+  }
+  if (value < 10_000) {
+    return `${(value / 1_000).toFixed(1).replace(/\.0$/, "")}k`;
+  }
+  if (value < 999_500) {
+    return `${Math.round(value / 1_000)}k`;
+  }
+  return `${(value / 1_000_000).toFixed(1).replace(/\.0$/, "")}m`;
+}

@@ -14,7 +14,7 @@ import {
 import * as DateTime from "effect/DateTime";
 import { describe, expect, it } from "vite-plus/test";
 
-import { compactBeforeSendTokens } from "./contextWindow.ts";
+import { compactBeforeSendTokens, deriveContextWindowGauge } from "./contextWindow.ts";
 import type { ThreadStructure } from "./models.ts";
 import { v2Projection } from "./orchestrationV2TestFixtures.ts";
 
@@ -260,5 +260,31 @@ describe("compactBeforeSendTokens", () => {
     expect(compactBeforeSendTokens(sendInput(overrides as Parameters<typeof sendInput>[0]))).toBe(
       expected ? 293_611 : null,
     );
+  });
+});
+
+describe("deriveContextWindowGauge", () => {
+  const snapshot = (usedTokens: number, maxTokens: number | null, autoCompactThreshold?: number) =>
+    ({
+      usedTokens,
+      maxTokens,
+      usedPercentage: maxTokens === null ? null : (usedTokens / maxTokens) * 100,
+      autoCompactThreshold: autoCompactThreshold ?? null,
+    }) as Parameters<typeof deriveContextWindowGauge>[0];
+
+  it("turns yellow at 80% and red at 90%", () => {
+    expect(deriveContextWindowGauge(snapshot(100, 200)).tone).toBeNull();
+    expect(deriveContextWindowGauge(snapshot(160, 200)).tone).toBe("warning");
+    expect(deriveContextWindowGauge(snapshot(180, 200)).tone).toBe("error");
+  });
+
+  it("marks the auto-compaction threshold and hides the share without a limit", () => {
+    expect(deriveContextWindowGauge(snapshot(10, 200, 150)).tick).toBe(75);
+    expect(deriveContextWindowGauge(snapshot(10, null))).toEqual({
+      used: null,
+      maxTokens: null,
+      tick: null,
+      tone: null,
+    });
   });
 });

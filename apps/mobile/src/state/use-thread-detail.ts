@@ -1,4 +1,5 @@
 import { useAtomValue } from "@effect/atom-react";
+import { deriveThreadContextWindow } from "@t3tools/client-runtime/state/context-window";
 import type { PendingThreadRequests } from "@t3tools/client-runtime/state/thread-requests";
 import type { EnvironmentThreadStructure } from "@t3tools/client-runtime/state/models";
 import type { EnvironmentThread } from "@t3tools/client-runtime/state/shell";
@@ -54,6 +55,11 @@ export function useQuietThreadStructure(
   return useAtomValue(
     ref === null ? EMPTY_THREAD_STRUCTURE_ATOM : environmentThreadDetails.quietThreadAtom(ref),
   );
+}
+
+/** Re-renders only on structural changes and usage reports, not on streamed text. */
+export function useThreadContextWindow(ref: ScopedThreadRef | null) {
+  return deriveThreadContextWindow(useQuietThreadStructure(ref)?.projection ?? null);
 }
 
 export function useSelectedThreadProjection(): EnvironmentThread | null {
