@@ -51,6 +51,14 @@ export const ensureQuackTables = Effect.fn("QuackTables.ensure")(function* () {
     completed_at TEXT,
     archived_at TEXT
   )`;
+  // Tasks are notes (tasks/noteTaskSync.ts): the row points at its note. An older build may
+  // have added the column already.
+  const taskColumns = yield* sql<{
+    readonly name: string;
+  }>`SELECT name FROM pragma_table_info('quack_tasks')`;
+  if (!taskColumns.some((column) => column.name === "note_path"))
+    yield* sql`ALTER TABLE quack_tasks ADD COLUMN note_path TEXT`;
+  yield* sql`CREATE INDEX IF NOT EXISTS quack_tasks_note_idx ON quack_tasks(note_path)`;
   yield* sql`CREATE INDEX IF NOT EXISTS quack_tasks_rank_idx ON quack_tasks(archived_at, rank)`;
   yield* sql`CREATE TABLE IF NOT EXISTS quack_schedule_entries (
     id TEXT PRIMARY KEY,

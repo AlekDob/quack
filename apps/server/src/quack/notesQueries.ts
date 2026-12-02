@@ -7,6 +7,8 @@ import {
   noteTitleFromPath,
   type PaperoId,
 } from "@t3tools/contracts";
+import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
+import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";
 import * as Schema from "effect/Schema";
 import type * as SqlClient from "effect/sql/SqlClient";
@@ -178,3 +180,59 @@ export const setNoteAgents = Effect.fn("NotesIndex.agents")(function* (
   for (const paperoId of new Set(paperi))
     yield* sql`INSERT INTO quack_note_agents (note_id, papero_id) VALUES (${id}, ${paperoId})`;
 });
+
+/** A note as the task sync reads it: no access check, the user's view. */
+export interface StoredNote {
+  readonly id: string;
+  readonly path: string;
+  readonly body: string;
+  readonly updatedAt: string;
+}
+
+export const selectStoredNote = (sql: SqlClient.SqlClient, path: string) =>
+  Effect.map(
+    sql<StoredNote>`SELECT id, path, body, updated_at AS "updatedAt" FROM quack_notes
+      WHERE path = ${path}`,
+    (found) => found[0],
+  );
+
+/**
+ * Writes a note's body below NotesService (the task sync's own writes, which must not sync again):
+ * an existing note keeps its access, a new one gets `visibleTo` (empty: every agent).
+ */
+export const putNoteRow = Effect.fn("NotesIndex.put")(function* (
+  sql: SqlClient.SqlClient,
+  note: { readonly path: string; readonly body: string; readonly at: string },
+  visibleTo: ReadonlyArray<PaperoId> = [],
+) {
+  const existing = yield* selectStoredNote(sql, note.path);
+  const id = existing?.id ?? (yield* randomUuidV4);
+  if (existing !== undefined)
+    yield* sql`UPDATE quack_notes SET body = ${note.body}, updated_at = ${note.at}
+      WHERE id = ${id}`;
+  else {
+    yield* sql`INSERT INTO quack_notes (id, path, title, body, visibility, author, created_at,
+        updated_at)
+      VALUES (${id}, ${note.path}, ${noteTitleFromPath(note.path)}, ${note.body},
+        ${visibleTo.length > 0 ? "some" : "all"}, 'user', ${note.at}, ${note.at})`;
+    yield* setNoteAgents(sql, id, visibleTo);
+  }
+  yield* indexNote(sql, { id, path: note.path, body: note.body });
+});
+
+/** `block` under the last one, reusing the empty bullet a new daily page ends with. */
+export const appendBlock = (body: string, block: string) => {
+  const lines = body.trimEnd().split("\n");
+  if (/^-\s*$/.test(lines.at(-1) ?? "")) lines.pop();
+  const head = lines.join("\n").trimEnd();
+  const separator = /^\s*[-*+]\s/.test(head.split("\n").at(-1) ?? "") ? "\n" : "\n\n";
+  return `${head}${separator}${block}\n`;
+};
+
+// Daily pages follow Alek's day, not the server's UTC one.
+const DAY_ZONE = "Europe/Rome";
+
+export const todayDailyPath = Effect.map(
+  DateTime.now,
+  (now) => `Daily/${DateTime.formatIsoDate(DateTime.setZoneNamedUnsafe(now, DAY_ZONE))}.md`,
+);

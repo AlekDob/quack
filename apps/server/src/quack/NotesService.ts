@@ -27,6 +27,7 @@ import * as SqlClient from "effect/sql/SqlClient";
 import type * as Stream from "effect/Stream";
 
 import {
+  appendBlock,
   indexNote,
   searchNotes,
   selectLinking,
@@ -37,7 +38,14 @@ import {
   type NoteReader,
 } from "./notesQueries.ts";
 import { importLegacyNotes } from "./importLegacyNotes.ts";
+import { QuackChanges, layer as QuackChangesLayer } from "./QuackChanges.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
+import {
+  moveTaskOrigins,
+  reconcileTaskNotes,
+  releaseTaskNote,
+  syncNoteTasks,
+} from "./tasks/noteTaskSync.ts";
 import { liveRead } from "./quackQueries.ts";
 
 export type { NoteReader } from "./notesQueries.ts";
@@ -132,21 +140,19 @@ const memoryBody = (input: NoteRememberInput) => {
   return ["---", ...props, "---", ...(blocks.length === 0 ? ["- "] : blocks), ""].join("\n");
 };
 
-/** `block` under the last one, reusing the empty bullet a new daily page ends with. */
-const appendBlock = (body: string, block: string) => {
-  const lines = body.trimEnd().split("\n");
-  if (/^-\s*$/.test(lines.at(-1) ?? "")) lines.pop();
-  const head = lines.join("\n").trimEnd();
-  const separator = /^\s*[-*+]\s/.test(head.split("\n").at(-1) ?? "") ? "\n" : "\n\n";
-  return `${head}${separator}${block}\n`;
-};
-
 const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;
   yield* ensureQuackTables();
   yield* importLegacyNotes(sql);
-  const changes = yield* PubSub.sliding<void>(1);
+  // A sync problem must not keep Brain from starting: the next start tries again.
+  yield* sql
+    .withTransaction(reconcileTaskNotes(sql))
+    .pipe(Effect.catchCause((cause) => Effect.logWarning("Task notes not reconciled", { cause })));
+  const { notes: changes, tasks: taskChanges } = yield* QuackChanges;
   const notify = PubSub.publish(changes, undefined);
+  /** Tasks are notes: a write that changed a task refreshes the planner too. */
+  const notifyTasks = (changed: boolean) =>
+    changed ? PubSub.publish(taskChanges, undefined) : Effect.void;
   const nowIso = Effect.map(DateTime.now, DateTime.formatIso);
 
   const find = (path: string, reader: NoteReader) => selectNote(sql, reader, path);
@@ -170,7 +176,7 @@ const make = Effect.gen(function* () {
     if (yield* taken(note.path)) return yield* fail(`A note already exists at ${note.path}.`);
     const id = yield* randomUuidV4;
     const at = yield* nowIso;
-    yield* sql.withTransaction(
+    const tasksChanged = yield* sql.withTransaction(
       Effect.gen(function* () {
         yield* sql`INSERT INTO quack_notes (id, path, title, body, visibility, author, created_at,
             updated_at)
@@ -178,19 +184,23 @@ const make = Effect.gen(function* () {
             ${note.visibility}, ${note.author}, ${at}, ${at})`;
         yield* setNoteAgents(sql, id, note.visibility === "some" ? note.visibleTo : []);
         yield* indexNote(sql, { id, path: note.path, body: note.body });
+        return yield* syncNoteTasks(sql, { id, path: note.path, body: note.body, at }, undefined);
       }),
     );
     yield* notify;
+    yield* notifyTasks(tasksChanged);
   });
 
-  const saveBody = Effect.fn("NotesService.saveBody")(function* (note: {
-    readonly id: string;
-    readonly path: string;
-    readonly body: string;
-  }) {
-    yield* sql`UPDATE quack_notes SET body = ${note.body}, updated_at = ${yield* nowIso}
+  /** Saves a body inside the caller's transaction; true when it changed a task. */
+  const saveBody = Effect.fn("NotesService.saveBody")(function* (
+    note: { readonly id: string; readonly path: string; readonly body: string },
+    previousBody: string,
+  ) {
+    const at = yield* nowIso;
+    yield* sql`UPDATE quack_notes SET body = ${note.body}, updated_at = ${at}
       WHERE id = ${note.id}`;
     yield* indexNote(sql, note);
+    return yield* syncNoteTasks(sql, { ...note, at }, previousBody);
   });
 
   const create = Effect.fn("NotesService.create")(function* (
@@ -212,16 +222,20 @@ const make = Effect.gen(function* () {
   ) {
     const before = yield* found(input.path, reader);
     const visibility = input.visibility ?? before.visibility;
-    yield* sql.withTransaction(
+    const tasksChanged = yield* sql.withTransaction(
       Effect.gen(function* () {
-        if (input.body !== undefined) yield* saveBody({ ...before, body: input.body });
-        if (input.visibility === undefined && input.visibleTo === undefined) return;
+        const changed =
+          input.body !== undefined &&
+          (yield* saveBody({ ...before, body: input.body }, before.body));
+        if (input.visibility === undefined && input.visibleTo === undefined) return changed;
         yield* sql`UPDATE quack_notes SET visibility = ${visibility} WHERE id = ${before.id}`;
         const agents = input.visibleTo ?? before.visibleTo;
         yield* setNoteAgents(sql, before.id, visibility === "some" ? agents : []);
+        return changed;
       }),
     );
     yield* notify;
+    yield* notifyTasks(tasksChanged);
     return withoutId(yield* found(before.path, USER));
   }, Effect.mapError(storageError));
 
@@ -237,14 +251,17 @@ const make = Effect.gen(function* () {
 
   const remove = Effect.fn("NotesService.remove")(function* (path: string, reader: NoteReader) {
     const note = yield* found(path, reader);
-    yield* sql.withTransaction(
+    const at = yield* nowIso;
+    const tasksChanged = yield* sql.withTransaction(
       Effect.gen(function* () {
         yield* sql`DELETE FROM quack_notes WHERE id = ${note.id}`;
         yield* setNoteAgents(sql, note.id, []);
         yield* unindexNote(sql, note.id);
+        return yield* releaseTaskNote(sql, note.path, at);
       }),
     );
     yield* notify;
+    yield* notifyTasks(tasksChanged);
   }, Effect.mapError(storageError));
 
   /** Every other note linking `from` now links `to`, whoever may see it, so no link breaks. */
@@ -255,7 +272,7 @@ const make = Effect.gen(function* () {
   ) {
     for (const other of yield* selectLinking(sql, USER, from)) {
       if (other.id === noteId) continue;
-      yield* saveBody({ ...other, body: renameNoteLinks(other.body, from, to) });
+      yield* saveBody({ ...other, body: renameNoteLinks(other.body, from, to) }, other.body);
     }
   });
 
@@ -265,14 +282,17 @@ const make = Effect.gen(function* () {
       return yield* fail(`A note already exists at ${input.to}.`);
     const title = noteTitleFromPath(input.to);
     const body = renameNoteLinks(note.body, note.title, title);
-    yield* sql.withTransaction(
+    const tasksChanged = yield* sql.withTransaction(
       Effect.gen(function* () {
         yield* sql`UPDATE quack_notes SET path = ${input.to}, title = ${title} WHERE id = ${note.id}`;
-        yield* saveBody({ id: note.id, path: input.to, body });
+        const changed = yield* saveBody({ id: note.id, path: input.to, body }, note.body);
+        yield* moveTaskOrigins(sql, note.path, input.to, yield* nowIso);
         if (title !== note.title) yield* relink(note.id, note.title, title);
+        return changed;
       }),
     );
     yield* notify;
+    yield* notifyTasks(tasksChanged);
     return withoutId(yield* found(input.to, USER));
   }, Effect.mapError(storageError));
 
@@ -318,7 +338,7 @@ const make = Effect.gen(function* () {
     const daily = yield* find(path, USER);
     const block = `- [[${title}]]`;
     if (daily !== undefined)
-      return yield* saveBody({ ...daily, body: appendBlock(daily.body, block) });
+      return yield* saveBody({ ...daily, body: appendBlock(daily.body, block) }, daily.body);
     yield* insert({ path, body: `# ${day}\n\n${block}\n`, author: "user", ...defaultAccess(USER) });
   });
 
@@ -366,4 +386,4 @@ const make = Effect.gen(function* () {
   });
 });
 
-export const layer = Layer.effect(NotesService, make);
+export const layer = Layer.effect(NotesService, make).pipe(Layer.provide(QuackChangesLayer));

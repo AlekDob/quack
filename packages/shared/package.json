@@ -739,6 +739,10 @@
       "types": "./src/planner/titleEdit.ts",
       "import": "./src/planner/titleEdit.ts"
     },
+    "./quackTaskBlocks": {
+      "types": "./src/quackTaskBlocks.ts",
+      "import": "./src/quackTaskBlocks.ts"
+    },
     "./paperoOrder": {
       "types": "./src/paperoOrder.ts",
       "import": "./src/paperoOrder.ts"

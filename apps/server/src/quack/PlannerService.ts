@@ -37,8 +37,11 @@ import {
   ranksBetween,
   taskNeighbours,
 } from "./plannerRules.ts";
+import { QuackChanges, layer as QuackChangesLayer } from "./QuackChanges.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
 import { liveRead } from "./quackQueries.ts";
+import { addTaskToDaily, writeTaskNote } from "./tasks/taskNoteWriter.ts";
+import { decodeTasks, TASK_COLUMNS } from "./tasks/taskRows.ts";
 
 /** Who writes a task: the user, or a Papero from its chat. */
 interface TaskAuthor {
@@ -81,17 +84,8 @@ export class PlannerService extends Context.Service<
   }
 >()("t3/quack/PlannerService") {}
 
-const TaskRow = Schema.Struct({
-  ...QuackTask.fields,
-  tags: Schema.fromJsonString(QuackTask.fields.tags),
-});
-const decodeTasks = Schema.decodeUnknownEffect(Schema.Array(TaskRow));
 const decodeEntries = Schema.decodeUnknownEffect(Schema.Array(QuackScheduleEntry));
 
-const TASK_COLUMNS = `id, rank, project_id AS "projectId", title, description, status, kind, tags,
-  not_before AS "notBefore", due, created_by AS "createdBy", source_thread_id AS "sourceThreadId",
-  created_at AS "createdAt", updated_at AS "updatedAt", completed_at AS "completedAt",
-  archived_at AS "archivedAt"`;
 const ENTRY_COLUMNS = `id, task_id AS "taskId", date, position, start_time AS "startTime",
   duration_minutes AS "durationMinutes", status, created_at AS "createdAt", updated_at AS "updatedAt"`;
 
@@ -110,8 +104,10 @@ const encodeStrings = Schema.encodeEffect(Schema.fromJsonString(Schema.Array(Sch
 const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;
   yield* ensureQuackTables();
-  const changes = yield* PubSub.sliding<void>(1);
+  const { tasks: changes, notes: noteChanges } = yield* QuackChanges;
   const notify = PubSub.publish(changes, undefined);
+  /** Tasks are notes: a task write changed its note (and maybe a journal block) too. */
+  const notifyBoth = Effect.andThen(notify, PubSub.publish(noteChanges, undefined));
   const now = Effect.map(DateTime.now, (value) => ({ value, iso: DateTime.formatIso(value) }));
 
   const selectTasks = (where: string, params: ReadonlyArray<string | null>) =>
@@ -173,15 +169,29 @@ const make = Effect.gen(function* () {
         SELECT rank FROM quack_tasks ORDER BY rank LIMIT 1`;
     // New tasks go first; past the bottom of the rank space they go last instead.
     const rank = ranksBetween(null, first[0]?.rank ?? null, 1)?.[0] ?? (yield* lastRank);
-    yield* sql`INSERT INTO quack_tasks (id, rank, project_id, title, description, status, kind,
-          tags, not_before, due, created_by, source_thread_id, created_at, updated_at)
-        VALUES (${id}, ${rank}, ${input.projectId ?? null}, ${input.title},
-          ${input.description ?? ""}, 'To Do', ${input.kind ?? "task"},
-          ${yield* encodeStrings(input.tags ?? [])}, ${input.notBefore ?? null}, ${input.due ?? null},
-          ${author.createdBy}, ${author.sourceThreadId}, ${at}, ${at})`;
-    yield* notify;
+    yield* sql.withTransaction(
+      Effect.gen(function* () {
+        yield* sql`INSERT INTO quack_tasks (id, rank, project_id, title, description, status, kind,
+              tags, not_before, due, created_by, source_thread_id, created_at, updated_at)
+            VALUES (${id}, ${rank}, ${input.projectId ?? null}, ${input.title},
+              ${input.description ?? ""}, 'To Do', ${input.kind ?? "task"},
+              ${yield* encodeStrings(input.tags ?? [])}, ${input.notBefore ?? null},
+              ${input.due ?? null}, ${author.createdBy}, ${author.sourceThreadId}, ${at}, ${at})`;
+        yield* writeNewTaskNote(yield* findTask(id));
+      }),
+    );
+    yield* notifyBoth;
     return yield* findTask(id);
   }, Effect.mapError(storageError));
+
+  /** A task is a note; the user's own tasks also land in today's journal, a Papero's do not. */
+  const writeNewTaskNote = Effect.fn("PlannerService.writeNewTaskNote")(function* (
+    task: QuackTask,
+  ) {
+    const inJournal = task.createdBy === "user" && task.kind === "task";
+    const origin = inJournal ? yield* addTaskToDaily(sql, task) : undefined;
+    yield* writeTaskNote(sql, task, { syncOrigin: false, ...(origin ? { origin } : {}) });
+  });
 
   /** The rank that puts a task at `placement`, rebalancing every rank when the gap is used up. */
   const rankAt = Effect.fn("PlannerService.rankAt")(function* (
@@ -248,9 +258,12 @@ const make = Effect.gen(function* () {
             WHERE id = ${after.id}`;
         yield* Effect.forEach(follow.updated, writeEntry, { discard: true });
         yield* removeEntries(follow.removed.map((entry) => entry.id));
+        // A move in the list changes no field the note holds.
+        if (Object.keys(withoutUndefined(patch)).length > 0 || archived !== undefined)
+          yield* writeTaskNote(sql, after, { syncOrigin: true });
       }),
     );
-    yield* notify;
+    yield* notifyBoth;
     return placement === undefined ? after : yield* findTask(id);
   }, Effect.mapError(storageError));
 
@@ -431,4 +444,4 @@ function withoutUndefined<T extends object>(value: T) {
   };
 }
 
-export const layer = Layer.effect(PlannerService, make);
+export const layer = Layer.effect(PlannerService, make).pipe(Layer.provide(QuackChangesLayer));
