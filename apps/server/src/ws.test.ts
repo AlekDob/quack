@@ -139,6 +139,9 @@ import * as RepositoryIdentityResolver from "./project/RepositoryIdentityResolve
 import * as ResourceTelemetry from "./resourceTelemetry/ResourceTelemetry.ts";
 import * as ReviewService from "./review/ReviewService.ts";
 import * as ScheduledTasks from "./scheduledTasks/ScheduledTaskService.ts";
+import * as QuackNotes from "./quack/NotesService.ts"; // Quack
+import * as QuackPaperi from "./quack/PaperiService.ts"; // Quack
+import * as QuackPlanner from "./quack/PlannerService.ts"; // Quack
 import * as Workflows from "./workflows/Workflows.ts";
 import * as WorkflowRuntime from "./workflows/WorkflowRuntime.ts";
 import * as SecretRequests from "./secrets/SecretRequests.ts";
@@ -954,6 +957,9 @@ const layerUnusedConfigRpcServices = Layer.mergeAll(
   Layer.mock(ResourceTelemetry.ResourceTelemetry)({}),
   Layer.mock(ReviewService.ReviewService)({}),
   Layer.mock(ScheduledTasks.ScheduledTaskService)({}),
+  Layer.mock(QuackPaperi.PaperiService)({}), // Quack
+  Layer.mock(QuackPlanner.PlannerService)({}), // Quack
+  Layer.mock(QuackNotes.NotesService)({}), // Quack
   Workflows.layerDisabled,
   Layer.mock(WorkflowRuntime.WorkflowDefinitions)({}),
   Layer.mock(SecretRequests.SecretRequests)({}),

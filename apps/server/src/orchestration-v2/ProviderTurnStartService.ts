@@ -87,6 +87,7 @@ import {
 import * as RunExecutionService from "./RunExecutionService.ts";
 import * as RuntimePolicy from "./RuntimePolicy.ts";
 import * as TurnItemPositionStore from "./TurnItemPositionStore.ts";
+import * as PaperoTurnContext from "../quack/PaperoTurnContext.ts"; // Quack
 import {
   isRestartNoteContinuation,
   pendingRestartCancelledBackgroundWork,
@@ -435,6 +436,7 @@ export const layer: Layer.Layer<
     const restoreMissingWorktree = yield* makeRestoreMissingWorktree;
     const worktreeRestore = yield* ThreadWorktreeRestore;
     const turnItemPositions = yield* TurnItemPositionStore.TurnItemPositionStoreV2;
+    const paperoContext = yield* PaperoTurnContext.PaperoTurnContext; // Quack
 
     // Build draining callbacks outside startup scope so they cannot retain full thread history.
     const makeRunControls = (input: {
@@ -2519,7 +2521,15 @@ export const layer: Layer.Layer<
             ),
             ...(sideChatContext === "" || sideChatHandoff === undefined ? [] : [sideChatHandoff]),
           ];
-          const context = [delivery.context, sideChatContext, restartNote]
+          // Quack: a Papero's identity and memory lead the prompts of its permanent chat.
+          const papero =
+            compact || slashCommand
+              ? undefined
+              : yield* paperoContext.prepare({
+                  threadId: projection.thread.id,
+                  nativeThreadId: targetThread.nativeThreadRef?.nativeId ?? null,
+                });
+          const context = [papero?.text ?? "", delivery.context, sideChatContext, restartNote]
             .filter((part) => part !== "")
             .join("\n\n");
           const { restartContinuationOfRunId: _resumedRunId, ...promptedInput } = turnInput;
@@ -2575,6 +2585,7 @@ export const layer: Layer.Layer<
                 : Effect.void,
             ),
           );
+          if (papero !== undefined) yield* papero.delivered; // Quack
           // Serialize acceptance writes against dropped-terminal restoration so neither overwrites the other.
           yield* inlineDeliveryLock.withPermits(1)(
             Effect.gen(function* () {

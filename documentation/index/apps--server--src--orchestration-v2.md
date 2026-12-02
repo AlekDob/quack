@@ -147,8 +147,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   startWithMissingWorktree L114-318 · makeLocalCommandHarness L477-1494 · layerStartEffectWorker L1496-1522
 - `ProviderTurnStartService.testkit.ts` (77)
   layerNoTaskFolders L26-29 · layer L31-45 · layerRealGit L46-76
-- `ProviderTurnStartService.ts` (2903)
-  ProviderTurnStartError L99-107 · WorktreeSetupScriptFailedError L109-118 · abandonedProviderTurns L126-161 · findBaselineSourceOrdinal L162-197 · unsettledStoppedProviderTurn L206-242 · isProviderTurnStartError L244 · ProviderTurnStartRunStateMissingError L343-348 · isProviderTurnStartRunStateMissingError L350-352 · ProviderTurnStartServiceV2Shape L371-384 · ProviderTurnStartServiceV2 L386-389 · layer L391-2902
+- `ProviderTurnStartService.ts` (2914)
+  ProviderTurnStartError L100-108 · WorktreeSetupScriptFailedError L110-119 · abandonedProviderTurns L127-162 · findBaselineSourceOrdinal L163-198 · unsettledStoppedProviderTurn L207-243 · isProviderTurnStartError L245 · ProviderTurnStartRunStateMissingError L344-349 · isProviderTurnStartRunStateMissingError L351-353 · ProviderTurnStartServiceV2Shape L372-385 · ProviderTurnStartServiceV2 L387-390 · layer L392-2913
 - `PullRequestSyncReactor.test.ts` (2437)
   SyncCommand L55-58 · LinkCommand L59 · ChecksReopenCommand L60-63 · makeProject L67-77 · makeThread L79-104 · makeLink L106-134 · TestShellSnapshot L136-141 · makeSnapshot L143-153 · makeSummary L155-172 · HarnessOptions L182-193 · Harness L312 · runUpdated L350-380 · commandRan L382-416 · applySync L418-437 · makeGrowingStack L449-483
 - `PullRequestSyncReactor.ts` (988)

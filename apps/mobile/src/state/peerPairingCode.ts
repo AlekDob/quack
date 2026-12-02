@@ -1,4 +1,7 @@
-import { createPeerPairingCodeCommand } from "@t3tools/client-runtime/state/peerPairingCode";
+import {
+  createPeerPairingCodeCommand,
+  createWebSessionCodeCommand,
+} from "@t3tools/client-runtime/state/peerPairingCode";
 import { runAtomCommand, squashAtomCommandFailure } from "@t3tools/client-runtime/state/runtime";
 import type { AuthMcpClientAccess, EnvironmentId } from "@t3tools/contracts";
 import * as Result from "effect/Result";
@@ -6,6 +9,7 @@ import * as Result from "effect/Result";
 import { connectionAtomRuntime } from "../connection/runtime";
 import { appAtomRegistry } from "./atom-registry";
 
+const mintWebSessionCode = createWebSessionCodeCommand(connectionAtomRuntime);
 const mintPairingCode = createPeerPairingCodeCommand(connectionAtomRuntime);
 
 /**
@@ -21,6 +25,21 @@ export async function mintPairingCodeOn(
     appAtomRegistry,
     mintPairingCode,
     { environmentId, input: access },
+    { reportFailure: false },
+  );
+  return result._tag === "Success"
+    ? Result.succeed(result.value)
+    : Result.fail(squashAtomCommandFailure(result));
+}
+
+/** A one-use code that signs a WebView into `environmentId`'s web app with narrow scopes. */
+export async function mintWebSessionCodeOn(
+  environmentId: EnvironmentId,
+): Promise<Result.Result<string, unknown>> {
+  const result = await runAtomCommand(
+    appAtomRegistry,
+    mintWebSessionCode,
+    { environmentId, input: null },
     { reportFailure: false },
   );
   return result._tag === "Success"

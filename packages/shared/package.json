@@ -702,6 +702,50 @@
     "./assistantInsights": {
       "types": "./src/assistantInsights.ts",
       "import": "./src/assistantInsights.ts"
+    },
+    "./planner/calendarLayout": {
+      "types": "./src/planner/calendarLayout.ts",
+      "import": "./src/planner/calendarLayout.ts"
+    },
+    "./planner/dates": {
+      "types": "./src/planner/dates.ts",
+      "import": "./src/planner/dates.ts"
+    },
+    "./planner/dndPlanning": {
+      "types": "./src/planner/dndPlanning.ts",
+      "import": "./src/planner/dndPlanning.ts"
+    },
+    "./planner/placement": {
+      "types": "./src/planner/placement.ts",
+      "import": "./src/planner/placement.ts"
+    },
+    "./planner/plannerWidth": {
+      "types": "./src/planner/plannerWidth.ts",
+      "import": "./src/planner/plannerWidth.ts"
+    },
+    "./planner/progress": {
+      "types": "./src/planner/progress.ts",
+      "import": "./src/planner/progress.ts"
+    },
+    "./planner/stackedWeek": {
+      "types": "./src/planner/stackedWeek.ts",
+      "import": "./src/planner/stackedWeek.ts"
+    },
+    "./planner/time": {
+      "types": "./src/planner/time.ts",
+      "import": "./src/planner/time.ts"
+    },
+    "./planner/titleEdit": {
+      "types": "./src/planner/titleEdit.ts",
+      "import": "./src/planner/titleEdit.ts"
+    },
+    "./paperoOrder": {
+      "types": "./src/paperoOrder.ts",
+      "import": "./src/paperoOrder.ts"
+    },
+    "./paperoAutosave": {
+      "types": "./src/paperoAutosave.ts",
+      "import": "./src/paperoAutosave.ts"
     }
   },
   "scripts": {

@@ -263,8 +263,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   reloadRightPanelStore L33-1470
 - `rightPanelStore.ts` (1529)
   RightPanelKind L36 · PullRequestDetailTab L38 · DeviceTabTarget L40-45 · RightPanelSurface L47-112 · ThreadSurface L114 · decodeThreadSurface L126-130 · PULL_REQUESTS_PANEL_REF L135-140 · ISSUES_PANEL_REF L141-149 · ThreadRightPanelState L153-160 · ThreadPanelVisibility L162-165 · RightPanelStoreState L167-276 · PullRequestSurface L341 · pullRequestSurfaceId L343-354 · IssueSurface L356 · IssueSurfaceTarget L358-366 · issueSurfaceId L368-373 · issueSurface L375-387 · pullRequestSurface L389-411 · RightPanelStoreData L469-472 · hostRightPanel L516-524 · rightPanelHostRef L525-527 · normalizeRevealLine L589-592 · migratePersistedRightPanelState L594-778 · useRightPanelStore L781-1477 · selectThreadRightPanelState L1479-1485 · selectThreadPanelVisibility L1487-1493 · selectThreadPanelOpen L1495-1502 · selectActiveRightPanel L1504-1511 · selectActiveRightPanelSurface L1513-1520 · selectSelectedRightPanelSurface L1522-1528
-- `routeTree.gen.ts` (1053) — noinspection JSUnusedGlobalSymbols
-  FileRoutesByFullPath L304-351 · FileRoutesByTo L352-399 · FileRoutesById L400-449 · FileRouteTypes L450-597 · RootRouteChildren L598-942 · ChatSettingsRouteChildren L944-973 · ChatRouteChildren L1010-1021 · routeTree L1050-1052
+- `routeTree.gen.ts` (1116) — noinspection JSUnusedGlobalSymbols
+  FileRoutesByFullPath L322-372 · FileRoutesByTo L373-423 · FileRoutesById L424-476 · FileRouteTypes L477-633 · RootRouteChildren L634-999 · ChatSettingsRouteChildren L1001-1030 · ChatRouteChildren L1067-1081 · routeTree L1113-1115
 - `router.ts` (21)
   getRouter L5-12 · AppRouter L14-20
 - `session-logic.runtime-diagnostics.test.ts` (150)

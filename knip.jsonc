@@ -35,6 +35,8 @@
         "knip-schemas.ts",
         // Quack: run by quack/sync-upstream.sh.
         "quack/translate-it.mjs",
+        // Quack: run by hand once, to copy Alek Notes in.
+        "quack/import-alek-notes.ts",
         "linux-after-pack.ts",
         "mobile-behavior/run.ts",
         "mobile-native-client.ts",

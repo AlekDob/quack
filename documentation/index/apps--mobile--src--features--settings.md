@@ -18,6 +18,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   OutdatedServerUpdateSection L26-133
 - `ProjectRepositoriesSection.tsx` (192)
   ProjectRepositoriesSection L39-191
+- `QuackServerSettingsSection.tsx` (39) — Picks the linked server that holds this phone's Paperi, tasks, calendar and notes.
+  QuackServerSettingsSection L13-38
 - `ScheduledTaskPickerScreens.tsx` (310)
   MissingTaskDraft L33-42 · ScheduledTaskModelPickerRouteScreen L44-127 · ScheduledTaskBranchPickerRouteScreen L129-193 · ScheduledTaskThreadPickerRouteScreen L197-309
 - `SettingsAboutRouteScreen.tsx` (163)
@@ -46,8 +48,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   toCloudEnvironmentLinkError L84-88 · canManageConnect L125-136 · NotificationStatus L138 · LiveActivityStatus L139 · LiveActivityBasis L155-159 · liveActivityStatusFrom L161-171 · useDeviceRegistered L173-180 · useNotificationsReady L182-188 · SettingsNotificationsRouteScreen L190-208 · ConfiguredSettingsNotificationsRouteScreen L210-633
 - `SettingsOpenSourceLicensesRouteScreen.tsx` (189)
   useMobileThirdPartyLicenses L26-34 · LicenseRow L36-49 · SettingsOpenSourceLicensesRouteScreen L51-117 · LicenseDetailProps L119 · SettingsOpenSourceLicenseRouteScreen L121-188
-- `SettingsProjectGroupingRouteScreen.tsx` (84)
-  SettingsProjectGroupingRouteScreen L42-83
+- `SettingsProjectGroupingRouteScreen.tsx` (86)
+  SettingsProjectGroupingRouteScreen L43-85
 - `SettingsProjectOverviewRouteScreen.tsx` (516)
   SettingsProjectOverviewRouteScreen L52-130 · ProjectOverviewContent L132-493 · RemoveCheckoutAction L495-515
 - `SettingsProviderAccountsRouteScreen.tsx` (588)

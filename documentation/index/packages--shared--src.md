@@ -313,6 +313,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SearchField L23-28 · SearchRange L30-38 · foldCharacter L42-56 · foldInPlace L57-66 · isCjk L67-77 · hasCjkWord L78-85 · continuesWord L86-97 · isWordStart L98-117 · foldSearchField L119-132 · prepareSearchField L134-145 · unwrapQuery L153-161 · isExactQuery L162-165 · foldWords L167-172 · foldQueryWords L174-181 · foldSearchQuery L182-187 · exactPhrase L188-192 · wordEnd L194-203 · withinOneEdit L204-223 · TokenMatch L234-244 · matchToken L245-328 · matchJoinedWords L329-365 · WeightedSearchField L367-391 · SearchFieldsMatch L393-405 · preparedField L407-409 · mergeRanges L414-427 · queryTokens L432-446 · findWholePhrase L447-471 · matchExactPhrase L472-508 · matchSearchFields L509-568 · messageSearchTokens L576-607 · +44 more
 - `paletteSearchCopy.ts` (21) — @public
   searchMatchHintLabel L15-20
+- `paperoAutosave.test.ts` (134) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/botAutosave.test.ts
+  Form L5-8
+- `paperoAutosave.ts` (74) — @effect-diagnostics globalTimers:off -- Runs in React handlers and effects, outside an Effect runtime.
+  createAutosave L8-73
+- `paperoOrder.test.ts` (52) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/botOrder.test.ts
+- `paperoOrder.ts` (39) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/botOrder.ts
+  Ordered L3-5 · orderPaperi L6-20 · movePaperoInOrder L21-38
 - `path.test.ts` (164)
 - `path.ts` (227) — Windows treats `/` and `\` alike, so any two leading separators name a UNC
   isWindowsDrivePath L1-3 · isUncPath L5-13 · isNetworkPath L14-18 · isWslSharePath L19-21 · isWindowsAbsolutePath L23-25 · isExplicitRelativePath L27-36 · isRootPath L38-41 · trimTrailingPathSeparators L43-54 · normalizeProjectPathForDispatch L56-58 · normalizeProjectPathForComparison L60-68 · foldLatinDiacritics L104-109 · newProjectFolderName L111-120 · stripSlashPrefixedWindowsDrive L125-127 · fileBasename L129-142 · fileDisplayName L143-145 · workspaceRelativeFilePath L147-176 · isAbsolutePath L178-182 · isHostPath L183-187 · isPastedFolderPath L192-199 · resolvePastedPath L200-219 · resolveWorkspaceFilePath L221-226

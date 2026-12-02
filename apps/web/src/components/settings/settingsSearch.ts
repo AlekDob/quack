@@ -800,6 +800,12 @@ export const SETTINGS_SEARCH_ITEMS = [
     ],
   },
   {
+    id: "quack-server",
+    title: msg("Quack server"),
+    to: "/settings/general",
+    searchTerms: [msg("paperi tasks calendar notes environment vps primary device")],
+  },
+  {
     id: "time-format",
     title: msg("Time format"),
     to: "/settings/general",

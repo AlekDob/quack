@@ -1,0 +1,479 @@
+/*
+ * Alek Notes inside Quack (ported from alek-notes index/note/mobile/spatial/nodes.css).
+ * Global CSS only for what classes cannot express: the outliner's pseudo-element dots and guide
+ * lines, rendered markdown, view transitions and keyframes. Colours are Quack's theme tokens.
+ * Phone layout follows the sheet's own width (container query), so it holds in a narrow pane too.
+ */
+.quack-notes {
+  --ink: var(--color-foreground);
+  --ink-soft: color-mix(in srgb, var(--color-foreground) 80%, transparent);
+  --ink-muted: var(--color-muted-foreground);
+  --ink-faint: color-mix(in srgb, var(--color-muted-foreground) 70%, transparent);
+  --paper: var(--color-background);
+  --wash: var(--color-accent);
+  --line: var(--color-border);
+  --accent: var(--color-primary);
+  --danger: var(--color-destructive);
+  --link: var(--color-primary);
+  --notes-bullet: #9fb3c8;
+  --halo: color-mix(in srgb, var(--notes-bullet) 30%, transparent);
+  --guide: var(--color-border);
+  --radius: 8px;
+  container: notes / inline-size;
+  position: relative;
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.quack-notes .main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 56px 48px 96px;
+}
+
+.quack-notes svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.quack-notes .icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--ink-muted);
+}
+
+.quack-notes .icon-btn:hover {
+  background: var(--wash);
+  color: var(--ink);
+}
+
+/* ---------- Pages, rows, search ---------- */
+
+.quack-notes .page-title {
+  margin: 0 0 4px;
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.quack-notes .page-sub {
+  margin: 0 0 20px;
+  color: var(--ink-muted);
+}
+
+.quack-notes .section-label {
+  display: block;
+  margin: 28px 0 6px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-faint);
+}
+
+.quack-notes .empty {
+  padding: 12px 0;
+  color: var(--ink-muted);
+}
+
+.quack-notes .status {
+  min-height: 1.2em;
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+}
+
+.quack-notes .search-input,
+.quack-notes textarea.editor {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  outline: none;
+}
+
+.quack-notes .search-input {
+  min-height: 48px;
+  padding: 8px 0;
+  font-size: 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.quack-notes .search-input:focus {
+  border-bottom-color: var(--ink-faint);
+}
+
+.quack-notes .filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin-top: 8px;
+}
+
+.quack-notes .filter {
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-faint);
+  font-size: 0.9rem;
+}
+
+.quack-notes .filter:hover {
+  color: var(--ink-soft);
+}
+
+.quack-notes .filter.active {
+  color: var(--ink);
+  font-weight: 550;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.quack-notes .rows {
+  list-style: none;
+  margin: 0 -10px;
+  padding: 0;
+}
+
+.quack-notes .row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 12px;
+  min-height: 40px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+  -webkit-touch-callout: none;
+}
+
+.quack-notes .row:hover {
+  background: var(--wash);
+}
+
+.quack-notes .row-title {
+  overflow-wrap: anywhere;
+}
+
+.quack-notes .row-side {
+  display: flex;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.quack-notes .row-snippet {
+  grid-column: 1 / -1;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.quack-notes mark {
+  border-radius: 2px;
+  background: color-mix(in srgb, #facc15 45%, transparent);
+  color: inherit;
+}
+
+/* ---------- Note sheet ---------- */
+
+.quack-notes .note-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.quack-notes .note-title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.9rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  outline: none;
+  text-overflow: ellipsis;
+}
+
+.quack-notes .note-title.journal-title {
+  font-size: 1.5rem;
+  font-weight: 450;
+  color: var(--ink-soft);
+}
+
+.quack-notes .note-meta {
+  margin: 2px 0 18px;
+}
+
+.quack-notes .note-menu {
+  position: relative;
+  margin-top: 2px;
+}
+
+.quack-notes .popover {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  min-width: 210px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--color-popover, var(--paper));
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 8px 24px rgb(0 0 0 / 0.08);
+  animation: notes-pop-in 150ms ease-out;
+}
+
+.quack-notes .popover button {
+  min-height: 36px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  text-align: left;
+}
+
+.quack-notes .popover button:hover {
+  background: var(--wash);
+}
+
+.quack-notes .danger {
+  color: var(--danger);
+}
+
+.quack-notes textarea.editor {
+  min-height: 60dvh;
+  resize: vertical;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+/* ---------- Blocks ---------- */
+
+.quack-notes .block {
+  /* Vertical centre of the bullet: the active block's elbow ends here. */
+  --mid: 14px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  min-height: 28px;
+}
+
+.quack-notes .bullet {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+/* Logseq halo: always when folded, on hover otherwise. */
+.quack-notes .bullet.closed::before,
+.quack-notes .bullet:hover::before {
+  outline: 4px solid var(--halo);
+}
+
+.quack-notes .task-hit {
+  display: grid;
+  place-items: center;
+  height: 28px;
+}
+
+.quack-notes .task {
+  margin: 0 4px 0 0;
+  accent-color: var(--ink);
+}
+
+.quack-notes .block-text,
+.quack-notes .block-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 28px;
+  padding: 2px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  cursor: text;
+}
+
+.quack-notes .block-text.empty::before {
+  content: attr(data-placeholder);
+  color: var(--ink-faint);
+}
+
+.quack-notes .block-text.done {
+  color: var(--ink-faint);
+  text-decoration: line-through;
+}
+
+.quack-notes .block-input {
+  display: block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  outline: none;
+  resize: none;
+  overflow: hidden;
+  background: transparent;
+  caret-color: var(--accent);
+}
+
+.quack-notes .block-input.raw {
+  padding: 8px;
+  border-radius: 6px;
+  background: var(--wash);
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+}
+
+.quack-notes .raw-block {
+  cursor: text;
+}
+
+.quack-notes .raw-block .preview > :is(h1, h2, h3):first-child {
+  margin-top: 0.9em;
+}
+
+.quack-notes .add-block {
+  min-height: 32px;
+  margin: 4px 0 0 18px;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: var(--ink-faint);
+  font-size: 0.88rem;
+  opacity: 0.7;
+}
+
+.quack-notes .add-block:hover,
+.quack-notes .add-block:focus-visible {
+  opacity: 1;
+  color: var(--ink-muted);
+}
+
+.quack-notes .block-toolbar {
+  display: none;
+}
+
+.quack-notes .block-root {
+  margin-bottom: 10px;
+}
+
+.quack-notes .block-root :is(.block-text, .block-input) {
+  font-size: 1.6rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.quack-notes .root-dot {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 2.4rem;
+  margin-left: -8px;
+}
+
+.quack-notes .root-dot .node-dot {
+  --size: 16px;
+  margin: 0;
+}
+
+/* Filled Logseq triangle, pointing down when open, right when folded; shifted into the indent. */
+.quack-notes .chevron {
+  position: absolute;
+  width: 18px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink-faint);
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+.quack-notes .chevron::before {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  margin: 0 auto;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid currentColor;
+  transition: transform 120ms ease-out;
+}
+
+.quack-notes .chevron.closed::before {
+  transform: rotate(-90deg);
+}
+
+.quack-notes .block:hover > .chevron,
+.quack-notes .chevron:focus-visible,
+.quack-notes .chevron.closed {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .quack-notes .chevron {
+    display: none;
+  }
+}
+
+/* The list is flat: each row draws one guide per ancestor, 22px apart, through the bullets. */
+.quack-notes .block.nested::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(var(--indent) * 22px);
+  background: linear-gradient(
+      to right,
+      transparent 8.5px,
+      var(--guide) 8.5px,
+      var(--guide) 9.5px,
+      transparent 9.5px
+    )
+    0 0 / 22px 100% repeat-x;
+  pointer-events: none;
+}
+
+/* Active block: the parent's guide bends towards its bullet. */
+.quack-notes .block.nested:focus-within::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: calc((var(--indent) - 1) * 22px + 8px);
+  z-index: 1;
+  width: 14px;
+  height: calc(var(--mid) + 8px);
+  border-left: 2px solid var(--link);
+  border-bottom: 2px solid var(--link);
+  border-bottom-left-radius: 8px;
+  pointer-events: none;
+}

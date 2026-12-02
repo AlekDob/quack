@@ -5,6 +5,8 @@
  * sign-in with the chosen access needs.
  */
 import {
+  AuthOrchestrationOperateScope,
+  AuthOrchestrationReadScope,
   type AuthCreatePairingCredentialInput,
   type AuthMcpClientAccess,
   type AuthPairingCredentialResult,
@@ -27,6 +29,7 @@ import { createEnvironmentCommand } from "./runtime.ts";
 const MINT_TIMEOUT_MS = 8_000;
 const PEER_PAIRING_CODE_LABEL = "T3 Code link";
 const MCP_APPROVAL_CODE_LABEL = "App sign-in";
+const WEB_SESSION_CODE_LABEL = "Quack on mobile";
 
 /** Minting failed; the user can still paste a code from the other environment. */
 export class PeerPairingCodeError extends Schema.TaggedError<PeerPairingCodeError>()(
@@ -137,5 +140,22 @@ export function createMcpApprovalCodeCommand<R, E>(
     label: "environment-data:mcp-approval-code:mint",
     execute: (access: AuthMcpClientAccess) =>
       mintOnEnvironment({ label: MCP_APPROVAL_CODE_LABEL, access }),
+  });
+}
+
+/**
+ * Mints a one-use code that signs a WebView into the environment's own web app. It carries only
+ * what the Quack pages need (read and operate on orchestration), not the phone's full scopes.
+ */
+export function createWebSessionCodeCommand<R, E>(
+  runtime: Atom.AtomRuntime<EnvironmentRegistry | HttpClient.HttpClient | R, E>,
+) {
+  return createEnvironmentCommand(runtime, {
+    label: "environment-data:web-session-code:mint",
+    execute: (_input: null) =>
+      mintOnEnvironment({
+        label: WEB_SESSION_CODE_LABEL,
+        scopes: [AuthOrchestrationReadScope, AuthOrchestrationOperateScope],
+      }).pipe(Effect.map((minted) => minted.credential)),
   });
 }

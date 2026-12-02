@@ -187,6 +187,10 @@ export interface Preferences {
   readonly workingShelfEnabled?: boolean;
   /** The kind of question the Workflows tab's Needs you list was last narrowed to. */
   readonly workflowQuestionKind?: string;
+  /** Papero ids in the order the person arranged them under Quack. */
+  readonly paperiOrder?: readonly string[];
+  /** Environment holding Paperi, tasks, calendar and notes; null or unset means the first linked. */
+  readonly quackEnvironmentId?: string | null;
   readonly useLastProjectForNewThreads?: boolean;
   readonly lastThreadProject?: typeof ThreadProject.Type;
   readonly modelFavorites?: ReadonlyArray<{
@@ -285,6 +289,8 @@ function sanitizePreferences(parsed: Preferences): Preferences {
     threadRowLayout?: Readonly<Record<string, ReadonlyArray<string>>>;
     workingShelfEnabled?: boolean;
     workflowQuestionKind?: string;
+    paperiOrder?: readonly string[];
+    quackEnvironmentId?: string | null;
     useLastProjectForNewThreads?: boolean;
     lastThreadProject?: typeof ThreadProject.Type;
     modelFavorites?: Preferences["modelFavorites"];
@@ -454,6 +460,14 @@ function sanitizePreferences(parsed: Preferences): Preferences {
   }
   if (typeof parsed.workflowQuestionKind === "string") {
     preferences.workflowQuestionKind = parsed.workflowQuestionKind;
+  }
+  if (Array.isArray(parsed.paperiOrder)) {
+    preferences.paperiOrder = parsed.paperiOrder.filter(
+      (id): id is string => typeof id === "string",
+    );
+  }
+  if (typeof parsed.quackEnvironmentId === "string" || parsed.quackEnvironmentId === null) {
+    preferences.quackEnvironmentId = parsed.quackEnvironmentId;
   }
   if (typeof parsed.useLastProjectForNewThreads === "boolean") {
     preferences.useLastProjectForNewThreads = parsed.useLastProjectForNewThreads;
