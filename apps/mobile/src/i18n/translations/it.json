@@ -6007,6 +6007,7 @@
   "8f4c4946ba647529": ["Caricamento non riuscito per '", ["name"], "' (", ["status"], ")."],
   "6d25f6996ff2f18f": ["Caricamento non riuscito per '", ["name"], "'."],
   "35325225704f953e": "Riprova o rimuovi l'allegato non riuscito",
+  "730db67b8fa5c1ac": [["label"], " · non disponibile"],
   "79da500ca91c35a5": [
     "Rimuovi elementi di contesto finché non ce ne sono al massimo ",
     ["max"],
@@ -13017,5 +13018,21 @@
   "729aee320c60dae6": "Nascondi tutto",
   "85e05be6a9ae3c23": "Zen",
   "9ef3a733ac26bb62": "Chiamate agli strumenti nella chat",
-  "8d545d54c0a9e950": "Nascondi i comandi, le modifiche e le ricerche eseguiti dagli agenti. \"Nascondi quelli riusciti\" mantiene gli errori. Zen mostra solo le risposte finali. Approvazioni, domande ed errori sono sempre visibili."
+  "8d545d54c0a9e950": "Nascondi i comandi, le modifiche e le ricerche eseguiti dagli agenti. \"Nascondi quelli riusciti\" mantiene gli errori. Zen mostra solo le risposte finali. Approvazioni, domande ed errori sono sempre visibili.",
+  "37217296b2d03faf": "Sposta in un progetto…",
+  "3b89afbe41e33667": "Percorso della cartella",
+  "a2b6a9bf7a33afb7": "Cambia cartella del progetto",
+  "e7bd97e7e42f893c": "Scegli una cartella di lavoro",
+  "39db243430e8a76e": "Usa cartella",
+  "4cf9f622f256004d": "Cartella di lavoro mancante",
+  "16b4c53c12aac779": "Scegli cartella",
+  "73ec94623d406aa9": "Continua senza progetto",
+  "82bae19370780d87": "Controlla di nuovo",
+  "498701a5b08b60f0": "Sposta il thread in un progetto",
+  "fcd156036dc2d6e9": "Non è stato possibile cambiare la cartella di lavoro.",
+  "6984eaf8ef935d1e": "Sposta thread",
+  "0ee67c40e79362f8": "Cartella di lavoro mancante",
+  "2df76011417604dd": "Questo thread continuerà in una cartella vuota. La conversazione resta qui.",
+  "9ed416604a3e6a5f": "La conversazione resta nel thread. I file restano nella cartella attuale.",
+  "6837963e9a802a65": "Cartella attuale"
 }
