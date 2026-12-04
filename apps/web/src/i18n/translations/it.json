@@ -7812,6 +7812,22 @@
   "1f5e04895bb5ed00": ["Thread, ", ["title"]],
   "06bdcfa05cbfd906": "Scegli un thread",
   "113f80410a1d881b": "Cerca thread o progetti...",
+  "06a8cac168bb5f7d": [
+    "Nessun thread attivo su ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ". I thread di altri ambienti non possono essere collegati qui."
+  ],
+  "250b26e22ab65d29": [
+    "Nessun thread attivo corrispondente su ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ". I thread di altri ambienti non possono essere collegati qui."
+  ],
   "2f664754d005d9a7": "Nessun thread attivo trovato.",
   "6095e59daf8ac2d6": "Collegato",
   "957f597e50409e51": "Thread completato",
@@ -11053,7 +11069,6 @@
   "a3edb5a4f8bb2dce": "Chiudi l'errore dell'input vocale",
   "991e292dfcee7568": ["Chiudi (", ["shortcut"], ")"],
   "670c758e070f7814": "Impossibile elencare i microfoni. Quello predefinito del sistema funziona ancora.",
-  "f6d97f9b7f3d8ace": "Microfono selezionato (non disponibile)",
   "2d305326dda2e5da": "Predefinito del sistema",
   "0dc5834118cf4447": "Configura l'input vocale",
   "578735bb1c0efe74": "L'input vocale è pronto",
@@ -11086,8 +11101,6 @@
   "98ed8f506364a87f": "Caricamento dei modelli di trascrizione…",
   "a4e595301b3341ed": "Microfono",
   "81c5624fe6591187": "Predefinito del sistema",
-  "c0324e108c6974ad": "Microfono selezionato (non disponibile)",
-  "0b52e7b44f85c726": "Quel microfono è scollegato. Scegline un altro.",
   "afe1cc07ca4f38b9": "Riprova a caricare i modelli",
   "877cb42d60a049ac": "Annulla il download",
   "664e063ad59d3538": "Impostazioni vocali",
@@ -12375,6 +12388,7 @@
   "15c077af28a80771": "Solo valori delle celle. Grafici, immagini e formattazione non vengono mostrati. Anteprima limitata a 250.000 righe, 1.024 colonne e testo delle celle ridotto.",
   "05222a2449fdb67e": "Solo valori delle celle. Grafici, immagini e formattazione non vengono mostrati.",
   "9fd5e1a67eef8abb": "Testo e immagini. L'impaginazione e gli oggetti incorporati possono essere diversi dall'originale.",
+  "a50be788ea7f39dd": "Questo foglio ha valori oltre le colonne mostrate nell'anteprima.",
   "4e847c438e6e8535": "Questo foglio è vuoto.",
   "1b663256ff527feb": "Non è stato possibile mostrare questo documento Office.",
   "5cf1904d8d2547e8": "Non è stato possibile caricare il visualizzatore Office.",
@@ -18102,6 +18116,8 @@
   "5316e9d9a5da0eb9": [["value"], "s"],
   "0c53d0b57b217d4b": [["value"], "m"],
   "23fe7d8dce85d3f8": [["value"], "h"],
+  "2c50aed59a4f08c7": [["value"], "m"],
+  "7fd6e543b3d475d1": [["value"], "h"],
   "f0d5a188e60dd51a": "Campionamento su richiesta",
   "b0e5817c14c6f615": ["Campionamento ogni ", ["ms"], " ms"],
   "bc3ae76f5d649085": [
@@ -21239,7 +21255,6 @@
       }
     ]
   ],
-  "05c953d942199bee": "Aggiornamento pronto da scaricare",
   "bf9b64067962d8fa": "Cosa è cambiato",
   "bfb881c6040ecffa": [
     "Novità in ",
@@ -21970,6 +21985,7 @@
   "e9fa2a9e07bc739a": "Apri in una pagina a parte",
   "8d190462c2dd9550": "Chiudi il pannello",
   "c39d3d15fe08b066": "Questa esecuzione non lo elenca più.",
+  "cfb5a6c51e948b3f": "Questo link non indica da quale esecuzione proviene.",
   "115c69de3202f664": "Apri",
   "a7cada74ffde72c4": [
     [
@@ -22715,5 +22731,27 @@
   "9ed416604a3e6a5f": "La conversazione resta con il thread. I file restano nella cartella attuale.",
   "6837963e9a802a65": "Cartella attuale",
   "cf13d3cec58613fb": "Nessun progetto",
-  "dbdefddd97dbdbac": "Sposta thread"
+  "dbdefddd97dbdbac": "Sposta thread",
+  "1d45e88138b4a837": "Aggiornamento pronto da scaricare",
+  "f44a122983fb1952": "Aggiornamento pronto da installare",
+  "c8bac68c57d8335f": [
+    "Server per",
+    " ",
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    }
+  ],
+  "ce02217e83bceb77": "Questa immagine disco è danneggiata.",
+  "e18015e452847023": "Le anteprime supportano le immagini disco con un volume HFS+.",
+  "9e9790c111ff47b6": "Questa immagine disco usa APFS, che non può ancora essere mostrata in anteprima.",
+  "77d412cf9a4857cc": "Questa immagine disco è cifrata.",
+  "08ec49219b8af68b": "Per elencare il contenuto di questa immagine disco servono più di 128 MB di dati.",
+  "4759a926847895e6": "Questa immagine disco contiene più di 100.000 elementi.",
+  "329513aa4f6f5551": "Questa immagine disco usa un formato di compressione che non può essere mostrato in anteprima. Sono supportate le immagini Zlib e ADC.",
+  "9f09c8b236bb151d": "Questo file è memorizzato in forma compressa e non può essere mostrato in anteprima."
 }
