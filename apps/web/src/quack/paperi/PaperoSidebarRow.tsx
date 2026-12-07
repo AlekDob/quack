@@ -90,6 +90,8 @@ export function PaperoSidebarRow({
   const m = useMessages();
   const status = usePaperoChatStatus(environmentId, papero);
   const label = status ? m(status.label) : null;
+  // Pulse marks Working and Connecting: both mean the agent is busy.
+  const working = status?.pulse === true;
   const rename = useRenamePapero(environmentId, papero);
   const isRowEvent = (event: ReactMouseEvent | ReactKeyboardEvent) =>
     (event.target as Element).closest("button, input") === null;
@@ -125,13 +127,20 @@ export function PaperoSidebarRow({
             }}
           >
             <span className={SIDEBAR_FACE_SLOT}>
+              {/* Quack: a working agent gets a pulsing yellow ring, visible at a glance. */}
+              {working ? (
+                <span
+                  aria-hidden
+                  className="absolute -inset-0.5 rounded-md ring-2 ring-warning motion-safe:animate-status-pulse"
+                />
+              ) : null}
               <DuckImage duck={paperoDuckId(papero)} className="size-5" />
               {status ? (
                 <span
                   aria-hidden
                   className={cn(
                     "absolute -right-0.5 -bottom-0.5 size-2 rounded-full ring-2 ring-sidebar",
-                    status.dotClass,
+                    working ? "bg-warning" : status.dotClass,
                     status.pulse && "motion-safe:animate-status-pulse",
                   )}
                 />

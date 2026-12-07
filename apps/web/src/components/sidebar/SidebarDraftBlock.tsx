@@ -201,7 +201,7 @@ const SidebarDraftRow = memo(function SidebarDraftRow(props: {
         onKeyDown={handleKeyDown}
       >
         <div
-          className="relative z-10 h-(--sidebar-card-height) px-(--sidebar-row-content-inset) py-(--sidebar-content-inset)"
+          className="relative z-10 h-(--sidebar-card-height) px-(--sidebar-row-content-inset) py-1.5"
           style={{ "--sidebar-card-height": props.cardHeight } as CSSProperties}
         >
           <div className="flex h-5 min-w-0 items-center gap-1.5">
@@ -239,7 +239,7 @@ const SidebarDraftRow = memo(function SidebarDraftRow(props: {
             </span>
           </div>
           <div
-            className="mt-0.5 truncate text-start text-sm font-medium text-foreground/90"
+            className="mt-0.5 truncate text-start text-xs/5 font-medium text-foreground/90"
             dir={markdownProseDirection(preview)}
           >
             {preview}

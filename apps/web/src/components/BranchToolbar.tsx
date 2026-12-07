@@ -37,8 +37,8 @@ import {
   resolveCurrentWorkspaceLabel,
   resolveEnvModeLabel,
   resolveLockedWorkspaceLabel,
-  resolvePreviousWorktreeLabel,
-  resolvePreviousWorktreeSeed,
+  resolveProjectWorktreeSeeds,
+  type PreviousWorktreeSeed,
   shouldShowEnvironmentIndicator,
 } from "./BranchToolbar.logic";
 import {
@@ -49,7 +49,7 @@ import { BranchToolbarEnvironmentSelector } from "./BranchToolbarEnvironmentSele
 import { openAddProjectToMachine } from "./AddProjectToMachineDialog";
 import { type AddProjectTarget, useAddProjectTargets } from "../hooks/useAddProjectTargets";
 import { BranchToolbarEnvModeSelector } from "./BranchToolbarEnvModeSelector";
-import { PreviousWorktreeItemContent } from "./PreviousWorktreeItemContent";
+import { WorktreeItemContent } from "./WorktreeItemContent";
 import { WorktreeRepositoriesControl } from "./WorktreeRepositoriesControl";
 import { useWorktreeBaseBranch } from "../worktreeRepositoryChoiceStore";
 import { ThreadDetailsControl } from "./chat/ThreadDetailsControl";
@@ -174,9 +174,8 @@ interface RunContextSelectorProps {
   effectiveEnvMode: EnvMode;
   activeWorktreePath: string | null;
   onEnvModeChange: (mode: EnvMode) => void;
-  previousWorktreeLabel: string | null;
-  previousWorktreeBranch: string | null;
-  onUsePreviousWorktree: () => void;
+  worktreeSeeds: readonly PreviousWorktreeSeed[];
+  onUseWorktree: (seed: PreviousWorktreeSeed) => void;
   addTargets: readonly AddProjectTarget[];
   onAddToMachine: (environmentId: EnvironmentId) => void;
 }
@@ -198,9 +197,8 @@ const RunContextSelector = memo(function RunContextSelector({
   effectiveEnvMode: requestedEnvMode,
   activeWorktreePath,
   onEnvModeChange,
-  previousWorktreeLabel,
-  previousWorktreeBranch,
-  onUsePreviousWorktree,
+  worktreeSeeds,
+  onUseWorktree,
   addTargets,
   onAddToMachine,
 }: RunContextSelectorProps) {
@@ -346,7 +344,7 @@ const RunContextSelector = memo(function RunContextSelector({
         className={
           isPanel
             ? "w-(--anchor-width)"
-            : previousWorktreeLabel
+            : worktreeSeeds.length > 0
               ? "w-[min(21rem,calc(100vw-2rem))]"
               : undefined
         }
@@ -437,8 +435,9 @@ const RunContextSelector = memo(function RunContextSelector({
             <MenuRadioGroup
               value={effectiveEnvMode}
               onValueChange={(value) => {
-                if (value === "previous-worktree") {
-                  onUsePreviousWorktree();
+                const seed = worktreeSeeds.find((entry) => entry.worktreePath === value);
+                if (seed) {
+                  onUseWorktree(seed);
                   return;
                 }
                 onEnvModeChange(value as EnvMode);
@@ -464,11 +463,16 @@ const RunContextSelector = memo(function RunContextSelector({
                   <span className="min-w-0 truncate">{resolveEnvModeLabel("worktree", m)}</span>
                 </span>
               </MenuRadioItem>
-              {previousWorktreeLabel ? (
-                <MenuRadioItem disabled={envModeLocked} value="previous-worktree" closeOnClick>
-                  <PreviousWorktreeItemContent branch={previousWorktreeBranch} />
+              {worktreeSeeds.map((seed) => (
+                <MenuRadioItem
+                  key={seed.worktreePath}
+                  disabled={envModeLocked}
+                  value={seed.worktreePath}
+                  closeOnClick
+                >
+                  <WorktreeItemContent seed={seed} />
                 </MenuRadioItem>
-              ) : null}
+              ))}
             </MenuRadioGroup>
           </MenuGroup>
         ) : null}
@@ -680,20 +684,17 @@ export const BranchToolbar = memo(function BranchToolbar({
   const canUsePreviousWorktree = !isServerThread && !envModeLocked && !forceNewWorktree;
   const projectRefsForWorktreeLookup = canUsePreviousWorktree ? [activeProjectRef] : [];
   const projectThreads = useThreadShellsForProjectRefs(projectRefsForWorktreeLookup);
-  const previousWorktreeSeed = canUsePreviousWorktree
-    ? resolvePreviousWorktreeSeed({
+  const worktreeSeeds = canUsePreviousWorktree
+    ? resolveProjectWorktreeSeeds({
         threads: projectThreads,
         currentWorktreePath: activeWorktreePath,
       })
-    : null;
-  const previousWorktreeLabel = previousWorktreeSeed
-    ? resolvePreviousWorktreeLabel(previousWorktreeSeed, m)
-    : null;
-  const onUsePreviousWorktree = () => {
-    if (!previousWorktreeSeed) return;
+    : [];
+  const previousWorktreeSeed = worktreeSeeds[0] ?? null;
+  const onUseWorktree = (seed: PreviousWorktreeSeed) => {
     setDraftThreadContext(draftId ?? threadRef, {
-      branch: previousWorktreeSeed.branch,
-      worktreePath: previousWorktreeSeed.worktreePath,
+      branch: seed.branch,
+      worktreePath: seed.worktreePath,
       envMode: "worktree",
       projectRef: activeProjectRef,
     });
@@ -705,14 +706,14 @@ export const BranchToolbar = memo(function BranchToolbar({
       openBranchPicker: () => branchSelectorRef.current?.open(),
       usePreviousWorktree: () => {
         if (!showGitControls || !canUsePreviousWorktree || !previousWorktreeSeed) return;
-        onUsePreviousWorktree();
+        onUseWorktree(previousWorktreeSeed);
         onComposerFocusRequest?.();
       },
     }),
     [
       canUsePreviousWorktree,
       onComposerFocusRequest,
-      onUsePreviousWorktree,
+      onUseWorktree,
       previousWorktreeSeed,
       showGitControls,
     ],
@@ -766,9 +767,8 @@ export const BranchToolbar = memo(function BranchToolbar({
             effectiveEnvMode={effectiveEnvMode}
             activeWorktreePath={activeWorktreePath}
             onEnvModeChange={onEnvModeChange}
-            previousWorktreeLabel={previousWorktreeLabel}
-            previousWorktreeBranch={previousWorktreeSeed?.branch ?? null}
-            onUsePreviousWorktree={onUsePreviousWorktree}
+            worktreeSeeds={worktreeSeeds}
+            onUseWorktree={onUseWorktree}
             addTargets={addTargets}
             onAddToMachine={onAddToMachine}
           />
@@ -818,9 +818,8 @@ export const BranchToolbar = memo(function BranchToolbar({
             effectiveEnvMode={effectiveEnvMode}
             activeWorktreePath={activeWorktreePath}
             onEnvModeChange={onEnvModeChange}
-            previousWorktreeLabel={previousWorktreeLabel}
-            previousWorktreeBranch={previousWorktreeSeed?.branch ?? null}
-            onUsePreviousWorktree={onUsePreviousWorktree}
+            worktreeSeeds={worktreeSeeds}
+            onUseWorktree={onUseWorktree}
             addTargets={addTargets}
             onAddToMachine={onAddToMachine}
           />
@@ -861,9 +860,8 @@ export const BranchToolbar = memo(function BranchToolbar({
               effectiveEnvMode={effectiveEnvMode}
               activeWorktreePath={activeWorktreePath}
               onEnvModeChange={onEnvModeChange}
-              previousWorktreeLabel={previousWorktreeLabel}
-              previousWorktreeBranch={previousWorktreeSeed?.branch ?? null}
-              onUsePreviousWorktree={onUsePreviousWorktree}
+              worktreeSeeds={worktreeSeeds}
+              onUseWorktree={onUseWorktree}
             />
           ) : null}
         </div>

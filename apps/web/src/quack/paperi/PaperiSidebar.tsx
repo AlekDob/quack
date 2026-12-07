@@ -13,18 +13,12 @@ import type { EnvironmentId, Papero } from "@t3tools/contracts";
 import { useLocation, useNavigate, useParams } from "@tanstack/react-router";
 import { movePaperoInOrder, orderPaperi } from "@t3tools/shared/paperoOrder";
 import * as Schema from "effect/Schema";
-import { T, useGT } from "gt-react";
-import { BrainIcon, PlusIcon } from "lucide-react";
+import { useGT } from "gt-react";
+import { PlusIcon } from "lucide-react";
 import { useEffect } from "react";
 
 import { Collapsible, CollapsiblePanel } from "~/components/ui/collapsible";
-import {
-  SidebarGroup,
-  SidebarMenu,
-  SidebarMenuButton,
-  SidebarMenuItem,
-  useSidebarMobile,
-} from "~/components/ui/sidebar";
+import { SidebarGroup, SidebarMenu, useSidebarMobile } from "~/components/ui/sidebar";
 import { useLocalStorage } from "~/hooks/useLocalStorage";
 import { cn } from "~/lib/utils";
 import { QuackServerNotice } from "../QuackServerNotice";
@@ -50,7 +44,7 @@ const orderSchema = Schema.Array(Schema.String);
 const DRAG_SENSOR_OPTIONS = { activationConstraint: { distance: 6 } };
 const DRAG_MODIFIERS = [restrictToVerticalAxis, restrictToParentElement];
 
-/** Quack: the Paperi section (each row opens its permanent chat), then Brain (tasks live there). */
+/** Quack: the Paperi section; each row opens its permanent chat. */
 export function PaperiSidebar() {
   const gt = useGT();
   const navigate = useNavigate();
@@ -105,23 +99,8 @@ export function PaperiSidebar() {
           </div>
         </CollapsiblePanel>
       </Collapsible>
-      <div className={cn("pt-1", SIDEBAR_MENU_SCOPE)}>
-        <SidebarMenu>
-          <SidebarMenuItem>
-            <SidebarMenuButton
-              onClick={() => {
-                closeMobile();
-                void navigate({ to: "/notes", search: {} });
-              }}
-            >
-              <BrainIcon />
-              <span className="truncate">
-                <T context="Quack: the person's notes vault, named Brain">Brain</T>
-              </span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-        </SidebarMenu>
-      </div>
+      {/* Brain lives in the footer icons; this line closes the agents off from the threads. */}
+      <div aria-hidden className="mx-2 mt-3 mb-1 border-b border-sidebar-foreground/25" />
     </SidebarGroup>
   );
 }

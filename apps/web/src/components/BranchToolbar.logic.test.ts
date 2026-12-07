@@ -19,6 +19,7 @@ import {
   resolveDefaultWorktreeBaseBranch,
   resolveLocalCheckoutBranchMismatch,
   resolveLockedWorkspaceLabel,
+  resolveProjectWorktreeSeeds,
   sanitizeNewRefName,
   shouldIncludeBranchPickerItem,
   isBranchHoldCurrent,
@@ -179,6 +180,32 @@ describe("resolveLockedWorkspaceLabel", () => {
     ["C:\\Users\\me\\worktrees\\feature-x", "feature-x"],
   ])("names the worktree at %s", (path, label) => {
     expect(resolveLockedWorkspaceLabel(path, "worktree")).toBe(label);
+  });
+});
+
+describe("resolveProjectWorktreeSeeds", () => {
+  it("lists each live worktree once, newest first, without the current one", () => {
+    const thread = (worktreePath: string | null, updatedAt: string, archivedAt?: string) => ({
+      branch: worktreePath ? `t3/${worktreePath.split("/").at(-1)}` : null,
+      worktreePath,
+      updatedAt,
+      archivedAt: archivedAt ?? null,
+    });
+    const seeds = resolveProjectWorktreeSeeds({
+      threads: [
+        thread("/w/a", "2026-12-01T00:00:00Z"),
+        thread("/w/b", "2026-12-03T00:00:00Z"),
+        thread("/w/a", "2026-12-04T00:00:00Z"),
+        thread("/w/current", "2026-12-05T00:00:00Z"),
+        thread("/w/archived", "2026-12-06T00:00:00Z", "2026-12-06T00:00:00Z"),
+        thread(null, "2026-12-07T00:00:00Z"),
+      ],
+      currentWorktreePath: "/w/current",
+    });
+    expect(seeds).toEqual([
+      { branch: "t3/a", worktreePath: "/w/a" },
+      { branch: "t3/b", worktreePath: "/w/b" },
+    ]);
   });
 });
 
