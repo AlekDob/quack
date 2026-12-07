@@ -16,6 +16,8 @@ export type NotesPageUrl =
 function buildNotesPageUrl(httpBaseUrl: string, code: string): string {
   const url = new URL(httpBaseUrl);
   url.pathname = "/notes";
+  // The web page hides its sidebar and the Tasks/Calendar items the app already shows natively.
+  url.searchParams.set("embed", "1");
   return setPairingTokenOnUrl(url, code).toString();
 }
 

@@ -33,3 +33,15 @@ Quack VPS è un altro server ancora, diverso da T3 sul VPS: `quack-vps.service`,
 **Causa.** Il telefono usa come server Quack quello scelto in Impostazioni > Generale > Server Quack. Se non ne hai scelto uno, usa il **primo** ambiente collegato, che può essere un server senza agenti (per esempio T3 sul VPS).
 
 **Soluzione.** Scegli Quack VPS in Impostazioni > Generale > Server Quack. Se il server scelto non risponde, la fila degli avatar mostra "Gli agenti non sono su questo server" e porta lì.
+
+## 3. Il Brain su iPhone dice "Notes could not open"
+
+**Causa.** Il Brain sul telefono è la pagina `/notes` del server Quack in una WebView. Quack VPS gira dal sorgente (`node src/bin.ts serve`): senza `apps/web/dist` risponde 503 "No static directory configured".
+
+**Soluzione.** Sul VPS: `cd /mnt/data/quack/src/apps/web && PATH=/mnt/data/quack/node-v26.13.1-linux-x64/bin:$PATH ../../node_modules/.bin/vp build` (circa 2 minuti), poi `systemctl --user restart quack-vps.service`. Va rifatto dopo ogni aggiornamento del codice sul VPS.
+
+## 4. Dopo aver aperto il Brain, il telefono perde il server ("environment credential is invalid")
+
+**Causa.** La WebView del Brain usa `sharedCookiesEnabled`: su iOS il cookie della pagina finisce nel contenitore cookie dell'app, e le chiamate dell'app partono con quel cookie più la chiave DPoP. Il server sceglieva il cookie prima dell'header, trovava una sessione senza DPoP e rispondeva 401.
+
+**Soluzione.** `selectRequestCredential` (`apps/server/src/auth/EnvironmentAuth.ts`) ora preferisce l'header `Authorization` (Bearer o DPoP) al cookie. Il server va aggiornato; l'app no.

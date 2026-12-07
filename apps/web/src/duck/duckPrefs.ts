@@ -10,7 +10,7 @@ const DUCK_IMAGES = import.meta.glob<string>("./ducks/*.webp", { eager: true, im
 
 const duckIdOf = (path: string) => path.slice(path.lastIndexOf("/") + 1, -".webp".length);
 
-/** Every duck avatar id (`duck1`…`duck35`, `jack`), in picker order. */
+/** Every duck avatar id (`duck1`…`duck35`, `jack`, `astro`), in picker order. */
 export const DUCK_IDS = Object.keys(DUCK_IMAGES)
   .map(duckIdOf)
   .sort((a, b) => a.localeCompare(b, "en", { numeric: true }));

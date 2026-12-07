@@ -1172,6 +1172,41 @@ it.layer(Layer.mergeAll(NodeServices.layer, NodePlatformCrypto.layer))(
         ),
     );
 
+    it.effect("prefers a DPoP token over a browser cookie the same device's WebView left", () =>
+      Effect.gen(function* () {
+        const serverAuth = yield* EnvironmentAuth.EnvironmentAuth;
+        const sessions = yield* SessionStore.SessionStore;
+        const browser = yield* serverAuth.issueSession();
+        const key = makeDpopKey();
+        const { access_token: token } = yield* serverAuth.exchangeBootstrapCredentialForAccessToken(
+          "desktop-bootstrap-token",
+          ["orchestration:read"],
+          requestMetadata,
+          { proofKeyThumbprint: key.thumbprint },
+        );
+        const iat = Math.floor((yield* DateTime.now).epochMilliseconds / 1_000);
+        const verified = yield* serverAuth.authenticateHttpRequest({
+          method: "GET",
+          url: "/api/auth/session",
+          cookies: { [sessions.cookieName]: browser.token },
+          headers: {
+            host: "192.168.1.50:3773",
+            authorization: `DPoP ${token}`,
+            dpop: key.sign({
+              method: "GET",
+              url: "http://192.168.1.50:3773/api/auth/session",
+              token,
+              iat,
+            }),
+          },
+        } as never);
+
+        expect(verified.sessionId).not.toBe(browser.sessionId);
+      }).pipe(
+        Effect.provide(layerEnvironmentAuth({ desktopBootstrapToken: "desktop-bootstrap-token" })),
+      ),
+    );
+
     it.effect("rejects a replayed proof on a bound RPC socket ticket", () =>
       Effect.gen(function* () {
         const serverAuth = yield* EnvironmentAuth.EnvironmentAuth;

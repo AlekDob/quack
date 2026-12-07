@@ -762,11 +762,8 @@ export function selectRequestCredential(
   cookieName: string,
   legacyCookieName: string | undefined,
 ) {
-  const cookieToken = request.cookies[cookieName];
-  if (cookieToken) {
-    return { token: cookieToken, source: "cookie" } as const;
-  }
-
+  // An explicit Authorization header wins: on iOS a WebView's cookie lands in the app's shared
+  // cookie jar and rides along on the native client's DPoP requests.
   const bearerToken = parseBearerToken(request);
   if (bearerToken !== null) {
     return { token: bearerToken, source: "bearer" } as const;
@@ -775,6 +772,11 @@ export function selectRequestCredential(
   const dpopToken = parseDpopToken(request);
   if (dpopToken !== null) {
     return { token: dpopToken, source: "dpop" } as const;
+  }
+
+  const cookieToken = request.cookies[cookieName];
+  if (cookieToken) {
+    return { token: cookieToken, source: "cookie" } as const;
   }
 
   const legacyToken = legacyCookieName ? request.cookies[legacyCookieName] : undefined;

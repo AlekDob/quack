@@ -13,7 +13,10 @@ export type PaperoId = typeof PaperoId.Type;
 export const PAPERO_DUCK_IDS = [
   ...Array.from({ length: 35 }, (_, index) => `duck${index + 1}`),
   "jack",
+  "astro",
 ] as const;
+// Astro is picked on purpose, never drawn: keeping it out of the hash pool leaves every existing default duck unchanged.
+const DEFAULT_DUCK_POOL = PAPERO_DUCK_IDS.filter((duck) => duck !== "astro");
 export const PaperoDuckId = Schema.String.check(
   Schema.makeFilter((duck: string) => PAPERO_DUCK_IDS.includes(duck) || "Expected a Quack duck id"),
 );
@@ -22,7 +25,7 @@ export const PaperoDuckId = Schema.String.check(
 export const defaultPaperoDuck = (id: string): string => {
   let hash = 2166136261;
   for (const char of id) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619) >>> 0;
-  return PAPERO_DUCK_IDS[hash % PAPERO_DUCK_IDS.length]!;
+  return DEFAULT_DUCK_POOL[hash % DEFAULT_DUCK_POOL.length]!;
 };
 
 export const Papero = Schema.Struct({

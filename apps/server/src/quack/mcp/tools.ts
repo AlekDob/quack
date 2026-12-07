@@ -130,7 +130,7 @@ const BotListTool = Tool.make("bot_list", {
 const BotCreateTool = Tool.make("bot_create", {
   ...shared,
   description:
-    "Create a Papero: a named assistant with instructions (its role), an optional duck avatar id (duck1 to duck35, jack) and its permanent chat in projectId (omit it for no project). modelSelection defaults to yours; values from orchestrator_capabilities. Only when the user asks for one.",
+    "Create a Papero: a named assistant with instructions (its role), an optional duck avatar id (duck1 to duck35, jack, astro) and its permanent chat in projectId (omit it for no project). modelSelection defaults to yours; values from orchestrator_capabilities. Only when the user asks for one.",
   parameters: Schema.Struct({
     ...PaperoCreateInput.fields,
     modelSelection: Schema.optional(ModelSelection),

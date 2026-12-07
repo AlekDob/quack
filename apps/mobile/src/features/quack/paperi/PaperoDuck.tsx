@@ -39,6 +39,7 @@ const DUCK_IMAGES: Readonly<Record<(typeof PAPERO_DUCK_IDS)[number], number>> = 
   duck34: require("../../../../assets/ducks/duck34.webp"),
   duck35: require("../../../../assets/ducks/duck35.webp"),
   jack: require("../../../../assets/ducks/jack.webp"),
+  astro: require("../../../../assets/ducks/astro.webp"),
 };
 
 export const DUCK_IDS = PAPERO_DUCK_IDS;

@@ -129,12 +129,14 @@ function PlannerShell({ view }: { readonly view: "tasks" | "calendar" }) {
 
 type NavItem = readonly [NotesView, NotesSearch, string, ReactNode];
 
-/** Journal, Task, Calendar, Search, Graph: a row on a wide sheet, a floating dock on a phone. */
+/**
+ * Journal, Task, Calendar, Search, Graph: a row on a wide sheet, a floating dock on a phone. In
+ * the iPhone app it is a small row on top without Task and Calendar, which the app switches natively.
+ */
 function NotesNav({ view, embed }: { readonly view: NotesView; readonly embed: boolean }) {
   const gt = useGT();
   const zoom = useZoomNav();
   const flag = embed ? { embed: true as const } : {};
-  // The iPhone app shows its own Tasks and Calendar next to the WebView.
   const planner: ReadonlyArray<NavItem> = embed
     ? []
     : [
@@ -158,7 +160,7 @@ function NotesNav({ view, embed }: { readonly view: NotesView; readonly embed: b
     ["graph", { view: "graph", ...flag }, gt`Graph`, <WaypointsIcon key="g" />],
   ];
   return (
-    <nav className="dock" aria-label={gt`Notes navigation`}>
+    <nav className={embed ? "dock embedded" : "dock"} aria-label={gt`Notes navigation`}>
       {items.map(([id, search, label, icon]) => (
         <a
           key={id}

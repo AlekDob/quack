@@ -26,6 +26,11 @@ const text = (value: unknown, max: number) =>
 /** The router parses "?embed=1" as a number, so every truthy spelling counts. */
 const isOn = (value: unknown) => value === true || value === 1 || value === "1" || value === "true";
 
+/** react-native-webview injects this bridge, so the page knows it is in the app even without ?embed=1. */
+const isInAppWebView = () => typeof window !== "undefined" && "ReactNativeWebView" in window;
+
+const isEmbed = (value: unknown) => isOn(value) || isInAppWebView();
+
 export function validateNotesSearch(raw: Record<string, unknown>): NotesSearch {
   const path = text(raw.path, 300);
   const b = text(raw.b, 60);
@@ -38,7 +43,7 @@ export function validateNotesSearch(raw: Record<string, unknown>): NotesSearch {
     ...(create ? { create } : {}),
     ...(view ? { view } : {}),
     ...(q ? { q } : {}),
-    ...(isOn(raw.embed) ? { embed: true as const } : {}),
+    ...(isEmbed(raw.embed) ? { embed: true as const } : {}),
   };
 }
 
@@ -60,8 +65,8 @@ export const noteSearch = (
   ...(embed ? { embed: true as const } : {}),
 });
 
-/** True for /notes?embed=1: the root layout hides the app sidebar for it. */
+/** True for /notes in the iPhone app: the root layout hides the app sidebar for it. */
 export function isNotesEmbed(location: { readonly pathname: string; readonly search: unknown }) {
   const search = location.search as Record<string, unknown> | null;
-  return location.pathname === "/notes" && isOn(search?.embed);
+  return location.pathname === "/notes" && isEmbed(search?.embed);
 }

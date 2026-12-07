@@ -365,7 +365,7 @@ html[data-nav="out"]::view-transition-new(root) {
   textarea {
     font-size: 16px;
   }
-  .dock {
+  .quack-notes .dock {
     position: fixed;
     top: auto;
     right: auto;
@@ -378,18 +378,18 @@ html[data-nav="out"]::view-transition-new(root) {
       0 4px 16px rgb(0 0 0 / 0.06);
     transform: translateX(-50%);
   }
-  .dock-item {
+  .quack-notes .dock-item {
     justify-content: center;
     width: 48px;
     height: 44px;
     padding: 0;
     border-radius: 14px;
   }
-  .dock-item svg {
+  .quack-notes .dock-item svg {
     width: 20px;
     height: 20px;
   }
-  .dock-label {
+  .quack-notes .dock-label {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -482,6 +482,44 @@ html[data-nav="out"]::view-transition-new(root) {
 /* The keyboard is open: the dock leaves room for the text. */
 .quack-notes:has(:is(input, textarea):focus) .dock {
   display: none;
+}
+
+/* ---------- iPhone app: a small labelled row on top; the app's own bar switches Task and Calendar ---------- */
+
+.quack-notes .dock.embedded {
+  position: absolute;
+  top: 8px;
+  right: auto;
+  bottom: auto;
+  left: 50%;
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--line);
+  transform: translateX(-50%);
+}
+
+.quack-notes .dock.embedded .dock-item {
+  width: auto;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 9px;
+}
+
+.quack-notes .dock.embedded .dock-item svg {
+  width: 16px;
+  height: 16px;
+}
+
+.quack-notes .dock.embedded .dock-label {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+}
+
+.quack-notes:has(.dock.embedded) .main {
+  padding-top: 64px;
 }
 
 /* ---------- Task and Calendar: the dock sits in the title bar row above the planner ---------- */
