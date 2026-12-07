@@ -176,6 +176,18 @@ describe("diffPanelStore", () => {
     expect(selection()).not.toHaveProperty("repository");
   });
 
+  it("keeps the whole-session view across a repository filter until a single turn is picked", () => {
+    const ref = { environmentId: EnvironmentId.make("env"), threadId: ThreadId.make("thread") };
+    const selection = () => useDiffPanelStore.getState().byThreadKey[scopedThreadKey(ref)];
+    const store = useDiffPanelStore.getState();
+    store.selectSession(ref, RunId.make("run-3"));
+    expect(selection()).toMatchObject({ kind: "turn", turnId: "run-3", wholeSession: true });
+    store.selectTurnRepository(ref, RunId.make("run-3"), "/work/api");
+    expect(selection()).toMatchObject({ repository: "/work/api", wholeSession: true });
+    store.selectTurn(ref, RunId.make("run-2"));
+    expect(selection()).not.toHaveProperty("wholeSession");
+  });
+
   it("keeps a thread's Git repository until another checkout is chosen or the thread is removed", () => {
     const ref = { environmentId: EnvironmentId.make("env"), threadId: ThreadId.make("thread") };
     const other = { environmentId: EnvironmentId.make("env"), threadId: ThreadId.make("other") };

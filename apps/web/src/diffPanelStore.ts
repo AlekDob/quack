@@ -33,6 +33,8 @@ export type DiffPanelSelection =
       revealRequestId: number;
       /** A turn diff section key to narrow to; absent shows every repository. */
       repository?: string;
+      /** Diffs from the thread's start to `turnId` instead of that turn alone. */
+      wholeSession?: true;
     };
 
 const DEFAULT_SELECTION: DiffPanelSelection = { kind: "branch", baseRef: null };
@@ -46,6 +48,7 @@ interface DiffPanelStoreState {
   selectBranchBaseRef: (ref: ScopedThreadRef, baseRef: string | null) => void;
   selectToolCall: (ref: ScopedThreadRef, target: ToolCallDiffTarget) => void;
   selectTurn: (ref: ScopedThreadRef, turnId: RunId, filePath?: string) => void;
+  selectSession: (ref: ScopedThreadRef, latestTurnId: RunId) => void;
   selectTurnRepository: (ref: ScopedThreadRef, turnId: RunId, repository: string | null) => void;
   /** Records the checkout the commit came from; null is the thread's folder. */
   selectCommit: (ref: ScopedThreadRef, sha: string, repositoryPath: string | null) => void;
@@ -149,6 +152,19 @@ export const useDiffPanelStore = create<DiffPanelStoreState>()(
             },
           };
         }),
+      selectSession: (ref, latestTurnId) =>
+        set((state) => ({
+          byThreadKey: {
+            ...state.byThreadKey,
+            [scopedThreadKey(ref)]: {
+              kind: "turn",
+              turnId: latestTurnId,
+              filePath: null,
+              revealRequestId: 0,
+              wholeSession: true,
+            },
+          },
+        })),
       selectTurnRepository: (ref, turnId, repository) =>
         set((state) => {
           const threadKey = scopedThreadKey(ref);
@@ -162,6 +178,9 @@ export const useDiffPanelStore = create<DiffPanelStoreState>()(
                 filePath: null,
                 revealRequestId: previous?.kind === "turn" ? previous.revealRequestId : 0,
                 ...(repository === null ? {} : { repository }),
+                ...(previous?.kind === "turn" && previous.wholeSession
+                  ? { wholeSession: true }
+                  : {}),
               },
             },
           };

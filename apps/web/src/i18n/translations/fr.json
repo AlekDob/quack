@@ -22781,5 +22781,9 @@
   "08ec49219b8af68b": "Lister cette image disque nécessite plus de 128 Mo de données.",
   "4759a926847895e6": "Cette image disque contient plus de 100 000 entrées.",
   "329513aa4f6f5551": "Cette image disque utilise un format de compression impossible à prévisualiser. Les images zlib et ADC sont prises en charge.",
-  "9f09c8b236bb151d": "Ce fichier est stocké compressé et ne peut pas être prévisualisé."
+  "9f09c8b236bb151d": "Ce fichier est stocké compressé et ne peut pas être prévisualisé.",
+  "b16e55f8ae0204eb": "Whole session",
+  "b8adee5997ef174c": "Whole session",
+  "15113227a275089d": [["markdownCount"], " .md"],
+  "6af210186d73db6c": "Markdown files changed in this session"
 }

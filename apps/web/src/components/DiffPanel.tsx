@@ -427,6 +427,7 @@ export default function DiffPanel({
   }, [storedDiffSelection, orderedTurnDiffSummaries, routeThreadRef]);
 
   const selectedRunId = diffSelection.kind === "turn" ? diffSelection.turnId : null;
+  const wholeSession = diffSelection.kind === "turn" && diffSelection.wholeSession === true;
   const selectedGitScope =
     diffSelection.kind === "unstaged" || diffSelection.kind === "commit"
       ? diffSelection.kind
@@ -442,16 +443,20 @@ export default function DiffPanel({
   const selectedTurn =
     selectedRunId === null
       ? undefined
-      : (orderedTurnDiffSummaries.find((summary) => summary.runId === selectedRunId) ??
-        orderedTurnDiffSummaries[0]);
+      : wholeSession
+        ? latestTurn
+        : (orderedTurnDiffSummaries.find((summary) => summary.runId === selectedRunId) ??
+          orderedTurnDiffSummaries[0]);
   const selectedCheckpointTurnCount = selectedTurn?.checkpointTurnCount;
   const reviewSectionId = toolCallSelection
     ? `tool-call:${toolCallSelection.threadId}:${toolCallSelection.itemId}`
-    : selectedTurn
-      ? `turn:${selectedTurn.runId}`
-      : selectedCommitSha !== null
-        ? `commit:${selectedCommitSha}`
-        : selectedGitScope;
+    : wholeSession
+      ? "session"
+      : selectedTurn
+        ? `turn:${selectedTurn.runId}`
+        : selectedCommitSha !== null
+          ? `commit:${selectedCommitSha}`
+          : selectedGitScope;
   const collapseScopeKey = panelThreadRef
     ? `${panelThreadRef.environmentId}:${panelThreadRef.threadId}:${reviewSectionId}`
     : null;
@@ -459,7 +464,7 @@ export default function DiffPanel({
   const selectedCheckpointRange =
     typeof selectedCheckpointTurnCount === "number"
       ? {
-          fromTurnCount: Math.max(0, selectedCheckpointTurnCount - 1),
+          fromTurnCount: wholeSession ? 0 : Math.max(0, selectedCheckpointTurnCount - 1),
           toTurnCount: selectedCheckpointTurnCount,
         }
       : null;
@@ -470,7 +475,7 @@ export default function DiffPanel({
       fromTurnCount: selectedCheckpointRange?.fromTurnCount ?? null,
       toTurnCount: selectedCheckpointRange?.toTurnCount ?? null,
       ignoreWhitespace: diffIgnoreWhitespace,
-      cacheScope: selectedTurn ? `turn:${selectedTurn.runId}` : null,
+      cacheScope: wholeSession ? "session" : selectedTurn ? `turn:${selectedTurn.runId}` : null,
     },
     { enabled: (isGitRepo || hasRepositoryChanges) && selectedTurn !== undefined },
   );
@@ -566,14 +571,16 @@ export default function DiffPanel({
       : selectedGitScope === "unstaged"
         ? gt`Uncommitted`
         : gt`Changes`;
-  const selectedTurnLabel = gt`Turn ${{ count: selectedCheckpointTurnCount ?? "?" }}`;
+  const selectedTurnLabel = wholeSession
+    ? gt`Whole session`
+    : gt`Turn ${{ count: selectedCheckpointTurnCount ?? "?" }}`;
   const selectedScopeLabel = toolCallSelection
     ? gt`Tool call`
     : selectedRunId === null
       ? selectedCommitSha !== null
         ? (selectedCommitSubject ?? gt({ context: "a git commit" })`Commit`)
         : selectedGitScopeLabel
-      : selectedTurn?.runId === latestTurn?.runId
+      : !wholeSession && selectedTurn?.runId === latestTurn?.runId
         ? gt`Latest turn`
         : selectedTurnLabel;
   const reviewSectionTitle = toolCallSelection
@@ -1095,9 +1102,11 @@ export default function DiffPanel({
     ? ""
     : selectedRunId === null
       ? selectedCommitValue || selectedGitScope
-      : selectedTurn?.runId === latestTurn?.runId
-        ? "latest"
-        : selectedTurnValue;
+      : wholeSession
+        ? "session"
+        : selectedTurn?.runId === latestTurn?.runId
+          ? "latest"
+          : selectedTurnValue;
   const selectRepository = (key: string) => {
     if (!routeThreadRef || !selectedTurn) return;
     useDiffPanelStore
@@ -1122,6 +1131,10 @@ export default function DiffPanel({
             value.slice("commit:".length),
             gitRepository?.repositoryPath ?? null,
           );
+      }
+    } else if (value === "session") {
+      if (routeThreadRef && latestTurn) {
+        useDiffPanelStore.getState().selectSession(routeThreadRef, latestTurn.runId);
       }
     } else if (value === "latest") {
       if (latestTurn) selectTurn(latestTurn.runId);
@@ -1192,6 +1205,11 @@ export default function DiffPanel({
               <DropdownMenuRadioItem value="latest" closeOnClick>
                 <span>
                   <T>Latest turn</T>
+                </span>
+              </DropdownMenuRadioItem>
+              <DropdownMenuRadioItem value="session" closeOnClick>
+                <span>
+                  <T>Whole session</T>
                 </span>
               </DropdownMenuRadioItem>
             </DropdownMenuRadioGroup>

@@ -22753,5 +22753,9 @@
   "08ec49219b8af68b": "Per elencare il contenuto di questa immagine disco servono più di 128 MB di dati.",
   "4759a926847895e6": "Questa immagine disco contiene più di 100.000 elementi.",
   "329513aa4f6f5551": "Questa immagine disco usa un formato di compressione che non può essere mostrato in anteprima. Sono supportate le immagini Zlib e ADC.",
-  "9f09c8b236bb151d": "Questo file è memorizzato in forma compressa e non può essere mostrato in anteprima."
+  "9f09c8b236bb151d": "Questo file è memorizzato in forma compressa e non può essere mostrato in anteprima.",
+  "b16e55f8ae0204eb": "Intera sessione",
+  "b8adee5997ef174c": "Intera sessione",
+  "15113227a275089d": [["markdownCount"], " .md"],
+  "6af210186d73db6c": "File Markdown cambiati in questa sessione"
 }
