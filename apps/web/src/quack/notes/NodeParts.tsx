@@ -18,6 +18,24 @@ export function NodeDot({ type }: { readonly type: Supertag | null }) {
   return <span className="node-dot" {...dotProps(style)} {...a11y} />;
 }
 
+/** A link's thumbnail (the note's `image:`); gone if the site stops serving it. */
+export function Thumb({ src, className }: { readonly src: string; readonly className: string }) {
+  const [broken, setBroken] = useState(false);
+  if (broken) return null;
+  // A site icon instead of a real preview is shown small, never stretched as a cover.
+  const icon = /s2\/favicons|favicon|apple-touch-icon|\.ico(\?|$)/i.test(src);
+  return (
+    <img
+      className={`${className}${icon ? " is-icon" : ""}`}
+      src={src}
+      alt=""
+      loading="lazy"
+      referrerPolicy="no-referrer"
+      onError={() => setBroken(true)}
+    />
+  );
+}
+
 /** The real path down to the node's container; on a phone the row scrolls and starts at its end. */
 export function Breadcrumb({ items }: { readonly items: readonly Crumb[] }) {
   const gt = useGT();

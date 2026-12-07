@@ -232,8 +232,9 @@
   background: color-mix(in srgb, var(--link) 22%, transparent);
 }
 
-/* An inline #tag reads as a coloured chip; a click searches the vault for it. */
-.quack-notes .node-tag {
+/* An inline #tag reads as a coloured chip; a click searches the vault for it. "a." outranks the
+   rendered-markdown link rule above, which otherwise paints tags blue and underlined. */
+.quack-notes a.node-tag {
   padding: 0 5px;
   border-radius: 5px;
   background: color-mix(in srgb, var(--tag) 14%, transparent);
@@ -241,7 +242,7 @@
   text-decoration: none;
 }
 
-.quack-notes .node-tag:hover {
+.quack-notes a.node-tag:hover {
   background: color-mix(in srgb, var(--tag) 24%, transparent);
 }
 
@@ -284,4 +285,43 @@
   .quack-notes .tag-hint {
     display: none;
   }
+}
+
+/* Link thumbnails: under the note's title, and small at the end of a journal row. */
+.quack-notes .note-cover-link {
+  display: block;
+  max-width: 420px;
+  margin: 4px 0 16px;
+}
+
+.quack-notes .note-cover {
+  display: block;
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.quack-notes .link-thumb {
+  flex: none;
+  width: 44px;
+  height: 30px;
+  margin: 0 0 0 auto;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+/* Only the site's icon, no real preview: small, never stretched. */
+.quack-notes .note-cover.is-icon {
+  width: 48px;
+  height: 48px;
+  padding: 8px;
+  object-fit: contain;
+}
+
+.quack-notes .link-thumb.is-icon {
+  padding: 4px;
+  object-fit: contain;
 }

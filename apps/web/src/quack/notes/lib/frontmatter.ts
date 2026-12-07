@@ -27,18 +27,9 @@ export function withContent(body: string, content: string): string {
   return lines ? joinFrontmatter(lines, content) : content;
 }
 
-const PROP_RE = /^([A-Za-zÀ-ÿ0-9_-]+):\s?(.*)$/;
-const unquote = (value: string) => value.trim().replace(/^(["'])(.*)\1$/, "$2");
+export { noteProps as readProps } from "@t3tools/contracts";
 
-/** The frontmatter's `key: value` lines, keys in lower case. */
-export function readProps(body: string): Readonly<Record<string, string>> {
-  const props: Record<string, string> = {};
-  for (const line of parseFrontmatter(body).lines ?? []) {
-    const match = PROP_RE.exec(line);
-    if (match) props[match[1]!.toLowerCase()] = unquote(match[2]!);
-  }
-  return props;
-}
+const PROP_RE = /^([A-Za-zÀ-ÿ0-9_-]+):\s?(.*)$/;
 
 /** Sets `key: value` in the frontmatter (an empty value removes the line). */
 export function setProp(body: string, key: string, value: string): string {

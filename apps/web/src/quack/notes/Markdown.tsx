@@ -8,7 +8,7 @@ import type { CSSProperties, MouseEvent, ReactNode } from "react";
 
 import { parseInline, parseMarkdownBlocks, type Inline, type MdBlock } from "./lib/markdown";
 import { mentionHref, parseMentionHref } from "./lib/mentions";
-import { asSupertag, dotProps, nodeStyle } from "./lib/nodeType";
+import { dotProps, nodeStyle, noteType } from "./lib/nodeType";
 import { noteSearch, type NotesSearch } from "./lib/notesSearch";
 import { findByTitle } from "./notesData";
 import { useNotesContext } from "./notesContext";
@@ -92,7 +92,7 @@ function WikiLink(props: {
   readonly embed: boolean;
 }) {
   const note = findByTitle(props.notes, props.token.title);
-  const style = nodeStyle(note ? asSupertag(note.tags) : null);
+  const style = nodeStyle(noteType(note));
   return (
     <a
       href={notesHref(targetSearch(props.token.title, note, props.embed))}

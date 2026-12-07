@@ -28,6 +28,7 @@ import { NotesContext } from "./notesContext";
 import { NoteView } from "./NoteView";
 import { SearchView } from "./SearchView";
 import { NoteListSkeleton } from "./Skeletons";
+import { useTypeColors } from "./typeColors";
 import { useNotesArrival } from "./useNotesArrival";
 import { plainClick, useZoomNav } from "./zoom";
 import "./notes.css";
@@ -59,8 +60,9 @@ function NotesShell({ search }: { readonly search: NotesSearch }) {
   const scroller = useRef<HTMLDivElement>(null);
   useNotesArrival(scroller);
   useKeyboardInset();
+  const typeColors = useTypeColors(environmentId, notes);
   return (
-    <div ref={scroller} className="quack-notes">
+    <div ref={scroller} className="quack-notes" style={typeColors}>
       <main className="main">
         {error ? (
           <p className="status" role="alert">

@@ -4,10 +4,17 @@ import * as NodeSqliteClient from "@t3tools/shared/nodeSqliteClient";
 import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";
 
+import { LinkPreview } from "./linkPreview.ts";
 import * as Notes from "./NotesService.ts";
 
+const THUMB = "https://effect.website/og.png";
+const offlinePreview = Layer.succeed(LinkPreview, { image: () => Effect.succeed(THUMB) });
+
 const layer = it.layer(
-  Notes.layer.pipe(Layer.provideMerge(NodeSqliteClient.layer({ filename: ":memory:" }))),
+  Notes.layer.pipe(
+    Layer.provideMerge(NodeSqliteClient.layer({ filename: ":memory:" })),
+    Layer.provide(offlinePreview),
+  ),
 );
 
 const user = { kind: "user" } as const;
@@ -118,8 +125,29 @@ layer("NotesService", (it) => {
       assert.isFalse(again.created);
       assert.strictEqual(again.note.path, "Inbox/Effect docs.md");
       assert.deepStrictEqual(first.note.tags, ["dev"]);
+      assert.strictEqual(first.note.image, THUMB);
       const backlinks = yield* notes.backlinks("Inbox/Effect docs.md", user);
       assert.match(backlinks.backlinks[0]!.path, /^Daily\/\d{4}-\d{2}-\d{2}\.md$/);
     }),
+  );
+
+  it.effect(
+    "reads the supertag and thumbnail from the frontmatter, as Alek Notes writes them",
+    () =>
+      Effect.gen(function* () {
+        const notes = yield* Notes.NotesService;
+        const body = "---\ntipo: Persona\nimage: https://x.com/a.png\n---\n- Ciao\n";
+        yield* notes.create({ path: "Persone/Anna.md", body }, user);
+        yield* notes.create(
+          { path: "Cose/Bad.md", body: "---\nimage: javascript:alert(1)\n---\n" },
+          user,
+        );
+
+        const { hits: list } = yield* notes.search({}, user);
+        const anna = list.find((n) => n.path === "Persone/Anna.md");
+        assert.strictEqual(anna?.type, "Persona");
+        assert.strictEqual(anna?.image, "https://x.com/a.png");
+        assert.isUndefined(list.find((n) => n.path === "Cose/Bad.md")?.image);
+      }),
   );
 });

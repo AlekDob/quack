@@ -12,10 +12,11 @@ import { Backlinks } from "./Backlinks";
 import { BlockEditor } from "./BlockEditor";
 import { blockCrumbs, folderCrumbs } from "./lib/crumbs";
 import { journalTitle } from "./lib/dates";
-import { asSupertag } from "./lib/nodeType";
+import { readProps } from "./lib/frontmatter";
+import { noteType, type Supertag } from "./lib/nodeType";
 import { noteSearch } from "./lib/notesSearch";
 import { blockLabel, indexOfAddress, noteBlocks } from "./lib/spatial";
-import { Breadcrumb, NodeDot, NoteMenu, OriginLink } from "./NodeParts";
+import { Breadcrumb, NodeDot, NoteMenu, OriginLink, Thumb } from "./NodeParts";
 import { findByTitle, useNote } from "./notesData";
 import { useNotesContext } from "./notesContext";
 import { NotePageSkeleton } from "./Skeletons";
@@ -61,7 +62,7 @@ function NoteSheet(props: {
   const [markdown, setMarkdown] = useState(false);
   const [rev, setRev] = useState(0);
   const { body, content, status, autosave, update, updateContent } = useNoteBody(note.path, note);
-  const place = useNotePlace(note, body, props.zoom, asSupertag(props.summary.tags));
+  const place = useNotePlace(note, body, props.zoom, noteType(props.summary));
   const zoomNav = useZoomNav();
   const { embed } = useNotesContext();
   const actions = useSheetActions(note, autosave);
@@ -78,7 +79,7 @@ function NoteSheet(props: {
         {!place.zoomed ? (
           <header className="note-head">
             <span className="root-dot">
-              <NodeDot type={asSupertag(props.summary.tags)} />
+              <NodeDot type={noteType(props.summary)} />
             </span>
             {journal ? (
               <h1 className="note-title journal-title node-title" data-node="title">
@@ -107,6 +108,9 @@ function NoteSheet(props: {
           </header>
         ) : null}
         {!place.zoomed ? <p className="note-meta status">{status || actions.error}</p> : null}
+        {!place.zoomed && props.summary.image ? (
+          <NoteCover image={props.summary.image} url={readProps(body).url} />
+        ) : null}
         {!place.zoomed ? <TaskControl body={body} onChange={update} /> : null}
         {markdown && !place.zoomed ? (
           <textarea
@@ -131,6 +135,17 @@ function NoteSheet(props: {
         {!place.zoomed ? <Backlinks note={props.summary} /> : null}
       </div>
     </article>
+  );
+}
+
+/** The site's preview image under the title; a click opens the site. */
+function NoteCover({ image, url }: { readonly image: string; readonly url: string | undefined }) {
+  const cover = <Thumb key={image} src={image} className="note-cover" />;
+  if (!url || !/^https?:\/\//i.test(url)) return <div className="note-cover-link">{cover}</div>;
+  return (
+    <a href={url} target="_blank" rel="noopener noreferrer" className="note-cover-link">
+      {cover}
+    </a>
   );
 }
 
@@ -170,7 +185,7 @@ function useNotePlace(
   note: Note,
   body: string,
   address: string | undefined,
-  type: ReturnType<typeof asSupertag>,
+  type: Supertag | null,
 ) {
   const gt = useGT();
   const { embed } = useNotesContext();

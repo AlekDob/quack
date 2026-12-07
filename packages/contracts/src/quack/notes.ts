@@ -43,6 +43,10 @@ export const NoteSummary = Schema.Struct({
   author: NoteAuthor,
   createdAt: IsoDateTime,
   updatedAt: IsoDateTime,
+  /** Frontmatter `tipo:` as Alek Notes writes it ("Tool", "Persona"): the note's supertag. */
+  type: Schema.optional(Schema.String),
+  /** Frontmatter `image:`: the http(s) preview of the note's `url:`, shown as its thumbnail. */
+  image: Schema.optional(Schema.String),
 });
 export type NoteSummary = typeof NoteSummary.Type;
 
@@ -134,6 +138,20 @@ const FRONTMATTER_TAG = /^\s+-\s+(.+)$/;
 export const noteLinks = (body: string): ReadonlyArray<string> => [
   ...new Set([...body.matchAll(WIKI_LINK)].map((m) => m[1]!.trim().toLowerCase()).filter(Boolean)),
 ];
+
+const FRONTMATTER_PROP = /^([A-Za-zÀ-ÿ0-9_-]+):\s?(.*)$/;
+
+/** The frontmatter's `key: value` lines, keys in lower case, values unquoted. */
+export const noteProps = (body: string): Readonly<Record<string, string>> => {
+  const lines = body.split("\n");
+  const end = lines[0]?.trim() === "---" ? lines.indexOf("---", 1) : -1;
+  const props: Record<string, string> = {};
+  for (const line of lines.slice(1, Math.max(end, 1))) {
+    const match = FRONTMATTER_PROP.exec(line);
+    if (match) props[match[1]!.toLowerCase()] = match[2]!.trim().replace(/^(["'])(.*)\1$/, "$2");
+  }
+  return props;
+};
 
 /** The frontmatter `tags:` list entries plus inline #tags, lowercase, once each. */
 export const noteTags = (body: string): ReadonlyArray<string> => {
