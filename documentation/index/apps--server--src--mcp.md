@@ -14,10 +14,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AcpMcpBridgeError L22-30 · JsonRpcEnvelope L46-51 · AcpMcpStdioBridgeOptions L55-62 · asEnvelope L64-66 · protocolVersionOf L68-75 · replyToServerRequest L77-81 · McpToolSessionOptions L83-88 · McpToolSession L90-101 · mcpToolSession L102-200 · callAcpMcpTool L201-211 · runAcpMcpStdioBridge L213-364 · readStdin L366-374 · runAcpMcpCliFastPath L375-456
 - `McpClientInput.ts` (171) — Where one tool call leaves its request for the client's input. A sessionless client is asked
   McpClientInput L17-31 · Approval L32 · answered L81-98 · askApproval L99-170
-- `McpDeviceToolkit.test.ts` (724)
-- `McpHttpServer.test.ts` (2671)
-- `McpHttpServer.ts` (1897)
-  McpClientAuthenticator L168-175 · AuthenticatedHttpEffect L177-181 · McpAuthMiddleware L183-189 · MAX_SNAPSHOT_TEXT_BYTES L453 · SnapshotMetadata L485-493 · PreviewScreenshotSaveError L594-601 · ImageToolResult L861-871 · screenshotToolOutput L1262-1285 · toolkitRegistration L1460-1482 · layerHtmlToolkit L1492-1495 · layerPreviewToolkit L1507-1510 · layerOrchestratorToolkit L1512-1515 · layerThreadToolkit L1517 · layerMessageToolkit L1520 · layerProjectRegistration L1541-1543 · layerAttachmentToolkit L1554-1557 · layerPullRequestsToolkit L1559-1562 · layerDeviceToolkit L1576-1584 · layerInProcessMcpServer L1585-1598 · layerMcpTransport L1600-1610 · layerTools L1611-1628 · layerToolSearch L1821-1831 · layerMilestoneEvents L1867-1888 · layer L1894-1896
+- `McpDeviceToolkit.test.ts` (848)
+- `McpHttpServer.test.ts` (2764)
+- `McpHttpServer.ts` (1932)
+  McpClientAuthenticator L169-176 · AuthenticatedHttpEffect L178-182 · McpAuthMiddleware L184-190 · MAX_SNAPSHOT_TEXT_BYTES L456 · SnapshotMetadata L488-496 · PreviewScreenshotSaveError L597-604 · ImageToolResult L864-874 · screenshotToolOutput L1296-1319 · toolkitRegistration L1494-1516 · layerHtmlToolkit L1526-1529 · layerPreviewToolkit L1541-1544 · layerOrchestratorToolkit L1546-1549 · layerThreadToolkit L1551 · layerMessageToolkit L1554 · layerProjectRegistration L1575-1577 · layerAttachmentToolkit L1588-1591 · layerPullRequestsToolkit L1593-1596 · layerDeviceToolkit L1610-1618 · layerInProcessMcpServer L1619-1632 · layerMcpTransport L1634-1644 · layerTools L1645-1662 · layerToolSearch L1854-1864 · layerMilestoneEvents L1900-1921 · layer L1927-1931
 - `McpInvocationContext.test.ts` (108)
 - `McpInvocationContext.ts` (331)
   McpCapability L30 · McpThreadCaller L32-38 · McpClientCaller L40-67 · MODE_LIMIT_HEADER L68-73 · LINK_EXPIRES_AT_HEADER L74-80 · SENDER_THREAD_HEADER L81 · ClientModes L83-86 · clientModeCeiling L102-125 · withRuntimeModeCeiling L126-149 · McpInvocationScope L150-180 · threadLinkFor L181-191 · McpInvocationContext L193-201 · hiddenFromSubagents L202-212 · hiddenFromOutsideClients L213-219 · hiddenWithoutBackgroundWait L220-228 · hiddenFromThreads L229-238 · linkedCallersOnly L239-245 · hiddenWhileLinksOff L246-252 · hiddenWhileFeedbackOff L253-259 · hiddenUnlessWorkflowEvents L260-266 · hiddenWithoutForge L267-271 · McpCapabilityError L273-275 · requireMcpCapability L296-305 · requireThreadMcpCapability L307-317 · McpThreadInvocationScope L325 · requireThreadScope L327-330
@@ -31,34 +31,37 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   refusedAtCompileTime L166-202
 - `McpToolAccess.testkit.ts` (103)
   liveThreadShell L19-60 · liveThreadsLayer L62-64 · idleThreadProjection L66-102
-- `McpToolAccess.ts` (508)
-  RemoteCheck L65-67 · Forwarded L71-75 · CheckedHandlerOf L80 · CheckedHandler L82-85 · Declaration L93-120 · reads L150-154 · readsAsCaller L156-157 · actsAsCaller L159-173 · writes L174-197 · writesOwnerWork L198-212 · writesWithCapability L213-221 · writesThreads L223-255 · StartedModes L266-277 · startsThreads L278-308 · either L309-334 · afterForwarding L335-343 · writesEnvironment L350-381 · CheckServices L383 · Declarations L385-387 · NotCallable L389 · Handlers L391-393 · HandlersLayer L395-412 · toLayer L495-507
+- `McpToolAccess.ts` (524)
+  RemoteCheck L66-68 · Forwarded L72-76 · CheckedHandlerOf L81 · CheckedHandler L83-86 · Declaration L94-121 · reads L151-155 · readsAsCaller L157-158 · actsAsCaller L160-174 · writes L175-198 · writesOwnerWork L199-213 · writesWithCapability L214-222 · writesThreads L224-256 · StartedModes L267-278 · startsThreads L279-309 · either L310-335 · afterForwarding L336-344 · writesEnvironment L351-382 · CheckServices L384 · Declarations L386-388 · NotCallable L390 · Handlers L392-394 · HandlersLayer L396-413 · toLayer L511-523
 - `McpToolExposure.ts` (158) — What a deferring client lists before it searches. Pi's extension declares the same three.
   TOOL_SEARCH L5 · TOOL_CALL L6-8 · ListedTool L24-28 · SearchableTool L30-35 · McpToolExposure L37-52 · make L77-157
 - `McpWebhookTransport.test.ts` (67)
 - `McpWebhookTransport.ts` (129) — Hosts that may receive webhooks although they are private or plain `http:`, for testing
   ALLOWED_HOSTS_ENV L13 · allowedHosts L15-18 · WebhookAddressRejected L20-27 · isGloballyRoutable L60-66 · make L82-128
-- `OrchestratorMcpService.activity.test.ts` (1848)
-  baseThread L75-106 · makeRun L108-1847
+- `OrchestratorMcpService.activity.test.ts` (1905)
+  baseThread L75-106 · makeRun L108-1904
 - `OrchestratorMcpService.schedules.test.ts` (92)
-- `OrchestratorMcpService.test.ts` (6207)
-- `OrchestratorMcpService.ts` (4038)
-  ResolvedTarget L172-175 · TerminalTaskStatus L177-180 · OrchestratorMcpServiceShape L182-244 · OrchestratorMcpService L246-249 · isThreadManagementError L251 · failure L253-255 · threadManagementFailure L257-285 · agentStopReason L286-288 · errorMessage L290-292 · scheduledTaskSummary L294-320 · listCapabilityModels L328-373 · advertisedModelsHint L374-393 · capabilityModelOption L394-402 · antigravitySuffixedModel L411-427 · withWorkspaceModels L428-439 · requireAdvertisedModel L444-460 · providerConstraints L462-489 · knownOptions L490-498 · invalidOptionSelections L499-533 · validateModelOptions L534-551 · taskStatusForRun L553-577 · delegatedTaskRun L579-597 · hasPendingChildRuns L599-609 · isTerminalTaskStatus L611-620 · endsTaskWait L622-628 · pendingTaskApproval L632-669 · directChildTaskIds L670-682 · directAppOwnedChildTasks L684-716 · taskResultTransfer L717-741 · pageIncludesTerminalTaskResult L743-783 · +28 more
+- `OrchestratorMcpService.test.ts` (6524) — large file, probably generated
+- `OrchestratorMcpService.ts` (4131)
+  promptTitle L177-187 · ResolvedTarget L189-192 · TerminalTaskStatus L194-197 · OrchestratorMcpServiceShape L199-261 · OrchestratorMcpService L263-266 · isThreadManagementError L268 · failure L270-272 · threadManagementFailure L274-302 · agentStopReason L303-305 · errorMessage L307-309 · scheduledTaskSummary L311-337 · listCapabilityModels L345-390 · advertisedModelsHint L391-410 · capabilityModelOption L411-419 · antigravitySuffixedModel L430-446 · withWorkspaceModels L447-458 · modelCatalogSwitchedByOptions L468-495 · requireAdvertisedModel L496-512 · providerConstraints L514-541 · knownOptions L542-550 · invalidOptionSelections L551-585 · validateModelOptions L586-604 · taskStatusForRun L606-630 · delegatedTaskRun L632-650 · hasPendingChildRuns L652-662 · isTerminalTaskStatus L664-673 · endsTaskWait L675-681 · pendingTaskApproval L685-722 · directChildTaskIds L723-735 · directAppOwnedChildTasks L737-769 · +30 more
 - `OrchestratorMcpToolkit.integration.test.ts` (822)
   makeProviderSnapshot L128-157
-- `PreviewAutomationBroker.test.ts` (1287)
+- `PreviewAutomationBroker.test.ts` (1304)
   RoutedRequest L52-54
-- `PreviewAutomationBroker.ts` (738)
-  PreviewAutomationInvokeInput L47-56 · PreviewAutomationConnectOptions L58-60 · PreviewAutomationBroker L62-77 · ClientConnection L79-89 · PendingRequest L91-97 · HostAssignment L98-104 · PreviewAutomationRequestErrorContext L106-119 · BrokerState L121-127 · RemoteDetailKind L184 · remoteDetailKind L186-199 · make L365-735 · layer L737
+- `PreviewAutomationBroker.ts` (745)
+  PreviewAutomationInvokeInput L47-56 · PreviewAutomationConnectOptions L58-60 · PreviewAutomationBroker L62-77 · ClientConnection L79-89 · PendingRequest L91-97 · HostAssignment L98-104 · PreviewAutomationRequestErrorContext L106-119 · BrokerState L121-127 · RemoteDetailKind L184 · remoteDetailKind L186-199 · make L372-742 · layer L744
 - `TaskCancelNativeSubagent.integration.test.ts` (736)
 - `TaskCancelUsageLimit.integration.test.ts` (510)
   StartedTurn L52-55
 - `ThreadMetadataMcpService.ts` (209)
   ThreadMetadataMcpService L22-30 · failure L32-34 · errorMessage L36-38 · stablePart L40-42 · commandId L44-61 · metadataCommand L63-84 · resultFromThread L86-111 · layer L204-208
+- `ToolFailures.test.ts` (55) — Only the orchestrator's `code` is a closed list; another error's may be a value.
+- `ToolFailures.ts` (67) — The MCP result of a failed tool call keeps the failure's message and drops its code. So the
+  ToolCallFailure L10-13 · FailureCode L21-26 · declaredFailureCode L27-37 · TOOL_FAILURE_REPORT_WINDOW_MS L38 · ToolFailures L61-64 · layer L66
 - `WorktreeMcpService.test.ts` (741)
   ThreadFixture L61-66 · HarnessOptions L95-122
-- `WorktreeMcpService.ts` (548)
-  WorktreeMcpService L35-52 · failure L54-56 · errorMessage L58-64 · layer L535-547
+- `WorktreeMcpService.ts` (551)
+  WorktreeMcpService L35-52 · failure L54-56 · errorMessage L58-64 · layer L538-550
 - `advertisedJsonSchema.test.ts` (107)
 - `advertisedJsonSchema.ts` (135) — A `Schema.fromJsonString` fallback. Advertised beside object shapes, it invites stringified input.
   Json L4 · JsonObject L5 · advertisedJsonSchema L133-134
@@ -69,8 +72,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `linkOrigin.test.ts` (440)
 - `linkOrigin.ts` (78) — Below full access, work a link starts here (all of it carries that session in `linkOrigin`)
   callerLinkOrigin L19-31 · fencingLinkOrigin L32-35 · assertSameLink L47-57 · assertNotLinked L58-65 · assertFullAccessNamingLink L66-77
-- `mcpEnvironmentReferences.ts` (69) — `${NAME}` and `${NAME:-default}` as in Claude Code's .mcp.json, and `${env:NAME}` as in Cursor's.
-  environmentReferenceNames L16-29 · expandEnvironmentReferences L30-68
+- `mcpEnvironmentReferences.ts` (91) — `${NAME}` and `${NAME:-default}` as in Claude Code's .mcp.json, and `${env:NAME}` as in Cursor's.
+  environmentReferenceNames L22-35 · expandEnvironmentReferences L36-90
 - `resolveAgentTools.test.ts` (111)
 - `resolveAgentTools.ts` (114)
   resolveAgentTools L23-37 · agentTools L39-49 · listAgentTools L59-113
@@ -89,24 +92,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/
 
-- `core.test.ts` (1812)
-  scheduledTask L1339-1644
+- `core.test.ts` (1823)
+  scheduledTask L1341-1655
 
 ## apps/server/src/mcp/toolkits/device/
 
-- `handlers.test.ts` (114)
-- `handlers.ts` (414)
-  agentDeviceTargetArgs L21-25 · agentDeviceQuickStart L31-88 · resolveHostId L103-124 · pngDimensions L395-407 · layerStandard L409 · layerScreenshot L411-413
+- `handlers.test.ts` (116)
+- `handlers.ts` (474)
+  agentDeviceTargetArgs L24-28 · agentDeviceQuickStart L34-92 · resolveHostId L107-128 · pngDimensions L455-467 · layerStandard L469 · layerScreenshot L471-473
 - `tools.ts` (113)
   DeviceScreenshotTool L73-86 · DeviceStandardToolkit L103 · DeviceScreenshotToolkit L105 · DeviceToolkit L107-112
 
 ## apps/server/src/mcp/toolkits/environment/
 
-- `handlers.test.ts` (343)
-- `handlers.ts` (307)
-  preferences L24-44 · McpServerEntry L45-47 · mcpServersView L48-73 · McpValue L75-78 · McpServerInput L79-86 · layer L224-306
-- `tools.ts` (151)
-  EnvironmentToolkit L145-150
+- `handlers.test.ts` (351)
+- `handlers.ts` (367)
+  preferences L24-44 · McpServerEntry L45-47 · mcpServersView L48-91 · McpValue L93-96 · McpServerInput L97-105 · layer L284-366
+- `tools.ts` (157)
+  EnvironmentToolkit L151-156
 
 ## apps/server/src/mcp/toolkits/feedback/
 
@@ -117,8 +120,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/html/
 
-- `handlers.ts` (95)
-  layerPreview L88-90 · layerRender L92-94
+- `handlers.ts` (101)
+  layerPreview L94-96 · layerRender L98-100
 - `tools.ts` (121)
   HtmlPreviewTool L30-78 · HtmlPreviewToolkit L116 · HtmlRenderToolkit L118 · HtmlToolkit L120
 
@@ -140,20 +143,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/orchestrator/
 
-- `handlers.ts` (282)
-  layer L281
+- `handlers.ts` (284)
+  layer L283
 - `tools.test.ts` (30) — Oversized page sizes clamp on decode, so the schema has no `maximum`; Codex also drops
-- `tools.ts` (405)
-  OrchestratorToolkit L382-404
+- `tools.ts` (407)
+  OrchestratorToolkit L384-406
 
 ## apps/server/src/mcp/toolkits/preview/
 
-- `handlers.test.ts` (193)
-- `handlers.ts` (287)
-  normalizePreviewOpenInput L44-51 · claimPreviewRecording L126-190 · layerStandard L282 · layerSnapshot L284-286
+- `handlers.test.ts` (236)
+- `handlers.ts` (289)
+  normalizePreviewOpenInput L44-51 · claimPreviewRecording L126-190 · layerStandard L284 · layerSnapshot L286-288
 - `tools.test.ts` (54)
-- `tools.ts` (263)
-  PreviewSnapshotTool L145-166 · PreviewEvaluateResult L183-188 · PreviewToolkit L233-246 · PreviewStandardToolkit L248-260 · PreviewSnapshotToolkit L262
+- `tools.ts` (267)
+  PreviewSnapshotTool L145-166 · PreviewEvaluateResult L183-188 · PreviewToolkit L237-250 · PreviewStandardToolkit L252-264 · PreviewSnapshotToolkit L266
 
 ## apps/server/src/mcp/toolkits/previewControls/
 
@@ -166,19 +169,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/mcp/toolkits/project/
 
 - `handlers.test.ts` (1676) — @effect-diagnostics nodeBuiltinImport:off - a directory junction needs no privilege on Windows.
-- `handlers.ts` (772)
-  projectFailure L57-68 · worktreeCheckHint L70-101 · layer L227-771
+- `handlers.ts` (780)
+  projectFailure L57-68 · worktreeCheckHint L70-101 · layer L227-779
 - `tools.ts` (230)
   ProjectToolkit L220-229
 
 ## apps/server/src/mcp/toolkits/pullRequests/
 
-- `handlers.test.ts` (2308)
-  makeProject L71-95 · makeThread L97-115 · makeLink L117-147 · HarnessOptions L149-163
-- `handlers.ts` (1442)
-  ReadCursor L86 · conversationPage L124-165 · checksSummary L167-179 · entryOf L181-209 · pullRequestListPosition L215-219 · listThreadPullRequests L221-251 · projectForPullRequest L253-273 · layer L1441
-- `tools.ts` (905)
-  PullRequestTargetInput L62-85 · PullRequestTargetInput L86 · PullRequestThreadRequiredError L88-95 · PullRequestLinkFailedError L97-104 · PullRequestUnlinkFailedError L106-113 · PullRequestListFailedError L115-122 · PullRequestProjectNotFoundError L124-131 · PullRequestGuideFailedError L133-140 · PullRequestForgeError L142-149 · PullRequestBranchHasNoneError L151-158 · PullRequestCursorInvalidError L160-167 · PullRequestNothingToDoError L169-176 · PullRequestToolError L178-199 · PullRequestToolError L200 · CHILD_PULL_REQUEST_REPORT_NEXT L210-211 · LinkPullRequestResult L213-217 · LinkPullRequestResult L218 · LinkPullRequestsResult L228-234 · LinkPullRequestsResult L235 · UnlinkPullRequestResult L237-242 · UnlinkPullRequestResult L243 · UnlinkPullRequestsResult L245-256 · UnlinkPullRequestsResult L257 · WatchPullRequestResult L259-270 · WatchPullRequestResult L271 · alreadyEndedWatchNext L273-274 · CHECKS_ALREADY_PASSED_WATCH_NEXT L276-277 · ThreadPullRequestEntry L279-296 · ThreadPullRequestEntry L297 · ListThreadPullRequestsResult L299-310 · +26 more
+- `handlers.test.ts` (2513)
+  makeProject L75-99 · makeThread L101-119 · makeLink L121-151 · HarnessOptions L153-167
+- `handlers.ts` (1507)
+  ReadCursor L89 · conversationPage L127-168 · checksSummary L170-182 · entryOf L184-212 · pullRequestListPosition L218-222 · listThreadPullRequests L224-254 · projectForPullRequest L256-276 · layer L1506
+- `tools.ts` (931)
+  PullRequestTargetInput L64-87 · PullRequestTargetInput L88 · PullRequestThreadRequiredError L90-97 · PullRequestLinkFailedError L99-106 · PullRequestUnlinkFailedError L108-115 · PullRequestListFailedError L117-124 · PullRequestProjectNotFoundError L126-133 · PullRequestGuideFailedError L135-144 · PullRequestForgeError L155-170 · PullRequestBranchHasNoneError L172-179 · PullRequestCursorInvalidError L181-188 · PullRequestNothingToDoError L190-197 · PullRequestToolError L199-220 · PullRequestToolError L221 · CHILD_PULL_REQUEST_REPORT_NEXT L231-232 · LinkPullRequestResult L234-238 · LinkPullRequestResult L239 · LinkPullRequestsResult L249-255 · LinkPullRequestsResult L256 · UnlinkPullRequestResult L258-263 · UnlinkPullRequestResult L264 · UnlinkPullRequestsResult L266-277 · UnlinkPullRequestsResult L278 · WatchPullRequestResult L280-291 · WatchPullRequestResult L292 · alreadyEndedWatchNext L294-295 · CHECKS_ALREADY_PASSED_WATCH_NEXT L297-298 · ThreadPullRequestEntry L300-317 · ThreadPullRequestEntry L318 · ListThreadPullRequestsResult L320-331 · +26 more
 
 ## apps/server/src/mcp/toolkits/theme/
 
@@ -204,12 +207,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcp/toolkits/workflow/
 
-- `handlers.test.ts` (382)
-- `handlers.ts` (133)
-  layer L20-132
+- `handlers.test.ts` (397)
+- `handlers.ts` (136)
+  layer L20-135
 - `tools.test.ts` (15)
-- `tools.ts` (80) — Wait names, store keys and channels match exactly, so they keep their spaces.
-  WORKFLOW_READ_ACTIONS L11-13 · WorkflowToolkit L79
+- `tools.ts` (81) — Wait names, store keys and channels match exactly, so they keep their spaces.
+  WORKFLOW_READ_ACTIONS L11-13 · WorkflowToolkit L80
 
 ## apps/server/src/mcp/toolkits/worktree/
 

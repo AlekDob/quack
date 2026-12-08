@@ -12,12 +12,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ClerkListener L59 · fakeClerk L61-126
 - `CloudAuthProvider.tsx` (33) — Build-time constant: null when this build has no cloud config.
   CloudAuthProvider L22-32
-- `ConnectOnboardingRouteScreen.tsx` (126)
-  ConnectOnboardingRouteScreen L28-30 · ConfiguredConnectOnboardingRouteScreen L32-125
-- `T3ConnectProfilePage.tsx` (296)
-  linkedAtLabel L29-38 · endpointLabel L40-47 · confirmDeregister L49-64 · T3ConnectProfilePage L66-252 · ClerkSectionHeader L254-260 · ClerkRow L262-283 · ClerkButtonRow L285-295
-- `cloud-drafts.ts` (57)
-  CloudDraftArchiveError L12-28 · removeCloudEnvironments L30-56
+- `ConnectOnboardingRouteScreen.tsx` (124)
+  ConnectOnboardingRouteScreen L28-30 · ConfiguredConnectOnboardingRouteScreen L32-123
+- `T3ConnectProfilePage.tsx` (291)
+  linkedAtLabel L29-36 · endpointLabel L38-45 · confirmDeregister L47-59 · T3ConnectProfilePage L61-247 · ClerkSectionHeader L249-255 · ClerkRow L257-278 · ClerkButtonRow L280-290
+- `cloud-drafts.ts` (59)
+  CloudDraftArchiveError L12-30 · removeCloudEnvironments L32-58
 - `cloudAccountService.ts` (109)
   ClerkInstance L30 · deactivateCloudRelayAccount L32-35 · activateCloudRelayAccount L37-46 · clerkTokenReader L48-51 · cloudAccountService L84-108
 - `cloudEnvironmentPresentation.ts` (81)
@@ -34,8 +34,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CloudDpopError L17-20 · cloudDpopError L22-24 · toExpoDigestAlgorithm L35-50 · layer L58-69 · DpopPrivateJwk L71 · DpopProofKeyPair L73-76 · NativeDpopKeys L80-89 · base64UrlToBytes L93-95 · coordinateBytes L97-103 · uncompressedPublicKeyFromJwk L105-111 · publicJwkFromUncompressedPublicKey L113-123 · privateJwkFromPrivateKey L125-130 · generateDpopProofKeyPair L132-144 · loadOrCreateDpopProofKeyPair L146-182 · loadOrCreateProofKey L183-198
 - `linkEnvironment.test.ts` (344)
   layerCloudClient L85-107 · validLinkProof L157-159 · validLinkResponse L161-176 · linkStateResponse L178-186 · validLinkChallengeResponse L188-193 · requestBodyText L195-343
-- `linkEnvironment.ts` (346)
-  readRelayUrl L30-32 · CloudEnvironmentLinkError L34-42 · cloudEnvironmentLinkError L58-76 · isDevRuntime L78-80 · causeMessage L82-94 · withDevCause L96-102 · decodedRelayClientError L104-117 · findEnvironmentCloudApiError L119-127 · requireRelayUrl L129-136 · endpointOrigin L138-144 · ensureLinkedEnvironmentMatches L146-162 · updateLinkedEnvironmentLiveActivityPreference L166-218 · linkEnvironmentToCloudWithPreference L222-345
+- `linkEnvironment.ts` (342)
+  readRelayUrl L30-32 · CloudEnvironmentLinkError L34-42 · cloudEnvironmentLinkError L58-76 · isDevRuntime L78-80 · causeMessage L82-94 · withDevCause L96-102 · decodedRelayClientError L104-115 · findEnvironmentCloudApiError L117-125 · requireRelayUrl L127-134 · endpointOrigin L136-142 · ensureLinkedEnvironmentMatches L144-160 · updateLinkedEnvironmentLiveActivityPreference L164-214 · linkEnvironmentToCloudWithPreference L218-341
 - `managedRelayLayer.test.ts` (69) — <reference types="node" />
 - `managedRelayLayer.ts` (19)
   layer L13-18

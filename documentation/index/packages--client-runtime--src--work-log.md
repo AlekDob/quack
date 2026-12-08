@@ -8,29 +8,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/work-log/
 
-- `commandLabel.test.ts` (333) — fish runs `--` itself as the script; "printf ok" is a positional argument
-- `commandLabel.ts` (1748)
-  CommandWrapper L1 · CommandProgramContext L2 · isPwshVersion L54-56 · powerShellParameter L58-66 · shellCommandArgumentIndex L234-273 · ShellQuote L346 · tokenizeShellCommand L350-525 · ShellCommandSplit L527-531 · Heredoc L533-536 · ShellSeparator L538-541 · ShellCommentRange L543-546 · commandWithoutShellComments L548-561 · readHeredocDelimiter L563-601 · commandAfterHeredocs L603-627 · splitFirstShellCommand L629-805 · commandWithoutLeadingShellComments L807-818 · withoutShellLineContinuations L819-863 · indexAfterShellRedirection L865-874 · serializeShellTokens L876-878 · transparentWrapperCommandIndex L880-931 · staticProgramName L933-946 · leadingPowerShellLiteral L948-978 · powerShellCallOperatorProgramName L980-983 · PowerShellAssignment L985-988 · powerShellAssignmentProgramName L990-1031 · WindowsShellPayload L1033-1036 · windowsShellPayloadProgramName L1038-1096 · startProcessProgramName L1098-1113 · literalAssignmentProgram L1115-1132 · referencedCommandAlias L1134-1139 · +13 more
-- `embeddedScripts.test.ts` (363)
+- `commandLabel.test.ts` (411) — fish runs `--` itself as the script; "printf ok" is a positional argument
+- `commandLabel.ts` (1970)
+  CommandWrapper L1 · CommandProgramContext L2 · isPwshVersion L54-56 · powerShellParameter L58-66 · shellCommandArgumentIndex L234-273 · ShellQuote L346 · shellPayloadProgram L354-362 · quotedParamFrame L366-374 · quotedExpansionEnd L375-487 · tokenizeShellCommand L489-689 · ShellCommandSplit L691-695 · Heredoc L697-701 · ShellSeparator L703-706 · ShellCommentRange L708-711 · commandWithoutShellComments L713-726 · readHeredocDelimiter L728-770 · heredocBodyEnd L772-803 · commandAfterHeredocs L805-812 · splitFirstShellCommand L814-1001 · commandWithoutLeadingShellComments L1003-1014 · withoutShellLineContinuations L1015-1059 · indexAfterShellRedirection L1061-1074 · serializeShellTokens L1076-1078 · transparentWrapperCommandIndex L1080-1131 · staticProgramName L1133-1146 · leadingPowerShellLiteral L1148-1178 · powerShellCallOperatorProgramName L1180-1183 · PowerShellAssignment L1185-1188 · powerShellAssignmentProgramName L1190-1231 · WindowsShellPayload L1233-1236 · +17 more
+- `embeddedScripts.test.ts` (399)
   scriptsOf L5-17
-- `embeddedScripts.ts` (684) — starts[i]..ends[i] spans the original spelling of text[i], including escapes.
-  EmbeddedScript L12-17 · SyntaxToken L19-24 · TokenLines L26 · MappedText L28-32 · Interpreter L34-48 · isJxa L194-204 · embeddedScripts L245-251 · scriptsIn L253-273 · isNode L275-277 · forEachCommand L279-308 · programName L310-314 · interpreterFor L316-319 · programIndex L321-346 · commandScripts L348-390 · isDescriptor L392-396 · ScriptArgument L398-401 · interpreterArgs L403-483 · shellOptionValues L488-497 · sliceMapped L499-506 · writtenFileLanguage L508-530 · delimiterLanguage L532-535 · hereDocText L537-547 · wordText L548-577 · MappedTextBuilder L579-623 · withEmbeddedScripts L625-650 · restyledLines L652-683
-- `itemDetail.test.ts` (250)
-  toolItem L31-249
-- `itemDetail.ts` (340)
-  isRecord L17-19 · isSummarizedValue L21-23 · textFromBlocks L25-67 · parseJson L69-75 · isJsonToolText L77-89 · hasLossyJsonNumber L93-106 · prettyJsonText L108-121 · formatJsonValue L123-134 · formatToolValue L136-146 · toolCallLines L148-179 · toolCallHasLines L181-183 · turnItemDetailRevision L196-198 · turnItemNeedsDetailFetch L200-211 · dynamicToolOutputText L212-221 · FileSearchResultGroup L223-228 · groupFileSearchResults L229-239 · fileSearchResultsText L241-255 · turnItemOutputText L257-284 · turnItemOutputImages L286-296 · turnItemHasDetail L298-339
-- `presentation.test.ts` (391)
-  commandItem L21-390
-- `presentation.ts` (922)
-  WorkLogToolLifecycleStatus L37 · toolItemForDisplay L39-56 · CompactionLabelItem L58-61 · contextCompactionTokenCounts L63-74 · contextCompactionLabel L76-88 · WorkLogPresentationEntry L90-110 · ToolGroupAction L112-127 · ToolGroupSummaryKind L129-136 · normalizeCompactToolLabel L138-140 · workEntryToolName L142-153 · workEntryToolInput L155-163 · workEntryToolOutput L165-173 · t3ToolStatusKey L175-183 · resolveT3McpToolPresentation L185-249 · liveActivityToolStatus L251-257 · genericCommandStatusLabel L259-274 · commandlessCommandLabel L278-294 · resolveWorkEntryToolPresentation L296-326 · asRecord L328-332 · workLogEntryIsToolLike L334-339 · workEntryIndicatesToolFailureFromOutput L341-378 · checksFor L384-391 · workEntryIndicatesToolFailure L393-395 · workEntryDisplayIndicatesToolFailure L397-402 · workEntryHiddenByToolCallVisibility L412-419 · workLogEntryIsLocalCodeSearch L421-427 · toolGroupAction L429-431 · computeToolGroupAction L433-479 · workEntryViewedImagePath L481-486 · viewedImagePathOf L488-506 · +16 more
+- `embeddedScripts.ts` (736) — starts[i]..ends[i] spans the original spelling of text[i], including escapes.
+  EmbeddedScript L12-17 · SyntaxToken L19-24 · TokenLines L26 · MappedText L28-32 · Interpreter L34-49 · isJxa L217-227 · embeddedScripts L289-295 · scriptsIn L297-317 · isNode L319-321 · forEachCommand L323-352 · programName L354-358 · interpreterFor L360-363 · programIndex L365-394 · commandScripts L396-438 · isDescriptor L440-444 · ScriptArgument L446-449 · interpreterArgs L451-535 · shellOptionValues L540-549 · sliceMapped L551-558 · writtenFileLanguage L560-582 · delimiterLanguage L584-587 · hereDocText L589-599 · wordText L600-629 · MappedTextBuilder L631-675 · withEmbeddedScripts L677-702 · restyledLines L704-735
+- `itemDetail.test.ts` (389)
+  toolItem L87-388
+- `itemDetail.ts` (480)
+  threadReadTarget L25-63 · isRecord L65-67 · isSummarizedValue L69-71 · textFromBlocks L73-117 · parseJson L119-125 · isJsonToolText L127-137 · ToolArgument L139-143 · toolArgumentLanguage L145-166 · decimalKey L170-183 · hasLossyJson L184-216 · prettyJsonText L218-231 · formatJsonValue L233-244 · formatToolValue L246-256 · toolCallLines L258-289 · toolCallHasLines L291-293 · turnItemDetailRevision L306-308 · turnItemNeedsDetailFetch L310-328 · dynamicToolOutputText L329-338 · FileSearchResultGroup L340-345 · groupFileSearchResults L346-356 · fileSearchResultsText L358-372 · fileSearchFailureText L374-390 · turnItemOutputText L392-424 · turnItemOutputImages L426-436 · turnItemHasDetail L438-479
+- `presentation.test.ts` (452)
+  commandItem L21-451
+- `presentation.ts` (996)
+  WorkLogToolLifecycleStatus L41 · toolItemForDisplay L43-60 · CompactionLabelItem L62-65 · contextCompactionTokenCounts L67-78 · contextCompactionLabel L80-91 · WorkLogPresentationEntry L93-113 · ToolGroupAction L115-131 · ToolGroupSummaryKind L133-140 · normalizeCompactToolLabel L142-144 · workEntryToolName L146-157 · workEntryToolInput L159-167 · workEntryToolOutput L169-177 · t3ToolStatusKey L179-187 · resolveT3McpToolPresentation L189-255 · liveActivityToolStatus L257-263 · genericCommandStatusLabel L265-280 · commandlessCommandLabel L284-300 · resolveWorkEntryToolPresentation L302-332 · asRecord L334-338 · workLogEntryIsToolLike L340-345 · workEntryIndicatesToolFailureFromOutput L347-384 · checksFor L390-397 · workEntryIndicatesToolFailure L399-401 · workEntryDisplayIndicatesToolFailure L403-408 · workEntryHiddenByToolCallVisibility L418-425 · workLogEntryIsLocalCodeSearch L427-433 · toolGroupAction L435-437 · computeToolGroupAction L439-493 · workEntryViewedImagePath L495-500 · viewedImagePathOf L502-520 · +16 more
 - `scrollAnchor.test.ts` (18)
 - `scrollAnchor.ts` (34) — Save the row at the current offset; a virtualizer's cached visible range can lag a fling.
   resolveWorkGroupScrollAnchor L2-33
-- `t3ToolSentences.ts` (877) — Whole sentences for each T3 MCP tool row, keyed by the tool's labels from
-  T3ToolSentence L8-11 · t3ToolSentence L13-15
+- `t3ToolSentences.ts` (1944) — Whole sentences for each T3 MCP tool row, keyed by the tool's labels from
+  T3ToolSentence L7-14 · t3ToolSentence L16-18
 - `toolPresentation.test.ts` (81)
 - `toolPresentation.ts` (144)
   ExtractedToolActivityPresentation L10-15 · asRecord L17-21 · trimmedString L23-27 · imageUrl L29-40 · pageUrl L42-51 · nativeAppReference L53-64 · activityIcon L66-97 · activitySource L99-109 · extractToolActivityPresentation L111-143
-- `userInput.test.ts` (40) — Shape the web client submits for an answer holding a review-comment chip.
-- `userInput.ts` (47) — Answers holding context chips are stored in provider form.
-  record L4-8 · getQuestionAnswerText L10-16 · getQuestionTextPreview L18-23 · getQuestionAnswerPreview L25-39 · hasQuestionAnswer L41-46
+- `userInput.test.ts` (71) — Shape the web client submits for an answer holding a review-comment chip.
+- `userInput.ts` (81)
+  record L8-12 · AnsweredQuestion L14 · userInputRequestQuestions L16-20 · getQuestionAnswerText L22-40 · getQuestionTextPreview L42-47 · getQuestionAnswerPreview L49-73 · hasQuestionAnswer L75-80

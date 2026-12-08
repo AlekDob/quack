@@ -15,17 +15,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `BrowserProfileReporter.test.ts` (65)
 - `BrowserProfileReporter.ts` (107)
   ProfileReport L18-24 · startBrowserProfileReporting L41-70 · ReportedProfiles L72-81 · takeDueProfileReports L82-98 · sameReportInput L100-106
-- `BrowserSurfaceSlot.browser.test.tsx` (53)
-- `BrowserSurfaceSlot.tsx` (137) — Page overlays (find bar, agent cursor) that must paint above the webview.
-  BrowserSurfaceSlot L7-136
+- `BrowserSurfaceSlot.browser.test.tsx` (60)
+- `BrowserSurfaceSlot.tsx` (148)
+  BrowserSurfaceSlot L11-147
 - `BrowserViewportResizeHandles.tsx` (171)
   Props L16-27 · HandleKind L29 · ResizeHandle L36-99 · BrowserViewportResizeHandles L101-170
-- `ElectronBrowserHost.browser.test.tsx` (165)
-  setup L77-95 · renderHost L97-164
+- `ElectronBrowserHost.browser.test.tsx` (253)
+  setup L100-118 · renderHost L120-252
 - `ElectronBrowserHost.tsx` (191)
   hostedBrowserSessions L37-65 · startAnnotationThemeSync L67-96 · openLinkInPreview L98-113 · startElectronBrowserHost L114-132 · ElectronBrowserHost L134-170 · AuthorizedBrowserWebview L172-181 · useTabProfileId L182-190
-- `HostedBrowserWebview.tsx` (471)
-  ElectronWebview L42-55 · HostedBrowserWebview L57-470
+- `HostedBrowserWebview.tsx` (486)
+  ElectronWebview L47-60 · HostedBrowserWebview L62-485
 - `ScreenRotationIcon.tsx` (20)
   ScreenRotationIcon L1-19
 - `ServerBrowserSurface.browser.test.tsx` (282)
@@ -49,8 +49,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `browserRecording.ts` (844)
   BrowserRecordingUnavailableError L20-29 · BrowserRecordingConflictError L31-41 · BrowserRecordingStartCancelledError L43-52 · BrowserRecordingFormatUnavailableError L54-61 · BrowserRecordingCaptureTimeoutError L63-73 · BrowserRecordingOperationError L75-112 · isBrowserRecordingStartCancelledError L116 · StartingBrowserRecordingLifecycle L118-127 · BrowserRecordingLifecycle L129-135 · ActiveRecording L137-149 · ActiveBrowserRecordingTarget L151-154 · ActiveBrowserRecordingIndex L156-158 · useActiveBrowserRecordingTabIds L164-166 · readActiveBrowserRecordingTabIds L224-236 · readActiveBrowserRecordingTargets L238-247 · findActiveBrowserRecordingRuntimeTabId L249-258 · PendingTabMediaCapture L304-306 · startBrowserRecording L501-688 · stopBrowserRecording L820-843
 - `browserSurfaceStore.test.ts` (72)
-- `browserSurfaceStore.ts` (232)
-  BrowserSurfaceRect L3-8 · BrowserSurfacePresentation L10-20 · BrowserSurfaceContentPresentation L22-30 · BrowserSurfaceStoreState L32-47 · BrowserSurfaceLease L49-57 · resolveBrowserSurfacePanelRect L59-65 · useBrowserSurfaceStore L74-205 · acquireBrowserSurfaceActivity L207-208 · acquireBrowserSurface L210-231
+- `browserSurfaceStore.ts` (236)
+  BrowserSurfaceRect L3-8 · BrowserSurfacePresentation L10-20 · BrowserSurfaceContentPresentation L22-30 · BrowserSurfaceStoreState L32-47 · BrowserSurfaceLease L49-59 · browserSurfaceElementId L60-61 · resolveBrowserSurfacePanelRect L63-69 · useBrowserSurfaceStore L78-209 · acquireBrowserSurfaceActivity L211-212 · acquireBrowserSurface L214-235
 - `browserTargetResolver.test.ts` (218)
 - `browserTargetResolver.ts` (119)
   tunnelsEnvironmentLoopback L67-68 · resolveDiscoveredServerUrl L107-110 · resolveExternalServerUrl L111-114 · resolveReachableExternalServerUrl L115-118
@@ -66,8 +66,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `hostedBrowserWebviewStyle.test.ts` (20)
 - `hostedBrowserWebviewStyle.ts` (78)
   HostedBrowserWebviewSize L3-6 · HostedBrowserWebviewWrapperStyle L8-18 · resolveHostedBrowserWebviewWrapperStyle L24-77
-- `openFileInPreview.ts` (167)
-  isBrowserPreviewFile L37-38 · BrowserPreviewUnavailableError L40-43 · BrowserSettingsReadError L45-52 · isBrowserSettingsReadError L54 · OpenPreviewMutation L56-59 · openUrlInPreview L61-112 · openFileInPreview L114-166
+- `openFileInPreview.ts` (166)
+  isBrowserPreviewFile L37 · BrowserPreviewUnavailableError L39-42 · BrowserSettingsReadError L44-51 · isBrowserSettingsReadError L53 · OpenPreviewMutation L55-58 · openUrlInPreview L60-111 · openFileInPreview L113-165
 - `previewRuntime.ts` (92)
   previewRuntimeFor L33-44 · alternatePreviewRuntime L46-57 · useDesktopLoadsLoopback L59-61 · isPreviewAvailableFor L63-65 · usePreviewAvailable L67-70 · rendersServerTabNatively L72-84 · useRendersServerTabNatively L86-91
 - `previewRuntimeTabId.test.ts` (18)
@@ -80,14 +80,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RecordingDecorationOptions L5-9 · createRecordingCompositor L11-92 · RecordingDecorations L94-206
 - `serverPictureInPicture.browser.test.ts` (56)
   setup L12-55
-- `serverPictureInPicture.ts` (204)
-  WebKitVideo L16-19 · ActivePictureInPicture L21-26 · serverPictureInPictureKey L39-40 · supportsServerPictureInPicture L42-50 · useServerPictureInPictureKey L52-58 · closeServerPictureInPicture L60-67 · openServerPictureInPicture L68-203
+- `serverPictureInPicture.ts` (205)
+  WebKitVideo L16-19 · ActivePictureInPicture L21-26 · serverPictureInPictureKey L39-40 · supportsServerPictureInPicture L42-50 · useServerPictureInPictureKey L52-58 · closeServerPictureInPicture L60-67 · openServerPictureInPicture L68-204
 - `useBrowserLayoutZoomFactor.ts` (16) — App zoom changes the CSS viewport, so resize also signals zoom changes.
   useBrowserLayoutZoomFactor L12-15
 - `useBrowserViewportResize.ts` (256)
   ViewportDrag L22-25 · useBrowserViewportResize L29-255
-- `useOpenInSystemBrowser.ts` (86)
-  loopbackWebPort L23-38 · useOpenInSystemBrowser L39-85
+- `useOpenInSystemBrowser.ts` (83)
+  loopbackWebPort L23-38 · useOpenInSystemBrowser L39-82
 - `useOpenLink.ts` (56)
   useOpenLink L21-55
 - `webUrl.ts` (9)

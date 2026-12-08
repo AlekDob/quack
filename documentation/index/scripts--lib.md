@@ -16,12 +16,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `cached-tests.test.ts` (184) — @effect-diagnostics nodeBuiltinImport:off - verifies native task caching in isolated subprocesses.
 - `cached-tests.ts` (154) — @effect-diagnostics nodeBuiltinImport:off - Vite loads this before dependency installation and service initial
   CachedTestTask L6-16 · TaskRunSummary L18-27 · readRunSummary L31-46 · matchesTestPath L48-53 · cachedTestTasks L55-153
+- `cli-assets.ts` (13) — @effect-diagnostics nodeBuiltinImport:off -- Build configs read this before any Effect runtime.
+  cliAssets L6-12
 - `cli-executable-imports.ts` (38) — @effect-diagnostics nodeBuiltinImport:off
   findEsmImportsOfExternalPackages L6-37
 - `cli-external-packages.test.ts` (272)
   PackageManifest L28
 - `cli-external-packages.ts` (93) — Keep bundler externals and staged runtime dependency roots aligned.
   isRuntimeExternalCliDependency L37-44 · isExternalCliDependency L45-47 · shouldBundleCliDependency L49-52 · selectCliRuntimeExternalDependencies L54-62 · findInlinedExternalPackages L63-92
+- `cli-test-files.test.ts` (28)
+- `cli-test-files.ts` (30) — @effect-diagnostics nodeBuiltinImport:off - Vite bundles this config helper before workspace dependencies can
+  cliTestFiles L12-29
 - `desktop-external-packages.ts` (24) — Keep bundler externals aligned with the staged production dependency list.
   isDesktopRuntimeExternalDependency L13-15 · selectDesktopRuntimeExternalDependencies L17-23
 - `dev-memory-limit.test.ts` (24) — Listed before its parent, as /proc may order them.
@@ -30,7 +35,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `dev-runner-lock.test.ts` (42)
 - `dev-runner-lock.ts` (75) — @effect-diagnostics nodeBuiltinImport:off - The supervisor lock is a native SQLite handle held for the runner'
   DevRunnerStateDirInUseError L9-16 · DevRunnerLockError L18-25 · acquireDevRunnerLock L37-74
-- `dev-share.test.ts` (217)
+- `dev-share.test.ts` (221)
   CallResult L20-23
 - `dev-share.ts` (215) — Vite proxies the backend, so only the web port needs a share mapping.
   TailscaleUnavailableError L36-47 · TailnetNameMissingError L49-60 · DevServeFailedError L62-85 · DevServePortTakenError L87-98 · DevShareError L100-106 · unshareDevServer L107-135 · DevShareResult L137-146 · shareDevServer L147-214
@@ -39,8 +44,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WINDOWS_ICON_SIZES L3 · PngIconImage L5-8 · readPngDimensions L10-26 · encodePngIco L28-71
 - `linux-arm64-sea.test.ts` (65) — TEMPORARY one-time Node fix. Remove when fixed: https://github.com/nodejs/node/issues/67048
   elf L5-64
-- `linux-arm64-sea.ts` (126) — TEMPORARY one-time workaround for a Node --build-sea bug on Linux arm64.
-  LinuxArm64SeaError L12-14 · injectLinuxArm64Sea L33-82 · assertLinuxArm64PageCompatibility L83-125
+- `linux-arm64-sea.ts` (128) — TEMPORARY one-time workaround for a Node --build-sea bug on Linux arm64.
+  LinuxArm64SeaError L14-16 · injectLinuxArm64Sea L35-84 · assertLinuxArm64PageCompatibility L85-127
 - `public-config.test.ts` (61) — @effect-diagnostics nodeBuiltinImport:off - Tests exercise root env file precedence directly.
   makeTemporaryDirectory L56-60
 - `public-config.ts` (172) — @effect-diagnostics nodeBuiltinImport:off - Build bootstrap reads optional root env files before an Effect run
@@ -66,8 +71,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThirdPartyLicenseEntry L15-23 · ThirdPartyLicenseManifest L25-28 · ThirdPartyLicensePackageManifest L30-33 · ThirdPartyLicensesPluginOptions L35-39 · GeneratedNoticeConfigEntry L41-45 · PackageJson L47-66 · CustomNoticeConfigEntry L68-77 · PackageNoticeOverrideConfigEntry L79-87 · ThirdPartyLicensesConfig L89-92 · SpdxLicenseDetails L94-97 · CollectedPackage L99-103 · PackageCollection L105-107 · isNoticeTextFile L135-140 · asPath L142-144 · isRecord L146-148 · readRequiredString L150-156 · readOptionalString L158-169 · readOptionalStringArray L171-186 · decodeGeneratedNotice L188-197 · decodeGeneratedNotices L199-210 · decodeCustomNotices L212-248 · decodePackageOverrides L250-293 · readConfig L295-313 · spdxTemplatePath L315-322 · decodeSpdxLicenseDetails L324-334 · readSpdxLicense L336-348 · downloadSpdxLicense L350-362 · renderGeneratedNotice L364-381 · generatedNoticeText L383-399 · configuredGeneratedNotices L401-408 · +32 more
 - `update-manifest.ts` (278)
   UpdateManifestFile L1-5 · UpdateManifestScalar L7 · UpdateManifest L9-14 · MutableUpdateManifestFile L16-20 · stripSingleQuotes L22-27 · parseFileRecord L29-52 · parseScalarValue L54-65 · parseUpdateManifest L67-186 · mergeExtras L188-206 · mergeUpdateManifests L208-237 · quoteYamlString L239-241 · serializeScalarValue L243-248 · serializeUpdateManifest L250-277
-- `windows-jsign.test.ts` (153)
-  Reply L27-29 · stubJsign L30-56
+- `windows-jsign.test.ts` (157)
+  Reply L27-29 · stubJsign L30-60
 - `windows-jsign.ts` (123) — Azure Trusted Signing from a non-Windows host, for electron-builder's
   JsignFailedError L23-33 · signWithJsign L56-114 · sign L116-122
 - `windows-tar.ts` (5)

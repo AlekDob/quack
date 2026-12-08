@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/diagnostics/
 
-- `SettingsDiagnosticsRouteScreen.tsx` (268)
-  CrashLogState L38-41 · CrashLogReadError L43-51 · useCrashLogState L73-76 · appIdentity L78-85 · SettingsDiagnosticsRouteScreen L87-160 · CrashReportsSetting L162-211 · ConnectionTracesSetting L213-228 · EmptyState L230-248 · CrashRow L250-267
+- `SettingsDiagnosticsRouteScreen.tsx` (265)
+  CrashLogState L38-41 · CrashLogReadError L43-51 · useCrashLogState L73-76 · appIdentity L78-85 · SettingsDiagnosticsRouteScreen L87-160 · CrashReportsSetting L162-211 · ConnectionTracesSetting L213-225 · EmptyState L227-245 · CrashRow L247-264
 - `crash-log-model.test.ts` (48)
 - `crash-log-model.ts` (64)
   UpdatesLogEntryLike L1-6 · StartupCrashRecord L8-13 · parseStartupCrashRecords L19-40 · compactFrame L42-48 · formatStartupCrashReport L50-63

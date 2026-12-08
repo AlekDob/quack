@@ -8,14 +8,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/i18n/
 
-- `I18nProvider.tsx` (93) — Committed catalogs, so forks and offline installs never reach GT's CDN. English is the source.
-  readSystemLocales L40-54 · useLanguagePreference L57-64 · I18nProvider L65-85 · ActiveLocale L87-92
+- `I18nProvider.tsx` (81) — Committed catalogs, so forks and offline installs never reach GT's CDN. English is the source.
+  useLanguagePreference L38-45 · I18nProvider L46-66 · DisplayedLocale L67-80
 - `formattingLocale.ts` (10)
   FormattingLocaleContext L5 · useFormattingLocale L7-9
-- `intl-polyfills.test.ts` (48)
-- `intl-polyfills.ts` (102) — GT validates every locale with Intl.Locale and English Intl.DisplayNames, and selects every plural
+- `intl-polyfills.test.ts` (75)
+  restoreIntlProperty L16-74
+- `intl-polyfills.ts` (104) — GT validates every locale with Intl.Locale and English Intl.DisplayNames, and selects every plural
 - `locales.ts` (5)
   DEFAULT_LOCALE L3 · SUPPORTED_LOCALES L4
-- `messages.ts` (40) — I18nProvider calls this once the locale's catalog is in GT's cache.
-  MessageResolver L5 · setActiveLocale L10-12 · resolve L14-31 · m L32-38 · keepMarked L39
-- `native-locale.test.ts` (56) — Load the real GT store in a subprocess because mobile's Vite config replaces GT.
+- `messages.ts` (11) — Resolves a `msg()` message in the language on screen, at call time. For code outside React
+  MessageResolver L3-9 · m L10

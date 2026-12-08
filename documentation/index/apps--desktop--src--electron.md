@@ -19,8 +19,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ElectronHttpExecutor.test.ts` (274) — @effect-diagnostics nodeBuiltinImport:off -- Fake Electron net request and response emitters.
   DownloadOptions L12 · FakeRequest L13-15 · startRequest L31-42 · startDownload L43-116 · startResponse L118-126 · respond L128-273
 - `ElectronMenu.test.ts` (46)
-- `ElectronMenu.ts` (319)
-  ElectronMenuPosition L11-14 · ElectronMenuContextInput L16-21 · ElectronMenuTemplateInput L23-27 · ElectronMenuOperationError L35-49 · ElectronMenu L51-63 · normalizeContextMenuItems L65-105 · menuIconImage L119-129 · make L130-316 · layer L318
+- `ElectronMenu.ts` (321)
+  ElectronMenuPosition L11-14 · ElectronMenuContextInput L16-21 · ElectronMenuTemplateInput L23-28 · ElectronMenuOperationError L36-50 · ElectronMenu L52-64 · normalizeContextMenuItems L66-106 · menuIconImage L120-130 · make L131-318 · layer L320
 - `ElectronPowerMonitor.ts` (94)
   ElectronThermalState L8 · ElectronIdleState L9 · ElectronPowerMonitor L11-29 · make L79-91 · layer L93
 - `ElectronProtocol.test.ts` (190)
@@ -36,8 +36,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ElectronTheme.ts` (99)
   ElectronThemeSetSourceError L13-23 · ElectronTheme L25-32 · WatchSystemColorScheme L34-36 · makeWith L38-92 · make L93-96 · layer L98
 - `ElectronUpdater.test.ts` (119) — @effect-diagnostics nodeBuiltinImport:off -- Intercepts the spawn electron-updater requires natively.
-- `ElectronUpdater.ts` (208) — Electron holds the AppImage runtime's keepalive pipe and some files without O_CLOEXEC; a
-  AutoUpdater L9 · SpawnLog L10-15 · ElectronUpdaterFeedUrl L31 · ElectronUpdaterCheckForUpdatesError L33-43 · ElectronUpdaterDownloadUpdateError L45-55 · ElectronUpdaterQuitAndInstallError L57-69 · ElectronUpdaterError L71-75 · ElectronUpdaterError L76 · ElectronUpdater L78-103 · make L104-205 · layer L207
+- `ElectronUpdater.ts` (326) — @effect-diagnostics nodeBuiltinImport:off -- Runs the same shell command electron-updater would, without block
+  AutoUpdater L12 · SpawnLog L13-18 · DebUpdaterInternals L34-54 · ElectronUpdaterFeedUrl L136 · ElectronUpdaterCheckForUpdatesError L138-148 · ElectronUpdaterDownloadUpdateError L150-160 · ElectronUpdaterQuitAndInstallError L162-174 · ElectronUpdaterError L176-180 · ElectronUpdaterError L181 · ElectronUpdater L183-208 · make L209-323 · layer L325
+- `ElectronUpdaterDeb.test.ts` (128) — @effect-diagnostics nodeBuiltinImport:off -- A synchronous fs watcher proves the main thread stays free.
 - `ElectronWindow.test.ts` (226)
   makeWindowsRevealWindow L74-225
 - `ElectronWindow.ts` (410) — @effect-diagnostics nodeBuiltinImport:off -- This desktop-only service resolves its bundled helper beside the

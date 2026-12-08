@@ -13,8 +13,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `prompt-link-actions.ts` (53)
   showPromptLinkNotice L15-17 · applyLinkedPromptToThreadDraft L19-46 · copyPromptLink L48-52
 - `prompt-link-model.test.ts` (68)
-- `prompt-link-model.ts` (109)
-  RouteParams L8 · promptLinkSearchFromParams L10-21 · withoutPromptLinkParams L23-29 · promptLinkNotice L31-61 · linkedThreadDraftAction L63-66 · promptLinkScratchEnvironmentId L68-77 · latestThreadEnvironmentIds L79-91 · promptLinkRepositoryName L93-100 · stepPendingPromptLink L101-108
+- `prompt-link-model.ts` (106)
+  RouteParams L8 · promptLinkSearchFromParams L10-21 · withoutPromptLinkParams L23-29 · promptLinkNotice L31-58 · linkedThreadDraftAction L60-63 · promptLinkScratchEnvironmentId L65-74 · latestThreadEnvironmentIds L76-88 · promptLinkRepositoryName L90-97 · stepPendingPromptLink L98-105
 - `threadPromptLink.test.ts` (145)
   setup L53-60 · linkedState L66-68 · stack L70-79
 - `threadPromptLink.ts` (132)

@@ -19,16 +19,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Runner L19 · runDeviceAction L181-195 · readDeviceDetail L470-478
 - `DeviceHost.ts` (216)
   DeviceHostError L16-24 · DeviceHostTimeoutError L26-33 · AgentDeviceStartError L35-66 · DeviceHubEndpoint L68-72 · AgentDeviceEndpoint L74-78 · HostDevice L80-82 · DeviceOpenContext L83-85 · AgentDaemonEndpoint L87 · AgentDeviceBinding L89-100 · HubUpstream L101-107 · DeviceOperations L108-148 · DeviceHostReady L150-183 · DeviceHostAgentReady L185-188 · DeviceHost L190-215
-- `DeviceHubOperations.ts` (431)
-  makeDeviceHubOperations L78-430
+- `DeviceHubOperations.ts` (637)
+  makeDeviceHubOperations L99-636
 - `DeviceHubProxy.stream.test.ts` (143)
 - `DeviceHubProxy.test.ts` (371)
 - `DeviceHubProxy.ts` (271) — Loopback-only hubs expose shell execution or unauthenticated actions.
   upstreamWebSocketConstructor L89-99 · layer L270
 - `DeviceMultiHost.test.ts` (159)
-- `DeviceService.test.ts` (2475)
-- `DeviceService.ts` (1724)
-  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L142-145 · DeviceReadiness L147-149 · DeviceAgentReadiness L151-154 · DeviceHostAmbiguousError L159-166 · DeviceOnOtherHostError L168-175 · DeviceService L177-270 · ServiceState L272-274 · AgentDeviceLaunchers L276-285 · makeWithHosts L287-1285 · make L1286-1708 · layer L1710-1713 · stateStream L1715-1723
+- `DeviceService.test.ts` (2922)
+- `DeviceService.ts` (1789)
+  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L142-145 · DeviceReadiness L147-149 · DeviceAgentReadiness L151-154 · DeviceHostAmbiguousError L159-166 · DeviceOnOtherHostError L168-175 · DeviceService L177-287 · ServiceState L289-291 · AgentDeviceLaunchers L293-302 · makeWithHosts L304-1350 · make L1351-1773 · layer L1775-1778 · stateStream L1780-1788
 - `DeviceToolchain.test.ts` (100)
 - `DeviceToolchain.ts` (282) — npm exposes entry files before extraction completes; their presence does not prove a usable tree.
   DEVICE_HUB_VERSION L16 · AGENT_DEVICE_VERSION L18 · DeviceToolPaths L23-27 · DeviceToolchainPaths L29-32 · DeviceToolchainInstallError L34-50 · ToolSpec L52-56 · agentDeviceStateDir L84-85 · ensureDeviceHub L205-206 · ensureAgentDevice L208-209 · isDeviceHubInstalled L222-223 · isAgentDeviceInstalled L225-228 · installedAgentDeviceEntry L229-239 · deviceToolVersions L241-281
@@ -41,13 +41,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ExpoApi.test.ts` (291)
 - `ExpoApi.ts` (348) — Expo's GraphQL API for Expo Simulators sessions. The operations in
   ExpoCredentialSource L29 · ExpoCredential L31-37 · ExpoNotSignedInError L39-46 · ExpoInvalidCredentialError L54-67 · ExpoApiError L83-99 · resolveExpoCredential L112-128 · EasSessionStatus L130 · EasSession L132-140 · EasApp L142-145 · CreateEasSessionInput L147-155 · ExpoAuth L156 · makeExpoApi L249-345 · ExpoApi L347
-- `LocalDeviceHost.test.ts` (919)
+- `LocalDeviceHost.test.ts` (920)
 - `LocalDeviceHost.ts` (1008) — The hub runs at origin root; T3 strips its prefix and the Device panel derives stream URLs from it.
   HubProcess L94-103 · RunningHost L105-109 · make L252-997 · layer L999 · __testing L1001-1007
 - `SimlockDeviceHost.test.ts` (618)
 - `SimlockDeviceHost.ts` (802) — Alpha: devices leased from a Simlock gateway the user runs. Opening a device
   Lease L121-135 · machineSimlockToken L164-176 · resolveSimlockToken L177-194 · describeGatewayFailure L195-208 · simlockIdentity L215-235 · AgentDeviceCli L236-239 · make L241-801
-- `SshDeviceHost.test.ts` (669)
+- `SshDeviceHost.test.ts` (687)
 - `SshDeviceHost.ts` (664)
   SshWindowsHostError L34-41 · isSshWindowsHostError L42-44 · SshConnectError L45-68 · isSshConnectError L69 · probe L215-242 · make L244-663
 - `deviceHubNodeArgs.test.ts` (60) — @effect-diagnostics nodeBuiltinImport:off - exercises the standalone Node preload in a subprocess.
@@ -59,11 +59,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `easProjectId.test.ts` (358)
 - `easProjectId.ts` (255)
   findEasProjectId L222-254
-- `localSshDeviceHost.test.ts` (98)
-- `localSshDeviceHost.ts` (95)
-  LocalDeviceHostAddresses L10-22 · isLocalSshDeviceHost L37-83 · remoteSshDeviceHosts L84-94
+- `localSshDeviceHost.test.ts` (119)
+- `localSshDeviceHost.ts` (95) — Canonicalizes IPv6 addresses to RFC 5952 form and unwraps IPv4-mapped IPv6 to plain IPv4.
+  LocalDeviceHostAddresses L25-35 · isLocalSshDeviceHost L37-83 · remoteSshDeviceHosts L84-94
 - `mjpegStillFrame.ts` (122) — Browsers paint a multipart/x-mixed-replace part only once the next part begins, and the hub
   Part L21 · repeatStillFrame L98-121
-- `sshDeviceScript.test.ts` (299) — @effect-diagnostics nodeBuiltinImport:off globalFetchInEffect:off - verifies generated remote scripts using re
+- `sshDeviceScript.test.ts` (332) — @effect-diagnostics nodeBuiltinImport:off globalFetchInEffect:off - verifies generated remote scripts using re
 - `sshDeviceScript.ts` (273)
   quoteRemoteArg L4 · remoteDeviceEnvironment L6-21 · remoteDeviceScript L22-26 · acquireLock L83-109 · install L110-272

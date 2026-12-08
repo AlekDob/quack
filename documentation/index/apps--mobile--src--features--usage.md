@@ -10,18 +10,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `ChatGptUsageSummary.tsx` (59)
   ChatGptUsageSummary L14-58
-- `UsageAccessCard.tsx` (177)
-  UsageAccessPrompt L32-35 · UsageAccessCard L40-176
+- `UsageAccessCard.tsx` (174)
+  UsageAccessPrompt L32-35 · UsageAccessCard L40-173
 - `UsageDailyChart.ios.tsx` (40)
   UsageDailyChartProps L9-14 · UsageDailyChart L16-39
 - `UsageDailyChart.tsx` (43)
   UsageDailyChartProps L8-13 · UsageDailyChart L15-42
-- `UsageLimitsPooled.tsx` (761)
-  accountName L47-53 · emailInitials L55-58 · accountHue L60-68 · AccountChip L69-83 · PaceGap L84-128 · AccountSegment L130-173 · PoolWindowCard L175-469 · UsageLimitsSection L471-616 · AccountScreenProps L618-623 · UsageLimitAccountScreen L625-760
-- `UsageLimitsSection.tsx` (426)
-  Driver L51 · useBarColor L53-57 · WindowRow L59-148 · AccountInstanceLabel L150-172 · AccountLimits L174-239 · ResetCredits L248-327 · useRefreshLimits L331-383 · resetLabels L385-402 · refillLabel L404-425
-- `UsageRouteScreen.tsx` (957)
-  UsageView L53 · UsageRouteScreen L90-93 · UsageScreen L95-420 · UsageUpdating L422-460 · ChartCard L462-545 · UsageSummary L547-571 · ProviderSection L573-652 · TotalsSection L654-725 · CostSection L727-795 · ShareBar L797-833 · MetricCell L835-848 · ModelsSection L850-920 · usageEnvironmentStatus L922-956
+- `UsageLimitsPooled.tsx` (731)
+  accountName L47-53 · emailInitials L55-58 · accountHue L60-68 · AccountChip L69-83 · PaceGap L84-128 · AccountSegment L130-173 · PoolWindowCard L175-443 · UsageLimitsSection L445-590 · AccountScreenProps L592-597 · UsageLimitAccountScreen L599-730
+- `UsageLimitsSection.tsx` (422)
+  Driver L51 · useBarColor L53-57 · WindowRow L59-148 · AccountInstanceLabel L150-172 · AccountLimits L174-239 · ResetCredits L248-325 · useRefreshLimits L329-381 · resetLabels L383-400 · refillLabel L402-421
+- `UsageRouteScreen.tsx` (967)
+  UsageView L63 · UsageRouteScreen L100-103 · UsageScreen L105-425 · UsageUpdating L427-465 · ChartCard L467-550 · UsageSummary L552-576 · ProviderSection L578-657 · TotalsSection L659-733 · CostSection L735-803 · ShareBar L805-841 · MetricCell L843-856 · ModelsSection L858-930 · usageEnvironmentStatus L932-966
 - `providerColors.ts` (15)
   providerColors L3-14
 - `usageAxisLabels.ts` (43) — Month name in the UI language; English keeps the shared formatter's output.
@@ -35,5 +35,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RefreshResult L7 · setup L48-134
 - `usageLimitsRefresh.ts` (66) — Whether the last finished limits refresh for an environment failed. Not kept
   refreshEnvironmentLimits L16-39 · splitEnvironmentIds L46-50 · limitsAutoRefreshSetAtom L51-57 · limitsRefreshFailuresAtom L59-65
-- `usageProviders.ts` (50)
-  PROVIDER_ORDER L5-14 · usageProviderKind L16-19 · PROVIDER_LABEL L21-30 · useProviderColors L32-34 · useUsageMixColors L36-49
+- `usageProviders.ts` (54)
+  PROVIDER_ORDER L9-18 · usageProviderKind L20-23 · PROVIDER_LABEL L25-34 · useProviderColors L36-38 · useUsageMixColors L40-53

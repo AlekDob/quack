@@ -13,8 +13,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## evals/mcp-tool-use/
 
-- `README.md` (385) — MCP tool use
-  Run L7-21 · Add a case L23-33 · Device manager cases L35-81 · Results L83-129 · Threads vs tasks cases L131-143 · Secrets cases L145-225 · Results L227-244 · Browser routing cases L246-291 · File links cases L293-297 · Results L299-310 · PR tools vs raw CLIs L312-329 · Results L331-367 · Where T3's text lives L369-375 · Templates L377-384
+- `README.md` (390) — MCP tool use
+  Run L7-22 · Add a case L24-34 · Device manager cases L36-85 · Results L87-133 · Threads vs tasks cases L135-147 · Secrets cases L149-229 · Results L231-248 · Browser routing cases L250-296 · File links cases L298-302 · Results L304-315 · PR tools vs raw CLIs L317-334 · Results L336-372 · Where T3's text lives L374-380 · Templates L382-389
 - `backgroundWait.ts` (161) — @effect-diagnostics nodeBuiltinImport:off
   makeBackgroundWait L52-159 · BackgroundWait L160
 - `compare-arms.ts` (194) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off
@@ -30,8 +30,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FileLinksExpect L21-26 · fileLinkPills L62-107 · gradeFileLinks L109-129
 - `regrade.ts` (62) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off
 - `run.test.ts` (5402) — @effect-diagnostics nodeBuiltinImport:off
-- `run.ts` (3546) — @effect-diagnostics nodeBuiltinImport:off
-  Model L118-119 · PRICES L124-128 · PricedModel L129-130 · ShellModel L132 · EvalToolCallError L138-145 · Block L155 · ApiMessage L156 · ApiTool L157 · Usage L158 · Call L159-168 · SampleRun L169-181 · McpToolUseCall L213-215 · McpToolUseCase L341-399 · McpToolUseCase L400 · normalizeToolName L480-485 · normalizeToolInput L486-497 · savesPastedSecrets L555-562 · ARMS L577 · Arm L578 · t3SystemAppend L632-648 · t3SubagentContext L649-678 · buildBase L714-807 · Base L809-815 · ShellEntry L952-953 · Sample L997-1032 · makeSample L1036-1097 · withDevices L1115-1131 · withBackgroundWait L1132-1147 · buildMessages L1197-1283 · t3Default L1423-1826 · +17 more
+- `run.ts` (3581) — @effect-diagnostics nodeBuiltinImport:off
+  Model L118-119 · PRICES L124-128 · PricedModel L129-130 · ShellModel L132 · EvalToolCallError L138-145 · Block L155 · ApiMessage L156 · ApiTool L157 · Usage L158 · Call L159-168 · SampleRun L169-181 · McpToolUseCall L213-215 · McpToolUseCase L343-402 · McpToolUseCase L403 · normalizeToolName L483-488 · normalizeToolInput L489-500 · savesPastedSecrets L558-565 · ARMS L580 · Arm L581 · t3SystemAppend L635-651 · t3SubagentContext L652-681 · buildBase L717-810 · Base L812-818 · ShellEntry L955-956 · Sample L1000-1035 · makeSample L1039-1100 · withDevices L1118-1134 · withBackgroundWait L1135-1150 · buildMessages L1200-1286 · t3Default L1429-1832 · +17 more
 - `secret-grading.test.ts` (2346)
   Run L521
 - `secret-grading.ts` (2288) — Secret handling checks. Values are fabricated fixtures, matched as exact bytes.
@@ -88,8 +88,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Run L12-29 · Add a case L31-36
 - `cases.ts` (271)
   cases L19-270
-- `grade.ts` (173) — Grades a workflow file the way the server would use it: loaded by the real loader, registered
-  AgentTurnInput L29-34 · World L35-53 · Case L55-69 · grade L171-172
+- `grade.ts` (183) — Grades a workflow file the way the server would use it: loaded by the real loader, registered
+  AgentTurnInput L34-39 · World L40-58 · Case L60-74 · grade L181-182
 - `run.test.ts` (38) — A test of an eval script, which works on plain file paths.
 - `run.ts` (180) — An eval script, not server code: it reads and writes files directly.
 

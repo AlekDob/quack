@@ -22,17 +22,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Scenario L30-39
 - `automaticPort.ts` (72)
   make L20-71
-- `browser.test.ts` (140)
-- `browser.ts` (260)
-  BrowserSetupStepError L17-24 · browserCommand L256-259
+- `browser.test.ts` (167)
+- `browser.ts` (267)
+  BrowserSetupStepError L17-24 · browserCommand L263-266
 - `claudeHistory.ts` (26) — Single-executable builds lack Node, so they use this subcommand instead of claudeHistoryWorker.mjs.
   claudeHistoryCommand L5-25
 - `config.test.ts` (1139) — @effect-diagnostics nodeBuiltinImport:off
 - `config.ts` (655)
   baseDirFlag L47-52 · traceFileConfig L98-101 · traceMaxFilesConfig L102-104 · CliServerFlags L200-214 · CliAuthLocationFlags L216-219 · authLocationFlags L221-224 · projectLocationFlags L226-228 · sharedServerCommandFlags L230-249 · normalizeServerCwdArgument L266-274 · resolveServerConfig L276-560 · resolveCliAuthConfig L562-591 · DurationFromString L636-654
 - `connect.test.ts` (343) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises the Node HTTP boundary.
-- `connect.ts` (833)
-  headlessFlag L69-80 · formatDeviceAuthorizationPrompt L91-101 · bytesToString L140-142 · stringToBytes L144-146 · CloudCliStatus L148-160 · formatRelayClientStatus L162-185 · formatCloudStatus L187-246 · relayClientInstallProgressMessage L258-275 · acquireRelayClientForLink L282-300 · LiveCloudActionResult L302-306 · formatAlertBox L349-366 · waitForReachability L367-391 · RelayUnlinkResult L393-396 · CloudDisconnectOperation L398 · disconnectCloud L489-514 · runCloudCommand L516-560 · requireConnectAllowed L561-566 · formatRelayClientReady L570-572 · connectSubcommands L825-832
+- `connect.ts` (830)
+  headlessFlag L66-77 · formatDeviceAuthorizationPrompt L88-98 · bytesToString L137-139 · stringToBytes L141-143 · CloudCliStatus L145-157 · formatRelayClientStatus L159-182 · formatCloudStatus L184-243 · relayClientInstallProgressMessage L255-272 · acquireRelayClientForLink L279-297 · LiveCloudActionResult L299-303 · formatAlertBox L346-363 · waitForReachability L364-388 · RelayUnlinkResult L390-393 · CloudDisconnectOperation L395 · disconnectCloud L486-511 · runCloudCommand L513-557 · requireConnectAllowed L558-563 · formatRelayClientReady L567-569 · connectSubcommands L822-829
 - `consoleStdin.test.ts` (128)
 - `consoleStdin.ts` (77) — @effect-diagnostics nodeBuiltinImport:off - Runs before the Effect runtime starts, on raw file descriptors.
   needsConsoleStdin L12-25 · attachConsoleStdin L36-72 · interactiveStdin L76
@@ -40,27 +40,27 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `doctor.test.ts` (278)
 - `doctor.ts` (221)
   runDoctor L65-193 · doctorCommand L195-220
-- `environment.test.ts` (144) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises the filesystem boundary.
-- `environment.ts` (329)
-  EnvironmentLinkUsageError L101-108 · EnvironmentLinkBatchError L110-119 · environmentCommand L321-328
+- `environment.test.ts` (175) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises the filesystem boundary.
+- `environment.ts` (328)
+  EnvironmentLinkUsageError L101-108 · EnvironmentLinkBatchError L110-119 · environmentCommand L320-327
 - `feedback.test.ts` (238)
 - `feedback.ts` (156)
   FeedbackListError L41-48 · feedbackCommand L123-155
-- `install.test.ts` (328)
-- `install.ts` (383)
-  CliInstallError L24-33 · installCli L47-197 · installCommand L224-229 · isForegroundProcStat L259-264 · isForegroundPs L265-273 · inTerminalForeground L274-301 · offerCliInstall L302-375 · confirmCliInstall L377-382
-- `invocation.test.ts` (407)
-- `invocation.ts` (266)
-  CliRunner L20-22 · detectCliRunner L23-39 · resolveEntryPath L52-70 · resolveServerInstallation L72-130 · suggestedPackageSpec L131-134 · formatCliCommand L136-146 · resolveCliCommand L148-151 · hostShellWord L163-166 · resolveHostCliCommand L182-228 · resolveHostCliHint L229-244 · resolveRootCliCommand L245-256
+- `install.test.ts` (362)
+- `install.ts` (393)
+  CliInstallError L29-38 · installCli L52-202 · installCommand L233-238 · isForegroundProcStat L269-274 · isForegroundPs L275-283 · inTerminalForeground L284-311 · offerCliInstall L312-385 · confirmCliInstall L387-392
+- `invocation.test.ts` (428)
+- `invocation.ts` (269)
+  CliRunner L20-22 · detectCliRunner L23-39 · resolveEntryPath L52-70 · resolveServerInstallation L72-130 · suggestedPackageSpec L131-134 · formatCliCommand L136-146 · resolveCliCommand L148-151 · hostShellWord L163-166 · resolveHostCliCommand L182-232 · resolveHostCliHint L233-248 · resolveRootCliCommand L249-259
 - `managedChatGptToken.ts` (49) — @effect-diagnostics nodeBuiltinImport:off - Lean self-invoked local IPC client; no auth/store graph.
   runManagedChatGptTokenCli L22-48
-- `pair.test.ts` (1007) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises Node HTTP and filesystem boundaries.
+- `pair.test.ts` (1034) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises Node HTTP and filesystem boundaries.
 - `pair.ts` (623)
   PairStateVariant L59-61 · NoRunningServerError L64-83 · IncompatibleServerProtocolError L85-99 · TailscaleUnavailableError L101-108 · MagicDnsNameMissingError L110-117 · TailscaleServeNotEnabledError L119-126 · ServesOtherEnvironmentError L128-135 · TailscaleServeFailedError L137-144 · TailscaleOperatorRequiredError L146-153 · TailscaleServeTargetRefusedError L155-162 · ServePortOccupiedError L164-171 · DevServerNotProxiableError L183-190 · resolveTailscaleLocalTarget L195-212 · EnvironmentProbeResult L235-238 · DiscoveredPairTarget L265-270 · pairCommand L531-622
 - `policy.test.ts` (146)
 - `policy.ts` (194)
   describeRunningServer L46-69 · policyCommand L190-193
-- `project.test.ts` (716) — @effect-diagnostics nodeBuiltinImport:off - CLI integration uses temporary Node paths.
+- `project.test.ts` (739) — @effect-diagnostics nodeBuiltinImport:off - CLI integration uses temporary Node paths.
 - `project.ts` (603)
   ProjectMutationTarget L44-48 · ProjectCliDispatchCommand L50 · ProjectCommandIdGenerationError L54-64 · ProjectLiveServerDeclaredResponseError L66-78 · ProjectLiveServerUndeclaredStatusError L80-91 · ProjectTitleEmptyError L93-103 · ProjectIdentifierEmptyError L105-115 · ProjectNotFoundError L117-130 · ProjectAlreadyExistsError L132-143 · ProjectTooManyTrackedFoldersError L145-156 · ProjectTrackedFolderEmptyError L158-165 · ProjectPathEmptyError L167-174 · ProjectCommandError L176-187 · ProjectCommandError L188-190 · projectCommandErrorFromServerAnswer L191-208 · projectCommand L599-602
 - `runningServer.ts` (130)
@@ -83,13 +83,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `theme.test.ts` (457) — @effect-diagnostics nodeBuiltinImport:off - CLI integration exercises the filesystem boundary.
 - `theme.ts` (596) — @effect-diagnostics nodeBuiltinImport:off - publish commits and rollbacks
   ThemeSettingsUnreadableError L47-54 · ThemeSettingsMalformedError L56-63 · ThemeSettingsBusyError L65-72 · ThemeSettingsWriteError L74-81 · ThemeFileUnreadableError L83-90 · ThemeFileInvalidError L92-99 · ThemeFileTooLargeError L101-108 · ThemeFileColorlessError L110-117 · ThemePublishError L119-126 · ThemeDestinationDirectoryError L128-135 · ThemeIdUnknownError L142-149 · ThemeIdInvalidError L151-158 · ThemeFileIdInvalidError L160-167 · ThemeIdFlagUnusedError L169-176 · ThemeTargetMissingError L178-185 · themeCommand L592-595
-- `thread.test.ts` (909) — @effect-diagnostics nodeBuiltinImport:off -- Junction fixtures work without symlink privileges on Windows.
-- `thread.ts` (1189)
-  ThreadServerNotRunningError L59-67 · ThreadServerUnreachableError L69-78 · ThreadToolFailedError L80-90 · ThreadToolMissingError L91-99 · ThreadUsageError L101-108 · ThreadProjectNotFoundError L110-120 · ThreadNeedsInputError L121-131 · ThreadRunEndedError L133-142 · reportThreadErrors L160-165 · printJson L169 · ThreadTools L247-252 · withThreadTools L253-299 · resolveProject L363-490 · readLatestMessages L523-577 · latestRunError L622-630 · WaitOutcome L632-645 · waitForRun L690-785 · titleFromMessage L831-847 · launchModelSelection L871-903 · jsonFlag L905-908 · readOutputSchema L924-935 · threadCommand L1180-1188
-- `trace.test.ts` (222)
+- `thread.test.ts` (930) — @effect-diagnostics nodeBuiltinImport:off -- Junction fixtures work without symlink privileges on Windows.
+- `thread.ts` (1196)
+  ThreadServerNotRunningError L59-67 · ThreadServerUnreachableError L69-78 · ThreadToolFailedError L80-90 · ThreadToolMissingError L91-99 · ThreadUsageError L101-108 · ThreadProjectNotFoundError L110-120 · ThreadNeedsInputError L121-131 · ThreadRunEndedError L133-142 · reportThreadErrors L160-165 · printJson L169 · ThreadTools L247-252 · withThreadTools L253-299 · resolveProject L363-490 · readLatestMessages L523-577 · latestRunError L622-630 · WaitOutcome L632-645 · waitForRun L690-785 · titleFromMessage L833-854 · launchModelSelection L878-910 · jsonFlag L912-915 · readOutputSchema L931-942 · threadCommand L1187-1195
+- `trace.test.ts` (245)
   span L15-25 · browserSpan L27-40
-- `trace.ts` (238)
-  makeTraceSpanSummary L40-124 · formatTraceSummary L132-177 · traceCommand L234-237
+- `trace.ts` (242)
+  makeTraceSpanSummary L40-128 · formatTraceSummary L136-181 · traceCommand L238-241
 - `triage.test.ts` (300) — @effect-diagnostics nodeBuiltinImport:off -- Exercise the CLI with isolated executable fixtures.
   fixture L29-194
 - `triage.ts` (282) — @effect-diagnostics nodeBuiltinImport:off
@@ -101,11 +101,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `up.test.ts` (447)
 - `up.ts` (567)
   Route L34 · Routes L35-37 · Setup L38-53 · connectEnabled L54-61 · planRoutes L99-119 · Hints L144 · upCommand L458-493 · connectCommand L495-510 · statusCommand L532-566
-- `update.test.ts` (1033)
-- `update.ts` (749)
-  CliUpdateError L62-69 · resolveNewestVersion L111-172 · resolveMirrorVersion L173-217 · repointLauncher L218-269 · findWindowsShim L270-308 · updateCommand L344-377 · runUpdate L422-748
+- `update.test.ts` (1035)
+- `update.ts` (753)
+  CliUpdateError L63-70 · resolveNewestVersion L112-173 · resolveMirrorVersion L174-218 · repointLauncher L219-270 · findWindowsShim L271-309 · updateCommand L345-378 · runUpdate L423-752
 - `updateProgress.ts` (72)
   createUpdateProgress L3-71
 - `workflow.test.ts` (267)
-- `workflow.ts` (494)
-  workflowCommand L479-493
+- `workflow.ts` (501)
+  workflowCommand L486-500

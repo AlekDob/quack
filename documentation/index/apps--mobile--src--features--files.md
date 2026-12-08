@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `AttachmentDocumentBody.tsx` (119)
   nativeViewerKind L17-22 · AttachmentDocumentBody L24-118
-- `AttachmentFileScreen.tsx` (282)
-  AttachmentFileRouteParams L27-36 · AttachmentFileScreenProps L38 · AttachmentFileScreen L40-281
+- `AttachmentFileScreen.tsx` (284)
+  AttachmentFileRouteParams L28-37 · AttachmentFileScreenProps L39 · AttachmentFileScreen L41-283
 - `AudioFilePreview.tsx` (103)
   timestamp L11-14 · AudioFilePreview L16-102
 - `DelimitedFilePreview.tsx` (45) — oxlint-disable react/no-array-index-key -- Captured table cells have stable positions and may contain identica
@@ -30,28 +30,28 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SourceFileSurfaceProps L49-58 · SourceHighlightStatus L60 · useSourceFileModel L153-175 · SourceHighlightStatusView L177-191 · useSourceFileRefresh L193-205 · NativeSourceFileSurface L207-265 · JavaScriptSourceFileSurface L267-455 · SourceFileSurface L457-467
 - `ThreadFilesRouteScreen.test.tsx` (138)
   fileMenuIds L119-137
-- `ThreadFilesRouteScreen.tsx` (1189)
-  FilesBrowserHeader L91-116 · FileHeader L118-190 · FileViewMode L194 · firstRouteParam L196-199 · normalizeRoutePath L201-207 · normalizeRouteLine L209-215 · defaultViewMode L217-230 · FileSourceSurface L231-254 · FileContent L256-391 · ThreadFilesRouteScreenProps L393-398 · ThreadFileRouteScreenProps L400-407 · useThreadFilesWorkspace L409-440 · FilesUnavailable L442-470 · FilesToolbarBottomFade L472-498 · ThreadFilesTreeScreen L500-661 · ThreadFileScreen L663-1188
-- `WorkspaceFileImagePreview.tsx` (95)
-  ResolvedWorkspaceFileImagePreview L14-75 · WorkspaceFileImagePreview L77-94
+- `ThreadFilesRouteScreen.tsx` (1193)
+  FilesBrowserHeader L91-116 · FileHeader L118-190 · FileViewMode L194 · firstRouteParam L196-199 · normalizeRoutePath L201-207 · normalizeRouteLine L209-215 · defaultViewMode L217-230 · FileSourceSurface L231-254 · FileContent L256-391 · ThreadFilesRouteScreenProps L393-398 · ThreadFileRouteScreenProps L400-407 · useThreadFilesWorkspace L409-440 · FilesUnavailable L442-470 · FilesToolbarBottomFade L472-498 · ThreadFilesTreeScreen L500-661 · ThreadFileScreen L663-1192
+- `WorkspaceFileImagePreview.tsx` (93)
+  ResolvedWorkspaceFileImagePreview L14-73 · WorkspaceFileImagePreview L75-92
 - `WorkspaceFilePreviewError.tsx` (58)
   WorkspaceFilePreviewError L11-57
 - `WorkspaceFileVideoPreview.tsx` (33)
   WorkspaceFileVideoPreview L7-32
 - `WorkspaceFileWebPreview.tsx` (115)
   WorkspaceFileWebPreview L18-24 · DocumentWebPreview L26-114
-- `ZipArchiveView.test.tsx` (322)
-  setup L160-321
-- `ZipArchiveView.tsx` (910)
-  isZipFile L61-68 · ZipArchive L70-75 · ZipFailure L81 · ZipFailureError L101-107 · errorMessage L111-113 · readArchiveBody L115-141 · openArchive L143-185 · ArchiveState L187-190 · useZipArchive L192-278 · ZipTreeRowView L280-334 · ZipArchiveHeader L336-367 · ZipArchiveProgress L369-407 · ZipArchiveFailure L409-437 · ZipArchiveList L439-535 · ZipArchiveView L537-630 · addZipEntryToDraft L632-662 · EntryContent L664-672 · ZipEntryView L674-909
+- `ZipArchiveView.test.tsx` (338)
+  setup L161-337
+- `ZipArchiveView.tsx` (923)
+  isZipFile L62-69 · ZipArchive L71-77 · ZipFailure L83 · ZipFailureError L100-106 · errorMessage L110-112 · readArchiveBody L114-140 · openArchive L142-182 · ArchiveState L184-187 · useZipArchive L189-275 · ZipTreeRowView L277-336 · ZipArchiveHeader L338-369 · ZipArchiveProgress L371-408 · ZipArchiveFailure L410-443 · ZipArchiveList L445-544 · ZipArchiveView L546-644 · addZipEntryToDraft L646-676 · EntryContent L678-686 · ZipEntryView L688-922
 - `filePath.test.ts` (91)
 - `filePath.ts` (151)
   isWindowsAbsolutePath L9-11 · isAbsolutePath L13-15 · fileRoutePathSegments L17-20 · isWindowsPathStyle L22-24 · basename L26-29 · resolveWorkspaceFilePath L31-38 · normalizeRelativePath L40-56 · resolveFileLinkPath L58-68 · resolveMarkdownFileLinkPath L70-79 · resolveWorkspaceRelativeFilePath L81-107 · isVideoPreviewFile L109-111 · isAudioPreviewFile L113-115 · isSvgImagePreviewFile L117-119 · isMarkdownPreviewFile L121-123 · needsWorkspaceFileContents L125-140 · fileHeaderSubtitle L142-150
 - `fileTree.test.ts` (62)
 - `fileTree.ts` (135)
   FileTreeNode L3-9 · VisibleFileTreeNode L11-14 · MutableFileTreeNode L16-22 · createMutableNode L24-35 · freezeNode L37-45 · compareNodes L49-57 · buildFileTree L59-91 · flattenNode L93-121 · flattenFileTree L123-134
-- `nativeSourceFileAdapter.ts` (78)
-  NATIVE_SOURCE_CONTENT_WIDTH L10 · createNativeSourceStyle L12-35 · expandTabs L39-41 · nativeSourceRowId L43-45 · buildNativeSourceRows L47-58 · buildNativeSourceTokens L60-77
+- `nativeSourceFileAdapter.ts` (73)
+  NATIVE_SOURCE_CONTENT_WIDTH L9 · createNativeSourceStyle L11-30 · expandTabs L34-36 · nativeSourceRowId L38-40 · buildNativeSourceRows L42-53 · buildNativeSourceTokens L55-72
 - `preload-workspace-file.ts` (86)
   preloadKey L20-26 · preloadWorkspaceFileContents L28-85
 - `source-file-document.test.ts` (21)
@@ -74,5 +74,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `workspaceFileAssetUrl.ts` (47)
   useWorkspaceFileAssetUrlState L12-46
 - `zipTree.test.ts` (13)
-- `zipTree.ts` (157)
-  ZipEntry L5-12 · ZipTreeNode L14-20 · ZipTreeRow L22-25 · MutableNode L27-32 · freeze L36-62 · buildZipTree L64-86 · flatten L88-110 · flattenZipTree L112-121 · zipFolderLabel L123-128 · zipDownloadTimeLeft L130-156
+- `zipTree.ts` (163)
+  ZipEntry L5-12 · ZipTreeNode L14-20 · ZipTreeRow L22-25 · MutableNode L27-32 · freeze L36-62 · buildZipTree L64-86 · flatten L88-110 · flattenZipTree L112-121 · zipFolderLabel L123-128 · zipDownloadTimeLeft L130-162

@@ -8,11 +8,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-azure-devops/src/server/
 
-- `AzureDevOpsCli.test.ts` (690)
-- `AzureDevOpsCli.ts` (806)
-  AzureDevOpsCliUnavailableError L36-47 · AzureDevOpsCliAuthenticationError L49-60 · AzureDevOpsCliRateLimitError L62-73 · AzureDevOpsPullRequestNotFoundError L75-87 · AzureDevOpsCommandFailedError L89-136 · AzureDevOpsPullRequestListDecodeError L145-159 · AzureDevOpsPullRequestDecodeError L161-175 · AzureDevOpsRepositoryDecodeError L183-197 · AzureDevOpsCliError L199-208 · AzureDevOpsCliError L209 · AzureDevOpsRepositoryCloneUrls L211-215 · AzureDevOpsCli L217-277 · normalizeChangeRequestId L278-283 · toAzureStatus L285-296 · normalizeDefaultBranch L315-318 · normalizeRepositoryCloneUrls L320-329 · parseRepositorySpecifier L331-346 · decodeAzureDevOpsJson L348-368 · primaryRemoteUrl L369-386 · scopeFromRemoteUrl L388-434 · scopeAzureCliArgs L454-475 · AzureCliInvocation L490-501 · azureCliInvocation L502-525 · textOption L526-531 · make L532-803 · layer L805
-- `AzureDevOpsIssueTracker.test.ts` (562)
-  answer L53-128 · tracker L130-561
+- `AzureDevOpsCli.test.ts` (727)
+- `AzureDevOpsCli.ts` (808)
+  AZ_TIMEOUT_MS L28 · AzureDevOpsCliUnavailableError L38-49 · AzureDevOpsCliAuthenticationError L51-62 · AzureDevOpsCliRateLimitError L64-75 · AzureDevOpsPullRequestNotFoundError L77-89 · AzureDevOpsCommandFailedError L91-138 · AzureDevOpsPullRequestListDecodeError L147-161 · AzureDevOpsPullRequestDecodeError L163-177 · AzureDevOpsRepositoryDecodeError L185-199 · AzureDevOpsCliError L201-210 · AzureDevOpsCliError L211 · AzureDevOpsRepositoryCloneUrls L213-217 · AzureDevOpsCli L219-279 · normalizeChangeRequestId L280-285 · toAzureStatus L287-298 · normalizeDefaultBranch L317-320 · normalizeRepositoryCloneUrls L322-331 · parseRepositorySpecifier L333-348 · decodeAzureDevOpsJson L350-370 · primaryRemoteUrl L371-388 · scopeFromRemoteUrl L390-436 · scopeAzureCliArgs L456-477 · AzureCliInvocation L492-503 · azureCliInvocation L504-527 · textOption L528-533 · make L534-805 · layer L807
+- `AzureDevOpsIssueTracker.test.ts` (590)
+  answer L53-128 · tracker L130-589
 - `AzureDevOpsIssueTracker.ts` (1043) — Azure DevOps work items as an issue tracker, over `az`. Work items belong to a project, so the
   parseScope L133-148 · parseNumber L150-154 · quoted L155-157 · involvementClause L159-171 · stateClause L173-185 · parseCursor L186-189 · reasonFor L191-204 · make L206-1042
 - `AzureDevOpsPullRequestCli.test.ts` (1163) — @effect-diagnostics nodeBuiltinImport:off -- Builds the zip Azure returns and stands in for az writing it.
@@ -23,10 +23,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   change L47-54 · side L57-60 · patchedPaths L128-645
 - `AzureDevOpsPullRequestProvider.ts` (774)
   MAX_DIFF_SPAWNS L45 · LOCATION_CACHE_CAPACITY L47-49 · BLOB_BATCH_FILES L56-58 · remember L59-67 · recall L69-75 · blobIdsOf L76-83 · azureDevOpsProviderFailure L123-131 · toChangeRequest L133-154 · toSummary L156-171 · make L173-773
-- `AzureDevOpsSourceControlProvider.git.test.ts` (166) — @effect-diagnostics nodeBuiltinImport:off
+- `AzureDevOpsSourceControlProvider.git.test.ts` (183) — @effect-diagnostics nodeBuiltinImport:off
 - `AzureDevOpsSourceControlProvider.test.ts` (181)
-- `AzureDevOpsSourceControlProvider.ts` (331)
-  parseAzureAuth L19-43 · discovery L45-62 · repositoryNameFromRemote L63-75 · toChangeRequest L79-95 · make L97-330
+- `AzureDevOpsSourceControlProvider.ts` (330)
+  parseAzureAuth L19-43 · discovery L45-61 · repositoryNameFromRemote L62-74 · toChangeRequest L78-94 · make L96-329
 - `azureCliLauncher.test.ts` (44)
 - `azureCliLauncher.ts` (46) — @effect-diagnostics nodeBuiltinImport:off -- The interpreter sits beside the launcher it belongs to.
   AzureCliInstaller L7 · AzureCliInstall L9-13 · azureCliInstall L21-40 · AzureCliInstallLocation L41-45
@@ -40,8 +40,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AzureDevOpsDiffCursor L7-10 · formatAzureDevOpsDiffCursor L16-18 · parseAzureDevOpsDiffCursor L20-33 · AzureDevOpsFileTexts L35-39 · AzureDevOpsFilePatch L41-48 · MAX_FILE_DIFF_EDITS L54 · MAX_DIFF_SLICE_EDITS L58 · MAX_DIFF_SLICE_BYTES L60-62 · MAX_DIFF_SLICE_FILES L63 · contentLines L67-72 · isBinary L74-76 · byteLength L78-80 · hunkRange L81-86 · patchHeader L87-106 · replacementSection L108-122 · azureDevOpsFilePatch L124-196 · azureDevOpsUnreadableFilePatch L198-202
 - `azureDevOpsIssueJson.ts` (444) — Decoders for Azure DevOps work items as `az boards` and the `wit` REST area answer them. Azure
   ClosedStates L24-26 · WorkItemTypes L49-57 · closedStateNames L58-65 · DecodeFailure L107-108 · trimmed L110-118 · browserUrl L119-137 · toActor L139-149 · toIssueState L151-156 · toLabels L157-164 · BodyField L165 · AzureDevOpsWorkItem L167-175 · bodyFieldOf L176-184 · toWorkItem L185-222 · workItemStates L223-238 · decodeWorkItemsJson L239-252 · decodeWorkItemJson L253-260 · azureDevOpsReactionType L270-272 · toReactions L301-316 · decodeCommentsJson L318-341 · identityLogin L361-370 · decodeUpdatesJson L371-436 · pullRequestNumberOf L437-443
-- `azureDevOpsPullRequestJson.test.ts` (680)
-  pullRequest L17-33 · expectSuccess L35-39
+- `azureDevOpsPullRequestJson.test.ts` (697)
+  pullRequest L18-34 · expectSuccess L36-40
 - `azureDevOpsPullRequestJson.ts` (653)
   AzureDevOpsRepositoryLocation L145-148 · AzureDevOpsPullRequest L150-172 · toActor L173-178 · toLabels L180-187 · toState L189-198 · toMergeability L200-211 · toLocation L213-220 · toAutoMergeMethod L222-237 · toPullRequest L239-282 · DecodeFailure L294 · AzureDevOpsPullRequestBatch L296-301 · decodePullRequestListJson L303-324 · decodePullRequestJson L325-332 · decodeViewerJson L334-339 · decodeLabelsJson L341-354 · decodeThreadsJson L356-395 · RawPolicyEvaluation L397 · toPolicyCheckProgress L405-434 · toPolicyCheckUrl L435-441 · toPolicyCheck L443-468 · AzureDevOpsPolicyCheckPage L470-476 · decodePolicyChecksJson L477-490 · AzureDevOpsIteration L533-537 · AzureDevOpsChangeEntry L539-545 · AzureDevOpsChangePage L547-550 · AzureDevOpsItemContent L552-555 · toRepositoryPath L564-568 · toChangeKind L570-585 · decodeIterationsJson L587-603 · decodeIterationChangesJson L605-641 · +1 more
 - `azureDevOpsPullRequests.ts` (218)
@@ -52,7 +52,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/source-control-azure-devops/src/shared/
 
 - `definition.test.ts` (353)
-- `definition.ts` (212) — Azure DevOps Server runs on any hostname; its `_git` route identifies it.
-  isAzureHostname L29-42 · repositoryKeyFromRemote L43-56 · canonicalRepositoryKey L57-70 · decodeUrlPathSegment L72-78 · checkoutCommandId L80-87 · definition L91-211
+- `definition.ts` (219) — Azure DevOps Server runs on any hostname; its `_git` route identifies it.
+  isAzureHostname L29-42 · repositoryKeyFromRemote L43-56 · canonicalRepositoryKey L57-70 · decodeUrlPathSegment L72-78 · checkoutCommandId L80-87 · definition L91-218
 - `icon.ts` (163) — Microsoft Azure DevOps mark via selfhst/icons (CC BY 4.0): https://github.com/selfhst/icons/blob/main/svg/azur
   icon L4-162

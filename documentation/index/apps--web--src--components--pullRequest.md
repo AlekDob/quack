@@ -10,103 +10,105 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `ChangeBreakdownGrid.tsx` (62)
   DiffTotals L13 · ChangeBreakdownGrid L15-49 · BreakdownRow L51-61
-- `LinkPullRequestDialog.browser.test.tsx` (147)
-  openDialog L36-146
-- `LinkPullRequestDialog.tsx` (203)
-  openLinkPullRequestDialog L35-37 · LinkPullRequestDialogProps L39-44 · LinkPullRequestDialogHost L46-61 · LinkPullRequestDialog L63-202
+- `LinkPullRequestDialog.browser.test.tsx` (204)
+  openDialog L37-203
+- `LinkPullRequestDialog.tsx` (216)
+  openLinkPullRequestDialog L44-48 · LinkPullRequestDialogProps L50-55 · LinkPullRequestDialogHost L57-74 · LinkPullRequestDialog L76-215
 - `PullRequestActionsMenu.browser.test.tsx` (217)
   Detail L41 · setup L70-216
-- `PullRequestActionsMenu.tsx` (573)
-  PullRequestActionsMenu L68-572
+- `PullRequestActionsMenu.tsx` (615)
+  PullRequestActionsMenu L68-614
 - `PullRequestActivityUnavailableState.tsx` (46)
   PullRequestActivityUnavailableState L11-45
-- `PullRequestBaseBranch.browser.test.tsx` (62)
-- `PullRequestBaseBranch.tsx` (148)
-  BaseFreshness L14-17 · PullRequestBaseFreshnessWarning L19-95 · PullRequestBaseBranch L96-147
-- `PullRequestCandidatePicker.tsx` (136) — Menu typeahead consumes search keystrokes; use a combobox.
-  PullRequestCandidatePicker L16-135
+- `PullRequestBaseBranch.browser.test.tsx` (60)
+- `PullRequestBaseBranch.tsx` (144)
+  BaseFreshness L14-17 · PullRequestBaseFreshnessWarning L19-94 · PullRequestBaseBranch L95-143
+- `PullRequestCandidatePicker.browser.test.tsx` (73)
+  Picker L12-72
+- `PullRequestCandidatePicker.tsx` (137) — Menu typeahead consumes search keystrokes; use a combobox.
+  PullRequestCandidatePicker L16-136
 - `PullRequestChangeBreakdownStat.tsx` (89) — The pull request's diff stat, with a hover split into code, tests, mocks, and generated files.
   PullRequestChangeBreakdownStat L17-69 · PullRequestChangeBreakdownRows L70-88
 - `PullRequestChecksPopover.tsx` (223)
   LazyChecksBody L33-58 · ChecksBody L60-142 · PullRequestChecksPopover L144-222
-- `PullRequestCodeTab.browser.test.tsx` (932)
-  deliverViewedPaths L98-154 · setup L208-220 · pagedContainer L345-349 · expectFileHeaderShown L351-520 · renderShortPages L521-931
-- `PullRequestCodeTab.tsx` (2180)
-  ReviewAnnotationGroup L164-170 · WithheldFileStatus L172 · PullRequestDiffTarget L174-176 · ReviewAnnotation L192 · DiffSlice L198-207 · parseSlice L222-237 · DiffModel L239-243 · diffModel L249-287 · reviewThreadsByPath L294-306 · FileViewedToggleState L308-315 · FileViewedToggle L318-375 · MutableAnnotationGroup L377-383 · DraftAnchor L385-396 · PullRequestDraftCommentAnnotation L399-416 · PullRequestAgentSelectionInput L418-423 · buildFileDiffFoldKey L424-426 · isRemovedLine L428-438 · PullRequestCodeTab L440-2139 · WithheldFileNotice L2141-2179
-- `PullRequestCommentBody.tsx` (62)
-  PullRequestCommentBody L9-61
-- `PullRequestCommentForm.tsx` (202)
-  PullRequestCommentForm L25-201
+- `PullRequestCodeTab.browser.test.tsx` (988)
+  deliverViewedPaths L123-180 · setup L234-247 · pagedContainer L401-405 · expectFileHeaderShown L407-576 · renderShortPages L577-987
+- `PullRequestCodeTab.tsx` (2196)
+  ReviewAnnotationGroup L165-171 · WithheldFileStatus L173 · PullRequestDiffTarget L175-177 · ReviewAnnotation L193 · DiffSlice L199-208 · parseSlice L221-237 · DiffModel L239-243 · diffModel L249-287 · reviewThreadsByPath L294-306 · FileViewedToggleState L308-315 · FileViewedToggle L318-375 · MutableAnnotationGroup L377-383 · DraftAnchor L385-396 · PullRequestDraftCommentAnnotation L399-416 · PullRequestAgentSelectionInput L418-423 · buildFileDiffFoldKey L424-426 · isRemovedLine L428-438 · PullRequestCodeTab L440-2159 · WithheldFileNotice L2161-2195
+- `PullRequestCommentBody.tsx` (71) — Right-panel tabs unmount when switched away, so expansion outlives the component.
+  PullRequestCommentBody L13-70
+- `PullRequestCommentForm.tsx` (204)
+  PullRequestCommentForm L25-203
 - `PullRequestCompactFilterMenu.tsx` (100)
   PullRequestCompactFilterMenu L14-99
-- `PullRequestComposer.tsx` (224)
-  PullRequestComposer L21-223
+- `PullRequestComposer.tsx` (263)
+  PullRequestComposer L22-262
 - `PullRequestCopyableCode.tsx` (70)
   PullRequestCopyableCode L8-69
-- `PullRequestDetailActions.tsx` (465)
-  PerformPullRequestAction L34-38 · ActOnEnvironmentPicker L40-76 · PullRequestCheckoutMenu L78-168 · PullRequestResolveConflictsButton L170-203 · PullRequestPrimaryAction L204-405 · PullRequestApproveWorkflowsButton L407-464
-- `PullRequestDetailCrumbs.tsx` (221)
-  CrumbsPullRequest L16-22 · BackButton L38-61 · NumberLink L63-113 · PullRequestDetailCrumbs L114-220
+- `PullRequestDetailActions.tsx` (459)
+  PerformPullRequestAction L34-38 · ActOnEnvironmentPicker L40-76 · PullRequestCheckoutMenu L78-166 · PullRequestResolveConflictsButton L168-201 · PullRequestPrimaryAction L202-399 · PullRequestApproveWorkflowsButton L401-458
+- `PullRequestDetailCrumbs.tsx` (224)
+  CrumbsPullRequest L16-22 · BackButton L38-61 · NumberLink L63-116 · PullRequestDetailCrumbs L117-223
 - `PullRequestDetailLayout.tsx` (174)
   PullRequestPrivateMark L12-21 · PullRequestPrivateBadge L23-33 · PullRequestDetailHeaderBody L35-87 · PullRequestDetailTitleRow L89-93 · PullRequestDetailTabBar L95-153 · PullRequestChecksStatusLine L155-173
-- `PullRequestDetailPanel.permissions.browser.test.tsx` (345)
-  setup L154-344
-- `PullRequestDetailPanel.tsx` (2322)
-  reportCheckoutCommandError L287-293 · resolvePullRequestReference L295-310 · pullRequestMarkdownContext L311-325 · pullRequestStackReference L327-338 · linkedTab L340-357 · PullRequestDetailPanel L360-2321
+- `PullRequestDetailPanel.permissions.browser.test.tsx` (487)
+  setup L165-486
+- `PullRequestDetailPanel.tsx` (2407)
+  reportCheckoutCommandError L307-313 · resolvePullRequestReference L315-330 · pullRequestMarkdownContext L331-345 · pullRequestStackReference L347-358 · linkedTab L360-377 · PullRequestDetailPanel L380-2406
 - `PullRequestDiffUnavailableState.browser.test.tsx` (37)
 - `PullRequestDiffUnavailableState.tsx` (77)
   PullRequestDiffUnavailableState L14-76
 - `PullRequestEditButton.tsx` (26)
   PullRequestEditButton L7-25
-- `PullRequestGhosts.tsx` (515)
-  GhostBar L43-45 · PullRequestListGhost L55-83 · PullRequestDetailGhost L85-444 · PullRequestPeopleGhost L446-462 · PullRequestTimelineGhost L464-483 · PullRequestConversationGhost L485-514
-- `PullRequestGuideTab.browser.test.tsx` (279)
-  ChatBeside L139-278
-- `PullRequestGuideTab.tsx` (211)
-  PullRequestGuideTab L23-195 · FailureDetails L199-210
-- `PullRequestLabelPicker.tsx` (150)
-  matches L25-32 · PullRequestLabelPicker L34-149
-- `PullRequestLinkPreview.browser.test.tsx` (189)
-  setup L56-60 · renderPreview L62-188
-- `PullRequestLinkPreview.tsx` (267)
-  PullRequestLinkPreviewTarget L30-33 · PullRequestLinkElement L35-37 · PullRequestLinkPreview L39-194 · actorLabel L196-198 · LinkedComment L200-237 · LinkedCommit L239-266
-- `PullRequestListEmptyState.tsx` (167)
-  BranchMark L11-48 · PullRequestListEmptyState L50-166
-- `PullRequestListFilters.tsx` (723)
-  PullRequestFilterOption L68-74 · PullRequestFilterOptionIcon L76-86 · PullRequestExpectedHost L88-91 · pullRequestHostLabel L93-101 · PullRequestSearchInput L103-155 · pullRequestProjectKey L162-165 · PullRequestFilterRadioGroup L203-248 · PullRequestFilterRadioSubmenu L250-284 · PullRequestFilterOptionScope L285-287 · useHostedFilterOptions L291-306 · PullRequestAuthorChoices L308-376 · PullRequestAuthorFilter L378-411 · PullRequestLabelChoices L413-486 · PullRequestLabelFilter L488-525 · PullRequestFiltersMenu L527-722
+- `PullRequestGhosts.tsx` (540)
+  GhostBar L43-45 · PullRequestListGhost L55-83 · PullRequestDetailGhost L85-465 · PullRequestPeopleGhost L467-483 · PullRequestTimelineGhost L485-504 · PullRequestConversationGhost L506-539
+- `PullRequestGuideTab.browser.test.tsx` (338)
+  ChatBeside L147-337
+- `PullRequestGuideTab.tsx` (203)
+  PullRequestGuideTab L23-187 · FailureDetails L191-202
+- `PullRequestLabelPicker.tsx` (148)
+  matches L25-32 · PullRequestLabelPicker L34-147
+- `PullRequestLinkPreview.browser.test.tsx` (181)
+  setup L54-56 · renderPreview L58-180
+- `PullRequestLinkPreview.tsx` (271)
+  PullRequestLinkPreviewTarget L30-33 · PullRequestLinkElement L35-37 · PullRequestLinkPreview L39-198 · actorLabel L200-202 · LinkedComment L204-241 · LinkedCommit L243-270
+- `PullRequestListEmptyState.tsx` (174) — Cut between grapheme clusters so a flag or joined emoji is never left half drawn.
+  shortQuery L12-21 · BranchMark L23-60 · PullRequestListEmptyState L62-173
+- `PullRequestListFilters.tsx` (741)
+  PullRequestFilterOption L70-76 · PullRequestFilterOptionIcon L78-88 · PullRequestExpectedHost L90-93 · pullRequestHostLabel L95-103 · PullRequestSearchInput L105-157 · pullRequestProjectKey L164-167 · PullRequestFilterRadioGroup L205-248 · PullRequestFilterRadioSubmenu L250-284 · PullRequestFilterOptionScope L285-287 · useHostedFilterOptions L291-306 · PullRequestAuthorChoices L308-383 · PullRequestAuthorFilter L385-420 · PullRequestLabelChoices L422-498 · PullRequestLabelFilter L500-543 · PullRequestFiltersMenu L545-740
 - `PullRequestListGroups.tsx` (147)
   firstPaintGroups L29-38 · PullRequestGroupHeader L40-57 · PullRequestListGroups L59-146
-- `PullRequestListRow.tsx` (136)
-  PULL_REQUEST_ROW_CLASS L19-20 · PULL_REQUEST_ROW_NUMBER_CLASS L22-23 · PullRequestRowGlyph L25-58 · PullRequestRowLines L60-104 · PullRequestRowAuthor L106-125 · PullRequestRowBranches L127-135
+- `PullRequestListRow.tsx` (139)
+  PULL_REQUEST_ROW_CLASS L19-20 · PULL_REQUEST_PAGE_ROW_CLASS L22-23 · PULL_REQUEST_ROW_NUMBER_CLASS L25-26 · PullRequestRowGlyph L28-61 · PullRequestRowLines L63-107 · PullRequestRowAuthor L109-128 · PullRequestRowBranches L130-138
 - `PullRequestMarkdown.browser.test.tsx` (90)
   setup L17-19 · renderBody L21-89
-- `PullRequestMarkdown.tsx` (299)
-  PullRequestMarkdownContext L25-34 · PullRequestMarkdownPanelContext L35-36 · PullRequestHostMedia L40-92 · PullRequestBodySegmentView L94-223 · PullRequestAttachmentLink L225-254 · PullRequestMarkdown L256-298
-- `PullRequestMarkdownEditor.browser.test.tsx` (216)
-  setup L60-65 · openEditor L67-85 · button L87-93 · grant L97-215
+- `PullRequestMarkdown.tsx` (307)
+  PullRequestMarkdownContext L29-38 · PullRequestMarkdownPanelContext L39-40 · PullRequestHostMedia L44-96 · PullRequestBodySegmentView L98-231 · PullRequestAttachmentLink L233-262 · PullRequestMarkdown L264-306
+- `PullRequestMarkdownEditor.browser.test.tsx` (235)
+  setup L60-65 · openEditor L67-85 · button L87-93 · grant L97-234
 - `PullRequestMarkdownEditor.tsx` (154)
   PullRequestMarkdownEditor L20-153
-- `PullRequestMarkdownTextarea.tsx` (343)
-  PullRequestCompletionScope L33-39 · pullRequestCompletionScope L40-51 · suggestionSide L54-58 · useCompletions L63-96 · ReferenceStateIcon L98-121 · CompletionRow L123-144 · assignRef L161-166 · PullRequestMarkdownTextarea L167-342
-- `PullRequestMoreReplies.tsx` (44)
-  PullRequestMoreReplies L8-43
-- `PullRequestReactions.browser.test.tsx` (43)
-- `PullRequestReactions.tsx` (198)
-  ReactionBar L36-153 · PullRequestReactionBar L155-197
+- `PullRequestMarkdownTextarea.tsx` (345)
+  PullRequestCompletionScope L34-40 · pullRequestCompletionScope L41-52 · suggestionSide L55-59 · useCompletions L64-97 · ReferenceStateIcon L99-122 · CompletionRow L124-145 · assignRef L162-167 · PullRequestMarkdownTextarea L168-344
+- `PullRequestMoreReplies.tsx` (47)
+  PullRequestMoreReplies L8-46
+- `PullRequestReactions.browser.test.tsx` (77)
+- `PullRequestReactions.tsx` (203)
+  ReactionBar L37-158 · PullRequestReactionBar L160-202
 - `PullRequestResolveThreadButton.tsx` (71)
   PullRequestResolveThreadButton L23-70
-- `PullRequestReviewAnnotation.browser.test.tsx` (164)
-- `PullRequestReviewAnnotation.tsx` (505)
-  submitKeys L49-72 · toViewerSide L74-76 · getReviewPositionAnchor L78-93 · PendingReviewCommentCard L95-129 · InlineReviewThreads L130-185 · ReviewThreadCard L187-504
+- `PullRequestReviewAnnotation.browser.test.tsx` (154)
+- `PullRequestReviewAnnotation.tsx` (512)
+  submitKeys L49-72 · toViewerSide L74-76 · getReviewPositionAnchor L78-93 · PendingReviewCommentCard L95-129 · InlineReviewThreads L130-188 · ReviewThreadCard L190-511
 - `PullRequestReviewForm.browser.test.tsx` (65)
-- `PullRequestReviewForm.tsx` (244)
-  PullRequestReviewForm L62-243
-- `PullRequestReviewerPicker.tsx` (209)
-  PullRequestReviewerPicker L59-208
-- `PullRequestRow.tsx` (278)
-  PullRequestRowLabels L38-66 · PullRequestRowTarget L70-73 · PullRequestRowImpl L75-275 · PullRequestRow L277
-- `PullRequestSpeedActions.tsx` (206)
-  PullRequestSpeedActionEntry L24-27 · PullRequestSpeedActionResult L29-33 · PullRequestSpeedActions L35-144 · PullRequestSpeedModeContext L145-147 · PullRequestSpeedModeProvider L148-153 · SpeedModeGroup L155-178
+- `PullRequestReviewForm.tsx` (248)
+  PullRequestReviewForm L66-247
+- `PullRequestReviewerPicker.tsx` (207)
+  PullRequestReviewerPicker L57-206
+- `PullRequestRow.tsx` (273)
+  PullRequestRowLabels L39-67 · PullRequestRowTarget L69-72 · PullRequestRowImpl L74-270 · PullRequestRow L272
+- `PullRequestSpeedActions.tsx` (211)
+  PullRequestSpeedActionEntry L24-27 · PullRequestSpeedActionResult L29-33 · PullRequestSpeedActions L35-149 · PullRequestSpeedModeContext L150-152 · PullRequestSpeedModeProvider L153-158 · SpeedModeGroup L160-183
 - `PullRequestStackHeader.tsx` (36)
   PullRequestStackHeader L6-35
 - `PullRequestStackLayerContent.tsx` (34)
@@ -115,33 +117,33 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestStackLayers L6-39
 - `PullRequestStackMenu.browser.test.tsx` (94)
   setup L27-30
-- `PullRequestStackMenu.tsx` (450)
-  PullRequestStackMenu L37-449
-- `PullRequestStackPopover.tsx` (124) — Mount only on open to avoid per-row stack fetches.
-  StackBody L12-53 · PullRequestStackPopover L55-123
-- `PullRequestSummaryTab.browser.test.tsx` (474)
-  setup L52-63 · render L133-473
-- `PullRequestSummaryTab.tsx` (1305)
-  reviewerKey L116-118 · CommentIdentity L120-175 · CommentLocation L177-199 · reviewStateLabel L206-211 · CommentEditing L213-223 · CommentBody L225-274 · chatSubject L275-286 · AddToChatButton L288-300 · CollapsedComment L302-385 · PullRequestMetaRow L387-405 · PullRequestSection L407-482 · SummaryView L486-491 · PullRequestSummaryTab L499-1304
-- `PullRequestThreadLinks.tsx` (225)
-  PullRequestThreadLinksProps L38-45 · PullRequestThreadLinks L47-56 · EnabledPullRequestThreadLinks L58-224
+- `PullRequestStackMenu.tsx` (478)
+  PullRequestStackMenu L37-477
+- `PullRequestStackPopover.tsx` (118) — Mount only on open to avoid per-row stack fetches.
+  StackBody L12-51 · PullRequestStackPopover L53-117
+- `PullRequestSummaryTab.browser.test.tsx` (580)
+  setup L52-63 · render L134-312
+- `PullRequestSummaryTab.tsx` (1367)
+  reviewerKey L117-119 · CommentIdentity L121-176 · CommentLocation L178-200 · reviewStateLabel L207-212 · CommentEditing L214-225 · CommentBody L227-277 · chatSubject L278-289 · AddToChatButton L291-305 · CollapsedComment L308-401 · PullRequestMetaRow L403-423 · PullRequestSection L426-507 · SummaryView L511-516 · PullRequestSummaryTab L524-1366
+- `PullRequestThreadLinks.tsx` (234)
+  PullRequestThreadLinksProps L38-45 · PullRequestThreadLinks L47-56 · EnabledPullRequestThreadLinks L58-233
 - `PullRequestTimelineTab.browser.test.tsx` (302)
-- `PullRequestTimelineTab.tsx` (1038)
-  ReactionSurface L79-89 · TimelineBody L91-118 · ActorName L120-122 · TimelineMarker L124-141 · IconMarker L143-151 · ActorTimelineMarker L153-178 · friendlyReviewState L180-183 · ReviewStateBadge L185-189 · AddToChatButton L191-220 · OpenOnHost L222-225 · OpenOnHostButton L227-240 · ConversationCard L242-387 · uniqueConversationActors L389-396 · ConversationGroup L398-483 · ReviewThreadEvent L485-622 · CommitEvent L624-665 · LifecycleEvent L667-714 · staleReviewOutcomeLabel L716-728 · ReviewVerdictEvent L730-837 · PullRequestTimelineTab L839-1037
-- `PullRequestTitleEditor.browser.test.tsx` (87)
-- `PullRequestTitleEditor.tsx` (136)
-  PullRequestTitleEditor L22-135
-- `PullRequestsColumn.browser.test.tsx` (214)
-  createColumn L13-38 · dispatchFindShortcut L40-81 · CondensedSearchColumn L83-213
+- `PullRequestTimelineTab.tsx` (1056)
+  ReactionSurface L79-89 · TimelineBody L91-118 · ActorName L120-122 · TimelineMarker L124-141 · IconMarker L143-151 · ActorTimelineMarker L153-178 · friendlyReviewState L180-183 · ReviewStateBadge L185-189 · AddToChatButton L191-220 · OpenOnHost L222-225 · OpenOnHostButton L227-240 · ConversationCard L242-384 · uniqueConversationActors L386-393 · ConversationGroup L395-486 · ReviewThreadEvent L488-628 · CommitEvent L630-671 · LifecycleEvent L673-732 · staleReviewOutcomeLabel L734-746 · ReviewVerdictEvent L748-855 · PullRequestTimelineTab L857-1055
+- `PullRequestTitleEditor.browser.test.tsx` (136)
+- `PullRequestTitleEditor.tsx` (146)
+  PullRequestTitleEditor L23-145
+- `PullRequestsColumn.browser.test.tsx` (454)
+  createColumn L82-107 · dispatchFindShortcut L109-174 · CondensedSearchColumn L176-453
 - `PullRequestsColumn.tsx` (309)
   ExpandableSearch L22-75 · PullRequestsColumn L80-285 · PullRequestRefreshControl L287-308
-- `PullRequestsPage.tsx` (1742)
-  getShortcutContext L144-160 · usePendingListEntries L175-197 · PullRequestsPage L199-1733 · PullRequestFiltersMenuInSidebarOrder L1735-1741
+- `PullRequestsPage.tsx` (1790)
+  getShortcutContext L147-163 · usePendingListEntries L178-200 · PullRequestsPage L202-1781 · PullRequestFiltersMenuInSidebarOrder L1783-1789
 - `PullRequestsUnavailableState.browser.test.tsx` (38)
 - `PullRequestsUnavailableState.tsx` (72)
   PullRequestsUnavailableState L11-71
-- `ThreadPullRequestsPanel.tsx` (618)
-  ChecksGlyph L76-95 · LinkRowImpl L97-392 · latestSyncedAt L396-403 · ThreadPullRequestsPanel L408-420 · EnabledThreadPullRequestsPanel L422-617
+- `ThreadPullRequestsPanel.tsx` (658)
+  ChecksGlyph L88-107 · LinkRowImpl L109-400 · latestSyncedAt L404-411 · ThreadPullRequestsPanel L416-428 · EnabledThreadPullRequestsPanel L445-657
 - `changeRequestTerm.ts` (13) — Selects the noun in translated sentences, so each language writes the whole sentence per host term.
   ChangeRequestTermKind L4 · changeRequestTermKind L6-12
 - `cutLineNotes.ts` (50) — Goes in the diff's shadow root, where the highlighted text lives. A file with cut lines cannot
@@ -152,42 +154,42 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FilesViewedTarget L31-34 · FilesViewedBatch L36-40 · FilesViewedStoreDeps L42-55 · FilesViewedScopeHandle L57-63 · FilesViewedScope L67-84 · createFilesViewedStore L85-220 · filesViewedScopeKey L222-232 · filesViewedScope L253-255
 - `holdLinkedNodeInView.ts` (65) — Keeps a linked node `offset()` below the scroller's top while the content around it opens and
   holdLinkedNodeInView L10-44 · holdScrollTop L45-64
-- `pullRequestCheckoutToast.ts` (20)
-  offHeadPullRequestCheckoutToast L8-19
-- `pullRequestDetail.logic.test.ts` (2234)
-- `pullRequestDetail.logic.ts` (1798)
-  PULL_REQUEST_MERGE_METHOD_LABELS L60-65 · allowsSinglePullRequestMerge L67-77 · resolvePullRequestMergeMethod L79-89 · PullRequestPrimaryControl L91-99 · resolvePullRequestPrimaryControl L101-127 · pullRequestCheckoutCommand L129-139 · loadingPullRequestCheckoutCommand L141-161 · shouldRefreshPullRequestActivity L163-168 · mergePullRequestThreadComments L169-182 · editPullRequestThreadComment L184-188 · LegacyLinkedPullRequest L190-192 · pullRequestPanelContext L193-229 · threadPullRequestPanelTarget L231-256 · pullRequestHandoffLabels L258-271 · pullRequestActionMenuHasGroup L273-279 · isStackedPullRequestBase L281-293 · PullRequestActionableDetail L295-298 · allowedPullRequestMergeMethods L300-306 · canPerformPullRequestAction L308-317 · isPullRequestConflicting L319-323 · PullRequestChecksState L325 · classifyPullRequestChecks L327-338 · describePullRequestChecks L340-372 · groupPullRequestChecks L374-382 · ThreadPanelPullRequestAction L384 · resolveThreadPanelPullRequestAction L386-401 · orderPullRequestComments L403-408 · PullRequestReviewOutcome L410-412 · pullRequestReviewOutcome L413-428 · instant L429-431 · +67 more
+- `pullRequestCheckoutToast.ts` (24)
+  offHeadPullRequestCheckoutToast L8-23
+- `pullRequestDetail.logic.test.ts` (2238)
+- `pullRequestDetail.logic.ts` (1810)
+  PULL_REQUEST_MERGE_METHOD_LABELS L60-65 · allowsSinglePullRequestMerge L67-77 · resolvePullRequestMergeMethod L79-89 · PullRequestPrimaryControl L91-99 · resolvePullRequestPrimaryControl L101-127 · pullRequestCheckoutCommand L129-139 · loadingPullRequestCheckoutCommand L141-161 · shouldRefreshPullRequestActivity L163-168 · mergePullRequestThreadComments L169-182 · editPullRequestThreadComment L184-188 · LegacyLinkedPullRequest L190-192 · pullRequestPanelContext L193-229 · threadPullRequestPanelTarget L231-256 · pullRequestHandoffLabels L258-271 · pullRequestActionMenuHasGroup L273-279 · isStackedPullRequestBase L281-293 · PullRequestActionableDetail L295-298 · allowedPullRequestMergeMethods L300-306 · canPerformPullRequestAction L308-317 · isPullRequestConflicting L319-323 · PullRequestChecksState L325 · classifyPullRequestChecks L327-338 · describePullRequestChecks L340-370 · groupPullRequestChecks L372-380 · ThreadPanelPullRequestAction L382 · resolveThreadPanelPullRequestAction L384-399 · orderPullRequestComments L401-406 · PullRequestReviewOutcome L408-410 · pullRequestReviewOutcome L411-426 · instant L427-429 · +67 more
 - `pullRequestDiff.logic.test.ts` (53)
   fileWithHunks L6-52
 - `pullRequestDiff.logic.ts` (28) — Only rendered hunks can anchor comments; list others off-diff.
   isLineInFileDiff L5-15 · getFileViewedRange L17-27
 - `pullRequestDiffError.test.ts` (37)
-- `pullRequestDiffError.ts` (36) — Diff failures currently include transport wrappers, so recognize the reason inside them.
-  describePullRequestDiffError L8-35
+- `pullRequestDiffError.ts` (37) — Diff failures currently include transport wrappers, so recognize the reason inside them.
+  describePullRequestDiffError L8-36
 - `pullRequestFilesViewed.logic.test.ts` (120)
 - `pullRequestFilesViewed.logic.ts` (87)
   FileViewedStates L3 · FileViewedOverlay L5 · toFileViewedStates L7-12 · isViewedState L14-16 · isStaleViewedState L18-20 · isFileViewed L22-29 · countViewedFiles L31-45 · settleFileViewedOverlay L46-61 · revertFileViewedOverlay L62-73 · FileViewedPress L75-78 · toFileViewedBatch L80-86
-- `pullRequestIcons.tsx` (56)
-  PullRequestGlyph L14-24 · PullRequestGlyphIcon L26 · PullRequestStatePresentation L28-32 · PULL_REQUEST_STATE_PRESENTATION L34-55
+- `pullRequestIcons.tsx` (57)
+  PullRequestGlyph L15-25 · PullRequestGlyphIcon L27 · PullRequestStatePresentation L29-33 · PULL_REQUEST_STATE_PRESENTATION L35-56
 - `pullRequestLinkContextMenu.ts` (75)
   PullRequestLinkContextMenuAction L15 · openOnHostLabel L17-23 · pullRequestLinkContextMenuItems L25-32 · showPullRequestLinkContextMenu L34-74
-- `pullRequestList.logic.test.ts` (1109)
-  entry L55-519
-- `pullRequestList.logic.ts` (1117)
-  EnvironmentPullRequestEntry L28-30 · EnvironmentPullRequestStat L32-34 · EnvironmentPullRequestError L36-38 · PullRequestGroupKey L40 · PullRequestGroup L42-46 · PullRequestAuthorFacet L48-52 · PullRequestLabelFacet L54-56 · PullRequestViewers L58 · ScopedEntry L60 · normalize L71-74 · pullRequestLabelColor L76-79 · collectPullRequestListFacets L81-134 · pullRequestAuthorChoices L137-165 · selectedPullRequestAuthor L166-186 · selectedPullRequestLabels L187-207 · rememberHostAnswers L208-228 · rememberPullRequestLabels L230-240 · rememberPullRequestAuthors L242-256 · pullRequestLabelChoices L258-277 · pullRequestEntryViewer L279-284 · isAuthoredByViewer L286-289 · matchesPullRequestQuery L291-297 · filterPullRequestsByInvolvement L299-311 · narrowPullRequestsToFilters L313-327 · matchesPullRequestFilters L329-351 · groupPullRequestsByInvolvement L353-374 · pullRequestEntryKey L376-379 · PullRequestStatsTarget L381-391 · PullRequestStatsBatch L393-395 · PullRequestStatsPolicy L397 · +39 more
+- `pullRequestList.logic.test.ts` (1149)
+  entry L57-538
+- `pullRequestList.logic.ts` (1138)
+  EnvironmentPullRequestEntry L29-31 · EnvironmentPullRequestStat L33-35 · EnvironmentPullRequestError L37-39 · PullRequestGroupKey L41 · PullRequestGroup L43-47 · PullRequestAuthorFacet L49-53 · PullRequestLabelFacet L55-57 · PullRequestViewers L59 · ScopedEntry L61 · normalize L72-75 · pullRequestLabelColor L77-80 · collectPullRequestListFacets L82-135 · pullRequestAuthorChoices L138-166 · selectedPullRequestAuthor L167-187 · selectedPullRequestLabels L188-208 · rememberHostAnswers L209-229 · rememberPullRequestLabels L231-241 · rememberPullRequestAuthors L243-257 · pullRequestLabelChoices L259-278 · pullRequestEntryViewer L280-285 · isAuthoredByViewer L287-290 · matchesPullRequestQuery L292-299 · filterPullRequestsByInvolvement L301-313 · narrowPullRequestsToFilters L315-329 · matchesPullRequestFilters L331-353 · groupPullRequestsByInvolvement L355-376 · pullRequestEntryKey L378-381 · PullRequestStatsTarget L383-393 · PullRequestStatsBatch L395-397 · PullRequestStatsPolicy L399 · +40 more
 - `pullRequestListGroups.logic.ts` (139)
   pullRequestListEntryId L23-26 · pullRequestGroups L27-138
 - `pullRequestListOptions.ts` (72)
   INVOLVEMENT_TABS L22-34 · STATE_TABS L36-53 · SORT_OPTIONS L55-65 · resolveFilterOptions L66-71
-- `pullRequestListPreferences.ts` (126)
-  PullRequestListSort L12-20 · PullRequestListSort L21 · PullRequestListPreferences L23-36 · PullRequestListPreferencePatch L38-40 · PullRequestListPreferencesSchema L52-65 · PreferenceStorage L71 · resolvePreferenceStorage L73-77 · pullRequestListPreferences L79-96 · readPullRequestListPreferences L98-113 · writePullRequestListPreferences L115-125
-- `pullRequestMarkdown.logic.test.ts` (101)
-  links L10-100
-- `pullRequestMarkdown.logic.ts` (103)
-  splitPullRequestBody L17-19 · pullRequestMarkdownExtensions L28-48 · commentPreviewText L89-97 · pullRequestCommentPreview L99-102
+- `pullRequestListPreferences.ts` (137)
+  PullRequestListSort L11-19 · PullRequestListSort L20 · PullRequestListPreferences L22-35 · PullRequestListPreferencePatch L37-39 · boundPullRequestFilterText L51-60 · PullRequestListPreferencesSchema L61-74 · PreferenceStorage L80 · resolvePreferenceStorage L82-86 · pullRequestListPreferences L88-107 · readPullRequestListPreferences L109-124 · writePullRequestListPreferences L126-136
+- `pullRequestMarkdown.logic.test.ts` (273)
+  links L12-41 · renderFootnoteSegment L43-272
+- `pullRequestMarkdown.logic.ts` (180)
+  FootnoteMode L17-19 · PullRequestBodySegment L20-22 · splitPullRequestBody L30-82 · pullRequestFootnoteExtensions L88-98 · pullRequestMarkdownExtensions L105-125 · commentPreviewText L166-174 · pullRequestCommentPreview L176-179
 - `pullRequestPresentation.test.ts` (29)
-- `pullRequestPresentation.tsx` (685)
-  PullRequestLabelChip L44-73 · reviewDecisionPresentation L75-96 · PullRequestReviewDecisionGlyph L98-114 · resolvePullRequestState L116-126 · PullRequestConflictPresentation L128-132 · resolvePullRequestConflict L134-153 · PullRequestStateGlyph L155-178 · PullRequestConflictGlyph L180-216 · isWorkflowApprovalCheck L259-265 · pullRequestCheckStatusLabel L267-274 · PullRequestCheckStatusIcon L276-284 · pullRequestChecksStatePresentation L307-313 · pullRequestChecksState L315-323 · pullRequestReviewOutcomeToneClassName L379-383 · pullRequestReviewOutcomeRingClassName L384-390 · pullRequestReviewOutcomeStaleLabel L392-397 · PullRequestReviewOutcomeIcon L399-415 · PullRequestReviewOutcomeAvatarBadge L416-435 · pullRequestReviewOutcomeLabel L437-442 · PullRequestReviewOutcomeBadge L444-461 · PullRequestActorAvatar L463-493 · PullRequestActorLabel L495-556 · PullRequestDiffStat L558-576 · separatorKey L578-580 · PullRequestMetaLine L582-610 · pullRequestChecksCountLabel L611-638 · summarizePullRequestChecks L640-684
+- `pullRequestPresentation.tsx` (714)
+  PullRequestLabelChip L44-73 · reviewDecisionPresentation L75-96 · PullRequestReviewDecisionGlyph L98-114 · resolvePullRequestState L116-126 · PullRequestConflictPresentation L128-132 · resolvePullRequestConflict L134-153 · PullRequestStateGlyph L155-178 · PullRequestConflictGlyph L180-216 · isWorkflowApprovalCheck L259-265 · pullRequestCheckStatusLabel L267-274 · PullRequestCheckStatusIcon L276-284 · pullRequestChecksStatePresentation L307-313 · pullRequestChecksState L315-323 · pullRequestReviewOutcomeToneClassName L379-383 · pullRequestReviewOutcomeRingClassName L384-390 · pullRequestReviewOutcomeStaleLabel L392-397 · PullRequestReviewOutcomeIcon L399-415 · PullRequestReviewOutcomeAvatarBadge L416-435 · pullRequestReviewOutcomeLabel L437-442 · PullRequestReviewOutcomeBadge L444-461 · PullRequestActorAvatar L463-493 · PullRequestActorLabel L495-556 · PullRequestDiffStat L558-576 · separatorKey L578-580 · PullRequestMetaLine L582-610 · pullRequestChecksCountLabel L611-654 · summarizePullRequestChecks L656-713
 - `pullRequestProjectAssignment.logic.test.ts` (466)
 - `pullRequestProjectAssignment.logic.ts` (270)
   AssignableProject L12-19 · PullRequestHostAvailability L21-24 · PullRequestHostRead L26-37 · resetPullRequestHosts L39-48 · rememberPullRequestHosts L50-116 · repositoryKey L118-120 · assignProjectsToEnvironments L122-177 · pullRequestProjectQueries L179-212 · PickableEnvironment L214-220 · resolvePickableEnvironments L222-269
@@ -205,26 +207,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   savedPullRequestStack L7-51 · pullRequestStackView L53-77
 - `pullRequestSummaryScroll.logic.ts` (15)
   sectionCollapseAnchorScrollTop L3-14
-- `pullRequestsRouteSearch.test.ts` (55)
-  matchedSearch L11-54
+- `pullRequestsRouteSearch.test.ts` (121)
+  matchedSearch L11-120
 - `useInlineActionConfirm.browser.test.tsx` (118)
   MergeButton L7-14 · pressEscape L16-56 · ToolbarWithMergeButton L57-117
 - `useInlineActionConfirm.ts` (72) — Stable per arming, so React attaches it once. Detaching it (disarm, scope change, or the
   ArmedAction L3-10 · useInlineActionConfirm L12-71
-- `usePullRequestActions.browser.test.tsx` (371)
-  deferred L28-34 · MergeButton L36-48 · setup L50-108 · FixChecksButton L110-169 · CheckOutButton L171-370
-- `usePullRequestActions.ts` (576)
-  usePullRequestDefaultMergeMethodResolver L57-85 · usePullRequestActionRunner L191-265 · usePullRequestCloseBatch L267-323 · PullRequestThreadTask L325-328 · writeHandoffToComposer L330-342 · PreparedCheckout L344-346 · DraftCheckoutResult L347-352 · prepareDraftCheckout L353-382 · PullRequestHandoffDetail L384-387 · usePullRequestHandoffs L389-575
-- `usePullRequestDetail.ts` (244)
-  pullRequestPanelReference L31-43 · internPullRequestReference L51-66 · pullRequestRefKey L68-75 · usePullRequestDetail L76-243
+- `usePullRequestActions.browser.test.tsx` (482)
+  deferred L40-46 · MergeButton L48-60 · setup L62-120 · FixChecksButton L122-206 · CheckOutButton L208-407 · batchPullRequestEntry L409-433 · BatchCloseButton L435-481
+- `usePullRequestActions.ts` (633)
+  usePullRequestDefaultMergeMethodResolver L57-85 · usePullRequestActionRunner L225-299 · usePullRequestCloseBatch L301-368 · PullRequestThreadTask L370-373 · writeHandoffToComposer L375-387 · PreparedCheckout L389-391 · DraftCheckoutResult L392-397 · prepareDraftCheckout L398-427 · PullRequestHandoffDetail L429-432 · usePullRequestHandoffs L434-632
+- `usePullRequestDetail.ts` (246)
+  pullRequestPanelReference L31-43 · internPullRequestReference L51-66 · pullRequestRefKey L68-75 · usePullRequestDetail L76-245
 - `usePullRequestFilesViewed.ts` (61)
   PullRequestFilesViewedView L16-25 · usePullRequestFilesViewed L35-60
 - `usePullRequestIntentPrefetch.browser.test.tsx` (86)
   Rows L36-85
-- `usePullRequestIntentPrefetch.ts` (59)
-  PullRequestIntentTarget L12-24 · usePullRequestIntentPrefetch L25-58
-- `usePullRequestListView.ts` (346)
-  PullRequestsSearch L46-56 · usePullRequestScope L67-204 · usePullRequestQueryFilters L206-246 · usePullRequestDisplayGroups L247-345
+- `usePullRequestIntentPrefetch.ts` (45)
+  PullRequestIntentTarget L9-21 · usePullRequestIntentPrefetch L22-44
+- `usePullRequestListView.ts` (352)
+  PullRequestsSearch L50-60 · usePullRequestScope L71-208 · usePullRequestQueryFilters L210-252 · usePullRequestDisplayGroups L253-351
 - `useThreadLinkedPullRequest.ts` (109)
   useThreadLinkedPullRequest L24-108
 
@@ -234,16 +236,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   parse L11-93
 - `GuideExcerpt.logic.ts` (38) — Other hunks shift old-side context; expand against an excerpt-matching old side.
   excerptLoader L10-37
-- `GuideExcerpt.tsx` (413)
-  ExcerptNoteMarker L48-51 · ExcerptCommenting L53-68 · ExcerptAnnotation L70-74 · CommentDraft L76-80 · ExcerptSlice L82 · excerptSlice L84-100 · GuideExcerpt L102-165 · ExcerptDiff L167-330 · previousPathOf L332-335 · commentDraftFor L337-345 · GuideCommentDraft L347-412
-- `GuideFileDiff.tsx` (133)
-  FileAnnotation L29-32 · GuideFileDiff L34-132
-- `GuideNotes.tsx` (61)
-  GuideNoteMarker L8-17 · GuideNotes L19-60
+- `GuideExcerpt.tsx` (414)
+  ExcerptNoteMarker L48-51 · ExcerptCommenting L53-68 · ExcerptAnnotation L70-74 · CommentDraft L76-80 · ExcerptSlice L82 · excerptSlice L84-100 · GuideExcerpt L102-165 · ExcerptDiff L167-331 · previousPathOf L333-336 · commentDraftFor L338-346 · GuideCommentDraft L348-413
+- `GuideFileDiff.tsx` (134)
+  FileAnnotation L29-32 · GuideFileDiff L34-133
+- `GuideNotes.tsx` (65)
+  GuideNoteMarker L8-17 · GuideNotes L19-64
 - `GuideProse.tsx` (34)
   GuideProseContext L8-11 · GuideProse L13-33
-- `GuideRail.tsx` (113)
-  GuideRail L10-58 · RailRow L60-94 · StopBullet L96-112
+- `GuideRail.tsx` (112)
+  GuideRail L10-61 · RailRow L63-97 · StopBullet L99-111
 - `GuideStop.tsx` (311)
   GuideStop L42-310
 - `GuideTour.tsx` (178)
@@ -252,8 +254,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   reference L35-37 · setup L44-122
 - `PullRequestGuideRunCoordinator.tsx` (178)
   isGuideShown L24-28 · startGuideRunNotifications L29-57 · watchGuideRun L59-177
-- `guideRunStore.ts` (74)
-  GuideRunWatch L8-20 · GuideProgress L22-25 · GuideRunStoreState L29-38 · guideRunKey L40-42 · useGuideRunStore L44-65 · guideProgressKey L67-69 · useGuideProgress L71-73
+- `guideRunStore.ts` (79)
+  GuideRunWatch L8-20 · GuideProgress L22-25 · GuideRunStoreState L29-38 · guideRunKey L40-42 · useGuideRunStore L44-70 · guideProgressKey L72-74 · useGuideProgress L76-78
 - `useGuideDiffFiles.browser.test.tsx` (171)
   Probe L24-39 · setup L41-44 · page L46-170
 - `useGuideDiffFiles.ts` (80)

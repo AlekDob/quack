@@ -14,7 +14,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProcessSignalFailed L16-27 · ProcessDiagnostics L29-39 · formatElapsed L41-49 · canSignalCategory L51-57 · make L58-165 · layer L167
 - `ProcessResourceMonitor.ts` (89)
   ProcessResourceMonitor L13-20 · isLegacyBackendCategory L22-31 · make L32-86 · layer L88
-- `TraceDiagnostics.test.ts` (301)
-  ns L14-16 · record L18-42 · aggregateLines L47-55 · readTraces L57-300
-- `TraceDiagnostics.ts` (473)
-  TraceEventLike L21-25 · TraceDiagnosticsOptions L27-32 · TraceFileReadError L34-45 · TraceDiagnostics L47-54 · TraceDiagnosticsErrorSummary L56-59 · toRotatedTracePaths L65-75 · isRecordObject L77-79 · toStringValue L81-83 · toNumberValue L85-87 · unixNanoToDateTime L89-98 · readExitTag L100-103 · readExitCause L105-108 · isTraceEvent L110-112 · readEventAttributes L114-118 · makeEmptyDiagnostics L120-149 · isNotFoundError L151-153 · insertBounded L155-170 · makeTraceDiagnosticsAggregator L187-376 · streamTraceFileLines L377-402 · make L403-463 · layer L465 · readTraceDiagnostics L467-472
+- `TraceDiagnostics.test.ts` (356)
+  ns L14-16 · record L18-42 · aggregateLines L47-55 · readTraces L57-355
+- `TraceDiagnostics.ts` (486)
+  TraceEventLike L23-27 · TraceDiagnosticsOptions L29-34 · TraceFileReadError L36-47 · TraceDiagnostics L49-56 · TraceDiagnosticsErrorSummary L58-61 · toRotatedTracePaths L73-83 · isRecordObject L85-87 · toStringValue L89-91 · toNumberValue L93-95 · unixNanoToDateTime L97-106 · readExitTag L108-111 · readExitCause L113-116 · isTraceEvent L118-120 · readEventAttributes L122-126 · makeEmptyDiagnostics L128-157 · isNotFoundError L159-161 · insertBounded L163-178 · makeTraceDiagnosticsAggregator L195-389 · streamTraceFileLines L390-415 · make L416-476 · layer L478 · readTraceDiagnostics L480-485

@@ -11,9 +11,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopTelemetryReceiver.test.ts` (207) — @effect-diagnostics nodeBuiltinImport:off
 - `DesktopTelemetryReceiver.ts` (838) — @effect-diagnostics nodeBuiltinImport:off
   DesktopTelemetryDescriptorUnavailable L48-57 · DesktopTelemetryProtocolMismatch L59-69 · DesktopTelemetryDecodeFailed L71-80 · DesktopTelemetryStreamFailed L82-92 · DesktopTelemetryStreamClosed L94-103 · DesktopTelemetryStale L105-115 · DesktopTelemetryReceiverError L117-122 · DesktopTelemetryControlFailed L124-135 · DesktopTelemetryControlStalled L137-147 · DesktopTelemetryControlError L149-151 · DesktopTelemetryReceiverHealth L153-159 · DesktopTrackSwitch L160-163 · DesktopTelemetryReceiver L165-213 · DesktopShellCertificatesUpdateFailed L215-222 · makeApplyDesktopShellEnvironmentSnapshot L224-277 · isDesktopTelemetryContactStale L288-296 · resolveDesktopTelemetrySnapshotStaleAfterMs L298-306 · initialDesktopTelemetryContactAt L308-313 · normalizeReceiverError L331-341 · writeAllToFileDescriptor L343-390 · requireDesktopTelemetryWriteProgress L392-400 · makeDesktopShellEnvironmentUpdates L402-421 · make L422-776 · layer L778 · layerTest L780-837
-- `HostResources.test.ts` (693)
-- `HostResources.ts` (605) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect has no free-space query.
-  HostResources L29-40 · parseCpuList L41-51 · pinnedCpu L52-65 · readCpu L67-77 · darwinAvailableMemory L79-90 · psiAverage L91-98 · PressureSample L100-118 · PressureLevels L120-125 · CALM L127 · grade L139-152 · loadLevel L153-163 · diskLevel L165-176 · nextPressureLevels L177-219 · roundCoarsely L229-235 · roundCores L236-241 · heaviestAgents L242-257 · cgroupNumber L259-262 · layer L604
+- `HostResources.test.ts` (736)
+- `HostResources.ts` (705) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect has no free-space query.
+  HostResources L29-40 · parseCpuList L41-51 · pinnedCpu L52-65 · readCpu L67-77 · CpuLimit L79-85 · CpuReading L86-96 · cpuIdleBetween L97-127 · darwinAvailableMemory L129-140 · psiAverage L141-148 · PressureSample L150-168 · PressureLevels L170-175 · CALM L177 · grade L189-200 · whileCpusBusy L210-219 · diskLevel L221-232 · nextPressureLevels L233-281 · roundCoarsely L291-297 · roundCores L298-303 · heaviestAgents L304-319 · cgroupNumber L323-326 · layer L704
 - `Model.test.ts` (605)
   processSample L16-34 · nativeSnapshot L36-52 · electronMetric L54-65 · desktopSnapshot L67-93 · merge L95-604
 - `Model.ts` (614)

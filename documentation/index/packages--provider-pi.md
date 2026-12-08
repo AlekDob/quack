@@ -11,39 +11,39 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `client.ts` (23)
   piClient L6-22
 - `server.ts` (3)
-- `settings.ts` (42) — Shared with the client settings form; keep schema code browser-safe.
-  PiSettings L11-40 · PiSettings L41
+- `settings.ts` (41) — Shared with the client settings form; keep schema code browser-safe.
+  PiSettings L10-39 · PiSettings L40
 
 ## packages/provider-pi/src/server/
 
-- `adapter.test.ts` (7863) — large file, probably generated
+- `adapter.test.ts` (7870) — large file, probably generated
 - `adapter.ts` (4975)
   PI_PROVIDER L86 · PiAdapterV2Options L201-210 · contentText L212-222 · isBoundedStructuredToolValue L226-250 · piToolOutput L252-315 · providerRef L317-322 · PiStreamItemState L326-334 · PiCompactionStatus L336 · PiCompactionState L338-341 · PiProviderRetryState L343-348 · compactionTitle L350-361 · PiMessageTokenUsage L363-366 · ActivePiTurn L368-402 · PiTurnTreeRefs L404-409 · PendingPiPrompt L411-427 · PiCustomAnswerRoute L428-432 · piApprovalRequestKind L434-442 · PiPromptSend L445-450 · PiThreadState L452-457 · PiWake L463-466 · makePiAdapterV2 L468-4477 · PiSessionEntry L4481-4487 · PiSessionListing L4489-4492 · piSessionListing L4494-4500 · piSessionEntries L4502-4511 · readPiSessionEntry L4513-4532 · piUserEntryInWindow L4534-4541 · piTurnEntryId L4543-4546 · walkPiBranch L4548-4569 · PiRetainedCheckpoint L4571-4574 · +17 more
 - `commands.test.ts` (50)
 - `commands.ts` (101) — Pi RPC get_commands omits TUI builtins. Advertise /compact so T3 can map it to RPC compact.
   PiCompactCommand L11-13 · parsePiCompactCommand L15-24 · withPiBuiltinSlashCommands L26-30 · PiDiscoveredCommands L32-35 · normalizePiSkillScope L37-43 · parsePiDiscoveredCommands L45-91 · recordField L93-95 · recordString L97-100
-- `driver.test.ts` (264)
-- `driver.ts` (232) — User-wide ~/.pi/agent state makes continuation identity use default instance grouping.
-  PiDriverEnv L52-59 · PiDriver L77-231
+- `driver.test.ts` (267)
+- `driver.ts` (233) — User-wide ~/.pi/agent state makes continuation identity use default instance grouping.
+  PiDriverEnv L52-59 · PiDriver L77-232
 - `mcpBridge.testkit.ts` (236) — @effect-diagnostics nodeBuiltinImport:off -- Executes the shipped Pi extension at its native JavaScript bounda
   RegisteredTool L8-36 · AgentStartHook L38-47 · activatesOnRegistration L49-53 · loadMcpBridge L55-235
 - `mcpExtensionSource.test.ts` (820) — @effect-diagnostics nodeBuiltinImport:off -- Pi extensions run outside Effect; these tests exercise their nati
   RequestHook L13-16 · CommandHandler L18 · SkillCommand L20-24 · InputHook L26-29 · loadHooks L31-636 · loadRequestHook L638-715 · loadInputHook L717-819
 - `mcpExtensionSource.ts` (603) — No T3 imports inside the string; resolve Pi and typebox from the user's Pi install.
   PI_T3_MCP_EXTENSION_FILENAME L5 · T3_MCP_URL_ENV L7 · T3_MCP_BEARER_ENV L8 · T3_PI_RUNTIME_MODE_ENV L9 · T3_PI_MCP_EXTENSION_PATH_ENV L10 · PI_T3_SERVICE_TIER_COMMAND L11-13 · PI_FILE_CHANGE_TOOLS L14 · PI_T3_MCP_EXTENSION_SOURCE L16-21 · RuntimeMode L34 · JsonValue L36 · JsonRpcResponse L38-42 · McpTool L44-50 · env L52-55 · runtimeMode L57-68 · toolInputSummary L69-80 · parseSseOrJson L82-95 · jsonSchemaToTypebox L97-109 · ModelContent L111-113 · mcpModelContent L115-143 · mcpScriptResult L145-149 · mcpOutputSchema L151-162 · isMcpToolError L164-171 · createMcpClient L173-253 · t3McpExtension L255-602
-- `mcpInjection.test.ts` (209)
-- `mcpInjection.ts` (325)
-  PI_ARGUMENTS_WITH_VALUES L35-57 · PiLaunchArgsResolution L81-83 · reservedPiArgument L85-92 · normalizePiBuiltInEqualsArguments L94-101 · resolvePiLaunchArgs L103-160 · bearerTokenFromAuthorizationHeader L162-164 · normalizedPiPath L166-168 · hasExplicitExtension L170-180 · withoutExplicitExtensions L182-195 · withoutToolSelectionArgs L197-221 · piT3McpExtensionDestPath L223-225 · materializePiT3McpExtension L227-247 · buildPiRpcLaunch L249-324
+- `mcpInjection.test.ts` (223)
+- `mcpInjection.ts` (335)
+  PI_ARGUMENTS_WITH_VALUES L35-57 · PiLaunchArgsResolution L81-83 · reservedPiArgument L85-92 · normalizePiBuiltInEqualsArguments L94-104 · trimUnescapedEdges L105-111 · resolvePiLaunchArgs L113-170 · bearerTokenFromAuthorizationHeader L172-174 · normalizedPiPath L176-178 · hasExplicitExtension L180-190 · withoutExplicitExtensions L192-205 · withoutToolSelectionArgs L207-231 · piT3McpExtensionDestPath L233-235 · materializePiT3McpExtension L237-257 · buildPiRpcLaunch L259-334
 - `modelCapabilities.ts` (136) — xhigh/max require per-model thinkingLevelMap opt-in; global advertising makes set_thinking_level fail.
   PiThinkingLevel L12 · isPiThinkingLevel L14-16 · EMPTY_PI_MODEL_CAPABILITIES L28-32 · PI_STANDARD_SERVICE_TIER L33 · piModelCapabilities L35-46 · thinkingDescriptor L48-68 · serviceTierDescriptor L69-94 · clampPiThinkingLevel L96-114 · supportedPiThinkingLevelsFromModel L116-125 · thinkingLevelMapFromModel L127-131 · recordField L133-135
-- `rollback.test.ts` (295)
+- `rollback.test.ts` (296)
 - `rpc.ts` (481) — Pi frames are LF-delimited with trailing CR stripped; readline also splits U+2028/U+2029 and corrupts them.
   PiRpcError L24-32 · PiRpcTimeoutError L34-44 · PiRpcRecord L46 · piRecordField L48-50 · piRecordString L52-55 · piRecordNumber L57-63 · findReportedPiModel L64-76 · resolvePiModelSlug L78-87 · PiRpcSpawnOptions L89-94 · PiRpcConnection L96-105 · PendingPiRequest L111-115 · makeJsonlFramer L119-150 · summarizePiError L168-176 · describePiStdoutClosure L177-182 · parsePiRecord L184-197 · makePiRpcConnection L213-480
-- `status.test.ts` (513)
-  processHandle L30-55 · piProbeSpawner L57-66
+- `status.test.ts` (518)
+  processHandle L30-59 · piProbeSpawner L61-70
 - `status.ts` (685)
   PiDiscovery L81-88 · piModelsFromSettings L90-99 · parseDiscoveredModels L101-141 · discoverPiCommandsForCwd L303-333 · runPiVersionCommand L335-359 · buildInitialPiProviderSnapshot L400-433 · checkPiProviderStatus L435-660 · enrichPiSnapshot L662-684
-- `textGeneration.test.ts` (371)
+- `textGeneration.test.ts` (374)
 - `textGeneration.ts` (199)
   makePiTextGeneration L36-198
 - `usage.ts` (188)

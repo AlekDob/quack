@@ -14,10 +14,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AndroidHingeObserver L3-7
 - `CodeBlockFrame.tsx` (99) — The native code block's border and header, for a fence drawn in React once it closes.
   CodeBlockFrame L12-53 · CodeBlockHeaderButton L54-80
-- `EnrichedMarkdownText.tsx` (545)
-  enrichedStyle L47-186 · codeBlockElement L187-233 · MobileEnrichedMarkdownText L235-537 · MarkdownMenuAnchor L539-544
-- `HighlightedCodeBlock.tsx` (141) — Header names from enriched-markdown's CodeBlockLanguages.cpp that are not the fence capitalized.
-  HighlightedCodeBlock L43-140
+- `EnrichedMarkdownText.tsx` (532)
+  enrichedStyle L45-184 · codeBlockElement L185-231 · MobileEnrichedMarkdownText L233-524 · MarkdownMenuAnchor L526-531
+- `HighlightedCodeBlock.tsx` (145)
+  HighlightedCodeBlock L45-144
 - `MermaidCodeBlock.tsx` (306)
   Pele L17 · Diagram L18-26 · loadDiagram L37-49 · renderDiagram L52-100 · writeDiagramImage L104-109 · Expansion L111-113 · MermaidCodeBlockProps L115-120 · MermaidCodeBlock L121-127 · RenderedMermaidBlock L129-131 · MermaidBlock L133-298
 - `NativeColumnContent.ios.tsx` (58)
@@ -48,9 +48,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AppNativeStackNavigationOptions L23-36 · useNativeStackNavigation L38-41 · normalizeScreenOptions L43-67 · isReactObject L68-70 · identitySignature L75-85 · optionsSignature L87-127 · stabilizeOptionFunctions L129-170 · useScreenOptionsWriter L171-182 · NativeStackScreenOptions L184-256
 - `T3ComposerEditor.android.tsx` (7)
 - `T3ComposerEditor.ios.tsx` (448)
-  NativeEditorEvent L49-54 · NativeSelectionEvent L56-61 · NativePasteImagesEvent L63-65 · NativePasteImagesPendingEvent L67 · NativePasteTextEvent L69-75 · NativeComposerEditorRef L77-88 · NativeComposerEditorProps L90-128 · settleViewCommand L135-137 · basename L139-142 · ComposerEditor L144-447
+  NativeEditorEvent L52-57 · NativeSelectionEvent L59-64 · NativePasteImagesEvent L66-68 · NativePasteImagesPendingEvent L70 · NativePasteTextEvent L72-78 · NativeComposerEditorRef L80-91 · NativeComposerEditorProps L93-131 · settleViewCommand L138-140 · ComposerEditor L142-447
 - `T3ComposerEditor.native.tsx` (440)
-  NativeEditorEvent L50-54 · NativeSelectionEvent L56-60 · NativePasteImagesEvent L62-64 · NativePasteTextEvent L66-71 · NativeComposerEditorRef L73-77 · NativeComposerEditorProps L79-116 · settleViewCommand L123-125 · basename L127-130 · ComposerEditor L132-439
+  NativeEditorEvent L53-57 · NativeSelectionEvent L59-63 · NativePasteImagesEvent L65-67 · NativePasteTextEvent L69-74 · NativeComposerEditorRef L76-80 · NativeComposerEditorProps L82-119 · settleViewCommand L126-128 · ComposerEditor L130-439
 - `T3ComposerEditor.tsx` (77)
   ComposerEditor L10-76
 - `T3ComposerEditor.types.ts` (97)
@@ -93,18 +93,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layer L3
 - `scrollEdgeEffects.ts` (34) — Avoid RN/navigation imports so node checks do not load their untranspiled Flow.
   NativeTopScrollEdgeEffect L3 · NativeHeaderScrollEdgeEffects L4-9 · nativeTopScrollEdgeEffect L11-21 · nativeHeaderScrollEdgeEffects L23-33
+- `selectionCopyComposerContext.test.ts` (72)
+- `selectionCopyComposerContext.ts` (35) — Attaches T3 context metadata when a copied selection includes a context reference backed by
+  writeCopiedSelectionComposerContext L13-34
 - `sheet-surface.ts` (7) — Duo moves the status bar above the sheet only at the maximum native detent.
   formSheetDetents L3-6
 - `use-native-mail-search-toolbar.ts` (13)
   useNativeMailSearchToolbar L4-12
 - `useComposerModelTokens.ts` (27) — Render-phase state, like the editors' inline tokens, so an abandoned render leaves no chip behind.
   useComposerModelTokens L7-26
-- `useEnrichedLinkVariants.ts` (210)
-  chipCustomization L32-41 · enrichedContextLinkCustomization L43-49 · enrichedThreadLinkCustomization L51-53 · withChipIcon L55-66 · presentation L68-117 · useEnrichedLinkVariants L119-209
+- `useEnrichedLinkVariants.ts` (211)
+  chipCustomization L32-41 · enrichedContextLinkCustomization L43-50 · enrichedThreadLinkCustomization L52-54 · withChipIcon L56-67 · presentation L69-118 · useEnrichedLinkVariants L120-210
 - `useMarkdownImageSource.ts` (77)
   useMarkdownImageSource L17-76
-- `useOpenPullRequest.ts` (137)
-  PullRequestContext L21-23 · useNavigateToPullRequest L24-101 · useOpenPullRequest L103-136
+- `useOpenPullRequest.test.ts` (60)
+- `useOpenPullRequest.ts` (147)
+  takeLatestPress L23-26 · PullRequestContext L28-30 · useNavigateToPullRequest L31-111 · useOpenPullRequest L113-146
 - `useRetryingImageSource.test.tsx` (48)
   Probe L9-47
 - `useRetryingImageSource.ts` (45) — Enriched asks about each image once and reads `resolveImageSource` like an
@@ -116,12 +120,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `voiceRecorder.ts` (8)
   createVoiceRecorder L3-7
 - `voiceTranscription.android.test.ts` (107)
-- `voiceTranscription.android.ts` (122)
-  PreparedGoogleTranscription L14 · GoogleTranscriptionModule L16-23 · createLiveVoiceRecorder L48-52 · getLocalVoiceTranscriber L54-80 · runOperation L82-121
+- `voiceTranscription.android.ts` (116)
+  PreparedGoogleTranscription L14 · GoogleTranscriptionModule L16-23 · createLiveVoiceRecorder L45-49 · getLocalVoiceTranscriber L51-77 · runOperation L79-115
 - `voiceTranscription.ios.test.ts` (245) — iOS exposes the user's ordered Language & Region list through NSUserDefaults.
   useLanguages L28-37 · transcribeOnce L38-49 · createDictation L50-244
-- `voiceTranscription.ios.ts` (164)
-  AppleSpeechModule L15-19 · getPreferredLocales L25-33 · wrapError L35-45 · getLocalVoiceTranscriber L47-52 · prepareVoiceTranscription L54-102 · prepareLocales L104-120 · prepareLocale L122-146 · transcribeVoiceRecording L148-163
+- `voiceTranscription.ios.ts` (162)
+  AppleSpeechModule L15-19 · getPreferredLocales L25-33 · wrapError L35-45 · getLocalVoiceTranscriber L47-52 · prepareVoiceTranscription L54-100 · prepareLocales L102-118 · prepareLocale L120-144 · transcribeVoiceRecording L146-161
 - `voiceTranscription.ts` (6)
   getLocalVoiceTranscriber L3-5
 - `window-hinge-context.ts` (6) — A creased vertical hinge in window coordinates, for overlays placed in window space.

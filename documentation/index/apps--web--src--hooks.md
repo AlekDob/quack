@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FileMetadataThreadContext L11 · FileMetadataThreadProvider L15-74
 - `showThreadUndoNotice.test.ts` (113)
   setup L24-30 · notice L32-112
-- `showThreadUndoNotice.ts` (179)
-  UndoOptions L18-24 · UndoNotice L26-30 · useThreadUndoNotice L32 · threadUndoNoticeSummary L50-54 · threadUndoLabel L55-61 · setNotice L68-79 · refreshNotice L87-143 · undoLatestThreadAction L145-152 · threadUndoClaimsShortcut L153-157 · releaseThreadUndoShortcut L158-162 · showThreadUndoNotice L163-178
+- `showThreadUndoNotice.ts` (249)
+  UndoOptions L18-24 · UndoNotice L26-30 · useThreadUndoNotice L32 · threadUndoNoticeSummary L120-124 · threadUndoLabel L125-131 · setNotice L138-149 · refreshNotice L157-213 · undoLatestThreadAction L215-222 · threadUndoClaimsShortcut L223-227 · releaseThreadUndoShortcut L228-232 · showThreadUndoNotice L233-248
 - `threadUndo.test.ts` (30)
 - `useActiveProjectTarget.ts` (37)
   ActiveProjectTarget L8-13 · useActiveProjectTarget L15-36
@@ -29,8 +29,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `useCommitOnBlur.ts` (37)
   useCommitOnBlur L3-36
 - `useCopyToClipboard.test.ts` (139)
-- `useCopyToClipboard.ts` (333) — `msg()` sentences, resolved when the error is shown, so users read whole ones.
-  ClipboardTarget L13-22 · namedClipboardTarget L23-31 · clipboardTargetFields L35-44 · ClipboardApiUnavailableError L46-57 · ClipboardWriteError L59-71 · ClipboardReadUnavailableError L73-84 · ClipboardReadError L86-98 · writeTextWithExecCommand L100-144 · writeTextToClipboard L146-220 · writePngToClipboard L221-242 · readTextFromClipboard L244-258 · useCopyToClipboard L260-332
+- `useCopyToClipboard.ts` (332) — `msg()` sentences, resolved when the error is shown, so users read whole ones.
+  ClipboardTarget L14-23 · namedClipboardTarget L24-30 · clipboardTargetFields L34-43 · ClipboardApiUnavailableError L45-56 · ClipboardWriteError L58-70 · ClipboardReadUnavailableError L72-83 · ClipboardReadError L85-97 · writeTextWithExecCommand L99-143 · writeTextToClipboard L145-219 · writePngToClipboard L220-241 · readTextFromClipboard L243-257 · useCopyToClipboard L259-331
 - `useCustomThemes.ts` (10)
   useCustomThemes L7-9
 - `useDeadline.browser.test.tsx` (26) — The first render reads the clock.
@@ -49,23 +49,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `useEnvironmentTheme.test.ts` (160)
 - `useEnvironmentTheme.ts` (25)
   useEnvironmentThemeDefinitions L11-18 · startEnvironmentThemeRepaint L19-24
-- `useFileMetadata.ts` (66)
-  getFileMetadataQueryAtom L24-53 · useFileMetadata L55-65
-- `useHandleNewThread.test.ts` (453)
-- `useHandleNewThread.ts` (509)
-  LAST_USED_PROJECT_STORAGE_KEY L63 · lastUsedProjectKeySchema L64 · readLastUsedProjectKey L66-72 · NewThreadWorkspaceOptions L74-80 · pickExplicitWorkspaceOptions L82-92 · useNewThreadHandler L94-96 · NewThreadHandler L98 · createNewThreadHandler L100-433 · resolveDefaultProjectRef L435-464 · useHandleNewThread L466-508
-- `useHtmlRenderTheme.ts` (51)
-  resolveActiveThemeColors L19-28 · useHtmlRenderTheme L30-50
+- `useFileMetadata.test.ts` (37)
+- `useFileMetadata.ts` (79)
+  getFileMetadataQueryAtom L27-64 · useFileMetadata L66-78
+- `useHandleNewThread.test.ts` (497)
+- `useHandleNewThread.ts` (510)
+  LAST_USED_PROJECT_STORAGE_KEY L63 · lastUsedProjectKeySchema L64 · readLastUsedProjectKey L66-72 · NewThreadWorkspaceOptions L74-80 · pickExplicitWorkspaceOptions L82-92 · useNewThreadHandler L94-96 · NewThreadHandler L98 · createNewThreadHandler L100-434 · resolveDefaultProjectRef L436-465 · useHandleNewThread L467-509
+- `useHtmlRenderTheme.ts` (66)
+  resolveActiveThemeColors L23-32 · useHtmlRenderTheme L34-54 · useThreadHtmlPreviewTheme L56-65
 - `useIncrementalTimelineEntries.ts` (45)
   sameInput L9-19 · useIncrementalTimelineEntries L21-44
+- `useIntentTarget.ts` (23) — A removed row fires no leave event.
+  useIntentTarget L7-22
 - `useLegendListRef.browser.test.tsx` (73)
   ListProbe L7-72
 - `useLegendListRef.ts` (26) — Refresh scroll-derived UI when layout changes without a scroll event.
   useLegendListRef L6-25
-- `useLiveRefresh.browser.test.tsx` (66)
-  Probe L6-65
-- `useLiveRefresh.ts` (157)
-  LIVE_REFRESH_MIN_INTERVAL_MS L3 · shouldLiveRefresh L9-20 · shouldRefreshOnArrival L21-30 · shouldRefreshOnInterval L32-43 · watchInteraction L56-71 · useLiveRefresh L73-156
+- `useLiveRefresh.browser.test.tsx` (120)
+  Probe L6-119
+- `useLiveRefresh.ts` (159)
+  LIVE_REFRESH_MIN_INTERVAL_MS L3 · shouldLiveRefresh L9-20 · shouldRefreshOnArrival L21-30 · shouldRefreshOnInterval L32-43 · watchInteraction L56-71 · useLiveRefresh L73-158
 - `useLiveRegion.ts` (44) — A polite live region written straight to the DOM, so speaking never
   createLiveRegion L10-38 · useLiveRegion L40-43
 - `useLoadBalancedEnvironment.ts` (89) — Mirrors the freshness window in chooseLoadBalancedEnvironment.
@@ -78,8 +81,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useLogicalProjectEnvironments L19-75
 - `useMediaQuery.ts` (80)
   Breakpoint L13 · BreakpointQuery L15 · resolveMin L17-20 · resolveMax L22-25 · parseQuery L27-51 · getServerSnapshot L53-55 · MediaQueryInput L57-61 · useMediaQuery L63-79
-- `useNewProject.ts` (158)
-  errorMessage L22-26 · useNewProject L28-157
+- `useNewProject.ts` (151)
+  errorMessage L22-26 · useNewProject L28-150
 - `useNowMinute.ts` (7)
   useNowMinute L4-6
 - `useNowSecond.ts` (7)
@@ -97,8 +100,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewPanelInlineSize L6-11 · usePreviewPanelInlineSize L20-66 · getPreviewPanelMaxWidth L68-74
 - `useProactivePanels.ts` (212)
   useProactivePanels L28-211
-- `useProjectGroupUpdate.ts` (183)
-  ProjectGroupUpdate L22-28 · ProjectGroupMember L30-38 · useProjectGroupUpdate L39-113 · useProjectPin L114-144 · checkProjectAccess L145-164 · reportProjectFailure L166-176 · failWith L178-182
+- `useProjectGroupUpdate.ts` (172)
+  ProjectGroupUpdate L22-28 · ProjectGroupMember L30-38 · useProjectGroupUpdate L39-104 · useProjectPin L105-135 · checkProjectAccess L136-153 · reportProjectFailure L155-165 · failWith L167-171
 - `usePullRequestChecksRefresh.ts` (18)
   usePullRequestChecksRefresh L6-17
 - `usePullRequestLinking.ts` (82)
@@ -107,16 +110,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useRelativeTimeState L11-33
 - `useRemoveClonedProject.ts` (55)
   useRemoveClonedProject L16-54
-- `useResizableWidth.browser.test.tsx` (86)
-  Panel L8-85
-- `useResizableWidth.ts` (119) — The host must size itself from this custom property.
-  RESIZABLE_WIDTH_PROPERTY L11 · UseResizableWidthOptions L13-19 · ResizableWidthHandlers L21-30 · useResizableWidth L31-118
+- `useResizableWidth.browser.test.tsx` (115)
+  Panel L8-22 · BoundedPanel L24-114
+- `useResizableWidth.ts` (118) — The host must size itself from this custom property.
+  RESIZABLE_WIDTH_PROPERTY L11 · UseResizableWidthOptions L13-19 · ResizableWidthHandlers L21-30 · useResizableWidth L31-117
 - `useResizeDrag.ts` (141) — The first `resize` argument is clamped; the second retains pointer intent.
   ResizeBounds L3-6 · ResizeSession L8-17 · clampToBounds L19-21 · ActiveDrag L23-33 · createResizeDrag L35-132 · useResizeDrag L133-140
 - `useRightPanelSurfaceClose.browser.test.tsx` (231)
   setup L75-230
-- `useRightPanelSurfaceClose.ts` (210)
-  useRightPanelSurfaceClose L36-209
+- `useRightPanelSurfaceClose.ts` (201)
+  useRightPanelSurfaceClose L36-200
 - `useScratchProject.test.ts` (50)
   scratchEnvironment L11-17 · actions L19-49
 - `useScratchProject.ts` (109)
@@ -124,14 +127,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `useSettings.favorites.browser.test.tsx` (372)
   Write L108-112 · FavoriteEditor L117-130 · setup L132-371
 - `useSettings.test.ts` (361)
-- `useSettings.ts` (834)
+- `useSettings.ts` (828)
   UnifiedSettingsPatch L71 · ClientSettingsHydrationStatus L75 · emitClientSettingsChange L84-88 · emitClientSettingsHydrationChange L90-94 · getClientSettingsSnapshot L96-98 · replaceClientSettingsSnapshot L100-103 · setClientSettingsHydrationStatus L105-111 · subscribeClientSettings L113-119 · getClientSettingsHydratedSnapshot L121-123 · getClientSettingsHydrationStatusSnapshot L125-127 · subscribeClientSettingsHydration L129-135 · hydrateClientSettings L137-184 · refreshClientSettingsFromOtherTab L186-198 · enqueueClientSettingsPersistence L203-210 · persistClientSettingsPatch L212-250 · persistClientSettingsUpdate L251-269 · splitPatch L273-290 · getClientSettings L292-294 · isClientSettingsHydrated L296-300 · ensureClientSettingsHydrated L301-303 · useClientSettingsHydrated L305-311 · useClientSettingsHydrationStatus L313-319 · useClientSettings L325-335 · mergeEnvironmentSettings L337-347 · migrateModelPreferences L373-391 · startModelPreferencesMigration L392-402 · useMergedSettings L404-412 · resolveEnvironmentIdentificationMode L414-425 · useEnvironmentIdentificationMode L427-444 · prepareModelPreferencesPatch L446-454 · +16 more
 - `useShownThreadRouteTarget.browser.test.tsx` (92)
   ShownThread L15-29 · createAppRouter L31-91
 - `useShownThreadRouteTarget.ts` (32)
   threadRouteTargetKey L12-17 · useShownThreadRouteTarget L18-31
-- `useSideThreadTrigger.ts` (66) — False where the threads a view names cannot be opened from it, such as a read-only timeline
-  SideThreadsOpenContext L16-23 · useSideThreadTrigger L24-65
+- `useSideThreadTrigger.ts` (69) — False where the threads a view names cannot be opened from it, such as a read-only timeline
+  SideThreadsOpenContext L16-23 · useSideThreadTrigger L24-68
 - `useSidebarProjectGroups.ts` (50)
   useSidebarProjectGroups L14-49
 - `useSoftwareKeyboardOpen.ts` (18)
@@ -140,25 +143,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Child L7-12 · Parent L14-29
 - `useStableCallback.ts` (21) — Call only from handlers and effects; render sees the previous commit's fn.
   useStableCallback L4-20
-- `useStartTriage.ts` (120)
-  TRIAGE_CLI_COMMAND L22 · useStartTriage L42-119
+- `useStartTriage.ts` (117)
+  TRIAGE_CLI_COMMAND L22 · useStartTriage L42-116
 - `useSupportsMultiplePullRequests.ts` (8)
   useSupportsMultiplePullRequests L4-7
 - `useT3ProjectFileScripts.ts` (42)
   T3ProjectFileState L13-18 · useT3ProjectFileState L20-41
 - `useTheme.ts` (670)
   Theme L29 · ThemeSnapshot L30-37 · DesktopThemeBridge L39 · readThemeHalves L52-56 · readThemeHalvesRaw L57-60 · readStoredThemeHalves L62-71 · readStoredThemeHalvesRaw L72-87 · themeHalvesSignature L89-91 · ThemeStorageError L96-108 · DesktopThemeSyncError L112-122 · emitChange L133-136 · getSystemDark L138-144 · readStoredFollowSystem L146-156 · isThemePreferenceMode L158-160 · readAppearanceModePreference L162-172 · writeAppearanceModePreference L174-185 · readThemePreference L187-203 · writeThemePreference L205-218 · getStored L220-242 · ensureThemeColorMetaTag L244-255 · normalizeThemeColor L257-269 · resolveBrowserChromeSurface L271-277 · syncBrowserChromeTheme L279-304 · applyTheme L306-348 · syncDesktopThemePreference L350-362 · syncDesktopTheme L364-396 · getSnapshot L398-430 · getServerSnapshot L432-434 · handleSystemAppearanceChange L436-442 · handleStorageChange L444-462 · +11 more
-- `useThreadActionMenu.test.ts` (218)
-  deferred L12-18 · recordEffect L33-151
-- `useThreadActionMenu.ts` (406)
-  failureToast L60-68 · useThreadActionMenu L70-405
+- `useThreadActionMenu.test.ts` (228)
+  deferred L12-18 · recordEffect L33-156
+- `useThreadActionMenu.ts` (414)
+  failureToast L61-69 · useThreadActionMenu L71-413
 - `useThreadActions.permissions.test.ts` (550)
   deferred L18-24 · seedThreadPanelState L213-217 · threadPanelStatePresence L219-226 · ThreadActions L233
 - `useThreadActions.test.ts` (25)
-- `useThreadActions.ts` (1186)
-  ThreadArchiveBlockedError L72-82 · ThreadSettlementUnsupportedError L84-98 · ThreadSnoozeUnsupportedError L100-114 · ThreadSnoozeBlockedError L116-128 · topOfPinnedRunOrderKey L130-137 · ThreadAutoSettleOptOutUnsupportedError L139-153 · ThreadPinningUnsupportedError L155-167 · ThreadPinReorderUnsupportedError L169-183 · ThreadActiveReorderUnsupportedError L185-195 · requestThreadUnpinConfirmation L197-217 · navigateAfterThreadDeletion L219-231 · useMarkThreadUnread L233-249 · useAcknowledgeThreadWoke L251-266 · expireThreadUndos L269-271 · clearDeletedThreadPanelState L273-280 · canTurnThreadIntoProject L281-292 · threadOperationFailure L294-305 · useThreadActions L307-1185
-- `useThreadActions.undo.test.ts` (478)
-  currentUndo L112-477
+- `useThreadActions.ts` (1184)
+  ThreadArchiveBlockedError L72-82 · ThreadSettlementUnsupportedError L84-98 · ThreadSnoozeUnsupportedError L100-114 · ThreadSnoozeBlockedError L116-128 · topOfPinnedRunOrderKey L130-137 · ThreadAutoSettleOptOutUnsupportedError L139-153 · ThreadPinningUnsupportedError L155-167 · ThreadPinReorderUnsupportedError L169-183 · ThreadActiveReorderUnsupportedError L185-195 · requestThreadUnpinConfirmation L197-217 · navigateAfterThreadDeletion L219-231 · useMarkThreadUnread L233-249 · useAcknowledgeThreadWoke L251-266 · expireThreadUndos L269-271 · clearDeletedThreadPanelState L273-280 · canTurnThreadIntoProject L281-292 · threadOperationFailure L294-305 · useThreadActions L307-1183
+- `useThreadActions.undo.test.ts` (490)
+  currentUndo L112-489
 - `useThreadRouteTarget.ts` (25)
   useThreadRouteIds L10-14 · useThreadRouteTarget L16-20 · useThreadRouteRef L22-24
 - `useThreadVisitedMigration.test.ts` (104)
@@ -173,5 +176,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   visitThread L5-51
 - `useWorkspaceRevision.ts` (69) — The revision this visit's reads start under.
   WorkspaceVisit L3-12 · WorkspaceVisitInput L14-19 · WorkspaceRevision L21-26 · advanceWorkspaceVisit L28-46 · workspaceRevisionOf L48-61 · useWorkspaceRevision L62-68
-- `useWorktreeRepositoryChoices.ts` (53) — The project's tracked Git folders. Null while they load or when they cannot be read.
-  WorktreeRepositoryChoices L10-15 · useWorktreeRepositoryChoices L26-52
+- `useWorktreeRepositoryChoices.ts` (61) — The project's tracked Git folders. Null while they load or when they cannot be read.
+  WorktreeRepositoryChoices L10-17 · useWorktreeRepositoryChoices L29-60

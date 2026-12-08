@@ -10,11 +10,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `App.tsx` (338)
   getAppStateFromPath L128-139 · appLinkAction L168-172 · linkToAppPath L174-176 · handleNavigationStateChange L180-193 · handleNavigationReady L195-200 · SplashScreenCoordinator L230-260 · QuickActionsLanguage L262-273 · App L275-287 · AppContent L289-337
-- `Stack.tsx` (980)
-  workspaceLocationFromState L456-469 · rootPathnameFromState L471-474 · RootStackLayout L476-525 · NotFoundScreen L527-566 · GuardedScreenLayout L890-904 · ScreenRenderFallback L906-930 · RootStack L932-969 · RootStackType L971
+- `Stack.tsx` (999)
+  workspaceLocationFromState L462-475 · rootPathnameFromState L477-480 · RootStackLayout L482-531 · NotFoundScreen L533-572 · GuardedScreenLayout L909-923 · ScreenRenderFallback L925-949 · RootStack L951-988 · RootStackType L990
 - `dependency-graph.test.ts` (210) — Dynamic imports cannot create Metro initialization cycles: they resolve after both modules initialize.
   Platform L14 · isRelevantForPlatform L24-30 · collectSourceFiles L32-42 · resolveRelative L44-64 · ParsedImport L66-69 · parseImports L71-86 · Layer L88 · layerOf L90-96 · PlatformGraph L98-103 · buildPlatformGraph L105-139 · findCycles L141-199
-- `reactCompilerCoverage.test.ts` (207) — @effect-diagnostics nodeBuiltinImport:off - compiles real source files on disk.
-  CompilerLoc L44 · CompilerEvent L46-59 · compileLikeMetro L60-84 · compilerBailouts L86-95 · AstNode L97-100 · walkAst L105-118 · compilerCachedCalls L119-206
+- `reactCompilerCoverage.test.ts` (208) — @effect-diagnostics nodeBuiltinImport:off - compiles real source files on disk.
+  CompilerLoc L44 · CompilerEvent L46-59 · compileLikeMetro L60-85 · compilerBailouts L87-96 · AstNode L98-101 · walkAst L106-119 · compilerCachedCalls L120-207
 - `test-fixtures.ts` (73)
   makeRawThreadShell L16-54 · makeThreadShellFixture L56-72

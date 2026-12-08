@@ -10,10 +10,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `GuestHtmlRender.tsx` (99)
   GuestHtmlRender L23-98
-- `GuestPage.browser.test.tsx` (403)
-  fakeEventSource L187-208 · visit L210-402
-- `GuestPage.tsx` (747)
-  GuestEntry L67-71 · readAwaitingRowIds L79-90 · writeAwaitingRowIds L92-102 · takeGuestEntry L103-125 · fetchGuestHistoryPage L133-155 · postGuest L156-180 · GuestAccess L191 · GuestPage L193-252 · GuestSession L254-340 · Notice L342-349 · NameForm L351-403 · GuestThread L404-467 · ExpiryLabel L469-478 · UnplacedGuestMessage L491-526 · GuestModelLabel L527-550 · StagedFile L552-557 · StagedImage L558-571 · GuestComposer L573-746
+- `GuestPage.browser.test.tsx` (475)
+  fakeEventSource L188-211 · visit L221-474
+- `GuestPage.tsx` (750)
+  GuestEntry L68-72 · readAwaitingRowIds L80-91 · writeAwaitingRowIds L93-103 · takeGuestEntry L104-126 · fetchGuestHistoryPage L134-156 · postGuest L157-181 · GuestAccess L192 · GuestPage L194-253 · GuestSession L255-342 · Notice L344-351 · NameForm L353-405 · GuestThread L406-469 · ExpiryLabel L471-480 · UnplacedGuestMessage L493-528 · GuestModelLabel L529-552 · StagedFile L554-559 · StagedImage L560-573 · GuestComposer L575-749
 - `guestStream.logic.test.ts` (310)
 - `guestStream.logic.ts` (237)
   GuestStreamState L28-36 · initialGuestStreamState L38-43 · withPendingFrom L48-55 · withoutPlaced L57-69 · parseGuestStreamEvent L76-79 · GuestHistoryPageLoaded L80-89 · applyGuestStreamEvent L90-142 · unplacedGuestMessages L143-157 · formatGuestExpiry L158-174 · inviteShareId L175-180 · guestAttachmentUrl L181-184 · guestMediaUrl L185-191 · guestFilesProblem L192-218 · createGuestAttachmentUrls L219-236

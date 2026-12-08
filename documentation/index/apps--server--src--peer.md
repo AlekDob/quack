@@ -24,9 +24,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PeerTestApi L42-45 · descriptorOf L47-64 · layerEnvironmentAuth L65-82 · servePeer L83-193 · ServedPeer L195-200 · layerLinkingEnvironment L201-228 · linkTo L229-240
 - `PeerLinks.ts` (831)
   probeTimeout L55-57 · certificateErrorCode L61-77 · ResolvedPeerLink L78-87 · LINK_CLIENT_NAME_PREFIX L88 · LINKED_ENVIRONMENTS_OFF L90-98 · PeerLinks L99-138 · PeerLinkRow L140-151 · LoopbackHost L236-241 · layer L830
-- `PeerMcpClient.test.ts` (450)
-- `PeerMcpClient.ts` (335)
-  PeerCallLimits L31-40 · PeerMcpClient L41-55 · layer L334
+- `PeerMcpClient.test.ts` (516)
+- `PeerMcpClient.ts` (398)
+  PeerCallLimits L31-40 · PeerMcpClient L41-55 · transportFailure L86-111 · PeerSessionNotStarted L112-117 · PeerGatewayError L118-123 · layer L397
 - `PeerThreadRelay.test.ts` (331)
 - `PeerThreadRelay.ts` (274)
   PeerThreadRelay L43-59 · layer L273
@@ -41,13 +41,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/peer/handoff/
 
-- `HandoffGit.test.ts` (528) — A thread's git work moves from the laptop's checkout to the box's clone of
+- `HandoffGit.test.ts` (597) — A thread's git work moves from the laptop's checkout to the box's clone of
 - `HandoffGit.ts` (450) — A bundle larger than one upload can carry is refused; push the branch first.
-  MAX_HANDOFF_BUNDLE_BYTES L12-14 · HandoffPackage L15-29 · HandoffNotARepositoryError L30-39 · HandoffTooLargeError L40-49 · HandoffMissingBaseError L50-59 · HandoffBranchCheckedOutError L60-69 · HandoffBranchDivergedError L70-82 · HandoffGitStepError L83-94 · HandoffGitError L96-108 · HandoffGit L109-136 · layer L449
-- `HandoffImport.ts` (130)
-  HandoffImport L25-39 · layer L129
-- `ThreadHandoff.test.ts` (927)
+  MAX_HANDOFF_BUNDLE_BYTES L13-15 · HandoffPackage L16-30 · HandoffNotARepositoryError L31-40 · HandoffTooLargeError L41-50 · HandoffMissingBaseError L51-60 · HandoffBranchCheckedOutError L61-70 · HandoffBranchDivergedError L71-83 · HandoffGitStepError L84-95 · HandoffGitError L97-109 · HandoffGit L110-137 · layer L449
+- `HandoffImport.ts` (133)
+  HandoffImport L25-39 · layer L132
+- `ThreadHandoff.test.ts` (1140)
 - `ThreadHandoff.testkit.ts` (11) — For toolkit tests that never move a thread: the services its tools declare.
   layerUnused L7-10
-- `ThreadHandoff.ts` (967)
-  HandoffState L47-54 · ThreadHandoff L55-113 · layer L966
+- `ThreadHandoff.ts` (973)
+  HandoffState L50-57 · ThreadHandoff L58-109 · layer L972

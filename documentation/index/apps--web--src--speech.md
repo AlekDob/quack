@@ -42,11 +42,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isFrozenComposerTarget L6-14 · useDictationSubmissionShortcut L15-45
 - `useEnvironmentSpeechInput.browser.test.tsx` (1018)
   mockPlatform L190-225 · setup L229-263 · setDestination L265-269 · Probe L271-315 · expectNoAudioSent L317-533 · catalogModel L535-1017
-- `useEnvironmentSpeechInput.ts` (576)
-  APPLE_SPEECH_LABEL L50 · probeSpeechStatus L64-73 · DraftInput L75-78 · HookInput L80-122 · useVoiceTranscriptionDestination L123-161 · useEnvironmentSpeechInput L163-575
+- `useEnvironmentSpeechInput.ts` (573)
+  APPLE_SPEECH_LABEL L50 · probeSpeechStatus L64-73 · DraftInput L75-78 · HookInput L80-122 · useVoiceTranscriptionDestination L123-158 · useEnvironmentSpeechInput L160-572
 - `useTextFieldSpeech.tsx` (135) — Binds dictation to a plain textarea draft; the shortcut targets it only while it has focus.
   useTextFieldSpeech L15-63 · TextFieldSpeech L65 · TextFieldSpeechControls L67-126 · SpeechTextField L127-134
 - `voiceConsent.ts` (128) — Separate keys: a stale window saving ordinary preferences must not restore either grant.
   AudioDestination L21 · AudioChoice L30 · readSaveMarker L38-44 · activeChoice L46-51 · useAudioChoice L53-62 · replaceChoice L64-69 · chooseAudioDestination L71-73 · pendingCloudAudioChoice L75-91 · bindAudioGrant L92-117 · useCleanupGrant L119-121 · readCleanupGrant L122-124 · chooseTranscriptCleanup L125-127
-- `voiceInputSession.ts` (496)
-  IDLE_VOICE_STATE L40 · DraftInput L42-47 · VoiceRecordingContext L48-55 · VoiceInputTarget L57-67 · VoiceInputSessionSnapshot L69-74 · VoiceInputSessionActivity L76-79 · SessionKey L81-87 · cleanupContext L91-106 · VoiceInputSession L107-375 · sameKey L380-387 · findSession L389-394 · retainVoiceInputSession L395-412 · subscribeRegistry L414-419 · useRetainedVoiceInputSession L420-438 · useVoiceInputSessionSnapshot L447-454 · useVoiceInputSessionActivity L456-470 · presentVoiceOwner L474-483 · subscribePresentation L485-488 · useVoiceOwnerPresented L490-495
+- `voiceInputSession.ts` (503)
+  IDLE_VOICE_STATE L40 · DraftInput L42-47 · VoiceRecordingContext L48-55 · VoiceInputTarget L57-67 · VoiceInputSessionSnapshot L69-74 · VoiceInputSessionActivity L76-79 · SessionKey L81-87 · cleanupContext L91-106 · VoiceInputSession L107-375 · hasActiveVoiceInput L380-385 · sameKey L387-394 · findSession L396-401 · retainVoiceInputSession L402-419 · subscribeRegistry L421-426 · useRetainedVoiceInputSession L427-445 · useVoiceInputSessionSnapshot L454-461 · useVoiceInputSessionActivity L463-477 · presentVoiceOwner L481-490 · subscribePresentation L492-495 · useVoiceOwnerPresented L497-502

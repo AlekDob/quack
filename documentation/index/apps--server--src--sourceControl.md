@@ -17,10 +17,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NotAnswered L39 · makeRegistry L89-166
 - `SourceControlProviderRegistry.ts` (405)
   SourceControlProviderRegistration L37-41 · SourceControlProviderHandle L43-46 · SourceControlProviderRegistry L48-70 · unsupportedProvider L72-131 · selectProviderContext L133-159 · UnknownRemoteLookup L160-183 · discoveryFingerprint L185-195 · bindProviderContext L197-258 · makeWithProviders L259-391 · layer L404
-- `SourceControlRepositoryService.test.ts` (992)
-  makeProvider L36-56 · processOutput L58-66 · layer L68-109 · rejectingSsh L504-531 · failingPush L823-991
-- `SourceControlRepositoryService.ts` (657)
-  SourceControlRepositoryService L44-64 · SourceControlPreparedClone L66-71 · SourceControlCloneOptions L73-79 · mapRepositoryError L91-105 · toRepositoryInfo L107-119 · redactRemoteUrl L120-136 · redactUrlCredentials L142-150 · publishPushFailureDetail L151-175 · httpsFallbackUrl L176-183 · selectRemoteUrl L189-202 · make L203-654 · layer L656
+- `SourceControlRepositoryService.test.ts` (1109)
+  makeProvider L36-56 · processOutput L58-66 · layer L68-109 · rejectingSsh L504-531 · rejectingHttps L615-938 · failingPush L940-1108
+- `SourceControlRepositoryService.ts` (718)
+  SourceControlRepositoryService L45-65 · SourceControlPreparedClone L67-72 · SourceControlCloneOptions L74-80 · mapRepositoryError L98-112 · toRepositoryInfo L114-126 · redactRemoteUrl L127-143 · redactUrlCredentials L149-157 · publishPushFailureDetail L158-177 · CloneFallback L179-187 · fallbackClone L188-212 · isRetryableFallbackError L221-226 · fallbackFailureDetail L228-243 · selectRemoteUrl L245-258 · make L259-715 · layer L717
 - `SourceControlSignIn.ts` (83)
   SourceControlSignIn L17-33 · layer L82
 - `builtInDrivers.ts` (45)

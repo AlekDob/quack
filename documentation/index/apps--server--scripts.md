@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/scripts/
 
-- `acp-mock-agent.ts` (2341) — @effect-diagnostics nodeBuiltinImport:off
-  promptIdFromRequestMeta L151-160 · writeJsonRpcNotification L162-172 · configOptions L174-378 · modelConfigOptionsFor L380-390 · availableModels L392-407 · modeState L444-451 · modelState L471-482 · emitGrokKillTaskScenario L484-547
+- `acp-mock-agent.ts` (2164) — @effect-diagnostics nodeBuiltinImport:off
+  writeJsonRpcNotification L151-161 · configOptions L163-368 · modelConfigOptionsFor L370-380 · availableModels L382-397 · modeState L434-441 · modelState L461-472
 - `acp-replay-agent.ts` (330) — @effect-diagnostics nodeBuiltinImport:off
   ReplayEntry L6-12 · ReplayTranscript L14-17 · LogicalFrame L19-25 · JsonRpcMessage L27-35 · resumedCursor L58-72 · writeStatus L83-96 · stableStringify L98-110 · expandExpectedString L112-114 · matchesExpected L116-149 · stopWithFailure L151-165 · send L167-169 · pendingClientRequestId L171-176 · logicalIncoming L178-198 · materializeInbound L200-207 · inboundMessage L209-247 · flushInbound L248-280 · handleMessage L282-312
 - `acp-thread-spawn-helper.c` (38)
@@ -17,22 +17,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   beginAcpMockPrompt L1-3
 - `claudeReplayRecordingConfig.ts` (30)
   ClaudeRecordingQueryMode L1-10 · validateClaudeReplayRecordingSelection L12-29
-- `cli.ts` (237)
+- `cli.ts` (238)
 - `cliErrors.ts` (73)
   ServerCliCommandExitError L3-15 · ServerCliDevelopmentIconSourceMissingError L17-26 · ServerCliDevelopmentIconTargetMissingError L28-37 · ServerCliBuildAssetMissingError L39-48 · ServerCliExecutableImportError L50-60 · ServerCliBootstrapTooLargeError L62-72
-- `codexReplayRecordingRecords.ts` (74)
-  CodexReplayRecordingMachine L10-14 · withWorkspacePlaceholder L16-29 · withoutMachineIdentity L31-55 · codexReplayRecordingOutputRecords L57-73
+- `codexReplayRecordingRecords.test.ts` (51)
+- `codexReplayRecordingRecords.ts` (75)
+  CodexReplayRecordingMachine L10-14 · withWorkspacePlaceholder L16-29 · withoutMachineIdentity L31-56 · codexReplayRecordingOutputRecords L58-74
 - `cursorReplayRecordingWorkspace.ts` (30)
   cursorReplayPromptsForWorkspace L5-18 · shouldSeedCursorReplayWorkspace L20-25 · cursorReplayTranscriptCwd L27-29
-- `dev-replay-agent.test.ts` (187) — @effect-diagnostics nodeBuiltinImport:off
-  AgentMessage L11-28 · talkToAgent L29-186
+- `dev-replay-agent.test.ts` (197) — @effect-diagnostics nodeBuiltinImport:off
+  AgentMessage L11-29 · talkToAgent L30-196
 - `dev-replay-agent.ts` (393) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off
   LogicalFrame L13-18 · ReplayEntry L20-24 · JsonRpcMessage L26-33 · ReplayTurn L35-39 · SCENARIOS L45-77 · isReplayedFrame L98-105 · parseReplayTurns L106-138 · streamChunks L139-148 · materialize L149-168 · permissionRejectedToolCallId L169-180 · runAgent L182-392
-- `dev.ts` (100) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off globalDate:off globalTimers:off - Standalone Node
+- `dev.test.ts` (113) — @effect-diagnostics nodeBuiltinImport:off
+- `dev.ts` (132) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off globalDate:off globalTimers:off - Standalone Node
 - `fetch-expo-schema.ts` (55) — Refreshes `schema/expo.graphql` from Expo's API, which answers introspection
-- `migrate-dev-db.test.ts` (656)
-- `migrate-dev-db.ts` (812)
-  MigrateDevDbNotInWorktreeError L25-32 · MigrateDevDbSharedHomeError L34-41 · MigrateDevDbSourceMissingError L43-52 · MigrateDevDbSourceIsDestinationError L54-63 · MigrateDevDbLegacySourceError L65-75 · MigrateDevDbServerRunningError L77-87 · MigrateDevDbDestinationBusyError L89-104 · MigrateDevDbPhaseError L106-117 · RunMigrateDevDbInput L119-124 · RunMigrateDevDbOptions L126-129 · KeptProject L131-134 · resumableThreadIds L338-355 · MigrateDevDbResumableWorkError L357-369 · dropResumableFamilies L370-458 · runMigrateDevDb L606-738 · migrateDevDbCommand L745-811
+- `migrate-dev-db.test.ts` (688)
+- `migrate-dev-db.ts` (834)
+  MigrateDevDbNotInWorktreeError L26-33 · MigrateDevDbSharedHomeError L35-42 · MigrateDevDbSourceMissingError L44-53 · MigrateDevDbSourceIsDestinationError L55-64 · MigrateDevDbLegacySourceError L66-76 · MigrateDevDbServerRunningError L78-88 · MigrateDevDbDestinationBusyError L90-108 · MigrateDevDbPhaseError L110-121 · RunMigrateDevDbInput L123-128 · RunMigrateDevDbOptions L130-133 · KeptProject L135-138 · resumableThreadIds L342-359 · MigrateDevDbResumableWorkError L361-373 · dropResumableFamilies L374-462 · runMigrateDevDb L612-760 · migrateDevDbCommand L767-833
 - `probe-claude-fork-local-rollback-replay.ts` (359)
   PromptQueue L41-78 · readArgValue L80-84 · dirname L86-93 · sanitizeValue L95-115 · stableOptions L117-134 · queryOptions L136-154 · recordTurn L156-194 · encodeTranscript L196-212
 - `record-claude-agent-sdk-replay-fixture.ts` (593)
@@ -43,8 +45,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RecordingName L105 · encodeTranscriptNdjson L110-117
 - `record-fx-acp-replay-fixture.ts` (541) — Records an fx ACP replay transcript through the real orchestrator and FxAdapterV2.
   JsonRpcMessage L48-54 · WireMessage L56-59 · readArgValues L61-64 · isRecord L66-68 · mapStrings L70-77 · makeWireTee L91-122 · frameLabel L124-128 · wireToEntries L130-181 · normalizeOutboundFrame L182-228 · normalizeInboundFrame L230-252 · collectSessionIds L254-270 · normalizeEntries L272-324
-- `record-grok-acp-replay-fixture.ts` (574)
-  JsonRpcMessage L47-53 · WireMessage L55-58 · readArgValues L60-63 · isRecord L65-67 · mapStrings L69-76 · makeWireTee L78-137 · frameLabel L139-150 · wireToEntries L152-206 · normalizeOutboundFrame L210-256 · normalizeInboundFrame L258-308 · collectSessionIds L312-332 · normalizeEntries L334-372
 - `record-kiro-acp-replay-fixture.ts` (625) — Records a Kiro ACP replay transcript through the real orchestrator and
   JsonRpcMessage L60-66 · WireMessage L68-71 · readArgValues L73-76 · isRecord L78-80 · mapStrings L82-95 · makeWireTee L96-143 · frameLabel L145-151 · wireToEntries L152-215 · normalizeOutboundFrame L223-281 · normalizeInboundFrame L282-323 · collectSessionIds L328-342 · normalizeEntries L344-405
 - `record-muse-msp-replay-fixture.ts` (299) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off
@@ -57,9 +57,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `speech-catalog.ts` (140) — ASR architectures registered in transcribe.cpp v0.4.1's src/transcribe-arch.cpp.
   generateSpeechCatalog L46-126 · renderSpeechCatalog L128-139
 - `sync-speech-catalog.ts` (51) — @effect-diagnostics nodeBuiltinImport:off - standalone catalog generation uses synchronous Node I/O.
-- `t3-sqlite-state.test.ts` (94)
-- `t3-sqlite-state.ts` (287)
-  SqliteStateOperation L19 · SqliteStateOperation L20 · SqliteStateMultipleSqlSourcesError L22-29 · SqliteStateMissingSqlSourceError L31-38 · SqliteStateEmptySqlError L40-47 · SqliteStateDatabaseMissingError L49-58 · SqliteStateSharedHomeMutationError L60-67 · SqliteStateSqlFileError L69-79 · SqliteStateDatabaseError L81-92 · SqliteStateResult L114 · RawSqliteValue L116 · RawSqliteRow L117 · RunSqliteStateInput L119-124 · RunSqliteStateOptions L126-128 · normalizeSqliteValue L160-169 · normalizeSqliteRow L171-175 · runSqliteState L177-248
+- `t3-sqlite-state.test.ts` (115)
+- `t3-sqlite-state.ts` (290)
+  SqliteStateOperation L19 · SqliteStateOperation L20 · SqliteStateMultipleSqlSourcesError L22-29 · SqliteStateMissingSqlSourceError L31-38 · SqliteStateEmptySqlError L40-47 · SqliteStateDatabaseMissingError L49-58 · SqliteStateSharedHomeMutationError L60-67 · SqliteStateSqlFileError L69-79 · SqliteStateDatabaseError L81-92 · SqliteStateResult L114 · RawSqliteValue L116 · RawSqliteRow L117 · RunSqliteStateInput L119-124 · RunSqliteStateOptions L126-128 · normalizeSqliteValue L160-172 · normalizeSqliteRow L174-178 · runSqliteState L180-251
 - `update-test-shard-weights.ts` (48) — @effect-diagnostics nodeBuiltinImport:off - a one-off maintenance script with no
   VitestJsonReport L11-17
 - `verify-background-live.ts` (560) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off globalDate:off globalFetch:off globalConsole:off gl

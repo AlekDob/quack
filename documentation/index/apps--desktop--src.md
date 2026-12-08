@@ -18,8 +18,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LinuxPasswordStorePreference L1-6 · LinuxPasswordStoreSwitch L7 · DEFAULT_LINUX_PASSWORD_STORE L9-11 · normalizeLinuxPasswordStorePreference L26-35 · resolveLinuxPasswordStoreSwitch L37-48 · electronSelectsProtectedBackend L50-65 · splitDesktopNameList L67-69
 - `mac-permission-preload.ts` (17)
 - `main.ts` (260) — @effect-diagnostics-next-line nodeBuiltinImport:off - Version output must flush before Electron exits, without
-- `preload.ts` (581)
-  isSnapShotEvent L24-46 · unwrapEnsureSshEnvironmentResult L90-580
+- `preload.ts` (583)
+  isSnapShotEvent L24-46 · unwrapEnsureSshEnvironmentResult L90-582
 - `preview-pick-preload.ts` (15) — Electron hands webPreferences.additionalArguments to sandboxed preloads in process.argv.
 - `preview-pip-preload.ts` (17)
 - `serverCompileCache.ts` (2)

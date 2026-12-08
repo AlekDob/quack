@@ -23,10 +23,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeCall L71-75 · pendingPromise L77-87
 - `adapter.ts` (2538)
   MuseAdapterV2Options L204-219 · ActiveTurn L221-238 · MuseRetryRow L240-247 · PendingRequest L249-260 · ChildContext L261-269 · makeMuseAdapterV2 L293-2537
-- `driver.test.ts` (217)
-  nativeHost L50-216
-- `driver.ts` (241)
-  MuseDriverEnv L51-60 · MuseDriver L62-240
+- `driver.test.ts` (218)
+  nativeHost L50-217
+- `driver.ts` (242)
+  MuseDriverEnv L51-60 · MuseDriver L62-241
 - `itemPresentation.test.ts` (96)
 - `itemPresentation.ts` (144)
   Fields L24-27 · MuseToolPresentation L28-36 · museItemStatus L38-47 · museToolPresentation L49-143

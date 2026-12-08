@@ -21,8 +21,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   KIRO_AUTOPILOT_CONFIG_ID L30-32 · KIRO_MODEL_CONFIG_ID L33-38 · KIRO_EFFORT_CONFIG_ID L39-45 · KIRO_AGENT_CONFIG_ID L46-51 · KIRO_SUPPORTED_RUNTIME_MODES L52-62 · kiroAutopilotValue L63-73 · KiroAcpRuntimeSettings L75 · buildKiroAcpSpawnInput L77-94 · kiroApprovalOptions L95-116 · kiroPermissionDisposition L117-126 · KiroAcpRuntimeInput L128-134 · makeKiroAcpRuntime L136-151
 - `adapter.ts` (654)
   KIRO_PROVIDER L54-55 · KiroAdapterV2Options L197-220 · selectValues L341-347 · isKiroPromptActivity L356-378 · makeKiroCloudConfigFilter L389-411 · steeringNotePrefixLength L419-430 · makeKiroSteeringNoteFilter L431-480 · normalizeKiroSessionUpdate L496-506 · extractKiroSubagentUpdate L507-529 · kiroPromptFailure L530-536 · makeKiroAcpAdapterFlavor L538-589 · makeKiroAdapterV2 L591-601 · KiroAdapterV2DriverEnv L603-613 · makeKiroAdapterV2Driver L614-653
-- `driver.test.ts` (145)
-  recordingSpawner L97-144
+- `driver.test.ts` (149)
+  recordingSpawner L97-148
 - `driver.ts` (168)
   KiroDriverEnv L61-65 · KiroDriver L67-167
 - `status.ts` (475)

@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-gitlab/src/server/
 
-- `GitLabCli.test.ts` (503)
-  processOutput L25-502
-- `GitLabCli.ts` (921)
-  GitLabCliUnavailableError L52-63 · GitLabCliAuthenticationError L65-76 · GitLabCliRateLimitError L78-89 · GitLabMergeRequestNotFoundError L91-128 · GitLabCliCommandError L130-174 · GitLabMergeRequestListDecodeError L176-190 · GitLabMergeRequestDecodeError L192-207 · GitLabRepositoryDecodeError L209-229 · GitLabNamespaceDecodeError L231-246 · GitLabMergeRequestBodyReadError L248-264 · GitLabCliError L266-277 · GitLabCliError L278 · GitLabMergeRequestSummary L280-295 · GitLabRepositoryCloneUrls L297-301 · GitLabCli L303-366 · normalizeRepositoryCloneUrls L401-409 · stateArgs L411-422 · normalizeHeadSelector L424-428 · sourceRefName L430-435 · toSummaryWithOptionalUpdatedAt L437-444 · parseRepositoryPath L446-460 · parseRepositoryLookup L462-483 · WITHOUT_ENVIRONMENT_TOKEN L503-505 · hasEnvironmentToken L507-508 · defaultHost L510-511 · hostOf L513-520 · make L521-918 · layer L920
+- `GitLabCli.test.ts` (513)
+  processOutput L25-512
+- `GitLabCli.ts` (922)
+  GitLabCliUnavailableError L53-64 · GitLabCliAuthenticationError L66-77 · GitLabCliRateLimitError L79-90 · GitLabMergeRequestNotFoundError L92-129 · GitLabCliCommandError L131-175 · GitLabMergeRequestListDecodeError L177-191 · GitLabMergeRequestDecodeError L193-208 · GitLabRepositoryDecodeError L210-230 · GitLabNamespaceDecodeError L232-247 · GitLabMergeRequestBodyReadError L249-265 · GitLabCliError L267-278 · GitLabCliError L279 · GitLabMergeRequestSummary L281-296 · GitLabRepositoryCloneUrls L298-302 · GitLabCli L304-367 · normalizeRepositoryCloneUrls L402-410 · stateArgs L412-423 · normalizeHeadSelector L425-429 · sourceRefName L431-436 · toSummaryWithOptionalUpdatedAt L438-445 · parseRepositoryPath L447-461 · parseRepositoryLookup L463-484 · WITHOUT_ENVIRONMENT_TOKEN L504-506 · hasEnvironmentToken L508-509 · defaultHost L511-512 · hostOf L514-521 · make L522-919 · layer L921
 - `GitLabIssueTracker.test.ts` (479)
   answer L27-141 · tracker L143-478
 - `GitLabIssueTracker.ts` (811) — GitLab's issue tracker over `glab api`. GitLab pages by offset, so every cursor is a page
@@ -38,12 +38,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `gitLabChangeRequestTemplate.ts` (54) — Read committed regular blobs so symlinks never reach the host filesystem.
   ExecuteGit L11 · detect L13-53
 - `gitLabDiscovery.test.ts` (260)
-- `gitLabIssueJson.test.ts` (69)
+- `gitLabIssueJson.test.ts` (74)
 - `gitLabIssueJson.ts` (517) — Decoders for GitLab issues as `glab api` answers them. REST enums are decoded as plain strings
   PAGE_SIZE L28 · DecodeFailure L120-121 · trimmed L123-126 · toActor L128-133 · toLabels L135-148 · ISSUE_STATES L154 · toSummary L156-172 · GitLabIssueList L174-178 · decodeIssueListJson L180-188 · GitLabIssueDetail L190-194 · decodeIssueDetailListJson L195-203 · decodeUserIdsJson L204-213 · decodeCreatedIssueJson L215-219 · toSystemEvent L227-267 · legacyNewTitle L268-290 · withMentionReference L297-323 · GitLabIssueNotes L325-331 · decodeIssueNotesJson L332-364 · decodeLabelEventsJson L366-386 · toPullRequestState L388-398 · decodeLinkedMergeRequestsJson L400-426 · decodeProjectLabelsJson L428-453 · decodeProjectMembersJson L454-465 · GitLabTemplateEntry L467-470 · decodeTemplateEntriesJson L472-485 · decodeTemplateJson L486-505 · ISSUE_AWARD_EMOJI_GRAPHQL_QUERY L506-516
-- `gitLabMergeRequestJson.test.ts` (1470)
-  listJson L25-38 · detailJson L40-51 · expectSuccess L53-1469
-- `gitLabMergeRequestJson.ts` (2330)
+- `gitLabMergeRequestJson.test.ts` (1520)
+  listJson L26-39 · detailJson L41-52 · expectSuccess L54-1519
+- `gitLabMergeRequestJson.ts` (2337)
   GitLabMergeRequestListItem L215-232 · GitLabMergeRequestDetail L234-261 · toActor L263-268 · toState L270-282 · toMergeability L284-296 · toLabels L298-311 · toChangedFiles L313-316 · toPipelineStatus L318-334 · toChecks L336-349 · PIPELINE_STAGES_GRAPHQL_QUERY L351-375 · decodePipelineStageChecksJson L457-515 · toListItem L517-547 · toDetail L549-596 · DecodeFailure L620 · GitLabProjectUsers L622-626 · GitLabMergeRequestListBatch L628-632 · decodeMergeRequestListJson L634-651 · decodeMergeRequestDetailJson L653-660 · GitLabTriggerJobChecks L662-671 · decodeTriggerJobChecksJson L672-696 · decodeViewerJson L698-703 · decodeProjectUsersJson L705-726 · decodeReferenceCandidatesJson L736-760 · decodeLabelNameJson L771-773 · GitLabProjectLabel L775-778 · GitLabProjectLabels L780-783 · decodeProjectLabelsJson L785-807 · decodeProjectMergeCapabilitiesJson L809-824 · GitLabDiffRefs L826-830 · GitLabDiscussions L832-839 · +55 more
 - `gitLabMergeRequests.ts` (182)
   NormalizedGitLabMergeRequestRecord L11-28 · normalizeGitLabMergeRequestState L63-74 · projectPathWithNamespace L76-91 · ownerLoginFromPathWithNamespace L93-96 · normalizeGitLabMergeRequestRecord L98-133 · withSourceProjectPath L135-146 · decodeGitLabMergeRequestListJson L152-171 · decodeGitLabMergeRequestJson L173-181

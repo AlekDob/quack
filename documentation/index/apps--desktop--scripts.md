@@ -20,7 +20,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   runDevElectronStartup L122-155 · startupCleanupPattern L157-167 · makeFakeClock L169-308
 - `ensure-electron-runtime.mjs` (221) — oxlint-disable-next-line t3code/no-global-process-runtime -- Standalone repair script has no Effect runtime.
   getPlatformPath L14-27 · ensureExecutable L29-33 · repairPathFile L35-44 · getRequiredRuntimePaths L46-65 · isMachO L67-77 · missingRuntimePaths L79-83 · invalidRuntimePaths L85-102 · runChecked L104-122 · installFromElectronCache L123-136 · downloadElectronRuntime L138-169 · resetRuntime L171-174 · ensureElectronRuntime L176-210 · setup L212-220
-- `i18n-generate.mjs` (16) — The gt CLI picks its commands from package.json, and gt-i18n alone gets no `generate`.
 - `main-process-bundle.test.mjs` (178)
 - `preview-preload-bundle.test.mjs` (71)
 - `start-electron.mjs` (34)

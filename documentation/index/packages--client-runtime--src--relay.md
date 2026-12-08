@@ -20,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `dpopProof.ts` (116) — RFC 9449 DPoP proofs for relay requests. Platforms supply the key: web keeps a
   DpopProofError L23-29 · DpopProofKey L30-33 · thumbprint L44-45 · createProof L47-69 · layerSigner L70-115
 - `errorPresentation.test.ts` (48)
-- `errorPresentation.ts` (185)
-  DPOP_CLOCK_HINT L12-17 · DPOP_UNKNOWN_HINT L18-20 · DPOP_RETRY_HINT L22 · dpopFailureHint L24-28 · dpopFailureText L30-37 · relayProtectedErrorText L38-133 · relayProtectedErrorMessage L135-143 · RELAY_GATEWAY_TIMEOUT_MESSAGE L144-146 · relayRequestFailureText L148-157 · relayRequestFailureDetail L159-168 · relayOfflineReasonMessage L170-184
+- `errorPresentation.ts` (156)
+  DPOP_CLOCK_HINT L12-17 · DPOP_UNKNOWN_HINT L18-20 · DPOP_RETRY_HINT L22 · dpopFailureHint L24-28 · dpopFailureText L30-37 · relayProtectedErrorText L38-104 · relayProtectedErrorMessage L106-114 · RELAY_GATEWAY_TIMEOUT_MESSAGE L115-117 · relayRequestFailureText L119-128 · relayRequestFailureDetail L130-139 · relayOfflineReasonMessage L141-155
 - `index.ts` (7)
 - `managedRelay.test.ts` (459)
   layerManagedRelayTest L15-34 · clerkToken L36-458

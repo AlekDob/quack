@@ -10,5 +10,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `vercel.ts` (74)
   channelCookie L15-24 · config L26-73
-- `vite.config.ts` (433)
-  resolveDevProxyTarget L169-197 · devCompressionPlugin L202-217 · chunkCycleGuardPlugin L218-241 · bundledDevStableNamesPlugin L242-256 · bootstrapTitlePlugin L257-276
+- `vite.config.ts` (540)
+  resolveDevProxyTarget L177-205 · devCompressionPlugin L210-225 · chunkCycleGuardPlugin L226-250 · dropUnreferencedAssetsPlugin L251-325 · wholeCjkFontsOnlyPlugin L327-340 · bundledDevStableNamesPlugin L341-355 · bootstrapTitlePlugin L356-375

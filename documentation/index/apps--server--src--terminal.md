@@ -12,14 +12,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Manager.metadata.test.ts` (189)
 - `Manager.startup.test.ts` (275) — @effect-diagnostics-next-line nodeBuiltinImport:off -- this test substitutes real stalled children for selecte
   fakePtyProcess L26-274
-- `Manager.test.ts` (3870)
-  FakePtyProcess L79-146 · FakePtyAdapter L148-192 · GatedPtyAdapter L211-228 · openInput L230-239 · CreateManagerOptions L246-272 · ManagerFixture L274-280 · retainedHistory L352-3869
-- `Manager.ts` (4322) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto digest is effectful; a sync hash keeps
+- `Manager.test.ts` (4089)
+  FakePtyProcess L83-150 · FakePtyAdapter L152-196 · GatedPtyAdapter L215-232 · openInput L234-243 · CreateManagerOptions L250-277 · ManagerFixture L279-285 · retainedHistory L358-4088
+- `Manager.ts` (4420) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto digest is effectful; a sync hash keeps
   TerminalSubprocessCheckError L153-173 · TerminalProcessSignalError L175-186 · TerminalCwdRecovery L188-190 · TerminalManager L192-273 · TerminalSubprocessInspectResult L275-279 · TerminalSubprocessInspector L281-286 · ShellCandidate L307-310 · TerminalStartInput L312-317 · TerminalSessionState L319-347 · TerminalGrid L349-354 · TerminalViewer L355-359 · PersistHistoryRequest L361-364 · PendingProcessEvent L366-368 · DrainProcessEventAction L370-388 · TerminalManagerState L390-393 · TerminalMetadataChange L395-399 · truncateTerminalWireLabel L401-404 · normalizeChildCommandName L406-421 · terminalWireLabel L423-431 · snapshot L433-455 · summary L457-471 · shouldPublishTerminalMetadataEvent L473-487 · terminalEventToAttachEvent L489-505 · isDuplicateAttachSnapshotEvent L507-517 · advanceEventSequence L519-527 · terminalActivityMark L529-531 · QuietTerminalSession L533-538 · cleanupProcessHandles L540-545 · enqueueProcessEvent L547-563 · defaultShellResolver L565-570 · +50 more
 - `NodePtyAdapter.test.ts` (313)
   makeNativeProcess L18-45 · preparePendingProcess L49-57
-- `NodePtyAdapter.ts` (384)
-  NodePtyModuleLoadError L14-25 · NodePtyCancelError L27-34 · NodePtyModuleLoader L36-38 · NodePtyModuleLoaderRef L44-47 · createWindowsInitialClearRewriter L187-232 · NodePtyProcess L234-313 · layer L383
+- `NodePtyAdapter.ts` (390)
+  NodePtyModuleLoadError L14-25 · NodePtyCancelError L27-34 · NodePtyModuleLoader L36-38 · NodePtyModuleLoaderRef L44-47 · createWindowsInitialClearRewriter L187-232 · NodePtyProcess L234-319 · layer L389
 - `OutputProtocol.test.ts` (422)
 - `OutputProtocol.ts` (266)
   Window L68-71 · withOutputWindow L73-141 · Listener L148-149 · Subscribe L150-153 · terminalOutputStream L155-265

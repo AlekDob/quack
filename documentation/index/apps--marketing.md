@@ -11,10 +11,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `astro.config.mjs` (27) — Astro loads env with an empty prefix, and under `vp run` Vite+'s loadEnv then reports every
 - `vercel.ts` (55) — One URL per page: `/download/` and `/download` both served 200 before, which splits ranking signals.
   config L3-54
-- `vite.config.ts` (16) — Astro reads astro.config.mjs. This file only configures `vp run` tasks.
+- `vite.config.ts` (21) — Astro reads astro.config.mjs. This file only configures `vp run` tasks.
 
 ## apps/marketing/scripts/
 
+- `copy-docs.mjs` (15) — apps/docs builds the user docs for t3.codes/docs; this deployment serves them.
 - `stage-install-scripts.mjs` (12)
 
 ## apps/marketing/src/
@@ -23,30 +24,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/marketing/src/i18n/
 
-- `de.ts` (104)
-  de L3-103
-- `en.ts` (108) — Source strings. Every other locale must provide the same shape (see `Messages`).
-  en L3-99 · Widen L101-105 · Messages L107
-- `es.ts` (101)
-  es L3-100
-- `fr.ts` (104)
-  fr L3-103
+- `de.ts` (105)
+  de L3-104
+- `en.ts` (109) — Source strings. Every other locale must provide the same shape (see `Messages`).
+  en L3-100 · Widen L102-106 · Messages L108
+- `es.ts` (102)
+  es L3-101
+- `fr.ts` (105)
+  fr L3-104
 - `index.ts` (27)
   messagesFor L26
-- `ja.ts` (104)
-  ja L3-103
-- `ko.ts` (100)
-  ko L3-99
+- `ja.ts` (105)
+  ja L3-104
+- `ko.ts` (101)
+  ko L3-100
 - `locales.ts` (53) — `code` is Astro's locale code and the BCP 47 tag for `<html lang>` and hreflang. `path` is the URL
   LOCALES L4-15 · Locale L17 · DEFAULT_LOCALE L19-21 · LOCALIZED_PATHS L22 · LocalizedPath L24 · isLocalizedPath L26-27 · localeInfo L29 · localizedHref L31-37 · localeStaticPaths L38-44 · templateParts L45-49 · fillTemplate L51-52
-- `pl.ts` (104) — Polish. Same shape as `en` (see `Messages`). `{name}` placeholders survive translation.
-  pl L4-103
-- `pt-BR.ts` (104)
-  ptBR L3-103
-- `ru.ts` (100)
-  ru L3-99
-- `zh.ts` (98)
-  zh L3-97
+- `pl.ts` (105) — Polish. Same shape as `en` (see `Messages`). `{name}` placeholders survive translation.
+  pl L4-104
+- `pt-BR.ts` (105)
+  ptBR L3-104
+- `ru.ts` (101)
+  ru L3-100
+- `zh.ts` (99)
+  zh L3-98
 
 ## apps/marketing/src/lib/
 
@@ -55,9 +56,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `platform.test.ts` (46) — Android user agents also contain "Linux".
 - `platform.ts` (23) — Mobile checks come first: Android user agents contain "Linux" and iOS
   Platform L3 · detectPlatform L5-16 · getMobileStoreUrl L18-22
-- `releases.test.ts` (19)
-- `releases.ts` (60) — GitHub's latest endpoint excludes prereleases; the newest nightly comes from the ordered release list.
-  RELEASES_URL L3 · NIGHTLY_RELEASES_URL L4 · ReleaseChannel L10 · ReleaseAsset L12-15 · Release L17-22 · cacheKey L24-26 · fetchJson L28-32 · fetchStable L34-36 · fetchNightly L38-45 · fetchLatestRelease L47-59
+- `releases.test.ts` (39)
+- `releases.ts` (65) — GitHub's latest endpoint excludes prereleases; the newest nightly comes from the ordered release list.
+  RELEASES_URL L3 · NIGHTLY_RELEASES_URL L4 · ReleaseChannel L10 · ReleaseAsset L12-15 · Release L17-22 · cacheKey L24-26 · fetchJson L28-32 · fetchStable L34-36 · fetchNightly L38-45 · fetchLatestRelease L47-64
 - `seo.ts` (80) — The canonical set of official properties. Search engines and AI answer engines read `sameAs`
   SITE_ORIGIN L3 · SITE_NAME L4 · SITE_TAGLINE L5-8 · OFFICIAL_PROFILES L9-14 · JsonLd L16 · absoluteUrl L22 · organizationJsonLd L24-31 · websiteJsonLd L33-39 · softwareJsonLd L41-55 · breadcrumbJsonLd L57-65 · jsonLdGraph L67-71 · STATIC_PAGES L72-79
 - `site.ts` (8)
@@ -69,8 +70,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/marketing/src/pages/
 
-- `llms.txt.ts` (32) — https://llmstxt.org: a plain index that tells AI agents which domain and links are official.
-  GET L7-31
+- `llms.txt.ts` (33) — https://llmstxt.org: a plain index that tells AI agents which domain and links are official.
+  GET L7-32
 - `sitemap.xml.ts` (43) — Each localized URL lists every translation plus x-default, as Google's sitemap hreflang format asks.
   GET L24-42
 

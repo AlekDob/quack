@@ -9,10 +9,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/terminal/ghostty/
 
 - `README.md` (20) — Ghostty web terminal
-- `core.test.ts` (685)
-  codepointView L27-684
-- `core.ts` (1423) — The pinned ABI measures max_scrollback in bytes despite its header saying lines.
-  GHOSTTY_CELL_WIDE L68-73 · GhosttyColor L75-79 · GhosttyTheme L81-87 · GhosttyCell L89-101 · GhosttyRow L103-108 · GhosttySnapshot L110-123 · GhosttySelectionRange L125-134 · GhosttyScrollbar L136-140 · GhosttyPointInput L142-146 · GhosttyMouseInput L148-167 · GhosttyMouseReport L170-173 · mouseReport L180-188 · encoderAxis L189-211 · blend L213-220 · sameColor L222-226 · ghosttyCellText L227-244 · GhosttyTerminalCore L246-1418 · ghosttyColorsEqual L1420-1422
+- `core.test.ts` (697)
+  codepointView L28-696
+- `core.ts` (1546) — Match Ghostty's default scrollback-limit.
+  GHOSTTY_CELL_WIDE L116-121 · GhosttyColor L123-127 · GhosttyTheme L129-135 · GhosttyCell L137-149 · GhosttyRow L151-156 · GhosttySnapshot L158-171 · GhosttySelectionRange L173-182 · GhosttyScrollbar L184-188 · GhosttyPointInput L190-194 · GhosttyMouseInput L196-215 · GhosttyMouseReport L218-221 · mouseReport L228-236 · encoderAxis L237-259 · blend L261-268 · sameColor L270-274 · ghosttyCellText L275-292 · GhosttyTerminalCore L294-1541 · ghosttyColorsEqual L1543-1545
 - `keyCodes.test.ts` (105)
 - `keyCodes.ts` (274) — This order mirrors GhosttyKey in ghostty/vt/key/event.h. The values are
   ghosttyKeyForCode L189-193 · ghosttyKeyForEvent L212-219 · GhosttyKeyboardLayoutMap L221-223 · loadGhosttyKeyboardLayoutMap L227-242 · ghosttyConsumedMods L243-250 · ghosttyUnshiftedCodepoint L252-273
@@ -20,10 +20,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   pixelsOffBackground L23-32 · isDarkAt L33-39 · scaledContext L40-48
 - `renderer.ts` (471)
   GhosttyCellMetrics L9-13 · GhosttyCellRange L15-18 · CellPoint L23 · PowerlineShape L24-29 · cssColor L49-51 · sameTextStyle L53-64 · drawPowerlineShape L65-116 · ghosttyTextRunEnd L118-137 · isWideGlyph L138-143 · fillGhosttyRunText L144-186 · fillCellDecorations L187-201 · fontForCell L203-207 · measureGhosttyCell L209-226 · terminalGridSize L228-238 · renderGhosttySnapshot L240-470
-- `runtime.ts` (247)
-  WasmFunction L4 · TypeField L6-10 · TypeLayout L12-16 · TypeLayouts L18 · GhosttyRuntime L22-236 · loadGhosttyRuntime L240-246
-- `runtimeAbi.test.ts` (93)
-  WasmFunction L7 · decodeWasmDataUrl L9-92
+- `runtime.ts` (260)
+  WasmFunction L4 · TypeField L6-10 · TypeLayout L12-17 · TypeLayouts L19 · GhosttyRuntime L26-249 · loadGhosttyRuntime L253-259
+- `runtimeAbi.test.ts` (88)
+  WasmFunction L7 · decodeWasmDataUrl L9-87
 - `surface.test.ts` (1247)
-- `surface.ts` (2380)
-  GhosttyTerminalFont L54-57 · ensureTerminalSymbolsFont L61-70 · quoteTerminalFontFamilies L72-84 · uncheckedTerminalFontFamily L86-91 · terminalFontFamily L93-100 · loadTerminalFontFamily L102-121 · terminalFontSize L123-126 · shouldBlinkTerminalCursor L128-135 · terminalContentOriginY L137-147 · TerminalScrollbarGeometry L149-153 · terminalScrollbarGeometry L155-174 · terminalScrollbarOffsetAtPointer L176-188 · terminalGridCellAt L190-210 · terminalCellText L212-217 · terminalRowText L219-222 · terminalColumnOffset L224-231 · TerminalLinkWithRange L233-238 · isSameTerminalLink L240-252 · terminalColumnAtOffset L254-260 · terminalLinkAtPositionWithRange L262-333 · isTerminalCopyShortcut L335-347 · primeTerminalCopyInput L348-355 · clearPrimedTerminalCopyInput L357-364 · applyTerminalCopyEvent L366-375 · isTerminalPasteShortcut L377-389 · isMiddleClickPastePlatform L390-392 · isTerminalCompositionCommitInput L394-400 · isTerminalCompositionKey L402-407 · isTerminalAltGraphText L409-411 · shouldReportTerminalMouse L413-420 · +14 more
+- `surface.ts` (2384)
+  GhosttyTerminalFont L53-56 · ensureTerminalSymbolsFont L60-69 · quoteTerminalFontFamilies L71-83 · uncheckedTerminalFontFamily L85-90 · terminalFontFamily L92-99 · loadTerminalFontFamily L101-120 · terminalFontSize L122-125 · shouldBlinkTerminalCursor L127-134 · terminalContentOriginY L136-146 · TerminalScrollbarGeometry L148-152 · terminalScrollbarGeometry L154-173 · terminalScrollbarOffsetAtPointer L175-187 · terminalGridCellAt L189-209 · terminalCellText L211-216 · terminalRowText L218-221 · terminalColumnOffset L223-230 · TerminalLinkWithRange L232-237 · isSameTerminalLink L239-251 · terminalColumnAtOffset L253-259 · terminalLinkAtPositionWithRange L261-332 · isTerminalCopyShortcut L334-346 · primeTerminalCopyInput L347-354 · clearPrimedTerminalCopyInput L356-363 · applyTerminalCopyEvent L365-374 · isTerminalPasteShortcut L376-388 · isMiddleClickPastePlatform L389-391 · isTerminalCompositionCommitInput L393-399 · isTerminalCompositionKey L401-406 · isTerminalAltGraphText L408-410 · shouldReportTerminalMouse L412-419 · +14 more

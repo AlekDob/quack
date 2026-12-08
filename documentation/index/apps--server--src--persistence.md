@@ -28,8 +28,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `IssueTrackerBindings.ts` (191)
   IssueTrackerBindingsRepository L37-76 · toSqlOrDecodeError L80-85 · layer L190
 - `Migrations.test.ts` (273)
-- `Migrations.ts` (418)
-  migrationManifest L259 · skippedV2Migrations L272-290 · hasPendingMigrations L318-332 · RunMigrationsOptions L336-338 · runMigrations L340-417
+- `Migrations.ts` (432)
+  migrationManifest L273 · skippedV2Migrations L286-304 · hasPendingMigrations L332-346 · RunMigrationsOptions L350-352 · runMigrations L354-431
 - `OrchestrationCommandReceipts.ts` (170)
   OrchestrationCommandReceipt L16-25 · OrchestrationCommandReceipt L26 · GetByCommandIdInput L28-30 · GetByCommandIdInput L31 · OrchestrationCommandReceiptRepository L33-51 · layer L166-169
 - `OrchestrationEventStore.sequence.test.ts` (208)
@@ -52,7 +52,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `initializeV2Database.test.ts` (217) — @effect-diagnostics nodeBuiltinImport:off
 - `initializeV2Database.ts` (107)
   V2DatabaseImportError L8-15 · initializeV2Database L61-106
-- `reconcileV2PreviewMigration.test.ts` (264)
+- `reconcileV2PreviewMigration.test.ts` (278)
 - `reconcileV2PreviewMigration.ts` (84) — Previews used V2 ids 53/54; preserve their schema and import progress while reserving main's ids.
   MigrationRow L8-10 · v2PreviewId L11-27 · reconciledV2PreviewHistory L28-43 · reconcileV2PreviewMigration L45-83
 
@@ -211,6 +211,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `119_WorkflowRunSubject.ts` (21) — The one thing a run declares it is about. Kind and key find runs of a subject, the url finds
 - `120_PeerLinkReachabilityErrors.test.ts` (55)
 - `120_PeerLinkReachabilityErrors.ts` (18) — Calls used to store a peer not answering as the link's last error, which
+- `121_AgentFeedbackErrorCode.ts` (11) — The failed tool call an unprompted report follows. With the subject it names the problem, so
+- `122_WorkflowOpenedRunReceipts.ts` (14)
+- `123_WorkflowRunTagIndex.ts` (13) — tags_json sits after the large input_json in each row, so filtering a status by tag read every
+- `124_PullRequestThreadIndex.ts` (16) — ProjectionStore.getThreadsWithPullRequests walks this instead of parsing every thread's
+- `125_WorkflowRunReferenceLookup.ts` (15) — Runs are found by the issues and pull requests they touched, by key or by web address.
+- `126_ScheduledTaskPendingOutcome.ts` (10) — The dispatched turn a scheduled run still waits on, so a restart can resume watching it.
+- `127_ScheduledRunPromptIndex.ts` (13)
 - `legacyThreadPullRequestKey.ts` (110) — Frozen for migrations 050 and 064: the change request URL parsing and key normalization they
   FrozenLink L8-13 · canonicalRepositoryKey L15-25 · isHostOf L27-29 · claim L31-37 · parseChangeRequestUrl L39-72 · normalizeThreadPullRequestKey L74-86 · legacyThreadPullRequestKey L88-109
 

@@ -8,17 +8,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-core/src/server/
 
-- `IssueTracker.ts` (246) — The port every issue tracker implements. A tracker hands back the neutral contract types and
-  IssueTrackerError L37-63 · IssueScopeTarget L64-68 · IssueTarget L70-75 · TrackerIssueSummary L76 · TrackerIssueLink L77 · TrackerIssuePage L79-83 · TrackerIssueDetail L85-103 · IssueInvolvementFilter L104-106 · IssueTrackerApi L108-212 · IssueTrackerCredential L213-223 · StandaloneIssueTrackerApi L224-241 · isStandaloneIssueTracker L243-245
+- `IssueTracker.ts` (248) — The port every issue tracker implements. A tracker hands back the neutral contract types and
+  IssueTrackerError L37-63 · IssueScopeTarget L64-68 · IssueTarget L70-75 · TrackerIssueSummary L76 · TrackerIssueLink L77 · TrackerIssuePage L79-83 · TrackerIssueDetail L85-105 · IssueInvolvementFilter L106-108 · IssueTrackerApi L110-214 · IssueTrackerCredential L215-225 · StandaloneIssueTrackerApi L226-243 · isStandaloneIssueTracker L245-247
 - `IssueTrackerHost.ts` (73) — What a standalone tracker package may ask of the server it runs in: the credential the user
   IssueTrackerHost L12-27 · IssueTrackerAccount L28-33 · asIssueTrackerAccount L34-72
-- `PullRequestProvider.ts` (720)
-  PullRequestProviderError L48-74 · ProviderChangeRequestWatchFingerprint L76-81 · PullRequestProviderFailure L83-87 · ProviderChangeRequest L89-114 · ProviderChangeRequestSummary L116-141 · ProviderChangeRequestStackLayer L143-150 · ProviderChangeRequestStack L152-158 · ProviderChangeRequestPage L160-172 · ProviderListCursor L174-186 · ProviderAcrossListCursor L187-189 · ProviderRepositoryNumber L191-194 · ProviderBatchedChangeRequest L196-198 · ProviderBatchedChangeRequestPage L200-210 · ProviderCheckReference L211-216 · ProviderCheck L218 · ProviderCheckLog L220-227 · ProviderCheckRerun L229-235 · gitHubActionsJobId L236-245 · tailLogLines L249-258 · ProviderChangeRequestStat L260-265 · ProviderChangeRequestDetail L267-286 · ProviderChangeRequestActivity L288-299 · ProviderDiffSlice L301-308 · ProviderDiffFileContents L310-313 · ProviderDiffFilePaths L315-318 · ProviderFilesViewed L320-324 · ProviderFileStats L326-340 · ProviderFileRevisions L341-345 · ProviderFilterOptionPage L347-350 · ProviderRepositoryRef L352-356 · +1 more
+- `PullRequestProvider.test.ts` (12)
+- `PullRequestProvider.ts` (721)
+  PullRequestProviderError L48-74 · ProviderChangeRequestWatchFingerprint L76-81 · PullRequestProviderFailure L83-87 · ProviderChangeRequest L89-114 · ProviderChangeRequestSummary L116-141 · ProviderChangeRequestStackLayer L143-150 · ProviderChangeRequestStack L152-158 · ProviderChangeRequestPage L160-172 · ProviderListCursor L174-186 · ProviderAcrossListCursor L187-189 · ProviderRepositoryNumber L191-194 · ProviderBatchedChangeRequest L196-198 · ProviderBatchedChangeRequestPage L200-210 · ProviderCheckReference L211-216 · ProviderCheck L218 · ProviderCheckLog L220-227 · ProviderCheckRerun L229-235 · gitHubActionsJobId L236-245 · tailLogLines L249-259 · ProviderChangeRequestStat L261-266 · ProviderChangeRequestDetail L268-287 · ProviderChangeRequestActivity L289-300 · ProviderDiffSlice L302-309 · ProviderDiffFileContents L311-314 · ProviderDiffFilePaths L316-319 · ProviderFilesViewed L321-325 · ProviderFileStats L327-341 · ProviderFileRevisions L342-346 · ProviderFilterOptionPage L348-351 · ProviderRepositoryRef L353-357 · +1 more
 - `SourceControlHost.ts` (144)
   SourceControlProcessInput L16-42 · SourceControlProcessOutput L44-52 · SourceControlGitOutput L54-57 · SourceControlGitRemoteBranch L59-63 · SourceControlHost L65-143
-- `SourceControlProvider.test.ts` (32)
-- `SourceControlProvider.ts` (248)
-  SourceControlLinkSubject L15-20 · ResolveSourceControlLink L21-24 · SourceControlProviderContext L26-31 · SourceControlRefSelector L33-37 · userFacingSourceControlDetail L45-52 · repositoryNotFoundDetail L54-56 · transportSafeSourceControlErrorValue L58-77 · parseSourceControlOwnerRef L79-86 · normalizeSourceBranch L88-90 · sourceBranch L92-97 · sourceControlRefFromInput L99-104 · repositoryPathFromRemoteUrl L106-119 · SourceControlProvider L121-247
+- `SourceControlProvider.test.ts` (51)
+- `SourceControlProvider.ts` (258)
+  SourceControlLinkSubject L15-20 · ResolveSourceControlLink L21-24 · SourceControlProviderContext L26-31 · SourceControlRefSelector L33-37 · userFacingSourceControlDetail L45-52 · repositoryNotFoundDetail L54-56 · transportSafeSourceControlErrorValue L58-87 · parseSourceControlOwnerRef L89-96 · normalizeSourceBranch L98-100 · sourceBranch L102-107 · sourceControlRefFromInput L109-114 · repositoryPathFromRemoteUrl L116-129 · SourceControlProvider L131-257
 - `SourceControlRateLimit.test.ts` (102)
 - `SourceControlRateLimit.ts` (178)
   CredentialScope L16-23 · Interactive L24-27 · RateLimitKey L29-32 · RateLimitLease L34-36 · RateLimitEntry L38-42 · SourceControlRateLimitPausedError L44-59 · SourceControlRateLimit L61-73 · normalizedKey L75-77 · fallbackCooldownMs L79-84 · retryAtFromHeader L86-98 · make L99-175 · layer L177
@@ -30,7 +31,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SourceControlAuthProbeInput L23-27 · SourceControlUnknownRemoteRefinementInput L29-33 · SourceControlDiscoverySpecBase L35-39 · SourceControlCliDiscoverySpec L41-64 · SourceControlApiDiscoverySpec L66-69 · SourceControlManagedCliDiscoverySpec L71-79 · SourceControlProviderDiscoverySpec L81-84 · SourceControlCliRemoteRefinementSpec L86-88 · probeTimeoutMs L94-96 · DiscoveryProbeResult L98-106 · firstNonEmptyLine L108-114 · detailFromCause L116-121 · authAccount L123-126 · authHost L128-131 · authDetail L133-136 · providerAuth L138-150 · unknownAuth L152-154 · combinedAuthOutput L156-164 · sanitizedAuthLines L166-175 · firstSafeAuthLine L177-179 · parseCliHost L181-185 · matchFirst L187-194 · isCliRemoteRefinementSpec L196-200 · isExecutableOnPath L206-212 · probeCli L214-258 · probeSourceControlProvider L260-357 · isMissingExecutable L362-372 · probeFailureHint L398-409 · failedProbeHint L411-427 · UnknownRemoteUnanswered L429-432 · +3 more
 - `driver.ts` (114)
   SourceControlMediaRequest L25-34 · SourceControlSignIn L35-51 · SourceControlDriverInstance L53-78 · SourceControlDriverServices L79-85 · SourceControlDriver L87-100 · defineSourceControlDriver L102-108 · withOwnServices L109-113
-- `mergeMessage.test.ts` (88)
+- `mergeMessage.test.ts` (114)
 - `mergeMessage.ts` (69)
   isAgentAuthor L16-28 · removeAgentCredits L30-68
 - `pullRequestChecks.test.ts` (220)
@@ -44,5 +45,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `definition.ts` (994)
   ChangeRequestLink L28-39 · IssueLink L40-46 · ParsedChangeRequestUrl L48-51 · CommitLink L53-58 · CommitUrlInput L60-62 · ChangeRequestTerminology L64-70 · ChangeRequestUrlInput L72-79 · ChangeRequestProjectIdentity L81-84 · ChangeRequestHostIdentity L86-93 · RepositorySelectorIdentity L95-98 · IssueScopeIdentity L100-103 · IssueBinding L104-110 · GitRemoteHost L111-118 · ChangeRequestCheckoutInput L120-127 · SourceControlMediaUrl L128-137 · ReferenceAutolink L139-152 · SourceControlIcon L153-158 · SourceControlIconGradient L160-175 · SourceControlIconPaint L176 · SourceControlIconPath L178-188 · isMonochromeSourceControlIcon L189-201 · SourceControlHostCredentials L202-221 · SourceControlAppSignIn L222-230 · SourceControlHostName L232-234 · HostAccountChoice L236-239 · HostAccountChoice L240-242 · hostCredentialSettingsFields L243-259 · HostCredentialSettings L261 · HostCredentialSettings L262-267 · SourceControlDefinition L268-408 · +29 more
-- `threadPullRequests.ts` (390)
-  ThreadPullRequestKeySource L12-15 · isOpen L17-19 · latestUpdatedAt L21-25 · ThreadCurrentPullRequest L27-33 · layersFromTop L35-42 · ThreadPullRequestChain L44-49 · ThreadPullRequestBadge L51-64 · makeThreadPullRequests L65-355 · PullRequestListLine L357-362 · chainKeyOf L364-367 · pullRequestListLines L369-389
+- `threadPullRequests.ts` (496)
+  ThreadPullRequestKeySource L12-15 · isOpen L17-19 · latestUpdatedAt L21-25 · linkedAtMs L27-30 · maxTimestamp L32-42 · ThreadCurrentPullRequest L44-50 · layersFromTop L52-60 · ThreadPullRequestChain L62-67 · ThreadPullRequestBadge L69-82 · makeThreadPullRequests L83-450 · PullRequestListLine L452-457 · chainKeyOf L459-462 · pullRequestListLines L469-495

@@ -28,16 +28,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `no-em-dash-copy.ts` (32) — Comments are not product copy, so only string and JSX text nodes are checked.
 - `no-frame-waits-in-browser-tests.test.ts` (97)
 - `no-frame-waits-in-browser-tests.ts` (151)
-- `no-global-process-runtime.test.ts` (95)
-- `no-global-process-runtime.ts` (126)
+- `no-global-process-runtime.test.ts` (115)
+- `no-global-process-runtime.ts` (142)
 - `no-hermes-unsupported-apis.test.ts` (80)
 - `no-hermes-unsupported-apis.ts` (69)
   memberName L25-32 · globalApiPath L34-68
 - `no-hookless-use-function.test.ts` (49)
 - `no-hookless-use-function.ts` (76) — Bare `use` is React 19's `use(promise | context)`, which is a hook call too.
   FunctionNode L7 · isFunctionNode L9-15 · isHookCallee L17-26 · callsHook L27-75
-- `no-inline-schema-compile.test.ts` (84)
-- `no-inline-schema-compile.ts` (153)
+- `no-inline-schema-compile.test.ts` (107)
+- `no-inline-schema-compile.ts` (181)
+  IsSchemaNamespace L37
 - `no-layout-command-approval-writes.test.ts` (36)
 - `no-layout-command-approval-writes.ts` (40)
 - `no-low-value-comments.ts` (141) — `regression: #123` and `quarantine: #123` test markers exist to carry the number.

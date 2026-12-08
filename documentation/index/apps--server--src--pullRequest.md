@@ -13,18 +13,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PullRequestReadCache.test.ts` (274)
 - `PullRequestReadCache.ts` (266)
   ReadError L40 · Read L47-71 · PullRequestReadCache L73-83 · make L85-208 · pruneExpiredEntryFiles L209-235 · layer L237-265
-- `PullRequestReviewGuideService.test.ts` (663)
+- `PullRequestReviewGuideService.test.ts` (712)
   Repositories L230-233
-- `PullRequestReviewGuideService.ts` (539)
-  PullRequestReviewGuideService L44-57 · layer L538
-- `PullRequestService.test.ts` (5762)
-  project L46-79 · changeRequest L81-99 · hostedChangeRequest L101-272 · unusable L274-281 · makeService L324-651 · batchedChangeRequest L653-4666
-- `PullRequestService.ts` (4357)
-  PullRequestMergeEvent L107-109 · PullRequestReading L111-114 · supersedesReading L116-123 · PullRequestError L170 · CredentialRef L177 · PullRequestService L179-328 · SupportedProject L361-371 · WorkspaceProjects L373-385 · RepositoryBatch L391-397 · ListCursor L399-401 · parseListCursor L406-416 · listCursorKey L418-422 · nextListCursor L423-435 · listCursorAt L437-450 · isProviderUnusable L452-454 · UnavailableRequirementOf L456-458 · unavailableRequirement L460-467 · providerDetail L469-475 · toPullRequestErrorWith L477-497 · withRateLimitBackoff L499-696 · rankFilterOptions L704-746 · httpRemoteHost L752-763 · isHeadSha L764-769 · make L775-4354 · layer L4356
-- `PullRequestWatchService.test.ts` (318)
-  makeProject L32-56 · makeThread L58-76 · makeLink L78-108 · HarnessOptions L110-116
-- `PullRequestWatchService.ts` (192)
-  PullRequestWatchFailedError L29-36 · PullRequestWatchFromSubagentError L38-45 · PullRequestWatchThreadNotFoundError L47-54 · PullRequestWatchService L56-80 · layer L191
+- `PullRequestReviewGuideService.ts` (542)
+  PullRequestReviewGuideService L45-58 · layer L541
+- `PullRequestService.test.ts` (6012)
+  project L46-79 · changeRequest L81-99 · hostedChangeRequest L101-272 · unusable L274-281 · makeService L324-651 · batchedChangeRequest L653-4916
+- `PullRequestService.ts` (4390)
+  PullRequestMergeEvent L108-110 · PullRequestReading L112-115 · supersedesReading L117-124 · PullRequestError L171 · CredentialRef L178 · PullRequestService L180-329 · SupportedProject L362-372 · WorkspaceProjects L374-386 · RepositoryBatch L392-398 · ListCursor L400-402 · parseListCursor L407-417 · listCursorKey L419-423 · nextListCursor L424-436 · listCursorAt L438-451 · isProviderUnusable L453-455 · UnavailableRequirementOf L457-459 · unavailableRequirement L461-468 · providerDetail L470-481 · mayHaveWritten L482-487 · toPullRequestErrorWith L489-509 · withRateLimitBackoff L511-708 · rankFilterOptions L716-760 · httpRemoteHost L766-777 · isHeadSha L778-783 · make L789-4387 · layer L4389
+- `PullRequestWatchService.test.ts` (375)
+  makeProject L34-58 · makeThread L60-78 · makeLink L80-110 · HarnessOptions L112-125
+- `PullRequestWatchService.ts` (236)
+  PullRequestWatchFailedError L30-37 · PullRequestWatchFromSubagentError L39-46 · PullRequestWatchThreadNotFoundError L48-55 · PullRequestWatchService L57-81 · layer L235
 - `http.ts` (25) — Large patches benefit from HTTP compression and flow control.
   layer L10-24
 - `linkedThreads.test.ts` (360)
@@ -34,7 +34,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   toChangeBreakdown L5-8
 - `pullRequestReviewGuideInput.ts` (46)
   oneLine L7-17 · settledReviewSummary L19-30 · reviewGuideInputFromPullRequest L32-45
-- `pullRequestReviewGuideNormalize.test.ts` (267)
+- `pullRequestReviewGuideNormalize.test.ts` (317)
 - `pullRequestReviewGuideNormalize.ts` (180)
   LineRange L7-10 · FileHunks L12-15 · ReviewGuideChange L17-20 · HUNK_HEADER L22 · headerPath L33-39 · parseReviewGuideChange L41-70 · clampExcerpt L72-85 · mergeExcerpts L87-118 · normalizeReviewGuide L122-179
 - `pullRequestReviewPosition.test.ts` (56)

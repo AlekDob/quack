@@ -10,7 +10,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `markdownText.ts` (86)
   replaceDirectives L17-47 · inlineDirectiveMarkdown L48-59 · renderCodexInlineDirectivesAsMarkdown L61-65 · renderCodexDirectivesForCopy L66-76 · decodeMarkdownLinkEscapes L77-85
-- `wordsHast.test.ts` (633)
-- `wordsHast.ts` (1459)
-  MarkdownExtensions L29-55 · WordsHastOptions L57-67 · RenderOptions L101 · renderToHtml L111-119 · properties L123-144 · Tokenized L146-155 · tokenize L156-256 · parse L266-298 · openParagraph L299-308 · normalizeRawTables L309-322 · sanitizeMath L373-395 · Walk L397-411 · utf16Offsets L412-423 · directiveAttributes L436-451 · codexDirective L452-491 · stripPositions L495-504 · recoverIndentedCode L505-562 · isLooseList L563-578 · keepListNumbers L582-595 · linkText L604-635 · transform L637-779 · imageOwnsLine L780-790 · trailingImagesStart L796-804 · breakLines L806-892 · mathWrapper L903-922 · restoreMath L924-934 · InsightSource L945-958 · insightSource L959-1056 · restorePositions L1057-1070 · flattenPreview L1084-1160 · +12 more
+- `wordsHast.test.ts` (759)
+- `wordsHast.ts` (1560)
+  MarkdownExtensions L29-55 · WordsHastOptions L57-67 · RenderOptions L102 · renderToHtml L112-120 · properties L124-145 · Tokenized L147-156 · tokenize L157-257 · parse L267-299 · openParagraph L300-309 · normalizeRawTables L310-336 · sanitizeMath L387-409 · Walk L411-425 · utf16Offsets L426-437 · directiveAttributes L450-465 · codexDirective L466-505 · stripPositions L509-518 · recoverIndentedCode L519-576 · isLooseList L577-592 · keepListNumbers L596-609 · linkText L618-649 · transform L651-793 · imageOwnsLine L794-804 · trailingImagesStart L810-818 · breakLines L820-906 · mathWrapper L917-938 · restoreMath L940-950 · InsightSource L961-974 · insightSource L975-1081 · restorePositions L1082-1095 · flattenPreview L1109-1185 · +14 more
 - `wordsWasm.d.ts` (5)

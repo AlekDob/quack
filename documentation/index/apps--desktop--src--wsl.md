@@ -12,7 +12,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeStubInstance L20-35
 - `DesktopWslBackend.ts` (222)
   WSL_INSTANCE_ID_PREFIX L18 · DesktopWslBackend L22-31 · layer L59-221
-- `DesktopWslEnvironment.test.ts` (703) — @effect-diagnostics nodeBuiltinImport:off - the executed suite runs the generated install script through a rea
+- `DesktopWslEnvironment.test.ts` (715) — @effect-diagnostics nodeBuiltinImport:off - the executed suite runs the generated install script through a rea
 - `DesktopWslEnvironment.ts` (1359)
   EnsureWslNodePtyOptions L37-40 · WslRuntimeArchive L42-46 · PrepareWslRuntimeResult L48-56 · EnsureWslNodePtyResult L58-70 · ProbeWslRuntimeResult L72-81 · DesktopWslDistroListError L83-90 · DesktopWslEnvironment L94-127 · ShellResult L146-151 · buildWslRuntimeInstallScript L280-382 · buildWslRuntimePruneScript L385-433 · parseWslRuntimeRoot L443-444 · buildWslRuntimeProbeScript L491-492 · ToolchainReport L514-517 · parseResolvedPath L555-563 · parseT3Home L564-565 · WslRuntimeInstallOutcome L797-799 · windowsToWslPathImpl L1017-1050 · makeIsAvailable L1162-1187 · DesktopWslEnvironmentTestStub L1189-1212 · layerTest L1214-1274 · layer L1276-1358
 - `DesktopWslServerTree.test.ts` (356) — Electron's asar-aware fs accepts a plain server.asar directory under Node for extraction checks.

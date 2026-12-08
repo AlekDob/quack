@@ -8,32 +8,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/provider-acp/src/server/
 
-- `AcpSessionRuntime.ts` (3270) — @effect-diagnostics nodeBuiltinImport:off
-  AcpToolCallTrackedState L59-63 · formatConfigOptionValue L65-67 · AcpSessionEventStreamBarrier L69-72 · AcpSessionRuntimeEvent L74-86 · AcpSpawnInput L97-107 · AcpSessionRuntimeOptions L111-178 · AcpSessionRequestLogEvent L180-186 · AcpProcessGroupTerminationError L188-200 · AcpPosixProcessIdentity L204-212 · AcpPosixProcessTreeController L214-220 · AcpLinuxCgroupLease L222-230 · AcpLinuxCgroupController L232-234 · AcpPosixOwnershipRoot L236-239 · decodeMountInfoPath L241-245 · parseUnifiedCgroupPath L247-250 · isSafeCgroupPath L252-258 · parseCgroup2Mounts L260-275 · wrapCommandForLinuxCgroup L277-308 · resolveLinuxCgroupTargetCommand L310-339 · SweepStaleLinuxCgroupSiblingsOptions L343-348 · defaultCgroupOwnerIsAlive L350-357 · defaultReadCgroupPopulated L359-364 · sweepStaleLinuxCgroupSiblings L366-390 · tryCreateLinuxCgroupLease L392-459 · makeLinuxCgroupController L461-490 · terminateLinuxCgroupLease L495-554 · signalLinuxCgroupRootTerm L556-568 · readLinuxProcessIdentity L570-606 · posixProcessIsZombie L607-609 · readLinuxChildPids L611-633 · +28 more
+- `AcpSessionRuntime.ts` (3275) — @effect-diagnostics nodeBuiltinImport:off
+  AcpToolCallTrackedState L59-63 · formatConfigOptionValue L65-67 · AcpSessionEventStreamBarrier L69-72 · AcpSessionRuntimeEvent L74-86 · AcpSpawnInput L97-107 · AcpSessionRuntimeOptions L111-180 · AcpSessionRequestLogEvent L182-188 · AcpProcessGroupTerminationError L190-202 · AcpPosixProcessIdentity L206-214 · AcpPosixProcessTreeController L216-222 · AcpLinuxCgroupLease L224-232 · AcpLinuxCgroupController L234-236 · AcpPosixOwnershipRoot L238-241 · decodeMountInfoPath L243-247 · parseUnifiedCgroupPath L249-252 · isSafeCgroupPath L254-260 · parseCgroup2Mounts L262-277 · wrapCommandForLinuxCgroup L279-310 · resolveLinuxCgroupTargetCommand L312-341 · SweepStaleLinuxCgroupSiblingsOptions L345-350 · defaultCgroupOwnerIsAlive L352-359 · defaultReadCgroupPopulated L361-366 · sweepStaleLinuxCgroupSiblings L368-392 · tryCreateLinuxCgroupLease L394-461 · makeLinuxCgroupController L463-492 · terminateLinuxCgroupLease L497-556 · signalLinuxCgroupRootTerm L558-570 · readLinuxProcessIdentity L572-608 · posixProcessIsZombie L609-611 · readLinuxChildPids L613-635 · +28 more
 - `adapter.test.ts` (27)
-- `adapter.ts` (12439) — large file, probably generated
+- `adapter.ts` (12786) — large file, probably generated
 - `clientPolicy.test.ts` (627) — @effect-diagnostics nodeBuiltinImport:off
   permissionRequest L20-626
 - `clientPolicy.ts` (370) — @effect-diagnostics nodeBuiltinImport:off
   AcpRuntimePolicy L7-13 · AcpPermissionDisposition L15 · unknownRecord L17-23 · resolveAcpPermissionPath L24-29 · acpPathIsWithinRoot L31-41 · acpCanonicalPathForContainment L42-75 · AcpChangedPaths L76-78 · acpCheckablePath L87-97 · mergeAcpChangedPaths L98-109 · ACP_RAW_INPUT_PATH_KEYS L110-116 · acpChangedPathsOfToolCall L117-183 · AcpPolicyOperation L185-188 · acpPolicyRequiresApproval L190-194 · isAcpReadKind L196-200 · acpReadDisposition L201-214 · acpMutationStaysInWorkspace L215-255 · acpOperationDisposition L257-303 · isAcpMutationKind L305-307 · acpPermissionDisposition L309-317 · acpMcpToolApprovalElicitationDisposition L319-333 · acpClientExecuteDisposition L335-339 · AcpApprovalGrantInput L341-346 · AcpClientPolicyGrants L348-353 · makeAcpClientPolicyGrants L354-369
-- `clientTerminals.test.ts` (534)
+- `clientTerminals.test.ts` (540)
 - `clientTerminals.ts` (479)
   OutputBufferState L33-38 · trimOutputStart L40-55 · appendOutput L57-62 · readOutput L64-75 · terminalExitSignal L77-82 · AcpTerminalOutputSnapshot L84-88 · ManagedAcpTerminal L90-100 · AcpClientTerminals L102-125 · AcpClientTerminalsOptions L127-136 · acpTerminalCommand L138-166 · mergeEnvironments L167-178 · makeAcpClientTerminals L180-452 · resolveEmbeddedTerminalContent L454-478
-- `elicitationForm.test.ts` (273)
-- `elicitationForm.ts` (313)
-  Field L9-19 · Option L21-23 · ElicitationQuestionForm L24-29 · ElicitationForm L31-41 · text L43-47 · choiceOptions L48-55 · enumOptions L57-80 · titledOption L81-87 · parseField L89-140 · optionValue L142-144 · typedAnswer L146-185 · requiredIds L187-198 · withOptionalChoices L199-226 · parseElicitationForm L227-312
-- `mcpOverAcpBridge.test.ts` (260)
-- `mcpOverAcpBridge.ts` (299) — @effect-diagnostics globalJsonInEffect:off
-  JsonRpcEnvelope L20-25 · Connection L27-32 · AcpMcpOverAcpError L34-37 · protocolVersionOf L54-59 · errorMessage L61-69 · AcpMcpOverAcpBridgeOptions L71-77 · AcpMcpOverAcpBridge L79-95 · makeAcpMcpOverAcpBridge L97-298
+- `elicitationForm.test.ts` (400)
+- `elicitationForm.ts` (342)
+  Field L9-19 · Option L21-23 · ElicitationQuestionForm L24-29 · ElicitationForm L31-41 · text L43-47 · choiceOptions L48-55 · hasDistinctLabels L57-59 · quotedLabel L61-67 · distinctLabels L68-76 · enumOptions L78-101 · titledOption L102-107 · parseField L109-161 · optionValue L163-165 · typedAnswer L167-209 · requiredIds L211-222 · withOptionalChoices L223-250 · parseElicitationForm L251-341
+- `mcpOverAcpBridge.test.ts` (314)
+- `mcpOverAcpBridge.ts` (300) — @effect-diagnostics globalJsonInEffect:off
+  JsonRpcEnvelope L20-25 · Connection L27-32 · AcpMcpOverAcpError L34-37 · protocolVersionOf L54-59 · errorMessage L61-69 · AcpMcpOverAcpBridgeOptions L71-77 · AcpMcpOverAcpBridge L79-95 · makeAcpMcpOverAcpBridge L97-299
 - `nativeLogging.test.ts` (81)
 - `nativeLogging.ts` (77)
   formatRequestLogPayload L15-28 · makeAcpNativeLoggerFactory L30-76
 - `runtimeModel.test.ts` (2121)
 - `runtimeModel.ts` (1875)
   isRecord L25-29 · AcpSessionMode L33-37 · AcpSessionModeState L39-42 · AcpToolCallState L44-57 · AcpAgentTerminalState L59-67 · AcpAgentTerminalUpdate L69-74 · MAX_AGENT_TERMINAL_OUTPUT_CHARS L75-76 · isBase64DataCode L81-89 · decodeBase64TerminalFrame L91-110 · trailingIncompleteUtf8Start L112-129 · decodeTerminalOutputChunk L131-145 · appendTerminalOutput L146-163 · applyAcpAgentTerminalUpdate L165-227 · AcpPlanUpdate L229-242 · AcpPermissionRequest L244-248 · AcpParsedSessionEvent L250-316 · acpContentBlockDisplayText L330-365 · sanitizeAcpToolCallContent L367-404 · AcpSessionSetupResponse L406-410 · AcpToolCallUpdate L412-415 · AcpSelectConfigOption L417-422 · findModelConfigOption L423-430 · extractModelConfigId L432-434 · findSessionConfigOption L436-448 · collectSessionConfigOptionValues L450-459 · parseSessionModeState L461-507 · normalizePlanStepStatus L509-523 · normalizeToolCallStatus L525-545 · normalizeCommandValue L546-563 · extractCommandFromTitle L565-572 · +46 more
-- `sessionConfig.test.ts` (235)
-- `sessionConfig.ts` (157) — Encodes a valid empty ACP choice as a non-empty T3 ID; map back before applying.
-  ACP_SESSION_MODE_OPTION_ID L6-8 · ACP_EMPTY_OPTION_VALUE L9 · isAcpThoughtLevelOption L26-28 · flattenSelectChoices L30-34 · selectChoices L36-58 · acpProviderOptionDescriptors L60-156
+- `sessionConfig.test.ts` (264)
+- `sessionConfig.ts` (164) — Encodes a valid empty ACP choice as a non-empty T3 ID; map back before applying.
+  ACP_SESSION_MODE_OPTION_ID L6-8 · ACP_EMPTY_OPTION_VALUE L9 · ACP_LITERAL_EMPTY_OPTION_VALUE L23-24 · acpChoiceId L25-32 · isAcpThoughtLevelOption L33-35 · flattenSelectChoices L37-41 · selectChoices L43-65 · acpProviderOptionDescriptors L67-163
 - `stderr.test.ts` (67)
 - `stderr.ts` (37)
   appendAcpStderrTail L11-14 · sanitizeAcpStderrExcerpt L16-36

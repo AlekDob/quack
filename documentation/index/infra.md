@@ -49,16 +49,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewTunnelSweepProps L19-26 · PreviewTunnelSweepAttributes L28-32 · PreviewTunnelSweep L34-38 · PreviewTunnelSweep L40 · sweepPreviewStage L73-151 · PreviewTunnelSweepProvider L153-183
 - `queues.ts` (13)
   RelayApnsDeliveryDeadLetterQueue L3-5 · RelayApnsDeliveryQueue L7 · RelayFcmDeliveryQueue L9 · RelayFcmDeliveryDeadLetterQueue L10-12
-- `worker.ts` (610)
-  Api L117 · layer L119-609
+- `worker.ts` (640)
+  Api L121 · layer L123-639
 - `zone.ts` (74)
   withLogicalId L14-20 · RelayDeploymentConfig L22-46 · ManagedEndpointZone L48-61 · RelayApiZone L63-73
 
 ## infra/relay/src/accounts/
 
-- `AccountDeletion.test.ts` (272)
-- `AccountDeletion.ts` (423)
-  AccountDeletionFailed L37-55 · AccountDeletionQueueFailed L59-65 · AccountDeletion L78-94 · layer L319-321 · handleClerkWebhook L367-405 · layerApi L407-422
+- `AccountDeletion.test.ts` (370)
+- `AccountDeletion.ts` (509)
+  AccountDeletionFailed L38-56 · AccountDeletionQueueFailed L60-66 · AccountDeletion L81-98 · layer L390-392 · handleClerkWebhook L449-491 · layerApi L493-508
+- `AccountEmails.ts` (147)
+  ACCOUNT_EMAIL_REPLY_TO L6 · accountEmailSender L8-11 · AccountEmailFailed L13-16 · AccountEmailMessage L18-25 · deletionNotice L117-125 · AccountEmails L127-134 · layer L136-146
 
 ## infra/relay/src/agentActivity/
 
@@ -222,8 +224,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## infra/relay/src/persistence/
 
-- `schema.ts` (222)
-  relayMobileDevices L21-44 · relayLiveActivities L46-64 · relayEnvironmentLinks L66-89 · relayManagedEndpointAllocations L91-117 · relayUpstreamApiPauses L118-121 · relayManagedTunnelLimits L123-128 · relayEnvironmentCredentials L130-149 · relayAgentActivityRows L151-164 · relayDeliveryAttempts L166-187 · relayDpopProofs L189-207 · relayAccountDeletions L208-221
+- `schema.ts` (226)
+  relayMobileDevices L21-44 · relayLiveActivities L46-64 · relayEnvironmentLinks L66-89 · relayManagedEndpointAllocations L91-117 · relayUpstreamApiPauses L118-121 · relayManagedTunnelLimits L123-128 · relayEnvironmentCredentials L130-149 · relayAgentActivityRows L151-164 · relayDeliveryAttempts L166-187 · relayDpopProofs L189-207 · relayAccountDeletions L208-225
 
 ## infra/relay/src/t3chat/
 

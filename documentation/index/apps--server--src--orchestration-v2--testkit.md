@@ -20,7 +20,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DeterministicRuntime.ts` (14)
   provideDeterministicTestRuntime L5-13
 - `FxReplayFixtures.integration.test.ts` (28) — Recorded where fx's snapshot offers no Full access (0.0.13), so a thread
-- `GrokReplayFixtures.integration.test.ts` (11)
 - `KiroReplayFixtures.integration.test.ts` (11)
 - `MuseReplayFixtures.integration.test.ts` (18)
 - `OpenCode2PendingSnapshots.evidence.test.ts` (157) — Evidence driver: replays recorded OpenCode 2 fixtures through
@@ -35,14 +34,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PiReplayFixtures.integration.test.ts` (11)
 - `ProjectionReplay.ts` (183)
   ProjectionReplayVerification L13-21 · ProjectionReplayError L23-31 · ProjectionReplay L32-38 · ProjectionMetadataRow L40-43 · layer L45-182
-- `ProviderReplayFixtures.ts` (233)
-  readReplayFixtureTranscript L51-55 · normalizeTestError L57-59 · transcriptEntriesThroughLabel L61-78 · isStreamingAssistantEvent L80-91 · ReplayFixtureCase L93-100 · ReplayFixtureRun L102-113 · runReplayFixture L203-209 · findReplayFixture L211-218 · itRunsReplayFixtures L219-232
+- `ProviderReplayFixtures.ts` (232)
+  readReplayFixtureTranscript L50-54 · normalizeTestError L56-58 · transcriptEntriesThroughLabel L60-77 · isStreamingAssistantEvent L79-90 · ReplayFixtureCase L92-99 · ReplayFixtureRun L101-112 · runReplayFixture L202-208 · findReplayFixture L210-217 · itRunsReplayFixtures L218-231
 - `ProviderReplayHarness.test.ts` (20)
-- `ProviderReplayHarness.ts` (664)
-  makeReplayServerConfig L86-174 · OrchestratorV2ProviderReplayScenario L176-181 · OrchestratorV2ProviderReplayHarness L183-199 · runOrchestratorV2ProviderReplayScenario L201-248 · layerProviderReplay L250-281 · layerWithRegistry L283-663
-- `ProviderSwitch.integration.test.ts` (7602) — large file, probably generated
-- `ReplayRuntimeInstructions.ts` (362)
-  materializeReplayTranscriptRuntimeInstructions L5-331 · promptPartText L333-342 · ReplayFrame L344-353 · isRecord L355-357 · asFrame L359-361
+- `ProviderReplayHarness.ts` (670)
+  makeReplayServerConfig L86-174 · OrchestratorV2ProviderReplayScenario L176-181 · OrchestratorV2ProviderReplayHarness L183-199 · runOrchestratorV2ProviderReplayScenario L201-248 · layerProviderReplay L250-281 · layerWithRegistry L283-669
+- `ProviderSwitch.integration.test.ts` (7758) — large file, probably generated
+- `ReplayRuntimeInstructions.ts` (351)
+  materializeReplayTranscriptRuntimeInstructions L5-320 · promptPartText L322-331 · ReplayFrame L333-342 · isRecord L344-346 · asFrame L348-350
 - `ThreadFork.integration.test.ts` (878)
   ThreadForkGitCommandError L57-67 · runGit L69-87 · readTranscript L102-108 · metadataString L110-116 · metadataStringArray L118-127 · userAndAssistantText L129-877
 - `ThreadMergeBack.integration.test.ts` (524)
@@ -221,59 +220,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `input.ts` (16) — Supervised: fx never forwards a sub-agent's permission request over ACP,
   fxSubagentStopInput L7-15
 
-## apps/server/src/orchestration-v2/testkit/fixtures/grok_auto_blocked_command/
-
-- `input.ts` (27) — The path never exists; removing a non-scratch home path reliably triggers Grok approval.
-  GROK_AUTO_ROUTINE_MARKER L3-4 · GROK_AUTO_BLOCKED_PATH L5 · GROK_AUTO_PENDING_SHELL_KEY L6 · GROK_AUTO_BLOCKED_COMMAND_PROMPT L8-13 · grokAutoBlockedCommandInput L15-26
-- `output.ts` (92)
-  Frame L19-26 · assertGrokAutoBlockedCommandOutput L27-91
-
-## apps/server/src/orchestration-v2/testkit/fixtures/grok_background_bash/
-
-- `input.ts` (21)
-  GROK_BACKGROUND_BASH_TICKS L3 · GROK_BACKGROUND_BASH_PROMPT L5-6 · grokBackgroundBashInput L11-20
-- `output.ts` (93) — Grok ACKs background shells with BackgroundTaskStarted, then streams output until x.ai/task_completed.
-  assertGrokBackgroundBashOutput L16-92
-
-## apps/server/src/orchestration-v2/testkit/fixtures/grok_background_bash_fast_wake/
-
-- `input.ts` (12)
-  grokBackgroundBashFastWakeInput L4-11
-- `output.ts` (12)
-  assertGrokBackgroundBashFastWakeOutput L6-11
-
-## apps/server/src/orchestration-v2/testkit/fixtures/grok_background_subagent/
-
-- `input.ts` (20) — Hold run 1 until subagent_finished and the adapter's settlement debounce.
-  GROK_BACKGROUND_SUBAGENT_PROMPT L3-4 · grokBackgroundSubagentInput L10-19
-- `output.ts` (107)
-  runAssistantTexts L14-23 · assertGrokBackgroundSubagentOutput L24-106
-
-## apps/server/src/orchestration-v2/testkit/fixtures/grok_monitor/
-
-- `input.ts` (21)
-  GROK_MONITOR_TICKS L3 · GROK_MONITOR_PROMPT L5-6 · grokMonitorInput L11-20
-- `output.ts` (121)
-  assertGrokMonitorOutput L19-120
-
-## apps/server/src/orchestration-v2/testkit/fixtures/grok_prompt_error/
-
-- `input.ts` (15)
-  GROK_PROMPT_ERROR_PROMPT L3 · GROK_PROMPT_ERROR_FOLLOW_UP L4-5 · grokPromptErrorInput L7-14
-- `output.ts` (44)
-  assertGrokPromptErrorOutput L16-43
-
-## apps/server/src/orchestration-v2/testkit/fixtures/grok_subagent_lineage/
-
-- `input.ts` (10)
-  grokSubagentLineageInput L5-9
-- `output.ts` (99)
-  assertGrokSubagentLineageOutput L30-98
-
 ## apps/server/src/orchestration-v2/testkit/fixtures/
 
-- `index.ts` (2176)
-  ORCHESTRATOR_REPLAY_FIXTURES L271-2175
+- `index.ts` (2005)
+  ORCHESTRATOR_REPLAY_FIXTURES L256-2004
 - `shared.ts` (1508)
   SIMPLE_PROMPT L34 · MULTI_TURN_FIRST_PROMPT L35 · MULTI_TURN_SECOND_PROMPT L36 · PROVIDER_THREAD_RESUME_FIRST_PROMPT L37-38 · PROVIDER_THREAD_RESUME_SECOND_PROMPT L39-40 · TOOL_CALL_READ_ONLY_WORKSPACE_ROOT L41 · TOOL_CALL_READ_ONLY_PROMPT L42 · CLAUDE_LOCAL_BASH_TASK_PROMPT L43-44 · CLAUDE_RESULT_IS_ERROR_PROMPT L45 · CLAUDE_RESULT_IS_ERROR_FOLLOW_UP L46 · TOOL_CALL_WRITE_PROMPT L47-48 · MESSAGE_STEERING_INITIAL_PROMPT L49-50 · SUBAGENT_PROMPT L51-52 · SUBAGENT_V2_NESTED_PROMPT L53-54 · SUBAGENT_V2_PROMPT L55-56 · SUBAGENT_V2_APPROVAL_PROMPT L57-58 · SUBAGENT_V2_NESTED_APPROVAL_PROMPT L59-60 · OPENCODE_SUBAGENT_PROMPT L61-62 · OPENCODE_BACKGROUND_WAKE_PROMPT L63-64 · SUBAGENT_CONTINUE_PROMPT L65-66 · SUBAGENT_CONTINUE_PARENT_PROMPT L67-68 · SUBAGENT_CONTINUE_CHILD_PROMPT L69 · OPENCODE2_SIMPLE_PROMPT L70-71 · OPENCODE2_TOOL_CALL_PROMPT L72-73 · OPENCODE2_INTERRUPT_PROMPT L74-75 · OPENCODE2_PERMISSION_PROMPT L76-77 · OPENCODE2_STEER_PROMPT L78-79 · OPENCODE2_STEER_TEXT L80 · OPENCODE2_QUEUED_PROMPT L81 · OPENCODE2_CANCELLED_PROMPT L82 · +96 more
 
@@ -341,12 +291,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   assertMessageSteeringOutput L19-43
 - `cursor_output.ts` (66)
   assertCursorMessageSteeringOutput L18-65
-- `grok_output.ts` (56)
-  assertGrokMessageSteeringOutput L18-55
+- `fx_output.ts` (47)
+  assertFxMessageSteeringOutput L19-46
 - `input.ts` (32)
   messageSteeringInput L7-18 · messageRestartInput L20-31
 - `pi_output.ts` (59)
   frameField L19-23 · assertPiMessageSteeringOutput L24-58
+- `shared_output.ts` (56)
+  assertSteeredMessageOutput L18-55
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/multi_turn/
 
@@ -683,10 +635,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   assertTodoListOutput L18-47
 - `cursor_output.ts` (73)
   assertTodoListCursorOutput L18-72
-- `grok_output.ts` (53)
-  assertTodoListGrokOutput L18-52
 - `input.ts` (8)
   todoListInput L3-7
+- `shared_output.ts` (53)
+  assertTodoListRegistryOutput L18-52
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/tool_call_denied_write/
 
@@ -712,8 +664,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   assertToolCallReadOnlyOnRequestFxOutput L17-51
 - `input.ts` (25) — Kiro under an explicit approval policy runs Supervised, so after the write
   toolCallReadOnlyOnRequestInput L3-15 · toolCallReadOnlyOnRequestKiroInput L16-24
-- `output.ts` (134)
-  assertToolCallReadOnlyOnRequestOutput L18-62 · assertToolCallReadOnlyOnRequestGrokOutput L64-87 · writtenContent L89-103 · assertToolCallReadOnlyOnRequestKiroOutput L104-133
+- `output.ts` (109)
+  assertToolCallReadOnlyOnRequestOutput L18-62 · writtenContent L64-78 · assertToolCallReadOnlyOnRequestKiroOutput L79-108
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/tool_call_restricted_granular/
 

@@ -8,14 +8,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/i18n/
 
-- `I18nProvider.tsx` (20)
-  useFormattingLocale L8-10 · I18nProvider L12-19
-- `initializeI18n.ts` (24) — English is the source text, so it never loads a chunk.
-  loadTranslations L6-12 · initializeI18n L13-23
-- `locales.test.ts` (19)
-- `locales.ts` (16) — Undefined formats with the host locale: "system", and English over a regional English browser.
-  DEFAULT_LOCALE L5 · SUPPORTED_LOCALES L6 · resolveWebLocaleSelection L8-15
-- `messages.ts` (40) — The runtime calls this once the locale's catalog is in GT's cache.
-  MessageResolver L5 · setActiveLocale L10-14 · getActiveLocale L15-17 · resolve L19-37 · m L38-39
-- `runtime.ts` (104)
-  LocaleTranslations L12 · I18nSnapshot L14-18 · loadLocale L33-49 · activateLocale L51-65 · applyLanguageSetting L67-73 · persistGTLocale L74-76 · startI18n L78-84 · whenLocaleReady L85-88 · subscribeI18n L90-95 · getI18nSnapshot L97-99 · getFormattingLocale L101-103
+- `I18nProvider.tsx` (15) — GT loads each catalog itself; the runtime has it cached before it names the locale here.
+  useFormattingLocale L6-8 · I18nProvider L10-14
+- `initializeI18n.ts` (20) — English is the source text, so it never loads a chunk.
+  loadTranslations L6-12 · initializeI18n L13-19
+- `locales.test.ts` (67)
+- `locales.ts` (26) — Packaged desktop pins `navigator.languages` to en-US; the OS list matches the native menus.
+  DEFAULT_LOCALE L5 · SUPPORTED_LOCALES L6 · resolveWebLocaleSelection L8-25
+- `messages.ts` (31) — `T` as a constant table holds it: its `label` is still a `msg()` message for `m()` to resolve.
+  MessageResolver L5-7 · Unresolved L8-10 · setActiveLocale L15-19 · getActiveLocale L20-29 · m L30
+- `runtime.test.ts` (54)
+- `runtime.ts` (72)
+  I18nSnapshot L8-11 · activateLocale L20-27 · applyLanguageSetting L29-37 · startI18n L39-51 · whenLocaleReady L52-56 · subscribeI18n L58-63 · getI18nSnapshot L65-67 · getFormattingLocale L69-71

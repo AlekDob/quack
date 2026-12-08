@@ -14,5 +14,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MintResult L16 · setup L21-100
 - `longLivedAssetUrls.ts` (92)
   AssetUrlTarget L17-20 · makeLongLivedAssetUrlFamily L29-65 · useLongLivedAssetUrl L72-91
-- `projectFaviconCache.ts` (85)
-  openDatabase L13-28 · completed L30-36 · withStore L38-46 · downscaleProjectFavicon L48-71 · projectFaviconCache L73-84
+- `projectFaviconCache.test.ts` (76)
+  stubIndexedDb L9-43 · cacheIcon L45-75
+- `projectFaviconCache.ts` (93)
+  openDatabase L13-36 · completed L38-44 · withStore L46-54 · downscaleProjectFavicon L56-79 · projectFaviconCache L81-92

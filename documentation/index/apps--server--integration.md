@@ -16,8 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WebSocketCatchUpMeasurement L23-25 · TimelineHttpMeasurement L27-30 · StaleTodoRecordCounts L39-41 · SocketOpenMeasurement L42-44 · TransferBudgetRun L46-90 · ProviderTransferBudget L92-100 · totalWireBytes L181-183 · serverEgressWireBytes L185-191 · observedTransfer L193-202 · formatTransferBudgetResult L204-228 · formatBytes L230-236 · row L238-250 · infoRow L251-259 · webSocketRows L261-271 · ScenarioRow L273-280 · httpRows L282-304 · socketRows L306-340 · scenarioRows L341-395 · formatTransferBudgetScenarios L396-406 · transferBudgetViolations L408-445 · formatTransferBudgetReport L447-553
 - `TransferBudgetV2Fixture.integration.ts` (916)
   THREAD_ID L32 · ThreadCreatedEvent L33 · threadCreated L34-73 · turnEvents L74-216 · LONG_TURN_THREAD_ID L218 · LONG_TURN_WORK_ROWS L219-226 · longTurnThreadBatches L227-448 · STALE_TODO_THREAD_ID L450 · STALE_TODO_SETTLED_RUNS L451 · STALE_TODO_SUBAGENTS_PER_RUN L452 · STALE_TODO_LIVE_ROWS L453 · STALE_TODO_LAST_FINISHED_CHECKPOINT_ID L458-460 · STALE_TODO_LIVE_RUN_ID L463-469 · staleTodoListThreadBatches L470-840 · FLEET_PROJECT_IDENTITY L843-857 · fleetProjectCreated L858-878 · SHELL_SETTLED_THREADS L880 · SHELL_IDLE_SUBAGENTS L881-886 · shellFleetEvents L887-915
-- `transferBudgetV2.integration.test.ts` (663) — @effect-diagnostics nodeBuiltinImport:off - Measures real local HTTP/WebSocket sockets.
-  ShellResumeField L122 · TransferApi L211-213 · difference L255-264 · StreamItem L265 · Subscription L277-279 · subscriptionStream L280-297
+- `transferBudgetV2.integration.test.ts` (666) — @effect-diagnostics nodeBuiltinImport:off - Measures real local HTTP/WebSocket sockets.
+  ShellResumeField L125 · TransferApi L214-216 · difference L258-267 · StreamItem L268 · Subscription L280-282 · subscriptionStream L283-300
 
 ## apps/server/integration/fixtures/
 

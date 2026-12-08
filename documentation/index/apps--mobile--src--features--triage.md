@@ -13,5 +13,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   pickTriageEnvironment L5-11
 - `usePrepareTriage.ts` (20) — Asks a machine to prepare a triage session. The result carries the prompt
   usePrepareTriage L12-19
-- `useStartTriage.ts` (124)
-  useStartTriage L30-123
+- `useStartTriage.ts` (118)
+  useStartTriage L30-117

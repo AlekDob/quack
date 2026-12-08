@@ -23,7 +23,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ScheduleProgressCount L10-13 · weekRangeOf L15-18 · countProgress L20-34 · progressLabel L35-37
 - `stackedWeek.ts` (16) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/logic/stackedWeek.ts
   StackedWeek L6-11 · snapStackedWeek L12-15
-- `time.ts` (140) — @effect-diagnostics globalDate:off -- Times format through Intl on a local Date.
-  MINUTES_IN_DAY L7-8 · SLOTS_IN_DAY L10 · parseTimeToMinutes L12-27 · minutesToTime L29-32 · snapMinutes L34-38 · minutesToPixels L39-41 · pixelsToMinutes L43-47 · slotAtOffset L48-51 · slotToTime L53-60 · resizedDuration L61-64 · EntryTiming L66-71 · effectiveDuration L72-74 · formatTime L79-89 · formatHourLabel L91-95 · formatDuration L96-118 · entryTimingLabel L119-137 · DURATION_PRESETS L139
+- `time.ts` (135) — @effect-diagnostics globalDate:off -- Times format through Intl on a local Date.
+  MINUTES_IN_DAY L7-8 · SLOTS_IN_DAY L10 · parseTimeToMinutes L12-27 · minutesToTime L29-32 · snapMinutes L34-38 · minutesToPixels L39-41 · pixelsToMinutes L43-47 · slotAtOffset L48-51 · slotToTime L53-60 · resizedDuration L61-64 · EntryTiming L66-71 · effectiveDuration L72-74 · formatTime L79-89 · formatHourLabel L91-95 · formatDuration L96-114 · entryTimingLabel L115-132 · DURATION_PRESETS L134
 - `titleEdit.ts` (14) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/logic/titleEdit.ts
   TitleEditResult L2-7 · titleEditResult L8-13

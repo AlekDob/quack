@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TerminalInputEvent L35-37 · TerminalResizeEvent L39-42 · TerminalSurfaceHandle L44-49 · TerminalSurfaceProps L51-68 · ReadyTerminalSurfaceProps L70-72 · estimateGridSize L74-85 · TerminalSurface L207-215
 - `TerminalContextSheet.tsx` (128)
   TerminalContextSheet L20-127
-- `ThreadTerminalRouteScreen.tsx` (1163)
-  TerminalHeader L97-215 · TerminalClipboardReadError L227-234 · TerminalToolbarAction L236-244 · firstRouteParam L246-249 · inferHostPlatform L251-270 · pickRunningTerminalSessionForBootstrap L272-286 · ThreadTerminalRouteScreenProps L288-292 · ThreadSelection L294 · useTerminalAccess L296-313 · ThreadTerminalRouteScreen L315-378 · readLiveTerminalSessions L380-397 · ThreadTerminal L399-1162
+- `ThreadTerminalRouteScreen.tsx` (1155)
+  TerminalHeader L97-213 · TerminalClipboardReadError L225-232 · TerminalToolbarAction L234-242 · firstRouteParam L244-247 · inferHostPlatform L249-268 · pickRunningTerminalSessionForBootstrap L270-284 · ThreadTerminalRouteScreenProps L286-290 · ThreadSelection L292 · useTerminalAccess L294-311 · ThreadTerminalRouteScreen L313-376 · readLiveTerminalSessions L378-395 · ThreadTerminal L397-1154
 - `nativeTerminalModule.ts` (127)
   ExpoGlobalWithViewConfig L9-13 · TerminalInputEvent L15-17 · TerminalPasteEvent L19-21 · TerminalResizeEvent L23-26 · NativeTerminalSurfaceProps L28-51 · NativeTerminalSurfaceHandle L53-57 · getExpoViewConfig L62-66 · resolveNativeTerminalSurfaceView L68-97 · getNativeTerminalHardwareKeyRevision L99-111 · hasNativeTerminalSurface L113-115 · supportsNativeTerminalOutput L117-126
 - `terminalInput.test.ts` (82)

@@ -44,21 +44,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GitHubPullRequestReadError L143-154 · GitHubViewerLoginUnavailableError L156-165 · GitHubDiffCursorError L167-176 · GitHubDiffCommitError L178-187 · GitHubDiffRevisionsUnavailableError L189-202 · GitHubDiffFileContentsUnavailableError L204-217 · GitHubRepositorySelectorError L219-229 · GitHubSubjectScopeError L231-241 · GitHubWorkflowApprovalRefusedError L243-262 · GitHubWorkflowApprovalHeadUnavailableError L264-274 · GitHubWorkflowApprovalHeadChangedError L276-286 · GitHubBranchDeletionRefusedError L288-315 · GitHubPullRequestApiError L317-332 · GitHubPullRequestListPage L408-417 · NODE_ID_CACHE_CAPACITY L455 · GitHubPullRequestListBatch L461-466 · GitHubPullRequestStat L468-475 · GitHubPullRequestSearchBatch L480-483 · GitHubPullRequestDiffSlice L485-492 · GitHubPullRequestFilesViewed L494-497 · GitHubPullRequestFileStats L499-502 · GitHubPullRequestApi L504-865 · LocatedCheckJob L909-914 · parseRepositorySelector L916-924 · diffCursorPage L925-927 · qualifierValue L937-939 · filterQualifiers L941-961 · matchesFilters L963-984 · matchesUnsortedListing L986-1004 · searchQuery L1009-1035 · +3 more
 - `GitHubPullRequestProvider.credential.test.ts` (158)
 - `GitHubPullRequestProvider.test.ts` (1205)
-- `GitHubPullRequestProvider.ts` (847)
-  withViewerRequested L40-49 · gitHubViewerPermissions L94-124 · gitHubProviderFailure L126-160 · withAvatar L169-180 · withWorkflowApprovals L185-221 · withUnfinishedWorkflowRuns L222-245 · loginAvatarUrl L246-250 · SearchCoverage L259-278 · make L283-846
+- `GitHubPullRequestProvider.ts` (843)
+  withViewerRequested L41-50 · gitHubViewerPermissions L95-125 · gitHubProviderFailure L127-156 · withAvatar L165-176 · withWorkflowApprovals L181-217 · withUnfinishedWorkflowRuns L218-241 · loginAvatarUrl L242-246 · SearchCoverage L255-274 · make L279-842
 - `GitHubQuota.test.ts` (71)
 - `GitHubQuota.ts` (101)
   GitHubQuotaResource L12 · QuotaSnapshot L14-18 · quotaFromHeaders L20-40 · GitHubQuota L41-54 · layer L100
-- `GitHubRequestPolicy.ts` (470)
-  PinnedGitHubCredential L27-34 · GitHubApiRequestError L36-43 · GitHubApiAuthenticationError L45-52 · GitHubApiRateLimitError L54-65 · GitHubApiNotFoundError L67-84 · GitHubApiResponseError L86-101 · GitHubApiError L103-111 · gitHubApiUrls L113-125 · rateLimitAttributes L127-143 · retryAtFrom L145-159 · isRateLimited L160-182 · namesLimit L184-186 · GitHubAnswer L188-200 · GitHubRequest L202-212 · GitHubRequestPolicy L213-240 · GitHubHeldCredential L242-246 · ChosenCredential L248-255 · refusedToApp L256-272 · make L273-467 · layer L469
+- `GitHubRequestPolicy.ts` (476)
+  PinnedGitHubCredential L27-34 · GitHubApiRequestError L36-43 · GitHubApiAuthenticationError L45-52 · GitHubApiRateLimitError L54-65 · GitHubApiNotFoundError L67-84 · GitHubApiResponseError L86-103 · isForbiddenResponse L104-107 · GitHubApiError L109-117 · gitHubApiUrls L119-131 · rateLimitAttributes L133-149 · retryAtFrom L151-165 · isRateLimited L166-188 · namesLimit L190-192 · GitHubAnswer L194-206 · GitHubRequest L208-218 · GitHubRequestPolicy L219-246 · GitHubHeldCredential L248-252 · ChosenCredential L254-261 · refusedToApp L262-278 · make L279-473 · layer L475
 - `GitHubRest.test.ts` (699) — @effect-diagnostics-next-line nodeBuiltinImport:off -- A real socket server verifies the HTTP wire format.
   harness L45-90
 - `GitHubRest.ts` (243)
   GitHubApiError L19 · GitHubRestResponse L21-28 · GitHubRestInput L30-48 · GitHubRest L50-57 · restErrorMessages L79-98 · classify L99-116 · make L117-227 · layer L229-237 · layerWithDependencies L238-242
-- `GitHubSourceControlProvider.test.ts` (1388)
+- `GitHubSourceControlProvider.test.ts` (1484)
   GraphQlCall L91-96 · GraphQlAnswer L98 · GraphQlRespond L99-102 · graphQlHttp L104-153 · harness L155-253
-- `GitHubSourceControlProvider.ts` (1265)
-  toChangeRequest L99-101 · authAccounts L103-114 · parseGitHubAuth L116-193 · discovery L195-205 · environmentTokenVariable L211-215 · makeDiscovery L216-338 · GitHubFailure L340-343 · GitHubRepositoryLookupError L345-351 · fromGitHubApiError L383-417 · repositoryCloneUrls L429-433 · restPullRequestNode L464-489 · PullRequestListState L491 · trimmed L512-517 · toPullRequestRecord L518-534 · pullRequestCheckoutBranchName L536-548 · make L553-1264
+- `GitHubSourceControlProvider.ts` (1337)
+  toChangeRequest L107-109 · authAccounts L111-122 · parseGitHubAuth L124-201 · discovery L203-213 · environmentTokenVariable L219-223 · makeDiscovery L224-346 · GitHubFailure L348-352 · GitHubRepositoryLookupError L354-360 · rateLimitReset L393-398 · fromGitHubApiError L400-448 · repositoryCloneUrls L461-465 · restPullRequestNode L496-521 · PullRequestListState L523 · trimmed L547-552 · toPullRequestRecord L553-569 · pullRequestCheckoutBranchName L571-583 · make L588-1336
 - `driver.test.ts` (52)
 - `driver.ts` (125)
   makeIsRepositoryStarred L69-87 · makeStarRepository L88-99 · driver L120-124
@@ -89,8 +89,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fakeRest L19-64
 - `gitHubPullRequestEvents.ts` (286) — Readers fetch the pull request on every event, so check suites' conclusions go unused.
   Ending L49 · PullRequestEventsInput L57-66 · make L67-285
-- `gitHubPullRequestJson.test.ts` (2015)
-  Json L92 · listJson L220-259 · expectSuccess L261-1896
+- `gitHubPullRequestJson.test.ts` (2034)
+  Json L92 · listJson L220-259 · expectSuccess L261-1915
 - `gitHubPullRequestJson.ts` (2021)
   ActorFields L88-93 · ListItemFields L95-115 · LabelFields L117-121 · ReviewRequestFields L123-127 · LatestReviewFields L129-134 · WorkflowRunFields L135-141 · CheckFields L142-159 · PageInfoFields L161-164 · nodesOf L166-170 · gitHubReactionContent L196-202 · toReactions L203-224 · toPullRequestPreview L247-259 · PULL_REQUEST_SEARCH_MAX_ROWS L260 · pageRows L262-264 · toPullRequestNodeId L266-270 · isSubjectOfPullRequest L272-288 · gitHubReviewPosition L313-327 · buildReviewSubmission L329-353 · GitHubPullRequestListItem L355-375 · GitHubPullRequestDetail L377-389 · GitHubWorkflowRunApproval L391-396 · GitHubPullRequestHead L398-403 · GitHubPullRequestActivity L405-412 · nextCursorOf L413-417 · toPullRequestViewerFields L418-428 · toActor L430-440 · RequestedTeamFields L442-448 · toRequestedTeam L449-456 · toCommitActor L458-466 · toGraphqlCommitActor L468-477 · +95 more
 - `gitHubPullRequests.test.ts` (44) — gh before 2.47 names the head repository without its owner, and a fork's checkout needs both.

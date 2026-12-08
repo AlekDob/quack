@@ -11,44 +11,47 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `UsageAccessDialog.browser.test.tsx` (64)
 - `UsageAccessDialog.tsx` (291)
   UsageAccessPrompt L37-43 · useUsageAccessChoices L48-119 · UsageAccessChoices L121 · usePromptLabels L123-138 · UsageAccessRows L140-193 · UsageAccessTitle L195-197 · UsageAccessIntro L199-201 · UsageAccessActions L203-223 · UsageAccessQuestion L224-256 · UsageAccessDialog L257-290
-- `UsageAccessReads.tsx` (26) — What turning on usage access lets T3 Code read for this agent. Keep in step with its usage reader.
-  UsageAccessReads L5-25
-- `UsageLimits.tsx` (428)
-  barColor L59-64 · PaceIcon L66-87 · paceMarkStyles L88-109 · usePaceMark L110-121 · WindowBar L123-215 · LimitWindows L217-262 · useResetCredit L271-305 · ResetCreditDialog L306-339 · ResetCredits L341-386 · UsageLimitsSection L387-427
+- `UsageAccessReads.tsx` (24) — What turning on usage access lets T3 Code read for this agent. Keep in step with its usage reader.
+  UsageAccessReads L5-23
+- `UsageLimits.tsx` (419)
+  barColor L59-64 · PaceIcon L66-87 · paceMarkStyles L88-109 · usePaceMark L110-121 · WindowBar L123-206 · LimitWindows L208-253 · useResetCredit L262-296 · ResetCreditDialog L297-330 · ResetCredits L332-377 · UsageLimitsSection L378-418
 - `UsageLimitsPooled.browser.test.tsx` (106)
   managedChatGpt L17-105
-- `UsageLimitsPooled.tsx` (803)
-  accountInitials L51-54 · accountHue L56-62 · AccountChip L64-77 · AccountAvatar L79-104 · AccountName L106-126 · Row L128-135 · SegmentPopover L137-246 · SegmentPayload L247 · ActiveSegmentPopover L252-302 · PoolSegment L303-321 · RedeemableSegment L323-350 · SegmentTriggers L352-483 · LegendRow L485-545 · PoolBar L547-594 · PoolWindowCard L596-645 · PoolSection L647-680 · UsageLimitsPooled L682-788 · LimitNotices L790-802
-- `UsageModelDialog.browser.test.tsx` (60)
+- `UsageLimitsPooled.tsx` (805)
+  accountInitials L51-54 · accountHue L56-62 · AccountChip L64-77 · AccountAvatar L79-104 · AccountName L106-126 · Row L128-135 · SegmentPopover L137-246 · SegmentPayload L247 · ActiveSegmentPopover L252-302 · PoolSegment L303-321 · RedeemableSegment L323-350 · SegmentTriggers L352-482 · LegendRow L484-547 · PoolBar L549-596 · PoolWindowCard L598-647 · PoolSection L649-682 · UsageLimitsPooled L684-790 · LimitNotices L792-804
+- `UsageModelDialog.browser.test.tsx` (225)
+  summaryAtom L95-99 · setup L101-108 · ModelDialogOnUsage L110-224
 - `UsageModelDialog.tsx` (175)
   UsageChartWindow L28-35 · UsageModelDialog L37-160 · SpeedPremium L162-174
-- `UsagePage.tsx` (1487)
-  isUsageMetric L112-114 · isUsageWindowDays L116-118 · usageLoading L122-140 · selectUsageModel L146-148 · UsageModelDialogHost L150-177 · UsagePage L179-622 · UsageOverview L624-1108 · ProviderMark L1110-1125 · figureClass L1127-1129 · Metric L1131-1150 · UsageCoverageNotice L1152-1199 · UsageEnvironmentFilter L1201-1341 · UsageProviderFilter L1343-1403 · UsageSkeleton L1405-1473 · MetricSkeletons L1475-1486
+- `UsagePage.tsx` (1489)
+  isUsageMetric L112-114 · isUsageWindowDays L116-118 · usageLoading L122-140 · selectUsageModel L146-148 · UsageModelDialogHost L150-177 · UsagePage L179-611 · UsageOverview L613-1107 · ProviderMark L1109-1124 · figureClass L1126-1128 · Metric L1130-1149 · UsageCoverageNotice L1151-1193 · UsageEnvironmentFilter L1195-1339 · UsageProviderFilter L1341-1405 · UsageSkeleton L1407-1475 · MetricSkeletons L1477-1488
 - `UsagePriceOverrides.browser.test.tsx` (135)
-- `UsagePriceOverrides.tsx` (677)
-  SaveAttempt L82-92 · UsagePriceOverrides L94-676
-- `UsageProviderChart.test.ts` (48)
-- `UsageProviderChart.tsx` (582)
-  UsageChartMetric L24 · UsageProviderChartProps L26-38 · DayColumn L40-46 · Point L48-51 · valueFor L53-61 · buildPeriodColumns L63-76 · monotoneTangents L78-116 · CurveSegment L118-123 · smoothCurve L125-143 · curvePath L145-153 · areaPath L155-157 · niceScale L159-171 · chartScale L175-187 · valueToY L189-191 · buildChart L193-223 · UsageChartTooltip L225-284 · UsageChartPlot L286-406 · UsageProviderChart L408-581
+- `UsagePriceOverrides.tsx` (668)
+  SaveAttempt L82-92 · UsagePriceOverrides L94-667
+- `UsageProviderChart.browser.test.tsx` (60)
+  chart L17-59
+- `UsageProviderChart.test.ts` (87)
+- `UsageProviderChart.tsx` (594)
+  UsageChartMetric L24 · UsageProviderChartProps L26-38 · DayColumn L40-46 · Point L48-51 · valueFor L53-61 · buildPeriodColumns L63-76 · monotoneTangents L78-116 · CurveSegment L118-123 · smoothCurve L125-143 · curvePath L145-153 · areaPath L155-157 · niceScale L159-178 · chartScale L182-195 · valueToY L197-199 · buildChart L201-232 · UsageChartTooltip L234-293 · UsageChartPlot L295-418 · UsageProviderChart L420-593
 - `UsageShareBar.tsx` (71)
   ShareSegment L6-10 · UsageShareBar L12-70
-- `usageBreakdown.test.ts` (51)
-- `usageBreakdown.ts` (82)
-  sortModelsByTokens L13-19 · modelShare L20-25 · cacheHitRate L26-31 · costPerMillionTokens L32-37 · costTypeSegments L50-62 · tokenTypeSegments L64-73 · speedCostSegments L75-81
+- `usageBreakdown.test.ts` (80)
+- `usageBreakdown.ts` (109) — A 24-hour window across spring-forward opens and closes on the same wall hour; date those two rows.
+  breakdownHourLabel L15-30 · sortModelsByTokens L32-38 · modelShare L39-44 · cacheHitRate L45-50 · costPerMillionTokens L51-56 · costTypeSegments L69-85 · tokenTypeSegments L87-100 · speedCostSegments L102-108
 - `usagePagePreferences.test.ts` (47)
 - `usagePagePreferences.ts` (32)
   UsagePagePreferences L12 · readUsagePagePreferences L16-23 · saveUsagePagePreferences L25-31
 - `usagePriceForm.test.ts` (85)
-- `usagePriceForm.ts` (74)
-  USAGE_PRICE_FIELDS L4-9 · UsagePriceForm L11-14 · usagePriceForm L16-27 · isUsagePriceEdit L28-36 · parseUsagePriceForm L37-73
-- `usagePriceTable.test.ts` (186)
-- `usagePriceTable.ts` (188)
-  UsagePriceField L12 · UsagePriceDraft L14-22 · isEmptyUsagePriceDraft L24-31 · modelPrice L33-35 · modelAlias L37-41 · usageAliasCell L42-53 · usagePriceCell L55-78 · usagePriceTableChanges L80-175 · usagePriceTableErrors L177-187
+- `usagePriceForm.ts` (78)
+  USAGE_PRICE_FIELDS L4-13 · UsagePriceForm L15-18 · usagePriceForm L20-31 · isUsagePriceEdit L32-40 · parseUsagePriceForm L41-77
+- `usagePriceTable.test.ts` (198)
+- `usagePriceTable.ts` (182)
+  UsagePriceField L12 · UsagePriceDraft L14-22 · isEmptyUsagePriceDraft L24-31 · modelPrice L33-35 · modelAlias L37-41 · usageAliasCell L42-53 · usagePriceCell L55-78 · usagePriceTableChanges L80-169 · usagePriceTableErrors L171-181
 - `usagePriceTargets.test.ts` (130)
 - `usagePriceTargets.ts` (81)
   UsagePriceTarget L10-18 · UsagePriceChange L19-21 · UsagePriceWriteResult L23-27 · writeUsagePrices L28-80
 - `usageProviders.test.ts` (29)
-- `usageProviders.ts` (83)
-  UsageProviderPresentation L7-11 · PROVIDER_PRESENTATION L13-50 · PROVIDER_ORDER L52 · providersWithUsage L54-67 · rankProvidersByMetric L69-82
+- `usageProviders.ts` (87)
+  UsageProviderPresentation L7-11 · PROVIDER_PRESENTATION L13-54 · PROVIDER_ORDER L56 · providersWithUsage L58-71 · rankProvidersByMetric L73-86
 - `usageShortcuts.ts` (42)
   UsageMetric L6 · METRIC_OPTIONS L7-11 · WINDOW_OPTIONS L13-18 · resolveUsageShortcut L20-41

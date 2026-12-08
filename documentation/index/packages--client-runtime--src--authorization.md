@@ -9,13 +9,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/src/authorization/
 
 - `index.ts` (7)
-- `layer.test.ts` (1383)
+- `layer.test.ts` (1435)
   RecordedResponse L59 · recordedFetch L61-75
 - `remote.test.ts` (350)
   FetchCall L20
-- `remote.ts` (362)
-  RemoteEnvironmentAuthError L27 · ClientOwnerParams L46-54 · readClientOwnerParams L55-63 · appendClientConnectionParams L65-114 · exchangeRemoteDpopAccessToken L116-145 · bootstrapRemoteBearerSession L147-172 · fetchRemoteSessionState L174-191 · issueWebSocketTicketWithFallback L201-215 · issueRemoteWebSocketTicket L217-236 · issueRemoteDpopWebSocketTicket L238-269 · rpcSocketUrl L271-277 · resolveRemoteWebSocketConnectionUrl L279-311 · resolveRemoteDpopWebSocketConnectionUrl L312-361
-- `service.ts` (818)
-  AuthorizedRemoteEnvironment L56-63 · AuthorizedRemoteHttpEnvironment L65-70 · RemoteEnvironmentAuthorization L72-128 · IssuedDpopToken L137-140 · mapDpopSocketError L142-146 · approvalPendingError L148-164 · make L177-815 · layer L817
+- `remote.ts` (383)
+  RemoteEnvironmentAuthError L27 · ClientOwnerParams L46-54 · readClientOwnerParams L55-63 · appendClientConnectionParams L65-114 · exchangeRemoteDpopAccessToken L116-145 · bootstrapRemoteBearerSession L147-172 · fetchRemoteSessionState L174-191 · issueWebSocketTicketWithFallback L201-215 · issueRemoteWebSocketTicket L217-236 · issueRemoteDpopWebSocketTicket L238-269 · rpcSocketUrl L271-277 · resolveDirectBearerWebSocketConnection L279-298 · resolveRemoteWebSocketConnectionUrl L300-332 · resolveRemoteDpopWebSocketConnectionUrl L333-382
+- `service.ts` (847)
+  AuthorizedRemoteEnvironment L57-65 · RemoteEnvironmentAuthorizationOptions L67-73 · AuthorizedRemoteHttpEnvironment L75-80 · RemoteEnvironmentAuthorization L82-138 · IssuedDpopToken L147-150 · mapDpopSocketError L152-159 · approvalPendingError L161-174 · make L841 · layerWithOptions L843-844 · layer L846
 - `tokenStore.ts` (35)
   RemoteDpopAccessToken L10-20 · RemoteDpopAccessTokenStore L22-31 · make L33-34

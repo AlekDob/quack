@@ -22,6 +22,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MediaVideoPlayerProps L14-31 · MediaVideoPlayer L33-219
 - `OpenMediaLink.tsx` (47)
   OpenMediaLink L8-46
-- `mediaContent.test.ts` (77) — The desktop renderer's connect-src rejects data: URLs the way fetch rejects a CORS failure.
+- `mediaContent.test.ts` (86) — The desktop renderer's connect-src rejects data: URLs the way fetch rejects a CORS failure.
 - `mediaContent.ts` (138) — Resolves web references without inheriting the desktop renderer's custom app scheme.
   resolveProtocolRelativeMediaUrl L6-13 · decodePercentBytes L14-27 · readDataUrlBlob L28-46 · fetchMediaBlob L48-70 · readMediaBlob L72-81 · downloadMedia L83-93 · readMediaPng L95-137

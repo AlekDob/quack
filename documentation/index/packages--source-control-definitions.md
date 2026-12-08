@@ -8,5 +8,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-definitions/src/
 
-- `registry.ts` (48) — GitHub comes first as the client default for unknown hosts. GitCafe, TanStack Source and Origin
-  builtInSourceControlDefinitions L18-47
+- `registry.ts` (50) — GitHub comes first as the client default for unknown hosts. GitCafe, TanStack Source and Origin
+  builtInSourceControlDefinitions L19-49

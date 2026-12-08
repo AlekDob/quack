@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/voice-input/
 
-- `controller.test.ts` (914)
-  deferred L18-26 · TestRecorder L28-33 · preparedTranscription L35-39 · preparedStreamingTranscription L41-45 · draft L47-54 · createHarness L56-913
-- `controller.ts` (804)
-  VOICE_RECORDING_LIMIT_SECONDS L15 · MICROPHONE_PERMISSION_ERROR L17-19 · isMicrophonePermissionError L21-28 · VoiceInputPhase L30-38 · VoiceInputErrorCode L39-53 · VoiceInputState L55-60 · VoiceInputFailure L62 · voiceInputBlocksSubmission L64-71 · VoiceDraftSnapshot L73-77 · VoiceRecorderStatus L79-84 · VoiceRecorder L86-91 · VoiceInputControllerDependencies L93-124 · TranscriptCommitResult L126-133 · mapPosition L141-159 · resolveTranscriptCommit L161-213 · VoiceInputSession L215-219 · acquireSession L224-233 · releaseSession L235-240 · runTranscriptionOperation L242-254 · errorCode L256-259 · preparationFailure L261-277 · transcriptionFailure L279-292 · VoiceInputController L296-798 · resetVoiceInputGlobalsForTests L800-803
+- `controller.test.ts` (918)
+  deferred L18-26 · TestRecorder L28-33 · preparedTranscription L35-39 · preparedStreamingTranscription L41-45 · draft L47-54 · createHarness L56-917
+- `controller.ts` (808)
+  VOICE_RECORDING_LIMIT_SECONDS L15 · MICROPHONE_PERMISSION_ERROR L17-19 · isMicrophonePermissionError L21-28 · VoiceInputPhase L30-38 · VoiceInputErrorCode L39-53 · VoiceInputState L55-60 · VoiceInputFailure L62 · voiceInputBlocksSubmission L64-71 · VoiceDraftSnapshot L73-77 · VoiceRecorderStatus L79-84 · VoiceRecorder L86-91 · VoiceInputControllerDependencies L93-124 · TranscriptCommitResult L126-133 · mapPosition L141-159 · resolveTranscriptCommit L161-217 · VoiceInputSession L219-223 · acquireSession L228-237 · releaseSession L239-244 · runTranscriptionOperation L246-258 · errorCode L260-263 · preparationFailure L265-281 · transcriptionFailure L283-296 · VoiceInputController L300-802 · resetVoiceInputGlobalsForTests L804-807
 - `environment.test.ts` (105)
 - `environment.ts` (334)
   EnvironmentApiClient L29-31 · getEnvironmentSpeechStatus L66-73 · getCloudSpeechKeys L75-82 · getCloudSpeechModels L84-91 · requireCloudSpeechKey L93-108 · setCloudSpeechKey L110-126 · transcribeCloudPcm L128-161 · getEnvironmentSpeechStreamUrl L163-182 · getEnvironmentSpeechModels L184-196 · downloadEnvironmentSpeechModel L198-206 · selectEnvironmentSpeechModel L208-215 · getSpeechModelDownloadOutcome L217-227 · installEnvironmentSpeechModel L228-234 · cancelEnvironmentSpeechModelDownload L236-246 · transcribeEnvironmentPcm L248-268 · postProcessEnvironmentTranscript L269-288 · updateEnvironmentSpeechAcceleration L290-300 · updateEnvironmentSpeechModelUnloadTimeout L302-313 · linkEnvironmentSpeechModels L315-324 · removeEnvironmentSpeechModel L326-333

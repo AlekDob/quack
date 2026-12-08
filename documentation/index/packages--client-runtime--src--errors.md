@@ -20,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `safeLog.ts` (110)
   SafeErrorLogAttributes L6-12 · readSafeLabel L14-16 · sanitizeStackUrl L18-31 · sanitizeStackFrame L33-35 · readSafeStack L37-48 · readErrorTag L50-59 · readTraceId L61-79 · safeErrorLogAttributes L81-109
 - `translatable.test.ts` (22)
-- `translatable.ts` (116) — One or more `msg()` sentences shown together, joined by a space. Errors carry it beside
-  MarkedText L9 · MarkedText L10 · englishSentence L12-14 · markedTextEnglish L16-18 · resolveMarkedText L20-24 · translatableDetail L25-32 · translatableMessage L33-38 · errorI18nMessage L40-51 · errorDisplayMessage L52-67 · thrownErrorMessage L68-77 · detailFromError L78-88 · messageFromError L89-99 · translatableError L100-109 · withI18nMessage L110-115
+- `translatable.ts` (109) — What `msg()` returns: plain text, or an object that carries the text's values or context.
+  Marked L5 · Marked L6 · isMarked L7-12 · MarkedText L13 · MarkedText L14 · markedTextEnglish L17-19 · resolveMarkedText L21-25 · translatableDetail L26-33 · translatableMessage L34-39 · errorI18nMessage L41-50 · errorDisplayMessage L51-63 · thrownErrorMessage L64-70 · detailFromError L71-81 · messageFromError L82-92 · translatableError L93-102 · withI18nMessage L103-108
 - `transport.test.ts` (36)
 - `transport.ts` (38) — The RPC session appends the network hint for relay connections. Any other
   isTransportConnectionErrorMessage L22-33 · sanitizeThreadErrorMessage L35-37

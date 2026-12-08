@@ -13,33 +13,33 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AttachmentClaimError L20-26 · validateAttachmentLimits L28-33 · ClaimedAttachments L35-38 · attachmentIsPendingUpload L40-44 · releaseClaimedAttachments L45-66 · claimPendingAttachments L67-172
 - `BackgroundWorkStop.integration.test.ts` (1148)
 - `CheckpointCaptureService.test.ts` (2048)
-- `CheckpointCaptureService.ts` (459)
-  CheckpointCaptureExecutionError L30-38 · CheckpointCaptureServiceV2Shape L42-48 · CheckpointCaptureServiceV2 L50-53 · layer L55-425 · makeCheckpointTurnItem L427-458
+- `CheckpointCaptureService.ts` (460)
+  CheckpointCaptureExecutionError L30-38 · CheckpointCaptureServiceV2Shape L42-48 · CheckpointCaptureServiceV2 L50-53 · layer L55-426 · makeCheckpointTurnItem L428-459
 - `CheckpointRestoreSafety.test.ts` (457)
 - `CheckpointRestoreSafety.ts` (221)
   SHARED_WORKSPACE_RESTORE_MESSAGE L19-22 · isCheckpointRestoreIsolated L23-220
-- `CheckpointRollbackService.taskFolder.test.ts` (757)
+- `CheckpointRollbackService.taskFolder.test.ts` (758)
   Options L59-66 · State L67-69
-- `CheckpointRollbackService.test.ts` (1027)
-- `CheckpointRollbackService.ts` (576)
-  ROLLBACK_FAILED_MESSAGE L46-47 · CheckpointRollbackExecutionError L49-79 · rollbackFailureClientMessage L91-97 · CheckpointRollbackServiceV2Shape L99-109 · CheckpointRollbackServiceV2 L111-114 · layer L116-575
+- `CheckpointRollbackService.test.ts` (1118)
+- `CheckpointRollbackService.ts` (607)
+  ROLLBACK_FAILED_MESSAGE L45-46 · CheckpointRollbackExecutionError L48-78 · rollbackFailureClientMessage L90-96 · CheckpointRollbackServiceV2Shape L98-108 · CheckpointRollbackServiceV2 L110-113 · layer L115-606
 - `CheckpointScopeOwnership.test.ts` (245)
-- `CheckpointService.test.ts` (830)
-- `CheckpointService.ts` (1229)
-  CheckpointRootScopePrepareError L45-56 · CheckpointBaselineCaptureError L58-69 · CheckpointCaptureError L71-82 · CheckpointRestoreError L84-95 · CheckpointDeleteStaleRefsError L97-108 · CheckpointServiceV2Error L110-116 · CheckpointServiceV2Error L117 · NestedScopePaths L122-129 · nestedScopePaths L130-167 · CheckpointServiceV2Shape L169-280 · CheckpointServiceV2 L282-285 · checkpointRefForScopeOrdinal L296-299 · checkpointIdForScopeOrdinal L301-312 · makeCheckpoint L342-369 · layer L371-1228
+- `CheckpointService.test.ts` (902)
+- `CheckpointService.ts` (1270)
+  CheckpointRootScopePrepareError L45-56 · CheckpointBaselineCaptureError L58-69 · CheckpointCaptureError L71-82 · CheckpointRestoreError L84-95 · CheckpointDeleteStaleRefsError L97-108 · CheckpointServiceV2Error L110-116 · CheckpointServiceV2Error L117 · NestedScopePaths L122-129 · nestedScopePaths L130-167 · CheckpointServiceV2Shape L169-281 · CheckpointServiceV2 L283-286 · checkpointRefForScopeOrdinal L297-300 · checkpointIdForScopeOrdinal L302-313 · makeCheckpoint L343-370 · layer L372-1269
 - `ClaudeAutomaticDelivery.integration.test.ts` (1642)
   frame L65-67
 - `CommandOutputHub.test.ts` (359)
   applyFrame L56-63
 - `CommandOutputHub.ts` (310)
   Subscriber L43-49 · CommandOutputTarget L51 · CommandOutputHubShape L53-60 · CommandOutputHub L62-64 · commandKey L68-70 · persistedCommandOutput L72-91 · setBounded L93-106 · make L108-303 · layer L305-309
-- `CommandPolicy.test.ts` (406)
-  capabilities L30-34 · dispatchProjection L36-310
+- `CommandPolicy.test.ts` (366)
+  capabilities L29-33 · dispatchProjection L35-270
 - `CommandPolicy.ts` (472)
   SteeringExecutionPolicyV2 L20 · SteeringExecutionPolicyV2 L21 · ForkExecutionPolicyV2 L23 · ForkExecutionPolicyV2 L24 · CommandPolicyCapability L26-37 · CommandPolicyCapability L38 · CommandPolicyCapabilityUnsupportedError L40-53 · CommandPolicyV2Error L55 · CommandPolicyV2Error L56 · MessageDispatchMode L58-66 · isProviderSignOutPrompt L67-72 · isNativeMaintenanceCommand L74-88 · goalCommandStopsActiveRun L89-103 · resolveMessageDispatch L105-123 · resolveMessageDispatchIntent L124-147 · isActiveRun L148-160 · canForkBusySourceNatively L161-171 · followUpOwnerRun L172-180 · providerSwitchWaitsForTurn L181-188 · providerTurnCapabilities L190-204 · resolveDeliveryIntent L206-244 · CapabilityCheckInput L246-251 · CommandPolicyV2Shape L253-289 · CommandPolicyV2 L291-293 · unsupported L295-307 · layer L463-471
 - `CommandReceiptStore.ts` (203)
   CommandReceiptStoreWriteError L10-20 · CommandReceiptStoreReadError L22-32 · CommandReceiptStoreV2Error L34-37 · CommandReceiptStoreV2Error L38 · CommandReceiptV2Status L40 · CommandReceiptV2Status L41 · CommandReceiptV2 L43-51 · CommandReceiptV2 L52 · ProjectCommandReceiptV2 L54-62 · ProjectCommandReceiptV2 L63 · AnyCommandReceiptV2 L65 · CommandReceiptStoreV2Shape L67-82 · CommandReceiptStoreV2 L84-87 · fromApplicationReceipt L102-112 · toApplicationReceipt L114-128 · layer L200 · layerFromApplicationReceipts L202
-- `ContextHandoffBudget.test.ts` (690)
+- `ContextHandoffBudget.test.ts` (729)
 - `ContextHandoffDelivery.ts` (167) — A first word with a second slash is a path, not a command.
   isSlashCommandMessage L19-24 · withInlineContext L25-28 · deliverContextHandoffs L29-157 · ContextHandoffDeliveryUncertainError L159-166
 - `ContextHandoffService.test.ts` (501)
@@ -48,25 +48,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ContextHandoffPrepareError L32-45 · ContextHandoffServiceV2Error L47 · ContextHandoffServiceV2Error L48 · ContextHandoffServiceV2Shape L50-104 · ContextHandoffServiceV2 L106-109 · compactText L111-119 · visibleDeltaRunOrdinals L121-137 · visibleConversationItems L138-148 · ForkHistorySource L150-152 · readInheritedHandoffItems L191-220 · readForkHistoryItems L221-232 · summarizeDeltaItem L234-251 · makeForkDeltaSummary L253-272 · makeSideChatContext L277-310 · isSideChatContextHandoff L311-312 · makeLegacyImportSummary L314-373 · layer L646-647
 - `DelegatedChildTerminalRetry.test.ts` (585)
   ParentRead L37-45
-- `DelegatedCompletionDelivery.test.ts` (6406)
+- `DelegatedCompletionDelivery.test.ts` (6722) — large file, probably generated
 - `DelegatedTaskQuestionReactor.ts` (281)
   DelegatedTaskQuestionReactor L23-29 · layer L280
 - `DispatchModeLimit.test.ts` (364)
 - `DispatchModeLimit.ts` (113)
   DispatchModes L11-14 · DispatchModeRefusal L16-21 · DispatchModeLimitValue L22-24 · DispatchModeLimit L26-29 · exceededDispatchModeLimit L33-43 · RuntimeModeCeiling L44-49 · narrowToCeiling L50-58 · RuntimeModeCeilingRefusal L60-72 · runtimeModeCeilingRefusal L73-96 · threadsStartingWork L97-112
-- `EffectOutbox.ts` (816)
-  OrchestrationEffectRequestV2 L36-147 · OrchestrationEffectRequestV2 L148 · REPLAY_SAFE_EFFECT_TYPES_AFTER_PROCESS_LOSS L150-162 · PROCESS_BOUND_EFFECT_TYPES L164-172 · OrchestrationEffectStatusV2 L174-180 · OrchestrationEffectStatusV2 L181-183 · SETTLED_EFFECT_RETENTION L184 · OrchestrationEffectV2 L187-200 · PendingOrchestrationEffectV2 L202-208 · EffectOutboxError L210-221 · EffectOutboxV2Shape L225-281 · EffectOutboxV2 L283-285 · EffectRow L287-301 · layer L326-803 · layerPruneWorker L805-815
-- `EffectWorker.test.ts` (844)
-  restartEffect L55-87 · layerExecutorFor L89-235
+- `EffectOutbox.ts` (846)
+  OrchestrationEffectRequestV2 L36-147 · OrchestrationEffectRequestV2 L148 · REPLAY_SAFE_EFFECT_TYPES_AFTER_PROCESS_LOSS L150-162 · PROCESS_BOUND_EFFECT_TYPES L164-172 · OrchestrationEffectStatusV2 L174-180 · OrchestrationEffectStatusV2 L181-183 · SETTLED_EFFECT_RETENTION L184 · OrchestrationEffectV2 L187-200 · PendingOrchestrationEffectV2 L202-208 · EffectOutboxError L210-221 · EffectOutboxV2Shape L225-284 · EffectOutboxV2 L286-288 · EffectRow L290-304 · layer L329-833 · layerPruneWorker L835-845
+- `EffectWorker.test.ts` (845)
+  restartEffect L55-87 · layerExecutorFor L89-236
 - `EffectWorker.ts` (1177)
   OrchestrationEffectExecutionError L39-46 · isNonRetryableProviderTurnControlFailure L56-68 · OrchestrationEffectExecutorV2Shape L83-88 · OrchestrationEffectExecutorV2 L90-93 · layerExecutor L95-772 · OrchestrationEffectWorkerError L794-801 · ClaimFilter L815 · OrchestrationEffectWorkerV2Shape L817-827 · OrchestrationEffectWorkerV2 L829-832 · OrchestrationEffectWorkerOptions L834-837 · layerWithOptions L839-1084 · layer L1086 · OrchestrationEffectDaemonOptions L1088-1091 · runDaemonWithOptions L1099-1174 · runDaemon L1176
 - `EventSink.test.ts` (116)
-- `EventSink.ts` (1339)
-  EventSinkWriteError L43-54 · EventSinkStreamError L56-69 · EventSinkV2Error L71 · EventSinkV2Error L72 · ProviderBatchPublication L74-80 · EventSinkV2Shape L93-266 · EventSinkV2 L268-270 · layerFromStores L1322 · layer L1324-1338
+- `EventSink.ts` (1352)
+  EventSinkWriteError L43-54 · EventSinkStreamError L56-69 · EventSinkV2Error L71 · EventSinkV2Error L72 · ProviderBatchPublication L74-80 · EventSinkV2Shape L93-270 · EventSinkV2 L272-274 · layerFromStores L1335 · layer L1337-1351
 - `EventStore.ts` (157)
   EventStoreAppendEventsError L17-27 · EventStoreReadEventsError L29-42 · EventStoreV2Error L44-47 · EventStoreV2Error L48 · EventStoreV2Shape L50-73 · EventStoreV2 L75-77 · layer L152-154 · layerFromOrchestrationEventStore L156
-- `FoundationPersistence.test.ts` (4691)
-  makeThread L144-172 · threadCreatedEvent L174-187 · nodeComparisonEvent L427-4690
+- `FoundationPersistence.test.ts` (4738)
+  makeThread L144-172 · threadCreatedEvent L174-187 · nodeComparisonEvent L460-4737
 - `GuestShare.test.ts` (358)
 - `GuestShareDecider.ts` (259)
   GuestShareCommand L16-28 · GUEST_FAILURE L29-34 · releasedGuestAttachmentIds L48-66 · trimResolved L67-78 · decideGuestShareCommand L103-200 · decideGuestMessageSend L201-229 · guestShareAfterCancelledSend L230-251 · withoutGuestAttribution L252-258
@@ -85,33 +85,33 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeChildWorkQuery L19-29 · layer L127
 - `NotificationMailbox.ts` (38)
   isBufferedProviderNotification L8-22 · isUndeliveredMailboxSteer L23-37
-- `OpenCode2OrchestratorV2.integration.test.ts` (990)
-- `Orchestrator.control-reads.test.ts` (3676)
+- `OpenCode2OrchestratorV2.integration.test.ts` (996) — @effect-diagnostics-next-line nodeBuiltinImport:off -- the rule builders below need a sync hash.
+- `Orchestrator.control-reads.test.ts` (3679)
 - `Orchestrator.migration.test.ts` (43)
-- `Orchestrator.receipt-race.test.ts` (170)
-- `Orchestrator.ts` (18184) — large file, probably generated
+- `Orchestrator.receipt-race.test.ts` (210)
+- `Orchestrator.ts` (18635) — large file, probably generated
 - `PendingSettleScripts.ts` (37) — Threads whose settle script is queued or running. Settlement closes a thread's terminals before
   PendingSettleScripts L10-18 · layer L20-36
 - `ProjectCommands.test.ts` (210)
-- `ProjectCommands.ts` (245)
-  ProjectCreateCommand L20-28 · ProjectMetaUpdateCommand L30-45 · ProjectDeleteCommand L47-51 · ProjectCommand L53 · ProjectCommandInvariantError L55-65 · ProjectCommandMissingProjectError L67-77 · ProjectWorkspaceConflictError L79-89 · ProjectCommandRejection L91-95 · ProjectCommandRejection L96 · encodeProjectCommandRejection L99 · decodeProjectCommandRejection L100-102 · ProjectCommandState L104-107 · planProjectCommand L113-244
+- `ProjectCommands.ts` (247)
+  ProjectCreateCommand L21-30 · ProjectMetaUpdateCommand L32-47 · ProjectDeleteCommand L49-53 · ProjectCommand L55 · ProjectCommandInvariantError L57-67 · ProjectCommandMissingProjectError L69-79 · ProjectWorkspaceConflictError L81-91 · ProjectCommandRejection L93-97 · ProjectCommandRejection L98 · encodeProjectCommandRejection L101 · decodeProjectCommandRejection L102-104 · ProjectCommandState L106-109 · planProjectCommand L115-246
 - `ProjectSettingsUpgrade.integration.test.ts` (201)
 - `ProjectStore.test.ts` (167)
-- `ProjectStore.ts` (319)
-  ProjectStoreV2Error L21-31 · ProjectRow L33-50 · ProjectRow L51 · toShell L63-82 · ProjectStoreV2 L84-110 · make L111-316 · layer L318
+- `ProjectStore.ts` (329)
+  ProjectStoreV2Error L21-31 · ProjectRow L33-50 · ProjectRow L51 · toShell L63-82 · ProjectStoreV2 L84-112 · make L113-326 · layer L328
 - `ProjectionControlReads.test.ts` (409)
   fixtureEvents L49-194
 - `ProjectionMaintenance.test.ts` (668)
   makeThread L53-77 · threadCreated L79-88 · itemEvent L97-153 · subagentEvents L155-229 · messageUpdated L393-414
-- `ProjectionMaintenance.ts` (606)
-  ProjectionMaintenanceError L18-24 · ProjectionMaintenanceV2Shape L26-47 · ProjectionMaintenanceV2 L49-54 · DELETED_THREAD_TITLE L63-67 · DELETED_THREAD_CONTENT_TABLES L68-81 · MetadataRow L83-87 · layer L89-605
+- `ProjectionMaintenance.ts` (621)
+  ProjectionMaintenanceError L18-24 · ProjectionMaintenanceV2Shape L26-47 · ProjectionMaintenanceV2 L49-54 · DELETED_THREAD_TITLE L66-70 · DELETED_THREAD_CONTENT_TABLES L71-84 · MetadataRow L86-90 · layer L92-620
 - `ProjectionRecovery.test.ts` (1734)
-- `ProjectionSettlement.test.ts` (734)
-- `ProjectionStore.test.ts` (12454) — large file, probably generated
-- `ProjectionStore.ts` (10256) — large file, probably generated
+- `ProjectionSettlement.test.ts` (736)
+- `ProjectionStore.test.ts` (12706) — large file, probably generated
+- `ProjectionStore.ts` (10600) — large file, probably generated
 - `ProviderAdapterRegistry.test.ts` (243)
-- `ProviderAdapterRegistry.ts` (219)
-  ProviderAdapterRegistryLookupError L21-30 · ProviderAdapterRegistryMetadataError L32-35 · ProviderAdapterRegistryV2Error L37-41 · ProviderAdapterRegistryV2Error L42 · ProviderAdapterRegistryV2Shape L44-58 · ProviderAdapterRegistryV2 L60-63 · layerFromProviderInstanceRegistry L65-179 · makeRegistry L181-194 · layerFromAdapters L196-203 · layerFromAdaptersEffect L205-212 · layerSingle L214-218
+- `ProviderAdapterRegistry.ts` (222)
+  ProviderAdapterRegistryLookupError L21-33 · ProviderAdapterRegistryMetadataError L35-38 · ProviderAdapterRegistryV2Error L40-44 · ProviderAdapterRegistryV2Error L45 · ProviderAdapterRegistryV2Shape L47-61 · ProviderAdapterRegistryV2 L63-66 · layerFromProviderInstanceRegistry L68-182 · makeRegistry L184-197 · layerFromAdapters L199-206 · layerFromAdaptersEffect L208-215 · layerSingle L217-221
 - `ProviderCommitBatch.test.ts` (738)
   event L17-38 · snapshot L39-47
 - `ProviderCommitBatch.ts` (519) — While another write waits, a shared transaction stops taking jobs after this long.
@@ -120,18 +120,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layerTest L96-664
 - `ProviderContinuationService.ts` (351)
   delegatedCompletionText L22-27 · currentDelegatedCompletionDelivery L29-51 · delegatedCompletionRetryKey L53-60 · layer L62-350
-- `ProviderEventIngestor.test.ts` (2609)
+- `ProviderEventIngestor.test.ts` (2642)
   threadCreatedEvent L177-235
-- `ProviderEventIngestor.ts` (930)
-  ProviderEventNormalizeError L46-59 · ProviderEventPublishError L61-76 · ProviderEventIngestorV2Error L82-85 · ProviderEventIngestorV2Error L86 · TodoListPlan L88 · withPlanStepDurations L90-150 · runsOffNativeBranch L158-194 · ProviderEventIngestInput L196-206 · ProviderEventIngestorV2Shape L208-227 · ProviderEventIngestorV2 L229-232 · compactUndefined L234-236 · layer L240-929
+- `ProviderEventIngestor.ts` (938)
+  ProviderEventNormalizeError L46-59 · ProviderEventPublishError L61-76 · ProviderEventIngestorV2Error L82-85 · ProviderEventIngestorV2Error L86 · TodoListPlan L88 · withPlanStepDurations L90-150 · runsOffNativeBranch L158-194 · ProviderEventIngestInput L196-206 · ProviderEventIngestorV2Shape L208-227 · ProviderEventIngestorV2 L229-232 · compactUndefined L234-236 · layer L240-937
 - `ProviderRuntimeRecoveryService.regression.test.ts` (83)
-- `ProviderRuntimeRecoveryService.test.ts` (1703)
-- `ProviderRuntimeRecoveryService.ts` (1269)
-  ProviderRuntimeRecoveryError L47-58 · ProviderRuntimeRecoverySummary L64-70 · ProviderRuntimeReconciliationSummary L72-78 · ProviderRuntimeRecoveryService L80-89 · nonterminalRuns L91-101 · isBackgroundCapableTurnItemType L103-105 · isNonterminalTurnItemStatus L107-115 · isAppOwnedDelegation L116-124 · isAppOwnedDelegationItem L126-130 · providerThreadHasPendingBackgroundTasks L132-136 · resolveStaleBackgroundItemProviderInstanceId L138-160 · make L176-1266 · layer L1268
-- `ProviderSessionManager.test.ts` (6592)
-  FlakyReleaseWrites L103-110 · TestProviderRuntimeState L229-239 · makeProviderSession L262-279 · makeThreadCreatedEvent L281-338 · makeProviderThread L340-375 · unimplemented L470-477 · layerTest L661-806 · makeBrowserAccessProject L849-867 · runBrowserAccessScenario L882-976 · makePendingRuntimeRequestEvents L978-2179
-- `ProviderSessionManager.ts` (3931)
-  PROVIDER_INTERRUPT_TIMEOUT_MS L99 · OwnBusyTurns L104-107 · ProviderErrorItem L118 · ProviderRetryItem L119-124 · delegatedTaskWillWake L134-155 · ProviderSessionReleaseReason L157-162 · ProviderSessionReleaseReason L163-165 · ProviderSessionOpenError L185-196 · ProviderSessionLookupError L198-208 · ProviderSessionCloseError L210-220 · ProviderSessionReleaseError L222-233 · ProviderSessionActivityError L235-245 · ProviderSessionManagerV2Error L247-254 · ProviderSessionManagerV2Error L255 · ProviderSessionManagerV2Shape L257-333 · ProviderSessionManagerV2 L335-338 · LiveSessionEntry L340-362 · IdleThreadUnload L364-369 · ProviderSessionEventSignal L371-376 · ProviderSessionManagerV2LayerOptions L378-382 · releaseStatusFor L384-388 · releasedRuntimeRequestStatusFor L390-394 · sessionKey L396-398 · sessionScopedArtifactThreadId L400-424 · providerThreadRuntimeKey L426-435 · isLoadKeyFor L437-446 · providerThreadLoadKey L448-466 · layerWithOptions L468-3928 · layer L3930
+- `ProviderRuntimeRecoveryService.test.ts` (1732)
+- `ProviderRuntimeRecoveryService.ts` (1270)
+  ProviderRuntimeRecoveryError L47-58 · ProviderRuntimeRecoverySummary L64-70 · ProviderRuntimeReconciliationSummary L72-78 · ProviderRuntimeRecoveryService L80-89 · nonterminalRuns L91-101 · isBackgroundCapableTurnItemType L103-105 · isNonterminalTurnItemStatus L107-115 · isAppOwnedDelegation L116-124 · isAppOwnedDelegationItem L126-130 · providerThreadHasPendingBackgroundTasks L132-136 · resolveStaleBackgroundItemProviderInstanceId L138-160 · make L176-1267 · layer L1269
+- `ProviderSessionManager.test.ts` (6829) — large file, probably generated
+- `ProviderSessionManager.ts` (4018)
+  PROVIDER_INTERRUPT_TIMEOUT_MS L100 · OwnBusyTurns L105-108 · ProviderErrorItem L119 · ProviderRetryItem L120-125 · delegatedTaskWillWake L135-156 · ProviderSessionReleaseReason L158-163 · ProviderSessionReleaseReason L164-166 · ProviderSessionOpenError L186-197 · ProviderSessionLookupError L199-209 · ProviderSessionCloseError L211-221 · ProviderSessionReleaseError L223-234 · ProviderSessionActivityError L236-246 · ProviderSessionManagerV2Error L248-255 · ProviderSessionManagerV2Error L256 · ProviderSessionManagerV2Shape L258-341 · ProviderSessionManagerV2 L343-346 · LiveSessionEntry L348-372 · IdleThreadUnload L374-379 · ProviderSessionEventSignal L381-386 · ProviderSessionManagerV2LayerOptions L388-392 · releaseStatusFor L394-398 · releasedRuntimeRequestStatusFor L400-404 · sessionKey L406-408 · sessionScopedArtifactThreadId L410-434 · providerThreadRuntimeKey L436-445 · isLoadKeyFor L447-456 · providerThreadLoadKey L458-476 · layerWithOptions L478-4015 · layer L4017
 - `ProviderSessionTransitionPolicy.test.ts` (104)
 - `ProviderSessionTransitionPolicy.ts` (89)
   ProviderSessionTransition L12-17 · ProviderSessionTransitionState L19-26 · ProviderSessionTransitionTarget L28-30 · decideProviderSessionTransition L32-88
@@ -139,22 +138,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   projection L32-53 · deadSessionRecord L55-66 · layerTest L68-157 · deadNativeThreadProjection L159-344
 - `ProviderSwitchService.ts` (197)
   ProviderSwitchPlanV2 L21-25 · ProviderSwitchPlanError L27-34 · ProviderSwitchServiceV2Shape L36-44 · ProviderSwitchServiceV2 L46-49 · layer L55-196
-- `ProviderTurnControlService.test.ts` (475)
-  makeProjection L42-127 · layerProjectionStore L129-204 · layerSessions L206-474
+- `ProviderTurnControlService.test.ts` (477)
+  makeProjection L42-127 · layerProjectionStore L129-205 · layerSessions L207-476
 - `ProviderTurnControlService.ts` (534)
   ProviderTurnControlError L38-50 · ProviderTurnControlServiceV2Shape L54-107 · ProviderTurnControlServiceV2 L109-112 · layer L114-533
-- `ProviderTurnStartService.test.ts` (3686)
-  startWithMissingWorktree L114-318 · makeLocalCommandHarness L477-1494 · layerStartEffectWorker L1496-1522
+- `ProviderTurnStartService.test.ts` (4017)
+  startWithMissingWorktree L118-327 · makeLocalCommandHarness L662-1691 · layerStartEffectWorker L1693-1719
 - `ProviderTurnStartService.testkit.ts` (77)
   layerNoTaskFolders L26-29 · layer L31-45 · layerRealGit L46-76
-- `ProviderTurnStartService.ts` (2914)
-  ProviderTurnStartError L100-108 · WorktreeSetupScriptFailedError L110-119 · abandonedProviderTurns L127-162 · findBaselineSourceOrdinal L163-198 · unsettledStoppedProviderTurn L207-243 · isProviderTurnStartError L245 · ProviderTurnStartRunStateMissingError L344-349 · isProviderTurnStartRunStateMissingError L351-353 · ProviderTurnStartServiceV2Shape L372-385 · ProviderTurnStartServiceV2 L387-390 · layer L392-2913
-- `PullRequestSyncReactor.test.ts` (2437)
+- `ProviderTurnStartService.ts` (2963)
+  ProviderTurnStartError L101-109 · WorktreeSetupScriptFailedError L111-120 · abandonedProviderTurns L128-163 · findBaselineSourceOrdinal L164-199 · unsettledStoppedProviderTurn L208-243 · isProviderTurnStartError L245 · ProviderTurnStartRunStateMissingError L352-357 · isProviderTurnStartRunStateMissingError L359-361 · ProviderTurnStartServiceV2Shape L380-393 · ProviderTurnStartServiceV2 L395-398 · layer L400-2962
+- `PullRequestSyncReactor.test.ts` (2476)
   SyncCommand L55-58 · LinkCommand L59 · ChecksReopenCommand L60-63 · makeProject L67-77 · makeThread L79-104 · makeLink L106-134 · TestShellSnapshot L136-141 · makeSnapshot L143-153 · makeSummary L155-172 · HarnessOptions L182-193 · Harness L312 · runUpdated L350-380 · commandRan L382-416 · applySync L418-437 · makeGrowingStack L449-483
-- `PullRequestSyncReactor.ts` (988)
-  QUIET_AFTER_MS L50 · QUIET_SYNC_INTERVAL_MS L51-53 · shellScript L96-107 · heredocEnd L108-123 · doubleQuoteEnd L124-146 · CarriedText L148-158 · carriedText L159-194 · replaceCarriedText L195-205 · shellSegments L212-222 · CommandExecution L226-233 · changeRequestsCreatedBy L234-264 · SnapshotFields L268 · LinkEntry L270-273 · siblingChangeRequestUrl L289-300 · snapshotFieldsOf L302-323 · withKnownMergeability L324-340 · avatarIdentity L341-349 · snapshotFieldsEqual L351-371 · stacksEqual L373-396 · nativeStackKeyOf L397-400 · sameLayerNumbers L402-407 · skipReason L409-412 · rateLimitRetryAt L414-421 · isUnsettled L423-425 · PullRequestSyncReactor L427-437 · make L438-985 · layer L987
-- `PullRequestWatchReactor.ts` (1009)
-  WatchTarget L85-89 · WatchGroup L91-95 · LastRead L97-105 · ReadPlan L107-110 · Wake L112-118 · HeldWake L119-126 · WatchEndReason L130-137 · WatchLife L139-148 · planRead L171-210 · watchesEqual L214-235 · PullRequestWatchReactor L237-245 · make L246-1006 · layer L1008
+- `PullRequestSyncReactor.ts` (1001)
+  QUIET_AFTER_MS L51 · QUIET_SYNC_INTERVAL_MS L52-54 · shellScript L97-108 · heredocEnd L109-124 · doubleQuoteEnd L125-147 · CarriedText L149-159 · carriedText L160-195 · replaceCarriedText L196-206 · shellSegments L213-223 · CommandExecution L227-234 · changeRequestsCreatedBy L235-265 · SnapshotFields L269 · LinkEntry L271-274 · siblingChangeRequestUrl L290-303 · hostUrlFor L304-310 · snapshotFieldsOf L312-333 · withKnownMergeability L334-350 · avatarIdentity L351-359 · snapshotFieldsEqual L361-381 · stacksEqual L383-406 · nativeStackKeyOf L407-410 · sameLayerNumbers L412-417 · skipReason L419-422 · rateLimitRetryAt L424-431 · isUnsettled L433-435 · PullRequestSyncReactor L437-447 · make L448-998 · layer L1000
+- `PullRequestWatchReactor.ts` (1014)
+  WatchTarget L85-89 · WatchGroup L91-95 · LastRead L97-105 · ReadPlan L107-110 · Wake L112-118 · HeldWake L119-126 · WatchEndReason L130-138 · WatchLife L140-149 · planRead L172-211 · watchesEqual L215-236 · PullRequestWatchReactor L238-246 · make L247-1011 · layer L1013
 - `QueuedRunOrder.test.ts` (66)
 - `QueuedRunOrder.ts` (52)
   isAutomaticCompletionRun L4-11 · queuedRunsInDeliveryOrder L13-51
@@ -162,28 +161,28 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Offers L48-51
 - `ResourceCleanupService.ts` (138)
   ResourceCleanupError L16-24 · ResourceCleanupService L26-43 · layer L45-137
-- `RestartBackgroundNote.test.ts` (332)
+- `RestartBackgroundNote.test.ts` (370)
   run L29-43
-- `RestartBackgroundNote.ts` (611)
-  Work L19 · Attempt L20 · compactLabel L24-35 · labelWithId L36-42 · cancelledTurnItemWork L43-88 · awaitingProviderThreadId L89-97 · restartWorkKind L99-113 · cancelledRosterTaskWork L115-134 · BackgroundWorkLossCause L139-141 · restartCancelledBackgroundWorkNote L142-154 · cohortWasStopped L155-166 · pendingStoppedDelegatedTasks L167-209 · stoppedDelegatedTasksNote L211-227 · ProviderTurnState L229-232 · isRestartNoteSource L234-241 · isNoteSource L243-261 · isAwaitedWork L262-264 · runOutcome L266-275 · latestStartedRun L276-293 · neverStarted L294-300 · cancelledBeforeStart L301-307 · delegatedTaskRuns L308-344 · delegatedTaskAwaitsWork L345-369 · delegatedTaskResultRun L370-384 · continuationFailedBeforePrompt L385-396 · continuationStartRetryDelayMs L401-430 · isRestartContinuationSource L432-441 · continuationLookup L442-459 · ContinuationLookup L461-463 · restartContinuationNote L464-471 · +5 more
+- `RestartBackgroundNote.ts` (626)
+  Work L19 · Attempt L20 · compactLabel L24-35 · labelWithId L36-42 · cancelledTurnItemWork L43-88 · awaitingProviderThreadId L89-97 · restartWorkKind L99-113 · cancelledRosterTaskWork L115-134 · BackgroundWorkLossCause L139-141 · restartCancelledBackgroundWorkNote L142-154 · cohortWasStopped L155-166 · pendingStoppedDelegatedTasks L167-211 · stoppedDelegatedTasksNote L213-229 · ProviderTurnState L231-234 · isRestartNoteSource L236-243 · isNoteSource L245-263 · isAwaitedWork L264-266 · runOutcome L268-277 · latestStartedRun L278-295 · neverStarted L296-302 · cancelledBeforeStart L303-309 · delegatedTaskRuns L310-346 · delegatedTaskAwaitsWork L347-371 · delegatedTaskResultRun L372-386 · continuationFailedBeforePrompt L387-398 · continuationStartRetryDelayMs L403-432 · latestRestartContinuation L434-445 · isRestartContinuationSource L447-456 · continuationLookup L457-474 · ContinuationLookup L476-478 · +6 more
 - `RestartContinuation.test.ts` (1560)
   makeProjection L45-613
-- `RestartContinuation.ts` (390)
-  restartContinuationBlocked L45-93 · restartStopRequested L94-139 · hasOpenAwaitedWork L140-169 · restartContinuationRun L170-239 · continueRestartedRun L241-389
+- `RestartContinuation.ts` (392)
+  restartContinuationBlocked L45-93 · restartStopRequested L94-141 · hasOpenAwaitedWork L142-171 · restartContinuationRun L172-241 · continueRestartedRun L243-391
 - `RunCompletionReads.test.ts` (161)
 - `RunExecutionService.test.ts` (5361)
   captureRootRunTermination L4102-4397 · BackgroundScenarioIds L4399-4410 · backgroundScenarioIds L4412-4425 · childThreadCreatedEvent L4427-4442 · childBackgroundTurnItemEvent L4444-4462 · backgroundTurnItemEvent L4464-4484 · backgroundTurnItemEventForRun L4486-4498 · subagentEvent L4500-4514 · makeRunOwnedSubagentFixture L4516-4549 · makeRunOwnedSubagentTurnItemFixture L4551-4587 · makeLinkedChildTurnItemFixture L4589-4633 · makeRunOwnedSubagentNodeFixture L4635-4661 · makeRunOwnedSubagentChildNodeFixture L4663-4685 · rootTerminalEvent L4687-4712 · runBackgroundItemScenario L4714-5113 · childAssistantSnapshot L5117-5128 · linkedSubagentEvent L5130-5148 · streamedMessageEvent L5268-5360
 - `RunExecutionService.ts` (2436)
   ProviderEventRoutingState L66-75 · ProviderEventRouteIdentity L77-82 · InheritedBackgroundTurnItemRoute L84-87 · ProviderTerminalEvent L89-92 · isTerminalProviderTurnStatus L94-101 · isSettledSubagentStatus L103-107 · isSettledTurnItemStatus L121-123 · isSettledRunEligibleForInheritedBackground L125-129 · selectInheritedBackgroundTurnItems L130-157 · SubagentTurnItem L159-161 · OpenRunOwnedSubagentProjection L167-173 · UnsettledWork L175-179 · RunOwnedSubagentTerminalStatus L181-184 · isOpenExecutionNodeStatus L186-188 · isRunOwnedSubagentTerminalStatus L190-194 · streamedThreadId L196-200 · childTurnsContinue L202-206 · canRouteRelatedSubagent L207-209 · emptyOpenRunOwnedSubagentProjection L211-219 · withLinkedChildThreadId L221-231 · cascadeTerminalizeRunOwnedSubagents L233-346 · finalProviderThreadStatus L380-384 · makeProviderEventRoutingState L386-410 · routeProviderEvent L412-603 · RunExecutionStartError L605-616 · RunExecutionIngestError L620-630 · RunExecutionServiceV2Error L633-636 · RunExecutionServiceV2Error L637 · RunExecutionServiceV2StartRootRunInput L639-693 · RunBaselineInput L695-698 · +3 more
-- `RunFinalizationQueue.test.ts` (173)
+- `RunFinalizationQueue.test.ts` (245)
 - `RunFinalizationService.test.ts` (469)
 - `RunFinalizationService.ts` (213)
   RunFinalizationError L20-29 · RunFinalizationRefreshError L31-34 · RunFinalizationObserver L36-54 · RunFinalizationService L56-65 · layer L120 · layerObserver L122-212
 - `RunMetrics.test.ts` (311)
 - `RunMetrics.ts` (107)
   RunOutcome L31-43 · makeRunOutcomeRecorder L44-106
-- `RuntimePolicy.test.ts` (287)
-  makeThread L35-68
+- `RuntimePolicy.test.ts` (289)
+  makeThread L36-69
 - `RuntimePolicy.ts` (235)
   RuntimePolicyResolveError L23-40 · RuntimePolicyAboveCeilingError L41-53 · isRuntimePolicyAboveCeilingError L55 · RuntimePolicyV2Error L57-60 · RuntimePolicyV2Error L61 · RuntimePolicyV2Override L63-68 · RuntimePolicyV2Override L69 · RuntimePolicyV2Shape L71-76 · RuntimePolicyV2 L78-80 · providerRuntimeMode L82-91 · layerEnforcingCeiling L113-129 · layerFromProjectStore L131-203 · layerWithOverride L205-234
 - `RuntimeRequestService.test.ts` (101)
@@ -196,7 +195,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   shellFixture L150-745
 - `ShellStream.ts` (852)
   ShellDelta L41-44 · canResumeShellFrom L54-85 · loadShellUnlessResumable L86-110 · projectIdentitiesDigest L111-125 · resumeIdentityRoots L126-144 · bufferShellLiveStream L145-164 · buildActiveShellSnapshot L166-178 · ShellTrimRow L180-188 · ShellTrimFacts L189-197 · shellTrimFacts L201-237 · hiddenChildAncestorIds L239-249 · omitIdleSubagentShellsWith L251-262 · omitOlderSettledShellsWith L264-305 · omitIdleSubagentShells L306-315 · activeShellRowsForSubscriber L316-335 · omitOlderSettledShells L336-345 · ShellSubscriberOptions L347-350 · trimShellSnapshot L352-371 · shellSubscriberThreadIds L372-412 · loadSubscriberShellSnapshot L413-457 · loadShellSnapshotParts L458-485 · loadOlderSettledThreadsPage L486-522 · ShellApplicationEvent L524-535 · shouldPublishShellApplicationEvent L553-581 · toShellApplicationEvent L582-595 · coalesceShellApplicationEvents L597-619 · composeShellStreamWithEnrichment L620-676 · dedupeShellEnrichment L680-719 · shellStreamItemFromEnrichmentRefresh L721-740 · shellStreamItemsFromInitialSnapshot L742-768 · +3 more
-- `SteeringCompletion.integration.test.ts` (4654)
+- `SteeringCompletion.integration.test.ts` (4725)
 - `SubagentProjection.test.ts` (754)
   makeParentThread L57-220 · taskFixture L222-753
 - `ThreadCommandExecutor.ts` (32) — One thread deletion plans and commits at a time: each decides what its deleted fork
@@ -205,11 +204,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeProjection L40-307
 - `ThreadDeletion.ts` (247)
   ThreadDeletionPlan L12-15 · planThreadDeletion L17-246
-- `ThreadFind.test.ts` (1048)
-  item L114-154 · run L156-185
-- `ThreadFind.ts` (542)
-  FindRow L27-32 · FindPayload L33-39 · FindDocument L40-44 · RenderedDocument L45-48 · CompletedScans L49-57 · RenderedSnapshot L58-67 · TextKey L68-76 · textKey L78-99 · parseText L101-115 · documentFor L117-130 · countSegments L132-134 · selectMatch L136-161 · resultForSelection L163-196 · makeThreadFind L198-541
-- `ThreadFork.execution.test.ts` (2082)
+- `ThreadFind.test.ts` (1229)
+  item L115-155 · run L157-186
+- `ThreadFind.ts` (543)
+  FindRow L28-33 · FindPayload L34-40 · FindDocument L41-45 · RenderedDocument L46-49 · CompletedScans L50-58 · RenderedSnapshot L59-68 · TextKey L69-77 · textKey L79-100 · parseText L102-116 · documentFor L118-131 · countSegments L133-135 · selectMatch L137-162 · resultForSelection L164-197 · makeThreadFind L199-542
+- `ThreadFork.execution.test.ts` (2206)
 - `ThreadForkService.test.ts` (372)
   makeSourceThread L36-66 · makeSourceRun L68-87 · makeSourceProjection L89-110
 - `ThreadForkService.ts` (184)
@@ -220,30 +219,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ThreadIssueService.test.ts` (50)
 - `ThreadIssueService.ts` (122) — Issues linked to threads: the link and unlink commands the server's own surfaces (MCP) go
   LinkThreadIssueInput L27-34 · UnlinkThreadIssueInput L36-39 · ThreadIssueService L41-56 · layer L121
-- `ThreadLaunchService.test.ts` (4521)
+- `ThreadLaunchService.test.ts` (4672)
   HarnessOptions L146-169 · makeHarness L171-365 · launchInput L367-394 · scratchHarness L1147-1213 · scheduledTaskInput L1336-1590
-- `ThreadLaunchService.ts` (1887)
-  ThreadLaunchWorkspaceStrategy L79-92 · ThreadLaunchInitialMessage L94-103 · ThreadLaunchInput L105-136 · PreparationInput L138-145 · ThreadLaunchPreparationInput L147-151 · ThreadLaunchResult L153-159 · ThreadLaunchError L161-185 · ThreadLaunchBaseRefError L187-200 · ThreadLaunchBranchExistsError L202-213 · ThreadLaunchBranchConflictError L215-227 · ThreadLaunchNotRepositoryError L229-240 · ThreadLaunchService L242-283 · failureDetail L287-294 · layer L1886
+- `ThreadLaunchService.ts` (1927)
+  ThreadLaunchWorkspaceStrategy L79-92 · ThreadLaunchInitialMessage L94-103 · ThreadLaunchInput L105-136 · PreparationInput L138-145 · ThreadLaunchPreparationInput L147-151 · ThreadLaunchResult L153-159 · ThreadLaunchError L161-185 · ThreadLaunchBaseRefError L187-200 · ThreadLaunchBranchExistsError L202-213 · ThreadLaunchBranchConflictError L215-227 · ThreadLaunchNotRepositoryError L229-240 · ThreadLaunchService L242-291 · failureDetail L295-302 · layer L1926
 - `ThreadLiveEventCoalescer.test.ts` (535)
   ThreadEvent L27 · makeToolActivity L33-74 · makeMessage L76-102 · makeStreamingMessage L104-125 · makeTextItem L127-534
 - `ThreadLiveEventCoalescer.ts` (260)
   ThreadLiveEvent L21 · ThreadLiveInput L22 · coalescibleUpdateKey L24-51 · coalesceLiveUpdatedEvents L52-77 · makeThreadLiveEventCoalescer L79-241 · coalesceThreadLiveStream L243-259
-- `ThreadManagementService.test.ts` (1310)
-- `ThreadManagementService.ts` (2072)
-  ThreadManagementSendMode L82 · ThreadManagementProvenance L84-87 · withCreationProvenance L89-113 · existingThreadIdsForCommand L115-149 · ThreadManagementTerminalRunStatus L151-154 · ThreadManagementSendInput L156-174 · ThreadManagementSendResult L176-186 · ThreadManagementWaitInput L188-204 · ThreadManagementWaitResult L206-212 · ThreadManagementInterruptInput L214-220 · ThreadManagementInterruptResult L222-232 · ThreadManagementThreadNotFoundError L234-244 · ThreadTranscriptTooLargeError L246-253 · ThreadManagementRunNotFoundError L255-265 · ThreadManagementThreadArchivedError L267-276 · ThreadManagementNoSteerableRunError L278-288 · ThreadManagementRunOutputRejectedError L290-302 · ThreadManagementThreadNotInterruptibleError L304-314 · ThreadManagementProjectionLoadError L316-327 · ThreadManagementProjectThreadsListError L329-341 · ThreadManagementDurableRunProjectionError L343-353 · ThreadManagementWorktreeRestoreError L355-366 · ThreadManagementProviderInstanceDisabledError L368-378 · ThreadManagementBackgroundWaitError L380-400 · ThreadManagementError L402-414 · ThreadManagementError L415 · ThreadManagementFailure L417 · ThreadManagementServiceShape L419-567 · ThreadManagementService L569-572 · ACTIVE_RUN_STATUSES L574-579 · +8 more
+- `ThreadManagementService.test.ts` (1431)
+- `ThreadManagementService.ts` (2113)
+  ThreadManagementSendMode L83 · ThreadManagementProvenance L85-88 · withCreationProvenance L90-114 · existingThreadIdsForCommand L116-150 · ThreadManagementTerminalRunStatus L152-155 · ThreadManagementSendInput L157-175 · ThreadManagementSendResult L177-187 · ThreadManagementWaitInput L189-205 · ThreadManagementWaitResult L207-213 · ThreadManagementInterruptInput L215-223 · ThreadManagementInterruptResult L225-235 · ThreadManagementThreadNotFoundError L237-247 · ThreadTranscriptTooLargeError L249-256 · ThreadManagementRunNotFoundError L258-268 · ThreadManagementThreadArchivedError L270-279 · ThreadManagementNoSteerableRunError L281-291 · ThreadManagementRunOutputRejectedError L293-305 · ThreadManagementThreadNotInterruptibleError L307-317 · ThreadManagementProjectionLoadError L319-330 · ThreadManagementProjectThreadsListError L332-344 · ThreadManagementDurableRunProjectionError L346-356 · ThreadManagementWorktreeRestoreError L358-369 · ThreadManagementProviderInstanceDisabledError L371-381 · ThreadManagementBackgroundWaitError L383-403 · ThreadManagementError L405-417 · ThreadManagementError L418 · ThreadManagementFailure L420 · ThreadManagementServiceShape L422-572 · ThreadManagementService L574-577 · ACTIVE_RUN_STATUSES L579-584 · +7 more
 - `ThreadMessageIntake.test.ts` (612) — @effect-diagnostics nodeBuiltinImport:off
 - `ThreadMessageIntake.ts` (359)
   dispatchWasNotAccepted L22-43 · withQueuedAttachmentsOnSignOutText L100-130 · dispatchCommand L131-281 · sendToThread L283-296 · launchThread L298-358
 - `ThreadPullRequestService.test.ts` (1425)
 - `ThreadPullRequestService.ts` (627)
   ThreadPullRequestServiceV2 L40-46 · samePullRequest L48-59 · pullRequestPredatesThread L61-72 · pullRequestMatchesProject L74-84 · projectWorkspaceMatchesSnapshot L103-110 · RefreshRequest L116-120 · make L122-626
-- `ThreadSearch.test.ts` (1818)
-- `ThreadSearch.ts` (799)
-  ThreadSearchError L59-71 · shortTokenSpellings L119-132 · accentInsensitiveGlob L151-167 · buildMessageSearch L168-197 · buildSearchSnippet L209-237 · messageHitsQuery L238-356 · ThreadSearchHit L364-371 · ThreadSearch L373-405 · make L423-755 · layer L757-762 · searchThreadsWithOlderSettledRows L763-798
-- `ThreadSettlementService.test.ts` (2771)
-  at L60-62 · SettlementShell L64-65 · shell L67-115 · persistedLink L117-468 · AutoSettleCommand L489 · makeProject L493-506 · makeThread L508-518 · SettlementSnapshot L520-522 · makeSnapshot L524-535 · makePullRequestSummary L537-556 · makeBranchPullRequest L558-574 · readsFreshGitState L575-583 · HarnessOptions L585-601
-- `ThreadSettlementService.ts` (993)
-  SettlementPullRequest L52-56 · toMillis L61-63 · latestMillis L65-72 · threadActivityAtMs L74-83 · pullRequestMatchesProject L85-97 · branchPullRequestKey L99-111 · SettlementPullRequestLink L113-117 · linkTerminalAtMs L118-125 · settlementPullRequestLinks L126-136 · threadHasQueuedTurnStart L137-159 · pullRequestSettles L161-182 · isAutoSettlementCandidate L184-203 · isSnoozed L204-234 · resolveAutoSettlementAt L236-286 · ThreadSettlementServiceV2 L288-294 · autoSettlementConfigured L296-307 · autoSettlementSettingsKey L308-332 · make L334-992
+- `ThreadSearch.test.ts` (1984)
+- `ThreadSearch.ts` (848)
+  ThreadSearchError L60-72 · shortTokenSpellings L126-139 · accentInsensitiveGlob L157-173 · buildMessageSearch L174-204 · hasSimpleGraphemesAround L216-224 · buildSearchSnippet L225-285 · messageHitsQuery L286-405 · ThreadSearchHit L413-420 · ThreadSearch L422-454 · make L472-804 · layer L806-811 · searchThreadsWithOlderSettledRows L812-847
+- `ThreadSettlementService.test.ts` (2769)
+  at L60-62 · SettlementShell L64-65 · shell L67-115 · persistedLink L117-465 · AutoSettleCommand L486 · makeProject L490-503 · makeThread L505-515 · SettlementSnapshot L517-519 · makeSnapshot L521-532 · makePullRequestSummary L534-553 · makeBranchPullRequest L555-571 · readsFreshGitState L572-580 · HarnessOptions L582-598
+- `ThreadSettlementService.ts` (994)
+  SettlementPullRequest L52-56 · toMillis L61-63 · latestMillis L65-72 · threadActivityAtMs L74-83 · pullRequestMatchesProject L85-97 · branchPullRequestKey L99-111 · SettlementPullRequestLink L113-117 · linkTerminalAtMs L118-125 · settlementPullRequestLinks L126-136 · threadHasQueuedTurnStart L137-159 · pullRequestSettles L161-182 · isAutoSettlementCandidate L184-201 · isSnoozed L202-232 · resolveAutoSettlementAt L234-286 · ThreadSettlementServiceV2 L288-294 · autoSettlementConfigured L296-307 · autoSettlementSettingsKey L308-332 · make L334-993
 - `ThreadStop.test.ts` (2465)
 - `ThreadStream.test.ts` (312)
   timelineProjection L37-311
@@ -255,21 +254,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadTitleRegenerationService L34-51 · Outcome L53-56 · failureMessage L67-82 · layer L270
 - `ThreadTransportPerformance.test.ts` (100)
   encodedBytes L28-30 · encodedThreadStreamChunkBytes L32-39 · makeCommandItem L41-62 · makeTurnItemEvent L64-99
-- `ThreadViewers.ts` (34) — Counts a client viewing `threadId` until the enclosing scope closes.
-  ThreadViewers L6-13 · layer L15-33
+- `ThreadViewers.ts` (58) — Counts a client viewing `threadId` until the enclosing scope closes.
+  ThreadViewers L8-17 · layer L19-57
 - `TurnItemPositionStore.test.ts` (80)
-- `TurnItemPositionStore.ts` (156)
-  TurnItemPositionStoreError L8-15 · TurnItemPositionStoreV2Shape L19-34 · TurnItemPositionStoreV2 L36-39 · layer L41-155
-- `TurnStartReads.test.ts` (612)
+- `TurnItemPositionStore.ts` (164)
+  TurnItemPositionStoreError L8-15 · TurnItemPositionStoreV2Shape L19-36 · TurnItemPositionStoreV2 L38-41 · layer L43-163
+- `TurnStartReads.test.ts` (630)
 - `UsageLimitRecoveryWorker.test.ts` (119)
 - `UsageLimitRecoveryWorker.ts` (157)
   MAX_OVERDUE_ARM_MS L16 · limitRecoveryCommand L18-82 · layer L150-156
 - `UserFacingErrors.test.ts` (84)
 - `UserFacingErrors.ts` (147)
   databaseErrorMessage L22-38 · userFacingDatabaseErrorMessage L40-50 · providerDisplayName L70-76 · policyRejectionMessage L78-86 · textValue L88-90 · messageFrom L92-107 · isGenericErrorMessage L109-111 · collectErrorMessages L113-138 · userFacingDispatchErrorMessage L140-146
-- `WireProjection.test.ts` (536)
-- `WireProjection.ts` (429)
-  truncateDetail L34-54 · boundFileChangeForStorage L55-67 · summarizeDynamicValue L69-107 · CheckpointFiles L109-111 · capCheckpointFiles L114-135 · capProjectionCheckpointFilesForWire L136-152 · capCheckpointItemFiles L154-156 · projectTurnItemForWire L158-203 · hasDynamicValue L205-210 · boundDynamicValue L212-226 · boundToolResult L227-238 · boundToolOutput L240-253 · projectTurnItemForDetail L255-295 · projectContextHandoffForWire L297-302 · projectThreadProjectionForWire L304-326 · projectDomainEventForWire L328-341 · projectStoredEventForWire L344-354 · ThreadStreamEvent L356 · threadStreamEventItem L361-367 · remember L371-382 · makeLiveBodyDeduper L383-428
+- `WireProjection.test.ts` (582)
+- `WireProjection.ts` (439)
+  truncateDetail L34-55 · boundFileChangeForStorage L56-68 · summarizeDynamicValue L70-108 · CheckpointFiles L110-112 · capCheckpointFiles L115-136 · capProjectionCheckpointFilesForWire L137-153 · capCheckpointItemFiles L155-157 · projectTurnItemForWire L159-209 · hasDynamicValue L211-216 · boundDynamicValue L218-232 · boundToolResult L233-244 · boundToolOutput L246-259 · projectTurnItemForDetail L261-305 · projectContextHandoffForWire L307-312 · projectThreadProjectionForWire L314-336 · projectDomainEventForWire L338-351 · projectStoredEventForWire L354-364 · ThreadStreamEvent L366 · threadStreamEventItem L371-377 · remember L381-392 · makeLiveBodyDeduper L393-438
 - `WorktreeBranchSync.test.ts` (111)
 - `WorktreeBranchSync.ts` (91)
   makeReconcile L15-69 · layer L71-90
@@ -287,12 +286,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DELEGATED_TASK_MESSAGE_CONDITION L6-9
 - `http.test.ts` (486)
   TranscriptTestApi L49-51
-- `http.ts` (321)
-  isThreadNotFound L51-57 · layer L59-320
+- `http.ts` (323)
+  isThreadNotFound L51-57 · layer L59-322
 - `importedHistory.ts` (106) — One message of a conversation that happened before its thread ran here.
   ImportedHistoryMessage L13-22 · importedMessageEvents L23-105
-- `messageSearchIndex.ts` (206) — SQLite's ltrim needs the characters matched by isAttachmentOnlyBootstrapPrompt's \s explicitly.
-  nonPlaceholderMessageCondition L10-24 · indexedMessageCondition L25-48 · MARKDOWN_LINK L58-65 · readableSearchText L66-80 · messageSearchText L81-84 · foldedMessageSearchText L85-92 · indexedMessageText L93-99 · createMessageSearchTriggers L112-160 · recreateMessageSearchTriggers L161-179 · rebuildMessageSearch L180-205
+- `messageSearchIndex.ts` (222) — SQLite's ltrim needs the characters matched by isAttachmentOnlyBootstrapPrompt's \s explicitly.
+  nonPlaceholderMessageCondition L11-25 · indexedMessageCondition L26-49 · MARKDOWN_LINK L59-66 · readableSearchText L67-81 · messageSearchText L82-85 · unaccentedMessageSearchText L93-108 · indexedMessageText L109-115 · createMessageSearchTriggers L128-176 · recreateMessageSearchTriggers L177-195 · rebuildMessageSearch L196-221
 - `modelSwitch.test.ts` (108)
 - `modelSwitch.ts` (56) — Clients hide pending queued messages, fold async answers into their question, and replace
   isShownUserMessageItem L14-18 · ModelSwitchRun L20-22 · isModelSwitchCandidate L23-26 · anchorsModelSwitch L27-36 · modelSwitchSince L37-55
@@ -300,22 +299,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeNoPullRequestRechecks L10-57
 - `placeholderThreadTitle.ts` (7) — An agent may create a thread with neither a title nor a prompt; its name is then a placeholder
   placeholderThreadTitle L3-4 · isPlaceholderThreadTitle L6
-- `pullRequestWatch.test.ts` (1393) — These cases read the head once or at one moment, so the no-checks notice never comes due.
+- `pullRequestWatch.test.ts` (1422) — These cases read the head once or at one moment, so the no-checks notice never comes due.
   Detail L44
-- `pullRequestWatch.ts` (574) — Bounds consecutive comment-only wakes to stop bot reply loops; check, conflict, or push news resets it.
-  PULL_REQUEST_WATCH_WAKE_LIMIT L11-12 · PULL_REQUEST_WATCH_NO_CHECKS_MS L13 · PullRequestWatchChange L17-30 · PullRequestWatchReport L32-36 · isReviewAcknowledgement L45-52 · evaluatePullRequestWatch L54-313 · withoutTags L324-348 · withoutMarkup L349-387 · snippet L389-398 · listed L400-404 · changeLines L409-453 · PullRequestWatchWake L472-477 · combinePullRequestWatchWakes L478-502 · pullRequestWatchEndMessage L504-529 · pullRequestWatchMessage L531-573
+- `pullRequestWatch.ts` (577) — Bounds consecutive comment-only wakes to stop bot reply loops; check, conflict, or push news resets it.
+  PULL_REQUEST_WATCH_WAKE_LIMIT L11-12 · PULL_REQUEST_WATCH_NO_CHECKS_MS L13 · PullRequestWatchChange L17-30 · PullRequestWatchReport L32-36 · isReviewAcknowledgement L45-52 · evaluatePullRequestWatch L54-316 · withoutTags L327-351 · withoutMarkup L352-390 · snippet L392-401 · listed L403-407 · changeLines L412-456 · PullRequestWatchWake L475-480 · combinePullRequestWatchWakes L481-505 · pullRequestWatchEndMessage L507-532 · pullRequestWatchMessage L534-576
 - `runInterruptResult.ts` (44)
   makeInterruptResultTurnItem L11-43
 - `runOutput.test.ts` (38)
 - `runOutput.ts` (102) — A schema built from JSON Schema needs no services, which its `Schema.Top` type cannot say.
   OutputSchema L9-11 · isProviderCommand L32-40 · outputRequestProblem L41-49 · outputInstructions L50-58 · OutputRejection L59-64 · rejectionText L65-75 · checkOutput L76-101
-- `runtimeLayer.test.ts` (14837) — large file, probably generated
-- `runtimeLayer.ts` (477)
-  layerEventInfrastructure L73-76 · layerEventSink L105-107 · layerProjectService L115-125 · layerProjectSetupScriptRunner L303-307 · layer L428-440 · layerProduction L442-476
-- `threadHistoryPaging.test.ts` (1023)
-  makeRow L35-68 · makeTurnStart L70-88 · interruptItem L90-113 · interruptRow L115-131 · makeProjection L133-1022
-- `threadHistoryPaging.ts` (788) — Every window stops at the byte budget. A window that holds a user turn also
-  THREAD_HISTORY_PAGE_POLICY L16-21 · THREAD_HISTORY_INLINE_WORK_ITEM_LIMIT L23 · OLDER_THREAD_USER_TURN_LIMIT L25 · isConversationHistoryItem L27-29 · THREAD_HISTORY_MAX_RAW_TURNS L30 · THREAD_HISTORY_SNAPSHOT_ROW_LIMIT L32-33 · THREAD_HISTORY_TURN_SNAPSHOT_ROW_LIMIT L34 · ThreadHistoryPagePolicy L38-44 · ThreadHistoryCursorPayload L46-53 · HistoryRow L55-75 · ThreadHistoryPrefix L76-80 · SelectTimelinePageResult L82-91 · BoundedProjectionResult L93-98 · InvalidThreadHistoryCursorError L100-107 · bytesOfJson L109-111 · projectedRowEncodedBytes L113-117 · projectedRowBoundedSnapshotEncodedBytes L118-127 · renumberPositions L129-131 · encodeCursorPayload L133-135 · encodeThreadHistoryCursor L137-152 · decodeThreadHistoryCursor L154-189 · isThreadHistoryTurnStart L191-196 · DEFERRED_WORK_ITEM_TYPES L198-205 · isDeferrableWorkItem L207-215 · isFoldableWorkItem L216-222 · deferWorkHistoryRows L224-273 · selectDeferredWorkPage L275-305 · threadHistoryTurnStarts L306-317 · isThreadHistoryUserTurn L319-327 · selectOlderTimelinePage L328-407 · +14 more
+- `runtimeLayer.test.ts` (15972) — large file, probably generated
+- `runtimeLayer.ts` (478)
+  layerEventInfrastructure L73-76 · layerEventSink L105-107 · layerProjectService L115-125 · layerProjectSetupScriptRunner L302-306 · layer L427-439 · layerProduction L441-477
+- `threadHistoryPaging.test.ts` (1075)
+  makeRow L35-87 · makeTurnStart L89-107 · interruptItem L109-132 · interruptRow L134-150 · makeProjection L152-1074
+- `threadHistoryPaging.ts` (838) — Every window stops at the byte budget. A window that holds a user turn also
+  THREAD_HISTORY_PAGE_POLICY L16-21 · THREAD_HISTORY_INLINE_WORK_ITEM_LIMIT L23 · OLDER_THREAD_USER_TURN_LIMIT L25 · isConversationHistoryItem L27-29 · THREAD_HISTORY_MAX_RAW_TURNS L30-36 · THREAD_HISTORY_SNAPSHOT_ROW_LIMIT L43-44 · THREAD_HISTORY_TURN_SNAPSHOT_ROW_LIMIT L45 · ThreadHistoryPagePolicy L49-57 · ThreadHistoryCursorPayload L59-67 · HistoryRow L69-89 · ThreadHistoryPrefix L90-94 · SelectTimelinePageResult L96-105 · BoundedProjectionResult L107-112 · InvalidThreadHistoryCursorError L114-121 · bytesOfJson L123-125 · projectedRowEncodedBytes L127-131 · projectedRowBoundedSnapshotEncodedBytes L132-141 · renumberPositions L143-145 · encodeCursorPayload L147-149 · encodeThreadHistoryCursor L151-168 · decodeThreadHistoryCursor L170-207 · isThreadHistoryTurnStart L209-214 · DEFERRED_WORK_ITEM_TYPES L216-223 · isDeferrableWorkItem L225-233 · isFoldableWorkItem L234-240 · deferWorkHistoryRows L242-297 · selectDeferredWorkPage L299-329 · threadHistoryTurnStarts L330-341 · isThreadHistoryUserTurn L343-351 · selectOlderTimelinePage L352-433 · +19 more
 - `threadSnapshotBody.test.ts` (380)
 - `threadSnapshotBody.ts` (269) — The endpoint encodes its success with toCodecJson (HttpApiEndpoint): values come out as JSON.
   Encode L13-15 · Json L63-69 · Container L70 · stringParts L112-126 · jsonParts L127-173 · objectParts L175-189 · elementsParts L191-200 · chunks L201-218 · encodeThreadSnapshotBody L219-268
@@ -331,8 +330,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `workflowAgentTranscript.test.ts` (66) — @effect-diagnostics nodeBuiltinImport:off
 - `workflowAgentTranscript.ts` (88) — @effect-diagnostics nodeBuiltinImport:off
   WorkflowAgentTranscriptCursor L20-23 · initialWorkflowAgentTranscriptCursor L25-28 · WorkflowAgentTranscriptReadObserver L30-41 · parseWorkflowAgentTranscriptLines L42-53 · readWorkflowAgentTranscript L54-87
-- `workflowFileRead.ts` (140) — @effect-diagnostics nodeBuiltinImport:off
-  WorkflowFileIdentity L10-13 · workflowFilesRoot L15-17 · readContainedWorkflowFile L19-139
-- `workflowScriptQuery.test.ts` (72) — @effect-diagnostics nodeBuiltinImport:off
+- `workflowFileRead.ts` (145) — @effect-diagnostics nodeBuiltinImport:off
+  WorkflowFileIdentity L10-13 · workflowFilesRoot L15-17 · readContainedWorkflowFile L19-144
+- `workflowScriptQuery.test.ts` (91) — @effect-diagnostics nodeBuiltinImport:off
 - `workflowScriptQuery.ts` (24)
   readWorkflowScript L5-23
