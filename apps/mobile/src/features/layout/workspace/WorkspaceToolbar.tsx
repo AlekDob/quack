@@ -22,8 +22,7 @@ import { isWorkspacePageTab, shouldRestoreNativeSearch } from "./workspace-tabs-
 import { useFloatingWorkspaceTabs, useSidebarWorkspaceTabs } from "./useSystemWorkspaceTabBar";
 import { WorkspaceTabToolbarButtons } from "./WorkspaceSectionToolbar";
 import { useWorkspaceCompose } from "./useWorkspaceCompose";
-import { ThreadSelectionToolbar } from "../../home/ThreadSelectionToolbar";
-import { beginThreadSelection, useThreadSelecting } from "../../home/thread-selection-store";
+import { useThreadSearchHistory } from "../../home/useThreadSearchHistory";
 
 const SEARCH_LABELS = {
   threads: msg("Search threads"),
@@ -58,9 +57,6 @@ export function WorkspaceToolbar(props: {
   // The Settings list takes the selected tab's place, so search follows it.
   const selectedTab = workspace.settingsOpen ? "settings" : workspace.state.selectedTab;
   const tab = workspace.state.tabs[selectedTab];
-  // Quack: Mail-style Edit mode swaps the thread list's bar items for the selection ones.
-  const threadList = selectedTab === "threads";
-  const selecting = useThreadSelecting() && threadList;
   const searchLabel = m(SEARCH_LABELS[isWorkspacePageTab(selectedTab) ? "threads" : selectedTab]);
   const { isTabActive: isListTabActive } = workspace;
   // A retained tab slot stays mounted while another is shown.
@@ -82,13 +78,28 @@ export function WorkspaceToolbar(props: {
     workspace.dispatch({ type: "search", tab: selectedTab });
     if (props.sidebar && !panes.primarySidebarVisible) togglePrimarySidebar();
   }, [workspace, selectedTab, props.sidebar, panes.primarySidebarVisible, togglePrimarySidebar]);
+  const searchHistory = useThreadSearchHistory(
+    (query) => {
+      enterSearch();
+      workspace.dispatch({ type: "query", query, tab: "threads" });
+      searchRef.current?.setText(query);
+      searchRef.current?.focus();
+    },
+    () => {
+      workspace.dispatch({ type: "query", query: "", tab: "threads" });
+      searchRef.current?.setText("");
+    },
+  );
   const focusSearch = () => {
     if (!isTabActive(selectedTab)) return false;
     if (duoSearch || !NATIVE_LIQUID_GLASS_SUPPORTED) enterSearch();
     searchRef.current?.focus();
     return true;
   };
-  const cancelSearch = () => workspace.cancelSearch(selectedTab);
+  const cancelSearch = () => {
+    if (selectedTab === "threads") searchHistory.remember(tab.query);
+    workspace.cancelSearch(selectedTab);
+  };
   const searchFocused = () =>
     tab.searchMode === "resting"
       ? enterSearch()
@@ -140,6 +151,18 @@ export function WorkspaceToolbar(props: {
       separateBackground
     />
   ) : null;
+  const headerComposeButton =
+    compose !== null &&
+    !isDuoDevice(deviceType) &&
+    !(deviceType === "pad" && layout.usesSplitView) &&
+    sidebarTabs !== "picker" &&
+    !floatingTabs ? (
+      <Toolbar.Button
+        accessibilityLabel={compose.label}
+        icon="square.and.pencil"
+        onPress={compose.onPress}
+      />
+    ) : null;
   const searchButton = foldedSearch ? (
     <Toolbar.Button
       identifier="workspace-search"
@@ -182,49 +205,40 @@ export function WorkspaceToolbar(props: {
                   cancelButtonHidden: foldedSearch,
                   onFocus: searchFocused,
                   onBlur: () => workspace.dispatch({ type: "expand", tab: selectedTab }),
-                  onSearchButtonPress: () => searchRef.current?.blur(),
-                  onChangeText: ({ nativeEvent }) =>
+                  onSearchButtonPress: () => {
+                    if (selectedTab === "threads") searchHistory.remember(tab.query);
+                    searchRef.current?.blur();
+                  },
+                  onChangeText: ({ nativeEvent }) => {
                     workspace.dispatch({
                       type: "query",
                       query: nativeEvent.text,
                       tab: selectedTab,
-                    }),
+                    });
+                  },
                   onCancelButtonPress: cancelSearch,
                 }
               : undefined,
         }}
       />
       {/* UIKit lays trailing items out from the edge inward. */}
-      {selecting ? (
-        <ThreadSelectionToolbar />
-      ) : workspace.settingsOpen ? (
+      {workspace.settingsOpen ? (
         <Toolbar placement="right">
           {searchButton}
+          {nativeToolbarCompose && foldedSearch ? <Toolbar.Spacer width={8} /> : null}
           {createNativeHeaderMenu(settingsMenu)}
+          {composeButton}
+          {headerComposeButton}
         </Toolbar>
       ) : (
         <Toolbar placement="right">
           {searchButton}
-          {threadList ? (
-            <Toolbar.Button
-              label={gt({ context: "button, starts selecting threads" })`Edit`}
-              accessibilityLabel={gt`Select threads`}
-              onPress={() => beginThreadSelection()}
-            />
-          ) : null}
           {nativeToolbarCompose && foldedSearch ? <Toolbar.Spacer width={8} /> : null}
+          {selectedTab === "threads" && searchHistory.menu
+            ? createNativeHeaderMenu(searchHistory.menu)
+            : null}
           {composeButton}
-          {compose === null ||
-          isDuoDevice(deviceType) ||
-          (deviceType === "pad" && layout.usesSplitView) ||
-          sidebarTabs === "picker" ||
-          floatingTabs ? null : (
-            <Toolbar.Button
-              accessibilityLabel={compose.label}
-              icon="square.and.pencil"
-              onPress={compose.onPress}
-            />
-          )}
+          {headerComposeButton}
           {NATIVE_LIQUID_GLASS_SUPPORTED ? null : (
             <Toolbar.Button
               accessibilityLabel={searchLabel}
@@ -234,12 +248,10 @@ export function WorkspaceToolbar(props: {
           )}
         </Toolbar>
       )}
-      {selecting ? null : (
-        <Toolbar placement="bottom">
-          {sidebarTabs === "toolbar" ? <WorkspaceTabToolbarButtons /> : null}
-          {bottomSearch && searchVisible ? <Toolbar.SearchBarSlot /> : null}
-        </Toolbar>
-      )}
+      <Toolbar placement="bottom">
+        {sidebarTabs === "toolbar" ? <WorkspaceTabToolbarButtons /> : null}
+        {bottomSearch && searchVisible ? <Toolbar.SearchBarSlot /> : null}
+      </Toolbar>
     </>
   );
 }

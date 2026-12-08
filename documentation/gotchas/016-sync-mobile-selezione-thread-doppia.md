@@ -10,6 +10,8 @@ tags: [quack, sync, mobile, git]
 
 **Causa**: upstream ha aggiunto la propria selezione multipla dei thread (#49756: `packages/client-runtime/src/state/threadSelection.ts`, `apps/mobile/src/state/use-thread-selection.ts`). Noi abbiamo la modalità Modifica stile Mail (`features/home/thread-selection*.ts`, `ThreadSelectionToolbar.tsx`, pallino non letto, swipe). Sono due implementazioni della stessa cosa nei stessi file.
 
-**Soluzione**: serve una decisione di prodotto prima del merge: tenere solo quella di upstream e riportare sopra il pallino non letto, le swipe e l'anteprima, oppure tenere la nostra. Non risolvibile in automatico dalla routine notturna.
+**Soluzione** (presa nel merge dell'8/12): teniamo la selezione di upstream e ci rimettiamo sopra pallino non letto, swipe stile Mail, anteprima su due righe e `PaperiStories`. I vecchi file della modalità Modifica Quack restano ma non sono più usati: da togliere.
 
 Altri conflitti dello stesso merge, tutti meccanici: `mobileTheme.ts` ora è un re-export di `@t3tools/shared/mobileTheme` (rimettere l'etichetta "Quack" lì), `brandAssets.ts` e `android-splash-icon-prod.png` cancellati da noi e toccati da upstream (tenere cancellati), `packages/shared/package.json` (tenere entrambi gli export), `formatContextWindowTokens` ora prende anche la lingua, `ComposerSurface.Main` non esiste più (usare `composerMainSurfaceClassName`).
+
+Cataloghi lingua: merge a livello di chiavi (base/ours/theirs con `git show :1/:2/:3`), poi `pnpm run i18n:generate` in web e mobile, `scripts/quack/translate-it.mjs` e `vp fmt` sui JSON. Il merge di testo `--union` rompe i plurali.
