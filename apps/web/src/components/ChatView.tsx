@@ -334,6 +334,7 @@ import {
   type ComposerPromptHistory,
 } from "./chat/composerPromptHistory";
 import { DraftHeroHeadline } from "./chat/DraftHeroHeadline";
+import { ProjectStatusCard } from "~/quack/projectStatus/ProjectStatusCard";
 import { ExpandedImageDialogHost, openExpandedImagePreview } from "./chat/ExpandedImageDialog";
 import { pendingDraftWork } from "./chat/pendingDraftWork";
 import {
@@ -1475,6 +1476,8 @@ export default function ChatView(props: ChatViewProps) {
       activeProject,
       environmentById.get(activeProject.environmentId)?.serverConfig?.scratchWorkspaceRoot ?? null,
     );
+  // Quack: a new chat in a real project shows the project's status card under the composer.
+  const showsDraftProjectStatus = activeProject !== null && !activeProjectIsScratch && !embedded;
   const logicalProjectEnvironments = useLogicalProjectEnvironments(
     activeProject,
     activeProjectIsScratch && draftId !== null,
@@ -4458,11 +4461,22 @@ export default function ChatView(props: ChatViewProps) {
                           </div>
                         </div>
                       </ComposerSurface.Shell>
-                      {isDraftHeroState && composerBannerItems.length > 0 ? (
+                      {isDraftHeroState &&
+                      (composerBannerItems.length > 0 || showsDraftProjectStatus) ? (
                         // Out of flow, like the headline, so a notice never moves the centered composer.
                         // Short windows keep the notice in flow so it can use the space above.
                         <div className="absolute inset-x-0 top-full flex flex-col gap-1 pt-4 [@media(max-height:34rem)]:static">
-                          <ComposerBannerStack items={composerBannerItems} detached />
+                          {composerBannerItems.length > 0 ? (
+                            <ComposerBannerStack items={composerBannerItems} detached />
+                          ) : null}
+                          {showsDraftProjectStatus && activeProject ? (
+                            <div className="flex justify-center pt-2 [@media(max-height:34rem)]:hidden">
+                              <ProjectStatusCard
+                                projectId={activeProject.id}
+                                projectTitle={activeProject.title}
+                              />
+                            </div>
+                          ) : null}
                         </div>
                       ) : null}
                     </div>
