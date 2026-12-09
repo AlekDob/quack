@@ -38,6 +38,7 @@ import {
   type NoteReader,
 } from "./notesQueries.ts";
 import { importLegacyNotes } from "./importLegacyNotes.ts";
+import { LinkPreview } from "./linkPreview.ts";
 import { QuackChanges, layer as QuackChangesLayer } from "./QuackChanges.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
 import {
@@ -126,10 +127,11 @@ const safeFileName = (title: string) =>
     .slice(0, 120) || "Memory";
 
 /** Markdown for a memory: frontmatter (url, source, tags) and the body as blocks. */
-const memoryBody = (input: NoteRememberInput) => {
+const memoryBody = (input: NoteRememberInput, image: string | null) => {
   const tags = input.tags ?? [];
   const props = [
     ...(input.url === undefined ? [] : [`url: ${input.url}`]),
+    ...(image === null ? [] : [`image: ${image}`]),
     "fonte: agente",
     ...(tags.length === 0 ? [] : ["tags:", ...tags.map((tag) => `  - ${tag}`)]),
   ];
@@ -142,6 +144,7 @@ const memoryBody = (input: NoteRememberInput) => {
 
 const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;
+  const preview = yield* LinkPreview;
   yield* ensureQuackTables();
   yield* importLegacyNotes(sql);
   // A sync problem must not keep Brain from starting: the next start tries again.
@@ -355,9 +358,10 @@ const make = Effect.gen(function* () {
   ) {
     const existing = input.url === undefined ? undefined : yield* sameUrl(input.url, reader);
     if (existing !== undefined) return { note: withoutId(existing), created: false };
+    const image = input.url === undefined ? null : yield* preview.image(input.url);
     const path = yield* freePath(`Inbox/${safeFileName(input.title)}`);
     const access = defaultAccess(reader);
-    yield* insert({ path, body: memoryBody(input), author: authorOf(reader), ...access });
+    yield* insert({ path, body: memoryBody(input, image), author: authorOf(reader), ...access });
     // A Papero's own memory stays out of the shared daily page, or its title would reach others.
     if (access.visibility === "all") yield* linkInDaily(noteTitleFromPath(path));
     yield* notify;

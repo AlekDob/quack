@@ -15,10 +15,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `nativeReviewDiffSource.test.ts` (190)
 - `nativeReviewDiffSource.ts` (193) — Bound retained UTF-16 text across files without discarding an already-fetched
   isWeakKey L9-11 · permanentSourceFailureReason L13-41 · waitForSource L43-66 · createNativeReviewDiffSourceLoader L68-192
-- `nativeReviewDiffSurface.test.tsx` (483)
-  RawView L30-143 · setup L145-482
-- `nativeReviewDiffSurface.ts` (460)
-  ExpoGlobalWithViewConfig L21-25 · NativeReviewDiffRow L27-57 · NativeReviewDiffWordDiffRange L59-62 · NativeReviewDiffToken L64-68 · NativeReviewDiffTheme L70-86 · NativeReviewDiffStyle L88-124 · NativeReviewDiffViewProps L126-171 · NativeReviewDiffViewHandle L173-176 · isNativeReviewDiffDrawEvent L178-180 · NativeReviewDiffViewRef L182-188 · NativeReviewDiffRawViewProps L190-196 · NativeReviewDiffPayloadMethod L201 · isPendingNativeViewRegistration L203-210 · useNativeReviewDiffPayload L212-288 · getExpoViewConfig L290-294 · NativeReviewDiffView L296-330 · NativeReviewDiffContent L332-428 · resolveNativeReviewDiffView L430-459
+- `nativeReviewDiffSurface.test.tsx` (551)
+  RawView L31-151 · setup L153-550
+- `nativeReviewDiffSurface.ts` (502)
+  ExpoGlobalWithViewConfig L23-27 · NativeReviewDiffRow L29-59 · NativeReviewDiffWordDiffRange L61-64 · NativeReviewDiffToken L66-70 · NativeReviewDiffTheme L72-88 · NativeReviewDiffStyle L90-124 · NativeReviewDiffViewProps L126-173 · NativeReviewDiffViewHandle L175-178 · isNativeReviewDiffDrawEvent L180-182 · NativeReviewDiffViewRef L184-190 · NativeReviewDiffRawViewProps L192-198 · NativeReviewDiffPayloadMethod L203 · isPendingNativeViewRegistration L205-212 · useNativeReviewDiffPayload L214-290 · getExpoViewConfig L292-296 · NativeReviewDiffView L298-332 · NativeReviewDiffContent L334-470 · resolveNativeReviewDiffView L472-501
 - `nativeReviewDiffTrace.test.ts` (99)
 - `nativeReviewDiffTrace.ts` (71) — Opt in at bundle time for bounded Release diagnostics; never log source or RPC payloads.
   diffHighlightTraceHash L10-15 · appendTraceLine L17-35 · diffHighlightTraceId L37-53 · traceDiffHighlight L55-70

@@ -1,5 +1,6 @@
 // Ported from Alek Notes (src/lib/nodeType.ts, records.ts). Every node (note, block, link) has a dot:
 // colour and shape come from its supertag, the one map the components and notes.css read.
+import type { NoteSummary } from "@t3tools/contracts";
 import type { CSSProperties } from "react";
 
 export const SUPERTAGS = ["Project", "Human", "Info", "Tool", "Bookmark"] as const;
@@ -13,15 +14,27 @@ export interface NodeStyle {
   readonly shape: DotShape;
 }
 
-/* oxlint-disable t3code/no-untranslated-copy -- supertag names are vault syntax (#Tool), they stay as written. */
+// The colour is the type's: Tipi.md in the vault can override it through --type-<name> (typeColors.ts).
+const typeStyle = (label: Supertag, base: string, shape: DotShape): NodeStyle => ({
+  label,
+  color: `var(--type-${label.toLowerCase()}, ${base})`,
+  shape,
+});
+
 const STYLES: Record<Supertag, NodeStyle> = {
-  Project: { label: "Project", color: "#7c3aed", shape: "square" },
-  Human: { label: "Human", color: "#d97706", shape: "circle" },
-  Info: { label: "Info", color: "#475569", shape: "triangle" },
-  Tool: { label: "Tool", color: "#0284c7", shape: "diamond" },
-  Bookmark: { label: "Bookmark", color: "#059669", shape: "ring" },
+  Project: typeStyle("Project", "#7c3aed", "square"),
+  Human: typeStyle("Human", "#d97706", "circle"),
+  Info: typeStyle("Info", "#475569", "triangle"),
+  Tool: typeStyle("Tool", "#0284c7", "diamond"),
+  Bookmark: typeStyle("Bookmark", "#059669", "ring"),
 };
-/* oxlint-enable t3code/no-untranslated-copy */
+
+/** Alek Notes' older Italian type names, still in its notes (`tipo: Persona`, #progetto). */
+export const LEGACY_TYPES: Readonly<Record<string, Supertag>> = {
+  progetto: "Project",
+  persona: "Human",
+  riferimento: "Bookmark",
+};
 
 /** No supertag: a smaller grey-blue dot, Logseq-like. */
 const NEUTRAL: NodeStyle = { label: "", color: "var(--notes-bullet)", shape: "dot" };
@@ -36,9 +49,18 @@ export const dotProps = (style: NodeStyle) => ({
 
 /** Several types on one node: the most structural wins, never the order they were written in. */
 export function asSupertag(tags: ReadonlyArray<string>): Supertag | null {
-  const found = new Set(tags.map((tag) => tag.replace(/^#/, "").toLowerCase()));
+  const found = new Set(
+    tags.map((tag) => {
+      const name = tag.replace(/^#/, "").toLowerCase();
+      return LEGACY_TYPES[name]?.toLowerCase() ?? name;
+    }),
+  );
   return SUPERTAGS.find((type) => found.has(type.toLowerCase())) ?? null;
 }
+
+/** A note's supertag: its #tags and `tags:` list, or the `tipo:` Alek Notes writes. */
+export const noteType = (note: Pick<NoteSummary, "tags" | "type"> | undefined): Supertag | null =>
+  note ? asSupertag(note.type ? [...note.tags, ...note.type.split(/[\s,]+/)] : note.tags) : null;
 
 const CODE_RE = /`[^`\n]*`/g;
 // "#" at a line start or after a space: "https://x.com/#tool" and "a#b" are not tags.

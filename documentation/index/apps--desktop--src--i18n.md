@@ -8,5 +8,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/i18n/
 
-- `messages.ts` (86) — English is the source text and loads nothing. Keep the keys in step with gt.config.json.
-  Catalog L8 · m L38-52 · onLocaleChange L53-58 · applyLanguage L69-85
+- `messages.ts` (52) — `m` resolves a `msg()` message in the active UI language at call time. Pass numbers as strings
+  applyLanguage L41-51

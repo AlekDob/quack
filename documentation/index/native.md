@@ -51,47 +51,52 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## native/libghostty-vt/include/ghostty/
 
-- `vt.h` (158) — @file vt.h
+- `vt.h` (203) — @file vt.h
 
 ## native/libghostty-vt/include/ghostty/vt/
 
-- `allocator.h` (256) — @file allocator.h
-- `build_info.h` (151) — @file build_info.h
-- `color.h` (480) — @file color.h
-- `color_scheme.h` (74) — @file color_scheme.h
-- `device.h` (152) — @file device.h
-- `focus.h` (77) — @file focus.h
-- `formatter.h` (208) — @file formatter.h
-- `grid_ref.h` (213) — @file grid_ref.h
+- `allocator.h` (264) — @file allocator.h
+- `build_info.h` (273) — @file build_info.h
+- `color.h` (403) — @file color.h
+- `color_scheme.h` (78) — @file color_scheme.h
+- `device.h` (154) — @file device.h
+- `focus.h` (81) — @file focus.h
+- `formatter.h` (412) — @file formatter.h
+- `grid_ref.h` (253) — @file grid_ref.h
 - `grid_ref_tracked.h` (140) — @file grid_ref_tracked.h
-- `key.h` (74) — @file key.h
-- `kitty_graphics.h` (860) — @file kitty_graphics.h
-- `modes.h` (199) — @file modes.h
-- `mouse.h` (71) — @file mouse.h
-- `osc.h` (216) — @file osc.h
-- `paste.h` (102) — @file paste.h
-- `point.h` (90) — @file point.h
-- `render.h` (796) — @file render.h
-- `screen.h` (401) — @file screen.h
-- `selection.h` (1062) — @file selection.h
-- `sgr.h` (354) — @file sgr.h
-- `size_report.h` (102) — @file size_report.h
-- `style.h` (140) — @file style.h
-- `sys.h` (211) — @file sys.h
-- `terminal.h` (1351) — @file terminal.h
-- `types.h` (336) — @file types.h
-- `unicode.h` (155) — @file unicode.h
-- `wasm.h` (161) — @file wasm.h
+- `io.h` (168) — @file io.h
+- `key.h` (37) — @file key.h
+- `kitty_graphics.h` (928) — @file kitty_graphics.h
+- `modes.h` (204) — @file modes.h
+- `mouse.h` (83) — @file mouse.h
+- `osc.h` (448) — @file osc.h
+- `paste.h` (238) — @file paste.h
+- `point.h` (109) — @file point.h
+- `render.h` (1345) — @file render.h
+- `screen.h` (453) — @file screen.h
+- `search.h` (478) — @file search.h
+- `selection.h` (1063) — @file selection.h
+- `sgr.h` (325) — @file sgr.h
+- `size_report.h` (110) — @file size_report.h
+- `snapshot.h` (777) — @file snapshot.h
+- `style.h` (276) — @file style.h
+- `sys.h` (308) — @file sys.h
+- `terminal.h` (3687) — @file terminal.h
+  GhosttyClipboardWrite L873-1047 · GhosttyClipboardRead L1048-3686
+- `types.h` (677) — @file types.h
+- `unicode.h` (166) — @file unicode.h
+- `version.h` (87) — @file version.h
+- `wasm.h` (171) — @file wasm.h
 
 ## native/libghostty-vt/include/ghostty/vt/key/
 
-- `encoder.h` (256) — @file encoder.h
-- `event.h` (483) — @file event.h
+- `encoder.h` (298) — @file encoder.h
+- `event.h` (538) — @file event.h
 
 ## native/libghostty-vt/include/ghostty/vt/mouse/
 
-- `encoder.h` (215) — @file encoder.h
-- `event.h` (196) — @file event.h
+- `encoder.h` (308) — @file encoder.h
+- `event.h` (231) — @file event.h
 
 ## native/resource-monitor/
 

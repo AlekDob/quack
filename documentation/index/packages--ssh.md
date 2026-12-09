@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/ssh/src/
 
-- `auth.test.ts` (349)
+- `auth.test.ts` (350)
 - `auth.ts` (297)
   SshPasswordRequest L16-21 · SshAskpassFile L23-27 · SshAskpassHelperDescriptor L29-32 · SshAuthOptions L34-38 · SshPasswordPromptShape L40-45 · SshPasswordPrompt L47-59 · SshChildEnvironmentOptions L61-66 · joinSshAskpassPath L70-77 · buildSshChildEnvironment L215-276 · isSshAuthFailure L278-290 · isSshAgentSigningFailure L291-296
-- `command.test.ts` (353)
+- `command.test.ts` (355)
 - `command.ts` (479)
   resolveSshCommand L28 · SshCommandResult L32-35 · RunSshCommandOptions L37-44 · parseSshConfigOutput L46-60 · parseSshResolveOutput L62-76 · targetConnectionKey L78-80 · remoteStateKey L82-91 · buildSshHostSpec L93-99 · buildSshHostSpecEffect L101-110 · baseSshArgs L112-132 · controlMasterArgs L133-135 · getLastNonEmptyOutputLine L137-145 · SshCommandOutput L147-152 · redactSshErrorOutput L167-176 · shellSingleQuote L178-180 · terminalArg L185-191 · hostKeyVerificationMessage L192-212 · normalizeSshErrorMessage L214-226 · sshTargetLogFields L228-235 · stdinStream L237-239 · runSshCommand L376-416 · resolveSshTarget L418-457 · findLiveControlPath L458-478
 - `config.test.ts` (446)
@@ -20,9 +20,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   parseSshConfigLine L18-67 · expandHomePath L69-71 · hasSshPattern L85-87 · escapeRegex L89-91 · globBytes L95-99 · globMatcher L100-106 · hasGlobWildcard L108-110 · HostCondition L158 · HostRule L160-165 · matchesHostPatterns L167-180 · resolveConfiguredValue L182-201 · resolveConfiguredHostname L203-209 · resolveConfiguredPort L210-213 · KnownHost L299-302 · parseKnownHostsHost L304-321 · parseKnownHosts L323-353 · discoverSshHosts L363-442
 - `errors.ts` (63)
   SshHostDiscoveryError L3-9 · SshInvalidTargetError L11-16 · SshCommandError L18-25 · SshLaunchError L27-31 · SshPairingError L33-37 · SshHttpBridgeError L39-46 · SshReadinessError L48-54 · SshPasswordPromptError L56-62
-- `launcherTestHarness.ts` (255) — @effect-diagnostics nodeBuiltinImport:off - Executes the generated remote launcher in an isolated shell with f
-  captureLauncherFor L17-58 · captureLauncher L60 · holdLock L62-66 · runLauncher L68-106
-- `tunnel.test.ts` (2157) — @effect-diagnostics nodeBuiltinImport:off - Runs the generated runner in a real shell.
-  commandArgs L98-100
-- `tunnel.ts` (2379)
-  RemoteT3RunnerOptions L112-117 · SshEnvironmentManagerOptions L119-123 · SshTunnelEntry L125-135 · SshEnvironmentEffectContext L137-145 · SshEnvironmentEffectError L147-154 · isNodeScriptRunner L156-158 · sshRunnerLogFields L160-168 · SshAuthOperationInput L170-176 · SshAuthAttemptInput L178-181 · SshEnvironmentManagerShape L183-198 · buildRemoteNodeEngineCheckScript L251-254 · normalizeSshErrorMessage L256-259 · stripTrailingNewlines L261-263 · applyScriptPlaceholders L265-275 · canBind L287-299 · answersOnLoopback L300-326 · sleep L337-339 · probe L341-377 · SshInvalidArchiveVersionError L1136-1147 · SshMissingRunnerError L1151-1158 · buildRemoteT3RunnerScript L1160-1184 · buildRemoteNodeEnvScript L1186-1193 · buildRemoteLaunchScript L1195-1217 · buildRemotePairingScript L1219-1227 · buildRemoteStopScript L1231-1237 · buildRemoteLogTailScript L1239-1246 · launchOrReuseRemoteServer L1255-1317 · issueRemotePairingToken L1319-1372 · isLoopbackHostname L1461-1467 · resolveLoopbackSshHttpBaseUrl L1469-1489 · +1 more
+- `launcherTestHarness.ts` (256) — @effect-diagnostics nodeBuiltinImport:off - Executes the generated remote launcher in an isolated shell with f
+  captureLauncherFor L17-59 · captureLauncher L61 · holdLock L63-67 · runLauncher L69-107
+- `tunnel.test.ts` (2219) — @effect-diagnostics nodeBuiltinImport:off - Runs the generated runner in a real shell.
+  commandArgs L101-103
+- `tunnel.ts` (2380)
+  RemoteT3RunnerOptions L112-117 · SshEnvironmentManagerOptions L119-123 · SshTunnelEntry L125-135 · SshEnvironmentEffectContext L137-145 · SshEnvironmentEffectError L147-154 · isNodeScriptRunner L156-158 · sshRunnerLogFields L160-168 · SshAuthOperationInput L170-176 · SshAuthAttemptInput L178-181 · SshEnvironmentManagerShape L183-198 · buildRemoteNodeEngineCheckScript L251-254 · normalizeSshErrorMessage L256-259 · stripTrailingNewlines L261-263 · applyScriptPlaceholders L265-275 · canBind L287-299 · answersOnLoopback L300-326 · sleep L337-339 · probe L341-377 · SshInvalidArchiveVersionError L1137-1148 · SshMissingRunnerError L1152-1159 · buildRemoteT3RunnerScript L1161-1185 · buildRemoteNodeEnvScript L1187-1194 · buildRemoteLaunchScript L1196-1218 · buildRemotePairingScript L1220-1228 · buildRemoteStopScript L1232-1238 · buildRemoteLogTailScript L1240-1247 · launchOrReuseRemoteServer L1256-1318 · issueRemotePairingToken L1320-1373 · isLoopbackHostname L1462-1468 · resolveLoopbackSshHttpBaseUrl L1470-1490 · +1 more

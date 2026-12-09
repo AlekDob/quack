@@ -25,12 +25,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Scoped sessions and delegation L8-42 · Non-standard principals L44-133 · Reusable dev credential L135-143 · The environment is the filesystem boundary L145-158
 - `05_remote.md` (79) — Remote architecture
   Identity is independent of the route L7-20 · Peer links L22-46 · Hosted web is a client L48-53 · Desktop previews tunnel loopback L55-69 · Access and process ownership are separate L71-78
-- `06_t3-connect.md` (70) — T3 Connect
-  The relay is a trusted broker L16-37 · Link, allocation, and tunnel lifetimes L39-53 · T3 Chat plan cap link L55-60 · OAuth traps L62-69
+- `06_t3-connect.md` (79) — T3 Connect
+  The relay is a trusted broker L16-46 · Link, allocation, and tunnel lifetimes L48-62 · T3 Chat plan cap link L64-69 · OAuth traps L71-78
 - `07_server-updates.md` (45) — Server updates
   Launcher ownership and compatibility L3-15 · Commit boundary and database rollback L17-28 · Client acknowledgement L30-35 · Recovering interrupted threads L37-44
-- `08_product-analytics.md` (50) — Product analytics
-  Identity L7-19 · Attribution boundaries L21-27 · Collection boundary and delivery L29-49
+- `08_product-analytics.md` (55) — Product analytics
+  Identity L7-19 · Attribution boundaries L21-27 · Collection boundary and delivery L29-54
 - `09_connection-runtime.md` (52) — Connection runtime
   One transport retry owner L7-19 · HTTP authorization vs. socket lifetime L21-28 · Transport health and data freshness are separate L30-40 · Subscriptions, caching, and mutations L42-51
 - `10_web-ui.md` (78) — Web UI
@@ -41,12 +41,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Selecting versus drilling in L7-19 · UIKit and `react-native-screens` fork constraints L21-36 · Native media presentations L38-50
 - `13_mobile-development.md` (23) — Mobile development lifecycle
   Hot reload and native module traps L3-13 · React Compiler L15-22
-- `14_i18n.md` (47) — Translating the UI
-  Which API L5-21 · Writing strings L23-30 · What stays English L32-34 · Dates and numbers L36-38 · Regenerating catalogs L40-46
+- `14_i18n.md` (57) — Translating the UI
+  Which API L5-23 · Writing strings L25-36 · Build steps L38-40 · What stays English L42-44 · Dates and numbers L46-48 · Regenerating catalogs L50-56
 - `15_testing.md` (61) — Testing
   What to test L5-13 · Waiting for work L15-25 · Web browser tests L27-44 · Scenarios L46-60
-- `16_performance-regressions.md` (170) — Performance regression checks
-  Wire and payload budgets L22-45 · Server process metrics L47-63 · Client switch metrics L65-107 · Mobile switch metrics L109-151 · Persistence and background work invariants L153-160 · Mobile looping animations L162-169
+- `16_performance-regressions.md` (177) — Performance regression checks
+  Wire and payload budgets L22-52 · Server process metrics L54-70 · Client switch metrics L72-114 · Mobile switch metrics L116-158 · Persistence and background work invariants L160-167 · Mobile looping animations L169-176
 - `17_scripts.md` (26) — Scripts
   Rules L5-21 · Exceptions L23-25
 - `adding-a-provider.md` (7) — Adding a provider
@@ -58,8 +58,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   First checkout L3-25 · Forge mirror (optional) L27-37 · Running dev servers L39-46 · Replay provider L48-50 · Reusable dev credential L52-61 · Checks L63-68 · Desktop artifacts L70-81 · Linux AppImage prerequisites L83-96 · macOS DMG prerequisites L98-104 · Windows installer prerequisites L106-114
 - `01_devcontainer.md` (26) — Dev container
   What works L5-8 · State and caching L10-12 · Out of scope L14-17 · Prebuilds L19-25
-- `02_connect-setup.md` (78) — T3 Connect setup
-  Public application configuration L5-16 · Clerk setup L18 · CLI OAuth application L20-27 · JWT template L29-31 · Desktop OAuth redirects L33-35 · Android native sign-in redirects L37-45 · Restricting sign-ups L47-49 · Account deletion webhook L51-53 · Android FCM push setup L55-62 · Desktop passkeys L64-77
+- `02_connect-setup.md` (80) — T3 Connect setup
+  Public application configuration L5-16 · Clerk setup L18 · CLI OAuth application L20-27 · JWT template L29-31 · Desktop OAuth redirects L33-35 · Android native sign-in redirects L37-45 · Restricting sign-ups L47-49 · Account deletion webhook L51-55 · Android FCM push setup L57-64 · Desktop passkeys L66-79
 - `03_release.md` (68) — Release Runbook
   Channels and triggers L5-11 · Critical release invariants L13-18 · Update feed L20-25 · T3 Connect relay deployment L27-31 · Managed tunnel cleanup rollout L33-35 · Mobile releases L37-40 · Windows payload topology and update validation L42-44 · One-time credentials setup L46 · npm OIDC trusted publishing L48-50 · Apple signing and notarization (macOS) L52-56 · Azure Trusted Signing (Windows) L58-60 · Ongoing stable release checklist L62-67
 - `04_observability.md` (62) — Observability
@@ -69,8 +69,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## docs/user/
 
-- `README.md` (116) — T3 Code User Guide
-  How T3 Code works L5-7 · Core concepts L9-15 · Prerequisites and expectations L17-24 · Quickstart L26-33 · Documentation index L35 · Getting started L37-42 · Everyday workflow L44-55 · Workspace tools & media L57-66 · Projects, automation & customization L68-78 · Providers L80-92 · Remote, mobile & integrations L94-103 · Operations, monitoring & admin L105-115
+- `README.md` (122) — Publishes this page at t3.codes/docs.
+  How T3 Code works L10-14 · Core concepts L16-22 · Prerequisites and expectations L24-31 · Quickstart L33-40 · Documentation index L42 · Getting started L44-49 · Everyday workflow L51-62 · Workspace tools & media L64-73 · Projects, automation & customization L75-85 · Providers L87-98 · Remote, mobile & integrations L100-109 · Operations, monitoring & admin L111-121
 - `activity-log.md` (39) — Activity log
   Inspect tool calls L5-9 · Hide tool calls L11-22 · Screen reader announcements L24-32 · Screen reader window title L34-38
 - `appearance.md` (92) — Appearance and themes
@@ -83,10 +83,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Open and navigate L5-10 · Profiles, viewports, and settings L12-18 · Pick elements, annotate, and record L20-23 · Agent browser access L25-31
 - `cli.md` (53) — CLI reference (`t3`)
   Running and connecting L7-17 · Background service and updates L19-25 · Threads, projects, and workflows L27-33 · Environments, auth, themes, and policy L35-42 · Diagnostics and maintenance L44-52
-- `composer.md` (183) — Messages and context
-  Limits and large pastes L5-8 · Formatting L10-17 · Attach files L19-36 · Send while the agent is working L38-60 · Queue messages offline on mobile L62-64 · Custom models and defaults L66-81 · Quote an assistant response L83-88 · Recall a sent prompt L90-92 · Suggested next prompt L94-100 · Edit an earlier prompt L102-109 · Prompt stash L111-116 · Voice input L118-120 · Queued messages L122-130 · Commands and skills L132-141 · Goals L143-150 · Context in your message L152-159 · Attached files L161-165 · Images and videos in messages L167-174 · Files outside the workspace L176-178 · HTML and PDF files in the file viewer L180-182
-- `cursor.md` (32) — Cursor
-  Prerequisites and sign-in L5-11 · Capabilities and limits L13-19 · MCP servers and plugins L21-31
+- `composer.md` (184) — Messages and context
+  Limits and large pastes L5-8 · Formatting L10-17 · Attach files L19-36 · Send while the agent is working L38-60 · Queue messages offline on mobile L62-64 · Custom models and defaults L66-81 · Quote an assistant response L83-88 · Recall a sent prompt L90-92 · Suggested next prompt L94-100 · Edit an earlier prompt L102-109 · Prompt stash L111-116 · Voice input L118-120 · Queued messages L122-130 · Commands and skills L132-141 · Goals L143-150 · Context in your message L152-160 · Attached files L162-166 · Images and videos in messages L168-175 · Files outside the workspace L177-179 · HTML and PDF files in the file viewer L181-183
+- `cursor.md` (4) — Grok Build
 - `default-browser.md` (14) — Use T3 Code as your default browser
   Enable L5-7 · How links open L9-13
 - `devices.md` (63) — Devices
@@ -101,8 +100,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Prerequisites and sharing L5-14 · What guests can see and attach L16-20
 - `html-renders.md` (20) — Visual replies and MCP apps
   Visual replies (HTML renders) L5-11 · MCP apps L13-19
-- `install.md` (130) — Install T3 Code
-  Requirements L5-7 · Command line L9-35 · Intel Macs L37-45 · Desktop app L47-60 · The `t3` command L62-66 · Windows Subsystem for Linux L68-70 · Mobile app L72-77 · Providers L79-99 · Provider check timeouts L101-121 · Next steps L123-129
+- `install.md` (128) — Install T3 Code
+  Requirements L5-7 · Command line L9-35 · Intel Macs L37-45 · Desktop app L47-60 · The `t3` command L62-66 · Windows Subsystem for Linux L68-70 · Mobile app L72-77 · Providers L79-98 · Provider check timeouts L100-119 · Next steps L121-127
 - `keybindings.md` (98) — Keybindings
   Common composer shortcuts L9-26 · Copy pull request and thread references L28-33 · Find L35-39 · Hardware keyboards on iPad and Android L41-44 · Edit the configuration file L46-57 · Rule shape and key syntax L59-63 · When conditions L65-75 · Precedence L77-79 · Commands with special behavior L81-87 · Reserved and platform shortcuts L89-93 · Desktop quit shortcut L95-97
 - `keyboard-focus.md` (25) — Keyboard focus
@@ -126,16 +125,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Create a link L7-25 · How links open L27-37 · Share a thread L39-41
 - `providers-acp.md` (46) — ACP providers
   Add an agent L7-10 · Installation and updates L12-14 · Sign in L16-24 · Models, commands, and native sessions L26-31 · Permissions and terminals L33-41 · Checkpoints L43-45
-- `providers-antigravity.md` (58) — Antigravity
-  Set up Antigravity L5-13 · Sign-in methods L15-26 · Models, planning, and goals L28-35 · Skills and attachments L37-41 · Multiple accounts and removal L43-51 · Usage and troubleshooting L53-57
+- `providers-antigravity.md` (59) — Antigravity
+  Set up Antigravity L5-13 · Sign-in methods L15-26 · Models, planning, and goals L28-35 · Skills and attachments L37-42 · Multiple accounts and removal L44-52 · Usage and troubleshooting L54-58
 - `providers-claude.md` (56) — Claude
   Multiple accounts and presets L5-18 · Compact long conversations L20-27 · Steering, usage limits, and tasks L29-34 · Skills and MCP sign-in L36-39 · Claude in Chrome L41-43 · OpenRouter and local routers L45-55
-- `providers-codex.md` (53) — Codex
-  Connect with ChatGPT L5-12 · Use an existing Codex login L14-18 · Use multiple accounts L20-38 · Features and options L40-48 · OpenAI Chrome extension L50-52
+- `providers-codex.md` (55) — Codex
+  Connect with ChatGPT L5-12 · Use an existing Codex login L14-18 · Use multiple accounts L20-40 · Features and options L42-50 · OpenAI Chrome extension L52-54
 - `providers-fx.md` (40) — fx
   Set up and update L5-16 · Backends, models, skills, and MCP L18-22 · Permission modes and steering L24-34 · Sub-agents and limitations L36-39
-- `providers-grok.md` (27) — Grok Build
-  Set up Grok Build L5-14 · Capabilities and limits L16-22 · Troubleshooting L24-26
+- `providers-grok.md` (40) — Grok Build
+  Prerequisites and sign-in L5-11 · Upgrading L13-17 · Capabilities and limits L19-25 · MCP servers and plugins L27-39
 - `providers-kiro.md` (30) — Kiro
   Set up Kiro L5-11 · Models and custom agents L13-16 · Permission modes L18-23 · Steering, forks, and compaction L25-29
 - `providers-muse.md` (23) — Muse Code
@@ -172,16 +171,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Add a text generator L7-15 · Limitations L17-20
 - `thread-migration.md` (39) — Threads from older T3 Code versions
   What migrates L5-8 · Continuing a migrated thread L10-12 · Keeping a recovery copy L14-38
-- `thread-sidebar.md` (97) — Working with threads
-  Start a thread L5-9 · Start without a project L11-17 · Start in the background and multi-model runs L19-22 · Sidebar layout and organization L24-30 · Working section (beta) L32-36 · Group threads by project (beta) L38-40 · Settle, snooze, and archive L42-50 · Settlement rules and hooks L52-58 · Snooze options L60-62 · Link a pull request L64-66 · Find and reference work L68-71 · Usage limits, subagents, and thread details L73-78 · Open a thread beside the one you are in L80-87 · Side chats L89-96
-- `tools.md` (80) — MCP servers and skills
-  MCP servers L13-49 · Skills L51-55 · Per project L57-79
+- `thread-sidebar.md` (110) — Working with threads
+  Start a thread L5-9 · Start without a project L11-17 · Start in the background and multi-model runs L19-22 · Move a thread on the same machine L24-31 · Sidebar layout and organization L33-39 · Working section (beta) L41-45 · Group threads by project (beta) L47-49 · Settle, snooze, and archive L51-59 · Settlement rules and hooks L61-69 · Snooze options L71-73 · Link a pull request L75-77 · Find and reference work L79-82 · Usage limits, subagents, and thread details L84-89 · Open a thread beside the one you are in L91-100 · Side chats L102-109
+- `tools.md` (101) — MCP servers and skills
+  MCP servers L13-70 · Skills L72-76 · Per project L78-100
 - `triage.md` (21) — Triage an issue
   In the app L5-7 · In a terminal L9-20
 - `updating.md` (54) — Updating T3 Code
   Update everything at once L5-11 · Switch between Stable and Nightly L13-18 · Continue threads after restarts L20-26 · Update a connected server manually L28-37 · Update providers L39-41 · Mobile updates L43-46 · Troubleshooting L48-53
-- `usage.md` (76) — Usage and limits
-  Understand your usage L8-15 · Custom model prices and filtering L17-29 · Subscription limits L31-43 · Connect a CLIProxyAPI hub L45-47 · Connect an HTTP quota source L49-75
+- `usage.md` (77) — Usage and limits
+  Understand your usage L8-16 · Custom model prices and filtering L18-30 · Subscription limits L32-44 · Connect a CLIProxyAPI hub L46-48 · Connect an HTTP quota source L50-76
 - `voice-input.md` (37) — Voice input
   Choose where audio goes L5-11 · Set up a local transcription model L13-17 · Dictate and shortcuts L19-23 · Improve recognition and cleanup L25-30 · Microphones and testing L32-36
 - `welcome-page.md` (39) — Welcome page

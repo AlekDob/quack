@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/secret-provider-onepassword/src/server/
 
-- `driver.test.ts` (183) — @effect-diagnostics nodeBuiltinImport:off -- the fake `op` reads the template the driver wrote.
-  OpResult L24-30 · fakeOp L32-70
+- `driver.test.ts` (185) — @effect-diagnostics nodeBuiltinImport:off -- the fake `op` reads the template the driver wrote.
+  OpResult L24-30 · fakeOp L32-72
 - `driver.ts` (121) — Bounds a read long enough to reach for a fingerprint reader, short enough not to wedge a rebuild.
   driver L91-120
 

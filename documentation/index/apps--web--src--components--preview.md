@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BrowserMockup L3-23
 - `PreviewAnnotationSpeech.tsx` (199)
   PreviewAnnotationSpeech L27-198
-- `PreviewChromeRow.tsx` (305)
-  Props L25-52 · PreviewChromeRow L56-304
+- `PreviewChromeRow.tsx` (303)
+  Props L25-52 · PreviewChromeRow L56-302
 - `PreviewEmptyState.tsx` (107)
   Props L14-21 · PreviewEmptyState L23-106
 - `PreviewFaviconIcon.tsx` (60)
@@ -28,34 +28,34 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewMoreMenuActions L32-43 · Props L45-56 · PreviewMoreMenu L80-209
 - `PreviewPanel.tsx` (64)
   Props L15-25 · PreviewPanel L27-63
-- `PreviewPanelShell.browser.test.tsx` (169)
-  Workspace L9-25 · openPanelFromComposer L26-168
-- `PreviewPanelShell.tsx` (219)
-  PreviewPanelMode L21 · PreviewPanelShellProps L23-37 · PreviewPanelShell L39-45 · ResizablePreviewPanelShell L47-56 · returnFocus L57-67 · PreviewPanelShellFrame L69-218
+- `PreviewPanelShell.browser.test.tsx` (276)
+  Workspace L10-26 · openPanelFromComposer L27-275
+- `PreviewPanelShell.tsx` (247)
+  PreviewPanelMode L21 · PreviewPanelShellProps L23-39 · PreviewPanelShell L41-47 · ResizablePreviewPanelShell L49-58 · returnFocus L59-72 · holdsPanelFocus L73-79 · PreviewPanelShellFrame L81-246
 - `PreviewRecentUrlCard.tsx` (54)
   Props L10-15 · PreviewRecentUrlCard L17-53
 - `PreviewUnreachable.tsx` (158)
   Props L8-14 · PreviewFileNotShown L16-57 · PreviewUnreachable L59-133 · ErrorIcon L135-149 · safeHost L151-157
-- `PreviewView.browser.test.tsx` (485)
-  view L200-209 · annotation L211-227 · setup L228-484
-- `PreviewView.tsx` (1218)
-  Props L118-127 · previewProfileName L129-137 · ServerTabFileNotShown L141-163 · focusPreviewWebview L165-169 · focusPreviewPage L171-181 · PreviewView L183-1217
+- `PreviewView.browser.test.tsx` (633)
+  view L222-231 · annotation L233-249 · setup L250-632
+- `PreviewView.tsx` (1154)
+  SavedCaptureArtifact L120-123 · Props L125-134 · previewProfileName L136-144 · ServerTabFileNotShown L148-170 · focusPreviewWebview L172-176 · focusPreviewPage L178-188 · PreviewView L190-1153
 - `RightPanelResizeHandle.tsx` (34)
   Props L5-12 · RightPanelResizeHandle L14-33
-- `ThreadPreviewMiniPlayer.browser.test.tsx` (163)
-  Harness L44-162
-- `ThreadPreviewMiniPlayer.tsx` (707)
-  Props L79-82 · useBrowserMiniPlayerSource L132-168 · useThreadPreviewCanvasSource L169-202 · ThreadPreviewMiniPlayer L204-221 · BrowserMiniPlayer L223-376 · DeviceMiniPlayer L378-437 · MiniPlayerShell L438-706
+- `ThreadPreviewMiniPlayer.browser.test.tsx` (199)
+  Harness L45-198
+- `ThreadPreviewMiniPlayer.tsx` (703)
+  Props L79-82 · useBrowserMiniPlayerSource L132-168 · useThreadPreviewCanvasSource L169-202 · ThreadPreviewMiniPlayer L204-221 · BrowserMiniPlayer L223-372 · DeviceMiniPlayer L374-433 · MiniPlayerShell L434-702
 - `ZoomIndicator.tsx` (49)
   Props L8-10 · ZoomIndicator L12-48
 - `addBrowserSurface.ts` (51)
   addBrowserSurface L12-50
 - `agentBrowserCursorLogic.ts` (7)
   BrowserController L1 · agentBrowserCursorOpacity L3-6
-- `agentOpenedPreviews.test.ts` (494)
-  setup L79-84
-- `agentOpenedPreviews.ts` (305)
-  revealServerTabs L38-64 · followPreviewSessions L65-87 · freshlyRevealedServerTabs L88-100 · followThread L102-122 · hasLiveSession L134-152 · applyDeviceSnapshot L153-207 · floatDeviceSurface L208-217 · floatBrowserSurface L218-228 · floatPanelSurfaceOnClose L229-244 · resetDeviceSessionBaselinesForTests L246-248 · watchEnvironmentDevices L250-269 · startAgentOpenedPreviews L270-304
+- `agentOpenedPreviews.test.ts` (514)
+  setup L80-85
+- `agentOpenedPreviews.ts` (334)
+  revealServerTabs L43-69 · followPreviewSessions L70-92 · freshlyRevealedServerTabs L93-105 · followThread L107-127 · hasLiveSession L139-157 · applyDeviceSnapshot L158-212 · floatDeviceSurface L213-222 · floatBrowserSurface L223-233 · panelSurfaceMiniPlayerSource L234-244 · dockFloatingPreviewInPanel L245-257 · floatPanelSurfaceOnClose L258-273 · resetDeviceSessionBaselinesForTests L275-277 · watchEnvironmentDevices L279-298 · startAgentOpenedPreviews L299-333
 - `closePreviewSession.test.ts` (116)
 - `closePreviewSession.ts` (54)
   ClosePreviewSessionInput L15-23 · closePreviewSession L25-53
@@ -82,9 +82,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `previewMiniPlayerGesture.test.ts` (78)
 - `previewMiniPlayerGesture.ts` (94)
   PreviewMiniPlayerGesture L12-23 · GesturePointer L25-30 · PreviewMiniPlayerGestureStep L32-38 · stepPreviewMiniPlayerGesture L39-76 · settlePreviewMiniPlayerResize L77-93
-- `previewMiniPlayerLayout.test.ts` (270)
-- `previewMiniPlayerLayout.ts` (328) — The mini-player shell straddles this webview at 47 and 49: above --z-sheet, under dialogs (50).
-  PREVIEW_MINI_PLAYER_EDGE_GAP L12 · PREVIEW_MINI_PLAYER_CORNER_RADIUS L13-14 · PREVIEW_MINI_PLAYER_WEBVIEW_Z_INDEX L15 · PreviewMiniPlayerFrame L19 · resolvePreviewMiniPlayerSourceSize L21-32 · resolveDeviceMiniPlayerSourceSize L34-50 · resolveDeviceMiniPlayerCornerRadius L51-60 · HorizontalSpan L62-65 · PreviewMiniPlayerObstacles L67-70 · floorFor L81-90 · ceilingFor L92-95 · fitPreviewMiniPlayerWidth L116-129 · defaultPreviewMiniPlayerWidth L131-136 · clampPreviewMiniPlayerPosition L173-227 · resolvePreviewMiniPlayerFrame L228-262 · resizePreviewMiniPlayer L264-327
+- `previewMiniPlayerLayout.test.ts` (281)
+- `previewMiniPlayerLayout.ts` (330) — The mini-player shell straddles this webview at 47 and 49: above --z-sheet, under dialogs (50).
+  PREVIEW_MINI_PLAYER_EDGE_GAP L12 · PREVIEW_MINI_PLAYER_CORNER_RADIUS L13-14 · PREVIEW_MINI_PLAYER_WEBVIEW_Z_INDEX L15 · PreviewMiniPlayerFrame L19 · resolvePreviewMiniPlayerSourceSize L21-32 · resolveDeviceMiniPlayerSourceSize L34-50 · resolveDeviceMiniPlayerCornerRadius L51-60 · HorizontalSpan L62-65 · PreviewMiniPlayerObstacles L67-70 · floorFor L81-90 · ceilingFor L92-95 · fitPreviewMiniPlayerWidth L116-129 · defaultPreviewMiniPlayerWidth L131-136 · clampPreviewMiniPlayerPosition L173-227 · resolvePreviewMiniPlayerFrame L228-264 · resizePreviewMiniPlayer L266-329
 - `previewSessionSync.browser.test.ts` (153) — Only the transport is substituted. The hook, atom registry and preview
   ListResult L16 · EventResult L17
 - `showPreviewPopup.ts` (20)
@@ -94,9 +94,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `useDiscoveredLocalServers.test.ts` (100)
 - `useDiscoveredLocalServers.ts` (94) — Pre-resolution loopback URL used as the history key; remote navigation URLs are volatile.
   PreviewableServer L8-12 · UseDiscoveredLocalServersInput L14-17 · useDiscoveredLocalServers L19-33 · mergeServers L35-71 · canonicalKey L73-76 · parseLocalUrl L78-93
-- `usePreviewBridge.test.ts` (151)
-  state L21-150
-- `usePreviewBridge.ts` (203)
-  originOf L20-31 · createCaptureActivity L32-44 · usePreviewBridge L45-114 · shouldClearBrowserPointer L116-124 · projectDesktopNavStatus L126-143 · projectDesktopState L145-161 · buildReportInput L163-202
+- `usePreviewBridge.test.ts` (152)
+  state L21-151
+- `usePreviewBridge.ts` (204)
+  originOf L20-31 · createCaptureActivity L32-44 · usePreviewBridge L45-114 · shouldClearBrowserPointer L116-124 · projectDesktopNavStatus L126-143 · projectDesktopState L145-162 · buildReportInput L164-203
 - `usePreviewSession.ts` (149)
   PreviewSessionThreadKeyParseError L20-27 · usePreviewSession L95-97 · useDesktopHostedPreviewSessions L142-148

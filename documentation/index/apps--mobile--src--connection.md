@@ -17,30 +17,28 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L58-62 · changeAppState L64-215
 - `background-activity.ts` (127)
   normalizeAppState L32-39 · isForeground L40-42 · layerObserver L44-49 · layerReporter L51-126
-- `catalog-store.ts` (133)
-  CONNECTION_CATALOG_KEY L18 · LEGACY_CONNECTIONS_KEY L19 · catalogError L30-35 · CatalogStore L55-60 · make L62-132
+- `catalog-store.ts` (139)
+  CONNECTION_CATALOG_KEY L18 · LEGACY_CONNECTIONS_KEY L19 · catalogError L36-41 · CatalogStore L61-66 · make L68-138
 - `catalog.ts` (6)
   environmentCatalog L5
-- `environment-cache-store.test.ts` (707)
-  cacheId L158-164 · threadSnapshotWithItems L166-219 · threadSnapshotWithManyItems L220-246 · makeDatabase L248-706
-- `environment-cache-store.ts` (266)
-  CacheOperation L45 · persistenceError L47-52 · mapDatabaseError L54-56 · loadDecodedCache L58-94 · make L96-263 · layer L265
+- `environment-cache-store.test.ts` (745)
+  cacheId L159-165 · threadSnapshotWithItems L167-220 · threadSnapshotWithManyItems L221-247 · makeDatabase L249-744
+- `environment-cache-store.ts` (325)
+  EncodedProviders L51 · makeStoredServerConfigEncoder L66-86 · CacheOperation L88 · persistenceError L90-95 · mapDatabaseError L97-99 · loadDecodedCache L101-137 · make L139-322 · layer L324
 - `environment-owned-data-cleanup.test.ts` (75)
-- `environment-owned-data-cleanup.ts` (51)
-  EnvironmentOwnedDataClearError L13-16 · layer L18-50
+- `environment-owned-data-cleanup.ts` (54)
+  EnvironmentOwnedDataClearError L15-18 · layer L20-53
 - `migration.test.ts` (79)
 - `migration.ts` (114)
   LegacyConnectionMigrationError L36-41 · isRelayManaged L43-45 · migrateConnection L47-88 · migrateLegacyConnectionCatalog L92-113
 - `onboarding.ts` (55)
   connectPairingUrl L13-29 · updateBearerConnection L31-46 · reachesEnvironment L48-54
-- `platform.ts` (287)
-  networkStatus L30-38 · ConnectionPlatformLayerSource L265-272 · layer L274-286
+- `platform.ts` (279)
+  networkStatus L30-38 · ConnectionPlatformLayerSource L257-264 · layer L266-278
 - `pull-request-cache-store.ts` (23)
   layer L7-22
-- `runtime.ts` (74)
-  ConnectionLayerSource L29-35 · connectionAtomRuntime L65-73
-- `shell-cache-decoding.ts` (17) — Defer pull request decoding until after the thread list can paint.
-  decodeStoredShellSnapshot L11-16
+- `runtime.ts` (77)
+  ConnectionLayerSource L30-36 · connectionAtomRuntime L68-76
 - `storage.test.ts` (98)
   makeStorage L18-97
 - `storage.ts` (173)

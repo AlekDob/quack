@@ -11,13 +11,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ForgejoCheckout.test.ts` (206)
 - `ForgejoCli.ts` (961) — @effect-diagnostics-next-line nodeBuiltinImport:off - fj storage paths use explicit Windows and POSIX layouts,
   nodeErrorCode L35-50 · describeFjRequestFailure L51-61 · ForgejoCliError L66-85 · ForgejoLoginSchema L87-95 · GT_ACCOUNT_FIELDS L96 · parseGtAccounts L109-112 · parseForgejoLogins L114-121 · ForgejoKeysSchema L123-132 · forgejoKeysPaths L136-171 · ForgejoRepositoryInput L173-179 · ForgejoRepository L181-186 · ForgejoApiInput L188-192 · ForgejoCli L194-222 · NO_DEFAULT_GT_SERVER L224-230 · defaultGtLogin L231-243 · gtAccountArgs L244-248 · parseForgejoRemote L250-274 · matchForgejoLogin L276-314 · make L321-958 · layer L960
-- `ForgejoIssueTracker.test.ts` (559)
-  answer L30-139 · tracker L141-558
-- `ForgejoIssueTracker.ts` (683) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
-  parseNumber L81-83 · parsePage L85-88 · reasonFor L90-110 · permissions L111-126 · make L128-682
-- `ForgejoPullRequestProvider.test.ts` (408)
-- `ForgejoPullRequestProvider.ts` (869)
-  forgejoActionSummary L109-122 · make L124-868
+- `ForgejoIssueTracker.test.ts` (752)
+  answer L30-139 · tracker L141-167 · forgejoComment L168-179 · forge L195-751
+- `ForgejoIssueTracker.ts` (734) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
+  parseNumber L84-91 · CommentKey L92-95 · parseCommentsCursor L97-102 · parseIssuesCursor L115-121 · reasonFor L123-143 · permissions L144-159 · make L161-733
+- `ForgejoPullRequestProvider.test.ts` (492)
+- `ForgejoPullRequestProvider.ts` (890)
+  forgejoActionSummary L109-122 · make L124-889
 - `ForgejoSourceControlProvider.test.ts` (3166)
 - `ForgejoSourceControlProvider.ts` (725)
   gtAuth L38-72 · discovery L74-110 · makeDiscovery L112-281 · repositoryNameFromRemoteUrl L283-290 · ForgejoPull L363 · UnfilteredPulls L369-375 · make L377-724
@@ -31,7 +31,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `forgejoPullRequestJson.test.ts` (107)
 - `forgejoPullRequestJson.ts` (312)
   ForgejoUser L17-21 · ForgejoLabel L22-27 · ForgejoRepository L28-38 · ForgejoPullRequest L45-72 · ForgejoTimelineEvent L73-78 · forgejoAutoMergeScheduled L79-88 · ForgejoComment L89-96 · ForgejoReview L97-106 · ForgejoReviewComment L107-115 · ForgejoCommit L116-127 · ForgejoStatus L128-135 · ForgejoReaction L136-139 · forgejoActor L141-147 · forgejoChangeRequest L149-175 · forgejoComment L177-191 · forgejoReview L193-211 · forgejoReviewThread L213-227 · forgejoCommit L229-244 · forgejoCheckStatus L245-259 · forgejoChecks L261-280 · FORGEJO_REACTIONS L282-291 · forgejoReactions L292-311
-- `forgejoPullRequests.test.ts` (47)
+- `forgejoPullRequests.test.ts` (77)
 - `forgejoPullRequests.ts` (67)
   forgejoHeadBranch L20-30 · ForgejoPullRequestSchema L31-44 · toForgejoChangeRequest L45-66
 - `forgejoRequiredChecks.ts` (74) — The branch endpoint reports the governing protection rule with repository read access.

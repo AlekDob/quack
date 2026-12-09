@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/preview/
 
 - `DesktopBrowserChannel.test.ts` (114)
-- `DesktopBrowserChannel.ts` (291) — @effect-diagnostics nodeBuiltinImport:off - Bridges Playwright's WebSocket transport to the desktop's fds.
-  DesktopTabKey L32-35 · DesktopBrowserChannel L39-62 · layer L290
+- `DesktopBrowserChannel.ts` (301) — @effect-diagnostics nodeBuiltinImport:off - Bridges Playwright's WebSocket transport to the desktop's fds.
+  DesktopTabKey L32-35 · DesktopBrowserChannel L39-66 · layer L300
 - `Manager.test.ts` (258)
   EventCollector L15-19
 - `Manager.ts` (514)
@@ -27,25 +27,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PreviewBrowser.test.ts` (205)
 - `PreviewBrowser.ts` (448) — @effect-diagnostics nodeBuiltinImport:off - Effect has no incremental digest.
   VERSION L28 · PreviewBrowserRelease L70-76 · PreviewBrowserInstallError L95-102 · PreviewBrowserInstallingError L105-115 · PreviewBrowserUnsupportedError L117-124 · PreviewBrowser L126-136 · PreviewBrowserOptions L138-143 · InstallState L151-158 · makePreviewBrowser L160-439 · layer L441-447
-- `PreviewBrowserHost.test.ts` (133) — What `ldd` printed for the pinned headless shell in a bare debian:trixie-slim container.
+- `PreviewBrowserHost.test.ts` (134) — What `ldd` printed for the pinned headless shell in a bare debian:trixie-slim container.
 - `PreviewBrowserHost.ts` (147) — What chrome-headless-shell prints itself when started sandboxed as root.
   SETUP_SUBCOMMAND L8 · NO_SANDBOX_SIGNATURE L10-11 · sandboxDisabled L14-17 · APPARMOR_PROFILE_PATH L19-21 · APPARMOR_PROFILE L22-33 · DEBIAN_PACKAGES L34-52 · PreviewBrowserSandboxError L54-61 · PreviewBrowserLibrariesError L63-72 · PreviewBrowserRootError L73-80 · PreviewBrowserHostError L82-85 · diagnoseLaunchFailure L90-112 · missingLibraries L113-130 · usernsRestricted L132-141 · sandboxBlocked L142-146
+- `PreviewFrameWindow.test.ts` (163) — Every nth ack arrives this much later.
+  Link L7-16
+- `PreviewFrameWindow.ts` (60) — Whether a viewer's link is fast: it carries a frame in less time than frames arrive, so
+  makePreviewFrameWindow L10-59
 - `PreviewTunnel.test.ts` (297)
-- `PreviewTunnel.ts` (218) — Carries a remote desktop's preview traffic to this machine's loopback ports, one TCP
-  PREVIEW_TUNNEL_PORT_REFUSED_HEADER L27-28 · PREVIEW_TUNNEL_DISABLED_HEADER L29 · PreviewTunnelPortRefusedError L33-40 · PreviewTunnelDisabledError L42-49 · PreviewTunnelConnectError L51-58 · PreviewTunnel L60-78 · layer L124 · routeLayer L217
-- `ServerBrowser.test.ts` (4916) — @effect-diagnostics-next-line nodeBuiltinImport:off - Playwright download mocks perform real file operations o
-  makeFrame L87-95 · makeSession L105-166 · fileChooserElement L168-178 · makeContext L180-319 · makeEncoderPage L320-392
-- `ServerBrowser.ts` (3934) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
-  ServerBrowserTabNotFoundError L270-277 · ServerBrowserDownloadsCleanupError L288-295 · ServerBrowserLaunchError L297-304 · ServerBrowserViewerOutput L306-364 · ServerBrowserViewer L366-369 · ProfileReporter L371 · ServerBrowser L373-409 · ViewerState L411-430 · EncoderWindow L432-440 · Recording L442-447 · DialogResponse L449-455 · PendingDialog L457-464 · ServerTab L466-545 · ServerDownload L547-556 · layer L3933
+- `PreviewTunnel.ts` (219) — Carries a remote desktop's preview traffic to this machine's loopback ports, one TCP
+  PREVIEW_TUNNEL_PORT_REFUSED_HEADER L27-28 · PREVIEW_TUNNEL_DISABLED_HEADER L29 · PreviewTunnelPortRefusedError L33-40 · PreviewTunnelDisabledError L42-49 · PreviewTunnelConnectError L51-58 · PreviewTunnel L60-78 · layer L124 · routeLayer L218
+- `ServerBrowser.test.ts` (5214) — @effect-diagnostics-next-line nodeBuiltinImport:off - Playwright download mocks perform real file operations o
+  makeFrame L89-97 · makeSession L107-168 · fileChooserElement L170-180 · makeContext L182-321 · makeEncoderPage L322-394
+- `ServerBrowser.ts` (4027) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
+  ServerBrowserTabNotFoundError L277-284 · ServerBrowserDownloadsCleanupError L295-302 · ServerBrowserLaunchError L304-311 · ServerBrowserViewerOutput L313-371 · ServerBrowserViewer L373-376 · ProfileReporter L378 · ServerBrowser L380-416 · ViewerState L418-437 · EncoderWindow L439-447 · Recording L449-455 · DialogResponse L457-463 · PendingDialog L465-472 · ServerTab L474-555 · ServerDownload L557-566 · layer L4026
 - `ServerBrowserContexts.test.ts` (485) — @effect-diagnostics nodeBuiltinImport:off - Hands a real file on disk to a real desktop browser.
 - `ServerBrowserContexts.ts` (352) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off -- Owns Playwright resources and their idle timer o
   CdpSession L19-26 · Options L54-71 · presentAsChrome L127-134 · ServerBrowserContexts L136-351
-- `ServerBrowserPage.test.ts` (1114)
-- `ServerBrowserPage.ts` (1437) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
-  DIAGNOSTIC_BUFFER_LIMIT L38 · ServerBrowserOperationError L40-48 · toOperationError L52-90 · invalidateRefs L112-118 · PointerReporter L158-161 · withoutDataPayload L211-236 · consoleText L237-242 · SnapshotStage L281-286 · SnapshotStages L287-290 · jpegSize L486-510 · captureViewport L553-579 · captureFinalRecordingFrame L581-599 · SnapshotInput L636-647 · snapshot L806-807 · snapshotMetadata L809-812 · click L813-834 · FocusCandidate L895-907 · type L1001-1035 · hover L1037-1051 · select L1053-1086 · drag L1088-1108 · setInputFiles L1110-1115 · press L1117-1119 · scroll L1121-1130 · stopUnresponsiveScript L1138-1152 · evaluate L1153-1210 · waitFor L1212-1251 · parseNetError L1266-1270 · recordingEncoderScript L1272-1436
-- `ServerBrowserStream.test.ts` (459)
-- `ServerBrowserStream.ts` (315)
-  Frame L42 · routeLayer L304-314
+- `ServerBrowserPage.test.ts` (1173)
+- `ServerBrowserPage.ts` (1439) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
+  DIAGNOSTIC_BUFFER_LIMIT L38 · ServerBrowserOperationError L40-48 · toOperationError L52-90 · invalidateRefs L112-118 · PointerReporter L158-161 · withoutDataPayload L211-236 · consoleText L237-242 · SnapshotStage L281-286 · SnapshotStages L287-290 · jpegSize L486-510 · captureViewport L553-579 · captureFinalRecordingFrame L581-599 · SnapshotInput L636-647 · snapshot L806-807 · snapshotMetadata L809-812 · click L813-834 · FocusCandidate L897-909 · type L1003-1037 · hover L1039-1053 · select L1055-1088 · drag L1090-1110 · setInputFiles L1112-1117 · press L1119-1121 · scroll L1123-1132 · stopUnresponsiveScript L1140-1154 · evaluate L1155-1212 · waitFor L1214-1253 · parseNetError L1268-1272 · recordingEncoderScript L1274-1438
+- `ServerBrowserStream.test.ts` (527)
+- `ServerBrowserStream.ts` (348)
+  Frame L45 · routeLayer L337-347
 - `SessionControl.test.ts` (359)
 - `SessionControl.ts` (215)
   BrowserControlInterrupted L5-17 · SessionControl L26-214

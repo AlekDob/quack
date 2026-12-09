@@ -21,9 +21,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CapturedLog L20-23
 - `Identify.ts` (165) — Who an install belongs to, from strongest to weakest. `connect` is the T3
   TelemetryOwnerSource L18 · TelemetryOwnerSource L19 · TelemetryOwner L21-25 · TelemetryIdentityReadError L27-37 · TelemetryAnonymousIdGenerationError L39-49 · TelemetryAnonymousIdPersistenceError L51-61 · TelemetryIdentityError L63-66 · isNotFoundError L68-70 · getTelemetryIdentity L140-150 · getServerOwners L151-164
-- `ProviderDimensions.test.ts` (115)
-- `ProviderDimensions.ts` (289) — Anonymous provider and model for a model selection. Instance ids are
-  ProviderDimensions L9-17 · providerDimensions L18-29 · modelLabel L68-74 · catalogSlug L76-101 · AgentThread L102-105 · Fields L107 · crossProvider L123-124 · MAX_REPORTED_DEPTH L134-139 · callerOrigin L140-153 · handoffSettings L154-205 · toolOutcome L210-235 · agentToolProperties L236-288
+- `ProviderDimensions.test.ts` (132)
+- `ProviderDimensions.ts` (293) — Anonymous provider and model for a model selection. Instance ids are
+  ProviderDimensions L9-17 · providerDimensions L18-29 · modelLabel L68-74 · catalogSlug L76-101 · AgentThread L102-105 · Fields L107 · crossProvider L123-124 · MAX_REPORTED_DEPTH L134-139 · callerOrigin L140-153 · handoffSettings L154-205 · toolOutcome L213-239 · agentToolProperties L240-292
 - `ProviderUsageAnalytics.test.ts` (368)
 - `ProviderUsageAnalytics.ts` (431) — Provider token reporting: one `provider.turn.completed` per provider turn and one
   ProviderTurnOrigin L39-46 · ProviderTurnSegment L47-50 · ProviderTurnAnalyticsContext L52-60 · ProviderTurnReport L62-66 · RunSettledReport L68-74 · Properties L76-77 · ModelLabeler L78 · selectedEffort L104-112 · selectedServiceTier L121-131 · modelObservation L132-142 · selectionProperties L144-157 · childKind L159-162 · counters L164-172 · providerTurnProperties L174-208 · requestKind L209-216 · sumOf L218-234 · combinedStatus L235-244 · RequestTurn L246-250 · RequestEntry L252-257 · RequestUsageLedger L266-375 · evictOldest L377-381 · ProviderTurnAnalytics L383-397 · layer L399-430

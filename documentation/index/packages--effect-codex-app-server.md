@@ -24,9 +24,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `shared.test.ts` (106)
 - `shared.ts` (92)
   JsonRpcId L6 · JsonRpcResponseEnvelope L14-18 · decodeOptionalPayload L20-39 · encodeOptionalPayload L41-60 · decodeNotificationPayload L62-75 · runHandler L77-91
-- `stdio.test.ts` (264)
-- `stdio.ts` (147)
-  makeChildStdio L17-30 · makeInMemoryStdio L32-53 · appendStderrTail L63-68 · stderrExcerpt L69-101 · makeStderrTail L103-117 · ChildProcessTerminationHandle L119-122 · makeTerminationError L124-146
+- `stdio.test.ts` (283)
+- `stdio.ts` (149)
+  makeChildStdio L17-30 · makeInMemoryStdio L32-53 · appendStderrTail L63-70 · stderrExcerpt L71-103 · makeStderrTail L105-119 · ChildProcessTerminationHandle L121-124 · makeTerminationError L126-148
 
 ## packages/effect-codex-app-server/src/
 
@@ -38,8 +38,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `protocol.test.ts` (1047)
 - `protocol.ts` (587)
   CodexAppServerProtocolLogEvent L25-29 · CodexAppServerIncomingNotification L31-34 · CodexAppServerIncomingRequest L36-40 · CodexAppServerPatchedProtocolOptions L42-57 · CodexAppServerPatchedProtocol L59-78 · CodexAppServerPendingRequest L80-83 · isObject L85-87 · isIncomingRequest L89-94 · isIncomingNotification L96-98 · isIncomingResponse L100-102 · makeCodexAppServerPatchedProtocol L161-586
-- `replay.ts` (579)
-  CodexAppServerReplayEntry L16-33 · CodexAppServerReplayEntry L34 · CodexAppServerReplayTranscript L36-43 · CodexAppServerReplayTranscript L44 · CodexAppServerReplayJsonParseError L47-58 · CodexAppServerReplayExhaustedError L60-71 · CodexAppServerReplayUnexpectedOutboundError L73-85 · CodexAppServerReplayFrameMismatchError L87-100 · CodexAppServerReplayRuntimeExitError L102-114 · CodexAppServerReplayError L116-122 · CodexAppServerReplayError L123 · CodexAppServerReplayState L125-128 · CodexAppServerReplayDriver L130-136 · stableStringify L140-152 · normalizeContextHandoffText L154-165 · normalizeReplayFrame L167-245 · recorderThreadConfigKeys L247-257 · normalizeThreadRequest L258-290 · sameFrame L292-304 · normalizeLegacyInboundFrame L306-364 · encodeInboundFrame L366-368 · replayTransportError L370-377 · layerReplay L379-383 · makeReplayDriver L385-396 · layerReplayWithDriver L398-402
+- `replay.ts` (583)
+  CodexAppServerReplayEntry L16-33 · CodexAppServerReplayEntry L34 · CodexAppServerReplayTranscript L36-43 · CodexAppServerReplayTranscript L44 · CodexAppServerReplayJsonParseError L47-58 · CodexAppServerReplayExhaustedError L60-71 · CodexAppServerReplayUnexpectedOutboundError L73-85 · CodexAppServerReplayFrameMismatchError L87-100 · CodexAppServerReplayRuntimeExitError L102-114 · CodexAppServerReplayError L116-122 · CodexAppServerReplayError L123 · CodexAppServerReplayState L125-128 · CodexAppServerReplayDriver L130-136 · stableStringify L140-152 · normalizeContextHandoffText L154-165 · normalizeReplayFrame L167-245 · recorderThreadConfigKeys L247-257 · normalizeThreadRequest L258-294 · sameFrame L296-308 · normalizeLegacyInboundFrame L310-368 · encodeInboundFrame L370-372 · replayTransportError L374-381 · layerReplay L383-387 · makeReplayDriver L389-400 · layerReplayWithDriver L402-406
 - `rpc.ts` (2)
 - `schema.test.ts` (289)
 - `schema.ts` (9) — Mirrors codex_protocol::protocol::MAX_THREAD_GOAL_OBJECTIVE_CHARS, which the

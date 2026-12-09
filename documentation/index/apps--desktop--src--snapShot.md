@@ -12,7 +12,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   stubMacLookup L13-22 · macLookup L24-215
 - `ActiveWindow.ts` (193) — @effect-diagnostics nodeBuiltinImport:off -- This platform boundary asks the OS for its foreground window with
   ActiveWindow L10-26 · run L65-101 · runMacLookup L103-115 · macActiveWindow L117-168 · windowsActiveWindow L170-186 · activeWindow L188-192
-- `CaptureShortcutConfig.test.ts` (242) — @effect-diagnostics nodeBuiltinImport:off -- Isolated config fixtures, never the user's desktop.
+- `CaptureShortcutConfig.test.ts` (250) — @effect-diagnostics nodeBuiltinImport:off -- Isolated config fixtures, never the user's desktop.
 - `CaptureShortcutConfig.ts` (315) — @effect-diagnostics nodeBuiltinImport:off -- Native, consent-gated compositor config I/O.
   Target L26 · Snapshot L27 · niriCaptureConfigPath L41-46 · readSnapshot L48-66 · CaptureShortcutConfig L96-314
 - `DesktopSnapShot.test.ts` (2216)
@@ -74,11 +74,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   overlay L19-35
 - `WindowsCaptureFeedback.ts` (16) — Show capture feedback without Aura's extra 200 ms fade/scale on transparent windows.
   showWindowsCaptureOverlay L6-15
-- `captureConfigEdit.test.ts` (130)
-- `captureConfigEdit.ts` (208)
-  CaptureConfigFormat L5 · captureConfigKeys L7-32 · sameKeys L34-40 · captureConfigBinding L42-50 · niriBinds L52-57 · niriCaptureNode L59-69 · hyprlandBinds L71-97 · niriConfigIncludes L99-115 · niriConfigConflict L117-123 · removeNodes L125-141 · luaTopLevelReturn L142-151 · editCaptureConfig L153-207
-- `captureConfigKdl.ts` (146)
-  Token L5 · KdlNode L6-13 · readKdlNodes L15-145
+- `captureConfigEdit.test.ts` (148)
+- `captureConfigEdit.ts` (211)
+  CaptureConfigFormat L5 · captureConfigKeys L7-32 · sameKeys L34-40 · captureConfigBinding L42-50 · niriBinds L52-57 · niriCaptureNode L59-69 · hyprlandBinds L71-97 · niriConfigIncludes L99-115 · niriConfigConflict L117-123 · removeNodes L125-144 · luaTopLevelReturn L145-154 · editCaptureConfig L156-210
+- `captureConfigKdl.ts` (174)
+  Token L5 · KdlNode L6-14 · readKdlNodes L16-173
 - `gnomeCaptureBundle.ts` (5)
   GNOME_CAPTURE_UUID L3 · GNOME_CAPTURE_FILES L4
 - `linuxCaptureSession.ts` (160) — @effect-diagnostics nodeBuiltinImport:off -- Reads portal-owned screenshot files at the native boundary.

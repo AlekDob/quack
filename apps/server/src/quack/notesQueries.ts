@@ -3,6 +3,7 @@ import {
   NoteSearchHit,
   NoteSummary,
   noteLinks,
+  noteProps,
   noteTags,
   noteTitleFromPath,
   type PaperoId,
@@ -37,20 +38,32 @@ const visibleTo = (reader: NoteReader): { where: string; params: Params } => {
   }
 };
 
+// shortcut: `tipo:` and `image:` are read from the body's start, so a frontmatter longer than this
+// loses them; store them in columns if notes ever carry that much frontmatter.
+const FRONTMATTER_HEAD = 4096;
+
 // char(31) cannot appear in a tag or a Papero id, so it splits the grouped lists safely.
 const SUMMARY_COLUMNS = `n.id, n.path, n.title, n.visibility, n.author,
   n.created_at AS "createdAt", n.updated_at AS "updatedAt",
   (SELECT group_concat(tag, char(31)) FROM quack_note_tags t WHERE t.note_id = n.id) AS tags,
   (SELECT group_concat(papero_id, char(31)) FROM quack_note_agents a WHERE a.note_id = n.id)
-    AS "visibleTo"`;
+    AS "visibleTo",
+  substr(n.body, 1, ${FRONTMATTER_HEAD}) AS head`;
 
 const splitList = (value: unknown) =>
   typeof value === "string" && value !== "" ? value.split("\u001f") : [];
-const withLists = (row: Record<string, unknown>) => ({
-  ...row,
-  tags: splitList(row.tags),
-  visibleTo: splitList(row.visibleTo),
-});
+const withLists = ({ head, ...row }: Record<string, unknown>) => {
+  const props = noteProps(typeof head === "string" ? head : "");
+  // `image:` ends up in an <img src>: only web addresses, whoever wrote the note.
+  const image = /^https?:\/\//i.test(props.image ?? "") ? props.image : undefined;
+  return {
+    ...row,
+    tags: splitList(row.tags),
+    visibleTo: splitList(row.visibleTo),
+    ...(props.tipo ? { type: props.tipo } : {}),
+    ...(image ? { image } : {}),
+  };
+};
 
 const decodeSummaries = Schema.decodeUnknownEffect(Schema.Array(NoteSummary));
 const decodeNotes = Schema.decodeUnknownEffect(

@@ -8,24 +8,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-bitbucket/src/server/
 
-- `BitbucketApi.test.ts` (1078)
-  HostGit L26 · makeLayer L76-1077
-- `BitbucketApi.ts` (1275)
-  BitbucketServesHost L59-65 · BitbucketApiOperation L79 · BitbucketRepositoryLocatorError L81-100 · BitbucketRequestError L102-116 · BitbucketResponseError L118-135 · BitbucketResponseBodyReadError L137-153 · BitbucketResponseDecodeError L155-170 · BitbucketRepositoryVcsResolveError L172-186 · BitbucketRepositoryRemotesListError L188-202 · BitbucketRepositoryRemoteNotFoundError L204-217 · BitbucketPullRequestBodyReadError L219-234 · BitbucketCheckoutError L236-253 · BitbucketUntrustedUrlError L254-268 · BitbucketApiError L270-284 · BitbucketApiError L285 · BitbucketRepositoryLocator L337-340 · BitbucketApi L342-397 · nonEmpty L399-402 · normalizeChangeRequestId L404-410 · sourceWorkspace L412-418 · toBitbucketStates L420-431 · bitbucketQueryString L433-435 · bitbucketStateFilter L437-441 · parseBitbucketRepositorySlug L443-450 · requireRepositoryLocator L452-463 · parseBitbucketRemoteUrl L465-477 · normalizeRepositoryCloneUrls L479-492 · defaultChangeRequestTargetBranch L494-510 · shouldPreferSshRemote L512-515 · selectCloneUrl L517-524 · +9 more
-- `BitbucketPullRequestApi.test.ts` (535)
-  response L20-22 · page L24-40 · valuePage L42-44 · pullRequestJson L50-63 · callAt L65-69 · filterOfCall L71-534
-- `BitbucketPullRequestApi.ts` (880)
-  BitbucketPullRequestReadError L48-62 · BitbucketViewerUnavailableError L64-75 · BitbucketRepositoryUnsupportedError L77-90 · BitbucketDiffCommitError L92-103 · BitbucketPullRequestApiError L105-110 · isRepositoryPermissionUnavailableError L112-121 · BitbucketPullRequestBatch L133-136 · BitbucketPullRequestApi L138-275 · repositorySegments L277-292 · repositoryPathOf L294-298 · stateParams L300-311 · searchFilter L313-316 · authorFilter L318-326 · filterLiteral L327-331 · updatedBeforeFilter L332-338 · mergeStrategy L340-349 · bitbucketReviewPosition L351-364 · make L365-877 · layer L879
+- `BitbucketApi.test.ts` (1079)
+  HostGit L26 · makeLayer L76-1078
+- `BitbucketApi.ts` (1277)
+  BitbucketServesHost L61-67 · BitbucketApiOperation L81 · BitbucketRepositoryLocatorError L83-102 · BitbucketRequestError L104-118 · BitbucketResponseError L120-137 · BitbucketResponseBodyReadError L139-155 · BitbucketResponseDecodeError L157-172 · BitbucketRepositoryVcsResolveError L174-188 · BitbucketRepositoryRemotesListError L190-204 · BitbucketRepositoryRemoteNotFoundError L206-219 · BitbucketPullRequestBodyReadError L221-236 · BitbucketCheckoutError L238-255 · BitbucketUntrustedUrlError L256-270 · BitbucketApiError L272-286 · BitbucketApiError L287 · BitbucketRepositoryLocator L339-342 · BitbucketApi L344-399 · nonEmpty L401-404 · normalizeChangeRequestId L406-412 · sourceWorkspace L414-420 · toBitbucketStates L422-433 · bitbucketQueryString L435-437 · bitbucketStateFilter L439-443 · parseBitbucketRepositorySlug L445-452 · requireRepositoryLocator L454-465 · parseBitbucketRemoteUrl L467-479 · normalizeRepositoryCloneUrls L481-494 · defaultChangeRequestTargetBranch L496-512 · shouldPreferSshRemote L514-517 · selectCloneUrl L519-526 · +9 more
+- `BitbucketPullRequestApi.test.ts` (575)
+  response L20-22 · page L24-40 · valuePage L42-44 · pullRequestJson L50-63 · callAt L65-69 · filterOfCall L71-574
+- `BitbucketPullRequestApi.ts` (933)
+  BitbucketPullRequestReadError L49-63 · BitbucketViewerUnavailableError L65-76 · BitbucketRepositoryUnsupportedError L78-91 · BitbucketDiffCommitError L93-104 · BitbucketPullRequestApiError L106-111 · isRepositoryPermissionUnavailableError L113-122 · BitbucketPullRequestBatch L140-143 · BitbucketPullRequestApi L145-283 · repositorySegments L285-300 · repositoryPathOf L302-306 · stateParams L308-319 · searchFilter L321-324 · authorFilter L326-334 · filterLiteral L335-339 · updatedBeforeFilter L340-346 · mergeStrategy L348-357 · bitbucketReviewPosition L359-372 · make L373-930 · layer L932
 - `BitbucketPullRequestProvider.listing.test.ts` (105) — Bitbucket stamps to the microsecond; 3 shares 1 and 2's millisecond but sorts after them.
 - `BitbucketPullRequestProvider.test.ts` (289)
-- `BitbucketPullRequestProvider.ts` (418)
-  bitbucketViewerPermissions L53-63 · bitbucketProviderFailure L65-93 · toChangeRequest L95-119 · toActionSummary L120-133 · make L135-417
+- `BitbucketPullRequestProvider.ts` (422)
+  bitbucketViewerPermissions L53-63 · bitbucketProviderFailure L65-93 · toChangeRequest L95-119 · toActionSummary L120-133 · make L135-421
 - `BitbucketSourceControlProvider.ts` (227) — A repository named some other way than `workspace/repository` is the user's to fix.
   toChangeRequest L18-40 · make L42-214 · makeDiscovery L216-226
-- `bitbucketPullRequestJson.test.ts` (311)
-  pullRequest L14-33 · page L35-37 · expectSuccess L39-310
-- `bitbucketPullRequestJson.ts` (552)
-  BitbucketPullRequest L157-179 · toActor L181-190 · toState L192-202 · toBuildStatus L204-217 · toReviews L219-241 · toPullRequest L243-269 · DecodeFailure L283 · BitbucketPage L285-288 · decodePullRequestPageJson L290-305 · decodePullRequestJson L307-314 · decodeViewerJson L316-321 · decodeRepositoryPermissionJson L323-332 · decodeWorkspaceMembersJson L333-350 · BitbucketRawComment L352 · BitbucketComments L354-359 · buildReviewThreads L361-412 · decodeCommentsJson L414-442 · decodeCommitsJson L444-474 · decodeStatusesJson L476-507 · BitbucketDiffStat L509-513 · BitbucketDiffStatPage L515-517 · decodeDiffstatJson L519-542 · decodeConflictsJson L544-551
+- `bitbucketPullRequestJson.test.ts` (346)
+  pullRequest L21-40 · page L42-44 · expectSuccess L46-345
+- `bitbucketPullRequestJson.ts` (574)
+  BitbucketPullRequest L160-182 · toActor L184-193 · toState L195-205 · toBuildStatus L207-220 · toReviews L222-244 · toPullRequest L246-272 · DecodeFailure L286 · BitbucketPage L288-291 · decodePullRequestPageJson L293-308 · decodePullRequestJson L310-317 · decodeViewerJson L319-326 · decodeViewerAccountJson L327-332 · decodeRepositoryPermissionJson L334-343 · BitbucketWorkspaceMember L344-348 · decodeWorkspaceMembersJson L349-372 · BitbucketRawComment L374 · BitbucketComments L376-381 · buildReviewThreads L383-434 · decodeCommentsJson L436-464 · decodeCommitsJson L466-496 · decodeStatusesJson L498-529 · BitbucketDiffStat L531-535 · BitbucketDiffStatPage L537-539 · decodeDiffstatJson L541-564 · decodeConflictsJson L566-573
 - `bitbucketPullRequests.ts` (112)
   NormalizedBitbucketPullRequestRecord L7-20 · BitbucketRepositoryRefSchema L22-31 · BitbucketPullRequestBranchSchema L33-41 · BitbucketPullRequestSchema L43-56 · BitbucketPullRequestListSchema L58-61 · repositoryOwner L63-68 · normalizeBitbucketPullRequestState L70-81 · normalizeBitbucketPullRequestRecord L83-111
 - `driver.ts` (32) — Every setting the API reads from the environment is optional, so reading them cannot fail.

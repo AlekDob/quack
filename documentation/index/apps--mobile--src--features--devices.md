@@ -10,13 +10,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `DevicePreviewRouteScreen.tsx` (447)
   DevicePreviewRouteScreenProps L53-57 · DevicePreviewRouteScreen L59-77 · DevicePreviewScreen L79-371 · DeviceOptionsMenu L373-388 · OpenDevicePreview L390-446
-- `DeviceStreamWebView.tsx` (249)
-  streamDetailText L28-43 · DeviceStreamRef L45-50 · NativeStreamBridge L52-56 · DeviceStreamWebView L58-102 · DeviceStreamDocumentView L104-248
-- `device-preview-button.tsx` (56)
-  DevicePreviewButton L7-55
+- `DeviceStreamWebView.tsx` (246)
+  streamDetailText L29-40 · DeviceStreamRef L42-47 · NativeStreamBridge L49-53 · DeviceStreamWebView L55-99 · DeviceStreamDocumentView L101-245
+- `device-preview-button.tsx` (54)
+  DevicePreviewButton L7-53
 - `device-stream-document.test.ts` (50)
 - `device-stream-document.ts` (83) — See `DeviceStreamTarget.serveSimOnly`.
-  DeviceStreamConfiguration L5-24 · deviceStreamBaseUrl L26-37 · deviceStreamDocument L39-49 · deviceStreamMessage L51-82
+  DeviceStreamConfiguration L6-25 · deviceStreamBaseUrl L27-38 · deviceStreamDocument L40-50 · deviceStreamMessage L52-82
 - `device-stream.browser.test.ts` (113)
   viewerFixture L17-112
 - `device-stream.browser.ts` (196)

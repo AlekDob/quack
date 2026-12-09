@@ -9,24 +9,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/quack/
 
 - `NotesService.test.ts` (126)
-- `NotesService.ts` (368)
-  NotesService L44-82 · Access L96-101 · layer L367
+- `NotesService.ts` (390)
+  NotesService L53-91 · Access L105-110 · layer L389
 - `PaperiService.test.ts` (139)
 - `PaperiService.ts` (268)
   PaperoCreator L35-38 · PaperiService L42-79 · layer L267
 - `PaperoTurnContext.ts` (128)
   PreparedPaperoContext L16-21 · PaperoTurnContext L35-43 · paperoContextText L48-62 · DeliveredRow L70-76 · holdsContext L77-89 · layer L127
 - `PlannerService.test.ts` (105) — Far ahead, so "today" never reaches it and Done removes rather than completes.
-- `PlannerService.ts` (435)
-  TaskAuthor L44-47 · PlannerService L49-82 · withoutUndefined L428-432 · layer L434
+- `PlannerService.ts` (448)
+  TaskAuthor L47-50 · PlannerService L52-85 · withoutUndefined L441-445 · layer L447
+- `QuackChanges.ts` (24) — Tasks are notes: a note write can change tasks and a planner write changes notes, so the two
+  QuackChanges L10-13 · layer L15-23
 - `QuackLayer.ts` (9) — Paperi, the planner and notes, built once and shared by WebSocket clients and MCP tools.
   layer L8
 - `QuackRpcHandlers.ts` (66)
   make L29-65
-- `QuackTables.ts` (107) — Quack's tables, created on first use instead of by a numbered migration: the migrator refuses
-  ensureQuackTables L9-71
-- `notesQueries.ts` (181) — Who reads: the user sees everything, an outside agent all but "none", a Papero what it is given.
-  NoteReader L15-18 · Params L20-22 · selectSummaries L65-75 · selectNote L76-88 · SearchInput L96-102 · searchNotes L127-136 · selectLinking L137-148 · indexNote L149-160 · unindexNote L162-171 · setNoteAgents L172-180
+- `QuackTables.test.ts` (31)
+- `QuackTables.ts` (133) — Quack's tables, created on first use instead of by a numbered migration: the migrator refuses
+  ensureQuackTables L9-83
+- `importLegacyNotes.test.ts` (60)
+- `importLegacyNotes.ts` (72) — Older builds kept who may read a note in its front matter: `agenti: [id, id]`.
+  LegacyNote L9-15 · legacyNoteAgents L18-25 · isBlankNote L26-27 · importLegacyNotes L60-71
+- `notesQueries.ts` (239)
+  NoteReader L17-20 · Params L22-24 · selectSummaries L67-77 · selectNote L78-90 · SearchInput L98-104 · searchNotes L129-138 · selectLinking L139-150 · indexNote L151-162 · unindexNote L164-173 · setNoteAgents L174-184 · StoredNote L185-190 · selectStoredNote L192-202 · putNoteRow L203-223 · appendBlock L224-232 · todayDailyPath L235-238
 - `plannerRules.test.ts` (141)
 - `plannerRules.ts` (146) — Pure rules of Quack's tasks and calendar, adapted from Up.computer (MIT) taskRank.ts,
   ranksBetween L23-37 · centeredRanks L38-51 · placementNeighbours L52-83 · taskNeighbours L84-96 · FollowedTaskState L98-108 · followTaskState L109-142 · daysInRange L143-145
@@ -42,3 +48,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PAPERO_ONLY_TOOLS L57-62 · TaskScheduleParameters L175-187 · QuackToolkit L254-272
 - `visibility.ts` (27) — oxlint-disable-next-line t3code/no-raw-mcp-registration -- registers nothing: only hides Papero tools outside
   layer L11-26
+
+## apps/server/src/quack/tasks/
+
+- `blockTasks.ts` (169) — Block → task: a list block tagged #task in any note is a planner task. Saving the note creates
+  NoteScan L23-35 · linkTaskBlocks L143-168
+- `noteTaskSync.ts` (164) — Note → task: what NotesService calls inside each write transaction so tasks stay notes. A task
+  WrittenNote L31-38 · rowFromNote L39-49 · releaseTaskNote L78-92 · syncNoteTasks L93-104 · moveTaskOrigins L105-117 · taskNotesById L132-147 · reconcileTaskNotes L148-163
+- `taskNoteText.ts` (250) — A task is a note: `tipo: task` (or `routine`) in `Task/` (or `Routine/`), its title the note's
+  Frontmatter L37-43 · unquote L45-57 · parseFrontmatter L63-74 · frontmatterList L82-94 · safeFileName L95-103 · freePath L104-110 · TaskNoteFields L111 · NoteTask L112-114 · taskKindOf L125-130 · taskFromNote L137-169 · withoutTaskKeys L170-179 · taskNoteBody L196-205 · taskNotePath L210-213 · renamedTaskPath L214-226 · needsTaskId L227-230 · withTaskId L231-241 · originOf L242-244 · withOrigin L245-249
+- `taskNoteWriter.ts` (168) — Task → note: after a task row changes, its note in Task/ (or Routine/) is written to match, and
+  TaskLine L30-38 · taskLines L39-54 · currentTaskNote L76-87 · WriteTaskNoteOptions L91-98 · writeTaskNote L99-118 · syncOriginBlock L119-138 · sameTitle L139-140 · addTaskToDaily L157-167
+- `taskNotes.test.ts` (182)
+- `taskRows.ts` (122) — quack_tasks rows written by the task ↔ note sync. The planner keeps its own queries for ranks and
+  TASK_COLUMNS L11-14 · decodeTasks L22 · TaskFields L27 · selectTasks L29-36 · selectTask L38-41 · writeTaskRow L82-106 · setNotePath L108-111 · sameTaskFields L112-121

@@ -5,7 +5,7 @@ import type { NoteBacklinksResult, NoteSummary } from "@t3tools/contracts";
 import { part, plural, useGT } from "gt-react";
 import { useEffect, useState, type MouseEvent } from "react";
 
-import { asSupertag } from "./lib/nodeType";
+import { noteType } from "./lib/nodeType";
 import { noteSearch } from "./lib/notesSearch";
 import { InlineMarkdown, notesHref, useLinkClick } from "./Markdown";
 import { NodeDot } from "./NodeParts";
@@ -27,7 +27,6 @@ export function Backlinks({ note }: { readonly note: NoteSummary }) {
     const search = noteSearch(from.path, undefined, embed);
     zoom(search, { dir: "in", source: e.currentTarget, arrive: "title", fromLabel: note.title });
   }
-  const tagsOf = (path: string) => notes.find((n) => n.path === path)?.tags ?? [];
   return (
     <section className="backlinks-section" aria-label={gt`Incoming links`}>
       <h2 className="section-label">
@@ -41,7 +40,7 @@ export function Backlinks({ note }: { readonly note: NoteSummary }) {
             onClick={(e) => open(e, from)}
           >
             <span>
-              <NodeDot type={asSupertag(tagsOf(from.path))} />
+              <NodeDot type={noteType(notes.find((n) => n.path === from.path))} />
               {from.title}
             </span>
           </a>

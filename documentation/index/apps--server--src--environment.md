@@ -8,17 +8,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/environment/
 
-- `DirectEndpoints.test.ts` (462)
+- `DirectEndpoints.test.ts` (463)
 - `DirectEndpoints.ts` (246)
   NetworkInterfacesMap L35-37 · DirectEndpoints L40-49 · resolveBoundEndpoints L61-101 · readIsolatedLinuxBridges L110-148 · make L172-243 · layer L245
-- `RemoteOpenTargets.test.ts` (204) — @effect-diagnostics nodeBuiltinImport:off -- replace the native OS lookup and sync its ESM bindings.
+- `RemoteOpenTargets.test.ts` (208) — @effect-diagnostics nodeBuiltinImport:off -- replace the native OS lookup and sync its ESM bindings.
   CommandResult L27-30
 - `RemoteOpenTargets.ts` (103)
   RemoteOpenTargets L15-22 · make L23-100 · layer L102
 - `ServerEnvironment.test.ts` (425)
-- `ServerEnvironment.ts` (365)
-  ServerEnvironmentIdPersistenceError L31-45 · ServerEnvironment L47-53 · ServerEnvironmentIdentity L55-60 · platformOs L62-73 · platformArch L75-86 · make L188-357 · layerIdentity L359 · layer L361-364
-- `ServerEnvironmentLabel.test.ts` (104)
+- `ServerEnvironment.ts` (367)
+  ServerEnvironmentIdPersistenceError L31-45 · ServerEnvironment L47-53 · ServerEnvironmentIdentity L55-60 · platformOs L62-73 · platformArch L75-86 · make L188-359 · layerIdentity L361 · layer L363-366
+- `ServerEnvironmentLabel.test.ts` (105)
 - `ServerEnvironmentLabel.ts` (227)
   ResolveServerEnvironmentLabelInput L10-12 · ServerEnvironmentLabelCommandProbe L18 · ServerEnvironmentLabelFileError L20-31 · ServerEnvironmentLabelCommandError L33-45 · normalizeLabel L47-50 · parseMachineInfoValue L52-68 · resolveServerEnvironmentLabel L202-226
 - `ServerEnvironmentMachine.ts` (172) — SMBIOS 3.x System Enclosure types (table 17).

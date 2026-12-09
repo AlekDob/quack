@@ -10,21 +10,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `BrowserBar.tsx` (398)
   BrowserBarProps L27-47 · BrowserChrome L48-107 · BrowserBar L108-284 · useBrowserBarLayout L297-336 · Ink L338 · RoundButton L342-361 · Glass L362-389 · hostOf L391-397
-- `BrowserPreviewRouteScreen.tsx` (241)
-  BrowserPreviewRouteScreenProps L33-37 · BrowserPreviewRouteScreen L39-54 · BrowserUnavailableScreen L56-72 · BrowserPreviewScreen L74-232 · normalizedOrNull L234-240
+- `BrowserPreviewRouteScreen.tsx` (239)
+  BrowserPreviewRouteScreenProps L33-37 · BrowserPreviewRouteScreen L39-54 · BrowserUnavailableScreen L56-72 · BrowserPreviewScreen L74-230 · normalizedOrNull L232-238
 - `BrowserTabMenu.tsx` (207)
   BrowserTabMenu L55-206
 - `LocalPreviewRouteScreen.test.tsx` (59)
-- `LocalPreviewRouteScreen.tsx` (246)
-  LocalPreviewRouteScreenProps L20-23 · LocalPreviewRouteScreen L25-39 · LocalPreviewScreen L40-215 · portOf L217-224 · hostOf L226-234 · forDevice L235-237 · normalizedOrNull L239-245
-- `PreviewStreamWebView.tsx` (644)
-  PreviewStreamRef L46-50 · PreviewPictureInPictureState L52-55 · NativeStreamBridge L57-72 · sendFilesToPage L74-99 · offerDownload L101-119 · PreviewStreamWebView L123-170 · AuthorizedPreviewStream L172-228 · PreviewStreamDocumentView L230-643
-- `ThreadBrowserFloat.tsx` (147)
-  ThreadBrowserFloat L22-79 · FloatingBrowserPlayer L81-146
+- `LocalPreviewRouteScreen.tsx` (231)
+  LocalPreviewRouteScreenProps L20-23 · LocalPreviewRouteScreen L25-39 · LocalPreviewScreen L40-200 · portOf L202-209 · hostOf L211-219 · forDevice L220-222 · normalizedOrNull L224-230
+- `PreviewStreamWebView.tsx` (642)
+  PreviewStreamRef L46-50 · PreviewPictureInPictureState L52-55 · NativeStreamBridge L57-72 · sendFilesToPage L74-99 · offerDownload L101-119 · PreviewStreamWebView L123-170 · AuthorizedPreviewStream L172-228 · PreviewStreamDocumentView L230-641
+- `ThreadBrowserFloat.tsx` (145)
+  ThreadBrowserFloat L22-79 · FloatingBrowserPlayer L81-144
 - `TunnelWebView.tsx` (134)
   TunnelNavigation L14-22 · TunnelFailureCause L25 · TunnelWebViewRef L27-32 · TunnelWebView L60-133
-- `browser-preview-button.tsx` (54)
-  BrowserPreviewButton L7-53
+- `browser-preview-button.test.tsx` (33)
+- `browser-preview-button.tsx` (49)
+  BrowserPreviewButton L7-48
 - `browserTabs.test.ts` (32) — The unspecified address would name the phone's own interfaces.
 - `browserTabs.ts` (53)
   latestBrowserTab L7-12 · browserTabUrl L14-16 · browserTabTitle L18-28 · loopbackUrlForDevice L29-42 · localPreviewUrlForDevice L43-52

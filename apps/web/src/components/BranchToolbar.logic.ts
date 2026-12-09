@@ -10,7 +10,7 @@ import { thrownErrorMessage } from "@t3tools/client-runtime/errors";
 import type { ThreadStructureRuntime } from "@t3tools/client-runtime/state/shell";
 import * as Schema from "effect/Schema";
 import { msg } from "gt-react";
-import { sanitizeNewRefName } from "@t3tools/shared/git";
+import { refSearchMatches, sanitizeNewRefName } from "@t3tools/shared/git";
 import { workspaceRelativeFilePath } from "@t3tools/shared/path";
 import { toSortableTimestamp } from "@t3tools/client-runtime/state/thread-sort";
 import { m, type MessageResolver } from "../i18n/messages";
@@ -33,6 +33,7 @@ export interface EnvironmentOption {
   projectId: ProjectId | null;
   label: string;
   isPrimary: boolean;
+  pinned?: boolean;
   machine: EnvironmentMachineKind;
 }
 
@@ -155,7 +156,8 @@ export interface PreviousWorktreeSeed {
   worktreePath: string;
 }
 
-export function resolvePreviousWorktreeSeed(input: {
+/** Every worktree a live thread of this project uses, newest first, one entry per folder. */
+export function resolveProjectWorktreeSeeds(input: {
   threads: ReadonlyArray<{
     branch: string | null;
     worktreePath: string | null;
@@ -163,38 +165,26 @@ export function resolvePreviousWorktreeSeed(input: {
     archivedAt?: string | null;
   }>;
   currentWorktreePath: string | null;
-}): PreviousWorktreeSeed | null {
-  let latest: { branch: string | null; worktreePath: string; updatedAt: number } | null = null;
+}): PreviousWorktreeSeed[] {
+  const latestByPath = new Map<string, PreviousWorktreeSeed & { updatedAt: number }>();
   for (const thread of input.threads) {
-    if (
-      !thread.worktreePath ||
-      thread.worktreePath === input.currentWorktreePath ||
-      (thread.archivedAt ?? null) !== null
-    ) {
-      continue;
-    }
+    const worktreePath = thread.worktreePath;
+    if (!worktreePath || worktreePath === input.currentWorktreePath) continue;
+    if ((thread.archivedAt ?? null) !== null) continue;
     const updatedAt = toSortableTimestamp(thread.updatedAt);
-    if (updatedAt === null) {
-      continue;
-    }
-    if (latest === null || updatedAt > latest.updatedAt) {
-      latest = {
-        branch: thread.branch,
-        worktreePath: thread.worktreePath,
-        updatedAt,
-      };
-    }
+    if (updatedAt === null) continue;
+    const known = latestByPath.get(worktreePath);
+    if (known && known.updatedAt >= updatedAt) continue;
+    latestByPath.set(worktreePath, { branch: thread.branch, worktreePath, updatedAt });
   }
-  return latest === null ? null : { branch: latest.branch, worktreePath: latest.worktreePath };
+  return [...latestByPath.values()]
+    .toSorted((a, b) => b.updatedAt - a.updatedAt)
+    .map(({ branch, worktreePath }) => ({ branch, worktreePath }));
 }
 
-export function resolvePreviousWorktreeLabel(
-  seed: PreviousWorktreeSeed,
-  resolve: MessageResolver = m,
-): string {
-  return seed.branch
-    ? resolve(msg`Previous worktree (${{ branch: seed.branch }})`)
-    : resolve(msg("Previous worktree"));
+/** The branch names a worktree best; its folder name stands in when it has none. */
+export function resolveWorktreeSeedLabel(seed: PreviousWorktreeSeed): string {
+  return seed.branch ?? seed.worktreePath.split(/[\\/]/).findLast(Boolean) ?? seed.worktreePath;
 }
 
 export function resolveEffectiveEnvMode(input: {
@@ -419,8 +409,7 @@ export function shouldIncludeBranchPickerItem(input: {
     return true;
   }
 
-  const lowerItemValue = itemValue.toLowerCase();
-  if (lowerItemValue.includes(normalizedQuery)) {
+  if (refSearchMatches(itemValue, normalizedQuery)) {
     return true;
   }
 
@@ -428,6 +417,6 @@ export function shouldIncludeBranchPickerItem(input: {
   return (
     sanitizedQuery.length > 0 &&
     sanitizedQuery !== normalizedQuery &&
-    lowerItemValue.includes(sanitizedQuery)
+    refSearchMatches(itemValue, sanitizedQuery)
   );
 }

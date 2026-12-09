@@ -7,7 +7,7 @@ import { useEffect, useRef, useState, type PointerEvent } from "react";
 
 import { useGraphSim, usePanZoom } from "./graphHooks";
 import { buildEdges, nodeRadius, type Point, type Sim, type SimNode } from "./lib/forceLayout";
-import { asSupertag, nodeStyle } from "./lib/nodeType";
+import { nodeStyle, noteType } from "./lib/nodeType";
 import { noteSearch } from "./lib/notesSearch";
 import { useNote } from "./notesData";
 import { useNotesContext } from "./notesContext";
@@ -153,7 +153,7 @@ function GraphNode(props: {
 }) {
   const { node, drag } = props;
   const title = props.note?.title ?? node.id;
-  const style = nodeStyle(props.note ? asSupertag(props.note.tags) : null);
+  const style = nodeStyle(noteType(props.note));
   const r = nodeRadius(node.degree);
   return (
     <g

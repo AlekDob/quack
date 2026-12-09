@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/routes/
 
-- `__root.tsx` (426)
-  Route L68-119 · RootRouteNotFoundView L121-140 · RootRouteView L142-156 · RootRouteBranch L158-253 · RootRouteErrorView L255-292 · CopyErrorButton L294-310 · errorMessage L312-322 · errorDetails L324-339 · errorReport L344-358 · EventRouter L360-425
+- `__root.tsx` (430)
+  Route L70-121 · RootRouteNotFoundView L123-142 · RootRouteView L144-158 · RootRouteBranch L160-257 · RootRouteErrorView L259-296 · CopyErrorButton L298-314 · errorMessage L316-326 · errorDetails L328-343 · errorReport L348-362 · EventRouter L364-429
 - `_chat.$environmentId.$threadId.tsx` (7) — The _chat layout owns ChatView so draft promotion keeps it mounted.
   Route L4-6
 - `_chat.draft.$draftId.tsx` (7) — The _chat layout owns ChatView so draft promotion keeps it mounted.
@@ -18,12 +18,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ChatIndexRouteView L25-35 · IndexDraftLanding L37-92 · DraftStartError L94-122 · Route L124-126
 - `_chat.issues.tsx` (10)
   Route L6-9
-- `_chat.linked.$viaEnvironmentId.$linkedEnvironmentId.$linkedThreadId.tsx` (28) — A thread on a linked environment this client is not connected to, read through `viaEnvironmentId`.
-  Route L8-27
+- `_chat.linked.$viaEnvironmentId.$linkedEnvironmentId.$linkedThreadId.tsx` (41) — A thread on a linked environment this client is not connected to, read through `viaEnvironmentId`.
+  Route L12-40
 - `_chat.new.tsx` (33) — The query is read raw: the router's own search parsing turns `prompt=123` into a number.
   NewThreadLinkRoute L9-28 · Route L30-32
-- `_chat.pull-requests.tsx` (83)
-  sliceSearchText L12-14 · pullRequestSearchLabels L16-33 · Route L35-82
+- `_chat.notes.tsx` (10)
+  Route L6-9
+- `_chat.paperi.tsx` (10)
+  Route L5-9
+- `_chat.pull-requests.tsx` (90)
+  searchString L18-22 · pullRequestSearchLabels L24-41 · Route L43-89
 - `_chat.settings.about.tsx` (5)
   Route L4
 - `_chat.settings.access.tsx` (11)
@@ -62,8 +66,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsPaperoRoute L5-7 · Route L9-11
 - `_chat.settings.projects.tsx` (7)
   Route L4-6
-- `_chat.settings.providers.tsx` (48)
-  SettingsProvidersRoute L8-35 · Route L37-47
+- `_chat.settings.providers.tsx` (55)
+  SettingsProvidersRoute L13-40 · Route L42-54
 - `_chat.settings.scheduled-tasks.tsx` (15)
   SettingsScheduledTasksRoute L6-9 · Route L11-14
 - `_chat.settings.secrets.tsx` (20) — Only redirect once every environment reported flags; one may enable them after another loads.
@@ -76,18 +80,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L4
 - `_chat.settings.threads.tsx` (7)
   Route L4-6
-- `_chat.settings.tsx` (229)
-  RestoreDeviceDefaultsButton L32-47 · SettingsScopeBoundary L49-145 · SettingsContentLayout L147-184 · SettingsRouteLayout L186-215 · Route L217-228
+- `_chat.settings.tsx` (221)
+  RestoreDeviceDefaultsButton L32-47 · SettingsScopeBoundary L49-137 · SettingsContentLayout L139-176 · SettingsRouteLayout L178-207 · Route L209-220
 - `_chat.settings.voice.tsx` (8)
   Route L5-7
 - `_chat.settings.worktrees.tsx` (7)
   Route L4-6
+- `_chat.tasks.tsx` (9) — Tasks are notes: the planner is Brain's Task view, and old links land there.
+  Route L4-8
 - `_chat.tsx` (60) — Render both routes here so draft promotion keeps the same ChatView mounted.
   ChatRouteLayout L12-31 · Route L33-48 · retainThreadFindForRouteMatch L50-59
 - `_chat.usage.tsx` (8)
   Route L5-7
-- `_chat.workflows.tsx` (19)
-  Route L9-18
+- `_chat.workflows.tsx` (25) — Always set so a number or blank in the URL cannot fall through from the unvalidated search.
+  Route L13-24
 - `approve-agent.tsx` (15)
   Route L7-14
 - `connect-agent.tsx` (8)

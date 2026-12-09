@@ -10,48 +10,59 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `PaperoDuck.tsx` (22) — A Papero's face: the duck it picked, or the one its id draws.
   paperoDuckId L7-9 · DuckImage L11-21
-- `paperoThreads.test.ts` (24)
-- `paperoThreads.ts` (14) — A Papero's permanent chat is listed under Paperi, so the thread list leaves it out.
-  paperoThreadKey L3-7 · withoutPaperoThreads L8-13
-- `state.ts` (49)
-  quackEnvironment L14-19 · useQuackEnvironmentId L20-29 · usePaperi L31-39 · usePaperoThreadKeys L40-48
+- `QuackServerNotice.tsx` (57) — Shown in place of the Quack pages when their server is unreachable: what is wrong and the two
+  QuackServerNotice L12-56
+- `state.ts` (62)
+  quackEnvironment L16-21 · useQuackEnvironmentId L22-35 · useUnreachableQuackServer L36-42 · usePaperi L44-52 · usePaperoThreadKeys L53-61
 - `usePaperoDefaults.ts` (20) — A new Papero starts with the model and mode a new chat without a project would get.
   usePaperoDefaults L9-19
 
 ## apps/web/src/quack/notes/
 
-- `Backlinks.tsx` (79) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  Backlink L15 · Backlinks L17-62 · useBacklinks L63-78
-- `BlockEditor.tsx` (217) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  Focus L25-27 · View L28-34 · viewOf L36-41 · Props L43-52 · BlockEditor L54-124 · BlockToolbar L126-155 · blockKeys L156-194 · keyEdit L195-216
-- `BlockInput.tsx` (175) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  Props L18-25 · BlockInput L27-87 · useTagMenu L88-118 · TagMenu L124-162 · Highlight L164-174
-- `BlockRow.tsx` (197) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  BlockRowProps L17-36 · BlockRow L40-89 · BlockHandles L90-131 · InlineText L133-159 · RawBlock L160-193
+- `Backlinks.tsx` (77) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  Backlink L15 · Backlinks L17-60 · useBacklinks L61-76
+- `BlockEditor.tsx` (273) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  Focus L37-39 · View L40-46 · viewOf L48-53 · Props L55-64 · BlockEditor L66-144 · BlockToolbar L146-175 · blockKeys L176-214 · keyEdit L215-241 · useServerContent L242-272
+- `BlockInput.tsx` (208) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  Props L19-26 · BlockInput L28-120 · useTagMenu L121-151 · TagMenu L157-195 · Highlight L197-207
+- `BlockRow.tsx` (255) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  BlockRowProps L24-43 · BlockRow L47-91 · BlockText L92-115 · TaskCheckbox L116-140 · BlockHandles L141-189 · InlineText L191-217 · RawBlock L218-251
 - `GraphView.tsx` (180) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
   GraphView L19-70 · BodyProbe L71-85 · neighboursOf L86-96 · useNodeDrag L97-126 · GraphLinks L128-143 · GraphNode L145-179
 - `JournalsView.tsx` (113) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
   JournalsView L21-38 · useEnsureDaily L39-51 · JournalDay L53-58 · JournalEditor L60-94 · useLoadMore L95-112
-- `Markdown.tsx` (134) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  notesHref L17-22 · InlineMarkdown L29-32 · renderInline L34-54 · WikiLink L56-79 · useLinkClick L80-95 · useOpenNote L96-107 · MarkdownPreview L108-117 · MdBlockView L119-133
+- `Markdown.tsx` (188) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  notesHref L19-24 · tagColor L32-36 · InlineMarkdown L38-41 · renderInline L43-87 · WikiLink L89-113 · useLinkClick L114-149 · useOpenNote L150-161 · MarkdownPreview L162-171 · MdBlockView L173-187
 - `NodeParts.tsx` (143) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
   NodeDot L14-21 · Breadcrumb L22-58 · OriginLink L59-84 · useDismiss L85-106 · NoteMenu L107-142
-- `NoteView.tsx` (224) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  NoteView L25-40 · NoteMissing L42-50 · NoteSheet L52-138 · useSheetActions L139-169 · useNotePlace L170-201 · NewNotePrompt L202-223
-- `NotesPage.tsx` (146) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  NotesPage L28-34 · NotesShell L36-59 · ShellWithData L61-95 · NotesNav L96-127 · useKeyboardInset L128-145
-- `SearchView.tsx` (160) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
-  SearchView L20-79 · useSearchHits L80-96 · NoteRows L98-149 · Snippet L150-159
+- `NoteView.tsx` (223) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  NoteView L26-41 · NoteMissing L43-51 · NoteSheet L53-137 · useSheetActions L138-168 · useNotePlace L169-200 · NewNotePrompt L201-222
+- `NotesPage.tsx` (201) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  NotesPage L39-52 · NotesShell L54-80 · ShellWithData L82-116 · PlannerShell L117-128 · NavItem L130-132 · NotesNav L133-182 · useKeyboardInset L183-200
+- `PickerMenu.tsx` (91) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css, shared with the #tag popup.
+  Apply L11 · PickerRow L13-17 · useMentionMenu L19-33 · useWikiMenu L35-56 · PickerMenu L59-90
+- `SearchView.tsx` (159) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  SearchView L20-78 · useSearchHits L79-95 · NoteRows L97-148 · Snippet L149-158
 - `Skeletons.tsx` (39) — Loading shapes of the final page (title and block rows), never a "Loading…" text.
   Rows L6-8 · NotePageSkeleton L10-18 · NoteListSkeleton L20-28 · JournalSkeleton L30-38
+- `TaskControl.tsx` (45) — A task note's state under its title. A task is a note, so Done and Reopen edit the note's own
+  TaskControl L16-44
+- `TaskFields.tsx` (60) — oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered m
+  TaskFields L8-39 · DateField L40-59
+- `blockTaskData.ts` (57) — The task behind a #task block, from the same live lists the planner reads, and the writes its
+  useBlockTask L20-35 · useBlockTaskWrites L37-56
 - `graphHooks.ts` (128) — Ported from Alek Notes (useGraphSim.ts, usePanZoom.ts): the force simulation runs a frame at a time
   useGraphSim L18-56 · View L57-61 · usePanZoom L72-107 · useFitAndWheel L108-127
 - `notesContext.ts` (21) — What every Notes view shares: the vault list, its writes and whether it runs in the WebView.
   NotesContextValue L7-12 · NotesContext L14 · useNotesContext L16-20
 - `notesData.ts` (59) — The vault Alek Notes kept behind useVault() and remote.ts, now Quack's live note atoms: the
   useNotesList L10-18 · useNote L19-27 · findByTitle L29-32 · NotesActions L34-36 · useNotesActions L37-58
-- `useNoteBody.ts` (67) — Ported from Alek Notes (useNoteBody.ts, useAutosave.ts): the text of a note being edited, saved
-  useNoteBody L11-36 · useAutosave L37-66
+- `useInlinePicker.ts` (54) — A popup that opens while the caret sits after a trigger ("@word", "[[title") and swaps the typed
+  InlineQuery L5-10 · InlinePickerConfig L12-22 · useInlinePicker L24-53
+- `useMentions.ts` (70) — What "@" can mention: the Paperi first, then the projects of every linked environment.
+  useMentionOptions L12-42 · useOpenMention L43-69
+- `useNoteBody.ts` (123) — Ported from Alek Notes (useNoteBody.ts, useAutosave.ts): the text of a note being edited, saved
+  useNoteBody L17-49 · ServerCopy L51-53 · useServerMerge L54-92 · useAutosave L93-122
 - `useNotesArrival.ts` (86) — Ported from Alek Notes (src/hooks/useArrival.ts). After every move: scroll to the top (or back
   useNotesArrival L13-37 · trackScroll L39-43 · animatePop L45-50 · whenNode L51-71 · highlight L72-85
 - `zoom.ts` (104) — Ported from Alek Notes (src/lib/zoom.ts, hooks/useZoomNav.ts): moves between nodes zoom with the
@@ -59,45 +70,54 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/quack/notes/lib/
 
-- `blocks.ts` (156) — Ported from Alek Notes (src/lib/blocks.ts). A Logseq-style outliner over plain markdown: every
-  Block L8-16 · Edit L18-21 · parseBlocks L26-39 · itemFromMatch L40-54 · pushRaw L56-60 · serializeBlocks L62-64 · serializeBlock L66-71 · makeItem L73-77 · subtreeEnd L78-83 · hasChildren L85-89 · shiftBlock L90-101 · updateText L103-107 · splitBlock L108-118 · joinWithPrevious L119-128 · appendItem L129-138 · insertChild L139-146 · hiddenIds L147-155
+- `blocks.ts` (180) — Ported from Alek Notes (src/lib/blocks.ts). A Logseq-style outliner over plain markdown: every
+  Block L9-17 · Edit L19-22 · parseBlocks L27-40 · itemFromMatch L41-55 · pushRaw L57-61 · serializeBlocks L63-65 · serializeBlock L67-72 · makeItem L74-78 · subtreeEnd L79-84 · hasChildren L86-90 · shiftBlock L91-102 · updateText L104-108 · splitBlock L109-122 · joinWithPrevious L123-133 · appendItem L134-143 · insertChild L144-151 · hiddenIds L152-166 · adoptBlocks L167-179
 - `crumbs.ts` (67) — Ported from Alek Notes (src/lib/crumbs.ts): the real path above a node, folders › note › blocks.
   Crumb L8-19 · folderCrumbs L20-28 · BlockPlace L30-41 · blockCrumbs L42-66
-- `dates.ts` (29) — Daily pages live at Daily/YYYY-MM-DD.md, the path the server and the agents use too.
-  todayId L2-6 · dailyPath L8-10 · dailyTemplate L11 · journalDate L16-22 · journalTitle L23-28
+- `dates.ts` (38) — Daily pages live at Daily/YYYY-MM-DD.md, the path the server and the agents use too.
+  todayId L2-6 · dailyPath L8-10 · dailyTemplate L11 · journalDate L16-22 · journalTitle L23-30 · shortDay L31-37
 - `forceLayout.ts` (149) — Ported from Alek Notes (src/lib/forceLayout.ts), Obsidian's graph view: nodes push apart, links
   SimNode L6-16 · Sim L18-21 · Point L23-26 · GraphEdge L28-31 · ALPHA_DECAY L40 · ALPHA_MIN L41-43 · nodeRadius L44-46 · seedPoint L47-53 · buildEdges L54-69 · createSim L70-95 · pushApart L96-109 · pullLinks L111-122 · move L124-137 · tickSim L138-148
-- `frontmatter.ts` (29) — Ported from Alek Notes (src/lib/frontmatter.ts), only the split the editor needs: the outliner
-  Frontmatter L5-10 · parseFrontmatter L12-17 · joinFrontmatter L19-24 · withContent L25-28
-- `markdown.test.ts` (80)
-- `markdown.ts` (178) — The markdown Alek Notes renders (it used `marked`), parsed to tokens that React renders as elements:
-  Inline L5-11 · MdBlock L13-18 · parseInline L35-46 · inlineFromMatch L48-59 · wiki L61-66 · link L67-71 · autolink L72-77 · parseMarkdownBlocks L83-98 · closingFence L100-105 · pushLine L106-113 · lineBlock L115-121 · linkOnlyTitle L126-127 · hostOf L129-135 · humanTitleFromUrl L148-162 · slugTitle L164-177
+- `frontmatter.ts` (51) — Ported from Alek Notes (src/lib/frontmatter.ts), only the split the editor needs: the outliner
+  Frontmatter L5-10 · parseFrontmatter L12-17 · joinFrontmatter L19-24 · withContent L25-28 · readProps L34-43 · setProp L44-50
+- `markdown.test.ts` (102)
+- `markdown.ts` (204) — The markdown Alek Notes renders (it used `marked`), parsed to tokens that React renders as elements:
+  Inline L6-14 · MdBlock L16-21 · parseInline L38-51 · textWithTags L55-70 · inlineFromMatch L72-83 · wiki L85-90 · link L91-97 · autolink L98-103 · parseMarkdownBlocks L109-124 · closingFence L126-131 · pushLine L132-139 · lineBlock L141-147 · linkOnlyTitle L152-153 · hostOf L155-161 · humanTitleFromUrl L174-188 · slugTitle L190-203
+- `mentions.test.ts` (41)
+- `mentions.ts` (75) — @" in a block mentions a project of any linked environment or a Papero. The note keeps plain
+  MentionRef L4-6 · MentionOption L8-13 · MentionQuery L15-22 · mentionQuery L28-35 · mentionOptions L36-45 · mentionHref L47-53 · parseMentionHref L54-67 · applyMention L68-74
 - `nodeType.ts` (50) — Ported from Alek Notes (src/lib/nodeType.ts, records.ts). Every node (note, block, link) has a dot:
   SUPERTAGS L5 · Supertag L6 · DotShape L7 · NodeStyle L9-16 · nodeStyle L29-31 · dotProps L32-37 · asSupertag L38-41 · TAG_RE L45-47 · blockType L48-49
-- `notesSearch.ts` (60) — Where Notes is: one route, /notes, with the view in the search params, so a link, Back and the
-  NotesView L3 · NotesSearch L5-15 · validateNotesSearch L23-37 · notesViewOf L39-44 · noteSearch L45-55 · isNotesEmbed L56-59
+- `notesSearch.ts` (68) — Where Notes is: one route, /notes, with the view in the search params, so a link, Back and the
+  NotesView L3-5 · SearchView L7 · NotesSearch L11-21 · validateNotesSearch L29-43 · notesViewOf L45-52 · noteSearch L53-63 · isNotesEmbed L64-67
 - `outline.test.ts` (110)
-- `spatial.ts` (92) — Ported from Alek Notes (src/lib/spatial.ts). Every block has a stable address in the URL (?b=0.2):
-  addressMap L9-19 · indexOfAddress L20-33 · childIndexes L35-42 · blockAncestors L48-61 · blockLabel L62-75 · nodeId L76-81 · noteBlocks L82-84 · citingAddress L85-91
+- `rebase.test.ts` (47)
+- `rebase.ts` (43) — Puts what the server changed (`base` → `server`) on top of the local copy, line by line: the
+  rebaseBody L7-15 · replaceLines L16-25 · insertLines L26-38 · shiftCaret L39-42
+- `spatial.ts` (93) — Ported from Alek Notes (src/lib/spatial.ts). Every block has a stable address in the URL (?b=0.2):
+  addressMap L10-20 · indexOfAddress L21-34 · childIndexes L36-43 · blockAncestors L49-62 · blockLabel L63-76 · nodeId L77-82 · noteBlocks L83-85 · citingAddress L86-92
 - `tags.ts` (65) — Ported from Alek Notes (src/lib/tags.ts): while you type "#boo" the popup offers the tags the
   TagQuery L5-10 · TagOption L12-16 · tagQuery L24-31 · collectTags L32-40 · tagOptions L41-53 · applyTag L54-64
+- `wikiSuggest.test.ts` (50)
+- `wikiSuggest.ts` (44) — While you type "[[Kyr" the popup offers the notes of the vault; a title that is not a note yet
+  WikiOption L5-11 · wikiQuery L16-23 · wikiOptions L24-37 · applyWiki L38-43
 
 ## apps/web/src/quack/paperi/
 
-- `PaperiSidebar.tsx` (226) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (SidebarBots, BotsSection)
-  PaperiSidebar L53-138 · useIsPaperoActive L139-151 · PaperiRows L152-213 · PaperiSkeleton L214-225
+- `PaperiSidebar.tsx` (196) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (SidebarBots, BotsSection)
+  PaperiSidebar L48-108 · useIsPaperoActive L109-121 · PaperiRows L122-183 · PaperiSkeleton L184-195
 - `PaperoAppearanceSection.tsx` (86) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Appearance section, Tile)
   randomDuck L13-15 · PaperoAppearanceSection L16-85
-- `PaperoMemorySection.tsx` (261) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (MemorySections, MemoryEntry)
-  usePaperoMemory L27-33 · PaperoMemorySection L35-106 · InfoTip L108-122 · MemoryAddField L124-149 · handleMemoryKey L150-165 · MemoryEntry L166-260
-- `PaperoModelSection.tsx` (203) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Model, Permissions and Project sectio
-  PaperoModelSection L24-95 · PermissionsRow L97-148 · PaperoProjectSection L153-202
-- `PaperoPage.tsx` (331) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (BotRoute, BotForm)
-  PaperiSearch L38-42 · PaperoPage L43-76 · PaperoPageFrame L78-117 · InstructionsSection L119-144 · NewPapero L146-224 · SavedPapero L226-288 · usePaperoAutosaveForm L289-330
-- `PaperoRemoveSection.tsx` (91) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Remove section and dialog)
-  PaperoRemoveSection L22-90
-- `PaperoSidebarRow.tsx` (237) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (BotRow, SortableBotItem)
-  SortablePaperoItem L41-60 · usePaperoChatStatus L61-75 · PaperoSidebarRow L76-177 · Rename L179 · useRenamePapero L181-206 · RenameField L208-236
+- `PaperoMemorySection.tsx` (255) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (MemorySections, MemoryEntry)
+  usePaperoMemory L27-33 · PaperoMemorySection L35-100 · InfoTip L102-116 · MemoryAddField L118-143 · handleMemoryKey L144-159 · MemoryEntry L160-254
+- `PaperoModelSection.tsx` (201) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Model, Permissions and Project sectio
+  PaperoModelSection L24-93 · PermissionsRow L95-146 · PaperoProjectSection L151-200
+- `PaperoPage.tsx` (329) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (BotRoute, BotForm)
+  PaperiSearch L38-42 · PaperoPage L43-76 · PaperoPageFrame L78-117 · InstructionsSection L119-142 · NewPapero L144-222 · SavedPapero L224-286 · usePaperoAutosaveForm L287-328
+- `PaperoRemoveSection.tsx` (86) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Remove section and dialog)
+  PaperoRemoveSection L22-85
+- `PaperoSidebarRow.tsx` (246) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (BotRow, SortableBotItem)
+  SortablePaperoItem L41-60 · usePaperoChatStatus L61-75 · PaperoSidebarRow L76-186 · Rename L188 · useRenamePapero L190-215 · RenameField L217-245
 - `paperoAutosave.ts` (18) — Runs before the caller's scheduling effects, so a scheduled save sees this render's form.
   useAutosave L4-17
 - `sidebarParts.tsx` (134) — Adapted from Up.computer (MIT), apps/web/src/sidebarMetrics/sidebarMetrics.ts,
@@ -112,10 +132,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/quack/planner/ui/
 
-- `BulkActions.tsx` (117) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/BulkActions.tsx
-  BulkActions L24-116
-- `DayTimingWindow.tsx` (111) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/WeekQueue.tsx (DayTimingWindow)
-  DayTimingWindow L23-110
+- `BulkActions.tsx` (115) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/BulkActions.tsx
+  BulkActions L24-114
+- `DayTimingWindow.tsx` (109) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/WeekQueue.tsx (DayTimingWindow)
+  DayTimingWindow L23-108
 - `DescriptionField.tsx` (25) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/DescriptionField.tsx
   DescriptionField L7-24
 - `EntryCard.tsx` (375) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/EntryCard.tsx
@@ -132,18 +152,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   KindSwitch L12-38
 - `ListEmptyState.tsx` (13) — Adapted from Up.computer (MIT), packages/tasks-web/src/ui/ListEmptyState.tsx
   ListEmptyState L3-12
-- `ListHeader.tsx` (120) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/ListHeader.tsx
-  ListActionsProps L21-30 · ListActions L31-81 · ListHeader L82-119
-- `PlannerBody.tsx` (266) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerView.tsx (PlannerBody)
-  entryHandlers L46-62 · useListSelection L63-84 · PlannerBody L85-265
-- `PlannerHeader.tsx` (35) — Adapted from Up.computer (MIT), apps/web/src/extensionApi.ts (WorkspacePageHeader's clearCollapsedSidebar)
-  PlannerHeader L13-34
-- `PlannerLayout.tsx` (175) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerLayout.tsx
-  PlannerLayout L29-174
+- `ListHeader.tsx` (112) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/ListHeader.tsx
+  ListActionsProps L21-30 · ListActions L31-81 · ListHeader L82-111
+- `PlannerBody.tsx` (267) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerView.tsx (PlannerBody)
+  entryHandlers L46-62 · useListSelection L63-84 · PlannerBody L85-266
+- `PlannerHeader.tsx` (22) — A planner header. The planner lives under Brain's header (Task and Calendar are views of
+  PlannerHeader L10-21
+- `PlannerLayout.tsx` (174) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerLayout.tsx
+  PlannerLayout L24-173
 - `PlannerSettings.tsx` (156) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/WeekHeader.tsx (PlannerSettings)
   DurationSelect L33-65 · PlannerSettings L66-155
-- `PlannerView.tsx` (94) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerView.tsx
-  usePlannerProjects L20-38 · PlannerSkeleton L39-57 · PlannerView L58-93
+- `PlannerView.tsx` (95) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerView.tsx
+  usePlannerProjects L20-38 · PlannerSkeleton L39-56 · PlannerView L57-94
 - `PlannerWeek.tsx` (71) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerView.tsx (week pane and drag overlay)
   PlannerWeek L14-49 · PlannerDragOverlay L50-70
 - `PointMenu.tsx` (49) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PointMenu.tsx
@@ -152,24 +172,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PlannerProject L15-19 · ProjectIcon L24-33 · ProjectChip L34-104
 - `ScheduleTable.tsx` (348) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/ScheduleTable.tsx
   EntryStatus L42 · Weekday L44 · formatEntryDate L52-59 · TimeCell L61-107 · DurationCell L109-133 · DateCell L135-162 · AddEntryDialog L164-245 · ScheduleTable L246-347
-- `TaskDialogs.tsx` (64) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TaskDialogs.tsx
-  MoveBelowDialog L16-63
-- `TaskList.tsx` (197) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TaskList.tsx
-  ListDropIndicator L19-24 · ListSkeleton L25-42 · EmptyList L44-68 · TaskList L69-196
+- `TaskDialogs.tsx` (62) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TaskDialogs.tsx
+  MoveBelowDialog L16-61
+- `TaskList.tsx` (203) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TaskList.tsx
+  ListDropIndicator L20-25 · ListSkeleton L26-43 · EmptyList L45-69 · TaskList L70-202
 - `TaskRow.tsx` (323) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TaskRow.tsx
   isFinished L34-38 · projectOf L39-46 · caretRangeAt L47-62 · TitleArea L63-153 · TaskStateActions L154-188 · AddToQueueAction L189-212 · TaskRowProps L214-226 · TaskRow L227-322
-- `TaskWindows.tsx` (369) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TaskWindows.tsx
-  FullScreenDescription L31-50 · WindowFrameProps L52-55 · DetailSkeleton L57-75 · TaskDetailWindow L76-243 · CreateTaskWindow L244-344 · PlannerWindows L345-368
-- `TimeField.tsx` (170) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TimeField.tsx
-  TimeField L25-43 · DurationField L49-118 · TimingForm L119-169
+- `TaskWindows.tsx` (372) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TaskWindows.tsx
+  FullScreenDescription L32-51 · WindowFrameProps L53-56 · DetailSkeleton L58-76 · TaskDetailWindow L77-246 · CreateTaskWindow L247-347 · PlannerWindows L348-371
+- `TimeField.tsx` (168) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TimeField.tsx
+  TimeField L25-43 · DurationField L49-116 · TimingForm L117-167
 - `TitleInput.tsx` (24) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/TitleInput.tsx
   TitleInput L5-23
 - `WeekCalendar.tsx` (198) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/WeekCalendar.tsx
   CalendarDropIndicator L21-24 · minuteOfDay L29-34 · useMinuteOfDay L35-43 · CalendarDayColumn L45-115 · WeekCalendar L116-197
-- `WeekHeader.tsx` (344) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/WeekHeader.tsx
-  WeekNavigation L36 · Weekday L37-39 · CopyPopover L48-126 · SelectionHeader L127-178 · ViewMenu L179-276 · WeekHeader L277-343
+- `WeekHeader.tsx` (334) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/WeekHeader.tsx
+  WeekNavigation L36 · Weekday L37-39 · CopyPopover L42-120 · SelectionHeader L121-171 · ViewMenu L172-269 · WeekHeader L270-333
 - `WeekQueue.tsx` (198) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/WeekQueue.tsx
   DayEntries L19-24 · QueueDropIndicator L25-28 · WeekSelection L30-39 · DayHeaderLabel L40-58 · QueueDayColumn L60-128 · WeekQueue L129-197
+- `openTaskNote.ts` (12) — A task is a note: this opens it in Brain.
+  useOpenTaskNote L6-11
 - `plannerContext.ts` (35) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/plannerContext.ts
   PlannerContextValue L14-26 · PlannerContext L28 · usePlanner L30-34
 - `projectStripe.ts` (36) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/projectStripe.ts

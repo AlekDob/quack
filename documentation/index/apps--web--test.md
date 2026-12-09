@@ -8,13 +8,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/test/
 
-- `browserSetup.ts` (27)
+- `browserSetup.ts` (44)
 - `environmentHttpTest.ts` (142)
   BrowserSessionHandler L28-30 · EnvironmentHttpTestScenario L32-39 · EnvironmentHttpTestCalls L41-46 · installEnvironmentHttpTest L64-141
-- `fakeEnvironment.ts` (737) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
-  ENVIRONMENT_ID L57 · PROJECT_ID L58 · CODEX_PROVIDER L99-102 · CLAUDE_PROVIDER L103-108 · userItem L175-186 · assistantItem L188-204 · run L206-230 · FakeThread L232-252 · threadWithHistory L253-279 · threadWithQuestion L280-318 · shellOf L322-365 · projectionOf L367-420 · fakeDriver L582-600 · FakeDriver L601 · installFakeEnvironment L609-671 · rejectPendingCommand L672-685 · hasPendingAssetUrl L687-691 · answerAssetUrls L692-702 · dispatchedCommands L703-705 · ThreadEvent L707-709 · answerRpc L710-721 · emitThreadEvent L722-736
-- `render.tsx` (135)
-  act L20-28 · RenderOptions L30-40 · Screen L41-48 · RoutedUiOutlet L52-56 · createTestRouter L57-69 · render L70-113 · fakeTimers L114-119 · stubGlobal L120-134
+- `fakeEnvironment.ts` (773) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
+  ENVIRONMENT_ID L57 · PROJECT_ID L58 · CODEX_PROVIDER L99-102 · CLAUDE_PROVIDER L103-108 · userItem L176-187 · assistantItem L189-205 · run L207-231 · FakeThread L233-253 · threadWithHistory L254-280 · threadWithQuestion L281-319 · shellOf L323-366 · projectionOf L368-421 · fakeDriver L593-614 · FakeDriver L615 · installFakeEnvironment L632-698 · releaseConfig L700-707 · rejectPendingCommand L708-721 · hasPendingAssetUrl L723-727 · answerAssetUrls L728-738 · dispatchedCommands L739-741 · ThreadEvent L743-745 · answerRpc L746-757 · emitThreadEvent L758-772
+- `render.tsx` (152)
+  act L23-31 · RenderOptions L33-48 · Screen L49-56 · RoutedUiOutlet L60-64 · createTestRouter L65-77 · render L78-130 · fakeTimers L131-136 · stubGlobal L137-151
 
 ## apps/web/test/fixtures/usage-limits-hub/
 

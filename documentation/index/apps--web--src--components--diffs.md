@@ -12,9 +12,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ViewerProps L11-54 · file L61-81 · view L83-104 · click L106-112 · editor L114-118 · typeComment L120-128 · setup L130-200
 - `AnnotatableCodeView.tsx` (345)
   DiffCommentAnnotationEntry L25-31 · DiffCommentAnnotationGroup L33-36 · DiffCommentLineAnnotation L38 · AnnotatableCodeViewHandle L39 · annotationSide L42-44 · appendAnnotationEntry L46-73 · AnnotatableCodeViewProps L75-107 · DiffSelectionContext L109-111 · AnnotatableCodeView L113-344
-- `DiffCommentAnnotation.browser.test.tsx` (92)
-- `DiffCommentAnnotation.tsx` (219)
-  DiffCommentSecondaryAction L21-26 · DiffCommentAnnotationProps L28-47 · DiffCommentAnnotation L49-218
+- `DiffCommentAnnotation.browser.test.tsx` (100)
+- `DiffCommentAnnotation.tsx` (225)
+  DiffCommentSecondaryAction L21-26 · DiffCommentAnnotationProps L28-47 · DiffCommentAnnotation L49-224
 - `DiffFileLoadingBoundary.browser.test.tsx` (53) — Like the real observer, every observe() reports the target's current state; this boundary
   stubIntersectionObserver L6-52
 - `DiffFileLoadingBoundary.tsx` (37) — A fresh observe redelivers the current intersection, so this ref must keep its identity
@@ -36,16 +36,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   file L6-42
 - `diffFileTree.logic.ts` (136)
   DiffFileTreeEntry L12-15 · toGitStatus L17-29 · diffFileTreeEntries L31-45 · diffFileTreeModel L46-73 · collectDirectoryPaths L75-86 · compareDiffFileTreeEntries L88-100 · pathDepth L102-104 · buildDiffFileTreeUpdates L106-135
-- `diffHeaderClick.ts` (24) — Controls own their actions; handling the chevron here too would toggle twice.
-  getDiffHeaderClickAction L1-23
+- `diffHeaderClick.ts` (27) — Controls own their actions; handling the chevron here too would toggle twice.
+  getDiffHeaderClickAction L1-18 · getDiffHeaderFileKey L20-26
 - `useCodeViewFileReveal.test.ts` (225)
   viewer L6-224
 - `useCodeViewFileReveal.ts` (182)
   FileRevealHandle L9-30 · expandPartialDiffToLine L31-53 · createCodeViewFileReveal L63-176 · useCodeViewFileReveal L178-181
-- `useCodeViewScrollRestore.test.ts` (82)
-  viewer L6-17 · mount L19-81
-- `useCodeViewScrollRestore.ts` (80) — Session-only, like the panel's folds.
-  Viewer L4-7 · ScrollRestoreHandle L9-14 · createCodeViewScrollRestore L22-67 · useCodeViewScrollRestore L69-79
+- `useCodeViewScrollRestore.test.ts` (119) — Where Pierre lands each request: an item target at its top less the offset, clamped.
+  viewer L6-27 · mount L29-118
+- `useCodeViewScrollRestore.ts` (98)
+  Viewer L4-9 · ScrollRestoreHandle L11-16 · createCodeViewScrollRestore L24-85 · useCodeViewScrollRestore L87-97
 - `useHideTestFiles.ts` (10)
   useHideTestFiles L7-9
 - `useReviewFilePatches.browser.test.tsx` (154)

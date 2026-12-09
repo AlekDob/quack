@@ -57,12 +57,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `renderScheduler.test.ts` (28)
 - `renderScheduler.ts` (23)
   createRenderScheduler L1-22
-- `screenshot.ts` (40) — @effect-diagnostics globalFetch:off - This browser transport runs without an Effect runtime, like the live str
-  DeviceScreenshotError L9-22 · captureDeviceScreenshot L24-39
+- `screenshot.ts` (38) — @effect-diagnostics globalFetch:off - This browser transport runs without an Effect runtime, like the live str
+  DeviceScreenshotError L9-20 · captureDeviceScreenshot L22-37
 - `shapeProfile.ts` (123)
   DeviceShapeProfile L3-24 · IOS_PHONE_SHAPE L26-50 · IOS_TABLET_SHAPE L52-73 · ANDROID_PHONE_SHAPE L75-98 · resolveDeviceShape L106-122
 - `stream.test.ts` (994)
   MjpegImage L308-319 · recoveryFixture L321-993
-- `stream.ts` (1565) — @effect-diagnostics globalFetch:off globalTimers:off globalDate:off - This browser and WebView transport runs
-  DeviceStreamStatus L17 · DeviceScreenSize L19-30 · WebRtcSettings L78 · DuoPanelSinks L94-99 · DeviceStreamEvents L101-119 · DeviceStreamTarget L121-131 · DeviceHardwareButton L133 · webRtcSessionId L176-182 · utf8ByteLength L189-194 · taggedJson L196-202 · avcCodecString L204-208 · parseSemuPacket L210-228 · scanAccessUnit L239-260 · AvccChunk L262-265 · AvccDemuxer L276-315 · DeviceStreamClient L317-335 · hidUsageForCode L386-391 · createDeviceStreamClient L415-1564
+- `stream.ts` (1558) — @effect-diagnostics globalFetch:off globalTimers:off globalDate:off - This browser and WebView transport runs
+  DeviceStreamStatus L17 · DeviceScreenSize L19-30 · WebRtcSettings L78 · DuoPanelSinks L93-98 · DeviceStreamEvents L100-118 · DeviceStreamTarget L120-130 · DeviceHardwareButton L132 · webRtcSessionId L175-181 · utf8ByteLength L188-193 · taggedJson L195-201 · avcCodecString L203-207 · parseSemuPacket L209-227 · scanAccessUnit L238-259 · AvccChunk L261-264 · AvccDemuxer L275-314 · DeviceStreamClient L316-334 · hidUsageForCode L385-390 · createDeviceStreamClient L414-1557
 - `streamFrames.test.ts` (98)

@@ -12,10 +12,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Run L7-19 · Metrics L21-26 · Add a case L28-32
 - `cases.ts` (352) — Cases for the mobile behavior eval. `bad` fails on main today and must pass once fixed;
   MobileBehaviorCase L9-28 · CASES L34-351
-- `device.ts` (320) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - drives agent-device and the Hermes inspecto
-  DeviceError L28-30 · APP_ID L32 · SCHEME L33 · ProbeState L35-62 · FeedSample L64-76 · Recording L78-82 · AxNode L84-97 · DeviceOptions L99-106 · makeDevice L108-317 · Device L319
-- `environment.ts` (487) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - the eval owns a server subprocess and a scratch w
-  EVAL_INSTANCE L36 · EVAL_MODEL L37 · uuid L39 · EnvironmentError L41-43 · freePort L45-54 · writeScratch L84-125 · EnvironmentOptions L126-134 · startEnvironment L135-484 · EvalEnvironment L486
+- `device.ts` (321) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - drives agent-device and the Hermes inspecto
+  DeviceError L28-31 · APP_ID L33 · SCHEME L34 · ProbeState L36-63 · FeedSample L65-77 · Recording L79-83 · AxNode L85-98 · DeviceOptions L100-107 · makeDevice L109-318 · Device L320
+- `environment.ts` (511) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - the eval owns a server subprocess and a scratch w
+  EVAL_INSTANCE L39 · EVAL_MODEL L40 · uuid L42 · EnvironmentError L44-52 · spawnLogged L53-64 · freePort L66-75 · writeScratch L105-146 · EnvironmentOptions L147-155 · startEnvironment L156-508 · EvalEnvironment L510
 - `fake-fx.ts` (263) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off globalJsonInEffect:off globalConsole:off - a tiny s
   Json L14 · Message L15-21 · request L53-59 · fillerText L60-76 · Script L78-85 · scriptOf L86-100 · waitForRelease L102-105 · streamText L107-118 · runPrompt L120-180 · handle L184-242 · main L244-262
 - `grade.ts` (234) — Pure grading for the mobile behavior eval: frame and scroll math, checks, and the summary.
@@ -28,5 +28,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `run.ts` (189) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - writes result files.
 - `scenarios.ts` (619) — @effect-diagnostics globalDate:off - scenario windows are wall-clock by nature.
   Pose L22 · ScenarioContext L24-31 · ScenarioFailure L149-151 · Scenario L160-162 · SCENARIOS L164-565 · ScenarioName L567-569 · rowSelector L570-574 · settledFromEnd L586-594 · shelfCount L616-618
-- `session.ts` (228) — @effect-diagnostics nodeBuiltinImport:off - owns Metro.
-  reachableHost L23-36 · Build L37-39 · startMetro L40-107 · SessionOptions L109-125 · startSession L127-225 · Session L227
+- `session.ts` (233) — @effect-diagnostics nodeBuiltinImport:off - owns Metro.
+  reachableHost L29-42 · Build L43-45 · startMetro L46-112 · SessionOptions L114-130 · startSession L132-230 · Session L232

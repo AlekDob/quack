@@ -9,7 +9,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/search/
 
 - `HighlightedSearchLine.tsx` (189)
-  Range L10-13 · CodeToken L15-20 · Segment L22-28 · normalizeRanges L30-49 · splitToken L51-92 · tokenStyle L94-102 · HighlightedTokens L104-126 · firstLineTokens L128-140 · SyntaxHighlightedTokens L142-160 · HighlightedSearchLine L162-188
-- `ProjectContentSearchDialog.composition.browser.test.tsx` (75)
-- `ProjectContentSearchDialog.tsx` (347)
-  ProjectContentSearchDialogProps L21-25 · MatchGroup L28-31 · splitPath L33-38 · groupMatches L40-52 · SearchOptionButton L54-78 · EmptyContentSearchDialog L80-98 · OpenContentSearchDialog L104-332 · ProjectContentSearchDialog L334-346
+  Range L10-13 · CodeToken L15-20 · Segment L22-28 · normalizeRanges L30-49 · splitToken L51-92 · tokenStyle L94-102 · HighlightedTokens L104-126 · firstLineTokens L128-139 · SyntaxHighlightedTokens L141-160 · HighlightedSearchLine L162-188
+- `ProjectContentSearchDialog.composition.browser.test.tsx` (92)
+- `ProjectContentSearchDialog.tsx` (342)
+  ProjectContentSearchDialogProps L21-25 · MatchGroup L28-31 · splitPath L33-38 · groupMatches L40-52 · SearchOptionButton L54-79 · EmptyContentSearchDialog L81-99 · OpenContentSearchDialog L105-327 · ProjectContentSearchDialog L329-341

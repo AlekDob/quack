@@ -11,11 +11,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ManagedPolicy.test.ts` (495)
 - `ManagedPolicy.ts` (224) — ManagedPolicy - the administrator's machine-wide policy file, read once at startup. A file this
   ManagedPolicy L33-44 · LimitsSummary L46 · loadedPolicy L51-70 · deniedBy L71-78 · fromDocument L79-127 · summarizeLimits L128-174 · load L175-177 · layer L215-221 · layerTest L222-223
-- `managedLimits.test.ts` (412)
-- `managedLimits.ts` (240) — managedLimits - what `limits.clients` and `limits.connect` in the managed policy allow, and the
-  PolicyDocument L29 · ManagedPolicyRefusedError L31-46 · allowsAuthPolicy L62-71 · allowsRemoteClients L72-75 · allowsConnect L76-77 · refuseConnect L86-88 · closeTailscaleServeTo L107-200 · refuseRemoteClients L202-209 · checkServerReachability L210-239
+- `managedLimits.test.ts` (444)
+- `managedLimits.ts` (245) — managedLimits - what `limits.clients` and `limits.connect` in the managed policy allow, and the
+  PolicyDocument L29 · ManagedPolicyRefusedError L31-46 · allowsAuthPolicy L62-71 · allowsRemoteClients L72-75 · allowsConnect L76-77 · refuseConnect L86 · closeTailscaleServeTo L112-205 · refuseRemoteClients L207-214 · checkServerReachability L215-244
 - `managedProviders.ts` (625)
-  KnownDriver L28-32 · knownDriverLabels L81-82 · PinnedConfigField L85-91 · ProviderWriteVerdict L102-114 · ManagedProviders L115-130 · unmanagedProviders L132-137 · disallowedDriverReason L142-156 · providerHostEnvironment L160-191 · DriverRule L238-243 · makeManagedProviders L304-624
+  KnownDriver L27-31 · knownDriverLabels L79-80 · PinnedConfigField L83-89 · ProviderWriteVerdict L100-112 · ManagedProviders L113-128 · unmanagedProviders L130-135 · disallowedDriverReason L140-154 · providerHostEnvironment L158-189 · DriverRule L236-241 · makeManagedProviders L302-624
 - `managedSettings.ts` (550)
   Segments L53-58 · ManagedSettings L137-175 · unmanagedSettings L177-184 · Entry L186-191 · Lock L193-198 · listManageableSettings L250-279 · makeManagedSettings L280-549
 - `managedUpdates.ts` (36) — The update mirror the policy sends updates to, or `undefined` for the public releases. It wins

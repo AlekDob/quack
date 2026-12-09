@@ -10,38 +10,38 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `DeviceAndroidFoldControls.tsx` (141)
   DeviceAndroidFoldControls L16-140
-- `DeviceControlsRail.tsx` (334)
-  DeviceControlsRail L38-290 · RailDivider L292-294 · RailButton L296-333
+- `DeviceControlsRail.tsx` (326)
+  DeviceControlsRail L38-282 · RailDivider L284-286 · RailButton L288-325
 - `DeviceDuoControls.tsx` (131)
   DeviceDuoControls L24-130
 - `DeviceDuoGlyph.tsx` (43)
   DeviceDuoGlyph L10-42
-- `DeviceDuoViewport.tsx` (182)
-  DeviceDuoViewport L13-181
-- `DeviceHostAvailability.tsx` (38)
-  DeviceHostAvailability L6-37
+- `DeviceDuoViewport.tsx` (180)
+  DeviceDuoViewport L13-179
+- `DeviceHostAvailability.tsx` (32)
+  DeviceHostAvailability L6-31
 - `DeviceHostUpdates.tsx` (71)
   DeviceHostUpdates L8-70
 - `DeviceLoadingView.tsx` (55)
   DeviceLoadingView L7-54
 - `DevicePanel.browser.test.tsx` (322)
   CommandResult L18-20 · setup L158-321
-- `DevicePanel.tsx` (611)
-  DevicePanel L49-490 · DeviceNotice L492-516 · DeviceDiscoveryWarning L518-599 · groupDevices L601-610
-- `DevicePhoneViewport.tsx` (129)
-  DevicePhoneViewport L15-128
+- `DevicePanel.tsx` (604)
+  DevicePanel L49-490 · DeviceNotice L492-516 · DeviceDiscoveryWarning L518-592 · groupDevices L594-603
+- `DevicePhoneViewport.tsx` (127)
+  DevicePhoneViewport L15-126
 - `DeviceSetup.test.ts` (96)
-- `DeviceSetup.tsx` (461)
-  incompleteListings L30-38 · isAndroidDiscoveryUncertain L40-48 · deviceHubReadiness L49-60 · deviceHostDiagnostics L61-71 · DeviceHostDiagnostics L73-93 · platformSetupStatus L94-183 · DeviceSetup L185-337 · DeviceHubSetupStatus L339-368 · DevicePlatformSetup L370-392 · AgentDeviceSetupStatus L394-433 · PlatformStatus L435-460
+- `DeviceSetup.tsx` (453)
+  incompleteListings L30-38 · isAndroidDiscoveryUncertain L40-48 · deviceHubReadiness L49-60 · deviceHostDiagnostics L61-71 · DeviceHostDiagnostics L73-93 · platformSetupStatus L94-177 · DeviceSetup L179-329 · DeviceHubSetupStatus L331-360 · DevicePlatformSetup L362-384 · AgentDeviceSetupStatus L386-425 · PlatformStatus L427-452
 - `DeviceStreamView.browser.test.tsx` (209)
   setup L19-78 · view L80-98 · flatPointer L101-208
-- `DeviceStreamView.tsx` (524)
-  screenAspect L38-51 · screenRotation L52-64 · DeviceViewControls L66-76 · DeviceStreamHandle L78-82 · DeviceStreamView L84-515 · DeviceControlsSlot L517-523
+- `DeviceStreamView.tsx` (522)
+  screenAspect L38-51 · screenRotation L52-64 · DeviceViewControls L66-76 · DeviceStreamHandle L78-82 · DeviceStreamView L84-513 · DeviceControlsSlot L515-521
 - `DeviceToolVersions.tsx` (109)
   DeviceToolVersions L7-108
 - `DeviceToolsPanel.browser.test.tsx` (55)
-- `DeviceToolsPanel.tsx` (680)
-  DeviceToolsPanel L84-346 · Section L348-355 · Row L357-364 · SwitchRow L366-383 · ChoiceSelect L385-422 · SubmitRow L424-465 · LocationSection L467-559 · PermissionsSection L561-628 · EventLogSection L630-651 · EventLogEntries L652-679
+- `DeviceToolsPanel.tsx` (681)
+  DeviceToolsPanel L84-346 · Section L348-355 · Row L357-364 · SwitchRow L366-383 · ChoiceSelect L385-422 · SubmitRow L424-465 · LocationSection L467-560 · PermissionsSection L562-629 · EventLogSection L631-652 · EventLogEntries L653-680
 - `DeviceWorkspace.tsx` (134)
   DeviceWorkspace L21-133
 - `deviceFold.ts` (86)

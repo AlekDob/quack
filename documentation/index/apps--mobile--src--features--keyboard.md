@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/keyboard/
 
-- `CommandPalette.tsx` (784)
-  itemIcon L112-115 · PaletteRow L117-227 · CommandPalette L228-783
+- `CommandPalette.tsx` (809)
+  itemIcon L111-114 · PaletteRow L116-233 · CommandPalette L234-808
 - `HardwareKeyboardCommandProvider.tsx` (211)
   HardwareKeyboardCommandOverlay L49-51 · HardwareKeyboardCommandProvider L53-210
 - `commandPaletteItems.test.ts` (57)

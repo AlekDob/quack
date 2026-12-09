@@ -8,12 +8,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/git/
 
-- `GitManager.test.ts` (8338) — large file, probably generated
-- `GitManager.ts` (4473)
-  GitActionProgressReporter L104-106 · GitRunStackedActionOptions L108-111 · GitLocalStatusOptions L113-116 · GitRemoteStatusOptions L118-122 · GitBranchPullRequest L124-130 · SourceControlTextGenerationSettings L132-138 · GitPushHooksUnapprovedError L139-151 · GitCreatePullRequestResult L155-165 · GitManager L167-250 · prLookupFailureTtl L279-283 · StripProgressContext L284 · GitActionProgressPayload L285 · GitActionProgressEmitter L286 · isNotGitRepositoryError L288-290 · RememberedPrLookupValue L292-298 · SharedPrLookupGitReads L299-307 · parseRemoteNames L314-319 · OpenPrInfo L321-327 · PullRequestInfo L329-336 · ResolvedPullRequest L343-350 · PullRequestHeadRemoteInfo L352-356 · BranchHeadContext L358-369 · pullRequestRepositoryKey L371-378 · resolveHeadRepositoryNameWithOwner L379-383 · isPullRequestWorktreeLocalBranchName L384-386 · resolvePullRequestWorktreeLocalBranchName L388-416 · parseRepositoryNameWithOwnerFromRemoteUrl L418-431 · parseRepositoryOwnerLogin L433-443 · normalizeOptionalString L445-448 · normalizeOptionalRepositoryNameWithOwner L450-453 · +29 more
-- `GitWorkflowService.test.ts` (83)
-- `GitWorkflowService.ts` (563)
-  GitWorkflowService L38-156 · nonRepositoryLocalStatus L158-171 · nonRepositoryStatus L173-182 · nonRepositoryListRefs L184-194 · make L195-560 · layer L562
+- `GitManager.test.ts` (9280) — large file, probably generated
+- `GitManager.ts` (4856)
+  GitActionProgressReporter L106-108 · GitRunStackedActionOptions L110-115 · GitLocalStatusOptions L117-120 · GitRemoteStatusOptions L122-126 · GitBranchPullRequest L128-134 · SourceControlTextGenerationSettings L136-142 · GitPushHooksUnapprovedError L143-157 · GitPullRequestNotOpenedError L158-177 · GitCreatePullRequestResult L181-193 · GitManager L195-298 · prLookupFailureTtl L327-331 · StripProgressContext L332 · GitActionProgressPayload L333 · GitActionProgressEmitter L334 · isNotGitRepositoryError L336-338 · RememberedPrLookupValue L340-346 · SharedPrLookupGitReads L347-355 · parseRemoteNames L362-367 · OpenPrInfo L369-375 · PullRequestInfo L377-384 · ResolvedPullRequest L391-398 · PullRequestHeadRemoteInfo L400-404 · BranchHeadContext L406-417 · pullRequestRepositoryKey L419-426 · resolveHeadRepositoryNameWithOwner L427-431 · isPullRequestWorktreeLocalBranchName L432-434 · resolvePullRequestWorktreeLocalBranchName L438-466 · parseRepositoryNameWithOwnerFromRemoteUrl L468-481 · parseRepositoryOwnerLogin L483-493 · normalizeOptionalString L495-498 · +30 more
+- `GitWorkflowService.test.ts` (106)
+- `GitWorkflowService.ts` (582)
+  GitWorkflowService L38-164 · nonRepositoryLocalStatus L166-179 · nonRepositoryStatus L181-190 · nonRepositoryListRefs L192-202 · make L203-579 · layer L581
 - `detachStackFrame.ts` (23) — Wrap a `Cache.get` so its lookup fiber inherits a materialized stack. The lazy
   detachStackFrame L17-22
 - `linkCreatedPullRequest.test.ts` (244)

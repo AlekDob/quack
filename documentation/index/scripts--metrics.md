@@ -35,17 +35,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Window L26 · FirstWord L29 · WorkingPoint L57 · Measured L69-143 · Measured L144 · Hotspot L147 · ProfileSummary L152 · HeapGrowth L153-159 · RetainerGrowth L160-164 · RetainerGrowth L165 · ServerMetrics L167-177 · ServerMetrics L178-180 · parsePsCpuTime L181-191 · parseRunSelection L192-216 · spread L218-224 · slope L225-239 · flatten L240-256 · NoiseRule L257-265 · NOISE_RULES L271-328 · noiseRulesFor L345-355 · noiseRule L357-361 · profileMismatch L362-369 · higherIsBetter L370-372 · sameWakeupMethod L398-412 · noisePairProblem L413-423 · NOISY_SHARE L442 · NoiseRow L444-461 · noiseReport L462-504 · compareMetrics L506-572 · CallFrame L579 · +15 more
 - `server-metrics.test.ts` (665)
   Quiet L25-32
-- `server-metrics.ts` (2472) — Measures a checkout's server process (CPU, wakeups, memory, time to the API) against a fake
-  Profile L138-139 · ApiRequest L163-172 · Environment L558-566 · ServerOptions L568-575 · Server L1041 · RunOptions L1592-1609 · RunFlags L2203-2215
+- `server-metrics.ts` (2489) — Measures a checkout's server process (CPU, wakeups, memory, time to the API) against a fake
+  Profile L138-139 · ApiRequest L163-172 · Environment L558-566 · ServerOptions L568-575 · Server L1058 · RunOptions L1609-1626 · RunFlags L2220-2232
 
 ## scripts/metrics/web/
 
-- `client-metrics.test.ts` (599)
-- `client-metrics.ts` (1934) — Measures thread switching, right-panel cost and client memory/CPU in the real web app: a
-  ThreadName L156 · Seeded L158-172 · Harness L612-624 · Mode L625-628 · Driver L773-775 · MeasureOptions L1124-1141
+- `client-metrics.test.ts` (617)
+- `client-metrics.ts` (1949) — Measures thread switching, right-panel cost and client memory/CPU in the real web app: a
+  ThreadName L163 · Seeded L165-179 · Harness L626-638 · Mode L639-642 · Driver L787-789 · MeasureOptions L1139-1156
 - `probes.ts` (191) — Scripts client-metrics.ts runs inside the page. They are strings because they run in
   RENDER_PROBE L12-116 · ProbeReading L119-125 · ProbeReading L126-128 · rendersOf L129-139 · DOM_CENSUS L140-173 · Census L175-190
 - `report.ts` (508) — The pure half of client-metrics.ts: the JSON it writes, its tables, how two files
   SWITCH_CASES L22-33 · INTERACTION_CASES L34-44 · CASES L45 · SwitchCase L46 · InteractionCase L47 · Case L48 · isSwitchCase L49-52 · Renders L61 · Switch L77 · Step L91-93 · Panel L99 · Memory L107 · Idle L118 · SoakSample L126 · Run L143 · ClientMetrics L145-153 · ClientMetrics L154-156 · parseCases L157-181 · soakSlopes L190-202 · soakLeaks L203-210 · PAINT_THRESHOLD_MS L211 · flatten L218-273 · WORKLOAD_KEYS L274-275 · PROBE_KEYS L276-278 · workloadDifferences L279-296 · summaryTable L304-478 · compareClientMetrics L479-498 · noiseReport L499-507
-- `trace.ts` (439) — What a Chromium trace of client-metrics.ts says about each measured step: the input's
-  TraceEvent L26-56 · TraceEvent L57 · Trace L58-63 · SourceMapper L64-73 · MARK_PREFIX L74 · END_LABEL L75-76 · STEP_WINDOW_MS L77 · Weighted L84 · TraceStep L91-112 · TraceStep L113 · CallSite L114-118 · CallSite L119-121 · packageOf L122-131 · normalizeSource L132-140 · Thread L142-148 · mainThread L149-169 · Profile L171-178 · cpuProfile L179-213 · analyzeTrace L236-438
+- `trace.ts` (449) — What a Chromium trace of client-metrics.ts says about each measured step: the input's
+  TraceEvent L28-58 · TraceEvent L59 · Trace L60-65 · SourceMapper L66-72 · originalPosition L73-83 · MARK_PREFIX L84 · END_LABEL L85-86 · STEP_WINDOW_MS L87 · Weighted L94 · TraceStep L101-122 · TraceStep L123 · CallSite L124-128 · CallSite L129-131 · packageOf L132-141 · normalizeSource L142-150 · Thread L152-158 · mainThread L159-179 · Profile L181-188 · cpuProfile L189-223 · analyzeTrace L246-448

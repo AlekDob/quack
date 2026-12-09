@@ -11,23 +11,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CliState.test.ts` (119)
 - `CliState.ts` (95)
   CLOUD_CLI_DESIRED_LINK_SECRET L18 · CliDesiredLinkMode L20 · readCliDesiredCloudLink L25-28 · readCliDesiredLinkMode L30-39 · setCliDesiredCloudLink L41-54 · dropRevokedCloudLink L56-74 · clearPersistedCloudLink L76-94
-- `CliTokenManager.test.ts` (348)
-  RecordedTokenRequest L27-30 · DeviceFlowServer L57-60
-- `CliTokenManager.ts` (646) — @effect-diagnostics nodeBuiltinImport:off - The CLI loopback OAuth callback is a Node HTTP boundary.
-  formatLoopbackAuthorizationPrompt L52-60 · LoopbackAuthorizationResult L62-64 · PersistedToken L130 · idTokenIdentity L182-194 · CloudCliCredentialRemovalError L196-203 · CloudCliCredentialRefreshError L205-224 · isCloudCliCredentialRefreshError L226 · CloudCliCredentialReadError L228-235 · CloudCliAuthorizationError L237-244 · CloudCliAuthorizationTimeoutError L246-253 · CloudCliAuthorizationDeniedError L255-262 · CloudCliTokenManagerError L264-271 · CloudCliTokenManagerError L272 · CloudCliTokenManager L274-287 · stringToBytes L289-291 · bytesToString L293-295 · DeviceAuthorizationPrompt L380-385 · deviceAuthorizationLogin L438-471 · make L472-643 · layer L645
+- `CliTokenManager.test.ts` (394)
+  RecordedTokenRequest L30-33 · DeviceFlowServer L60-63
+- `CliTokenManager.ts` (649) — @effect-diagnostics nodeBuiltinImport:off - The CLI loopback OAuth callback is a Node HTTP boundary.
+  formatLoopbackAuthorizationPrompt L52-60 · LoopbackAuthorizationResult L62-64 · PersistedToken L130 · idTokenIdentity L182-194 · CloudCliCredentialRemovalError L196-203 · CloudCliCredentialRefreshError L205-224 · isCloudCliCredentialRefreshError L226 · CloudCliCredentialReadError L228-235 · CloudCliAuthorizationError L237-244 · CloudCliAuthorizationTimeoutError L246-253 · CloudCliAuthorizationDeniedError L255-262 · CloudCliTokenManagerError L264-271 · CloudCliTokenManagerError L272 · isCloudCliTokenManagerError L273 · CloudCliTokenManager L275-288 · stringToBytes L290-292 · bytesToString L294-296 · DeviceAuthorizationPrompt L381-386 · deviceAuthorizationLogin L439-472 · make L473-646 · layer L648
 - `CloudLink.lifecycle.test.ts` (1309)
   makeSecretStore L86-1308
 - `CloudLink.test.ts` (396) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
 - `CloudLink.ts` (1741)
   CLOUD_REPLAY_MARKER_PREFIXES L123-128 · CloudLinkRelayConfigInvalidError L138-153 · CloudLinkOriginInvalidError L155-164 · CloudLinkNotLinkedError L166-173 · CloudLinkAccountMismatchError L175-182 · CloudLinkAuthorizationMissingError L184-191 · CloudLinkProofRejectedError L195-202 · CloudLinkProofReplayedError L204-211 · CloudLinkTunnelSupersededError L213-220 · CloudLinkEndpointUnavailableError L222-234 · CloudLinkInternalError L258-273 · shouldRetryCloudLink L293-296 · bytesToString L307-309 · stringToBytes L311-313 · consumeCloudReplayGuards L315-333 · validateCloudMintPublicKey L335-342 · invalidRelayConfigField L344-354 · validateRelayConfigPayload L356-363 · normalizePemForSignedPayload L365-367 · ManagedTunnelRecoveryProofInput L369-380 · CloudLinkError L382-392 · CloudLinkBackgroundError L394-401 · ManagedTunnelRegistration L403-409 · CloudLink L411-511 · layer L1740
-- `ConnectReachability.test.ts` (472) — @effect-diagnostics nodeBuiltinImport:off - reads the user guide to check its anchors.
-  ServedResponse L116-121 · Served L127
-- `ConnectReachability.ts` (502)
-  EndpointProbe L49-58 · ReachabilityFacts L59-65 · Unreachable L67 · exitNodeHint L69-75 · classifyReachability L76-202 · formatReachabilityFailure L203-213 · dnsLookupErrorCode L214-224 · ConnectReachability L246-253 · layer L501
-- `ManagedEndpointRuntime.test.ts` (1582)
-  makeHandle L103-1581
-- `ManagedEndpointRuntime.ts` (993)
-  CloudManagedEndpointRuntimeStatus L33-57 · ConnectorFacts L58-66 · CloudManagedEndpointRuntime L68-91 · ActiveConnector L93-105 · RELAY_CLIENT_LOG_FILE L155-157 · needsPinnedRelayClient L158-165 · classifyRelayClientOutput L167-188 · isRejectedRelayClientTunnelOutput L189-196 · isRetryableManagedEndpointRuntimeStatus L198-206 · runtimeConfigKey L208-215 · make L230-990 · layer L992
+- `ConnectReachability.test.ts` (620) — @effect-diagnostics nodeBuiltinImport:off - reads the user guide to check its anchors.
+  ServedResponse L119-124 · Served L130
+- `ConnectReachability.ts` (538)
+  EndpointProbe L51-60 · ReachabilityFacts L61-67 · Unreachable L69 · exitNodeHint L71-77 · classifyReachability L78-204 · formatReachabilityFailure L205-215 · dnsLookupErrorCode L216-226 · ConnectReachability L248-255 · layer L537
+- `ManagedEndpointRuntime.test.ts` (1649)
+  makeHandle L103-1648
+- `ManagedEndpointRuntime.ts` (1034)
+  CloudManagedEndpointRuntimeStatus L33-57 · ConnectorFacts L58-66 · CloudManagedEndpointRuntime L68-91 · ActiveConnector L93-105 · RELAY_CLIENT_LOG_FILE L157-159 · needsPinnedRelayClient L160-167 · classifyRelayClientOutput L169-190 · isRejectedRelayClientTunnelOutput L191-198 · isQuicRegistrationTimeoutOutput L200-205 · isRetryableManagedEndpointRuntimeStatus L207-215 · runtimeConfigKey L217-224 · make L239-1031 · layer L1033
 - `RelayClientLedger.test.ts` (113) — @effect-diagnostics nodeBuiltinImport:off
 - `RelayClientLedger.ts` (259)
   ProcessIdentity L18 · RelayClientEntry L26 · RelayClientLedger L32-38 · ObservedProcess L45-51 · make L69-240 · layer L241-249 · layerTest L251-258
@@ -70,14 +70,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HarnessOptions L26-38
 - `selfUpdate.ts` (329)
   resolveServerSelfUpdateCapability L48-54 · ServerSelfUpdate L56-77 · pruneRuntimesOnStart L78-118 · trackSwitchBlockReason L119-134 · make L136-303 · layer L305-309 · updateProgressStream L310-328
-- `serviceLauncherClient.test.ts` (433)
+- `serviceLauncherClient.test.ts` (462)
   FakeLauncherProcess L21-51
-- `serviceLauncherClient.ts` (403)
-  ServiceLauncherClientError L31-61 · ServiceLauncherRejectedError L63-73 · ServiceLauncherProcess L75-89 · ServiceLauncherHostProcess L91-108 · ServiceLauncherClient L110-126 · resolveServiceLauncherMode L150-155 · repointLaunchers L157-245 · awaitServiceLauncherStop L246-259 · make L261-400 · layer L402
+- `serviceLauncherClient.ts` (455)
+  ServiceLauncherClientError L33-63 · ServiceLauncherRejectedError L65-75 · ServiceLauncherProcess L77-91 · ServiceLauncherHostProcess L93-110 · ServiceLauncherClient L112-128 · resolveServiceLauncherMode L152-157 · repointLaunchers L208-297 · awaitServiceLauncherStop L298-311 · make L313-452 · layer L454
 - `servicePreflight.test.ts` (127)
 - `servicePreflight.ts` (173)
   ServicePreflightResult L26-37 · runServicePreflight L39-93 · decodeServicePreflightResult L95-120 · runStagedServicePreflight L121-172
-- `serviceProtection.test.ts` (300) — @effect-diagnostics nodeBuiltinImport:off
+- `serviceProtection.test.ts` (304) — @effect-diagnostics nodeBuiltinImport:off
 - `serviceProtection.ts` (368)
   REMOTE_ACCESS_UNITS L15-17 · DropIn L22-28 · ProtectionPlan L30-42 · protectionPlan L61-97 · renderPrivilegedScript L102-143 · ServiceProtectionError L145-158 · parseUnits L160-175 · loadedRemoteAccessUnits L176-182 · detectRemoteAccessUnits L203-212 · applyProtection L261-279 · removeProtection L281-291 · installedProtection L292-308 · memoryControllerAvailable L309-318 · ServiceProtectionState L320-328 · readProtection L329-367
 - `serviceProtocol.ts` (383) — Protocol 4 launchers coordinate selection writes and reconcile the unit. A remote update

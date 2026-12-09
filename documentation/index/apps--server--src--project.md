@@ -16,10 +16,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   read L5-60
 - `AgentSessionJson.ts` (203)
   JsonPath L8 · createTranscriptJsonSelector L10-42 · TranscriptJsonLimitError L44-47 · createTranscriptJsonReader L49-202
-- `AgentSessionScanner.test.ts` (4585) — @effect-diagnostics nodeBuiltinImport:off - FIFO gates must be released with a synchronous
+- `AgentSessionScanner.test.ts` (4589) — @effect-diagnostics nodeBuiltinImport:off - FIFO gates must be released with a synchronous
   ScannerTestInput L73-85 · makeRecordLimitTranscript L218-243 · makePiToolResultTranscript L244-259
-- `AgentSessionScanner.ts` (2494)
-  TranscriptParseError L58-65 · CodexStateReadError L67-74 · decodeImportedTranscriptPayload L186-191 · DecodedTranscriptRecord L208 · AgentSessionTranscriptMetadata L210-215 · AgentSessionThreadMessage L217-221 · AgentSessionThread L223-233 · AgentSessionRecentThread L235-245 · AgentSessionScanner L247-256 · AgentSessionSource L258 · RawCandidate L260-272 · TranscriptCandidate L274-281 · MetadataReadBudget L283-288 · splitOperationBudget L290-295 · selectMetadataTranscripts L297-315 · splitTranscriptRecords L317-320 · isTextContentBlock L322-324 · extractText L328-338 · normalizeTimestamp L340-344 · codexTurnId L346-356 · isHiddenClaudeRecord L358-362 · ClaudeFields L363-368 · foldClaudeFields L380-397 · parseCodexThreadNames L402-413 · codexHistoryBase L414-427 · leadingBlocksEnd L428-437 · claudeUiOutputEnd L438-446 · isClaudeShellOutput L447-454 · claudeCommand L462-472 · claudeUserText L473-492 · +18 more
+- `AgentSessionScanner.ts` (2502)
+  TranscriptParseError L57-64 · CodexStateReadError L66-73 · decodeImportedTranscriptPayload L185-190 · DecodedTranscriptRecord L207 · AgentSessionTranscriptMetadata L209-214 · AgentSessionThreadMessage L216-220 · AgentSessionThread L222-232 · AgentSessionRecentThread L234-244 · AgentSessionScanner L246-255 · AgentSessionSource L257 · RawCandidate L259-271 · TranscriptCandidate L273-280 · MetadataReadBudget L282-287 · splitOperationBudget L289-294 · selectMetadataTranscripts L296-314 · splitTranscriptRecords L316-319 · isTextContentBlock L321-323 · extractText L327-337 · normalizeTimestamp L339-343 · codexTurnId L345-355 · isHiddenClaudeRecord L357-361 · ClaudeFields L362-367 · foldClaudeFields L379-396 · parseCodexThreadNames L401-412 · codexHistoryBase L413-426 · leadingBlocksEnd L427-436 · claudeUiOutputEnd L437-445 · isClaudeShellOutput L446-453 · claudeCommand L461-471 · claudeUserText L472-491 · +18 more
 - `ManagedProjectFolders.test.ts` (700)
   HarnessOptions L63-69
 - `ManagedProjectFolders.ts` (543)
@@ -39,30 +39,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProjectMutations L7 · projectMutationOperation L9-68 · mutateProjectWithClone L69-80
 - `ProjectService.deletion.test.ts` (580)
   nativeThreadCreated L98-579
-- `ProjectService.test.ts` (1287)
+- `ProjectService.test.ts` (1294)
   EnrichmentCompletions L77-79
-- `ProjectService.ts` (932)
-  ProjectCreateInput L57-60 · ProjectUpdateInput L62-68 · ProjectBootstrapInput L70 · ProjectDeleteInput L72-76 · ProjectNotFoundError L78-85 · ProjectConflictError L87-98 · ProjectNotEmptyError L100-109 · ProjectInvalidError L110-117 · ProjectOperationError L119-138 · ProjectServiceError L140-145 · ProjectService L147-191 · make L195-927 · layer L929-931
-- `ProjectSetupScriptRunner.test.ts` (448)
-- `ProjectSetupScriptRunner.ts` (682)
-  ProjectSetupScriptRunnerResultNoScript L26-28 · ProjectSetupScriptRunnerResultStarted L30-40 · ProjectSetupScriptCompletion L42-45 · ProjectSetupScriptOutputLine L47-55 · ProjectSetupScriptRunnerResultSkippedForLink L56-58 · ProjectSetupScriptRunnerResult L60-63 · ProjectSetupScriptRunnerInput L65-79 · ProjectSetupScriptOperationError L81-95 · ProjectSetupScriptProjectNotFoundError L97-109 · ProjectSetupScriptUnsupportedShellError L111-118 · ProjectSetupScriptRunnerError L120-124 · ProjectSetupScriptRunnerError L125 · ProjectSetupScriptRunner L127-137 · completionSentinel L142-144 · completionSentinelPattern L146-150 · stripTerminalControl L151-157 · lineEditorReading L163-167 · CompletionShell L169 · resolveCompletionShell L171-178 · encodePosixScript L185-200 · wrapPosixCommand L201-229 · wrapCommandForCompletion L231-261 · make L262-679 · layer L681
-- `RepositoryIdentityResolver.test.ts` (590) — @effect-diagnostics nodeBuiltinImport:off - realpathSync.native resolves Windows 8.3 short names, which the Ef
-- `RepositoryIdentityResolver.ts` (449)
-  RepositoryIdentityResolverOptions L27-32 · RepositoryIdentityResolver L34-44 · isLocalRemoteUrl L45-56 · parseConfiguredRemoteUrls L57-65 · parseRemoteFetchUrls L67-100 · pickMarkedRemote L101-126 · pickPrimaryRemote L128-145 · repositoryPathOf L147-159 · buildRepositoryOrigin L204-214 · buildRepositoryIdentity L216-246 · RepositoryIdentityCacheKey L248-251 · make L393-444 · layer L446-448
-- `ScratchThreadPromotion.ts` (182)
-  ScratchThreadPromotionError L22-32 · ScratchThreadPromotion L34-45 · layer L181
+- `ProjectService.ts` (962)
+  ProjectCreateInput L57-60 · ProjectUpdateInput L62-69 · ProjectBootstrapInput L71 · ProjectDeleteInput L73-77 · ProjectNotFoundError L79-86 · ProjectConflictError L88-99 · ProjectNotEmptyError L101-110 · ProjectInvalidError L111-118 · ProjectOperationError L120-139 · ProjectServiceError L141-146 · ProjectService L148-192 · make L196-957 · layer L959-961
+- `ProjectSetupScriptRunner.test.ts` (461)
+- `ProjectSetupScriptRunner.ts` (702)
+  ProjectSetupScriptRunnerResultNoScript L26-28 · ProjectSetupScriptRunnerResultStarted L30-40 · ProjectSetupScriptCompletion L42-45 · ProjectSetupScriptOutputLine L47-55 · ProjectSetupScriptRunnerResultSkippedForLink L56-58 · ProjectSetupScriptRunnerResult L60-63 · ProjectSetupScriptRunnerInput L65-79 · ProjectSetupScriptOperationError L81-95 · ProjectSetupScriptProjectNotFoundError L97-109 · ProjectSetupScriptUnsupportedShellError L111-118 · ProjectSetupScriptRunnerError L120-124 · ProjectSetupScriptRunnerError L125 · ProjectSetupScriptRunner L127-137 · completionSentinel L142-144 · completionSentinelPattern L146-151 · stripTerminalControl L152-161 · lineEditorReading L167-171 · CompletionShell L173 · resolveCompletionShell L175-182 · encodePosixScript L189-204 · wrapPosixCommand L205-233 · wrapCommandForCompletion L235-265 · make L266-699 · layer L701
+- `RepositoryIdentityResolver.test.ts` (607) — @effect-diagnostics nodeBuiltinImport:off - realpathSync.native resolves Windows 8.3 short names, which the Ef
+- `RepositoryIdentityResolver.ts` (461)
+  RepositoryIdentityResolverOptions L27-32 · RepositoryIdentityResolver L34-44 · isLocalRemoteUrl L45-55 · isInsteadOfShorthand L56-61 · parseConfiguredRemoteUrls L68-76 · parseRemoteFetchUrls L78-112 · pickMarkedRemote L113-138 · pickPrimaryRemote L140-157 · repositoryPathOf L159-171 · buildRepositoryOrigin L216-226 · buildRepositoryIdentity L228-258 · RepositoryIdentityCacheKey L260-263 · make L405-456 · layer L458-460
 - `T3ProjectFileLoader.test.ts` (44)
 - `T3ProjectFileLoader.ts` (94)
   T3ProjectFileLoadError L14-26 · T3ProjectFileLoader L28-34 · make L47-91 · layer L93
+- `ThreadWorkspaceService.ts` (417)
+  ThreadWorkspaceError L30-43 · ThreadWorkspaceService L56-74 · layer L416
 - `WorktreeSetupTracker.test.ts` (164)
-- `WorktreeSetupTracker.ts` (380)
-  WorktreeSetupTracker L26-71 · clampText L75-79 · TrackedSetup L87-90 · emptyStage L92-102 · make L104-377 · layer L379
+- `WorktreeSetupTracker.ts` (433)
+  WorkspaceRetryStopped L28-31 · WorktreeSetupTracker L33-86 · clampText L90-94 · TrackedSetup L102-105 · emptyStage L107-117 · make L119-430 · layer L432
 - `gitCloneProgress.ts` (62)
   GitCloneProgressLine L3-7 · parseGitCloneProgressLine L26-46 · isGitFilterProgressLine L47-51 · gitLfsDownloadProgressLine L52-61
 - `http.ts` (70)
   layer L35-69
 - `threadWorkspaceRoot.ts` (20) — The directory a thread works in, or undefined when the thread or its project is gone.
   threadWorkspaceRoot L9-19
-- `worktreeContainer.test.ts` (158)
+- `worktreeContainer.test.ts` (162)
 - `worktreeContainer.ts` (100)
   parseGitfileTarget L9-14 · makeIsWorktreeContainer L24-99

@@ -31,7 +31,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopClerk.test.ts` (502) — @effect-diagnostics nodeBuiltinImport:off globalFetchInEffect:off - Hosted handoff test uses a real localhost
 - `DesktopClerk.ts` (263)
   DesktopClerkBridgeInitializationError L29-40 · DesktopClerkBridgeCleanupError L42-53 · DesktopClerk L55-67 · resolveDesktopClerkFrontendApiHostname L69-80 · desktopClerkFrontendApiHostname L82-86 · createDesktopClerkBridge L88-100 · make L101-260 · layer L262
-- `DesktopCliCommand.test.ts` (447)
+- `DesktopCliCommand.test.ts` (451)
 - `DesktopCliCommand.ts` (469) — @effect-diagnostics-next-line nodeBuiltinImport:off -- FileSystem.access has no execute check.
   DesktopCliCommandError L26-29 · DesktopCliCommand L67-78 · make L80-466 · layer L468
 - `DesktopCliShim.test.ts` (223) — @effect-diagnostics nodeBuiltinImport:off - Runs the rendered launcher in a real shell.
@@ -58,8 +58,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layerElectronApp L22-63 · layerElectronWindow L71-85 · layerDesktopWindow L87-365
 - `DesktopLifecycle.ts` (355)
   DesktopLifecycleRelaunchError L26-36 · DesktopLifecycleRuntimeServices L38-44 · DesktopLifecycleRegistrationServices L46-52 · DesktopLifecycle L53-68 · addScopedListener L70-92 · QuitState L107-114 · handleBeforeQuit L143-190 · quitFromSignal L192-219 · make L220-352 · layer L354
-- `DesktopLinuxUrlHandler.test.ts` (737)
-  RecordedRegistration L24-30 · ThemeIconRun L482-493
+- `DesktopLinuxUrlHandler.test.ts` (740)
+  RecordedRegistration L24-30 · ThemeIconRun L485-496
 - `DesktopLinuxUrlHandler.ts` (375) — AppImage integrators choose the .desktop filename, so setDesktopName cannot identify it for protocol registrat
   DesktopLinuxUrlHandlerRegistrationError L18-32 · DesktopLinuxUrlHandlerCacheRefreshError L36-49 · escapeDesktopEntryExecArgument L61-71 · renderUrlHandlerDesktopEntry L79-97 · parseUrlHandlerExecTarget L99-109 · replacedVersionedAppImagePath L115-131 · linuxThemeIconNames L134-137 · DesktopLinuxUrlHandler L142-149 · make L150-372 · layer L374
 - `DesktopManagedPolicy.ts` (65) — DesktopManagedPolicy - the administrator's managed policy as the desktop app reads it, at most
@@ -74,14 +74,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopPreReadyPlatform.test.ts` (306)
 - `DesktopPreReadyPlatform.ts` (195) — @effect-diagnostics nodeBuiltinImport:off - pre-ready Electron setup reads settings, prepares the Linux deskto
   DesktopPreReadyCommandLineReader L23-26 · readCommandLineSwitchValue L28-38 · resolveEarlyLinuxElectronOptionsFromProcess L40-48 · DesktopPreReadyElectronOptions L50-56 · make L67-190 · layer L191-194
-- `DesktopPrimaryPaste.test.ts` (103)
+- `DesktopPrimaryPaste.test.ts` (104)
 - `DesktopPrimaryPaste.ts` (51) — Chrome applies gtk-enable-primary-paste from chrome/, which Electron does not include.
   DesktopPrimaryPaste L8-18 · readGtkPrimaryPasteEnabled L30-40 · layer L50
 - `DesktopShutdown.ts` (36)
   DesktopShutdown L7-16 · layer L35
 - `DesktopStartupRecovery.test.ts` (286)
-- `DesktopStartupRecovery.ts` (411)
-  StartupRecoveryOffer L32-38 · StartupRecoveryAction L41-43 · resolveStartupRecoveryOffer L44-71 · describeOffer L83-142 · buildStartupRecoveryHtml L144-173 · listen L174-410
+- `DesktopStartupRecovery.ts` (395)
+  StartupRecoveryOffer L32-38 · StartupRecoveryAction L41-43 · resolveStartupRecoveryOffer L44-71 · describeOffer L83-126 · buildStartupRecoveryHtml L128-157 · listen L158-394
 - `DesktopState.ts` (37) — Startup health of the primary local backend, read by the startup recovery window.
   PrimaryBackendStartup L11-14 · DesktopState L16-26 · layer L36
 - `DesktopStatePaths.ts` (35)

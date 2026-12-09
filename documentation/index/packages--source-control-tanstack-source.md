@@ -25,29 +25,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   checkout L38-279
 - `TanStackSourceSourceControlProvider.ts` (655)
   effectiveAccount L41-52 · makeDiscovery L74-228 · Target L237-240 · make L248-654
-- `driver.ts` (30)
-  driver L25-29
+- `driver.ts` (32)
+  driver L27-31
 - `tanStackSourceAuthStatus.test.ts` (76) — Captured from src 0.6.2.
 - `tanStackSourceAuthStatus.ts` (66) — Set when the login is `SRC_TOKEN`, which `src` puts before every saved login.
   TanStackSourceAuthAccount L1-9 · parseTanStackSourceAuthStatus L22-65
 - `tanStackSourceEvents.test.ts` (24) — Captured from `GET /repos/{owner}/{repo}/events?scope=pr&number=4`, then one change.
 - `tanStackSourceEvents.ts` (171) — Source sends `: ok` every 15 seconds and ends each stream after 60.
   PullRequestEventsInput L22-32 · frameReader L33-51 · Ending L52-58 · make L59-170
-- `tanStackSourceHosts.test.ts` (20) — Clients without this host's definition percent-encode the owner's `@`.
+- `tanStackSourceHosts.test.ts` (32) — Clients without this host's definition percent-encode the owner's `@`.
 - `tanStackSourceHosts.ts` (43) — `owner/name` from the API spelling or either web spelling of the owner, `.git` dropped.
   TANSTACK_SOURCE_HOSTS L3 · TanStackSourceHost L4 · tanStackSourceHost L6-9 · tanStackSourceRepositoryPath L14-29 · parseTanStackSourceRemote L30-39 · webRepositoryUrl L41-42
-- `tanStackSourceJson.test.ts` (158)
+- `tanStackSourceJson.test.ts` (187)
 - `tanStackSourceJson.ts` (512)
   SourcePull L25-35 · SourcePull L36 · SourcePulls L38-41 · SourcePullDetail L45-62 · SourcePullDetail L63-65 · SourceMergeChecks L66-78 · SourceMergeChecks L79-81 · SourceCheckRun L82-93 · SourceCheckRun L94 · SourceCheckRuns L95 · SourceCiRuns L97-108 · SourceCiRun L109 · SourceCiRunDetail L111-118 · SourceCiJob L119-124 · TimelineEntry L138 · SourceTimeline L140-144 · SourceThreads L154-165 · SourceCommits L176-188 · SourceFiles L190-205 · SourceFiles L206 · SourceDiff L208-212 · SourceContents L214-218 · SourceStack L220-230 · SourceStack L231 · SourceLabels L233-239 · SourceUser L241 · iso L243 · pullUrl L245-251 · headBranchName L252-255 · toActor L261-269 · +10 more
 - `tanStackSourceListing.test.ts` (111) — Source pages by state, each keyed by the cursor that reads it ("" for the first).
   Row L6 · source L10-110
 - `tanStackSourceListing.ts` (147) — A row of a Source listing, which comes newest first by creation within one state.
   ListedRow L6-15 · ListCursor L18-27 · encodeCursor L28-35 · decodeCursor L37-59 · readMerged L69-146
+- `tanStackSourceMediaFetch.test.ts` (82)
+- `tanStackSourceMediaFetch.ts` (63)
+  make L21-62
 
 ## packages/source-control-tanstack-source/src/shared/
 
-- `definition.test.ts` (54)
-- `definition.ts` (158)
-  TANSTACK_SOURCE_HOST L18-20 · parseChangeRequestUrl L31-43 · withoutOwnerMark L44-46 · canonicalRepositoryKey L47-54 · repositoryKeyFromRemote L55-61 · settings L63 · TanStackSourceSettings L64 · definition L66-149 · parsePullRequestUrl L151-157
+- `definition.test.ts` (81)
+- `definition.ts` (192)
+  TANSTACK_SOURCE_HOST L19-21 · parseChangeRequestUrl L35-47 · withoutOwnerMark L48-50 · canonicalRepositoryKey L51-58 · repositoryKeyFromRemote L59-70 · tanStackSourceMediaUrl L71-92 · settings L94 · TanStackSourceSettings L95 · definition L97-183 · parsePullRequestUrl L185-191
 - `icon.ts` (13) — The TanStack Source favicon, drawn in the text colour as the site draws it per theme.
   icon L4-12

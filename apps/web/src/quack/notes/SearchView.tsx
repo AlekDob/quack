@@ -6,7 +6,7 @@ import { useNavigate } from "@tanstack/react-router";
 import { part, plural, useGT, useLocale } from "gt-react";
 import { useEffect, useState, type MouseEvent } from "react";
 
-import { asSupertag, SUPERTAGS } from "./lib/nodeType";
+import { noteType, SUPERTAGS } from "./lib/nodeType";
 import { noteSearch, type NotesSearch } from "./lib/notesSearch";
 import { nodeId } from "./lib/spatial";
 import { notesHref } from "./Markdown";
@@ -128,7 +128,7 @@ function NoteRows({
             onClick={(e) => open(e, hit.path)}
           >
             <span className="row-title">
-              <NodeDot type={asSupertag(hit.tags)} />
+              <NodeDot type={noteType(hit)} />
               {hit.title}
             </span>
             <span className="row-side">

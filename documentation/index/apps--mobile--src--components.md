@@ -14,17 +14,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BrandMark L16-42
 - `CompactBrandTitle.tsx` (97)
   brandTitleOffset L15-18 · CompactBrandTitle L20-96
-- `ComposerAttachmentStrip.tsx` (380)
-  ComposerAttachmentStripProps L35-50 · ComposerAttachmentThumbnailProps L52-64 · ComposerAttachmentThumbnail L66-115 · useComposerImagePreviewUri L122-144 · ComposerImageAttachment L146-192 · ComposerAttachmentContent L194-217 · ComposerFileAttachment L219-264 · ComposerVideoAttachment L266-297 · ComposerAttachmentStrip L299-379
-- `ComposerContextAttachment.tsx` (145)
-  ComposerContextAttachment L26-144
+- `ComposerAttachmentStrip.tsx` (378)
+  ComposerAttachmentStripProps L36-51 · ComposerAttachmentThumbnailProps L53-65 · ComposerAttachmentThumbnail L67-113 · useComposerImagePreviewUri L120-142 · ComposerImageAttachment L144-190 · ComposerAttachmentContent L192-215 · ComposerFileAttachment L217-262 · ComposerVideoAttachment L264-295 · ComposerAttachmentStrip L297-377
+- `ComposerContextAttachment.tsx` (143)
+  ComposerContextAttachment L26-142
 - `ComposerContextSheet.test.tsx` (112) — Stands in for the native viewer: each mount is one presentation.
-- `ComposerContextSheet.tsx` (505)
-  ContextField L38-72 · OpenedFilePreview L73-79 · ContextSource L81-95 · ComposerContextSheet L97-504
-- `ComposerEditor.ios.test.tsx` (285)
-  NativeEvent L14-19 · NativeProps L21-27 · NativeView L38-77 · pend L78-87 · emit L89-155 · ThreadComposer L159-236 · renderFlushableComposer L238-284
-- `ComposerEditor.tsx` (359)
-  ComposerEditorProps L52-60 · ComposerEditor L62-358
+- `ComposerContextSheet.tsx` (510)
+  ContextField L39-73 · OpenedFilePreview L74-80 · ContextSource L82-96 · ComposerContextSheet L98-509
+- `ComposerEditor.ios.test.tsx` (345)
+  NativeEvent L16-21 · NativeProps L23-29 · NativeView L40-79 · pend L80-89 · emit L91-165 · ThreadComposer L169-271 · renderFlushableComposer L273-344
+- `ComposerEditor.tsx` (357)
+  ComposerEditorProps L53-61 · ComposerEditor L63-356
 - `ComposerModelControl.tsx` (122)
   ComposerModelControl L13-121
 - `ComposerSurface.tsx` (286)
@@ -50,15 +50,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `NewThreadButton.tsx` (2)
 - `PdfPreview.android.tsx` (123)
   PdfPreview L52-54 · PdfPreviewSession L56-122
-- `PdfPreview.tsx` (42)
-  PdfPreview L9-41
+- `PdfPreview.tsx` (34)
+  PdfPreview L9-33
 - `PierreEntryIcon.tsx` (33)
   PierreEntryIcon L7-32
 - `ProjectFavicon.test.tsx` (89)
 - `ProjectFavicon.tsx` (272)
   ProjectFavicon L38-106 · ProjectFaviconSource L108-111 · FallbackProjectFavicon L113-133 · ProjectIconGlyphView L135-183 · ProjectFaviconImage L185-271
-- `ProviderIcon.tsx` (223)
-  ProviderIconProps L16-20 · AcpRegistryFallbackIcon L22-31 · AcpRegistryProviderIcon L33-69 · ProviderIcon L71-156 · providerInstanceNameLabel L157-168 · ProviderInstanceIcon L170-222
+- `ProviderIcon.tsx` (235)
+  ProviderIconProps L20-24 · AcpRegistryFallbackIcon L26-35 · AcpRegistryProviderIcon L37-73 · ProviderIcon L75-164 · providerInstanceNameLabel L165-176 · ProviderInstanceIcon L178-234
 - `QuackMark.tsx` (23) — Quack: the duck mark, dark strokes on light themes and light strokes on dark ones.
   QuackMark L12-22
 - `RelativeTime.tsx` (24) — The React Compiler caches inline relativeTime calls on the timestamp alone.
@@ -97,8 +97,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   iosIcon L28-30 · MailMenu L32 · mailMenuItems L33-45 · AppBar L47-333
 - `AppBar.types.ts` (132) — Android overflow menu: the row's second line.
   AppBarAction L5-22 · AppBarMenuItem L24-43 · AppBarMenu L45-51 · AppBarConfirm L53-58 · AppBarSearch L60-75 · AppBarProps L77-131
-- `AppSymbol.android.tsx` (403) — Package-root imports eagerly register the entire Tabler icon set in Metro.
-  AppSymbolName L362-367 · AppSymbolViewProps L369 · isAppSymbolName L371-373 · AppSymbolView L375-400 · SymbolView L402
+- `AppSymbol.android.tsx` (407) — Package-root imports eagerly register the entire Tabler icon set in Metro.
+  AppSymbolName L366-371 · AppSymbolViewProps L373 · isAppSymbolName L375-377 · AppSymbolView L379-404 · SymbolView L406
 - `AppSymbol.tabler.d.ts` (8) — Tabler 3.44 exports per-icon runtime modules but points their declarations at missing files.
 - `AppSymbol.tsx` (51)
   AppSymbolView L31-48 · SymbolView L50
@@ -134,16 +134,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ErrorBanner L3-5
 - `FilePreviewGallery.tsx` (17)
   FilePreviewGallery L5 · useFilePreviewGallery L7-16
-- `FilePreviewModal.android.tsx` (230)
-  PdfDocumentPreview L30-71 · DocumentPreview L73-129 · ImagePreviewProps L131-134 · ImagePreviewHeader L141-143 · ImagePreviewPageHeader L145-165 · imageViewingProps L166-173 · ImagePreview L175-204 · AndroidFilePreview L206-226 · FilePreviewModal L227-229
-- `FilePreviewModal.tsx` (117)
-  NativeFilePreview L42-113 · FilePreviewModal L114-116
+- `FilePreviewModal.android.tsx` (231)
+  PdfDocumentPreview L31-72 · DocumentPreview L74-130 · ImagePreviewProps L132-135 · ImagePreviewHeader L142-144 · ImagePreviewPageHeader L146-166 · imageViewingProps L167-174 · ImagePreview L176-205 · AndroidFilePreview L207-227 · FilePreviewModal L228-230
+- `FilePreviewModal.tsx` (114)
+  NativeFilePreview L42-110 · FilePreviewModal L111-113
 - `FilePreviewModal.types.ts` (60)
   FilePreviewMetadata L6-13 · FilePreviewItem L15-20 · FilePreviewSource L22-24 · ResolvedFilePreviewDocument L26-31 · FilePreviewImage L32-37 · FilePreviewImages L38-42 · ResolvedFilePreviewSource L44 · FilePreviewModalProps L46-52 · FilePreviewViewerProps L53-59
-- `FilePreviewSession.test.tsx` (422)
-  Viewer L114-121 · openGallery L130-421
-- `FilePreviewSession.tsx` (280)
-  FilePreviewSessionOptions L31-35 · PreviewResolutionError L37-44 · remotePreviewFailureMessage L49-57 · ResolvedPreviewUri L59-62 · resolvePreviewUri L64-92 · pdfActionsSource L93-102 · ResolvedFilePreview L104-231 · FilePreviewSession L232-279
+- `FilePreviewSession.test.tsx` (450)
+  Viewer L115-122 · openGallery L131-334
+- `FilePreviewSession.tsx` (290)
+  FilePreviewSessionOptions L35-39 · PreviewResolutionError L41-48 · remotePreviewFailureMessage L54-62 · ResolvedPreviewUri L64-67 · resolvePreviewUri L69-102 · pdfActionsSource L103-112 · ResolvedFilePreview L114-241 · FilePreviewSession L242-289
 - `FitSheet.android.tsx` (75) — The route sizes the sheet to this content, so the column shrinks to fit and stops short of the top.
   FitSheet L11-51 · SheetContainer L53-74
 - `FitSheet.tsx` (69)
@@ -228,8 +228,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NavigationRow L10-67
 - `Notice.tsx` (89)
   Notice L10-88
-- `NumberField.android.tsx` (50)
-  NumberField L8-49
+- `NumberField.android.tsx` (47)
+  NumberField L8-46
 - `NumberField.tsx` (116)
   NumberField L24-115
 - `NumberField.types.ts` (10)
@@ -252,11 +252,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PaneSheetProps L4-7
 - `Progress.android.tsx` (41)
   Progress L9-40
-- `Progress.test.ts` (16)
+- `Progress.test.ts` (18)
 - `Progress.tsx` (39)
   Progress L9-38
-- `Progress.types.ts` (19) — Accept a fraction or a display percentage. Omit both for indeterminate progress.
-  ProgressProps L1-9 · resolveProgress L10-18
+- `Progress.types.ts` (21) — Accept a fraction or a display percentage. Omit both for indeterminate progress.
+  ProgressProps L1-9 · resolveProgress L10-20
 - `RadioIndicator.android.tsx` (26) — Material's radio, drawn with views: a Compose RadioButton needs a Compose host per row, and
   RadioIndicator L8-25
 - `RadioIndicator.tsx` (9) — The enclosing radio row owns selection, touch and accessibility.
@@ -275,8 +275,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ScreenHeaderButton L3-5
 - `ScreenScrollView.tsx` (36) — The screen's surface class. UIKit's scroll-edge material under the header takes the scroll
   ScreenScrollViewBottomInset L6-10 · ScreenScrollViewSurface L11 · ScreenScrollView L13-35
-- `SearchField.tsx` (78)
-  SearchFieldProps L7-15 · SearchField L17-77
+- `SearchField.test.tsx` (90) — Mirrors React Native's TextInput: a commit whose `value` differs from the last native text
+- `SearchField.tsx` (93)
+  SearchFieldProps L7-15 · SearchField L17-92
 - `SecretRevealButton.tsx` (28) — Eye toggle that shows or hides a secret field's typed text.
   SecretRevealButton L7-27
 - `SecretTextInput.android.tsx` (88)
@@ -340,8 +341,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ToolbarRoot L5-12 · Toolbar L14-22
 - `Toolbar.types.ts` (6)
   ToolbarProps L3-5
-- `VideoPreviewModal.android.tsx` (203)
-  PlaybackState L27-34 · useMediaPlayback L36-60 · useLocalPlayback L62-78 · MediaPreviewModal L80-92 · LocalPreviewModal L94-106 · OpenVideoPreviewModal L108-177 · VideoPreviewModal L179-202
+- `VideoPreviewModal.android.tsx` (216)
+  PlaybackState L27-34 · useMediaPlayback L36-60 · useLocalPlayback L62-78 · MediaPreviewModal L80-92 · LocalPreviewModal L94-106 · OpenVideoPreviewModal L108-190 · VideoPreviewModal L192-215
 - `VideoPreviewModal.tsx` (172)
   NativeVideoPreview L39-159 · VideoPreviewModal L161-171
 - `WorkspaceAppBar.android.tsx` (242)

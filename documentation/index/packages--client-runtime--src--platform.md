@@ -12,7 +12,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-25 · CloudSessionIdentity L26-28 · CloudSession L30-36 · RelayDeviceIdentity L38-49 · AnalyticsDevice L50-54 · ClientPresentation L56-61 · PrimaryEnvironmentAuth L63-68 · SshEnvironmentGateway L70-97
 - `hostYield.ts` (12) — Effect's own yield resumes through `setImmediate` where the host defines it and a
   yieldToHostTimer L7-11
-- `index.ts` (11) — Flat so consumers' inferred types can name it.
+- `index.ts` (12) — Flat so consumers' inferred types can name it.
 - `orchestrationCache.test.ts` (124)
   TestCacheDecodeError L30-123
 - `orchestrationCache.ts` (53) — Older caches may contain human turns that bypassed server history budgets.
@@ -20,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `persistence.ts` (159)
   CachedShellSnapshot L21-23 · ConnectionPersistenceError L25-50 · ConnectionTargetStore L52-58 · ConnectionRegistrationStore L60-86 · EnvironmentCacheStore L88-150 · EnvironmentOwnedDataCleanup L152-158
 - `shellCacheEncoding.test.ts` (252)
-- `shellCacheEncoding.ts` (78)
-  makeStoredShellSnapshotEncoder L32-77
+- `shellCacheEncoding.ts` (82)
+  makeStoredShellSnapshotEncoder L32-81
 - `source.ts` (15) — Each emission is the full current set of platform-managed environments
   PlatformConnectionSource L6-14
 - `storageDocument.test.ts` (411)

@@ -11,9 +11,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CloudSpeech.test.ts` (208)
 - `CloudSpeech.ts` (262)
   wave L44-67 · audioBody L69-96 · openRouterBody L98-105 · CloudSpeech L107-124 · layer L126-261
-- `SpeechModelStore.test.ts` (223)
-- `SpeechModelStore.ts` (371) — @effect-diagnostics nodeBuiltinImport:off - Effect has no incremental digest.
-  ModelFile L23 · SpeechModelDownloadError L25-36 · SpeechModelDownloadProgress L38-41 · SpeechModelStore L43-71 · layer L370
+- `SpeechModelStore.test.ts` (286)
+- `SpeechModelStore.ts` (385) — @effect-diagnostics nodeBuiltinImport:off - Effect has no incremental digest.
+  ModelFile L22 · SpeechModelDownloadError L24-35 · SpeechModelDownloadProgress L37-40 · SpeechModelStore L42-70 · layer L384
 - `SpeechService.test.ts` (1004)
 - `SpeechService.ts` (990)
   MAX_SPEECH_BYTES L47-48 · SpeechInvalidAudioError L50-53 · decodeSpeechPcm L55-78 · SpeechOperationError L80-87 · SpeechUnsupportedPlatformError L89-92 · SpeechBusyError L94-96 · SpeechModelNotFoundError L98-101 · SpeechDownloadCancelledError L103-106 · SpeechError L108-114 · LoadedModel L127 · SpeechModels L128 · SpeechStream L130-135 · SpeechService L137-165 · layer L989
@@ -31,8 +31,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `model.ts` (34)
   SpeechModel L4-22 · SPEECH_MODELS L23-27 · DEFAULT_SPEECH_MODEL_ID L29 · getSpeechModel L30-33
 - `native.test.ts` (376) — @effect-diagnostics nodeBuiltinImport:off - verifies isolated native worker processes and their exit events.
-- `native.ts` (459) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - native inference and IPC cleanup need killable Pr
-  Reply L189-205 · runNativeSpeechWorker L238-246 · speechWorkerArgs L248-259 · listNativeSpeechGpuDevices L261-301 · loadNativeSpeechModel L302-314 · loadNativeSpeechModelOnce L316-450 · NativeSpeechOptions L452-458
+- `native.ts` (479) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - native inference and IPC cleanup need killable Pr
+  Reply L189-205 · runNativeSpeechWorker L238-246 · speechWorkerArgs L248-263 · keepStderrTail L265-275 · listNativeSpeechGpuDevices L277-319 · loadNativeSpeechModel L320-332 · loadNativeSpeechModelOnce L334-470 · NativeSpeechOptions L472-478
 - `nativeLanguage.test.ts` (19)
 - `nativeLanguage.ts` (22) — transcribe.cpp accepts a language only when it equals an entry of the GGUF's
   nativeSpeechLanguage L6-21

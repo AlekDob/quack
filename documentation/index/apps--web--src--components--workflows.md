@@ -8,34 +8,38 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/workflows/
 
-- `WorkflowDefinitionEditor.logic.test.ts` (50)
+- `WorkflowDefinitionEditor.logic.test.ts` (56)
 - `WorkflowDefinitionEditor.logic.ts` (24) — What a new version of the file on disk means for an editor holding `baseline`. A change that
   diskChange L5-16 · DiskChange L17-21 · staleAfterSave L22-23
-- `WorkflowDefinitionEditor.tsx` (576)
-  DefinitionEditor L31 · ProblemList L57-83 · Surface L85-328 · WorkflowDefinitionEditor L345-575
-- `WorkflowPane.browser.test.tsx` (103)
-- `WorkflowPane.tsx` (204)
-  WorkflowPane L33-187 · ReferenceTabLabel L189-203
+- `WorkflowDefinitionEditor.tsx` (588)
+  DefinitionEditor L31 · ProblemList L57-83 · Surface L85-344 · WorkflowDefinitionEditor L361-587
+- `WorkflowPane.browser.test.tsx` (163) — Only read for a non-null run; the other cases pass `runId={null}` and keep the real query.
+- `WorkflowPane.tsx` (207)
+  WorkflowPane L33-190 · ReferenceTabLabel L192-206
 - `WorkflowReferences.tsx` (205)
   Shown L22-27 · referenceGlyph L28-48 · WorkflowReferenceMark L50-55 · WorkflowReferenceChip L56-89 · useOpenReferencePage L101-153 · WorkflowReferencePanel L154-204
-- `WorkflowRunFeed.tsx` (2053)
-  WorkflowThreadTarget L86-91 · reportFailure L99-110 · useNowMs L111-115 · useRunNowMs L124-132 · RelativeLabel L134-136 · WorkflowChip L147-162 · WorkflowStateWord L171-189 · WorkflowRunFeed L215-640 · StepTone L642-644 · StepMark L665-744 · TimelineRow L745-869 · Rail L870-886 · BranchOut L887-902 · BranchBack L904-930 · WorkflowTimeline L931-1209 · WorkflowBeatRow L1211-1376 · FeedCard L1385-1406 · CardHead L1408-1433 · ResultLines L1435-1455 · Facts L1456-1473 · Note L1474-1489 · WorkflowQuickStepsCard L1491-1505 · WorkflowBeatCard L1507-1704 · WorkflowAgentCard L1706-1829 · WorkflowPauseCard L1831-1893 · WorkflowQuestionCard L1895-2052
-- `WorkflowRunsAbout.tsx` (59) — The workflow runs whose subject is `item`, on that item's own view.
+- `WorkflowRunFeed.tsx` (2025)
+  WorkflowThreadTarget L86-91 · reportFailure L99-110 · useNowMs L111-115 · useRunNowMs L124-132 · RelativeLabel L134-136 · WorkflowChip L147-162 · WorkflowStateWord L171-189 · WorkflowRunFeed L224-660 · StepTone L662-664 · StepMark L685-764 · TimelineRow L765-889 · Rail L890-906 · BranchOut L907-922 · BranchBack L924-950 · WorkflowTimeline L951-1197 · WorkflowBeatRow L1199-1364 · FeedCard L1373-1394 · CardHead L1396-1421 · ResultLines L1423-1443 · Facts L1444-1461 · Note L1462-1477 · WorkflowQuickStepsCard L1479-1493 · WorkflowBeatCard L1495-1687 · WorkflowAgentCard L1689-1810 · WorkflowPauseCard L1812-1872 · WorkflowQuestionCard L1874-2024
+- `WorkflowRunsAbout.tsx` (59) — The workflow runs about `item` or that touched it, on that item's own view.
   WorkflowRunsAbout L16-58
-- `WorkflowRunsView.browser.test.tsx` (1009)
-  setup L71-84 · desktop L181-186
-- `WorkflowRunsView.tsx` (521)
-  WorkflowsEmpty L62-84 · WorkflowRunsView L85-458 · subjectShows L459-466 · WorkflowRunListItem L467-520
+- `WorkflowRunsView.browser.test.tsx` (1143)
+  setup L71-85 · desktop L182-187
+- `WorkflowRunsView.tsx` (662)
+  getWorkflowsShortcutContext L66-76 · WorkflowsEmpty L97-119 · WorkflowRunsView L120-533 · WorkflowRunPanel L534-598 · subjectShows L599-606 · WorkflowRunListItem L607-661
 - `WorkflowThreadPane.tsx` (98)
   useOpenThreadPage L17-31 · WorkflowThreadTabLabel L32-44 · WorkflowThreadPane L45-64 · ConnectedWorkflowThreadPane L66-97
-- `WorkflowsPage.tsx` (343)
-  WorkflowsSearch L43-49 · WorkflowsPage L51-342
-- `useWorkflowEnvironmentIds.ts` (12) — The connected environments whose server has workflows turned on in Labs.
-  useWorkflowEnvironmentIds L7-11
+- `WorkflowsPage.browser.test.tsx` (143)
+- `WorkflowsPage.tsx` (460)
+  WorkflowsSearch L67-73 · WorkflowsPage L75-459
+- `useWorkflowEnvironmentIds.ts` (65)
+  useWorkflowEnvironmentIds L50-57 · useWorkflowsStarting L58-60 · readWorkflowEnvironmentIds L62-64
 - `useWorkflowThreadOpen.ts` (32) — How this client opens an agent's thread on `environmentId` from a run on `viaEnvironmentId`:
   useWorkflowThreadOpen L14-31
-- `workflowPane.logic.test.ts` (55)
-- `workflowPane.logic.ts` (111) — What is open beside a run: agent transcripts and the things the run touched, one tab each. It
-  WorkflowPaneTab L5-9 · WorkflowPaneState L11-17 · readTab L24-33 · readWorkflowPane L41-63 · activeWorkflowPaneIndex L64-67 · activeWorkflowPaneTab L69-71 · openWorkflowPaneTab L81-92 · closeWorkflowPaneTab L93-101 · toggleWorkflowPaneTab L102-110
-- `workflowsRouteSearch.test.ts` (65)
-  matchedSearch L11-64
+- `workflowPane.logic.test.ts` (88)
+- `workflowPane.logic.ts` (123) — What is open beside a run: agent transcripts and the things the run touched, one tab each. It
+  WorkflowPaneTab L7-11 · WorkflowPaneState L13-19 · readTab L28-42 · readWorkflowPane L50-75 · activeWorkflowPaneIndex L76-79 · activeWorkflowPaneTab L81-83 · openWorkflowPaneTab L93-104 · closeWorkflowPaneTab L105-113 · toggleWorkflowPaneTab L114-122
+- `workflowsRouteSearch.test.ts` (80)
+  matchedSearch L11-79
+- `workflowsStartup.logic.test.ts` (30)
+- `workflowsStartup.logic.ts` (20) — Whether an environment is still coming up for the first time since the app started, so nothing
+  environmentStarting L8-19

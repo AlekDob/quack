@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/voice-input/
 
-- `ComposerDictationControl.tsx` (469)
-  toolbarFlip L37-72 · ComposerDictationDraftContent L87-119 · ComposerDictationToolbar L121-146 · CompactVoiceWaveform L181-201 · DictationElapsedTime L239-252 · VoiceActionButton L254-321 · ComposerDictationError L323-350 · ComposerDictationStatus L352-390 · ComposerDictationCancelAction L392-407 · ComposerDictationPrimaryAction L409-439 · ComposerDictationStartAction L441-468
-- `GlobalVoiceInputControl.tsx` (253)
-  GlobalVoiceInputControl L37-68 · EdgeDictationPill L70-252
+- `ComposerDictationControl.tsx` (565)
+  toolbarFlip L48-83 · settled L85-101 · focusForScreenReader L116-128 · useDictationAccessibilityFocus L129-138 · ComposerDictationDraftContent L140-172 · ComposerDictationToolbar L174-223 · CompactVoiceWaveform L258-278 · DictationElapsedTime L316-329 · VoiceActionButton L331-407 · ComposerDictationError L409-436 · ComposerDictationStatus L438-476 · ComposerDictationCancelAction L478-493 · ComposerDictationPrimaryAction L495-530 · ComposerDictationStartAction L532-564
+- `GlobalVoiceInputControl.tsx` (248)
+  GlobalVoiceInputControl L37-68 · EdgeDictationPill L70-247
 - `VoiceInputProvider.test.ts` (109)
 - `VoiceInputProvider.tsx` (190)
   keepScreenAwake L50-55 · deviceMicrophoneOrder L57-60 · localVoiceTranscriberAtom L61-67 · voiceInputAtom L80-174 · useGlobalVoiceInput L176-189
@@ -35,8 +35,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   VoiceGrant L15 · readVoiceGrant L18-27 · writeVoiceGrant L29-42
 - `voiceInputMetering.ts` (14)
   VOICE_WAVEFORM_SAMPLE_COUNT L1 · normalizeVoiceInputDecibels L6-13
-- `voiceInputPresentation.ts` (75)
-  VoiceComposerPresentation L6-13 · resolveVoiceComposerPresentation L15-74
+- `voiceInputPresentation.ts` (73)
+  VoiceComposerPresentation L6-13 · resolveVoiceComposerPresentation L15-72
 - `voiceInputSession.test.ts` (406)
   createSession L28-405
 - `voiceInputSession.ts` (214)

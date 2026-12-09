@@ -12,13 +12,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `apply-web-brand-assets.ts` (73)
   applyWebBrandAssets L23-37 · applyWebBrandAssetsCommand L39-72
 - `aur-release.test.ts` (128)
-- `build-cli-archive.test.ts` (217)
-  NotaryReply L21-23 · stubSpawner L24-49
+- `build-cli-archive.test.ts` (221)
+  NotaryReply L21-23 · stubSpawner L24-53
 - `build-cli-archive.ts` (757) — Runtime archives must run without host Node, npm, or compilers.
   BuildPlatform L38 · BuildArch L39 · CliArchiveLinuxArm64PageError L66-73 · CliArchiveCommandFailedError L75-82 · CliArchiveInputMissingError L84-91 · cliArchivePlatformKey L93-96 · cliArchiveStem L98-100 · cliArchiveFileName L102-105 · CliArchiveNotarizationRejectedError L334-341 · signMacArchiveContents L415-483 · awaitCliNotarization L484-508
 - `build-desktop-artifact.test.ts` (2043) — @effect-diagnostics nodeBuiltinImport:off - Tests use Node's glob matcher to verify electron-builder exclusion
-  mockProcess L121-136
-- `build-desktop-artifact.ts` (4329) — @effect-diagnostics nodeBuiltinImport:off - Node's typed junction API avoids Windows symlink privileges while
+  mockProcess L121-137
+- `build-desktop-artifact.ts` (4328) — @effect-diagnostics nodeBuiltinImport:off - Node's typed junction API avoids Windows symlink privileges while
   WorkspaceConfig L78 · StageWorkspaceConfig L103-105 · readWorkspaceConfig L121-127 · DesktopBuildIconAssets L129-133 · PlatformConfig L135-139 · resolveResourceMonitorRustTargets L141-155 · resourceMonitorExecutableName L157-159 · BuildCliInput L179-192 · detectHostBuildPlatform L194-199 · MacPasskeySigningConfigurationResolutionError L210-227 · KeyringNativePackageMissingError L229-243 · ClerkPasskeyNativePackageMissingError L245-259 · UnsupportedHostBuildPlatformError L261-270 · UnsupportedDesktopBuildArchitectureError L272-283 · InvalidMockUpdateServerPortError L291-310 · DesktopBuildManifestRestoreError L312-319 · BuildCommandFailedError L321-339 · LINUX_DESKTOP_BUILD_PREREQUISITES L341-352 · LinuxDesktopBuildPrerequisitesMissingError L354-390 · MacDesktopBuildPrerequisitesMissingError L401-426 · WindowsDesktopBuildPrerequisitesMissingError L438-463 · ResourceMonitorBuildOutputMissingError L465-477 · LinuxBrowserSecretHostError L485-492 · DesktopIconSourceMissingError L494-504 · DesktopDmgBackgroundSourceMissingError L506-516 · BundledClientAssetsMissingError L518-530 · UnsupportedDesktopBuildPlatformError L532-541 · DesktopBuildDependencyResolutionError L554-565 · MissingServerProductionDependenciesError L567-576 · DesktopBuildInputArtifact L584 · +113 more
 - `build-npm-launcher.test.ts` (496) — @effect-diagnostics nodeBuiltinImport:off - Serves a fake GitHub Release over real HTTP to the published launc
 - `build-npm-launcher.ts` (132) — GitHub archives avoid npm scanning delays; output <output-dir>/t3/ and publishable t3.tgz.
@@ -27,33 +27,35 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fixture L10-122
 - `check-changed-command.ts` (20) — @effect-diagnostics nodeBuiltinImport:off
   vitePlusCommand L4-19
-- `check-changed.test.ts` (532) — @effect-diagnostics nodeBuiltinImport:off
-  fixture L266-301 · launcherFixture L370-531
-- `check-changed.ts` (660) — @effect-diagnostics nodeBuiltinImport:off - hashes inputs with node:crypto and sizes the budget with node:os.
-  defaultConcurrency L48-49 · Outcome L51 · Step L53-63 · runSteps L64-103 · git L127-149 · gitLines L150-153 · ignoredCheckInputs L159-192 · comparisonBase L194-223 · splitTests L228-234 · docReaderTests L253-256 · checkChangedCommand L621-659
+- `check-changed.test.ts` (540) — @effect-diagnostics nodeBuiltinImport:off
+  fixture L285-320 · launcherFixture L389-539
+- `check-changed.ts` (635) — @effect-diagnostics nodeBuiltinImport:off - hashes inputs with node:crypto and sizes the budget with node:os.
+  defaultConcurrency L48-49 · Outcome L51 · Step L53-63 · runSteps L64-103 · git L117-139 · gitLines L140-143 · ignoredCheckInputs L149-182 · comparisonBase L184-213 · splitTests L218-224 · docReaderTests L243-246 · checkChangedCommand L596-634
 - `convert-device-model.py` (109) — Run with Blender 4.5.9:
-- `dev-runner.test.ts` (1057) — @effect-diagnostics nodeBuiltinImport:off - builds real worktree layouts on disk.
-  mockProcess L43-62
+- `dev-runner.test.ts` (1063) — @effect-diagnostics nodeBuiltinImport:off - builds real worktree layouts on disk.
+  mockProcess L43-64
 - `dev-runner.ts` (1110)
   isProxiableBindHost L50-62 · sharedBackendTargetHost L64-69 · DEFAULT_T3_HOME L71-73 · DevMode L99-100 · PortAvailabilityCheck L101-104 · isBrowserAllowedPort L108-110 · DevRunnerConfigurationError L112-122 · DevRunnerInvalidPortOffsetError L124-135 · DevRunnerPortExhaustedError L137-151 · DevRunnerProcessError L153-167 · DevRunnerProcessExitError L169-182 · DevRunnerHostNotProxiableError L184-194 · DevRunnerBuiltNeedsShareError L196-205 · resolveOffset L227-271 · CreateDevRunnerEnvInput L292-304 · createDevRunnerEnv L306-425 · portPairForOffset L427-435 · checkPortAvailabilityOnHosts L437-451 · devPortProbeHosts L453-462 · FindFirstAvailableOffsetInput L493-498 · findFirstAvailableOffset L500-558 · ResolveModePortOffsetsInput L560-566 · resolveModePortOffsets L568-622 · DevRunnerCliInput L742-757 · runDevRunnerWithInput L759-998
 - `e2e.config.ts` (209) — Scenarios: e2e tests that run against the real dev stack. See docs/internals/15_testing.md#scenarios.
   APP_DIR L49-50 · T3_HOME L51 · MOBILE_T3_HOME L52 · MOBILE L53
-- `export-android-icons.ts` (213) — Android masks a 72dp safe area inside 108dp; full-bleed backgrounds and a separate wordmark avoid double silho
+- `export-android-icons.ts` (215) — Android masks a 72dp safe area inside 108dp; full-bleed backgrounds and a separate wordmark avoid double silho
   IconVariant L14 · AndroidIconRenderError L25-28
 - `export-brand-icons.ts` (793)
   IconPlatform L44 · VariantOutputs L46-57 · IconVariant L59-63 · IconComposerTool L65-70 · CommandResult L72-76 · IconExportFileSystemError L78-99 · IconExportProcessError L101-113 · IconExportCommandFailedError L115-130 · IconExportToolResolutionError L132-151 · IconExportSourceMissingError L153-162 · IconExportRenditionError L164-182 · IconExportEncodingError L184-194 · IconExportAssetsStaleError L196-205 · exportBrandIcons L702-770 · exportBrandIconsCommand L772-792
 - `generate-release-notes.test.ts` (108)
 - `generate-release-notes.ts` (394)
   EmptyReleaseRangeError L33-36 · ReleaseCommit L38-41 · PullRequest L56 · formatReleaseSummary L92-122 · isReleaseNoteCommit L130-135 · trimPullRequestBody L136-145 · buildSummaryInput L147-166 · countContributors L167-193 · buildReleaseHeader L194-199 · assembleReleaseNotes L200-203 · readReleaseHighlights L288-297
-- `i18n-check.ts` (87) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off - A one-shot CI check; synchronous Node APIs keep
-  Catalog L20
+- `i18n-check.ts` (33) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off - A one-shot CI check; synchronous Node APIs keep
 - `i18n-untranslated.ts` (42) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off - a synchronous wrapper around one lint run.
-- `install.sh` (402) — Installs the T3 Code CLI from a GitHub Release archive. Needs only sh, tar,
-- `install.test.ts` (635) — @effect-diagnostics nodeBuiltinImport:off - Drives the real shell installer against a local GitHub fixture.
-  installOver L193-634
+- `install.sh` (403) — Installs the T3 Code CLI from a GitHub Release archive. Needs only sh, tar,
+- `install.test.ts` (655) — @effect-diagnostics nodeBuiltinImport:off - Drives the real shell installer against a local GitHub fixture.
+  installOver L193-654
+- `knip-check.test.ts` (84) — @effect-diagnostics nodeBuiltinImport:off - Runs the real Knip CLI against a disposable on-disk project.
+- `knip-check.ts` (197) — Runs CI's unused-code check as one cached Knip pass: files and dependencies
+  knipCheck L120-178
 - `knip-schemas.test.ts` (152) — @effect-diagnostics nodeBuiltinImport:off - Runs the real Knip CLI against a disposable on-disk project.
-- `knip-schemas.ts` (182) — @effect-diagnostics nodeBuiltinImport:off - Knip and the TypeScript compiler host use synchronous Node paths.
-  Project L13-21 · findSchemas L25-108
+- `knip-schemas.ts` (341) — @effect-diagnostics nodeBuiltinImport:off - Knip and the TypeScript compiler host use synchronous Node paths.
+  Project L19-27 · findSchemas L36-125
 - `linux-after-pack.test.ts` (44) — @effect-diagnostics nodeBuiltinImport:off - Applies real file modes in a temporary app folder.
 - `linux-after-pack.ts` (50) — @effect-diagnostics nodeBuiltinImport:off
   AfterPackContext L11-21 · afterPack L22-40 · removeSharedWriteAccess L41-49
@@ -67,8 +69,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `merge-update-manifests.test.ts` (195)
 - `merge-update-manifests.ts` (113)
   UpdateManifestPlatform L20 · getPlatformLabel L22-24 · parsePlatformUpdateManifest L26-32 · mergePlatformUpdateManifests L34-40 · serializePlatformUpdateManifest L42-49 · mergeUpdateManifestFiles L51-77 · mergeUpdateManifestsCommand L79-112
-- `mobile-audit.ts` (472)
-  MobileAuditError L38-49
+- `mobile-audit.test.ts` (43)
+- `mobile-audit.ts` (484)
+  MobileAuditError L38-49 · runCompare L249-349
 - `mobile-behavior.ts` (185) — @effect-diagnostics nodeBuiltinImport:off globalDate:off - Host-side device automation uses Node subprocess an
   Target L31 · TargetRun L35-39 · runTarget L41-110 · main L112-184
 - `mobile-e2e.ts` (349) — @effect-diagnostics nodeBuiltinImport:off globalDate:off - Host-side device automation uses Node subprocess an
@@ -106,7 +109,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   copyWorkspaceManifestFixture L64-84 · writeMacManifestFixtures L86-126 · writeWindowsManifestFixtures L128-171 · writeWindowsBuilderDebugFixtures L173-194 · assertContains L195-199 · assertExists L201-205 · assertPackageVersion L207-215 · assertMissing L217-221
 - `resolve-nightly-release.ts` (238)
   NightlyReleaseMetadata L14-20 · InvalidDesktopPackageVersionError L32-41 · NightlyReleaseDesktopPackageError L43-54 · NightlyReleaseGitHubOutputConfigError L56-65 · NightlyReleaseGitHubOutputAppendError L67-77 · resolveNightlyBaseVersion L86 · resolveNightlyTargetVersion L88-97 · PrereleaseChannel L99 · PrereleaseChannel L100 · resolveNightlyReleaseMetadata L107-123 · readDesktopBaseVersion L125-153 · writeNightlyReleaseOutput L155-193
-- `resolve-previous-release-tag.test.ts` (46)
+- `resolve-previous-release-tag.test.ts` (54)
 - `resolve-previous-release-tag.ts` (364)
   ReleaseChannel L15 · InvalidReleaseTagError L17-27 · ReleaseTagListProcessError L37-48 · ReleaseTagListProcessExitError L50-62 · PreviousReleaseTagGitHubOutputConfigError L64-73 · PreviousReleaseTagGitHubOutputAppendError L75-85 · StableVersion L87-92 · NightlyVersion L94-100 · resolvePreviousReleaseTag L195-227 · listGitTags L238-303 · writePreviousReleaseTagOutput L305-334
 - `seed-issue-21397.py` (113) — python3 scripts/seed-issue-21397.py --home NEW_DIR [matching|absent|unrelated] [--now [ISO]] [--source DB].

@@ -16,12 +16,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeFakeClaudeBinary L34-55 · withFakeClaudeEnv L57-118
 - `ClaudeTextGeneration.ts` (500)
   investigationSettings L66-78 · claudeErrorResult L112-126 · makeClaudeTextGeneration L128-499
-- `CodexTextGeneration.test.ts` (937)
-  FakeCodexInput L46-64 · makeFakeCodexBinary L66-204 · withFakeCodexEnv L206-656
-- `CodexTextGeneration.ts` (440)
-  makeCodexTextGeneration L68-439
-- `GrokTextGeneration.test.ts` (146) — @effect-diagnostics nodeBuiltinImport:off
-  makeAcpGrokWrapper L31-41 · withFakeAcpGrok L43-59 · readJsonRpcRequests L61-145
+- `CodexTextGeneration.test.ts` (985)
+  FakeCodexInput L46-64 · makeFakeCodexBinary L66-204 · withFakeCodexEnv L206-704
+- `CodexTextGeneration.ts` (469)
+  CodexTextGenerationSnapshot L69-70 · makeCodexTextGeneration L92-468
 - `OpenCode2TextGeneration.fixture.ts` (366) — The free tier refuses deny-all sessions.
   OPENCODE2_TITLE_GENERATION L4-365
 - `OpenCode2TextGeneration.test.ts` (225)

@@ -8,14 +8,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/promptLinks/
 
-- `HostedPromptLinkLanding.tsx` (209)
-  LinkSummary L27-32 · summarize L34-100 · useHostedPromptLinkLanding L102-128 · HostedPromptLinkLanding L130-208
-- `NewThreadLinkView.tsx` (482)
-  LinkState L56-64 · LinkLaunch L66-73 · PullRequestThreadLookup L77-84 · NewThreadLinkView L107-412 · PullRequestLinkCheckout L413-458 · LinkPage L460-481
+- `HostedPromptLinkLanding.tsx` (206)
+  LinkSummary L27-32 · summarize L34-94 · useHostedPromptLinkLanding L96-122 · HostedPromptLinkLanding L124-205
+- `NewThreadLinkView.tsx` (467)
+  LinkState L56-64 · LinkLaunch L66-73 · PullRequestThreadLookup L77-84 · NewThreadLinkView L107-399 · PullRequestLinkCheckout L400-443 · LinkPage L445-466
 - `ThreadLinkPrompt.tsx` (54)
   ThreadLinkPrompt L15-53
-- `copyPromptLink.test.ts` (38)
-- `copyPromptLink.ts` (94)
-  promptLinkFor L29-40 · promptLinkRepositoryOf L42-51 · composerPromptLink L53-79 · copyPromptLink L81-93
-- `linkedPrompt.ts` (57)
-  warnAboutHiddenCharacters L9-22 · placeLinkedPrompt L24-56
+- `copyPromptLink.test.ts` (53)
+- `copyPromptLink.ts` (96)
+  promptLinkFor L30-42 · promptLinkRepositoryOf L44-53 · composerPromptLink L55-81 · copyPromptLink L83-95
+- `linkedPrompt.ts` (60)
+  warnAboutHiddenCharacters L9-25 · placeLinkedPrompt L27-59

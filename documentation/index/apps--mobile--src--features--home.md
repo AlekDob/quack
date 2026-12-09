@@ -15,16 +15,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AndroidHomeFab.tsx` (2)
 - `FabScrollContext.ts` (14) — The New thread FAB's top edge, so the undo toast can sit above it instead of covering it.
   FabScrollContext L4-6 · useFabScroll L8-12 · FabTopContext L13
-- `HomeRouteScreen.tsx` (256)
-  HomeRouteScreen L49-255
-- `HomeScreen.tsx` (884)
-  HomeScreenProps L117-168 · HomeTopContentSpacer L175-177 · HomeScrollView L179-200 · renderHomeScrollView L202-205 · HomeScreen L207-883
-- `HostPressurePill.tsx` (408)
-  GT L36 · OpenThread L37-40 · Strained L41-54 · HostPressurePill L55-130 · Details L132-170 · HideOption L171-186 · machinesTitle L191-203 · kindTitle L205-221 · kindExplanation L222-240 · SingleMachineDetails L242-268 · MachinesDetails L269-308 · AgentRows L310-322 · HostPressureAgentRow L324-407
+- `HomeRouteScreen.tsx` (264)
+  HomeRouteScreen L51-263
+- `HomeScreen.tsx` (893)
+  HomeScreenProps L121-172 · HomeTopContentSpacer L179-181 · HomeScrollView L183-204 · renderHomeScrollView L206-209 · HomeScreen L211-892
+- `HostPressurePill.tsx` (403)
+  GT L36 · OpenThread L37-40 · Strained L41-54 · HostPressurePill L55-130 · Details L132-170 · HideOption L171-186 · machinesTitle L191-203 · kindTitle L205-221 · kindExplanation L222-235 · SingleMachineDetails L237-263 · MachinesDetails L264-303 · AgentRows L305-317 · HostPressureAgentRow L319-402
 - `ThreadListFilters.tsx` (106)
   ThreadListFilters L11-105
-- `ThreadSelectionToolbar.tsx` (149)
-  ThreadSelectionToolbar L43-148
+- `ThreadSelectionToolbar.tsx` (152)
+  ThreadSelectionToolbar L43-151
 - `ThreadUndoNotice.tsx` (124)
   ThreadUndoNotice L28-123
 - `WorkspaceConnectionTitle.tsx` (159)
@@ -38,8 +38,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `home-launch-splash.test.ts` (71)
 - `home-launch-splash.ts` (76) — Whether the launch splash still waits for Home's list. A list holds the splash while it
   createLaunchSplashHomeRows L7-51 · holdLaunchSplashForHomeRows L55 · settleLaunchSplashHomeRows L56 · launchSplashHomeRowsPending L57 · useLaunchSplashHomeRowsPending L59-66 · splashCanHide L67-75
-- `home-list-filter-menu.test.ts` (36)
-  environment L7-35
+- `home-list-filter-menu.test.ts` (51)
+  environment L8-50
 - `home-list-filter-menu.ts` (91)
   HomeListFilterMenuEnvironment L11-14 · homeListFilterEnvironments L16-27 · HomeListFilterMenuProject L29-32 · buildHomeListFilterMenuItems L34-90
 - `home-list-options.test.tsx` (52)
@@ -54,8 +54,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeProject L12-24 · makeThread L26-225
 - `homeThreadList.ts` (179)
   HomeProjectSortOrder L27 · HomeProjectScope L29-37 · getProjectSortTimestamp L39-48 · buildHomeProjectScopes L50-84 · resolveHomeProjectFilterScope L85-100 · findHomeProjectScope L102-118 · sortHomeProjectScopes L120-178
-- `hostPressureAgentUsage.ts` (16) — Memory or cores, whichever the server ranked agents by.
-  hostPressureAgentUsage L7-15
+- `hostPressureAgentUsage.ts` (22) — Memory or cores, whichever the server ranked agents by.
+  hostPressureAgentUsage L7-21
 - `projects-in-sidebar-order.ts` (60)
   ProjectOrder L11-15 · useProjectsInSidebarOrder L53-59
 - `swipe-row-activation.test.ts` (41)
@@ -69,19 +69,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-selection.test.ts` (89)
 - `thread-selection.ts` (76) — Quack: the thread list's Mail-style Edit mode. `visible` is the list's rows, for Select All.
   ThreadSelection L7-10 · ThreadBulkAction L12 · threadSelectionKey L14-16 · toggleThreadSelection L18-22 · allThreadsSelected L24-31 · toggleAllThreads L32-41 · syncThreadSelection L42-49 · selectedThreads L51-55 · threadAllowsBulkAction L56-67 · planThreadBulkAction L69-75
-- `thread-swipe-actions.tsx` (1018)
-  ThreadSwipeAction L71-84 · ThreadSwipeSecondaryAction L86-88 · swipeActionsWidth L90-92 · fullActionStackHeight L94-100 · closingMenu L102-115 · resolveSecondaryAction L117-149 · SwipeableScrollGateProvider L155-169 · useSwipeableScrollGate L170-241 · ThreadSwipeableProps L243-268 · ThreadSwipeable L272-634 · SwipeActionSlot L636-660 · SwipeActionButton L662-894 · ThreadSwipeActions L896-973 · ThreadLeadingSwipeAction L975-1017
+- `thread-swipe-actions.tsx` (1047)
+  ThreadSwipeAction L72-85 · ThreadSwipeSecondaryAction L87-89 · swipeActionsWidth L91-93 · fullActionStackHeight L95-101 · closingMenu L103-116 · resolveSecondaryAction L118-150 · SwipeableScrollGateProvider L156-170 · useSwipeableScrollGate L171-270 · ThreadSwipeableProps L272-297 · ThreadSwipeable L301-663 · SwipeActionSlot L665-689 · SwipeActionButton L691-923 · ThreadSwipeActions L925-1002 · ThreadLeadingSwipeAction L1004-1046
 - `thread-undo-notice.ts` (57)
   UndoNotice L4-8 · notify L14-16 · readThreadUndoNotice L18-20 · dismissThreadUndoNotice L22-32 · showThreadUndoNotice L34-47 · useThreadUndoNotice L49-56
 - `threadArchive.ts` (9)
   threadCanArchive L6-8
-- `usePendingTaskListActions.ts` (119)
-  usePendingTaskListActions L19-118
-- `useThreadListActions.test.ts` (703)
+- `usePendingTaskListActions.ts` (117)
+  usePendingTaskListActions L19-116
+- `useThreadListActions.test.ts` (719)
   makeThread L206-215
-- `useThreadListActions.ts` (911)
-  environmentConfigLoaded L47-49 · environmentSupportsAutoSettleOptOut L51-58 · ThreadListAction L60 · actionFailureMessage L70-76 · selectionHaptic L78-80 · actionFailureTitle L82-93 · checkThreadOperationPermission L94-114 · liveThread L115-121 · useThreadActionExecutor L123-225 · confirmThreadDeletion L226-246 · useThreadListActions L248-891 · useArchivedThreadListActions L893-910
+- `useThreadListActions.ts` (912)
+  environmentConfigLoaded L47-49 · environmentSupportsAutoSettleOptOut L51-58 · ThreadListAction L60 · actionFailureMessage L70-76 · selectionHaptic L78-80 · actionFailureTitle L82-93 · checkThreadOperationPermission L94-114 · liveThread L115-121 · useThreadActionExecutor L123-225 · confirmThreadDeletion L226-244 · useThreadListActions L246-892 · useArchivedThreadListActions L894-911
 - `workspace-connection-status.test.ts` (82)
   workspaceState L6-81
-- `workspace-connection-status.ts` (68)
-  WorkspaceConnectionStatusPresentation L7-10 · shouldShowWorkspaceConnectionStatus L12-21 · workspaceConnectionStatusLabel L23-53 · workspaceConnectionStatusPresentation L55-67
+- `workspace-connection-status.ts` (69)
+  WorkspaceConnectionStatusPresentation L7-10 · shouldShowWorkspaceConnectionStatus L12-21 · workspaceConnectionStatusLabel L23-54 · workspaceConnectionStatusPresentation L56-68

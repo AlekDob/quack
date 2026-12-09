@@ -10,15 +10,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `CloudEnvironmentConnectList.browser.test.tsx` (111)
   discovered L34-53 · saved L55-63 · setup L69-110
-- `CloudEnvironmentConnectList.tsx` (541)
-  discoveredCompatibilityError L52-57 · SavedCloudEnvironmentConnection L59-65 · RemoteEnvironmentRowsSkeleton L67-79 · CloudEnvironmentConnectRows L81-540
+- `CloudEnvironmentConnectList.tsx` (537)
+  discoveredCompatibilityError L52-57 · SavedCloudEnvironmentConnection L59-65 · RemoteEnvironmentRowsSkeleton L67-79 · CloudEnvironmentConnectRows L81-536
 - `ConnectCliAuthSurface.tsx` (106)
   ConnectCliAuthorizeSurface L24-105
-- `ConnectOnboardingDialog.tsx` (478)
-  ConnectOnboardingDialog L52-56 · OnboardingStep L58 · canPublishOnEnvironment L62-69 · ConfiguredConnectOnboardingDialog L71-334 · PublishStep L341-407 · OnboardingTunnelLimitAlert L409-422 · OnboardingToggleRow L424-451 · DevicesStep L453-477
-- `RelayClientInstallDialog.tsx` (137)
-  RelayClientInstallDialog L36-136
-- `TunnelUsage.tsx` (152) — Above this, one slot per tunnel is too thin to read, so the bar fills instead.
-  T3CHAT_SUBSCRIPTION_URL L16-18 · tunnelUpgradeCopy L19-44 · TunnelUsageMeterSkeleton L45-56 · TunnelUsageMeter L57-107 · TunnelLimitAlert L108-151
+- `ConnectOnboardingDialog.tsx` (472)
+  ConnectOnboardingDialog L52-56 · OnboardingStep L58 · canPublishOnEnvironment L62-69 · ConfiguredConnectOnboardingDialog L71-334 · PublishStep L341-401 · OnboardingTunnelLimitAlert L403-416 · OnboardingToggleRow L418-445 · DevicesStep L447-471
+- `RelayClientInstallDialog.tsx` (132)
+  RelayClientInstallDialog L36-131
+- `TunnelUsage.tsx` (146) — Above this, one slot per tunnel is too thin to read, so the bar fills instead.
+  T3CHAT_SUBSCRIPTION_URL L16-18 · tunnelUpgradeCopy L19-38 · TunnelUsageMeterSkeleton L39-50 · TunnelUsageMeter L51-101 · TunnelLimitAlert L102-145
 - `cloudEnvironmentConnectionPresentation.ts` (67) — Components pass `useMessages()` so the label follows a language switch.
   SavedCloudEnvironmentConnectionPresentation L9-15 · presentSavedCloudEnvironmentConnection L16-66

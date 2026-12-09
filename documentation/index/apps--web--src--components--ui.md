@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `alert-dialog.tsx` (166)
   AlertDialog L17-23 · AlertDialogBackdrop L27-36 · AlertDialogViewport L38-49 · AlertDialogPopup L51-88 · AlertDialogHeader L90-101 · AlertDialogFooter L103-122 · AlertDialogTitle L124-132 · AlertDialogDescription L134-145 · AlertDialogClose L147-165
-- `alert.tsx` (152)
-  alertChildSlot L31-48 · Alert L50-127 · AlertTitle L129-131 · AlertDescription L133-141 · AlertAction L143-151
+- `alert.tsx` (158)
+  alertChildSlot L36-53 · Alert L55-133 · AlertTitle L135-137 · AlertDescription L139-147 · AlertAction L149-157
 - `anchoredCopyToast.ts` (20)
   ANCHORED_COPY_TOAST_TIMEOUT_MS L7 · showAnchoredCopyErrorToast L9-19
 - `autocomplete.tsx` (269)
@@ -28,17 +28,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CheckboxVariant L16 · Checkbox L18-73 · CheckboxMark L74-109
 - `closing-positioner.tsx` (19)
   Placement L5 · ClosingPositioner L7-14 · renderClosingPositioner L16-18
-- `collapsible-section-header.tsx` (55)
-  CollapsibleSectionHeader L11-48 · SectionHeaderStatus L50-54
+- `collapsible-section-header.tsx` (61)
+  CollapsibleSectionHeader L14-54 · SectionHeaderStatus L56-60
 - `collapsible.tsx` (44)
   Collapsible L5-7 · CollapsibleTrigger L9-17 · CollapsiblePanel L19-43
-- `color-picker.tsx` (239)
-  clamp L14-16 · useColorDrag L18-52 · ColorControlProps L54-60 · ColorSaturationValuePlane L62-181 · ColorHueSlider L183-238
+- `color-picker.tsx` (240)
+  clamp L14-16 · useColorDrag L18-53 · ColorControlProps L55-61 · ColorSaturationValuePlane L63-182 · ColorHueSlider L184-239
 - `combobox.browser.test.tsx` (82)
 - `combobox.tsx` (300)
   Combobox L18-31 · ComboboxInput L33-109 · ComboboxSearchInput L111-129 · ComboboxTrigger L131-137 · ComboboxPopup L139-191 · ComboboxItem L193-222 · ComboboxEmpty L224-235 · ComboboxList L237-256 · ComboboxListVirtualized L257-265 · ComboboxClear L267-269 · ComboboxStatus L271-282
-- `command.tsx` (278)
-  CommandDialogTrigger L26-28 · CommandDialogBackdrop L30-38 · CommandDialogViewport L40-59 · CloseOpenPopups L60-64 · CommandDialogPopup L66-97 · Command L99-113 · CommandInput L115-135 · CommandList L137-145 · CommandListVirtualized L147-158 · CommandListHeading L160-167 · CommandPanel L169-179 · CommandGroup L181-183 · CommandGroupLabel L185-192 · CommandCollection L194-198 · CommandItem L199-218 · CommandShortcut L220-231 · CommandFooter L233-244 · CommandFooterAction L246-277
+- `command.tsx` (318)
+  CommandDialogTrigger L26-28 · CommandDialogBackdrop L30-38 · CommandDialogViewport L40-57 · CloseOpenPopups L65-75 · CommandDialogPopup L77-137 · Command L139-153 · CommandInput L155-175 · CommandList L177-185 · CommandListVirtualized L187-198 · CommandListHeading L200-207 · CommandPanel L209-219 · CommandGroup L221-223 · CommandGroupLabel L225-232 · CommandCollection L234-238 · CommandItem L239-258 · CommandShortcut L260-271 · CommandFooter L273-284 · CommandFooterAction L286-317
 - `dialog-styles.ts` (23)
 - `dialog.browser.test.tsx` (109)
 - `dialog.tsx` (285)
@@ -59,20 +59,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Kbd L5-26 · KbdGroup L28-38
 - `label.tsx` (23)
   Label L6-22
-- `menu.tsx` (427)
-  Menu L12-19 · MenuTrigger L21-27 · MenuPopup L29-86 · MenuSearchInput L87-124 · MenuGroup L126-128 · MenuItem L130-161 · MenuItemLabel L163-174 · MenuCheckboxItem L176-234 · MenuRadioGroup L236-238 · MenuRadioItem L240-260 · MenuRadioItemIndicator L262-277 · MenuGroupLabel L279-297 · MenuSeparator L299-307 · MenuShortcut L309-323 · MenuItemDetail L324-332 · MenuSub L334-336 · MenuSubTrigger L338-365 · MenuSubPopup L367-426
+- `menu.tsx` (432)
+  Menu L12-19 · MenuTrigger L21-27 · MenuPopup L29-86 · MenuSearchInput L87-129 · MenuGroup L131-133 · MenuItem L135-166 · MenuItemLabel L168-179 · MenuCheckboxItem L181-239 · MenuRadioGroup L241-243 · MenuRadioItem L245-265 · MenuRadioItemIndicator L267-282 · MenuGroupLabel L284-302 · MenuSeparator L304-312 · MenuShortcut L314-328 · MenuItemDetail L329-337 · MenuSub L339-341 · MenuSubTrigger L343-370 · MenuSubPopup L372-431
 - `middle-truncate.browser.test.tsx` (70)
-- `middle-truncate.test.ts` (37)
-- `middle-truncate.tsx` (168)
-  MiddleTruncate L6-65 · scheduleFit L68-75 · fitPendingHeads L76-90 · measureSlack L92-115 · collapseSegments L116-121 · splitForMiddleTruncate L128-167
+- `middle-truncate.test.ts` (63)
+- `middle-truncate.tsx` (190)
+  MiddleTruncate L6-65 · scheduleFit L68-75 · fitPendingHeads L76-90 · measureSlack L92-115 · collapseSegments L116-121 · splitForMiddleTruncate L132-189
 - `number-field.tsx` (96)
   NumberField L6-25 · NumberFieldGroup L27-41 · NumberFieldDecrement L43-59 · NumberFieldIncrement L61-77 · NumberFieldInput L79-95
 - `open-popups.tsx` (41) — One entry per mounted popup; a submenu's popup shares its root menu's actions.
   PopupActionsRef L3-5 · closeOpenPopups L13-17 · usePopupActionsRef L18-23 · PopupActionsProvider L25-27 · OpenPopupRegistration L28-40
 - `panel-tab-close-button.tsx` (36)
   PanelTabCloseButtonProps L5-10 · PanelTabCloseButton L12-35
-- `popover.tsx` (167)
-  Popover L10-17 · PopoverTrigger L19-25 · PopoverPopup L40-142 · PopoverClose L144-146 · PopoverTitle L148-166
+- `picker-row-content.tsx` (41)
+  PickerRowContent L5-40
+- `popover.tsx` (169)
+  Popover L10-17 · PopoverTrigger L19-25 · PopoverPopup L40-144 · PopoverClose L146-148 · PopoverTitle L150-168
 - `preview-card.tsx` (45)
   PreviewCardTrigger L7-9 · PreviewCardPopup L11-44
 - `qr-code.tsx` (82)
@@ -88,8 +90,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Select L11-20 · SelectTrigger L48-69 · SelectButton L71-96 · SelectValue L98-106 · SelectPopup L108-176 · SelectItem L178-203 · SelectGroup L205-207 · SelectGroupLabel L209-229
 - `separator.tsx` (20)
   Separator L5-19
-- `shared-tooltip.tsx` (417)
-  SharedTooltipContent L27-37 · SharedTooltipState L39-43 · HoveredTrigger L45-48 · SharedTooltipApi L50-61 · setAriaDescribedBy L63-72 · createPositionAnchor L74-87 · SharedTooltipProvider L95-268 · SharedTooltipTriggerProps L270-281 · useSharedTooltip L282-328 · Handlers L330-332 · withSharedTooltip L333-356 · renderedDisabled L357-363 · SharedTooltipTrigger L364-416
+- `shared-tooltip.tsx` (439)
+  SharedTooltipContent L33-43 · SharedTooltipState L45-51 · HoveredTrigger L53-56 · SharedTooltipApi L58-69 · setAriaDescribedBy L71-83 · isLikePlacement L84-86 · createPositionAnchor L88-101 · SharedTooltipProvider L109-285 · SharedTooltipTriggerProps L287-298 · useSharedTooltip L299-350 · Handlers L352-354 · withSharedTooltip L355-378 · renderedDisabled L379-385 · SharedTooltipTrigger L386-438
 - `sheet.tsx` (175)
   Sheet L9-15 · SheetBackdrop L19-30 · SheetViewport L32-56 · SheetPopup L58-129 · SheetHeader L131-142 · SheetTitle L144-152 · SheetDescription L154-174
 - `sidebar.browser.test.tsx` (324)
@@ -110,20 +112,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Table L5-15 · TableHeader L17-19 · TableBody L21-29 · TableRow L31-42 · TableHead L44-55 · TableCell L57-67
 - `textarea.tsx` (61)
   TextareaProps L7-10 · Textarea L12-60
-- `toast.browser.test.tsx` (35)
+- `toast.browser.test.tsx` (70)
 - `toast.logic.ts` (116) — Base UI updates omit undefined; clear actions with defined actionProps and empty children, treated as
   hasVisibleToastAction L5-14 · shouldHideCollapsedToastContent L16-22 · ToastWithHeight L24-26 · ToastWithTransitionStatus L28-30 · ToastWithLayoutProps L32 · VisibleToastLayoutItem L34-38 · buildVisibleToastLayout L40-86 · normalizeToastHeight L88-90 · shouldRenderThreadScopedToast L92-115
-- `toast.tsx` (836)
-  ThreadToastData L39-72 · BaseToastManager L74 · ToastManagerListener L75 · ToastManagerEvent L76-82 · createBufferedToastManager L83-104 · ToastId L108 · errorDescriptionClampClass L120-128 · handleToastDismissClick L137-144 · CopyErrorButton L146-173 · ToastExpandableSection L178-208 · ToastDescriptionAndExpandable L210-300 · ToastIconComponent L302 · ToastBodyDescriptor L304-312 · deriveToastBodyDescriptor L314-348 · ToastBodyContentProps L350-355 · ToastBodyContent L357-451 · ToastPosition L453-459 · ToastProviderProps L461-463 · useActiveThreadRefFromRoute L465-481 · ThreadToastVisibleAutoDismiss L483-560 · ToastProvider L562-569 · Toasts L571-720 · AnchoredToastProvider L722-729 · AnchoredToasts L731-835
+- `toast.tsx` (846)
+  ThreadToastData L39-72 · BaseToastManager L74 · ToastManagerListener L75 · ToastManagerEvent L76-82 · createBufferedToastManager L83-104 · ToastId L108 · errorDescriptionClampClass L120-128 · handleToastDismissClick L137-144 · CopyErrorButton L146-173 · ToastExpandableSection L178-208 · ToastDescriptionAndExpandable L210-300 · ToastIconComponent L302 · ToastBodyDescriptor L304-312 · deriveToastBodyDescriptor L314-348 · ToastBodyContentProps L350-355 · ToastBodyContent L357-451 · ToastPosition L453-459 · ToastProviderProps L461-463 · useActiveThreadRefFromRoute L465-481 · ThreadToastVisibleAutoDismiss L483-560 · ToastProvider L570-577 · Toasts L579-729 · AnchoredToastProvider L731-738 · AnchoredToasts L740-845
 - `toastHelpers.ts` (51)
   StackedThreadToastOptions L6-15 · stackedThreadToast L17-50
 - `toggle-group.tsx` (79)
   ToggleGroup L14-50 · Toggle L52-78
 - `toggle.tsx` (54)
   Toggle L38-53
-- `tooltip.browser.test.tsx` (345)
-  TimelineAction L17-344
-- `tooltip.tsx` (187) — Base UI's default, restated because a padding object zeroes the sides it omits.
-  TooltipActionsRef L20-22 · createTooltipHoverTracker L23-43 · TooltipHoverTracker L45 · TooltipScrollDismissArea L52-69 · Tooltip L71-91 · TooltipTrigger L93-110 · TooltipPositioner L112-132 · TooltipPopup L134-176
-- `wizard.tsx` (166)
-  WizardPopup L10-24 · WizardHeader L26-45 · WizardFooter L47-64 · WizardSteps L66-143 · WizardPanel L145-165
+- `tooltip.browser.test.tsx` (435)
+  TimelineAction L17-223 · positionTransitions L225-434
+- `tooltip.tsx` (203) — Base UI's default, restated because a padding object zeroes the sides it omits.
+  TooltipActionsRef L20-22 · createTooltipHoverTracker L23-43 · TooltipHoverTracker L45 · TooltipScrollDismissArea L52-69 · Tooltip L71-91 · TooltipTrigger L93-110 · TooltipPositioner L112-136 · TooltipPopup L138-189
+- `wizard.tsx` (162)
+  WizardPopup L10-24 · WizardHeader L26-45 · WizardFooter L47-64 · WizardSteps L66-139 · WizardPanel L141-161

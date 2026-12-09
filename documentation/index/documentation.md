@@ -16,6 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `001-astronave-italiano.md` (18) — 001: Quack in italiano
 - `002-sync-notturno.md` (17) — 002: allineamento notturno a T3
 - `003-papero.md` (25) — 003: il tuo Papero, il compagno delle chat
+- `004-brain-task.md` (25) — 004: Task e Calendario dentro Brain (i task sono note)
+  Limiti noti L20-24
 
 ## documentation/gotchas/
 
@@ -28,3 +30,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `007-gt-config-locales-e-test-upstream.md` (14) — 007: `gt.config.json` in conflitto e test di upstream che non compila
 - `008-conflitti-mobile-lista-thread-e-swipe.md` (14) — 008: il sync va in conflitto sulla lista thread mobile (swipe, riga, contesto tab)
 - `009-iphone-build-dev-vs-release-e-abbinamento.md` (17) — 009: su iPhone compare "Searching for development servers" e il QR non si può scansionare
+- `010-gt-v12-formato-cataloghi-e-gt-solo-template.md` (14) — 010: upstream passa a General Translation v12 (chiavi nuove, formato nuovo, `gt("...")` non più estratto)
+- `011-task-e-note-sincronizzati.md` (14) — 011: un task è una nota, e le due copie si tengono allineate
+- `012-marcatore-task-a-fine-riga.md` (14) — 012: il marcatore `^t-<id>` di un blocco #task resta a fine riga
+- `013-lavoro-perso-tra-rami-e-macchine.md` (18) — Lavoro perso tra rami e macchine
+- `014-iphone-server-sbagliato.md` (36) — iPhone: le chat del Mac o gli agenti non compaiono
+  1. Sul Mac ci sono due server chiamati "HQ-ALEDOB" L9-29 · 2. Gli avatar degli agenti non compaiono L31-35
+- `015-sync-notturno-checkout-sporco.md` (16) — Sync notturno: il checkout principale è sporco e indietro
+- `016-sync-mobile-selezione-thread-doppia.md` (16) — Sync notturno: selezione thread su mobile esiste due volte
+- `018-build-mac-pnpm-vecchio.md` (18) — Build desktop sul MacBook: "packages field missing or empty

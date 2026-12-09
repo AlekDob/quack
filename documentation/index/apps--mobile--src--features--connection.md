@@ -14,34 +14,35 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectDeviceApprovalCoordinator L30-62 · NewDeviceNotice L64-70 · NewConnectDeviceWatcher L130-171 · ApprovalAnswer L172 · QueuedApprovalPrompt L174-178 · EnvironmentApprovalWatcher L226-278
 - `ConnectionDiagnosisDetails.tsx` (113)
   useConnectionDiagnosis L27-52 · ConnectionDiagnosisDetails L54-112
-- `ConnectionEnvironmentRow.tsx` (342)
-  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-341
+- `ConnectionEnvironmentRow.tsx` (334)
+  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-333
 - `ConnectionFormField.tsx` (29)
   ConnectionFormFieldProps L6-9 · ConnectionFormField L11-28
 - `ConnectionStatusDot.tsx` (88)
   ConnectionStatusDotState L7 · statusDotTone L9-42 · ConnectionStatusDot L44-87
-- `ConnectionTraceId.tsx` (56)
-  ConnectionTraceId L6-55
-- `ConnectionsNewRouteScreen.test.tsx` (159) — The app-wide error slot other features (composer sends, branch refreshes) write to.
-- `ConnectionsNewRouteScreen.tsx` (458)
-  ConnectionsNewRouteParams L43-50 · ConnectionsNewRouteScreen L52-69 · PairingForm L71-299 · PairingScanCard L306-394 · T3ConnectSection L396-429 · PairingInputRow L431-457
+- `ConnectionTraceId.tsx` (54)
+  ConnectionTraceId L6-53
+- `ConnectionsNewRouteScreen.test.tsx` (254) — The app-wide error slot other features (composer sends, branch refreshes) write to.
+  mountForm L186-253
+- `ConnectionsNewRouteScreen.tsx` (457)
+  ConnectionsNewRouteParams L43-50 · ConnectionsNewRouteScreen L52-69 · PairingForm L71-300 · PairingScanCard L307-393 · T3ConnectSection L395-428 · PairingInputRow L430-456
 - `ConnectionsRouteScreen.tsx` (85)
   ConnectionsRouteScreen L17-84
-- `EnvironmentConnectionNotice.tsx` (152)
-  noticeTitle L16-41 · ConnectionNoticeResource L43 · noticeDetail L67-95 · EnvironmentConnectionNotice L97-151
+- `EnvironmentConnectionNotice.tsx` (151)
+  noticeTitle L16-40 · ConnectionNoticeResource L42 · noticeDetail L66-94 · EnvironmentConnectionNotice L96-150
 - `LinkSeveralEnvironments.tsx` (345)
-  LinkSeveralEnvironmentsAction L44-73 · LinkSeveralSheet L74-344
+  LinkSeveralEnvironmentsAction L44-71 · LinkSeveralSheet L72-344
 - `LinkedEnvironmentsSection.test.tsx` (170) — Each listing probes every linked machine, so the test counts the fetches it starts and cuts.
   createNavigation L79-97 · setup L99-169
-- `LinkedEnvironmentsSection.tsx` (105)
-  LinkedEnvironmentsSection L18-104
+- `LinkedEnvironmentsSection.tsx` (106)
+  LinkedEnvironmentsSection L18-105
 - `LocalEnvironmentList.tsx` (65)
   EnvironmentRowProps L10 · LocalEnvironmentList L12-64
-- `PullRequestRoutingSettings.tsx` (124)
-  PullRequestRoutingSettings L44-123
+- `PullRequestRoutingSettings.tsx` (120)
+  PullRequestRoutingSettings L44-119
 - `connectDeviceApproval.test.ts` (114)
-- `connectDeviceApproval.ts` (105)
-  ConnectDeviceApprovalPrompt L6-10 · describeConnectDevice L12-19 · connectDeviceApprovalPrompts L20-56 · createApprovalPromptQueue L57-104
+- `connectDeviceApproval.ts` (97)
+  ConnectDeviceApprovalPrompt L6-10 · describeConnectDevice L12-19 · connectDeviceApprovalPrompts L20-48 · createApprovalPromptQueue L49-96
 - `connectionTone.ts` (64)
   connectionTone L7-63
 - `devAutoConnect.test.ts` (267)

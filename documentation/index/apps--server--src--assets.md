@@ -8,9 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/assets/
 
-- `AssetAccess.test.ts` (2141) — @effect-diagnostics nodeBuiltinImport:off - tests inject swaps at the native open boundary.
-- `AssetAccess.ts` (1179)
-  ASSET_ROUTE_PREFIX L76 · AssetClaims L212 · ResolvedAsset L218-239 · decodeClaims L241-247 · decodeRelativePath L249-255 · readMcpAppHtml L257-271 · issueAssetUrl L630-993 · resolveAsset L995-1178
+- `AssetAccess.test.ts` (2239) — @effect-diagnostics nodeBuiltinImport:off - tests inject swaps at the native open boundary.
+- `AssetAccess.ts` (1202)
+  ASSET_ROUTE_PREFIX L77 · AssetClaims L213 · ResolvedAsset L219-240 · decodeClaims L242-248 · decodeRelativePath L250-256 · readMcpAppHtml L258-272 · issueAssetUrl L644-1016 · resolveAsset L1018-1201
 - `AssetSigner.ts` (14) — Signs asset and attachment-upload URLs; both share one key.
   AssetSigner L8-11 · layer L13
 - `AttachmentUpload.test.ts` (340) — @effect-diagnostics nodeBuiltinImport:off
@@ -27,5 +27,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   pngHeader L5-11 · icns L13-27
 - `icns.ts` (28) — Returns a copy to avoid retaining the whole .icns buffer.
   extractIcnsPng L8-27
-- `sourceControlMediaResponse.ts` (100)
-  sourceControlMediaResponse L26-99
+- `sourceControlMediaResponse.ts` (140)
+  upstreamFreshSeconds L34-52 · sourceControlMediaResponse L54-139

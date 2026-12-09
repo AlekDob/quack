@@ -19,8 +19,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BrowserDpopKey L12-16 · BrowserDpopError L18-21 · layer L31-33 · dpopError L35-37 · openDpopDatabase L39-56 · readStoredBrowserDpopKey L58-81 · writeStoredBrowserDpopKey L83-104 · loadOrCreateProofKey L145-167
 - `linkEnvironment.test.ts` (289)
   layerRelay L66-75 · layerRegistry L77-171 · layerServices L173-175 · withServices L177-288
-- `linkEnvironment.ts` (503)
-  relayUrl L37-39 · CloudEnvironmentLinkError L41-48 · isCloudEnvironmentLinkError L50 · decodedRelayClientError L135-146 · findEnvironmentCloudApiError L148-158 · EnvironmentFailureCopy L159-162 · endpointOrigin L174-180 · ensureLinkedEnvironmentMatches L185-201 · CloudLinkTarget L203-205 · CloudLinkState L207-209 · ConnectedEnvironmentHttpRequest L212-216 · CloudLinkServices L266 · readCloudLinkState L268-288 · checkCloudReachability L289-307 · updateCloudPreferences L309-333 · unlinkEnvironmentFromCloud L335-379 · CloudLinkMode L381 · linkEnvironmentToCloud L385-502
+- `linkEnvironment.ts` (500)
+  relayUrl L37-39 · CloudEnvironmentLinkError L41-48 · isCloudEnvironmentLinkError L50 · decodedRelayClientError L129-140 · findEnvironmentCloudApiError L142-152 · EnvironmentFailureCopy L153-156 · endpointOrigin L168-174 · ensureLinkedEnvironmentMatches L179-195 · CloudLinkTarget L197-199 · CloudLinkState L201-203 · ConnectedEnvironmentHttpRequest L206-210 · CloudLinkServices L261 · readCloudLinkState L263-284 · checkCloudReachability L285-304 · updateCloudPreferences L306-331 · unlinkEnvironmentFromCloud L333-378 · CloudLinkMode L380 · linkEnvironmentToCloud L384-499
 - `linkEnvironmentAtoms.ts` (62)
   linkEnvironment L23-32 · unlinkEnvironment L34-40 · updateEnvironmentPreferences L42-51 · checkReachability L53-56 · readLinkState L58-61
 - `managedAuth.test.ts` (48)
@@ -44,7 +44,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isManagedTunnelActive L9-24 · cloudChangeReplacesLink L25-38 · t3ConnectMcpUrl L46-61 · T3ConnectTurnOn L62-70 · resolveT3ConnectTurnOn L71-82
 - `useCloudLinkController.browser.test.tsx` (261)
   Controller L112 · ControllerProbe L114-120 · mountController L122-143 · expectNoMutations L145-149 · setup L151-260
-- `useCloudLinkController.ts` (269)
-  CloudLinkDesiredState L37-41 · tunnelLimitFromLinkFailure L47-54 · useCloudLinkController L56-268
+- `useCloudLinkController.ts` (267)
+  CloudLinkDesiredState L37-41 · tunnelLimitFromLinkFailure L47-54 · useCloudLinkController L56-266
 - `useT3ConnectTurnOn.ts` (30) — Whether this client can turn on T3 Connect for `environmentId`, and if not, why.
   useT3ConnectTurnOn L15-29

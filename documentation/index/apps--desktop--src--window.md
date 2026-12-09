@@ -13,12 +13,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   copyContextMenuImage L6-104
 - `DesktopApplicationMenu.test.ts` (445)
   MenuServices L63-66
-- `DesktopApplicationMenu.ts` (461)
-  DesktopApplicationMenuActionError L21-31 · DesktopApplicationMenu L33-38 · DesktopApplicationMenuRuntimeServices L40-47 · make L185-458 · layer L460
-- `DesktopWindow.test.ts` (1857)
+- `DesktopApplicationMenu.ts` (448)
+  DesktopApplicationMenuActionError L21-31 · DesktopApplicationMenu L33-38 · DesktopApplicationMenuRuntimeServices L40-47 · make L172-445 · layer L447
+- `DesktopWindow.test.ts` (1897)
   makeFakeBrowserWindow L72-175 · layerTest L241-395
-- `DesktopWindow.ts` (1331)
-  ContextMenuImageCopyError L58-66 · parseMailtoAddress L70-83 · syncMacosWindowButtons L85-94 · WindowTitleBarOptions L106-109 · DesktopWindowRuntimeServices L111-123 · DesktopWindowError L125-127 · MainWindowZoomDirection L129 · MainWindowContentsCommand L130 · DesktopWindow L132-160 · getIconOption L162-172 · getInitialWindowBackgroundColor L174-176 · DisplayBounds L178-180 · windowFitsWithinDisplay L183-194 · overlapArea L196-200 · displayMatching L202-218 · normalBoundsOnWindowDisplay L219-238 · readDisplayBoundsOrEmpty L240-246 · windowBoundsEqual L248-258 · resolveInitialMainWindowBounds L260-271 · buildConnectingSplashDataUrl L273-286 · isSameOriginRendererNavigation L288-304 · isRetryableDevelopmentRendererLoadFailure L306-320 · concealPendingQuitWindow L322-334 · getWindowTitleBarOptions L336-358 · syncWindowAppearance L360-377 · RevealSubscription L379 · bindFirstRevealTrigger L381-396 · make L397-1328 · layer L1330
+- `DesktopWindow.ts` (1332)
+  ContextMenuImageCopyError L58-66 · parseMailtoAddress L70-83 · syncMacosWindowButtons L85-94 · WindowTitleBarOptions L106-109 · DesktopWindowRuntimeServices L111-123 · DesktopWindowError L125-127 · MainWindowZoomDirection L129 · MainWindowContentsCommand L130 · DesktopWindow L132-160 · getIconOption L162-172 · getInitialWindowBackgroundColor L174-176 · DisplayBounds L178-180 · windowFitsWithinDisplay L183-194 · overlapArea L196-200 · displayMatching L202-218 · normalBoundsOnWindowDisplay L219-238 · readDisplayBoundsOrEmpty L240-246 · windowBoundsEqual L248-258 · resolveInitialMainWindowBounds L260-271 · buildConnectingSplashDataUrl L273-286 · isSameOriginRendererNavigation L288-304 · isRetryableDevelopmentRendererLoadFailure L306-320 · concealPendingQuitWindow L322-334 · getWindowTitleBarOptions L336-358 · syncWindowAppearance L360-377 · RevealSubscription L379 · bindFirstRevealTrigger L381-396 · make L397-1329 · layer L1331
 - `QuitHold.test.ts` (164)
   makeInput L14-25 · makeHarness L27-163
 - `QuitHold.ts` (197) — @effect-diagnostics globalDate:off globalTimers:off -- Synchronous before-input-event handler; key events must

@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/zip/
 
-- `boundedZip.test.ts` (115) — Writes each name as raw bytes with no UTF-8 flag, as legacy and macOS archivers do.
-  zipWithRawNames L8-21
-- `boundedZip.ts` (116) — JSZip only calls this for names without the UTF-8 flag or a Unicode path field. Many
-  decodeFileName L16-25 · ARCHIVE_MAX_BYTES L27 · ARCHIVE_ENTRY_MAX_BYTES L28 · ARCHIVE_MAX_ENTRIES L29 · ARCHIVE_MAX_RATIO L30 · boundedZip L32-115
+- `boundedZip.test.ts` (175) — @effect-diagnostics globalTimers:off - Queues an abort as a separate task, as a UI event would be.
+  zipWithRawNames L9-22
+- `boundedZip.ts` (146) — @effect-diagnostics globalTimers:off globalDate:off - Plain promise code driving JSZip, outside an Effect runt
+  decodeFileName L17-26 · ARCHIVE_MAX_BYTES L28 · ARCHIVE_ENTRY_MAX_BYTES L29 · ARCHIVE_MAX_ENTRIES L30 · ARCHIVE_MAX_RATIO L31 · boundedZip L34-145
 - `encryptedZip.ts` (138)
   readEncryptedZip L17-88 · dosDateInUtc L90-101 · readEntry L103-137
 - `zipDirectory.ts` (81) — Reject oversized directories before JSZip allocates objects for their entries.

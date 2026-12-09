@@ -14,26 +14,28 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   harness L14-170
 - `GitCafeCredentials.ts` (215)
   GitCafeCredential L25-29 · GitCafeCliMissingError L31-38 · GitCafeNotSignedInError L40-47 · GitCafeCliFailedError L49-56 · GitCafeCliTimeoutError L58-65 · GitCafeCredentialUnavailableError L67-72 · GitCafeCredentials L74-85 · environmentToken L90-100 · credentialPassword L102-109 · make L110-212 · layer L214
+- `GitCafeIssueTracker.ts` (302) — GitCafe's issues over its REST API, read-only.
+  Issue L43 · issueState L63-71 · toSummary L73-89 · make L91-301
 - `GitCafePullRequestProvider.test.ts` (1386)
   SentRequest L20-27 · fakeGitCafe L29-75
 - `GitCafePullRequestProvider.ts` (1526)
   GitCafeDiffSourceUnavailableError L141-148 · PullRef L187-189 · Paged L194 · stackHeadsCurrent L196-217 · make L238-1525
-- `GitCafeSourceControlProvider.test.ts` (367)
-- `GitCafeSourceControlProvider.ts` (557)
-  parseAuth L101 · makeDiscovery L103-143 · Target L178-181 · make L192-556
-- `driver.ts` (28)
-  driver L23-27
-- `gitCafeHosts.test.ts` (39)
-- `gitCafeHosts.ts` (40)
-  GITCAFE_HOSTS L1 · GitCafeHost L2 · gitCafeHost L4-7 · isGitCafeHost L9-11 · gitCafeRepositoryPath L20-26 · parseGitCafeRemote L28-39
-- `gitCafePullRequestJson.test.ts` (562)
-- `gitCafePullRequestJson.ts` (725)
-  Actor L50 · GitCafePull L54-73 · GitCafePull L74 · GitCafePulls L76-79 · GitCafePullDetail L81-109 · GitCafePullDetail L110 · GitCafeComment L136 · GitCafeComments L138-141 · GitCafeReviews L143-155 · GitCafeCommits L157-164 · GitCafeLabels L166-178 · GitCafeActorEntries L179-182 · GitCafeReactions L184-201 · GitCafeStack L220 · GitCafeStackEnvelope L222 · GitCafeDiffFile L259 · GitCafeDiffFiles L260 · GitCafeDiff L262-265 · GitCafeChecks L267-283 · GitCafePeople L284-293 · toPeople L295-304 · RepositoryOnHost L306-309 · toActor L311-324 · toReviewers L326-334 · toReviewerCandidates L336-350 · reviewerLogins L352-358 · toChangeRequest L360-383 · isViewerAuthor L385-393 · toViewerPermissions L395-422 · REACTION_EMOJI L435-444 · +11 more
+- `GitCafeSourceControlProvider.test.ts` (376)
+- `GitCafeSourceControlProvider.ts` (558)
+  parseAuth L102 · makeDiscovery L104-144 · Target L179-182 · make L193-557
+- `driver.ts` (30)
+  driver L25-29
+- `gitCafeHosts.test.ts` (44)
+- `gitCafeHosts.ts` (44)
+  GITCAFE_HOSTS L3 · GitCafeHost L4 · gitCafeHost L6-9 · isGitCafeHost L11-13 · gitCafeRepositoryPath L22-28 · parseGitCafeRemote L30-43
+- `gitCafePullRequestJson.test.ts` (578)
+- `gitCafePullRequestJson.ts` (731)
+  Actor L27-49 · Actor L50 · GitCafePull L54-73 · GitCafePull L74 · GitCafePulls L76-79 · GitCafePullDetail L81-109 · GitCafePullDetail L110 · GitCafeComment L136 · GitCafeComments L138-141 · GitCafeReviews L143-155 · GitCafeCommits L157-164 · GitCafeLabels L166-178 · GitCafeActorEntries L179-182 · GitCafeReactions L184-201 · GitCafeStack L220 · GitCafeStackEnvelope L222 · GitCafeDiffFile L259 · GitCafeDiffFiles L260 · GitCafeDiff L262-265 · GitCafeChecks L267-283 · GitCafePeople L284-293 · toPeople L295-304 · RepositoryOnHost L306-309 · toActor L311-324 · toReviewers L326-334 · toReviewerCandidates L336-350 · reviewerLogins L352-358 · toChangeRequest L360-383 · isViewerAuthor L385-393 · toViewerPermissions L395-422 · +12 more
 
 ## packages/source-control-gitcafe/src/shared/
 
-- `definition.test.ts` (99)
-- `definition.ts` (120)
-  parseChangeRequestUrl L29-33 · settings L37-47 · GitCafeSettings L48 · definition L50-106 · parsePullRequestUrl L108-114 · canonicalizePullRequestUrl L116-119
+- `definition.test.ts` (109)
+- `definition.ts` (134)
+  parseChangeRequestUrl L29-33 · decodeGitCafePath L37-44 · settings L46-56 · GitCafeSettings L57 · definition L59-120 · parsePullRequestUrl L122-128 · canonicalizePullRequestUrl L130-133
 - `icon.ts` (7)
   icon L3-6

@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/relay/
 
-- `AgentAwarenessRelay.test.ts` (1255)
+- `AgentAwarenessRelay.test.ts` (1257)
   shell L52-95 · waitingChild L99-120
 - `AgentAwarenessRelay.ts` (1009)
   AgentAwarenessRelay L58-66 · eventThreadId L68-70 · isTurnItemPayload L72-78 · shouldPublishAgentAwarenessEvent L80-152 · makeAgentAwarenessPublishWorker L154-169 · agentAwarenessPublishIdentity L171-184 · hasLivePublishedState L189-195 · resolveAgentActivityPublishingStartupState L197-205 · sanitizeRelayAgentActivityState L213-225 · relayEnvironmentClient L227-229 · deliveryStats L231-268 · describeThreadShellForAwareness L294-310 · SubagentRequest L312-315 · SubagentAlert L317-320 · resolveAgentAwarenessRelayPublishSnapshot L327-377 · snoozedCompletion L378-388 · terminalWorkSinceStart L390-395 · resolveAgentAwarenessRelayActiveThreadIds L397-427 · make L428-1006 · layer L1008

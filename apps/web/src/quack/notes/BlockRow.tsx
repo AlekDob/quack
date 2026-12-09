@@ -13,10 +13,10 @@ import { useLayoutEffect, useRef, type CSSProperties, type KeyboardEvent } from 
 import { BlockInput } from "./BlockInput";
 import type { Block } from "./lib/blocks";
 import { linkOnlyTitle } from "./lib/markdown";
-import { asSupertag, blockType, dotProps, nodeStyle } from "./lib/nodeType";
+import { blockType, dotProps, nodeStyle, noteType } from "./lib/nodeType";
 import { blockLabel, nodeId } from "./lib/spatial";
 import { InlineMarkdown, MarkdownPreview, useLinkClick, useOpenNote } from "./Markdown";
-import { NodeDot } from "./NodeParts";
+import { NodeDot, Thumb } from "./NodeParts";
 import { findByTitle } from "./notesData";
 import { useNotesContext } from "./notesContext";
 import { TaskFields } from "./TaskFields";
@@ -84,8 +84,17 @@ export function BlockRow(props: BlockRowProps) {
       ) : (
         <BlockText {...props} task={task} />
       )}
+      {props.root ? null : <LinkThumb text={block.text} />}
     </div>
   );
+}
+
+/** In the journal a link memory shows its site's thumbnail at the end of the row. */
+function LinkThumb({ text }: { readonly text: string }) {
+  const { notes } = useNotesContext();
+  const title = linkOnlyTitle(text);
+  const image = title ? findByTitle(notes, title)?.image : undefined;
+  return image ? <Thumb key={image} src={image} className="link-thumb" /> : null;
 }
 
 /** The textarea while editing, else the rendered text; the task marker never shows. */
@@ -151,9 +160,7 @@ function BlockHandles({
   // A block made of one [[link]] (agents' memories in the journal) stands for the linked note.
   const linkTitle = linkOnlyTitle(block.text);
   const linked = linkTitle ? findByTitle(notes, linkTitle) : undefined;
-  const style = nodeStyle(
-    linkTitle ? (linked ? asSupertag(linked.tags) : null) : blockType(block.text),
-  );
+  const style = nodeStyle(linkTitle ? noteType(linked) : blockType(block.text));
   const kind = style.shape === "dot" ? "" : ` (${style.label})`;
   return (
     <>

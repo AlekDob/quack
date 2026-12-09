@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `T3ChipIcons.kt` (61)
   T3ChipIcons L12-60
-- `T3ComposerEditorModule.kt` (177) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
-  T3ComposerClipboard L11-81 · T3ComposerEditorModule L83-176
+- `T3ComposerEditorModule.kt` (242) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
+  T3ComposerClipboard L11-133 · T3ComposerEditorModule L135-241
 - `T3ComposerEditorView.kt` (1006)
   T3ComposerEditorView L46-550 · singleLineContentWidth L551-552 · Int L554 · Context L556-559 · ComposerToken L561-571 · ComposerChipSpan L573-611 · parseTokens L613-631 · SelectionAwareEditText L633-1005
 - `T3ContextChip.kt` (117)
@@ -35,8 +35,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `ComposerContentWidthTest.kt` (50)
   ComposerContentWidthTest L19-49
-- `ComposerPasteTest.kt` (453)
-  ComposerPasteTest L34-452
+- `ComposerPasteTest.kt` (526)
+  ComposerPasteTest L34-525
 - `ComposerPlaceholderTest.kt` (60)
   ComposerPlaceholderTest L17-59
 - `ComposerSubmitTest.kt` (112)
@@ -44,15 +44,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/modules/t3-composer-editor/ios/
 
-- `T3ComposerEditorModule.swift` (142) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
-  T3ComposerClipboard L4-44 · T3ComposerEditorModule L45-141
-- `T3ComposerEditorView.swift` (1454)
-  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-37 · ComposerThemePayload L39-42 · ComposerEnterBehavior L44-47 · ComposerTextAttachment L49-64 · ComposerContextAccessibilityElement L66-72 · ComposerTextView L74-492 · T3ComposerEditorView L494-1423 · UIColor L1425-1453
+- `T3ComposerEditorModule.swift` (199) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
+  T3ComposerClipboard L4-95 · T3ComposerEditorModule L96-198
+- `T3ComposerEditorView.swift` (1491)
+  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-37 · ComposerThemePayload L39-42 · ComposerEnterBehavior L44-47 · ComposerTextAttachment L49-64 · ComposerContextAccessibilityElement L66-75 · ComposerBackGestureBlocker L76-107 · ComposerTextView L109-527 · T3ComposerEditorView L529-1460 · UIColor L1462-1490
 
 ## apps/mobile/modules/t3-composer-editor/tests/ios/
 
-- `main.swift` (314)
-  check L4-9 · T3ComposerEditorView L11-17 · document L19-29 · replace L31-37 · mention L39-41 · makeEditor L43-174 · ImmediateImageProvider L204-222 · interceptedPaste L240-250
+- `main.swift` (329)
+  check L4-9 · T3ComposerEditorView L11-17 · document L19-29 · replace L31-37 · mention L39-41 · makeEditor L43-189 · ImmediateImageProvider L219-237 · interceptedPaste L255-265
 
 ## apps/mobile/modules/t3-composer-editor/tests/
 
@@ -142,8 +142,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3FoldPostureModule L21-34 · T3FoldPostureView L35-129
 - `T3KeyboardCommandsModule.kt` (50)
   T3KeyboardCommandsModule L11-22 · T3KeyboardCommandsView L24-49
-- `T3NativeControlsModule.kt` (151)
-  T3NativeControlsModule L21-124 · saveImageToPictures L125-150
+- `T3NativeControlsModule.kt` (164)
+  T3NativeControlsModule L24-128 · saveToMediaLibrary L129-163
 - `T3SecretInputModule.kt` (178)
   T3SecretInputModule L25-63 · T3SecretInputView L64-177
 - `T3WorkspaceNavigationModule.kt` (467)
@@ -168,8 +168,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3LayoutMetricsView L6-113
 - `T3MenuDismissTouchGate.swift` (76) — UIKit menu-dismiss taps still reach RN's surface handler (react-native#58983).
   T3MenuDismissTouchGate L7-59 · T3MenuDismissTouchGateSubscriber L61-75
-- `T3NativeControlsModule.swift` (391) — The last file preview that closed. Written on main, read synchronously from JS.
-  T3NativeControlsModule L9-390
+- `T3NativeControlsModule.swift` (393) — The last file preview that closed. Written on main, read synchronously from JS.
+  T3NativeControlsModule L9-392
 - `T3NativeFilePresentation.swift` (273)
   FilePreviewItem L6-9 · FilePreviewController L11-28 · T3NativeFilePresentation L32-272
 - `T3NativeImageViewer.swift` (953) — Full-screen image gallery modelled on Messages. It opens at once from the tapped thumbnail's
@@ -207,14 +207,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/modules/t3-review-diff/android/src/main/java/expo/modules/t3reviewdiff/
 
+- `FileHeaderCounts.kt` (41) — Header counts depend only on the row and header style, and draw every frame, so each row is measured once.
+  FileHeaderCounts L6-14 · FileHeaderCountCache L15-38 · formatDiffCount L40
 - `ReviewDiffCanvasDrawing.kt` (638)
   ReviewDiffCanvasDrawing L19-610 · ReviewDiffTypefaces L611-637
 - `ReviewDiffCodeLayout.kt` (202)
   CodeLines L18-33 · CodeWrapLayout L35-68 · createCodeLines L69-88 · CodeLayoutCache L90-201
 - `T3ReviewDiffModule.kt` (96)
   T3ReviewDiffModule L17-95
-- `T3ReviewDiffView.kt` (1614)
-  T3ReviewDiffView L26-507 · class L509-512 · class L514-517 · HorizontalPanTarget L519-522 · DiffRow L524-551 · DiffWordDiffRange L553-556 · DiffToken L558-562 · DiffTheme L564-646 · DiffStyle L648-760 · DiffCanvasView L762-1457 · centeredBaseline L1459-1464 · ellipsize L1467-1476 · surrogateSafeEnd L1478-1482 · indexFileHeaders L1484-1490 · withAlpha L1492-1493 · parseRows L1495 · parseRows L1497-1529 · parseWordDiffRanges L1531-1540 · parseTokensObject L1542-1546 · parseTokensObject L1548-1564 · parseStringSet L1566-1573 · parseColor L1575-1579 · parseColorOrNull L1581-1585 · JSONObject L1587-1588 · JSONObject L1590-1591 · JSONObject L1593-1594 · JSONObject L1596-1599 · rowIndexAtOffset L1600-1613
+- `T3ReviewDiffView.kt` (1625)
+  T3ReviewDiffView L26-514 · class L516-519 · class L521-524 · HorizontalPanTarget L526-529 · DiffRow L531-558 · DiffWordDiffRange L560-563 · DiffToken L565-569 · DiffTheme L571-653 · DiffStyle L655-767 · DiffCanvasView L769-1467 · centeredBaseline L1469-1474 · ellipsize L1478-1487 · surrogateSafeEnd L1489-1493 · indexFileHeaders L1495-1501 · withAlpha L1503-1504 · parseRows L1506 · parseRows L1508-1540 · parseWordDiffRanges L1542-1551 · parseTokensObject L1553-1557 · parseTokensObject L1559-1575 · parseStringSet L1577-1584 · parseColor L1586-1590 · parseColorOrNull L1592-1596 · JSONObject L1598-1599 · JSONObject L1601-1602 · JSONObject L1604-1605 · JSONObject L1607-1610 · rowIndexAtOffset L1611-1624
 
 ## apps/mobile/modules/t3-review-diff/android/src/test/java/expo/modules/t3reviewdiff/
 
@@ -227,8 +229,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReviewDiffCodeLineStarts L4-19 · ReviewDiffCodeNote L20-24 · ReviewDiffCodeLayout L26-143 · ReviewDiffTextLayout L145-169
 - `T3ReviewDiffModule.swift` (123)
   T3ReviewDiffModule L3-122
-- `T3ReviewDiffView.swift` (3019)
-  ReviewDiffNativeRow L4-28 · ReviewDiffNativeWordDiffRange L30-33 · ReviewDiffNativeToken L35-39 · ReviewDiffNativeTokenPatch L41-45 · ReviewDiffNativeThemePayload L47-63 · ReviewDiffNativeTheme L65-154 · ReviewDiffNativeStylePayload L156-190 · ReviewDiffNativeStyle L192-341 · T3ReviewDiffView L343-1024 · ReviewDiffHorizontalPanKind L1026-1029 · ReviewDiffFileHeaderPathLayout L1031-1034 · ReviewDiffFileHeaderInteractiveRects L1036-1041 · ReviewDiffStickyFileHeaderIndex L1043-1046 · ReviewDiffStickyFileHeaderTarget L1048-1052 · ReviewDiffViewportRowAnchor L1054-1057 · ReviewDiffScrollAnchor L1059-1062 · ReviewDiffRowPreparation L1064-1079 · ReviewDiffGeometryConfiguration L1081-1094 · ReviewDiffRowGeometryInput L1096-1103 · ReviewDiffRowGeometry L1105-1113 · ReviewDiffNativeRow L1115-1123 · ReviewDiffContentView L1125-2961 · UIColor L2963-3004 · reviewDiffFont L3005-3018
+- `T3ReviewDiffView.swift` (3047)
+  ReviewDiffNativeRow L4-28 · ReviewDiffNativeWordDiffRange L30-33 · ReviewDiffNativeToken L35-39 · ReviewDiffNativeTokenPatch L41-45 · ReviewDiffNativeThemePayload L47-63 · ReviewDiffNativeTheme L65-154 · ReviewDiffNativeStylePayload L156-188 · ReviewDiffNativeStyle L190-333 · T3ReviewDiffView L335-1031 · ReviewDiffHorizontalPanKind L1033-1036 · ReviewDiffFileHeaderPathLayout L1038-1041 · ReviewDiffFileHeaderInteractiveRects L1043-1048 · ReviewDiffStickyFileHeaderIndex L1050-1053 · ReviewDiffFileHeaderCounts L1055-1063 · formatReviewDiffCount L1071-1073 · ReviewDiffStickyFileHeaderTarget L1075-1079 · ReviewDiffViewportRowAnchor L1081-1084 · ReviewDiffScrollAnchor L1086-1089 · ReviewDiffRowPreparation L1091-1106 · ReviewDiffGeometryConfiguration L1108-1121 · ReviewDiffRowGeometryInput L1123-1130 · ReviewDiffRowGeometry L1132-1140 · ReviewDiffNativeRow L1142-1150 · ReviewDiffContentView L1152-2989 · UIColor L2991-3032 · reviewDiffFont L3033-3046
 
 ## apps/mobile/modules/t3-review-diff/tests/android/
 
@@ -308,23 +310,113 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/modules/t3-terminal/
 
-- `README.md` (54) — T3 Mobile Terminal Native Module
-  Rebuilding GhosttyKit L27-41 · Rebuilding libghostty-vt for Android L43-53
-- `THIRD_PARTY_NOTICES.md` (29) — Third-Party Notices
-  Ghostty / libghostty L3-16 · Ghostty / libghostty-vt L18-28
+- `README.md` (41) — T3 Mobile Terminal Native Module
+  Refreshing libghostty-vt for iOS L19-28 · Rebuilding libghostty-vt for Android L30-40
+- `THIRD_PARTY_NOTICES.md` (16) — Third-Party Notices
+  Ghostty / libghostty-vt L3-15
 
-## apps/mobile/modules/t3-terminal/Vendor/libghostty/GhosttyKit.xcframework/ios-arm64-simulator/Headers/
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64-simulator/Headers/ghostty/
 
-- `ghostty.h` (1291) — Ghostty's internal embedder API, a.k.a. "libghostty-internal".
+- `vt.h` (203) — @file vt.h
 
-## apps/mobile/modules/t3-terminal/Vendor/libghostty/GhosttyKit.xcframework/ios-arm64/Headers/
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64-simulator/Headers/ghostty/vt/
 
-- `ghostty.h` (1291) — Ghostty's internal embedder API, a.k.a. "libghostty-internal".
+- `allocator.h` (264) — @file allocator.h
+- `build_info.h` (273) — @file build_info.h
+- `color.h` (403) — @file color.h
+- `color_scheme.h` (78) — @file color_scheme.h
+- `device.h` (154) — @file device.h
+- `focus.h` (81) — @file focus.h
+- `formatter.h` (412) — @file formatter.h
+- `grid_ref.h` (253) — @file grid_ref.h
+- `grid_ref_tracked.h` (140) — @file grid_ref_tracked.h
+- `io.h` (168) — @file io.h
+- `key.h` (37) — @file key.h
+- `kitty_graphics.h` (928) — @file kitty_graphics.h
+- `modes.h` (204) — @file modes.h
+- `mouse.h` (83) — @file mouse.h
+- `osc.h` (448) — @file osc.h
+- `paste.h` (238) — @file paste.h
+- `point.h` (109) — @file point.h
+- `render.h` (1345) — @file render.h
+- `screen.h` (453) — @file screen.h
+- `search.h` (478) — @file search.h
+- `selection.h` (1063) — @file selection.h
+- `sgr.h` (325) — @file sgr.h
+- `size_report.h` (110) — @file size_report.h
+- `snapshot.h` (777) — @file snapshot.h
+- `style.h` (276) — @file style.h
+- `sys.h` (308) — @file sys.h
+- `terminal.h` (3687) — @file terminal.h
+  GhosttyClipboardWrite L873-1047 · GhosttyClipboardRead L1048-3686
+- `types.h` (677) — @file types.h
+- `unicode.h` (166) — @file unicode.h
+- `version.h` (87) — @file version.h
+- `wasm.h` (171) — @file wasm.h
+
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64-simulator/Headers/ghostty/vt/key/
+
+- `encoder.h` (298) — @file encoder.h
+- `event.h` (538) — @file event.h
+
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64-simulator/Headers/ghostty/vt/mouse/
+
+- `encoder.h` (308) — @file encoder.h
+- `event.h` (231) — @file event.h
+
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64/Headers/ghostty/
+
+- `vt.h` (203) — @file vt.h
+
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64/Headers/ghostty/vt/
+
+- `allocator.h` (264) — @file allocator.h
+- `build_info.h` (273) — @file build_info.h
+- `color.h` (403) — @file color.h
+- `color_scheme.h` (78) — @file color_scheme.h
+- `device.h` (154) — @file device.h
+- `focus.h` (81) — @file focus.h
+- `formatter.h` (412) — @file formatter.h
+- `grid_ref.h` (253) — @file grid_ref.h
+- `grid_ref_tracked.h` (140) — @file grid_ref_tracked.h
+- `io.h` (168) — @file io.h
+- `key.h` (37) — @file key.h
+- `kitty_graphics.h` (928) — @file kitty_graphics.h
+- `modes.h` (204) — @file modes.h
+- `mouse.h` (83) — @file mouse.h
+- `osc.h` (448) — @file osc.h
+- `paste.h` (238) — @file paste.h
+- `point.h` (109) — @file point.h
+- `render.h` (1345) — @file render.h
+- `screen.h` (453) — @file screen.h
+- `search.h` (478) — @file search.h
+- `selection.h` (1063) — @file selection.h
+- `sgr.h` (325) — @file sgr.h
+- `size_report.h` (110) — @file size_report.h
+- `snapshot.h` (777) — @file snapshot.h
+- `style.h` (276) — @file style.h
+- `sys.h` (308) — @file sys.h
+- `terminal.h` (3687) — @file terminal.h
+  GhosttyClipboardWrite L873-1047 · GhosttyClipboardRead L1048-3686
+- `types.h` (677) — @file types.h
+- `unicode.h` (166) — @file unicode.h
+- `version.h` (87) — @file version.h
+- `wasm.h` (171) — @file wasm.h
+
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64/Headers/ghostty/vt/key/
+
+- `encoder.h` (298) — @file encoder.h
+- `event.h` (538) — @file event.h
+
+## apps/mobile/modules/t3-terminal/Vendor/libghostty-vt/ghostty-vt.xcframework/ios-arm64/Headers/ghostty/vt/mouse/
+
+- `encoder.h` (308) — @file encoder.h
+- `event.h` (231) — @file event.h
 
 ## apps/mobile/modules/t3-terminal/android/src/main/cpp/
 
-- `t3_terminal_jni.cpp` (519) — The pinned ABI measures max_scrollback in bytes despite its header saying lines.
-  CellFlag L19-29 · Session L31-38 · ByteWriter L40-518
+- `t3_terminal_jni.cpp` (526) — Match Ghostty's default scrollback-limit.
+  CellFlag L18-28 · Session L30-37 · ByteWriter L39-525
 
 ## apps/mobile/modules/t3-terminal/android/src/main/java/expo/modules/t3terminal/
 
@@ -360,17 +452,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `T3TerminalModule.swift` (86) — Bumped when native hardware-keyboard handling changes; surfaced in the JS debug
   T3TerminalModule L3-85
-- `T3TerminalView.swift` (1003)
-  GhosttyRuntime L7-26 · TerminalHardwareKeyEncoder L27-113 · TerminalViewRef L114-116 · TerminalInputSequence L118-131 · TerminalInputField L133-174 · TerminalAppearanceScheme L176-192 · UIColor L194-205 · T3TerminalView L207-995 · terminalMonoFont L997-1002
+- `T3TerminalView.swift` (773) — While a text field is first responder, iPadOS may consume presses before pressesBegan.
+  TerminalHardwareKeyEncoder L7-91 · TerminalInputSequence L93-106 · TerminalInputField L108-157 · UIColor L159-170 · T3TerminalView L172-765 · terminalMonoFont L767-772
 - `TerminalOutputBuffer.swift` (29) — Keep only replay history for intentional surface recreation (font/theme changes).
   TerminalOutputBuffer L4-28
 - `TerminalTextSelectionViewController.swift` (60)
   TerminalTextSelectionViewController L3-59
+- `VTTerminalViewport.swift` (625) — Swift's C importer omits the casted flag macros declared in ghostty/vt/style.h.
+  VTTerminalViewport L5-624
 
 ## apps/mobile/modules/t3-terminal/scripts/
 
 - `build-libghostty-android.sh` (153)
-- `build-libghostty-ios16.sh` (110)
+- `vendor-libghostty-vt-ios.sh` (20)
 
 ## apps/mobile/modules/t3-voice-transcription/android/src/main/java/expo/modules/t3voicetranscription/
 

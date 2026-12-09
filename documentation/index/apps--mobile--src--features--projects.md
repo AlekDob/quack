@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 - `AddProjectDestinationRoute.tsx` (20)
   AddProjectDestinationRouteParams L5-13 · AddProjectDestinationRoute L15-19
-- `AddProjectLocalRoute.tsx` (13)
-  AddProjectLocalRouteParams L4-6 · AddProjectLocalRoute L8-12
+- `AddProjectLocalRoute.tsx` (17)
+  AddProjectLocalRouteParams L4-6 · AddProjectLocalRoute L8-12 · ThreadWorkspaceFolderRoute L14-16
 - `AddProjectNewRoute.tsx` (13)
   AddProjectNewRouteParams L4-6 · AddProjectNewRoute L8-12
 - `AddProjectRepositoryRoute.tsx` (15)
@@ -22,11 +22,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isMissingCloneParentBrowseFailure L12-22 · resolveAddProjectEnvironment L24-45 · StackRoute L47-51 · chooserDraftKey L60-74
 - `AddProjectScreen.test.ts` (949)
   loadRouters L45-205 · findAction L207-234 · renderScreen L240-361 · cloneAction L363-444 · mountProjectFlow L446-948
-- `AddProjectScreen.tsx` (1796)
-  EnvironmentOption L124-137 · platformFromOs L146-151 · errorMessage L153-157 · stringParam L159-162 · sourceFromParam L164-166 · SectionTitle L168-180 · AddProjectShell L182-202 · ListSection L204-216 · EnvironmentOptionRow L218-245 · ListRow L247-313 · PrimaryActionButton L315-322 · ProjectPathInput L324-341 · useBrowsePathInput L343-453 · useEnvironmentOptions L455-495 · useSelectedEnvironment L497-521 · EmptyEnvironmentState L523-542 · SourceControlRow L544-605 · AddProjectSourceScreen L607-756 · getActiveRoute L758-763 · isActiveRoute L765-777 · useOpenNewTaskDraft L779-812 · draftWithPrompt L814-823 · useOpenExistingProject L825-884 · useCreateProject L886-958 · useEnvironmentFromParam L960-966 · AddProjectRepositoryScreen L968-1092 · FolderBrowser L1094-1213 · AddProjectNewScreen L1215-1504 · AddProjectLocalFolderScreen L1506-1575 · AddProjectDestinationScreen L1577-1795
+- `AddProjectScreen.tsx` (1829)
+  EnvironmentOption L125-138 · platformFromOs L147-152 · errorMessage L154-158 · stringParam L160-163 · sourceFromParam L165-167 · SectionTitle L169-181 · AddProjectShell L183-203 · ListSection L205-217 · EnvironmentOptionRow L219-246 · ListRow L248-314 · PrimaryActionButton L316-323 · ProjectPathInput L325-344 · useBrowsePathInput L346-457 · useEnvironmentOptions L459-499 · useSelectedEnvironment L501-525 · EmptyEnvironmentState L527-546 · SourceControlRow L548-604 · AddProjectSourceScreen L606-755 · getActiveRoute L757-762 · isActiveRoute L764-776 · useOpenNewTaskDraft L778-811 · draftWithPrompt L813-822 · useOpenExistingProject L824-883 · useCreateProject L885-954 · useEnvironmentFromParam L956-962 · AddProjectRepositoryScreen L964-1088 · FolderBrowser L1090-1209 · AddProjectNewScreen L1211-1486 · WorkspaceFolderTarget L1488-1490 · AddProjectLocalFolderScreen L1492-1608 · +1 more
 - `AddProjectSourceRoute.tsx` (13)
   AddProjectSourceRouteParams L4-6 · AddProjectSourceRoute L8-12
 - `SourceControlIcon.tsx` (77) — Draws a host's mark from its definition's artwork; `currentColor` follows `color`.
   SourceControlIcon L9-76
-- `suggestAppAccess.ts` (48) — After a clone, suggests installing the forge app on the repository's owner when the server is
-  suggestAppAccessForRemote L18-47
+- `suggestAppAccess.ts` (45) — After a clone, suggests installing the forge app on the repository's owner when the server is
+  suggestAppAccessForRemote L18-44

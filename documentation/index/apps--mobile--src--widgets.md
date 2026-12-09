@@ -22,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeSnapshotAtom L20-29 · snapshotAtom L31-38 · SubscriptionUsageCoordinator L40-88
 - `agentActivityWidgetTimeline.test.ts` (73)
   Row L13 · row L15-27 · aggregate L29-72
-- `agentActivityWidgetTimeline.ts` (120) — The widget only refreshes while the app is open, so after this long it stops
-  AGENT_ACTIVITY_WIDGET_STALE_AFTER_MS L10 · AgentActivityWidgetSource L12-16 · countTable L18-24 · agentActivityText L25-65 · agentActivityWidgetTimeline L67-119
+- `agentActivityWidgetTimeline.ts` (139) — The widget only refreshes while the app is open, so after this long it stops
+  AGENT_ACTIVITY_WIDGET_STALE_AFTER_MS L10 · AgentActivityWidgetSource L12-16 · countTable L18-24 · agentActivityText L25-84 · agentActivityWidgetTimeline L86-138
 - `publishAgentActivityWidget.ios.ts` (35)
   publishAgentActivityWidget L12-21 · republishAgentActivityWidget L22-24 · updateTimeline L26-34
 - `publishAgentActivityWidget.ts` (10)
@@ -36,8 +36,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   publishSubscriptionUsage L3
 - `subscriptionUsageSnapshot.test.ts` (292)
   provider L26-42 · presentations L43-291
-- `subscriptionUsageSnapshot.ts` (358)
-  SubscriptionUsageText L21-37 · WidgetLimitAccount L39-48 · SubscriptionUsageSnapshot L50-71 · WIDGET_REFRESH_INTERVAL L73 · createWidgetRefresher L75-95 · accountName L96-103 · clockLabel L105-113 · widgetAccounts L115-153 · subscriptionUsageText L165-210 · subscriptionUsageProps L212-298 · buildSubscriptionUsageSnapshot L300-335 · subscriptionUsageTimeline L337-357
+- `subscriptionUsageSnapshot.ts` (356)
+  SubscriptionUsageText L21-37 · WidgetLimitAccount L39-48 · SubscriptionUsageSnapshot L50-71 · WIDGET_REFRESH_INTERVAL L73 · createWidgetRefresher L75-95 · accountName L96-103 · clockLabel L105-113 · widgetAccounts L115-153 · subscriptionUsageText L165-207 · subscriptionUsageProps L209-296 · buildSubscriptionUsageSnapshot L298-333 · subscriptionUsageTimeline L335-355
 - `useSubscriptionUsage.test.ts` (130)
 - `useSubscriptionUsage.ts` (67) — A shell that failed never goes live, and its environment still needs fresh quotas.
   installSubscriptionUsageRefresh L40-66

@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   batchFilePaths L42-59 · CheckpointDiffQuery L61-72 · buildTurnDiffResult L76-92 · ContextCheckpoint L94-100 · repositoryDiffRange L101-118 · make L119-487 · layer L489
 - `CheckpointStore.test.ts` (797) — @effect-diagnostics nodeBuiltinImport:off
   checkpointRefForThreadTurn L23-25 · makeTmpDir L45-52 · writeTextFile L54-62 · git L64-86 · initRepoWithCommit L88-103 · buildLargeText L105-796
-- `CheckpointStore.ts` (215) — The checkpoint this one follows, so a turn that switched branches starts where it landed.
-  CaptureCheckpointInput L10-17 · CheckpointRange L19 · CaptureHeadCheckpointInput L21-31 · RestoreCheckpointInput L33-39 · DiffCheckpointsInput L41-56 · ListAuthoredPathsInput L58-64 · DeleteCheckpointRefsInput L66-69 · CheckpointStore L71-117 · make L118-212 · layer L214
+- `CheckpointStore.ts` (224) — The checkpoint this one follows, so a turn that switched branches starts where it landed.
+  CaptureCheckpointInput L10-17 · CheckpointRange L19 · CaptureHeadCheckpointInput L21-31 · RestoreCheckpointInput L33-39 · DiffCheckpointsInput L41-56 · ListAuthoredPathsInput L58-64 · DeleteCheckpointRefsInput L66-69 · CheckpointStore L71-119 · make L120-221 · layer L223
 - `Diffs.test.ts` (53)
 - `Diffs.ts` (47)
   TurnDiffFileSummary L1-6 · parseTurnDiffFilesFromNumstat L8-35 · isGitImport L37-46

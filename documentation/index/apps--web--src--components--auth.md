@@ -16,5 +16,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ConnectAgentSurface.tsx` (497)
   accessConfig L38-48 · followRedirect L53-57 · redirectsToThisComputer L59-61 · Loaded L63-66 · McpApprovalAnswer L71-76 · McpApprovalTransport L77-85 · runApproval L87-110 · readAuthorizationRequest L123-125 · ConnectAgentSurface L127-135 · McpConsent L136-423 · ConnectAgentHeading L425-438 · ceilingReason L439-452 · AccessOption L453-496
 - `PairingRouteSurface.browser.test.tsx` (37)
-- `PairingRouteSurface.tsx` (352)
-  PairingPendingSurface L21-31 · PairingRouteSurface L33-143 · HostedPairingRouteSurface L145-296 · errorMessageFromUnknown L298-308 · describeAuthGate L310-321 · describeSupportedMethods L323-351
+- `PairingRouteSurface.tsx` (349)
+  PairingPendingSurface L21-31 · PairingRouteSurface L33-143 · HostedPairingRouteSurface L145-293 · errorMessageFromUnknown L295-305 · describeAuthGate L307-318 · describeSupportedMethods L320-348

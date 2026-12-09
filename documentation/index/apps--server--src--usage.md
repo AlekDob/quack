@@ -13,30 +13,33 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `UsageLimitSources.test.ts` (526)
 - `UsageLimitSources.ts` (377)
   UsageLimitSources L65-75 · sourceLabel L77-90 · keepLastGoodReadings L91-122 · missingManagementKey L124-130 · make L131-313 · layer L315-319 · hubPoolResetAt L320-342 · UsageLimitResetFallback L344-352 · layerResetFallback L354-376
-- `UsageService.test.ts` (4614) — @effect-diagnostics nodeBuiltinImport:off - the suite seeds and grows real
-  claudeLine L81-100 · claudeCopy L101-111 · totalOutputTokens L335-337 · makeFakeCursor L342-387 · cursorSource L389-391 · cursorSources L393-395
-- `UsageService.ts` (1316)
-  TranscriptSource L109-116 · isLaterRead L130-132 · sharedSessions L141-158 · UsageService L166-172 · make L174-1313 · layer L1315
+- `UsageService.test.ts` (4611) — @effect-diagnostics nodeBuiltinImport:off - the suite seeds and grows real
+  claudeLine L80-99 · claudeCopy L100-110 · totalOutputTokens L322-324 · makeFakeCursor L329-374 · cursorSource L376-378 · cursorSources L380-382
+- `UsageService.ts` (1356)
+  TranscriptSource L113-120 · isLaterRead L134-136 · sharedSessions L145-162 · UsageService L170-176 · make L178-1353 · layer L1355
 - `cliproxyApi.test.ts` (654)
   RequestBody L45 · fixture L49-130
-- `cliproxyApi.ts` (580)
-  CliproxyHub L28-31 · AuthFile L190-191 · HubCall L192-195 · HubReading L196 · HubProvider L197-205 · makeCliproxyApi L362-579
-- `usageAggregation.test.ts` (317)
-  record L29-47 · aggregate L49-316
-- `usageAggregation.ts` (495) — @effect-diagnostics globalDate:off
-  makeDayFormatter L16-46 · MutableBucket L51-64 · AggregateOptions L66-78 · usageTimestampFilter L80-94 · resolveModelAliases L96-123 · keepsUsageRecord L124-131 · canonicalModelFilter L143-153 · AggregateResult L155-164 · mergeUsageCopies L165-209 · smallestGrokCopy L210-233 · Contribution L235-241 · UsageAggregator L242-484 · roundUsd L486-488 · resolveCostSource L490-494
+- `cliproxyApi.ts` (644)
+  CliproxyHub L28-31 · parsePeriodBoundary L137-156 · grokUsageResponseToLimits L158-183 · AuthFile L254-255 · HubCall L256-259 · HubReading L260 · HubProvider L261-269 · makeCliproxyApi L426-643
+- `grokTranscriptUsage.test.ts` (298)
+- `grokTranscriptUsage.ts` (201)
+  GROK_COST_USD_TICKS_PER_DOLLAR L10 · grokCostTicksToUsd L12-15 · GrokUsageTotals L17-25 · readGrokUsageTotals L27-42 · grokTotalsToUsage L44-60 · parseGrokLine L62-70 · parseGrokRecord L72-186 · grokUsageFormat L188-200
+- `usageAggregation.test.ts` (358)
+  record L29-47 · aggregate L49-357
+- `usageAggregation.ts` (503) — @effect-diagnostics globalDate:off
+  makeDayFormatter L16-49 · MutableBucket L55-68 · AggregateOptions L70-82 · usageTimestampFilter L84-98 · resolveModelAliases L100-127 · keepsUsageRecord L128-135 · canonicalModelFilter L147-157 · AggregateResult L159-168 · mergeUsageCopies L169-213 · smallestGrokCopy L214-237 · Contribution L239-245 · UsageAggregator L246-492 · roundUsd L494-496 · resolveCostSource L498-502
 - `usagePricing.test.ts` (441)
 - `usagePricing.ts` (429) — Cache writes with a 1-hour TTL; the 5-minute rate when unpublished.
   TokenRates L10-17 · SpeedRates L19-24 · ContextTier L25-30 · ModelRate L31-34 · RateTable L36 · createOverrideRateTable L38-61 · LiteLlmEntry L63 · finiteNumber L65-69 · readTokenRates L70-103 · scaleTokenRates L105-113 · fastMultiplier L115-120 · readSpeedRates L122-132 · readContextTiers L138-156 · parseRateTable L168-204 · sameTokenRates L206-217 · mergeSpeedRates L218-229 · mergeContextTiers L231-246 · mergeAliasRate L248-252 · promptTokens L254-258 · ratesAt L259-270 · normalizeRateKey L272-274 · bareModelName L276-281 · bedrockBaseModelName L282-286 · stripVariantSuffix L287-292 · lookupRate L305-319 · isUnlistedModel L320-325 · resolveRate L327-332 · PricedRecord L334-343 · recordRate L345-348 · PricedUsage L350-355 · +4 more
 - `usageScanCache.test.ts` (442)
   record L16-34 · position L36-44 · cacheWith L46-441
-- `usageScanCache.ts` (422)
-  SCAN_CACHE_FILE_NAME L21 · LEGACY_SCAN_CACHE_FILE_NAMES L22-37 · CachedFile L41-51 · ScanCache L53 · SerializedRecord L55-71 · SerializedFile L73-85 · SerializedCache L87-92 · InternTables L94-99 · makeInternTables L101-103 · intern L105-112 · serializeFile L114-157 · makeScanCacheWriter L158-179 · isRecordArray L181-183 · decodeScanCache L185-378 · makeStateValidators L380-392 · pruneScanCache L394-405 · dedupeWithinFile L406-421
+- `usageScanCache.ts` (425)
+  SCAN_CACHE_FILE_NAME L21 · LEGACY_SCAN_CACHE_FILE_NAMES L22-37 · CachedFile L41-51 · ScanCache L53 · SerializedRecord L55-71 · SerializedFile L73-86 · SerializedCache L88-93 · InternTables L95-100 · makeInternTables L102-104 · intern L106-113 · serializeFile L115-159 · makeScanCacheWriter L160-181 · isRecordArray L183-185 · decodeScanCache L187-381 · makeStateValidators L383-395 · pruneScanCache L397-408 · dedupeWithinFile L409-424
 - `usageTestFormats.ts` (24)
   TEST_FORMATS L10-19 · TEST_FORMAT_MAP L21-23
-- `usageTranscriptReader.test.ts` (628) — @effect-diagnostics nodeBuiltinImport:off - resume coverage writes, appends
-  claudeLine L32-44 · codexMetaLine L46-52 · codexModelLine L54-60 · codexTierLine L62-68 · codexUsageLine L70-627
-- `usageTranscriptReader.ts` (482) — @effect-diagnostics nodeBuiltinImport:off
-  TranscriptFile L21-27 · TranscriptParsePosition L28-33 · TranscriptParseResult L35-43 · GUARD_LENGTH L45 · selectUsageFields L55-65 · fnv1a L67-76 · listTranscriptFiles L77-143 · readDirectoryVolumeId L145-158 · DESKTOP_HOST_SCOPE_ENV L159 · windowsMountFor L177-221 · onDiskNames L222-244 · physicalSourceIdOf L246-257 · readPhysicalSourceId L258-283 · guardMatches L285-304 · readChunks L305-327 · transcriptLineGate L328-333 · readTranscriptRecords L334-481
+- `usageTranscriptReader.test.ts` (664) — @effect-diagnostics nodeBuiltinImport:off - resume coverage writes, appends
+  claudeLine L34-46 · codexMetaLine L48-54 · codexModelLine L56-62 · codexTierLine L64-70 · codexUsageLine L72-663
+- `usageTranscriptReader.ts` (489) — @effect-diagnostics nodeBuiltinImport:off
+  TranscriptFile L21-27 · TranscriptParsePosition L28-35 · TranscriptParseResult L37-45 · GUARD_LENGTH L47 · selectUsageFields L57-67 · fnv1a L69-78 · listTranscriptFiles L79-146 · readDirectoryVolumeId L148-161 · DESKTOP_HOST_SCOPE_ENV L162 · windowsMountFor L180-224 · onDiskNames L225-247 · physicalSourceIdOf L249-260 · readPhysicalSourceId L261-286 · guardMatches L288-307 · readChunks L308-330 · transcriptLineGate L331-336 · readTranscriptRecords L337-488
 - `usageTranscriptStreaming.test.ts` (422) — @effect-diagnostics nodeBuiltinImport:off - exercise the real byte reader.
   scan L98-421

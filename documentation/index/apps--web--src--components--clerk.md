@@ -21,14 +21,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MobileClientStatusBadge L25-40 · MobileClientRow L42-77 · MobileClientsSkeleton L79-100 · EmptyMobileClients L102-121 · MobileClientsUserProfilePage L123-176
 - `RemoveT3ConnectEnvironmentDialog.tsx` (105)
   RemoveT3ConnectEnvironmentDialog L19-104
-- `T3ChatUserProfilePage.tsx` (146)
-  planLabel L16-56 · T3ChatUserProfilePage L57-145
+- `T3ChatUserProfilePage.tsx` (143)
+  planLabel L16-56 · T3ChatUserProfilePage L57-142
 - `T3ConnectAccountPages.tsx` (73)
   T3_CONNECT_ACCOUNT_PAGES L11-30 · T3ConnectAccountPageUrl L32 · PortalTargets L34-36 · useT3ConnectAccountPage L37-72
 - `T3ConnectSidebarSignIn.tsx` (87)
   T3ConnectSidebarSignIn L11-15 · T3ConnectSidebarAvatar L17-21 · ConfiguredT3ConnectSidebarAvatar L23-51 · ConfiguredT3ConnectSidebarSignIn L53-86
-- `T3ConnectUserProfilePage.tsx` (351)
-  linkedAtLabel L35-48 · endpointLabel L50-57 · T3ConnectEnvironmentRow L59-138 · T3ConnectTunnelUsage L140-187 · T3ConnectUserProfilePage L189-350
+- `T3ConnectUserProfilePage.tsx` (345)
+  linkedAtLabel L35-46 · endpointLabel L48-55 · T3ConnectEnvironmentRow L57-134 · T3ConnectTunnelUsage L136-183 · T3ConnectUserProfilePage L185-344
 - `authRedirect.test.ts` (18)
 - `authRedirect.ts` (21) — Electron routes through the hash, so reset any Clerk virtual pathname without losing the T3 page.
   ClerkSignInProps L1-4 · resolveClerkSignInProps L6-20

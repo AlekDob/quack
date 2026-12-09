@@ -20,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useSyncDuckBrainOnce L14-29 · DuckHero L30-46 · DuckGreeting L47-54
 - `DuckOnboarding.tsx` (85) — First launch meets the duck before the welcome; afterwards it renders the welcome as is.
   DuckOnboardingGate L14-23 · DuckOnboarding L25-47 · AboutField L49-66 · queueAbout L68-71 · OnboardingHeader L73-84
-- `DuckSettingsPanel.tsx` (99) — Opening the page refreshes the brain files, then every section reads from the same root.
-  BrainState L13-15 · useDuckBrainTarget L16-38 · DuckSettingsPanel L40-63 · DuckBrainSections L65-98
+- `DuckSettingsPanel.tsx` (95) — Opening the page refreshes the brain files, then every section reads from the same root.
+  BrainState L13-15 · useDuckBrainTarget L16-38 · DuckSettingsPanel L40-63 · DuckBrainSections L65-94
 - `QuackLogo.tsx` (23) — The Quack duck next to the wordmark: raster masters (the orange beak stays orange), swapped per theme.
   QuackLogo L5-22
 - `duckBrain.test.ts` (244)

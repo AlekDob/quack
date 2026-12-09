@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/preview/
 
-- `serverBrowserStream.test.ts` (226)
+- `serverBrowserStream.test.ts` (259)
   FakeSocket L5-29
-- `serverBrowserStream.ts` (547) — @effect-diagnostics globalTimers:off globalFetch:off - This browser and WebView transport runs without an Effe
-  PREVIEW_STREAM_BASE_PATH L11 · PreviewStreamViewport L13-16 · PreviewStreamMouseButton L18 · PreviewStreamControl L20-30 · previewStreamControlLabel L32-48 · PreviewStreamInput L62-111 · PreviewStreamDownload L113-118 · PreviewStreamFileChooser L120-126 · uploadPreviewStreamFiles L141-153 · previewStreamDownloadUrl L155-168 · PreviewStreamSelectMenu L169-177 · PreviewStreamProbe L189-193 · PreviewStreamPointer L195-200 · previewStreamModifiers L202-211 · PreviewStreamTarget L213-222 · PreviewStreamEvents L224-241 · PreviewStreamClient L243-246 · createPreviewStreamClient L249-466 · PreviewFramePainter L468-473 · createPreviewFramePainter L474-517 · previewStreamHostSetupMessage L532-546
+- `serverBrowserStream.ts` (549) — @effect-diagnostics globalTimers:off globalFetch:off - This browser and WebView transport runs without an Effe
+  PREVIEW_STREAM_BASE_PATH L11 · PreviewStreamViewport L13-16 · PreviewStreamMouseButton L18 · PreviewStreamControl L20-30 · previewStreamControlLabel L32-46 · PreviewStreamInput L60-109 · PreviewStreamDownload L111-116 · PreviewStreamFileChooser L118-124 · uploadPreviewStreamFiles L139-151 · previewStreamDownloadUrl L153-166 · PreviewStreamSelectMenu L167-175 · PreviewStreamProbe L187-191 · PreviewStreamPointer L193-198 · previewStreamModifiers L200-209 · PreviewStreamTarget L211-220 · PreviewStreamEvents L222-239 · PreviewStreamClient L241-244 · createPreviewStreamClient L247-468 · PreviewFramePainter L470-475 · createPreviewFramePainter L476-519 · previewStreamHostSetupMessage L534-548

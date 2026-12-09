@@ -8,91 +8,91 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/settings/
 
-- `ClaudeAccounts.tsx` (282)
-  useProviderInstanceMutation L33-65 · ClaudeAccount L67-173 · AddClaudeAccount L175-200 · ClaudeAccountForm L202-281
-- `CloudVoiceSection.tsx` (563)
-  CloudDestination L47 · Props L48 · CloudVoiceChoice L54-87 · ModelPicker L89-179 · Separated L180-182 · CloudChoices L184-562
-- `EnvironmentRoutesSection.tsx` (363)
-  EnvironmentRoutesSection L54-236 · RouteRow L238-362
-- `OutdatedServerUpdateSection.tsx` (134)
-  OutdatedServerUpdateSection L26-133
-- `ProjectRepositoriesSection.tsx` (192)
-  ProjectRepositoriesSection L39-191
+- `ClaudeAccounts.tsx` (268)
+  useProviderInstanceMutation L33-65 · ClaudeAccount L67-170 · AddClaudeAccount L172-194 · ClaudeAccountForm L196-267
+- `CloudVoiceSection.tsx` (540)
+  CloudDestination L47 · Props L48 · CloudVoiceChoice L54-87 · ModelPicker L89-179 · Separated L180-182 · CloudChoices L184-539
+- `EnvironmentRoutesSection.tsx` (359)
+  EnvironmentRoutesSection L54-236 · RouteRow L238-358
+- `OutdatedServerUpdateSection.tsx` (127)
+  OutdatedServerUpdateSection L26-126
+- `ProjectRepositoriesSection.tsx` (188)
+  ProjectRepositoriesSection L39-187
 - `QuackServerSettingsSection.tsx` (39) — Picks the linked server that holds this phone's Paperi, tasks, calendar and notes.
   QuackServerSettingsSection L13-38
 - `ScheduledTaskPickerScreens.tsx` (310)
   MissingTaskDraft L33-42 · ScheduledTaskModelPickerRouteScreen L44-127 · ScheduledTaskBranchPickerRouteScreen L129-193 · ScheduledTaskThreadPickerRouteScreen L197-309
-- `SettingsAboutRouteScreen.tsx` (163)
-  SettingsAboutRouteScreen L24-41 · AppSettingsSection L43-158 · capitalize L160-162
+- `SettingsAboutRouteScreen.tsx` (159)
+  SettingsAboutRouteScreen L24-41 · AppSettingsSection L43-154 · capitalize L156-158
 - `SettingsAppearanceRouteScreen.tsx` (39)
   SettingsAppearanceRouteScreen L14-38
 - `SettingsAuthRouteScreen.tsx` (62)
   SettingsAuthRouteScreen L24-26 · ConfiguredSettingsAuthRouteScreen L28-61
-- `SettingsClientStorageRouteScreen.tsx` (200)
-  SettingsClientStorageRouteScreen L27-174 · CacheEnvironmentRow L176-199
-- `SettingsEnvironmentDetailRouteScreen.tsx` (449)
-  SettingsEnvironmentDetailRouteScreen L47-58 · EnvironmentDetail L60-448
-- `SettingsEnvironmentsRouteScreen.tsx` (162)
-  SettingsEnvironmentsRouteScreen L29-161
+- `SettingsClientStorageRouteScreen.tsx` (194)
+  SettingsClientStorageRouteScreen L27-170 · CacheEnvironmentRow L172-193
+- `SettingsEnvironmentDetailRouteScreen.tsx` (460)
+  SettingsEnvironmentDetailRouteScreen L47-58 · EnvironmentDetail L60-459
+- `SettingsEnvironmentsRouteScreen.tsx` (165)
+  SettingsEnvironmentsRouteScreen L29-164
 - `SettingsFollowUpRouteScreen.tsx` (78)
   SettingsFollowUpRouteScreen L33-77
-- `SettingsKeyboardRouteScreen.tsx` (86)
-  SettingsKeyboardRouteScreen L44-85
+- `SettingsKeyboardRouteScreen.tsx` (80)
+  SettingsKeyboardRouteScreen L38-79
 - `SettingsLanguageRouteScreen.tsx` (74)
   LanguageSettingsSection L18-33 · SettingsLanguageRouteScreen L35-73
 - `SettingsLegalRouteScreen.tsx` (14)
   SettingsLegalRouteScreen L5-13
-- `SettingsNavigationRouteScreen.tsx` (143)
-  SettingsNavigationRouteScreen L30-142
-- `SettingsNotificationsRouteScreen.tsx` (634)
-  toCloudEnvironmentLinkError L84-88 · canManageConnect L125-136 · NotificationStatus L138 · LiveActivityStatus L139 · LiveActivityBasis L155-159 · liveActivityStatusFrom L161-171 · useDeviceRegistered L173-180 · useNotificationsReady L182-188 · SettingsNotificationsRouteScreen L190-208 · ConfiguredSettingsNotificationsRouteScreen L210-633
-- `SettingsOpenSourceLicensesRouteScreen.tsx` (189)
-  useMobileThirdPartyLicenses L26-34 · LicenseRow L36-49 · SettingsOpenSourceLicensesRouteScreen L51-117 · LicenseDetailProps L119 · SettingsOpenSourceLicenseRouteScreen L121-188
+- `SettingsNavigationRouteScreen.tsx` (139)
+  SettingsNavigationRouteScreen L30-138
+- `SettingsNotificationsRouteScreen.tsx` (615)
+  toCloudEnvironmentLinkError L84-88 · canManageConnect L125-136 · NotificationStatus L138 · LiveActivityStatus L139 · LiveActivityBasis L155-159 · liveActivityStatusFrom L161-171 · useDeviceRegistered L173-180 · useNotificationsReady L182-188 · SettingsNotificationsRouteScreen L190-208 · ConfiguredSettingsNotificationsRouteScreen L210-614
+- `SettingsOpenSourceLicensesRouteScreen.tsx` (190)
+  useMobileThirdPartyLicenses L26-34 · LicenseRow L36-49 · SettingsOpenSourceLicensesRouteScreen L51-118 · LicenseDetailProps L120 · SettingsOpenSourceLicenseRouteScreen L122-189
 - `SettingsProjectGroupingRouteScreen.tsx` (86)
   SettingsProjectGroupingRouteScreen L43-85
-- `SettingsProjectOverviewRouteScreen.tsx` (516)
-  SettingsProjectOverviewRouteScreen L52-130 · ProjectOverviewContent L132-493 · RemoveCheckoutAction L495-515
-- `SettingsProviderAccountsRouteScreen.tsx` (588)
-  SettingsProviderAccountsRouteScreen L42-88 · EnvironmentProviders L90-129 · managedProviders L130-137 · canManageProvider L139-143 · ProviderAccount L145-542 · ProviderAccountSummary L544-587
+- `SettingsProjectOverviewRouteScreen.tsx` (511)
+  SettingsProjectOverviewRouteScreen L52-130 · ProjectOverviewContent L132-488 · RemoveCheckoutAction L490-510
+- `SettingsProviderAccountsRouteScreen.tsx` (579)
+  SettingsProviderAccountsRouteScreen L42-85 · EnvironmentProviders L87-126 · managedProviders L127-134 · canManageProvider L136-140 · ProviderAccount L142-533 · ProviderAccountSummary L535-578
 - `SettingsRouteScreen.logic.ts` (16)
   resolveAgentAwarenessPlatformPresentation L5-15
-- `SettingsRouteScreen.tsx` (326)
-  SettingsRouteScreen L41-46 · WorkspaceSettingsList L47-56 · useSettingsListPlacement L58-70 · SettingsListContent L72-74 · SettingsListScreen L76-107 · SettingsListRow L109 · SettingsListSection L111-114 · ConfiguredSettingsRouteScreen L116-149 · LocalSettingsRouteScreen L151-159 · environmentsRow L161-170 · SettingsList L172-231 · useSettingsIndexSections L233-309 · useOverflowRows L311-325
+- `SettingsRouteScreen.tsx` (322)
+  SettingsRouteScreen L41-46 · WorkspaceSettingsList L47-56 · useSettingsListPlacement L58-70 · SettingsListContent L72-74 · SettingsListScreen L76-107 · SettingsListRow L109 · SettingsListSection L111-114 · ConfiguredSettingsRouteScreen L116-149 · LocalSettingsRouteScreen L151-159 · environmentsRow L161-170 · SettingsList L172-227 · useSettingsIndexSections L229-305 · useOverflowRows L307-321
 - `SettingsScheduledTasksRouteScreen.test.tsx` (329)
   button L214-328
-- `SettingsScheduledTasksRouteScreen.tsx` (1793)
-  ScheduledTaskRoutes L105-111 · weekdayLabel L116-120 · describeSchedule L128-153 · formatTime L154-162 · formatRunAtDate L164-166 · formatRunAtTime L168-170 · timePickerValue L172-183 · isWeekdays L185-188 · repeatLabel L190-203 · FormField L205-234 · SelectRow L236-300 · WebhookFilterRows L302-399 · PickerRow L401-440 · SettingsScheduledTasksRouteScreen L442-534 · SettingsScheduledTaskNewRouteScreen L535-538 · SettingsScheduledTaskEditRouteScreen L540-543 · SettingsScheduledTaskEditorScreen L545-708 · TaskForm L710-1497 · WebhookScheduleDetails L1499-1596 · EnvironmentTasks L1598-1792
+- `SettingsScheduledTasksRouteScreen.tsx` (1757)
+  ScheduledTaskRoutes L105-111 · weekdayLabel L116-120 · describeSchedule L128-153 · formatTime L154-162 · formatRunAtDate L164-166 · formatRunAtTime L168-170 · timePickerValue L172-183 · isWeekdays L185-188 · repeatLabel L190-203 · FormField L205-234 · SelectRow L236-300 · WebhookFilterRows L302-399 · PickerRow L401-440 · SettingsScheduledTasksRouteScreen L442-534 · SettingsScheduledTaskNewRouteScreen L535-538 · SettingsScheduledTaskEditRouteScreen L540-543 · SettingsScheduledTaskEditorScreen L545-706 · TaskForm L708-1475 · WebhookScheduleDetails L1477-1565 · EnvironmentTasks L1567-1756
 - `SettingsServerControlsRouteScreen.test.tsx` (240)
   environment L150-166
-- `SettingsServerControlsRouteScreen.tsx` (646)
-  SettingsPage L49 · planServerSettingsWrites L152-168 · SettingsThreadsRouteScreen L170-172 · SettingsEnvironmentSourceControlRouteScreen L174-176 · SettingsWorktreesRouteScreen L178-180 · SettingsEnvironmentMaintenanceRouteScreen L182-184 · ServerSettingsDetail L186-606 · MixedValuesLabel L608-624 · ManagedPolicyNotice L625-645
-- `SettingsSourceControlDetailRouteScreens.tsx` (246)
-  useDetailEnvironment L42-55 · DetailPage L57-73 · SettingsSourceControlProviderRouteScreen L81-164 · SettingsIssueTrackerRouteScreen L166-245
-- `SettingsThreadRowsRouteScreen.tsx` (479)
-  useSampleContent L58-145 · PictureChoice L146-189 · HeightSketch L198-221 · SettingsThreadRowsRouteScreen L223-396 · ItemFormSheet L400-478
+- `SettingsServerControlsRouteScreen.tsx` (635)
+  SettingsPage L49 · planServerSettingsWrites L152-168 · SettingsThreadsRouteScreen L170-172 · SettingsEnvironmentSourceControlRouteScreen L174-176 · SettingsWorktreesRouteScreen L178-180 · SettingsEnvironmentMaintenanceRouteScreen L182-184 · ServerSettingsDetail L186-595 · MixedValuesLabel L597-613 · ManagedPolicyNotice L614-634
+- `SettingsSourceControlDetailRouteScreens.tsx` (241)
+  useDetailEnvironment L42-55 · DetailPage L57-73 · SettingsSourceControlProviderRouteScreen L81-164 · SettingsIssueTrackerRouteScreen L166-240
+- `SettingsThreadRowsRouteScreen.tsx` (477)
+  useSampleContent L58-145 · PictureChoice L146-189 · HeightSketch L198-221 · SettingsThreadRowsRouteScreen L223-394 · ItemFormSheet L398-476
 - `SettingsVoiceModelsRouteScreen.tsx` (115)
   SettingsVoiceModelsRouteScreen L20-114
-- `SettingsVoiceRouteScreen.tsx` (518)
-  MicrophonePermission L49 · toMicrophonePermission L51-56 · useMicrophonePermission L67-75 · saveDestination L124-137 · EnvironmentChoice L139-183 · EnvironmentMethodSection L184-220 · SettingsVoiceRouteScreen L222-412 · MicrophoneRow L414-517
+- `SettingsVoiceRouteScreen.tsx` (504)
+  MicrophonePermission L49 · toMicrophonePermission L51-56 · useMicrophonePermission L67-75 · saveDestination L124-137 · EnvironmentChoice L139-180 · EnvironmentMethodSection L181-217 · SettingsVoiceRouteScreen L219-403 · MicrophoneRow L405-503
 - `SettingsWorkspaceLayout.android.tsx` (66)
   SettingsWorkspaceLayout L15-65
 - `SettingsWorkspaceLayout.tsx` (6)
   SettingsWorkspaceLayout L3-5
-- `ThreadRowLayoutLanes.tsx` (452)
-  ViewRef L25 · Rect L27-32 · DropTarget L34-39 · measure L41-51 · ThreadRowLayoutLanes L52-352 · LaneChip L354-411 · LayoutChip L412-451
-- `ThreadSettingsSections.tsx` (417)
-  SettingsLabsRouteScreen L37-72 · AutoSettleSettingsRows L80-213 · WorkingSectionSettings L215-243 · NewThreadSettingsSection L245-265 · MachineBetaSetting L267 · AgentFeedbackSection L288-351 · MachineBetaSection L352-416
-- `VoiceModelSection.tsx` (354)
-  useVoiceModels L40-120 · VoiceModels L122 · languageLabel L125-131 · ModelStats L133-204 · DownloadedGlyph L206-227 · VoiceModelRow L229-293 · LocalModelChoice L294-353
+- `ThreadRowLayoutLanes.tsx` (449)
+  ViewRef L25 · Rect L27-32 · DropTarget L34-39 · measure L41-51 · ThreadRowLayoutLanes L52-349 · LaneChip L351-408 · LayoutChip L409-448
+- `ThreadSettingsSections.tsx` (407)
+  SettingsLabsRouteScreen L37-68 · AutoSettleSettingsRows L76-205 · WorkingSectionSettings L207-235 · NewThreadSettingsSection L237-257 · MachineBetaSetting L259 · AgentFeedbackSection L280-343 · MachineBetaSection L344-406
+- `VoiceModelSection.tsx` (343)
+  useVoiceModels L40-117 · VoiceModels L119 · languageLabel L122-128 · ModelStats L130-201 · DownloadedGlyph L203-224 · VoiceModelRow L226-288 · LocalModelChoice L289-342
 - `autoSettleSettingsSync.test.ts` (84)
 - `autoSettleSettingsSync.ts` (37)
   AutoSettleSettings L3-6 · AutoSettleSyncTarget L8-13 · planAutoSettleSettingsSync L15-36
 - `claude-accounts.test.ts` (118)
-- `claude-accounts.ts` (87)
-  CLAUDE_DRIVER L19 · DEFAULT_CLAUDE_INSTANCE_ID L20 · ClaudeAccountDraft L22-25 · configRecord L27-30 · claudeConfigDir L32-37 · planClaudeAccountSave L38-86
+- `claude-accounts.ts` (85)
+  CLAUDE_DRIVER L19 · DEFAULT_CLAUDE_INSTANCE_ID L20 · ClaudeAccountDraft L22-25 · configRecord L27-30 · claudeConfigDir L32-37 · planClaudeAccountSave L38-84
 - `environment-maintenance.test.ts` (132)
-- `environment-maintenance.ts` (104)
-  canMaintainEnvironment L20-26 · supportsEnvironmentUpdate L28-35 · canUpdateEnvironmentProvider L37-50 · fetchReleases L59-67 · findEnvironmentUpdate L69-103
+- `environment-maintenance.ts` (101)
+  canMaintainEnvironment L20-26 · supportsEnvironmentUpdate L28-35 · canUpdateEnvironmentProvider L37-50 · fetchReleases L59-65 · findEnvironmentUpdate L67-100
 - `environmentUpdateCheck.test.ts` (68)
   stubHangingFetch L7-16 · makeRegistry L18-67
 - `environmentUpdateCheck.ts` (75)
@@ -108,8 +108,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `scheduledTaskDraft.ts` (337)
   scheduledTaskDefaultModel L32-53 · ScheduleDraft L55-70 · DEFAULT_SCHEDULE L72-85 · scheduleDraftForTask L87-124 · parseIntervalMinutes L126-128 · scheduleFromDraft L130-198 · Workspace L200 · ScheduledTaskDraft L201-217 · draftSignature L219-248 · hasScheduledTaskDraftChanges L250-255 · moveDraftToThread L257-269 · unbindDraftFromThread L270-279 · changeDraftProject L281-287 · createDraft L289-310 · editDraft L312-336
 - `scheduledTaskPresentation.test.ts` (14)
-- `scheduledTaskPresentation.ts` (105)
-  formatScheduledTaskInterval L30-41 · localCalendarDay L43-46 · formatNextScheduledTaskRun L58-104
+- `scheduledTaskPresentation.ts` (174)
+  formatScheduledTaskInterval L84-95 · localCalendarDay L97-100 · formatNextScheduledTaskRun L112-173
 - `settings-environment-filter.logic.test.ts` (47)
 - `settings-environment-filter.logic.ts` (37) — Toggles one connected environment in the Settings scope. `null` means every environment.
   toggleSettingsEnvironment L7-19 · settingsTargetsForProject L21-36
@@ -127,8 +127,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsSearchRow L195-198 · SettingsSearchSection L200-208 · filterSettingsSections L209-236
 - `useSettingsPageBack.ts` (26) — The page's Back action, or undefined for the first page beside the Settings list on wide
   useSettingsPageBack L12-25
-- `useSettingsWriter.ts` (50)
-  useSettingsWriter L13-49
+- `useSettingsWriter.ts` (47)
+  useSettingsWriter L13-46
 
 ## apps/mobile/src/features/settings/appearance/
 
@@ -163,26 +163,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/settings/components/
 
-- `AutoSettleDaysField.tsx` (28)
-  AutoSettleDaysFieldProps L9-12 · AutoSettleDaysField L14-27
+- `AutoSettleDaysField.tsx` (34)
+  AutoSettleDaysFieldProps L9-12 · AutoSettleDaysField L14-33
 - `BranchNamingSettings.test.tsx` (123)
   InputProps L7-12 · render L39-57 · leaveScreen L58-61 · input L63-122
-- `BranchNamingSettings.tsx` (137)
-  BranchNamingSettings L27-136
-- `DatabaseStorageNotice.tsx` (70) — Suggests `t3 doctor` on every machine whose database still holds at least 1 GiB of freed pages.
-  DatabaseStorageNotice L14-69
-- `IssueTrackerSection.tsx` (356)
-  IssueTrackerSection L61-80 · EnvironmentTrackers L82-132 · IssueTrackerMark L134-150 · IssueTrackerCredentialForm L151-266 · IssueTrackerProjectRows L267-355
-- `ScheduledTaskPromptField.tsx` (91)
-  ScheduledTaskPromptField L17-90
+- `BranchNamingSettings.tsx` (129)
+  BranchNamingSettings L25-128
+- `DatabaseStorageNotice.tsx` (68) — Suggests `t3 doctor` on every machine whose database still holds at least 1 GiB of freed pages.
+  DatabaseStorageNotice L14-67
+- `IssueTrackerSection.tsx` (352)
+  IssueTrackerSection L61-80 · EnvironmentTrackers L82-132 · IssueTrackerMark L134-150 · IssueTrackerCredentialForm L151-266 · IssueTrackerProjectRows L267-351
+- `ScheduledTaskPromptField.tsx` (100)
+  ScheduledTaskPromptField L18-99
 - `SettingsDragHandle.test.tsx` (76)
   PanEvent L6 · PanHandlers L7-11
 - `SettingsDragHandle.tsx` (60)
   SettingsDragHandle L8-59
-- `SettingsEnvironmentFilterHeader.tsx` (78) — The settings scope filter, as an `AppBar` menu.
-  useSettingsEnvironmentMenu L9-77
-- `SettingsLegalDocumentRouteScreen.tsx` (155)
-  SettingsLegalDocumentRouteScreenProps L17-20 · SettingsLegalDocumentRouteScreen L22-154
+- `SettingsEnvironmentFilterHeader.tsx` (80) — The settings scope filter, as an `AppBar` menu.
+  useSettingsEnvironmentMenu L9-79
+- `SettingsLegalDocumentRouteScreen.tsx` (153)
+  SettingsLegalDocumentRouteScreenProps L17-20 · SettingsLegalDocumentRouteScreen L22-152
 - `SettingsProjectOverridesSection.tsx` (35)
   SettingsProjectOverridesSection L8-34
 - `SettingsProviderRow.tsx` (109) — One integration in a settings list: its mark with a status dot, what state it is in, an
@@ -195,10 +195,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsSidebarContext L11-13 · SettingsSection L15-38
 - `SettingsSwitchRow.tsx` (13)
   SettingsSwitchRow L5-12
-- `SourceControlProvidersSection.tsx` (473)
-  sourceControlProviderReady L46-49 · sourceControlProviderSummary L50-91 · SourceControlProvidersSection L92-113 · EnvironmentProviders L115-189 · SourceControlTokenForm L191-331 · HostSettings L333-335 · hostSettingsFields L336-359 · SourceControlHostFieldsForm L360-472
-- `SourceControlSignInSection.tsx` (154)
-  AppSignInRow L30-153
+- `SourceControlProvidersSection.tsx` (450)
+  sourceControlProviderReady L46-49 · sourceControlProviderSummary L50-82 · SourceControlProvidersSection L83-104 · EnvironmentProviders L106-178 · SourceControlTokenForm L180-308 · HostSettings L310-312 · hostSettingsFields L313-336 · SourceControlHostFieldsForm L337-449
+- `SourceControlSignInSection.tsx` (148)
+  AppSignInRow L30-147
 - `settings-page-targets.ts` (33) — Settings pages a Settings row opens.
   SETTINGS_PAGE_TARGETS L2-28 · SettingsPageTarget L30 · SettingsLegalDocumentTarget L32
 

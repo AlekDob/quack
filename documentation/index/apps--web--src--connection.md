@@ -19,16 +19,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   connectPairing L13-24 · connectSshEnvironment L26-37 · reachesEnvironment L39-45
 - `platform.test.ts` (501)
   pendingSetup L47-60 · makeBridge L62-500
-- `platform.ts` (946)
-  currentNetworkStatus L72-77 · NetworkInformationLike L99-103 · currentClientMetadata L176-187 · sshPreparationError L189-204 · provisionDesktopSshEnvironment L254-283 · prepareDesktopSshEnvironment L351-402 · secondaryBearerExpiresAtEpochMs L596-601 · secondaryBearerRefreshAtEpochMs L603-612 · CachedPlatformRegistration L614-620 · PrimaryEnvironmentTargetRead L622-630 · readPrimaryEnvironmentTargetResult L632-640 · primaryRegistrationToRetainAfterTopologyRead L642-647 · canReuseCachedPlatformRegistration L649-658 · canRetainCachedPlatformRegistrationAfterRefreshFailure L660-670 · RejectedSecondaryBootstrap L675-681 · isRejectedSecondaryBootstrap L682-692 · nextRejectedSecondaryBootstrap L694-704 · isRejectedBootstrapCredentialError L706-708 · secondaryRegistrationsToRetainAfterTopologyRead L710-723 · ConnectionPlatformLayerSource L924-931 · layer L933-945
+- `platform.ts` (931)
+  currentNetworkStatus L73-78 · NetworkInformationLike L100-104 · currentClientMetadata L177-188 · sshPreparationError L190-205 · provisionDesktopSshEnvironment L255-284 · prepareDesktopSshEnvironment L342-390 · secondaryBearerExpiresAtEpochMs L580-585 · secondaryBearerRefreshAtEpochMs L587-596 · CachedPlatformRegistration L598-604 · PrimaryEnvironmentTargetRead L606-614 · readPrimaryEnvironmentTargetResult L616-624 · primaryRegistrationToRetainAfterTopologyRead L626-631 · canReuseCachedPlatformRegistration L633-642 · canRetainCachedPlatformRegistrationAfterRefreshFailure L644-654 · RejectedSecondaryBootstrap L659-665 · isRejectedSecondaryBootstrap L666-676 · nextRejectedSecondaryBootstrap L678-688 · isRejectedBootstrapCredentialError L690-692 · secondaryRegistrationsToRetainAfterTopologyRead L694-707 · ConnectionPlatformLayerSource L909-916 · layer L918-930
 - `runtime.browser.test.ts` (30)
   visit L7-29
 - `runtime.ts` (74)
   ConnectionLayerSource L27-33 · connectionAtomRuntime L70-73
 - `storage.browser.test.ts` (73)
 - `storage.test.ts` (288)
-- `storage.ts` (1160)
-  catalogError L114-119 · persistenceError L142-147 · DatabaseHandle L197-200 · withDatabase L240-263 · readDatabaseValueOnConnection L265-283 · writeDatabaseValueOnConnection L285-310 · removeDatabaseValueOnConnection L312-335 · removeDatabaseValuesInRangeOnConnection L337-381 · saveQueryOnConnection L382-450 · readDatabaseValue L452-454 · writeDatabaseValue L456-465 · removeDatabaseValue L467-471 · removeDatabaseValuesInRange L473-481 · threadCacheKey L483-485 · queryCacheKey L487-489 · queryBatchKey L491-493 · vcsRefsCacheKey L495-497 · CatalogBackend L513-520 · makeCatalogBackend L522-557 · CatalogStore L559-565 · makeCatalogStore L567-630 · makeBrowserPullRequestRoutingPermissions L639-733 · layer L750-1159
+- `storage.ts` (1175)
+  catalogError L121-126 · persistenceError L157-162 · DatabaseHandle L212-215 · withDatabase L255-278 · readDatabaseValueOnConnection L280-298 · writeDatabaseValueOnConnection L300-325 · removeDatabaseValueOnConnection L327-350 · removeDatabaseValuesInRangeOnConnection L352-396 · saveQueryOnConnection L397-465 · readDatabaseValue L467-469 · writeDatabaseValue L471-480 · removeDatabaseValue L482-486 · removeDatabaseValuesInRange L488-496 · threadCacheKey L498-500 · queryCacheKey L502-504 · queryBatchKey L506-508 · vcsRefsCacheKey L510-512 · CatalogBackend L528-535 · makeCatalogBackend L537-572 · CatalogStore L574-580 · makeCatalogStore L582-645 · makeBrowserPullRequestRoutingPermissions L654-748 · layer L765-1174
 - `threadTriageOutboxStore.ts` (19) — In localStorage, so tabs share it and clearing the environment cache keeps unsynced changes.
   browserThreadTriageOutboxStore L10-18
 - `useDesktopLocalBootstraps.ts` (27) — The bridge exposes no change event, so this re-reads on an interval while
