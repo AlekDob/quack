@@ -20,7 +20,7 @@ export function useMentionOptions(): MentionOption[] {
     ...(paperi ?? []).map((papero) => ({
       ref: { kind: "papero" as const, paperoId: papero.id },
       label: papero.name,
-      detail: gt`Agent`,
+      detail: gt`Duck`,
     })),
     ...projects
       .filter((project) => !project.isScratch)

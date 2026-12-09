@@ -87,7 +87,7 @@ export function PaperoInstructionsSection(props: {
           className="min-h-28"
           textAlignVertical="top"
           accessibilityLabel={gt`Instructions`}
-          placeholder={gt`What the agent does and how. For example: you help me answer emails, short and friendly.`}
+          placeholder={gt`What the duck does and how. For example: you help me answer emails, short and friendly.`}
           value={props.value}
           maxLength={20_000}
           onChangeText={props.onChange}

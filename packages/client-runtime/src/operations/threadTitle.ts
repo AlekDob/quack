@@ -4,6 +4,7 @@ import type { ChatAttachment } from "@t3tools/contracts";
 import { assistantCitationsToPlainText } from "@t3tools/shared/assistantCitations";
 import { replaceComposerContextReferences } from "@t3tools/shared/composerContextReferences";
 import { composerFileLinksToPlainText } from "@t3tools/shared/composerInlineTokens";
+import { paperoMentionsToPlainText } from "@t3tools/shared/paperoMentions";
 import { truncate } from "@t3tools/shared/String";
 
 import { collectComposerModelMentions } from "../composerModelMentions.ts";
@@ -43,8 +44,9 @@ export function threadTitleTextFromPrompt(value: string, resolve: M = mFallback)
     return reference.label;
   });
   return (
-    normalizeTitleSeed(modelMentionsAsSlugs(composerFileLinksToPlainText(prose))) ||
-    (imageIds.size > 0 ? attachedImagesTitle(imageIds.size, resolve) : "")
+    normalizeTitleSeed(
+      modelMentionsAsSlugs(composerFileLinksToPlainText(paperoMentionsToPlainText(prose))),
+    ) || (imageIds.size > 0 ? attachedImagesTitle(imageIds.size, resolve) : "")
   );
 }
 

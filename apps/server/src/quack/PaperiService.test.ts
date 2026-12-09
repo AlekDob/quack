@@ -6,6 +6,7 @@ import {
   defaultPaperoDuck,
   PAPERO_DUCK_IDS,
 } from "@t3tools/contracts";
+import { formatPaperoMention } from "@t3tools/shared/paperoMentions";
 import * as NodeSqliteClient from "@t3tools/shared/nodeSqliteClient";
 import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";
@@ -102,7 +103,11 @@ layer("PaperiService", (it) => {
       const papero = yield* createPapero;
       const turn = (nativeThreadId: string | null) =>
         Effect.gen(function* () {
-          const prepared = yield* context.prepare({ threadId: papero.threadId, nativeThreadId });
+          const prepared = yield* context.prepare({
+            threadId: papero.threadId,
+            nativeThreadId,
+            text: "",
+          });
           yield* prepared.delivered;
           return prepared.text;
         });
@@ -125,8 +130,23 @@ layer("PaperiService", (it) => {
       const prepared = yield* context.prepare({
         threadId: ThreadId.make("thread:plain"),
         nativeThreadId: "native",
+        text: "hello",
       });
       assert.strictEqual(prepared.text, "");
+    }),
+  );
+
+  it.effect("tells any chat how to ask a Duck its message mentions", () =>
+    Effect.gen(function* () {
+      const context = yield* PaperoTurnContext.PaperoTurnContext;
+      const papero = yield* createPapero;
+      const prepared = yield* context.prepare({
+        threadId: ThreadId.make("thread:plain"),
+        nativeThreadId: "native",
+        text: `${formatPaperoMention(papero)} check this`,
+      });
+      assert.include(prepared.text, "<quack_context>");
+      assert.include(prepared.text, `call papero_ask with paperoId "${papero.id}"`);
     }),
   );
 });

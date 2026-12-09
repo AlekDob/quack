@@ -89,6 +89,7 @@ import * as ProviderSessionManager from "./ProviderSessionManager.ts";
 import * as ProviderTurnStart from "./ProviderTurnStartService.ts";
 import * as RunExecutionService from "./RunExecutionService.ts";
 import * as ProviderUsageAnalytics from "../telemetry/ProviderUsageAnalytics.ts";
+import * as PaperoTurnContext from "../quack/PaperoTurnContext.ts"; // Quack
 import * as RuntimePolicy from "./RuntimePolicy.ts";
 import * as TurnItemPositionStore from "./TurnItemPositionStore.ts";
 
@@ -2810,6 +2811,34 @@ effectIt.effect("sends new steering text when restarting a manual continuation",
     yield* harness.start;
     expect(harness.startTurn.mock.calls[0]?.[0].message.text).toBe("New steering instruction");
     expect(harness.startRootRun.mock.calls[0]?.[0].resume).toBe(false);
+  }),
+);
+
+// Quack
+effectIt.effect("sends the Papero context on a turn with no other pending context", () =>
+  Effect.gen(function* () {
+    const text = "Ask [Duck: Mila](duck:papero-mila)";
+    const harness = makeLocalCommandHarness({ text, sideChat: { contextRun: "delivered" } });
+    const delivered = vi.fn(() => Effect.void);
+    yield* harness.start.pipe(
+      Effect.provideService(PaperoTurnContext.PaperoTurnContext, {
+        prepare: (input) =>
+          Effect.succeed(
+            input.text.includes("](duck:")
+              ? {
+                  text: "<quack_context>Mila</quack_context>",
+                  delivered: Effect.suspend(delivered),
+                }
+              : { text: "", delivered: Effect.void },
+          ),
+      }),
+    );
+    const turn = harness.startTurn.mock.calls[0]?.[0];
+    expect(turn?.message.text).toBe(
+      `<quack_context>Mila</quack_context>\n\nUser message:\n${text}`,
+    );
+    expect(turn?.message.text.slice(turn.inlineContextLength)).toBe(text);
+    expect(delivered).toHaveBeenCalledOnce();
   }),
 );
 

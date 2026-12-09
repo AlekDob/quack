@@ -2297,7 +2297,17 @@ export const layer: Layer.Layer<
         budget,
       } = handoffContext;
       const retryHandoff = resumedRetryHandoff ?? (yield* prepareRetryHandoff(handoffContext));
+      // Quack: Papero context only reaches the provider through the delivery session below.
+      const paperoPending =
+        !slashCommand &&
+        userText !== "" &&
+        (yield* paperoContext.prepare({
+          threadId: projection.thread.id,
+          nativeThreadId: loadedProviderThread.nativeThreadRef?.nativeId ?? null,
+          text: userText,
+        })).text !== "";
       const carriesPendingContext =
+        paperoPending || // Quack
         effectiveHandoffs.length > 0 ||
         retryHandoff.handoffs.length > 0 ||
         retryHandoff.attachments.length > 0 ||
@@ -2541,13 +2551,14 @@ export const layer: Layer.Layer<
             ),
             ...(sideChatContext === "" || sideChatHandoff === undefined ? [] : [sideChatHandoff]),
           ];
-          // Quack: a Papero's identity and memory lead the prompts of its permanent chat.
+          // Quack: a Papero's identity and memory lead its permanent chat; mentioned Ducks, any prompt.
           const papero =
             compact || slashCommand
               ? undefined
               : yield* paperoContext.prepare({
                   threadId: projection.thread.id,
                   nativeThreadId: targetThread.nativeThreadRef?.nativeId ?? null,
+                  text: userText,
                 });
           const context = [papero?.text ?? "", delivery.context, sideChatContext, restartNote]
             .filter((part) => part !== "")

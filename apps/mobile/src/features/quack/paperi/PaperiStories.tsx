@@ -47,7 +47,7 @@ export function PaperiStories() {
   if (paperi === null) {
     // Only while a saved order says agents are coming, so a phone without them never flashes.
     return order.length === 0 ? null : (
-      <StoriesSkeleton label={gt`Loading your agents`} count={order.length} />
+      <StoriesSkeleton label={gt`Loading your ducks`} count={order.length} />
     );
   }
   if (paperi.length === 0) return null;
@@ -110,7 +110,7 @@ function ChooseQuackServerRow() {
     >
       <SymbolView name="person.2" size={14} tintColorClassName="accent-foreground-muted" />
       <Text className="flex-1 text-sm text-foreground-muted" numberOfLines={2}>
-        {gt`Agents are not available on this server. Choose your Quack server`}
+        {gt`Ducks are not available on this server. Choose your Quack server`}
       </Text>
       <SymbolView name="chevron.right" size={12} tintColorClassName="accent-foreground-muted" />
     </Pressable>

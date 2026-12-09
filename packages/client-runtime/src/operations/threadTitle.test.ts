@@ -3,6 +3,12 @@ import { describe, expect, it } from "vite-plus/test";
 import { threadTitleTextFromPrompt } from "./threadTitle.ts";
 
 describe("threadTitleTextFromPrompt", () => {
+  it("names a mentioned Duck by its name", () => {
+    expect(threadTitleTextFromPrompt("[Duck: Mila](duck:p-1) write three titles")).toBe(
+      "Mila write three titles",
+    );
+  });
+
   it("names a mentioned model by its slug, without the reference syntax", () => {
     expect(threadTitleTextFromPrompt("Delegate to model:codex/gpt-6.1-sol and report back")).toBe(
       "Delegate to gpt-6.1-sol and report back",

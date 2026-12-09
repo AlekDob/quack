@@ -758,6 +758,10 @@
     "./paperoThreads": {
       "types": "./src/paperoThreads.ts",
       "import": "./src/paperoThreads.ts"
+    },
+    "./paperoMentions": {
+      "types": "./src/paperoMentions.ts",
+      "import": "./src/paperoMentions.ts"
     }
   },
   "scripts": {

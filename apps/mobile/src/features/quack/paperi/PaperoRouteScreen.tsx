@@ -36,12 +36,12 @@ export function PaperoRouteScreen({ route }: StaticScreenProps<PaperoRouteParams
   };
   return (
     <View className="flex-1 bg-screen">
-      <AppBar title={papero?.name ?? gt`Agent`} onBack={back} />
+      <AppBar title={papero?.name ?? gt`Duck`} onBack={back} />
       {paperi === null ? (
-        <QuackSkeleton label={gt`Loading the agent`} rows={4} />
+        <QuackSkeleton label={gt`Loading the duck`} rows={4} />
       ) : papero === undefined ? (
         <Text className="px-5 py-6 text-sm text-foreground-muted">
-          {gt`This agent no longer exists.`}
+          {gt`This duck no longer exists.`}
         </Text>
       ) : (
         <SavedPapero key={papero.id} environmentId={environmentId} papero={papero} onGone={back} />

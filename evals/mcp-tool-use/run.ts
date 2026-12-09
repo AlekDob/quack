@@ -80,6 +80,8 @@ import {
 import { ThemeToolkit } from "../../apps/server/src/mcp/toolkits/theme/tools.ts";
 import { ThreadToolkit } from "../../apps/server/src/mcp/toolkits/thread/tools.ts";
 import { WorktreeToolkit } from "../../apps/server/src/mcp/toolkits/worktree/tools.ts";
+import { QuackToolkit } from "../../apps/server/src/quack/mcp/tools.ts";
+import { paperoMentionContext } from "../../apps/server/src/quack/paperoMentionContext.ts";
 import {
   CLAUDE_PROVIDER,
   makeClaudeQueryOptions,
@@ -380,6 +382,17 @@ export const McpToolUseCase = Schema.Struct({
     shellMocks: Schema.optional(
       Schema.Array(Schema.Struct({ match: Schema.String, output: Schema.String })),
     ),
+    /** Quack: the user's Ducks. Ducks `prompt` mentions get T3's quack_context ahead of it. */
+    paperi: Schema.optional(
+      Schema.Array(
+        Schema.Struct({
+          id: Schema.String,
+          name: Schema.String,
+          instructions: Schema.String,
+          threadId: Schema.String,
+        }),
+      ),
+    ),
     /** The thread is a side chat's first turn: T3 puts the parent's digest ahead of `prompt`. */
     sideChat: Schema.optional(
       Schema.Struct({ parentThreadId: Schema.String, digest: Schema.Array(Schema.String) }),
@@ -514,7 +527,10 @@ const t3SourceTools: ReadonlyArray<Tool.Any> = [
   DeviceToolkit,
   HtmlToolkit,
   MessageToolkit,
-].flatMap((toolkit): ReadonlyArray<Tool.Any> => Object.values(toolkit.tools));
+]
+  .flatMap((toolkit): ReadonlyArray<Tool.Any> => Object.values(toolkit.tools))
+  // Quack: only the tool any chat may call; the rest of its toolkit is outside this eval.
+  .concat(QuackToolkit.tools.papero_ask);
 // McpHttpServer decodes arguments with each tool's JSON codec, which drops undeclared keys.
 const t3InputDecoders = new Map(
   t3SourceTools.map((tool) => [
@@ -1271,8 +1287,9 @@ export const buildMessages = (sample: Sample) => {
     testCase.promptContext === undefined
       ? testCase.prompt
       : projectComposerContextForProvider({ text: testCase.prompt, ...testCase.promptContext });
-  const prompt =
-    sideChatContext === undefined ? userText : withInlineContext(sideChatContext, userText);
+  const ducks = paperoMentionContext(userText, testCase.setup.paperi ?? [], "eval-thread");
+  const inline = [ducks, sideChatContext ?? ""].filter((part) => part !== "").join("\n\n");
+  const prompt = inline === "" ? userText : withInlineContext(inline, userText);
   const childPrompt = () => taskPrompt({ task: prompt, role: delegateRole });
   if (testCase.prompt !== "")
     push("user", text(role === "delegated-child" ? childPrompt() : prompt));

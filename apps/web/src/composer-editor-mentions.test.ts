@@ -35,6 +35,14 @@ const citation: AssistantCitation = {
 };
 
 describe("splitPromptIntoComposerSegments", () => {
+  it("turns a Duck mention into a papero segment", () => {
+    expect(splitPromptIntoComposerSegments("ask [Duck: Mi\\]la](duck:p-1) now")).toEqual([
+      { type: "text", text: "ask " },
+      { type: "papero", paperoId: "p-1", name: "Mi]la", source: "[Duck: Mi\\]la](duck:p-1)" },
+      { type: "text", text: " now" },
+    ]);
+  });
+
   it("splits mention tokens followed by whitespace into mention segments", () => {
     expect(splitPromptIntoComposerSegments("Inspect @AGENTS.md please")).toEqual([
       { type: "text", text: "Inspect " },

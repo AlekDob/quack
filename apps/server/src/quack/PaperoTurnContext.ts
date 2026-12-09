@@ -10,6 +10,7 @@ import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";
 import * as SqlClient from "effect/sql/SqlClient";
 
+import { paperoMentionContext } from "./paperoMentionContext.ts";
 import { ensureQuackTables } from "./QuackTables.ts";
 import { selectMemories, selectPaperi } from "./quackQueries.ts";
 
@@ -29,15 +30,20 @@ const NONE: PreparedPaperoContext = { text: "", delivered: Effect.void };
 const RESEND_AFTER_TURNS = 10;
 
 /**
- * The Papero's identity, instructions and memory for a turn in its permanent chat. The default
- * does nothing, so the turn start runs unchanged wherever Quack's layer is not provided.
+ * The Papero's identity, instructions and memory for a turn in its permanent chat, and the Ducks
+ * the user's message mentions in any chat. The default does nothing, so the turn start runs
+ * unchanged wherever Quack's layer is not provided.
  */
+interface PrepareInput {
+  readonly threadId: ThreadId;
+  /** The provider conversation the turn goes to; null when not known yet. */
+  readonly nativeThreadId: string | null;
+  /** The user's message; Ducks it mentions add a block to this turn only. */
+  readonly text: string;
+}
+
 export class PaperoTurnContext extends Context.Reference<{
-  readonly prepare: (input: {
-    readonly threadId: ThreadId;
-    /** The provider conversation the turn goes to; null when not known yet. */
-    readonly nativeThreadId: string | null;
-  }) => Effect.Effect<PreparedPaperoContext>;
+  readonly prepare: (input: PrepareInput) => Effect.Effect<PreparedPaperoContext>;
 }>("quack/PaperoTurnContext", {
   defaultValue: () => ({ prepare: () => Effect.succeed(NONE) }),
 }) {}
@@ -91,10 +97,14 @@ function holdsContext(
 const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;
   yield* ensureQuackTables();
-  const prepare = Effect.fn("PaperoTurnContext.prepare")(function* (input: {
-    readonly threadId: ThreadId;
-    readonly nativeThreadId: string | null;
-  }) {
+  const mentions = Effect.fn("PaperoTurnContext.mentions")(function* (
+    text: string,
+    threadId: ThreadId,
+  ) {
+    if (!text.includes("](duck:")) return "";
+    return paperoMentionContext(text, yield* selectPaperi(sql, "1 = 1", []), threadId);
+  });
+  const ownContext = Effect.fn("PaperoTurnContext.ownContext")(function* (input: PrepareInput) {
     const [papero] = yield* selectPaperi(sql, "thread_id = ?", [input.threadId]);
     if (papero === undefined) return NONE;
     const text = paperoContextText(papero, yield* selectMemories(sql, papero.id));
@@ -113,9 +123,16 @@ const make = Effect.gen(function* () {
       ? { text: "", delivered: record(false) }
       : { text, delivered: record(true) };
   });
+  const prepare = Effect.fn("PaperoTurnContext.prepare")(function* (input: PrepareInput) {
+    const own = yield* ownContext(input);
+    const mentioned = yield* mentions(input.text, input.threadId);
+    return mentioned === ""
+      ? own
+      : { ...own, text: [own.text, mentioned].filter((part) => part !== "").join("\n\n") };
+  });
   return {
     // A Papero's chat still runs when its context cannot be read; it only misses the block.
-    prepare: (input: Parameters<typeof prepare>[0]) =>
+    prepare: (input: PrepareInput) =>
       prepare(input).pipe(
         Effect.catchCause(() =>
           Effect.logWarning("Could not read the Papero context").pipe(Effect.as(NONE)),

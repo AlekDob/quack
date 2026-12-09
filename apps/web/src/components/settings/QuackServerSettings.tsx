@@ -34,7 +34,7 @@ export function QuackServerSettingsRow() {
     <SettingsRow
       {...setting("quack-server")}
       devicePreference
-      description={<T>Where agents, tasks, calendar and notes are stored. Saved on this device.</T>}
+      description={<T>Where ducks, tasks, calendar and notes are stored. Saved on this device.</T>}
       control={
         <Select
           value={chosen}

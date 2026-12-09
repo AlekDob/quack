@@ -70,7 +70,7 @@ export function PaperoMemorySection(props: {
   return (
     <ListSection
       title={gt`Memory`}
-      footer={gt`Up to ${{ limit: PAPERO_MEMORY_LIMIT }} facts the agent saves in its chat. The chat's context holds what fits, your facts first, and the agent reads the rest when needed. It cannot change or forget facts you wrote.`}
+      footer={gt`Up to ${{ limit: PAPERO_MEMORY_LIMIT }} facts the duck saves in its chat. The chat's context holds what fits, your facts first, and the duck reads the rest when needed. It cannot change or forget facts you wrote.`}
     >
       {entries === null ? (
         <QuackSkeleton label={gt`Loading the memory`} rows={2} />
@@ -117,7 +117,7 @@ function MemoryEntry(props: {
           {entry.text}
         </Text>
         <Text className="text-xs text-foreground-muted" numberOfLines={1}>
-          {entry.owner === "user" ? gt`You` : gt`Agent`} ·{" "}
+          {entry.owner === "user" ? gt`You` : gt`Duck`} ·{" "}
           <RelativeTime timestamp={entry.updatedAt} />
         </Text>
       </Pressable>
@@ -143,7 +143,7 @@ function MemoryAddField(props: { readonly onAdd: (text: string) => void }) {
         onChangeText={setText}
         onSubmitEditing={submit}
         returnKeyType="done"
-        placeholder={gt`A fact the agent should always know`}
+        placeholder={gt`A fact the duck should always know`}
         accessibilityLabel={gt`New memory`}
         maxLength={2000}
       />

@@ -62,13 +62,13 @@ export function PaperoMemorySection({
       title={gt`Memory`}
       titleAction={
         <InfoTip label={gt`About memory`}>
-          {gt`Up to ${{ limit: PAPERO_MEMORY_LIMIT }} facts the agent saves in its chat. The chat's context holds what fits, your facts first, and the agent reads the rest when needed. It cannot change or forget facts you wrote.`}
+          {gt`Up to ${{ limit: PAPERO_MEMORY_LIMIT }} facts the duck saves in its chat. The chat's context holds what fits, your facts first, and the duck reads the rest when needed. It cannot change or forget facts you wrote.`}
         </InfoTip>
       }
     >
       {outside > 0 ? (
         <p className="px-3 pt-3 pb-1 text-xs text-muted-foreground sm:px-4">
-          {gt`${{ outside }} of ${plural({ count: context.entries.length }, { one: part`${{ count: context.entries.length }} fact`, other: part`${{ count: context.entries.length }} facts` })} ${plural({ outside }, { one: "doesn't fit the chat's context. The agent can still look it up.", other: "don't fit the chat's context. The agent can still look them up." })}`}
+          {gt`${{ outside }} of ${plural({ count: context.entries.length }, { one: part`${{ count: context.entries.length }} fact`, other: part`${{ count: context.entries.length }} facts` })} ${plural({ outside }, { one: "doesn't fit the chat's context. The duck can still look it up.", other: "don't fit the chat's context. The duck can still look them up." })}`}
         </p>
       ) : null}
       {entries === null ? (
@@ -130,7 +130,7 @@ function MemoryAddField({ onAdd }: { readonly onAdd: (text: string) => void }) {
       <Input
         value={text}
         onChange={(event) => setText(event.target.value)}
-        placeholder={gt`A fact the agent should always know`}
+        placeholder={gt`A fact the duck should always know`}
         maxLength={2000}
       />
       <Button type="submit" variant="outline" disabled={text.trim() === ""}>
@@ -181,7 +181,7 @@ function MemoryEntry({
     setText(null);
     if (save && value !== "" && value !== entry.text) onSave(value);
   };
-  const owner = entry.owner === "user" ? gt`You` : gt`Agent`;
+  const owner = entry.owner === "user" ? gt`You` : gt`Duck`;
   return (
     <div
       className={cn(

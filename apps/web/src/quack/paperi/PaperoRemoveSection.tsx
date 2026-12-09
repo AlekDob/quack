@@ -48,10 +48,10 @@ export function PaperoRemoveSection({
   };
   return (
     <>
-      <SettingsSection title={gt({ context: "settings section that removes an agent" })`Remove`}>
+      <SettingsSection title={gt({ context: "settings section that removes a duck" })`Remove`}>
         <SettingsRow
-          title={gt`Remove agent`}
-          description={gt`Deletes the agent and its memory.`}
+          title={gt`Remove duck`}
+          description={gt`Deletes the duck and its memory.`}
           control={
             <Button
               variant="destructive-outline"
@@ -59,7 +59,7 @@ export function PaperoRemoveSection({
               disabled={busy}
               onClick={() => setConfirming(true)}
             >
-              {gt({ context: "button that removes an agent" })`Remove`}
+              {gt({ context: "button that removes a duck" })`Remove`}
             </Button>
           }
         />
@@ -67,7 +67,7 @@ export function PaperoRemoveSection({
       <AlertDialog open={confirming} onOpenChange={setConfirming}>
         <AlertDialogPopup>
           <AlertDialogHeader>
-            <AlertDialogTitle>{gt`Delete agent and its memory?`}</AlertDialogTitle>
+            <AlertDialogTitle>{gt`Delete duck and its memory?`}</AlertDialogTitle>
             <AlertDialogDescription>
               {gt`Deleting ${{ name: papero.name }} also deletes its ${plural({ count: memories }, { one: part`${{ count: memories }} memory`, other: part`${{ count: memories }} memories` })}.`}
             </AlertDialogDescription>

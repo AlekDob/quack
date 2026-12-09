@@ -12,6 +12,7 @@ import {
   ProjectId,
   Papero,
   PaperoCreateInput,
+  PaperoId,
   PaperoMemory,
   PaperoUpdateInput,
   ProviderInteractionMode,
@@ -30,13 +31,16 @@ import {
   QuackTaskUpdateInput,
   QuackTime,
   RuntimeMode,
+  ThreadId,
   TrimmedNonEmptyString,
 } from "@t3tools/contracts";
 import * as Schema from "effect/Schema";
 import { McpSchema, Tool, Toolkit } from "effect/ai";
 
 import * as McpInvocationContext from "../../mcp/McpInvocationContext.ts";
+import * as OrchestratorMcpService from "../../mcp/OrchestratorMcpService.ts";
 import * as ThreadManagementService from "../../orchestration-v2/ThreadManagementService.ts";
+import * as ProjectService from "../../project/ProjectService.ts";
 import * as Notes from "../NotesService.ts";
 import * as Paperi from "../PaperiService.ts";
 import * as Planner from "../PlannerService.ts";
@@ -147,6 +151,35 @@ const BotUpdateTool = Tool.make("bot_update", {
   parameters: PaperoUpdateInput,
   success: Papero,
 }).annotate(Tool.Destructive, true);
+
+const PaperoAskTool = Tool.make("papero_ask", {
+  ...shared,
+  dependencies: [
+    ...shared.dependencies,
+    OrchestratorMcpService.OrchestratorMcpService,
+    ProjectService.ProjectService,
+  ],
+  description:
+    "Ask one of the user's Ducks (Paperi). Use only when the user's message mentions it.",
+  parameters: Schema.Struct({
+    paperoId: PaperoId,
+    message: TrimmedNonEmptyString.check(Schema.isMaxLength(100_000)),
+    mode: Schema.optional(
+      Schema.Literals(["question", "handoff"]).annotate({
+        description:
+          "question (default) waits for its answer; handoff hands the work over and returns at once.",
+      }),
+    ),
+  }),
+  success: Schema.Struct({
+    paperoName: Schema.String,
+    threadId: ThreadId,
+    link: Schema.optional(Schema.String),
+    /** sent (handoff), working (still answering), else its turn's outcome. */
+    status: Schema.String,
+    reply: Schema.optional(Schema.String),
+  }),
+}).annotate(Tool.Destructive, false);
 
 const TaskListTool = Tool.make("task_list", {
   ...shared,
@@ -259,6 +292,7 @@ export const QuackToolkit = Toolkit.make(
   BotListTool,
   BotCreateTool,
   BotUpdateTool,
+  PaperoAskTool,
   TaskListTool,
   TaskCreateTool,
   TaskUpdateTool,

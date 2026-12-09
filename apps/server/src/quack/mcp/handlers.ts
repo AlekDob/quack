@@ -9,13 +9,17 @@ import {
   type OrchestrationV2ProjectedTurnItem,
   QuackError,
   type Papero,
+  type PaperoId,
 } from "@t3tools/contracts";
 import * as Effect from "effect/Effect";
+import * as Option from "effect/Option";
 import * as Schema from "effect/Schema";
 
 import * as McpInvocationContext from "../../mcp/McpInvocationContext.ts";
 import * as McpToolAccess from "../../mcp/McpToolAccess.ts";
+import * as OrchestratorMcpService from "../../mcp/OrchestratorMcpService.ts";
 import { loadCaller, unavailable } from "../../mcp/threadAccess.ts";
+import * as ProjectService from "../../project/ProjectService.ts";
 import * as Notes from "../NotesService.ts";
 import * as Paperi from "../PaperiService.ts";
 import * as Planner from "../PlannerService.ts";
@@ -144,6 +148,87 @@ const schedule = Effect.fn("QuackMcp.schedule")(function* ({
   }
 });
 
+// papero_ask composes the MCP thread tools (send, wait, read): they need the caller's MCP scope
+// and live in the MCP layer, above PaperiService.
+/** One wait, the longest t3_thread_wait allows; a slower Duck answers "working". */
+const ANSWER_WAIT_MS = 45_000;
+
+interface PaperoAskInput {
+  readonly paperoId: PaperoId;
+  readonly message: string;
+  readonly mode?: "question" | "handoff" | undefined;
+}
+
+const refuse = (message: string) =>
+  new OrchestratorMcpFailure({ code: "invalid_request", message });
+
+/** Names the chat and project the message comes from, so the Duck knows who asks. */
+function sourceHeader(
+  mode: "question" | "handoff",
+  chat: string | undefined,
+  project: string | undefined,
+): string {
+  const tail =
+    mode === "question"
+      ? "Your answer goes back to that chat."
+      : "The work is handed over to you; the user follows up here.";
+  if (chat === undefined) return `[Message from an agent outside the user's chats. ${tail}]`;
+  const where = project === undefined ? "" : ` in project ${JSON.stringify(project)}`;
+  return `[Message from the user's chat ${JSON.stringify(chat)}${where}. ${tail}]`;
+}
+
+const callerSource = Effect.fn("QuackMcp.paperoAskSource")(function* () {
+  const { caller } = yield* loadCaller();
+  if (caller === undefined) return { chat: undefined, project: undefined };
+  const projects = yield* ProjectService.ProjectService;
+  const project = yield* projects.getById(caller.projectId).pipe(
+    Effect.map(Option.getOrUndefined),
+    Effect.orElseSucceed(() => undefined),
+  );
+  return { chat: caller.title, project: project?.title };
+});
+
+const askPapero = Effect.fn("QuackMcp.askPapero")(function* (input: PaperoAskInput) {
+  const scope = yield* McpInvocationContext.McpInvocationContext;
+  const paperi = yield* Paperi.PaperiService;
+  const service = yield* OrchestratorMcpService.OrchestratorMcpService;
+  const { paperi: list } = yield* paperi.list.pipe(Effect.mapError(toFailure));
+  const papero = list.find((candidate) => candidate.id === input.paperoId);
+  if (papero === undefined)
+    return yield* refuse(`There is no Duck ${input.paperoId}. Tell the user it can't be reached.`);
+  if (scope.thread?.threadId === papero.threadId)
+    return yield* refuse("This is that Duck's own chat: a Duck cannot ask itself.");
+  const mode = input.mode ?? "question";
+  const source = yield* callerSource();
+  const sent = yield* service.sendToThread(scope, {
+    threadId: papero.threadId,
+    message: `${sourceHeader(mode, source.chat, source.project)}\n\n${input.message}`,
+  });
+  const answer = {
+    paperoName: papero.name,
+    threadId: papero.threadId,
+    ...(sent.link === undefined ? {} : { link: sent.link }),
+  };
+  if (mode === "handoff") return { ...answer, status: "sent" };
+  const waited = yield* service.waitForThread(scope, {
+    threadId: papero.threadId,
+    runId: sent.runId,
+    timeoutMs: ANSWER_WAIT_MS,
+  });
+  if (waited.timedOut) return { ...answer, status: "working" };
+  const read = yield* service.readThread(scope, {
+    threadId: papero.threadId,
+    view: "messages",
+    limit: 10,
+    maxCharsPerItem: 20_000,
+  });
+  const reply = read.items
+    .filter((item) => item.type === "assistant_message" && item.runId === sent.runId)
+    .toSorted((left, right) => left.position - right.position)
+    .at(-1)?.text;
+  return { ...answer, status: waited.status, ...(reply ? { reply } : {}) };
+});
+
 export const layer = McpToolAccess.toLayer(QuackToolkit, {
   bot_memory: McpToolAccess.readsAsCaller((input) =>
     Effect.gen(function* () {
@@ -243,6 +328,8 @@ export const layer = McpToolAccess.toLayer(QuackToolkit, {
       paperi.update(input).pipe(Effect.mapError(toFailure)),
     ),
   ),
+  // The target is the Duck's chat, found from paperoId; sendToThread checks it against the caller.
+  papero_ask: McpToolAccess.writesThreads(() => [], askPapero),
   task_list: McpToolAccess.reads((input) =>
     Effect.flatMap(Planner.PlannerService, (planner) =>
       planner.listTasks(input).pipe(Effect.mapError(toFailure)),

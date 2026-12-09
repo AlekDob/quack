@@ -196,7 +196,7 @@ function useRenamePapero(environmentId: EnvironmentId, papero: Papero) {
     cancel();
     const trimmed = name.trim();
     if (trimmed.length === 0) {
-      toastManager.add({ type: "warning", title: gt`Agent name cannot be empty` });
+      toastManager.add({ type: "warning", title: gt`Duck name cannot be empty` });
       return;
     }
     if (trimmed !== papero.name)
@@ -213,7 +213,7 @@ function RenameField({ rename }: { readonly rename: Rename }) {
       autoFocus
       value={value}
       maxLength={80}
-      aria-label={gt`Agent name`}
+      aria-label={gt`Duck name`}
       onChange={(event) => rename.setValue(event.target.value)}
       onFocus={(event) => event.currentTarget.select()}
       onKeyDown={(event) => {

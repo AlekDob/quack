@@ -95,7 +95,7 @@ export function BlockInput({ block, focus, onText, onKey, onBlur }: Props) {
         <PickerMenu
           id={listId}
           label={gt`Mentions`}
-          empty={gt`No project or agent with this name.`}
+          empty={gt`No project or duck with this name.`}
           rows={mentions.rows}
           active={mentions.active}
           onHover={mentions.setActive}

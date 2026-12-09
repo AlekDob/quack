@@ -7,6 +7,7 @@ import {
 import {
   type EnvironmentId,
   type EnvironmentMachineKind,
+  type Papero,
   type ProjectEntry,
   type ProviderDriverKind,
   type ProviderInstanceId,
@@ -29,6 +30,7 @@ import { memo, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 import { type ComposerSlashCommand, type ComposerTriggerKind } from "../../composer-logic";
 import { cn } from "~/lib/utils";
+import { DuckImage, paperoDuckId } from "~/quack/PaperoDuck";
 import { Badge } from "../ui/badge";
 import { Command, CommandGroup, CommandItem, CommandList } from "../ui/command";
 import { Tooltip, TooltipPopup, TooltipTrigger } from "../ui/tooltip";
@@ -102,6 +104,13 @@ export type ComposerCommandItem =
       providerDisplayName: string;
       acpRegistryAgentId: string | undefined;
       acpRegistryIconUrl: string | undefined;
+      label: string;
+      description: string;
+    }
+  | {
+      id: string;
+      type: "papero";
+      papero: Papero;
       label: string;
       description: string;
     };
@@ -343,6 +352,9 @@ const ComposerCommandMenuItem = memo(function ComposerCommandMenuItem(props: {
           className="size-4 shrink-0"
           iconClassName="size-4"
         />
+      ) : null}
+      {props.item.type === "papero" ? (
+        <DuckImage duck={paperoDuckId(props.item.papero)} className="size-4 rounded-sm" />
       ) : null}
       {pullRequestPresentation ? (
         <pullRequestPresentation.Icon

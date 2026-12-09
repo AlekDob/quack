@@ -94,6 +94,8 @@ import React, {
 } from "react";
 import { parseAssistantCitationHref } from "@t3tools/shared/assistantCitations";
 import { parseComposerContextHref } from "@t3tools/shared/composerContextReferences";
+import { formatPaperoMention, parsePaperoMentionHref } from "@t3tools/shared/paperoMentions";
+import { PaperoMentionChip } from "~/quack/paperi/PaperoMentionChip";
 import { parseThreadLinkHref } from "@t3tools/shared/threadLinks";
 import { AssistantCitationEmbed } from "./chat/AssistantCitationChip";
 import { MarkdownThreadLink } from "./chat/MarkdownThreadLink";
@@ -454,6 +456,7 @@ function safeUrl(value: string): string {
 function markdownUrlTransform(href: string) {
   if (parseAssistantCitationHref(href)) return href;
   if (parseComposerContextHref(href)) return href;
+  if (parsePaperoMentionHref(href)) return href;
   if (parseThreadLinkHref(href)) return href;
   if (isWindowsDrivePathHref(href)) return href;
   if (isLocalEditorFileHref(href)) return href;
@@ -1357,6 +1360,17 @@ const CHAT_MARKDOWN_COMPONENTS = {
         />
       ) : (
         <span>{label ?? gt`Thread`}</span>
+      );
+    }
+    const paperoId = href ? parsePaperoMentionHref(href) : null;
+    if (paperoId) {
+      const name = hastPlainTextDeep(node).replace(/^Duck: /, "") || paperoId;
+      return (
+        <PaperoMentionChip
+          paperoId={paperoId}
+          name={name}
+          source={formatPaperoMention({ id: paperoId, name })}
+        />
       );
     }
     const contextReference = href ? parseComposerContextHref(href) : null;

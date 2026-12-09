@@ -1920,7 +1920,9 @@ export const layerMilestoneEvents = Layer.effectDiscard(
 
 // Quack: outside layerTools, so upstream's context budget keeps measuring its own set.
 const layerQuackToolkit = Layer.merge(
-  toolkitRegistration(QuackToolkit, QuackHandlers.layer),
+  toolkitRegistration(QuackToolkit, QuackHandlers.layer).pipe(
+    Layer.provide(OrchestratorMcpService.layer),
+  ),
   QuackVisibility.layer,
 );
 

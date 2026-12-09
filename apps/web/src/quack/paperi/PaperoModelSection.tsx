@@ -107,7 +107,7 @@ function PermissionsRow({
   return (
     <SettingsRow
       title={gt`Permissions`}
-      description={gt`What the agent may do in its chat without asking.`}
+      description={gt`What the duck may do in its chat without asking.`}
       control={
         <Select
           value={value}
@@ -169,8 +169,8 @@ export function PaperoProjectSection({
         title={gt`Project`}
         description={
           onChange
-            ? gt`Where the agent works. It can't change after you create it.`
-            : gt`Where the agent works. It's fixed once created.`
+            ? gt`Where the duck works. It can't change after you create it.`
+            : gt`Where the duck works. It's fixed once created.`
         }
         control={
           <Select

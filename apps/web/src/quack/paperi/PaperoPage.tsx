@@ -53,8 +53,8 @@ export function PaperoPage() {
   };
   if (environmentId === null || (id !== undefined && paperi === null)) {
     return (
-      <PaperoPageFrame title={gt`Agent`} onBack={back}>
-        <div role="status" aria-label={gt`Loading the agent`} className="grid gap-6">
+      <PaperoPageFrame title={gt`Duck`} onBack={back}>
+        <div role="status" aria-label={gt`Loading the duck`} className="grid gap-6">
           <Skeleton className="h-64 w-full" />
           <Skeleton className="h-24 w-full" />
         </div>
@@ -65,8 +65,8 @@ export function PaperoPage() {
   const papero = paperi?.find((item) => item.id === id);
   if (!papero) {
     return (
-      <PaperoPageFrame title={gt`Agent`} onBack={back}>
-        <p className="py-6 text-sm text-muted-foreground">{gt`This agent no longer exists.`}</p>
+      <PaperoPageFrame title={gt`Duck`} onBack={back}>
+        <p className="py-6 text-sm text-muted-foreground">{gt`This duck no longer exists.`}</p>
       </PaperoPageFrame>
     );
   }
@@ -129,7 +129,7 @@ function InstructionsSection(props: {
           <Textarea
             unstyled
             aria-label={gt`Instructions`}
-            placeholder={gt`What the agent does and how. For example: you help me answer emails, short and friendly.`}
+            placeholder={gt`What the duck does and how. For example: you help me answer emails, short and friendly.`}
             value={props.value}
             maxLength={20_000}
             onChange={(event) => props.onChange(event.target.value)}
@@ -152,7 +152,7 @@ function NewPapero({
   const navigate = useNavigate();
   const defaults = usePaperoDefaults(environmentId);
   const create = useAtomCommand(quackEnvironment.createPapero);
-  const [name, setName] = useState(() => gt`New agent`);
+  const [name, setName] = useState(() => gt`New duck`);
   const [instructions, setInstructions] = useState("");
   const [duck, setDuck] = useState(randomDuck);
   const [projectId, setProjectId] = useState<ProjectId | null>(null);
@@ -188,11 +188,11 @@ function NewPapero({
   };
   return (
     <PaperoPageFrame
-      title={gt`New agent`}
+      title={gt`New duck`}
       onBack={onBack}
       action={
         <Button size="sm" disabled={!ready} onClick={() => void submit()}>
-          {busy ? gt`Creating…` : gt`Create agent`}
+          {busy ? gt`Creating…` : gt`Create duck`}
         </Button>
       }
     >

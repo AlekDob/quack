@@ -76,11 +76,11 @@ export function PaperiSidebar() {
     <SidebarGroup>
       <Collapsible open={open}>
         <SidebarSectionHeader
-          title={gt`Agents`}
+          title={gt`Ducks`}
           open={open}
           onToggle={() => setOpen(!open)}
           action={
-            <SidebarSectionHeaderAction label={gt`New agent`} onClick={createPapero}>
+            <SidebarSectionHeaderAction label={gt`New duck`} onClick={createPapero}>
               <PlusIcon />
             </SidebarSectionHeaderAction>
           }
@@ -91,9 +91,9 @@ export function PaperiSidebar() {
               {unreachable && paperi === null ? (
                 <QuackServerNotice server={unreachable} compact />
               ) : environmentId === null || paperi === null ? (
-                <PaperiSkeleton rows={count} label={gt`Loading your agents`} />
+                <PaperiSkeleton rows={count} label={gt`Loading your ducks`} />
               ) : paperi.length === 0 ? (
-                <SidebarEmptyRow label={gt`New agent`} onClick={createPapero} />
+                <SidebarEmptyRow label={gt`New duck`} onClick={createPapero} />
               ) : (
                 <PaperiRows
                   environmentId={environmentId}

@@ -51,6 +51,8 @@ import {
 } from "../pullRequest/pullRequestList.logic";
 import type { ComposerCommandItem } from "./ComposerCommandMenu";
 import { matchComposerModelItems } from "./composerModelMentions";
+import { matchComposerPaperoItems } from "./composerPaperoMentions";
+import { usePaperi, useQuackEnvironmentId } from "~/quack/state";
 import type { ModelEsque } from "./providerIconUtils";
 import type { ProviderInstanceEntry } from "../../providerInstances";
 import {
@@ -143,6 +145,11 @@ export function useComposerMenuItems({
     ...identity,
     machine: environmentMachines.get(identity.environmentId) ?? ("server" as const),
   }));
+  // Ducks live on the Quack server, and a turn reads them from its own server's store.
+  const quackEnvironmentId = useQuackEnvironmentId();
+  const { paperi } = usePaperi(
+    isPathTrigger && quackEnvironmentId === environmentId ? environmentId : null,
+  );
   const workspaceEntries = useComposerPathSearch(
     {
       environmentId,
@@ -236,6 +243,14 @@ export function useComposerMenuItems({
               },
               messages,
             )
+          : []),
+        ...(questionAttachmentTarget === null
+          ? matchComposerPaperoItems({
+              paperi: paperi ?? [],
+              activeThreadId,
+              query: composerTrigger.query,
+              description: gt`Duck`,
+            })
           : []),
         ...matchComposerModelItems({
           instanceEntries: modelMentions.instanceEntries,
