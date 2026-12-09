@@ -792,6 +792,10 @@
       "types": "./src/paperoThreads.ts",
       "import": "./src/paperoThreads.ts"
     },
+    "./projectStatus": {
+      "types": "./src/projectStatus.ts",
+      "import": "./src/projectStatus.ts"
+    },
     "./paperoMentions": {
       "types": "./src/paperoMentions.ts",
       "import": "./src/paperoMentions.ts"

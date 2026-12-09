@@ -38,7 +38,7 @@ const visibleTo = (reader: NoteReader): { where: string; params: Params } => {
   }
 };
 
-// shortcut: `tipo:` and `image:` are read from the body's start, so a frontmatter longer than this
+// shortcut: `tipo:`, `image:` and `progetto:` are read from the body's start, so a frontmatter longer than this
 // loses them; store them in columns if notes ever carry that much frontmatter.
 const FRONTMATTER_HEAD = 4096;
 
@@ -62,6 +62,7 @@ const withLists = ({ head, ...row }: Record<string, unknown>) => {
     visibleTo: splitList(row.visibleTo),
     ...(props.tipo ? { type: props.tipo } : {}),
     ...(image ? { image } : {}),
+    ...(props.progetto ? { project: props.progetto } : {}),
   };
 };
 

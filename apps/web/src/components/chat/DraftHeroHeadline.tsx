@@ -51,6 +51,7 @@ import { DraftProjectName } from "./DraftProjectName";
 import { DraftHeroProjectHeading } from "./DraftHeroProjectHeading";
 import { TriageDraftHero } from "./TriageDraftHero";
 import { DuckGreeting, DuckHero } from "~/duck/DuckHero";
+import { ProjectStatusCard } from "~/quack/projectStatus/ProjectStatusCard";
 
 const ADD_PROJECT_VALUE = "add-project";
 
@@ -369,10 +370,11 @@ export function DraftHeroHeadline({
     );
   }
 
+  const showsProjectStatus = hasResolvedProject && !isScratchDraft;
   return (
     <div className="mx-auto flex w-full max-w-5xl flex-col items-center">
-      {/* Quack: the duck and its greeting on every new chat. */}
-      <DuckHero scratch={isScratchDraft} />
+      {/* Quack: a project chat shows the project's status below; other new chats show the duck. */}
+      {showsProjectStatus ? null : <DuckHero scratch={isScratchDraft} />}
       {hasResolvedProject && !isScratchDraft ? (
         <DraftHeroProjectHeading projectName={resolvedProjectTitle ?? gt`Choose a project`}>
           {projectSelector}
@@ -401,6 +403,14 @@ export function DraftHeroHeadline({
           <span className="min-w-0 truncate">{gt`In group ${{ name: groupName }}`}</span>
         </p>
       )}
+      {showsProjectStatus && activeProject ? (
+        <div className="mt-6 flex w-full justify-center">
+          <ProjectStatusCard
+            projectId={activeProject.id}
+            projectTitle={resolvedProjectTitle ?? activeProject.title}
+          />
+        </div>
+      ) : null}
     </div>
   );
 }

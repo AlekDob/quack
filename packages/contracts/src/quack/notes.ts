@@ -47,6 +47,8 @@ export const NoteSummary = Schema.Struct({
   type: Schema.optional(Schema.String),
   /** Frontmatter `image:`: the http(s) preview of the note's `url:`, shown as its thumbnail. */
   image: Schema.optional(Schema.String),
+  /** Frontmatter `progetto:`: the T3 project a task or project-status note belongs to. */
+  project: Schema.optional(Schema.String),
 });
 export type NoteSummary = typeof NoteSummary.Type;
 
