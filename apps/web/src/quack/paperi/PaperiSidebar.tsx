@@ -70,7 +70,7 @@ export function PaperiSidebar() {
     <SidebarGroup>
       <Collapsible open={open}>
         <SidebarSectionHeader
-          title={gt`Ducks`}
+          title={gt`Agents`}
           open={open}
           onToggle={() => setOpen(!open)}
           action={
