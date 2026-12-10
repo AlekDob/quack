@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-10</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 10 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">ok</span>, pubblicato su main (12154ba6cf). Fatto in un worktree
+        pulito perché il checkout principale ha lavoro non committato.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <div class="n">217</div>
+          <div class="l">commit di T3 entrati</div>
+        </div>
+        <div class="card">
+          <div class="n">107</div>
+          <div class="l">chiavi italiane nuove (web 58, mobile 45, desktop 4)</div>
+        </div>
+        <div class="card">
+          <div class="n">30</div>
+          <div class="l">file in conflitto (8 di codice, 22 cataloghi)</div>
+        </div>
+        <div class="card">
+          <div class="n">5 su 5</div>
+          <div class="l">controlli ok: i18n, shared, web, desktop, server</div>
+        </div>
+      </div>
+
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>
+          Pannello Subagenti con vista dei task delegati e ritorno alla chat principale (web e
+          mobile).
+        </li>
+        <li>
+          I task programmati si compattano finché la cache è calda, se la prossima esecuzione la
+          perderebbe.
+        </li>
+        <li>Barre dei limiti d'uso: scegli se si riempiono con il consumato o con il rimasto.</li>
+      </ul>
+      <p><b>Più veloce</b></p>
+      <ul>
+        <li>Home mobile mostra i contenuti freschi prima alla riapertura.</li>
+        <li>Elenco progetti fluido anche con centinaia di progetti.</li>
+        <li>
+          Dettatura locale più rapida sul computer sotto carico; anteprime ZIP e Office più leggere.
+        </li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>
+          Ricerche (palette, impostazioni, skill, file, etichette) trovano anche i nomi scritti
+          senza accenti.
+        </li>
+        <li>Anteprime file più robuste: testi GBK oltre 1 MB, Word, RTF, TIFF, EPUB, PDF, XML.</li>
+        <li>
+          Cancellare un thread non toglie più un worktree usato da un altro progetto o thread.
+        </li>
+        <li>Allegati fino a 2 GiB, anche via Tailscale.</li>
+        <li>
+          Gruppi di thread nella sidebar: trascinamento, chiusura e snooze non fanno più scatti.
+        </li>
+        <li>
+          Connessioni remote: i dispositivi riprovano dopo un'interruzione di rete; Live Activity
+          iOS non dice più "non aggiornato".
+        </li>
+        <li>Diagnostica con separatori decimali nella lingua dell'app.</li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          Il nostro pannello Skills e il nuovo Subagenti di T3 convivono: tenuti entrambi in barra,
+          palette comandi, store del pannello e ChatView.
+        </li>
+        <li>
+          Impostazioni: la voce di ricerca "Quack server" e quella nuova dei limiti d'uso restano
+          tutte e due.
+        </li>
+        <li>
+          22 cataloghi uniti chiave per chiave, poi rigenerati e tradotti in italiano (gotcha 019
+          aggiornata).
+        </li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          Il checkout principale ha 294 file modificati non committati e `main` locale è indietro di
+          7 commit: va ripulito prima del prossimo pull.
+        </li>
+        <li>Gli altri dispositivi (MacBook, iMac) non hanno ancora questa versione.</li>
+      </ul>
+    </main>
+  </body>
+</html>
