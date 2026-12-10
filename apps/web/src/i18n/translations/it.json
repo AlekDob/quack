@@ -2732,6 +2732,15 @@
   "bc1e9f13486ec3a5": [["host"], " è in attesa che qualcuno approvi questo dispositivo"],
   "48914c27b7c236c1": [["host"], " usa una versione più vecchia di Quack"],
   "1264a8595d7f54c0": "L'orologio di questo dispositivo non è corretto",
+  "4b3c32488aeb6888": ["La sessione di questo dispositivo su ", ["host"], " è scaduta"],
+  "4f999b756625e3c9": ["L'accesso di questo dispositivo a ", ["host"], " è stato revocato"],
+  "2c0262f6931c8c4d": ["Quack su ", ["host"], " non ha ricevuto l'accesso di questo dispositivo"],
+  "96b19540d3b0d48b": "T3 Connect ha rifiutato la prova di accesso di questo dispositivo",
+  "133b5b6c6db541b9": [
+    "Quack su ",
+    ["host"],
+    " ha rifiutato la prova di accesso di questo dispositivo"
+  ],
   "7f1fbbeca06af652": [["host"], " non è collegato al tuo account T3 Connect"],
   "a74cb03733de05dd": "T3 Connect ha restituito un errore",
   "9cb566bb725d2984": ["Il tunnel di ", ["host"], " è ancora in fase di configurazione"],
@@ -2748,6 +2757,7 @@
   "c987a6d0235cc6c4": "Questo dispositivo non riesce a raggiungere T3 Connect",
   "8f820ec6dbabefd2": ["Questo dispositivo non riesce a raggiungere il tunnel di ", ["host"]],
   "5ec39810fe974f5c": ["T3 Connect non è riuscito a raggiungere il tunnel di ", ["host"]],
+  "99764ff16fb386f2": ["Questo dispositivo non ha il permesso di accedere a ", ["host"]],
   "51ae508ed80acee6": ["Quack su ", ["host"], " non ha accettato questo dispositivo"],
   "0bdc021cb93821d7": ["Quack su ", ["host"], " non ha risposto"],
   "bb54c41bcdcd711b": [
@@ -2783,6 +2793,45 @@
     ["host"],
     ", poi riprova."
   ],
+  "f121312ffb55e385": [
+    "La sessione di questo dispositivo su ",
+    ["host"],
+    " è scaduta. Riprova, oppure esci da T3 Connect e accedi di nuovo."
+  ],
+  "296de0abdaad2844": [
+    "La sessione di questo dispositivo su ",
+    ["host"],
+    " è scaduta. Associalo di nuovo con un nuovo link di associazione da ",
+    ["host"],
+    "."
+  ],
+  "055014fc8f5555d6": [
+    "L'accesso di questo dispositivo a ",
+    ["host"],
+    " è stato revocato. Riprova, oppure approva di nuovo questo dispositivo su ",
+    ["host"],
+    "."
+  ],
+  "f74bda2f439dc17e": [
+    "L'accesso di questo dispositivo a ",
+    ["host"],
+    " è stato revocato. Associalo di nuovo con un nuovo link di associazione da ",
+    ["host"],
+    "."
+  ],
+  "2e7dc4607c528a79": "Riprova. Se continua a non funzionare, esci da T3 Connect e accedi di nuovo.",
+  "16c7db717f07a9cc": [
+    "Controlla se un reverse proxy davanti a ",
+    ["host"],
+    " rimuove l'header Authorization, oppure associa di nuovo questo dispositivo con un nuovo link di associazione da ",
+    ["host"],
+    "."
+  ],
+  "f6b8265f592c9ff9": [
+    "Riprova. Se continua a non funzionare, controlla eventuali proxy tra questo dispositivo e ",
+    ["host"],
+    ", oppure associa di nuovo il dispositivo."
+  ],
   "959db46811a67482": "Controlla che questo dispositivo sia connesso allo stesso account T3 Connect dell'host.",
   "08623649139481e8": [
     "Su ",
@@ -2811,6 +2860,23 @@
   "886730f4461ac81a": "Una VPN, un firewall o un ad blocker su questo dispositivo può bloccare T3 Connect.",
   "78e71c35396e1200": "Una VPN, un firewall o un filtro DNS su questo dispositivo può bloccare il tunnel.",
   "1a91e028fcc66d25": "Prova un'altra rete, oppure aggiungi un percorso diretto, come un indirizzo Tailscale.",
+  "cfce15ec99663778": [
+    "L'accesso di questo dispositivo a ",
+    ["host"],
+    " non dà i permessi necessari. Riprova, oppure esci da T3 Connect e accedi di nuovo."
+  ],
+  "be9c037310085460": [
+    "L'accesso di questo dispositivo a ",
+    ["host"],
+    " non dà i permessi necessari. Associalo di nuovo con un link di associazione da ",
+    ["host"],
+    " che conceda i permessi richiesti."
+  ],
+  "a424fe10a4cfed9d": [
+    "Quack su ",
+    ["host"],
+    " non ha accettato l'accesso di questo dispositivo. Riprova, oppure esci da T3 Connect e accedi di nuovo."
+  ],
   "a13e24621d73dee1": [
     "L'accesso di questo dispositivo a ",
     ["host"],
@@ -2847,6 +2913,9 @@
     ["expected"],
     "). Rimuovi questa connessione e aggiungila di nuovo."
   ],
+  "57b997ea239b01eb": "L'ambiente non ha ricevuto le credenziali per questa richiesta.",
+  "4e35f20768655e8d": "La sessione dell'ambiente è scaduta.",
+  "3db2fe8775c0c11c": "La sessione dell'ambiente è stata revocata.",
   "6a7eefcdebd51956": "Le credenziali dell'ambiente non sono valide.",
   "0a923bdf389555ac": "Le credenziali dell'ambiente non danno l'accesso richiesto.",
   "b554ce38015db36b": "L'ambiente ha rifiutato la richiesta di autenticazione.",
@@ -2933,6 +3002,7 @@
   "52b4d993806cfd39": ["Questo browser non riesce a decodificare ", ["codec"], "."],
   "76db937530aeb1a3": ["Decoder video: ", ["message"]],
   "9689a1f05388dacc": "Questo browser non può riprodurre lo stream WebRTC di questo dispositivo.",
+  "fb333d76045b519b": "Questo dispositivo non è più disponibile. Aprilo di nuovo per continuare.",
   "a39d28427152ff07": "Questo Device Hub non offre feed fissi dei display Duo.",
   "f87190afbed03e8a": "Lo stream del dispositivo non riceve più video. Riconnessione in corso…",
   "734a300760368b8c": [
@@ -3470,6 +3540,8 @@
   "bebcd316dae945d9": "Questo rimuove solo le voci del progetto, non i file sul disco.",
   "35dbd4fa0d95b57e": "Le altre voci di questo progetto raggruppato non vengono toccate.",
   "0e54bead1984a4c7": "Questa azione non può essere annullata.",
+  "dfed99393c514126": "La sessione di questo ambiente è scaduta. Aggiorna la pagina oppure associa di nuovo questo dispositivo.",
+  "e86e515f1ecc08b7": "La sessione di questo ambiente è stata revocata. Associa di nuovo questo dispositivo per ripristinare l'accesso.",
   "fc2ffe5f298d89fa": "La sessione di questo ambiente non è più valida (invalid_credential). Aggiorna la pagina oppure chiudi e riapri Quack.",
   "f35ed412353e4761": "L'ambiente non ha risposto alla richiesta della PR.",
   "fbd8f6c6e68baa18": "L'ambiente è stato rimosso.",
@@ -6750,6 +6822,7 @@
   "a9d175e987c826db": "Collega pull request al thread",
   "521642b9445bb6f1": "Mostra elementi collegati",
   "7fe7592667be6494": "Mostra skill",
+  "1157f537c401b4c1": "Mostra subagent",
   "ee6c5844f9bfa854": "Condividi con un ospite",
   "2d3d7b18b952105e": "Riavvia la sessione dell'agente",
   "9f8126ae246984b2": "La sessione dell'agente verrà riavviata",
@@ -7774,12 +7847,14 @@
   "8bd90cda18ebade3": "Il branch di questo thread non ha ancora una pull request.",
   "a6eca6c52b605d23": "Questo thread non ha elementi collegati.",
   "7c0ef22b4d86d3b2": "I dispositivi sono disponibili solo da un thread.",
+  "812a2837be6f89a7": "Questo thread non ha ancora subagent.",
   "55c60f20f43cc38d": "Disponibile solo nell'app desktop.",
   "867cd06c54968cc5": "Disponibile quando un progetto è aperto.",
   "087a6522627d7159": "Disponibile per i repository Git.",
   "73b40c54f292b3df": "Nessuna pull request su questo branch per ora.",
   "e5fd2e5bc474f6f6": "Nessun elemento collegato disponibile.",
   "386a6a7a91f8971f": "Disponibile da un thread.",
+  "af78759c2937cec5": "Nessun subagent in questo thread per ora.",
   "a431afada3e32d25": "Disponibile dopo il primo messaggio.",
   "e16e8202786b7d0a": "Riattiva audio scheda",
   "b9a80f392159f169": "Disattiva audio scheda",
@@ -7790,6 +7865,8 @@
   "3b14d39c5094189f": "Elementi collegati",
   "1764defd1d3b1deb": "Dispositivo",
   "c3117cc485d775d5": "Guarda un simulatore iOS o un emulatore Android.",
+  "9a471246c0b75e69": "Subagent",
+  "87c43dba480dd8e0": "Guarda e apri i subagent in esecuzione per questo thread.",
   "e00d3a5841d2ccdc": "Fai una domanda al volo mentre questo thread continua a lavorare.",
   "3625049ca3119da9": "Skill",
   "c34852f69ea28330": "Sfoglia le skill che l'agente di questo thread può usare.",
@@ -7933,7 +8010,6 @@
   "feb74aaaa671c005": "L'orario scelto è già passato. Scegline un altro.",
   "9fc9c45ad6a9bd17": "Azione sul thread non disponibile",
   "c09ae2eda0c0bdb5": "Questa connessione non può modificare uno o più thread selezionati.",
-  "b80b9f86f2172c46": "Tutti i progetti",
   "7f1ecb85ce32596b": "Impossibile copiare il branch",
   "373e4ba119612e4e": "Impossibile copiare l'ID del thread",
   "98fc8937fe327596": "Il titolo del thread non può essere vuoto",
@@ -7987,10 +8063,6 @@
   "5e26a7ec14a66804": ["Eliminare il thread \"", ["title"], "\"?"],
   "58be89b53188dea6": "La cronologia della conversazione di questo thread verrà cancellata per sempre.",
   "2713f967f437f01d": "Impossibile eliminare il thread",
-  "2a75a0477e58f02c": ["Progetti: ", ["projects"]],
-  "985e9f1dac7c604e": "Cerca progetti",
-  "c5411f9b4e5753a8": "Cerca progetti...",
-  "a39800db88f2d5c6": ["Impostazioni del progetto ", ["project"]],
   "67869bdb794465ef": "Risultati della ricerca thread",
   "234faf7d865dd9e7": "Impossibile cercare nei messaggi dei thread",
   "783b07af89f80cc1": "Nessun thread trovato",
@@ -8027,7 +8099,6 @@
   "663f4b255cfd45d7": "Risolti",
   "3fa8f2db539948b2": "Caricamento",
   "b655b62eded46c1a": "Impossibile caricare i thread più vecchi. Riprova",
-  "08ff4b5e32bc46b8": "Nessun progetto corrispondente.",
   "6392f9e0f61ae70c": "Ancora nessun progetto",
   "19df05d390e2c3ae": "Mostra tutti i progetti",
   "84fa7d3765db7e84": "Ancora nessun thread",
@@ -9994,9 +10065,11 @@
   "1649f055993d6ad9": "Riserva auto-compattazione",
   "c36246cc116a067b": "Riserva compattazione",
   "33ca2955ef490a23": "Spazio libero",
-  "4c363d865e9f082e": "Scegli un progetto",
   "348af08b0abfeedd": "Aggiungi un progetto",
+  "4c363d865e9f082e": "Scegli un progetto",
   "3054a3b9fe618eeb": ["Nel gruppo ", ["name"]],
+  "985e9f1dac7c604e": "Cerca progetti",
+  "c5411f9b4e5753a8": "Cerca progetti...",
   "1bbfd30a652f7e0f": "oppure inizia senza un progetto",
   "f003a9f95602d5f5": [
     {
@@ -10006,6 +10079,7 @@
     " per iniziare"
   ],
   "99c183d2407cd36d": "Aggiungi un progetto per iniziare",
+  "08ff4b5e32bc46b8": "Nessun progetto corrispondente.",
   "90f531e74be9f1ea": ["Cosa costruiamo in ", ["project"], "?"],
   "e89f7d6b263386e0": "Cosa costruiamo?",
   "2c283e575bd29741": "Media",
@@ -10192,6 +10266,13 @@
     "…"
   ],
   "c3e8cd9bf44e2f43": "Mostro ciò che è stato letto prima.",
+  "df5fdc7a4d8c2be3": [
+    "su ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
   "40feda290b02e463": ["Linguaggio: ", ["language"]],
   "851e344cd1d660bb": "Disattiva il ritorno a capo",
   "7680872380257a67": "Vai a capo automatico",
@@ -10262,6 +10343,8 @@
     }
   ],
   "247271111f0b1553": ["Accedi a ", ["server"]],
+  "44217ed844aab32e": ["Non chiedere di nuovo di accedere a ", ["server"], ""],
+  "7833bb766b06f6d4": "Non chiedere più",
   "03266c0790a8be16": ["Accesso effettuato a ", ["server"]],
   "f52e87345a345e4a": [["server"], " richiede un accesso in Quack"],
   "40444c5493b45927": "L'agente ha bisogno di questo accesso per usare il server. Lo completerai nel browser.",
@@ -10578,13 +10661,20 @@
   "993dcd04611f9571": "Salva in modo sicuro",
   "15113227a275089d": [["markdownCount"], " .md"],
   "6af210186d73db6c": "File Markdown cambiati in questa sessione",
+  "37369a29116b293b": "Torna ai subagent",
   "c4e024a0269050de": ["Eliminare la chat laterale \"", ["title"], "\"?"],
   "a64b88f40d61fcbb": "Questo cancella per sempre la cronologia della conversazione.",
   "a35ead4a249eb413": "Impossibile eliminare la side chat",
+  "82da957e7e4f0b27": "Impossibile fermare il workflow",
+  "4366cec76d6e7174": "Impossibile fermare il subagent",
   "1c6364f171ad0ff0": "Aggiunge questa side chat al prossimo messaggio del thread principale.",
   "45c215da3febd92d": "Elimina la side chat",
   "62f78eb2a68beddf": "Chiudi la side chat",
+  "8d085c9ed0273724": "Ferma l'intero workflow",
+  "e7f34f4a3a1ad8ad": "Ferma subagent",
   "a5e57fdfde50aade": "Aggiungi alla chat",
+  "70821a606b7a7b4f": "Ferma l'intero workflow",
+  "3237699bd13dd4bb": "Ferma subagent",
   "492a438bf9dbd45d": "Questa side chat è stata eliminata.",
   "255a537ab23ddd2d": "Questo thread non è più disponibile.",
   "40e1974e273b1144": ["Skill ", ["label"]],
@@ -10938,10 +11028,12 @@
   "95937b8d260b6a03": [["timeLeft"], "% della finestra rimasto"],
   "faee49a94a7f52f7": ["Si azzera tra ", ["duration"], " · ", ["time"]],
   "97e259062514b692": [["left"], "% rimasto"],
+  "ce5c14971ba74aae": [["label"], ": ", ["used"], "% usato"],
   "b2623d5adf5b4887": [["label"], ": ", ["left"], "% rimasto"],
   "8e3bdf76bd97ef90": "Account connessi",
   "f6729ad1815600e9": ["+", ["percent"], "% tra ", ["duration"], " · ", ["time"]],
   "cc79e9adf707d227": ["Da ", ["sources"]],
+  "ca834f7ebabb9f37": [["label"], ": ", ["used"], "% usato su ", ["accounts"], " account"],
   "bdcef6cf8a531442": [["label"], ": ", ["left"], "% rimasto su ", ["accounts"], " account"],
   "fb9a968239b0bfc2": [["label"], ": ", ["value"]],
   "3484ce88f43275a5": "L'API Appunti non è disponibile durante la copia della richiesta all'admin.",
@@ -11005,7 +11097,6 @@
       }
     ]
   ],
-  "70821a606b7a7b4f": "Ferma l'intero workflow",
   "14172f88d51d8511": "Non riuscito",
   "2a61b633ec5035a5": "Ancora nessun agente",
   "46a1f59b084a6fbe": "Avvio",
@@ -11038,8 +11129,6 @@
   "2f1833ad03b2c8e2": "Agenti precedenti",
   "a5e8accd9ab1ecdd": "Impossibile fare il merge indietro",
   "23d9cb78e50a71b5": "Impossibile disconnettere la sessione dell'agente",
-  "4366cec76d6e7174": "Impossibile fermare il subagent",
-  "82da957e7e4f0b27": "Impossibile fermare il workflow",
   "7816664d19416de2": ["Fai il merge in ", ["parentTitle"]],
   "4573882893fc6858": "Fai il merge indietro sulla conversazione di origine",
   "7de8abc5df9004cc": "Completa un'esecuzione in questo fork prima di rifare il merge indietro",
@@ -11048,6 +11137,7 @@
   "70072b424c800470": ["Ferma il subagente ", ["threadTitle"]],
   "010274c4de338057": ["Genealogia · ", ["runningCount"], " in corso"],
   "205aebd39280171b": "Genealogia",
+  "06dea1c0b1c820eb": "Apri i subagent nel pannello",
   "e9cc11706d0f04d4": "Altre azioni del thread",
   "e570baebc968676c": ["Chat laterali · ", ["runningSideChats"], " in corso"],
   "f3867dc4375508d8": "Chat laterali",
@@ -11058,14 +11148,6 @@
     },
     " non riuscito"
   ],
-  "df5fdc7a4d8c2be3": [
-    "su ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
-  "3237699bd13dd4bb": "Ferma subagent",
   "075398ac562d74b0": "Disconnetti sessione agente",
   "dc702d4d869058ac": ["Impossibile aggiungere ", ["name"]],
   "e1aa7836151aae97": ["Repository ", ["name"]],
@@ -11107,6 +11189,9 @@
   ],
   "92347683e33e9f02": "Inoltra a questo computer, per qualsiasi app qui",
   "3c7763243445b28d": "Ferma server",
+  "ab3eb29c2afd79f9": "Serve il tuo input",
+  "bb587c71ad619254": "Impossibile caricare i subagent",
+  "56a3cb02e961194c": "Nessun subagent per ora",
   "98221e86b713e652": "Controllo in corso…",
   "82bae19370780d87": "Controlla di nuovo",
   "16a8dea865f34121": "Progetto di destinazione",
@@ -11625,6 +11710,7 @@
   "0a58171324dc365f": "Impossibile aprire l'anteprima",
   "d20f79d41609a48e": "Blocco di codice della chat",
   "31b60d3150b19482": "Questa domanda non accetta allegati.",
+  "422734bb99eac85f": ["Puoi allegare fino a ", ["max"], " file per messaggio."],
   "ae7c801438d57a3c": ["Non è stato possibile leggere '", ["name"], "' come immagine."],
   "e6fe89c225496515": [
     "'",
@@ -11636,7 +11722,6 @@
     ["name"],
     "' è troppo grande per essere allegato, anche dopo la compressione."
   ],
-  "422734bb99eac85f": ["Puoi allegare fino a ", ["max"], " file per messaggio."],
   "d4e09351930b6f94": ["'", ["name"], "' è vuoto o non è stato possibile leggerlo."],
   "c6ccb0295c76cfbb": ["Incolla di grandi dimensioni allegato come ", ["name"]],
   "e21de5544877528d": [
@@ -13023,6 +13108,7 @@
   "9d82ebf35bfb4043": "Qui non è ancora successo nulla.",
   "72676bb6ee0259c2": "Stato",
   "b41dac24853bef0c": "Coinvolgimento",
+  "b80b9f86f2172c46": "Tutti i progetti",
   "5bcb1854d06fdb27": [["hidden"], " nascosti"],
   "e339f34bb2e4ad66": "Qualsiasi",
   "2b234896c0ffea22": [
@@ -16105,16 +16191,17 @@
   "e15dec65e9af7991": "Nessun thread archiviato",
   "d0091af66f464127": "Controllo degli ambienti connessi.",
   "733f2678bd120c7e": "I thread archiviati compariranno qui.",
-  "d0f1c09ce8cffc05": [
-    "Archiviato ",
+  "5792186af998d39a": [
+    "Archiviato",
+    " ",
     {
       "i": 1,
-      "v": "rt"
+      "v": "v"
     },
     " · Creato ",
     {
       "i": 2,
-      "v": "rt"
+      "v": "v"
     }
   ],
   "71b051cc106b540c": [
@@ -19486,6 +19573,7 @@
   "7be755d463d8e89c": "Colori del diff",
   "8093a166374c3111": "Animazioni dei pannelli",
   "4289aa2fe13992f5": "Lingua",
+  "c3a48b9bbe9004ae": "Mostra l'utilizzo consumato",
   "3ac964c639e5b2de": "Formato dell'ora",
   "6a994710fa6038b8": "Notifiche nell'app",
   "34e6a30e96e3a25c": "Raggruppamento dei progetti",
@@ -19502,7 +19590,7 @@
   "5b0e2687bc15a535": "Righe dei thread nella barra laterale",
   "7ab7e47220db2448": "Stato predefinito dei file nel diff",
   "705185649eb930eb": "Modifiche agli spazi nel diff",
-  "462923364881e9ec": "Apri in anticipo i pannelli di pull request e modifiche",
+  "1108860eb12b1a2c": "Apri in automatico i pannelli di subagent, pull request e modifiche",
   "086390aaf8ac8864": "Mostra le skill nel menu slash",
   "a8b9148b7c375981": "Compositore con testo formattato",
   "707775b217e0ff0b": "Scorciatoia di invio",
@@ -19547,6 +19635,7 @@
   "d270fb0473096c24": "Ripristina il comportamento predefinito della scorciatoia per uscire",
   "3d5b9f9cfd475dd8": "Comportamento della scorciatoia per uscire",
   "5800d26cbadde60a": "Schermo",
+  "39b83a62239554fc": "Ripristina la direzione predefinita della barra dei limiti di utilizzo",
   "62510e88066336b3": "Ripristina la lingua predefinita",
   "3f671ca6449aa067": "Ripristina il formato dell'ora predefinito",
   "f2450e56e5c042ec": "Formato dell'orario",
@@ -19614,7 +19703,7 @@
   "ff16061e72d7207b": "Ripristina lo stato predefinito dei file nei diff al valore predefinito",
   "2af9803f8d97f2e2": "Compressi",
   "0f2f621b14cb9594": "Espansi",
-  "ac6e0ccffc526b89": "Apri prima le pull request collegate. Altrimenti, apri Modifiche quando cambiano almeno 3 file o 50 righe.",
+  "5343a6d5a58c9fee": "Apri prima i subagent attivi e le pull request collegate. Altrimenti, apri Modifiche quando cambiano almeno 3 file o 50 righe.",
   "04f0afcb696860e0": "Ripristina i pannelli proattivi al valore predefinito",
   "d0f59e3bd18a620a": "Quando compattare un thread Claude inattivo oltre 200.000 token: quando torni, poco prima che la cache del suo prompt scada, oppure mai. Ogni provider Claude può cambiare questa impostazione.",
   "c4187917b1a58a7f": "Ripristina la compattazione dei thread inattivi al valore predefinito",
@@ -19675,6 +19764,7 @@
   "84f3d2cefc8d2a74": "Chiedi conferma prima di eliminare un thread e la sua cronologia della chat.",
   "ca169211b232a6c4": "Chiedi conferma prima di chiudere i terminali e fermare i processi in esecuzione.",
   "3fc130f1e8170073": "La modalità tieni premuto esce anche con due pressioni rapide.",
+  "3c6389b97a0c96f7": "Riempi le barre dei limiti di utilizzo da 0% a 100% usato, invece di svuotarle man mano che il margine si riduce.",
   "72c7fda6ae301e6d": "Predefinito di sistema segue la lingua del tuo browser o del sistema operativo.",
   "b9ebecdb8db71466": "Predefinito di sistema segue le preferenze dell'orologio del tuo browser o del sistema operativo.",
   "62f8a7774dc1ffb7": "Metti in coda",
@@ -21549,12 +21639,13 @@
   "e53926e46882fb86": "notifica toast popup completamento input approvazione errore",
   "5ac8ffe5a0115823": "lingua traduzione inglese english deutsch german español spanish français french português portuguese brasil brazilian chinese 中文 japanese 日本語 korean 한국어 russian русский swedish svenska sprache idioma langue 语言 言語 언어 язык italiano",
   "03ea2c57eab7da04": "paperi ducks duck agenti agents tasks calendar notes environment vps primary device",
+  "c63e9a5eafa16acb": "utilizzo limiti barre direzione usato rimanente quota percentuale",
   "c07429ef849c64c3": "orario ora orologio lingua sistema browser sistema operativo 12 ore 24 ore",
   "91e5a5c66217e7d0": "output token paragrafo bufferizzato attendi turno legacy",
   "70b8c36ffa9244b8": "diff ignora spazi modifiche predefinito",
   "3d6868c98d7d9bc1": "compresso espanso comprimi espandi file pull request pr scheda codice",
   "569646fa8c570d95": "impilato diviso affiancato unificato inline vista",
-  "3e887183b5762f70": "proattivo automaticamente apri diff pull request pr pannello destro agente completamento",
+  "03f05e395eb0ecad": "proattivo automatico apri subagent agenti diff pull request pr pannello destro completamento agente",
   "4a474a930795b92a": "menu dei comandi dollaro $ barra /",
   "6f260bda07e34519": "composer testo formattato tiptap grassetto corsivo markdown stilizzato wysiwyg",
   "6aa85bf2d9d5f5e1": "invio enter comando ctrl multiriga prompt a capo composer",
@@ -21803,6 +21894,8 @@
   "47b0ec14afc8d78e": ", non riuscito",
   "d65c42826207b5ea": ", completato",
   "ed6d7d499e49f776": ", in corso",
+  "2a75a0477e58f02c": ["Progetti: ", ["projects"]],
+  "a39800db88f2d5c6": ["Impostazioni del progetto ", ["project"]],
   "e2d530b6975f1016": "Chiudi l'avviso di aggiornamento del provider",
   "3cef7762c22f5fb1": "Nascondi finché lo stato del provider non cambia",
   "0d3c18666db35887": ["Azioni del gruppo ", ["name"]],
@@ -22396,6 +22489,24 @@
   "4a026afae5f2ff86": "Per ora non c'è niente da azzerare.",
   "31f9b9adac633168": "Nessun credito di reset rimasto.",
   "24b652dda26e8062": "Questo credito è già stato usato.",
+  "e0baa87d79ec7ed5": [["label"], ": ", ["used"], "% usato, ", ["resetsIn"]],
+  "cdf3d054142d3cdc": [
+    ["label"],
+    ": ",
+    ["used"],
+    "% usato, ",
+    ["timeLeft"],
+    "% della finestra rimasto, ",
+    ["resetsIn"]
+  ],
+  "10751469b037b920": [
+    ["label"],
+    ": ",
+    ["used"],
+    "% usato, ",
+    ["timeLeft"],
+    "% della finestra rimasto"
+  ],
   "db30cb90467b0d08": [["label"], ": ", ["remaining"], "% rimasto, ", ["resetsIn"]],
   "2e9a6585b67178ab": [["label"], ": ", ["remaining"], "% rimasto"],
   "c87fc6747c147890": [
@@ -22415,6 +22526,7 @@
     ["timeLeft"],
     "% della finestra rimasto"
   ],
+  "1ce8ed8a85af072d": [["used"], "% usato · ", ["timeLeft"], "% della finestra rimasto"],
   "6977df3fb154ad9c": [["remaining"], "% rimasto · ", ["timeLeft"], "% della finestra rimasto"],
   "b7d2b3e87fd73e81": [["remaining"], "% rimasto"],
   "8916271b7399914a": ["Si azzera ", ["resetsAt"], " · ", ["resetsIn"]],
@@ -22426,17 +22538,21 @@
   "41f3328940bf1211": ["Account ", ["initials"]],
   "21fbd82ecb2862c7": "Piano",
   "542b6cc324265cb6": "Tramite",
+  "1d28859f957f9a4b": "Usato",
   "b542cf2e60ab1a0a": "Resta",
   "d842db45f35ec58e": "Reset",
   "e686e0ac1986b577": "Ritmo uniforme",
+  "4817dcff4ca87b3a": [["elapsed"], "% usato finora"],
   "9915572f1f5d2fac": [["timeLeft"], "% rimasto a questo punto"],
   "1c882890d60a10ff": "Ripristina",
   "978ddc74c8ebe025": ["+", ["percent"], "% del totale"],
   "1d276746d73a51bd": "Uso del credito di reset…",
+  "aaece382549a115a": [["name"], ": ", ["used"], "% usato"],
   "06ec0d8964fa64d8": [["name"], ": ", ["remaining"], "% rimasto"],
   "a8a79aa2f38c0d46": "Segmento",
   "6bbf019322d4310a": "Limite $0",
   "809a44f7d19a7a67": "Gestisci l'utilizzo",
+  "8df7cab528d61531": "usato",
   "a00e74aaa421c524": "rimasto",
   "79dc57b3b1a40f91": [
     {
@@ -22458,8 +22574,8 @@
       "v": "v"
     }
   ],
+  "2bebb2c9c65ced7b": "Quack non può mostrare i limiti per le connessioni ChatGPT. Controlla il tuo utilizzo in ChatGPT, oppure accedi con un abbonamento Codex CLI per vedere i limiti qui.",
   "8bd6f07136317c8f": "Nessun provider negli ambienti selezionati segnala limiti di abbonamento.",
-  "87f5d0c61b335f38": "Guarda l'utilizzo in ChatGPT con il tuo account collegato.",
   "d57eef71f53204b9": "Costo",
   "794c799ae95f95cd": "Senza prezzo",
   "f22f04439026c7a9": "Token",
