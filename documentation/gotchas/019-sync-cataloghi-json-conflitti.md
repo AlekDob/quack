@@ -12,3 +12,5 @@ tags: [sync, i18n, merge]
 
 **Soluzione**: non risolvere a mano. Unisci per chiave dai tre stage di git (base, nostro, loro): vince upstream, restano solo le chiavi aggiunte da noi. Poi `pnpm exec vp fmt` sui file (senza, il diff è enorme), commit del merge, `vp run i18n:generate` in `apps/web` e `apps/mobile`, `node scripts/quack/translate-it.mjs`, di nuovo `vp fmt` e `pnpm run i18n:check`.
 Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout main`, che in un worktree fallisce.
+
+**2026-12-10**: la cartella principale aveva 294 file modificati a mano, quindi `sync-upstream.sh` si ferma (albero sporco). Il merge è stato fatto in un worktree pulito (HEAD = origin/main) con gli stessi passi a mano e poi `git push origin HEAD:main` (fast-forward). Non toccare il lavoro non committato della cartella principale.
