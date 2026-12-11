@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-11</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 dell'11 dicembre 2026</h1>
+      <p class="sub">Esito: <strong>non eseguito</strong>. Il disco del server è quasi pieno.</p>
+      <div class="grid">
+        <div class="card"><div class="n">4,7 GB</div><div class="l">liberi su / (soglia minima 5 GB)</div></div>
+        <div class="card"><div class="n">0</div><div class="l">commit di T3 entrati</div></div>
+        <div class="card"><div class="n">~387</div><div class="l">commit di T3 in attesa</div></div>
+      </div>
+      <h2>Cosa è successo</h2>
+      <ul>
+        <li>Prima del sync ho controllato lo spazio: 4,6 GB liberi, sotto la soglia.</li>
+        <li>Ho fatto la pulizia sicura (cache di build Docker, cache npm, file vecchi in /tmp): ora 4,7 GB, ancora sotto.</li>
+        <li>Mi sono fermato: nessun merge, nessun controllo, nessun push di codice.</li>
+      </ul>
+      <h2>Novità da T3</h2>
+      <p>Nessuna questa notte. Restano in coda circa 387 commit, che entreranno al prossimo sync riuscito.</p>
+      <h2>Cosa abbiamo toccato noi</h2>
+      <p>Niente: nessun conflitto, nessuna modifica al codice.</p>
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>Serve liberare spazio su / (la cartella pnpm pesa 6,1 GB, i worktree T3 8,8 GB). Non ho cancellato nulla di più rischioso della pulizia sicura.</li>
+        <li>Altrimenti: disco aggiuntivo OVH (100 GB, circa 4,31 euro al mese più IVA).</li>
+        <li>Il checkout principale ha ancora 294 file non committati, quindi il sync dovrà girare in un worktree pulito.</li>
+      </ul>
+    </main>
+  </body>
+</html>
