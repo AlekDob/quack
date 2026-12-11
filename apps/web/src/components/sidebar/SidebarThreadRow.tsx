@@ -27,6 +27,7 @@ import { type EnvironmentThreadSearchMatch } from "@t3tools/client-runtime/state
 import {
   formatWorkingDurationLabel,
   resolveThreadProviderStack,
+  threadRuntimeCanArchive,
   workingDurationShownMs,
 } from "@t3tools/client-runtime/state/models";
 import { scopeThreadRef, scopedThreadKey } from "@t3tools/client-runtime/environment";
@@ -43,6 +44,7 @@ import type { TimestampFormat } from "@t3tools/contracts/settings";
 import {
   AlarmClockIcon,
   AlarmClockOffIcon,
+  ArchiveIcon,
   ArrowRightLeftIcon,
   BotIcon,
   CheckIcon,
@@ -59,6 +61,7 @@ import {
   ShieldQuestionIcon,
   SquarePenIcon,
   TerminalIcon,
+  Trash2Icon,
   Undo2Icon,
   UnplugIcon,
   UserRoundIcon,
@@ -470,6 +473,57 @@ function SidebarThreadTooltip({
   );
 }
 
+// Quack: hover shortcuts for the context menu's Archive and Delete.
+function ThreadRowQuickActions(props: {
+  canArchive: boolean;
+  onArchive: (() => void) | null;
+  onDelete: (() => void) | null;
+}) {
+  const buttonClassName =
+    "inline-flex cursor-pointer items-center rounded-md bg-transparent px-1.5 text-xs text-muted-foreground hover:text-foreground";
+  const stop = (event: ReactMouseEvent, action: () => void) => {
+    event.preventDefault();
+    event.stopPropagation();
+    action();
+  };
+  const { onArchive, onDelete } = props;
+  const gt = useGT();
+  return (
+    <>
+      {onArchive && props.canArchive ? (
+        <SharedTooltipTrigger
+          render={
+            <button
+              type="button"
+              aria-label={gt`Archive thread`}
+              onClick={(event) => stop(event, onArchive)}
+              className={buttonClassName}
+            />
+          }
+          label={<T>Archive thread</T>}
+        >
+          <ArchiveIcon className="size-3.5" />
+        </SharedTooltipTrigger>
+      ) : null}
+      {onDelete ? (
+        <SharedTooltipTrigger
+          render={
+            <button
+              type="button"
+              aria-label={gt`Delete thread`}
+              onClick={(event) => stop(event, onDelete)}
+              className={cn(buttonClassName, "hover:text-destructive")}
+            />
+          }
+          label={<T>Delete thread</T>}
+        >
+          <Trash2Icon className="size-3.5" />
+        </SharedTooltipTrigger>
+      ) : null}
+    </>
+  );
+}
+
 function SnoozeMenuButton(props: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -745,6 +799,8 @@ type SidebarThreadRowProps = {
   onSnooze: (threadRef: ScopedThreadRef, preset: Pick<SnoozePreset, "snoozedUntil">) => void;
   onUnsnooze: (threadRef: ScopedThreadRef) => void;
   onUnpin: (threadRef: ScopedThreadRef) => void;
+  onArchive?: ((threadRef: ScopedThreadRef, title: string) => Promise<void>) | undefined;
+  onDelete?: ((threadRef: ScopedThreadRef, title: string) => Promise<void>) | undefined;
   onAcknowledgeWoke: (threadRef: ScopedThreadRef, visitedAt: string) => void;
   onFileDropThreads?: ((threadRef: ScopedThreadRef, files: File[]) => void) | undefined;
   /** A sample row in the layout editor: no live git, pull request or issue lookups, no hover card. */
@@ -1126,6 +1182,14 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
     event.stopPropagation();
     onUnsnooze(threadRef);
   };
+  const quickActions =
+    canOperateThread && !props.preview && (props.onArchive || props.onDelete) ? (
+      <ThreadRowQuickActions
+        canArchive={threadRuntimeCanArchive(thread.runtime)}
+        onArchive={props.onArchive ? () => void props.onArchive?.(threadRef, thread.title) : null}
+        onDelete={props.onDelete ? () => void props.onDelete?.(threadRef, thread.title) : null}
+      />
+    ) : null;
   const handleUnpinClick = (event: ReactMouseEvent) => {
     event.preventDefault();
     event.stopPropagation();
@@ -2046,6 +2110,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
                       snoozeMenuOpen && "pointer-events-auto static opacity-100",
                     )}
                   >
+                    {quickActions}
                     {showSnoozeButton ? (
                       <SnoozeMenuButton
                         open={snoozeMenuOpen}
@@ -2192,7 +2257,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
                     <RelativeTimeLabel timestamp={resolveThreadActivityTimestamp(thread)} />
                   ) : null}
                 </span>
-                {props.settlementSupported || showSnoozeButton || hasUnsentDraft ? (
+                {props.settlementSupported || showSnoozeButton || hasUnsentDraft || quickActions ? (
                   <span
                     className={cn(
                       // Mouse clicks leave Settle focused; focus-within would pin controls over
@@ -2220,6 +2285,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
                         <XIcon className="size-3.5" />
                       </SharedTooltipTrigger>
                     ) : null}
+                    {quickActions}
                     {showSnoozeButton ? (
                       <SnoozeMenuButton
                         open={snoozeMenuOpen}
