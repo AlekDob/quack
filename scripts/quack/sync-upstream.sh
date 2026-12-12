@@ -31,7 +31,7 @@ node scripts/quack/translate-it.mjs
 # Cheapest checks that catch a broken merge: catalogs in sync, and typecheck of the packages we patch.
 pnpm run i18n:check
 for pkg in packages/shared apps/web apps/desktop apps/server; do
-  (cd "$pkg" && pnpm exec vp run typecheck)
+  (cd "$pkg" && pnpm exec effect-tsgo tsrs --noEmit)
 done
 
 if [[ -n "$(git status --porcelain)" ]]; then

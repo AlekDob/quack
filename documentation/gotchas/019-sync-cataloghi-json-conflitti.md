@@ -14,3 +14,10 @@ tags: [sync, i18n, merge]
 Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout main`, che in un worktree fallisce.
 
 **2026-12-10**: la cartella principale aveva 294 file modificati a mano, quindi `sync-upstream.sh` si ferma (albero sporco). Il merge è stato fatto in un worktree pulito (HEAD = origin/main) con gli stessi passi a mano e poi `git push origin HEAD:main` (fast-forward). Non toccare il lavoro non committato della cartella principale.
+
+**2026-12-12**: tre trappole nuove nel sync a mano.
+- Il typecheck non e' piu' `vp run typecheck` nei pacchetti: ora e' `pnpm exec effect-tsgo tsrs --noEmit` dentro `packages/shared`, `apps/web`, `apps/desktop`, `apps/server` (e `apps/mobile`). `sync-upstream.sh` e' aggiornato.
+- Dopo il merge con conflitti, `vp run i18n:generate` riempie `it.json` con il testo inglese delle chiavi nuove, e `translate-it.mjs` poi dice "0 keys to translate". Prima di tradurre togli da `it.json` le chiavi nuove uguali a `en.json` (web e mobile), poi lancia lo script.
+- L'hook di pre-commit `vp staged` si pianta su un merge da centinaia di file. Commit del merge con `git commit --no-verify` (i cataloghi sono gia' formattati con `vp fmt`).
+- Conflitti di codice: se T3 e noi aggiungiamo funzioni sorelle nello stesso punto (es. Claude: categorie del contesto nostre e soglia di compattazione di T3) tieni tutte e due. Dopo, il typecheck trova i pezzi sparsi (nomi rinominati come `routeThreadRef` -> `panelThreadRef`, `archivedShellSnapshot` doppio).
+

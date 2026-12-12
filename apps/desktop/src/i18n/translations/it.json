@@ -8,48 +8,28 @@
   "0d4569fb5cff90e0": "Cerco una versione più recente…",
   "be924a534cb8ecc5": [
     "La versione ",
-    [
-      "version"
-    ],
+    ["version"],
     " è disponibile. Può contenere una correzione."
   ],
-  "72dea87608e4858d": [
-    "Aggiorna a ",
-    [
-      "version"
-    ]
-  ],
+  "72dea87608e4858d": ["Aggiorna a ", ["version"]],
   "f5d6ce2d99bfd656": [
     "Download di ",
-    [
-      "version"
-    ],
+    ["version"],
     " in corso. Quack si riavvia al termine del download."
   ],
   "0bd4046617777107": [
     "Download di ",
-    [
-      "version"
-    ],
+    ["version"],
     " in corso (",
-    [
-      "percent"
-    ],
+    ["percent"],
     "%). Quack si riavvia al termine del download."
   ],
   "bf2b26aeee1552f1": [
     "La versione ",
-    [
-      "version"
-    ],
+    ["version"],
     " si è avviata correttamente su questo computer. Scaricala e installala per tornare indietro."
   ],
-  "518893f91e445430": [
-    "Scarica ",
-    [
-      "version"
-    ]
-  ],
+  "518893f91e445430": ["Scarica ", ["version"]],
   "60372d4553a730fd": "Scegli un'altra versione dalla pagina delle release.",
   "c53bda742e62e95f": "Apri le release",
   "d9798df2bfdb7606": "La policy gestita della tua organizzazione ha impedito l'avvio di Quack. Invia i dettagli qui sotto al tuo amministratore IT.",
@@ -59,13 +39,9 @@
   "8ac85f6f6b935f15": "Il server non ha scritto nessun output.",
   "c7854618856ecd2f": [
     "Versione ",
-    [
-      "version"
-    ],
+    ["version"],
     ". Quack riprova in background. Log: ",
-    [
-      "logDir"
-    ]
+    ["logDir"]
   ],
   "4f12f349194f1c68": "Il backend WSL non è ancora disponibile",
   "1f0546c43b56fda7": "Quack userà il backend Windows per questo avvio e riproverà con WSL al prossimo avvio dell'app.",
@@ -74,54 +50,34 @@
   "f2fcf18e12c0e62e": "Un altro server di Quack, come il servizio in background, sta usando questa cartella dati, oppure per questa cartella è configurato un vecchio servizio in background. Ferma quel server o prova `t3 update`. Se il vecchio launcher non riesce ad aggiornarsi, esegui `t3 service uninstall` e, se vuoi, reinstalla con `t3 service install` da una CLI aggiornata. Usa `npx t3@latest` se `t3` manca o è vecchio, e passa `--base-dir` con la home T3 del servizio a ogni comando. Poi riapri Quack. Puoi anche impostare una T3CODE_HOME separata e collegarti al server in esecuzione.",
   "f8a451b31416092a": [
     "Il servizio in background di Quack sta usando questa home di T3 (PID ",
-    [
-      "pid"
-    ],
+    ["pid"],
     ", porta ",
-    [
-      "port"
-    ],
+    ["port"],
     ", versione ",
-    [
-      "version"
-    ],
+    ["version"],
     "). Fermalo con `t3 service uninstall`, passando `--base-dir` con questa home di T3, e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
   ],
   "d330689bf4d09b3c": [
     "Il servizio in background di Quack sta usando questa home di T3 (PID ",
-    [
-      "pid"
-    ],
+    ["pid"],
     ", porta ",
-    [
-      "port"
-    ],
+    ["port"],
     "). Fermalo con `t3 service uninstall`, passando `--base-dir` con questa home di T3, e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
   ],
   "57a607f86f2e172e": [
     "Un altro server Quack (per esempio `t3 serve`, o uno avviato via SSH) sta usando questa home di T3 (PID ",
-    [
-      "pid"
-    ],
+    ["pid"],
     ", porta ",
-    [
-      "port"
-    ],
+    ["port"],
     ", versione ",
-    [
-      "version"
-    ],
+    ["version"],
     "). Se un'app Quack su un altro computer l'ha avviato via SSH, quell'app lo riavvia: rimuovi o disconnetti lì l'ambiente SSH, oppure chiudi quell'app. Poi ferma il server e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
   ],
   "ced465c680b76749": [
     "Un altro server Quack (per esempio `t3 serve`, o uno avviato via SSH) sta usando questa home di T3 (PID ",
-    [
-      "pid"
-    ],
+    ["pid"],
     ", porta ",
-    [
-      "port"
-    ],
+    ["port"],
     "). Se un'app Quack su un altro computer l'ha avviato via SSH, quell'app lo riavvia: rimuovi o disconnetti lì l'ambiente SSH, oppure chiudi quell'app. Poi ferma il server e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
   ],
   "8d0e24a49eef1cd1": "Controlla il server di sviluppo, poi riprova.",
@@ -138,208 +94,80 @@
   "8930286b4c6e67d8": "Nessuna autorità attendibile ha emesso questo certificato.",
   "fafa28a9a0c86ad8": "Questo certificato non è valido per questo indirizzo.",
   "534feb3050ddeb82": "Questo certificato è scaduto o non è ancora valido.",
-  "b5c3a0e2519a5be0": [
-    [
-      "origin"
-    ],
-    " vuole usare la tua fotocamera e il tuo microfono"
-  ],
-  "b1ae3d5ae4066f18": [
-    [
-      "origin"
-    ],
-    " vuole usare il tuo microfono"
-  ],
-  "fae6dfa023d0a4a4": [
-    [
-      "origin"
-    ],
-    " vuole usare la tua fotocamera"
-  ],
+  "b5c3a0e2519a5be0": [["origin"], " vuole usare la tua fotocamera e il tuo microfono"],
+  "b1ae3d5ae4066f18": [["origin"], " vuole usare il tuo microfono"],
+  "fae6dfa023d0a4a4": [["origin"], " vuole usare la tua fotocamera"],
   "30a8ef3bc97aaaae": "macOS ha impedito a Quack di usare la fotocamera e il microfono",
   "124158efd50f261b": "macOS ha impedito a Quack di usare il microfono",
   "f000bce73720651f": "macOS ha impedito a Quack di usare la fotocamera",
   "c345d00924a92be1": "Apri",
   "744985ab3a0d1e4e": "Annulla",
-  "7fbe6d61df6b59b8": [
-    "Aprire questo link ",
-    [
-      "protocol"
-    ],
-    "?"
-  ],
-  "e2bde7802b0fb8b2": [
-    "Una pagina nel browser vuole aprire un'altra applicazione:\n\n",
-    [
-      "url"
-    ]
-  ],
+  "7fbe6d61df6b59b8": ["Aprire questo link ", ["protocol"], "?"],
+  "e2bde7802b0fb8b2": ["Una pagina nel browser vuole aprire un'altra applicazione:\n\n", ["url"]],
   "c4e4ae0b8fe1b147": "Considera attendibile e ricorda",
-  "1c99bdb4ea717497": [
-    [
-      "host"
-    ],
-    " ha un certificato non attendibile"
-  ],
-  "cf80c5ce72c27154": [
-    "Rilasciato a: ",
-    [
-      "name"
-    ]
-  ],
-  "b6276c40af82225c": [
-    "Rilasciato da: ",
-    [
-      "name"
-    ]
-  ],
-  "d6aea91e5a2a33c0": [
-    "Valido: ",
-    [
-      "start"
-    ],
-    " – ",
-    [
-      "end"
-    ]
-  ],
-  "b6885e2f5a4dda1a": [
-    "Impronta digitale: ",
-    [
-      "fingerprint"
-    ]
-  ],
+  "1c99bdb4ea717497": [["host"], " ha un certificato non attendibile"],
+  "cf80c5ce72c27154": ["Rilasciato a: ", ["name"]],
+  "b6276c40af82225c": ["Rilasciato da: ", ["name"]],
+  "d6aea91e5a2a33c0": ["Valido: ", ["start"], " – ", ["end"]],
+  "b6885e2f5a4dda1a": ["Impronta digitale: ", ["fingerprint"]],
   "adb80c5e0028772a": "Fidati solo se sai che questo certificato appartiene al sito. Se cancelli i cookie di questo profilo del browser, verrà dimenticato.",
-  "08b5d738539b7463": [
-    "Impossibile considerare attendibile il certificato per ",
-    [
-      "host"
-    ]
-  ],
+  "08b5d738539b7463": ["Impossibile considerare attendibile il certificato per ", ["host"]],
   "ee00a5e4bf95c9bf": "Quack non ha potuto salvare questa approvazione, quindi la pagina resta bloccata. Controlla che il disco non sia pieno e che la sua cartella dati sia scrivibile, poi riprova.",
   "68efd8afc5acda41": "Consenti",
   "b99b41c2bbd45a69": "Blocca",
-  "50f30c68d9047924": [
-    [
-      "origin"
-    ],
-    " vuole conoscere la tua posizione"
-  ],
-  "d2531b5fc19c58b3": [
-    [
-      "origin"
-    ],
-    " vuole vedere testo e immagini copiati negli appunti"
-  ],
+  "50f30c68d9047924": [["origin"], " vuole conoscere la tua posizione"],
+  "d2531b5fc19c58b3": [["origin"], " vuole vedere testo e immagini copiati negli appunti"],
   "3e5d36d1fd7f2bf4": "Consenti Quack in Impostazioni di Sistema › Privacy e sicurezza, poi riavvia Quack.",
   "3dc72d36f773ee32": "Esci",
   "21da1557b49dac2b": "Resta",
   "91e43e48467582a4": "Vuoi uscire da questa pagina?",
   "024cc23f99870bbd": "Le modifiche fatte potrebbero non essere salvate.",
-  "2605288cfd106cc8": [
-    "Anteprima · ",
-    [
-      "title"
-    ]
-  ],
+  "2605288cfd106cc8": ["Anteprima · ", ["title"]],
   "5fc83e63e028cfed": "Anteprima del browser",
   "9a977b37cce7d9ea": "Passkey senza nome",
   "8cfcc2b2943aae3e": "Scegli una passkey",
   "936b24e87270b744": "Nightly",
   "e0b83984bb26f730": "Stabile",
   "401d077e95c45668": "Sei aggiornato!",
-  "8fad8b3d58041567": [
-    "Quack ",
-    [
-      "version"
-    ],
-    " è al momento la versione più recente disponibile."
-  ],
+  "8fad8b3d58041567": ["Quack ", ["version"], " è al momento la versione più recente disponibile."],
   "bc180ba81f137d59": "Aggiornamento disponibile",
   "a26766a65f6111e3": "È disponibile una nuova versione di Quack.",
-  "e63b9fa18a099b0c": [
-    "Quack ",
-    [
-      "version"
-    ],
-    " è disponibile."
-  ],
-  "ea99dc48faea2f7d": [
-    "Stai usando Quack ",
-    [
-      "version"
-    ],
-    "."
-  ],
+  "e63b9fa18a099b0c": ["Quack ", ["version"], " è disponibile."],
+  "ea99dc48faea2f7d": ["Stai usando Quack ", ["version"], "."],
   "716c7a6c7bba40ad": "Scarica",
   "e821adbeb7085e2f": "Più tardi",
   "6b1b0f96f8c91702": "Download dell'aggiornamento in corso",
   "c9d7dc5db1cde9e3": "Una nuova versione di Quack si sta già scaricando.",
-  "5145d26d268fab9c": [
-    "Quack ",
-    [
-      "version"
-    ],
-    " è già in download."
-  ],
+  "5145d26d268fab9c": ["Quack ", ["version"], " è già in download."],
   "e53efea34895f488": "Aggiornamento pronto",
   "5565c71b971fc3dd": "Una nuova versione di Quack è pronta da installare.",
-  "302750b9666e25e9": [
-    "Quack ",
-    [
-      "version"
-    ],
-    " è pronto per essere installato."
-  ],
+  "302750b9666e25e9": ["Quack ", ["version"], " è pronto per essere installato."],
   "20e91b9d22c2f46f": "Quack si riavvierà per installarla. Le attività in corso verranno interrotte.",
   "2a756fa33474e953": "Riavvia",
   "ff98238d55935e08": "Controllo aggiornamenti non riuscito",
   "fd5639b545281ae6": "Non è stato possibile cercare aggiornamenti.",
   "e370358afa225f8f": [
     "Questa build ",
-    [
-      "build"
-    ],
+    ["build"],
     " non può aggiornarsi da sola dal canale ",
-    [
-      "saved"
-    ],
+    ["saved"],
     ". Rimetti il canale di aggiornamento su ",
-    [
-      "build"
-    ],
+    ["build"],
     ", oppure usa Rivedi accanto a Canale di aggiornamento per riprovare il passaggio a ",
-    [
-      "saved"
-    ],
+    ["saved"],
     "."
   ],
   "1f5f812f6dfbddce": "Si è verificato un errore sconosciuto. Riprova più tardi.",
   "21f3082feec7a4a3": "Aggiornamenti non disponibili",
   "f50c240922fc42a6": "Gli aggiornamenti automatici non sono disponibili al momento.",
-  "461d2709ee66419a": [
-    "Informazioni su ",
-    [
-      "appName"
-    ]
-  ],
+  "461d2709ee66419a": ["Informazioni su ", ["appName"]],
   "7899be6b2ab267c9": "Cerca aggiornamenti...",
   "87111169e6f002e4": "Impostazioni...",
   "4a68edd86ac8138e": "Servizi",
-  "ea5807311cde5ccb": [
-    "Nascondi ",
-    [
-      "appName"
-    ]
-  ],
+  "ea5807311cde5ccb": ["Nascondi ", ["appName"]],
   "ed6261c81e85b1be": "Nascondi gli altri",
   "683ee862a8f20cb3": "Mostra tutto",
-  "3b81d07d6c446645": [
-    "Esci da ",
-    [
-      "appName"
-    ]
-  ],
+  "3b81d07d6c446645": ["Esci da ", ["appName"]],
   "0d91c5bf1f88e860": "File",
   "3d4f5cfdfbc1ee83": "Chiudi gli strumenti per sviluppatori",
   "2fc9e196cf9b50a6": "Chiudi la finestra",

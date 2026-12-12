@@ -454,7 +454,9 @@ export function useThreadActions() {
   const unarchiveDelegatedChildren = async (parent: ScopedThreadRef) => {
     const environmentIds = [...appAtomRegistry.get(environmentServerConfigsAtom).keys()];
     const snapshots = await Promise.all(
-      environmentIds.map((environmentId) => loadArchivedShellSnapshot({ environmentId, input: {} })),
+      environmentIds.map((environmentId) =>
+        loadArchivedShellSnapshot({ environmentId, input: {} }),
+      ),
     );
     const archived = snapshots.flatMap((snapshot, index) =>
       snapshot._tag === "Success"

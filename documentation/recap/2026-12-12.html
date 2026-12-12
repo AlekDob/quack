@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-12</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 12 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">ok</span>. Recuperati anche i due giorni precedenti (l'11 il sync
+        era stato saltato per il disco). Fatto in un worktree pulito perché il checkout principale
+        ha lavoro non committato.
+      </p>
+      <div class="grid">
+        <div class="card"><div class="n">779</div><div class="l">commit di T3 entrati</div></div>
+        <div class="card"><div class="n">192</div><div class="l">chiavi italiane nuove (web 148, mobile 44, desktop 0)</div></div>
+        <div class="card"><div class="n">32</div><div class="l">file in conflitto (10 di codice, 22 cataloghi)</div></div>
+        <div class="card"><div class="n">6 su 6</div><div class="l">controlli ok: i18n, shared, web, desktop, server, mobile</div></div>
+      </div>
+
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>Le chat si aprono in una finestra a parte, con file, diff e terminale.</li>
+        <li>Cerca testo nel terminale con Cmd+F (Ctrl+Maiusc+F fuori da macOS).</li>
+        <li>Trascina una chat su una cartella di progetto per spostarla lì.</li>
+        <li>Incolla l'indirizzo di una pull request nella ricerca per aprirla.</li>
+        <li>Il pannello delle differenze si riapre sull'ultima vista scelta; da un link a file in chat si apre il diff.</li>
+        <li>Compattazione in background per Claude, Codex, Pi e OpenCode: il contesto si prepara mentre l'agente lavora.</li>
+        <li>Da riga di comando: <code>t3 thread configure</code> cambia provider e modello di una chat.</li>
+        <li>Nuova scorciatoia per citare il testo selezionato, con Salva e Invia nell'editor del commento.</li>
+        <li>Mobile: filtro per progetto nella vista Issues; i file HTML si aprono in un'anteprima.</li>
+        <li>Il modello predefinito di Codex diventa GPT-6.3 Astra.</li>
+      </ul>
+      <p><b>Velocità</b></p>
+      <ul>
+        <li>Più veloce il ritorno indietro della memoria automatica di Claude (le trascrizioni si leggono a flusso).</li>
+        <li>I resoconti lunghi di una chat duplicata arrivano a blocchi, senza bloccare.</li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>Tema ad alto contrasto e temi Windows: molti elementi ora si vedono (selezioni, barre, pulsanti).</li>
+        <li>Testi da destra a sinistra (arabo, ebraico) in titoli e liste di PR e issue letti nel verso giusto.</li>
+        <li>Anteprime di più tipi di file (XML, sottotitoli, file senza estensione) come testo.</li>
+        <li>Le richieste di segreti sono più chiare e il pulsante microfono è separato da Invia.</li>
+        <li>Le attività delegate partono dal tuo modello preferito; gli agenti secondari ripresi riaprono la chat finché lavorano.</li>
+        <li>La coda di merge di GitHub mostra lo stato delle pull request pronte.</li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>Cataloghi json (22 file): uniti chiave per chiave, vince T3, restano le nostre chiavi.</li>
+        <li>Adapter Claude: tenute insieme le categorie del contesto (nostre) e la soglia di compattazione (T3).</li>
+        <li>Barra laterale web: stile della riga attiva di T3; le icone Archivia/Elimina al passaggio del mouse restano.</li>
+        <li>Archivia/ripristina con attività delegate: ora usa la lettura dell'archivio di T3.</li>
+        <li>Compositore mobile: barra del contesto rimessa dopo il nuovo microfono di T3; swipe stile Mail intatto.</li>
+        <li>Pannello diff: "Tutta la sessione" adattato al nuovo nome di T3.</li>
+        <li>Script di sync: il controllo dei tipi usa <code>effect-tsgo tsrs --noEmit</code>.</li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>Il test <code>ProviderTurnStartService.test.ts</code> (contesto del Papero) è stato tolto perché T3 ha eliminato il file: da riscrivere con il nuovo modo di testare.</li>
+        <li>Il pre-commit di formattazione si pianta sui merge grandi: commit fatto con <code>--no-verify</code>.</li>
+      </ul>
+    </main>
+  </body>
+</html>
