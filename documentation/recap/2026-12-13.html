@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-13</title>
+    <style>
+      :root { --bg:#fff; --fg:#111; --muted:#666; --card:#f4f4f6; --border:#e2e2e6; --accent:#2433ff; --ok:#12805c; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg:#0b0b0d; --fg:#f2f2f4; --muted:#9a9aa3; --card:#16161a; --border:#26262c; --accent:#7b86ff; --ok:#3ecf9a; }
+      }
+      body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui,sans-serif; }
+      main { max-width:720px; margin:0 auto; padding:20px 16px 40px; }
+      h1 { font-size:20px; margin:0 0 4px; }
+      h2 { font-size:15px; margin:26px 0 8px; color:var(--accent); }
+      .sub { color:var(--muted); margin:0 0 16px; }
+      .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px; }
+      .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:10px 12px; }
+      .n { font-size:22px; font-weight:700; }
+      .l { color:var(--muted); font-size:12px; }
+      .ok { color:var(--ok); font-weight:600; }
+      ul { margin:0; padding-left:18px; }
+      li { margin:3px 0; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 13 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">ok</span>. Fatto in un worktree pulito perché il checkout principale
+        ha lavoro non committato.
+      </p>
+      <div class="grid">
+        <div class="card"><div class="n">294</div><div class="l">commit di T3 entrati</div></div>
+        <div class="card"><div class="n">74</div><div class="l">chiavi italiane nuove (web 16, mobile 49, desktop 9)</div></div>
+        <div class="card"><div class="n">29</div><div class="l">file in conflitto (7 di codice, 22 cataloghi)</div></div>
+        <div class="card"><div class="n">6 su 6</div><div class="l">controlli ok: i18n, shared, web, desktop, server, mobile</div></div>
+      </div>
+
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>Mobile: le chat si organizzano in gruppi che si chiudono e si aprono.</li>
+        <li>Mobile: le notifiche push possono saltare i turni finiti e arrivano solo quando serve te.</li>
+        <li>Puoi citare le righe selezionate di un file nel compositore e vederle evidenziate in chat.</li>
+        <li>Riordini i messaggi in coda, fermi un turno con Esc e vedi i token in entrata e in uscita.</li>
+        <li>Le nuove sessioni di Claude accendono da sole Claude in Chrome.</li>
+        <li>Mobile: foto degli allegati scattate dentro il compositore e icone delle macchine nel filtro chat.</li>
+        <li>Dettatura più rapida e pulita; c'è anche un'impostazione per non ridimensionare le immagini allegate.</li>
+      </ul>
+      <p><b>Velocità</b></p>
+      <ul>
+        <li>Le chat lunghe e quelle con molti agenti secondari si aprono molto più in fretta.</li>
+        <li>Il database SQLite cresce meno e recupera spazio da solo.</li>
+        <li>Meno lavoro a vuoto: anteprime in pausa se nessuno ascolta, eventi inviati solo a chi li segue.</li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>Testi da destra a sinistra (arabo, ebraico) letti e scritti nel verso giusto in tutta l'interfaccia.</li>
+        <li>Gli avvisi dei server MCP che non partono passano dalla chat alle Impostazioni.</li>
+        <li>Pulizia dei worktree più sicura: non cancella più file locali o cartelle di altri progetti.</li>
+        <li>Ripresa dopo la sospensione più affidabile su desktop e mobile, senza blocchi in connessione.</li>
+        <li>I titoli delle sessioni importate di Claude e Pi non prendono più il testo di contesto.</li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>Cataloghi json (22 file): uniti chiave per chiave, vince T3, restano le nostre chiavi.</li>
+        <li>Adapter Claude: tenute le nostre categorie del contesto e la nuova gestione degli avvisi MCP di T3.</li>
+        <li>Impostazioni client: T3 ha semplificato il tipo delle modifiche; la nostra scelta dell'ambiente dei Paperi resta.</li>
+        <li>Schermata di recupero all'avvio: link alle release di Quack; T3 ha tolto il pulsante "Reinstalla".</li>
+        <li>Lista chat mobile: pallino non letto e anteprima a due righe insieme ai nuovi gruppi di T3.</li>
+        <li>Pannello contesto web: tenuto il nostro indicatore di colore, aggiunti i token in entrata e uscita di T3.</li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>Il pre-commit di formattazione si pianta sui merge grandi: commit fatto con <code>--no-verify</code>.</li>
+        <li>La barra tra le righe della lista chat mobile usa il margine nostro (più largo); da controllare a occhio sul telefono con i nuovi gruppi.</li>
+      </ul>
+    </main>
+  </body>
+</html>

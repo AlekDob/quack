@@ -21,3 +21,8 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - L'hook di pre-commit `vp staged` si pianta su un merge da centinaia di file. Commit del merge con `git commit --no-verify` (i cataloghi sono gia' formattati con `vp fmt`).
 - Conflitti di codice: se T3 e noi aggiungiamo funzioni sorelle nello stesso punto (es. Claude: categorie del contesto nostre e soglia di compattazione di T3) tieni tutte e due. Dopo, il typecheck trova i pezzi sparsi (nomi rinominati come `routeThreadRef` -> `panelThreadRef`, `archivedShellSnapshot` doppio).
 
+**2026-12-13**: stessi passi a mano, nuovi conflitti di codice.
+- T3 ha tolto `ClientSettingsPatch` come Schema (ora `type ClientSettingsPatch = Partial<ClientSettings>`): prendi il lato T3 e tieni solo il nostro campo dentro `ClientSettingsSchema`.
+- Claude adapter: T3 ha sostituito `announceMcpSignIns` con `reportMcpStartupFailures`. Tieni la sua e il nostro `readContextCategories`, togli la vecchia.
+- `pnpm exec vp fmt` va lanciato anche sui file di codice toccati dal merge, non solo sui json.
+
