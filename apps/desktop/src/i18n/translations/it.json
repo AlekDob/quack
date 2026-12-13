@@ -1,6 +1,21 @@
 {
   "eb8939d7f18bd058": "Quack non è riuscito ad avviarsi",
   "eb7a98801da6a8d7": "Questa home di Quack non è disponibile",
+  "a296e790f9a214aa": ["Passare a ", ["requestedApp"], "?"],
+  "0ce4afa127b42905": [
+    "Se passi a un'altra app, ",
+    ["runningApp"],
+    " verrà chiuso. I comandi nei terminali locali si fermeranno e gli agenti in esecuzione potrebbero essere interrotti."
+  ],
+  "ca6445ddae9080f7": ["Passa a ", ["requestedApp"]],
+  "a1f25b9eb19f653d": ["Impossibile passare a ", ["requestedApp"]],
+  "e596d72661bcd5cc": "Controlla che l'app sia ancora installata e che tu abbia il permesso di aprirla.",
+  "bc6141a0927f0417": [
+    ["runningApp"],
+    " verrà chiuso dopo questo messaggio. Apri ",
+    ["requestedApp"],
+    " tu stesso per continuare."
+  ],
   "64e0499bb84f2dbc": "Inserisci l'URL principale di un server di sviluppo di Quack in esecuzione su questo dispositivo, nella tua rete locale o nella tua tailnet.",
   "be9c862bf6362cf6": "Inserisci il percorso completo di una cartella di build che contiene index.html.",
   "2fcf62b16083c240": "Impossibile salvare la preferenza del frontend",
@@ -24,19 +39,15 @@
     ["percent"],
     "%). Quack si riavvia al termine del download."
   ],
-  "bf2b26aeee1552f1": [
-    "La versione ",
-    ["version"],
-    " si è avviata correttamente su questo computer. Scaricala e installala per tornare indietro."
-  ],
-  "518893f91e445430": ["Scarica ", ["version"]],
-  "60372d4553a730fd": "Scegli un'altra versione dalla pagina delle release.",
+  "542df728e6d87def": "Controlla la pagina delle versioni per trovare aggiornamenti.",
   "c53bda742e62e95f": "Apri le release",
   "d9798df2bfdb7606": "La policy gestita della tua organizzazione ha impedito l'avvio di Quack. Invia i dettagli qui sotto al tuo amministratore IT.",
+  "1b72f23fba113a64": "Questa versione di Quack non supporta la cronologia delle migrazioni del database. Usa la versione che ha scritto per ultima nel database oppure installa un aggiornamento compatibile.",
   "c92718b6fe31d19d": "Quack non ha potuto avviarsi",
   "2a1bb6d6e945a5e9": "Copia i dettagli",
   "36376190a4b2e0fa": "Esci",
   "8ac85f6f6b935f15": "Il server non ha scritto nessun output.",
+  "4b99117c06a10209": ["Versione ", ["version"], ". Log: ", ["logDir"]],
   "c7854618856ecd2f": [
     "Versione ",
     ["version"],
