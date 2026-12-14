@@ -25,9 +25,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `storageDocument.test.ts` (374)
 - `storageDocument.ts` (268)
   StoredConnectionCredential L14-17 · StoredConnectionCredential L18 · ConnectionCatalogDocument L20-37 · ConnectionCatalogDocument L38 · EMPTY_CONNECTION_CATALOG_DOCUMENT L40-48 · replaceCatalogValue L50-57 · removeCatalogValue L59-65 · connectionIdOf L67-76 · routeKey L78-80 · removeRouteMetadata L82-97 · catalogRoutes L99-110 · setRoutesInCatalog L111-131 · registerConnectionInCatalog L133-168 · removeConnectionFromCatalog L169-202 · setConnectionEnabledInCatalog L204-219 · forgetRemovedConnectionsInCatalog L221-226 · setConnectionPinnedInCatalog L228-246 · putRemoteDpopTokenInCatalog L248-267
-- `threadCacheEncoding.test.ts` (164)
-  projectionWith L49-72
+- `threadCacheEncoding.test.ts` (204)
+  projectionWith L58-87
 - `threadCacheEncoding.ts` (341)
   COMPACT_THREAD_CACHE_SCHEMA_VERSION L23-28 · InvalidThreadCache L47-50 · StoredThread L104-107 · Projection L108 · EncodedRow L110-119 · makeThreadCacheWriteOrder L120-146 · makeStoredThreadSnapshotEncoder L147-291 · decodeStoredThreadSnapshot L293-340
-- `threadTriageOutboxStore.ts` (98)
-  PendingThreadTriage L8-19 · PendingThreadTriage L20 · PendingThreadTriages L21 · ThreadTriageOutboxStorageError L27-39 · ThreadTriageOutboxStoreShape L40-53 · makeThreadTriageOutboxStore L54-83 · ThreadTriageOutboxStore L85-97
+- `threadTriageOutboxStore.ts` (103)
+  PendingThreadTriage L9-20 · PendingThreadTriage L21 · PendingThreadTriages L22 · ThreadTriageOutboxStorageError L28-40 · ThreadTriageOutboxStoreShape L41-56 · makeThreadTriageOutboxStore L57-88 · ThreadTriageOutboxStore L90-102

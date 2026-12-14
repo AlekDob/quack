@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/keyboard/
-- `CommandPalette.tsx` (902)
-  PALETTE_HARDWARE_COMMANDS L87-94 · commandPaletteOpenAtom L96-99 · itemIcon L129-132 · scopedKey L134-136 · PaletteListRow L138-148 · PaletteHandlers L150-152 · PaletteRowView L156-234 · PaletteSectionHeader L242-251 · PaletteStatusRow L253-268 · closeWithAction L274-277 · CommandPaletteContent L279-848 · registerCommandPaletteCommandRunner L856-860 · handleCommandPaletteKey L862-866 · openCommandPalette L868-896 · dismissCommandPalette L898-901
-- `HardwareKeyboardCommandProvider.tsx` (173)
-  HardwareKeyboardCommandProvider L44-172
-- `commandPaletteItems.test.ts` (74)
+- `CommandPalette.tsx` (904)
+  PALETTE_HARDWARE_COMMANDS L87-94 · commandPaletteOpenAtom L96-99 · itemIcon L130-133 · scopedKey L135-137 · PaletteListRow L139-149 · PaletteHandlers L151-153 · PaletteRowView L157-235 · PaletteSectionHeader L243-252 · PaletteStatusRow L254-269 · closeWithAction L275-278 · CommandPaletteContent L280-850 · registerCommandPaletteCommandRunner L858-862 · handleCommandPaletteKey L864-868 · openCommandPalette L870-898 · dismissCommandPalette L900-903
+- `HardwareKeyboardCommandProvider.tsx` (176)
+  HardwareKeyboardCommandProvider L44-175
+- `commandPaletteItems.test.ts` (64)
 - `commandPaletteItems.ts` (118)
   CommandPaletteItem L17-29 · CommandPaletteResult L31-42 · filterCommandPaletteItems L43-113 · nextPaletteIndex L115-117
-- `hardwareKeyboardCommands.logic.ts` (92)
-  HardwareKeyboardCommand L6-22 · CommandHandler L24 · notifyRegistrationChange L30-33 · registerHardwareKeyboardCommand L35-53 · getRegisteredHardwareKeyboardCommands L55-57 · getHardwareKeyboardCommandRegistrationVersion L59-61 · subscribeToHardwareKeyboardCommandRegistrations L63-66 · dispatchHardwareKeyboardCommand L68-78 · threadJumpIndex L80-82 · nextEnvironmentId L84-91
+- `hardwareKeyboardCommands.logic.ts` (93)
+  HardwareKeyboardCommand L6-23 · CommandHandler L25 · notifyRegistrationChange L31-34 · registerHardwareKeyboardCommand L36-54 · getRegisteredHardwareKeyboardCommands L56-58 · getHardwareKeyboardCommandRegistrationVersion L60-62 · subscribeToHardwareKeyboardCommandRegistrations L64-67 · dispatchHardwareKeyboardCommand L69-79 · threadJumpIndex L81-83 · nextEnvironmentId L85-92
 - `hardwareKeyboardCommands.ts` (39)
   useHardwareKeyboardCommand L22-38

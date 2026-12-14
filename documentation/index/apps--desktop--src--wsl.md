@@ -6,11 +6,11 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/wsl/
-- `DesktopWslBackend.test.ts` (196)
+- `DesktopWslBackend.test.ts` (203)
   makeStubInstance L20-35
-- `DesktopWslBackend.ts` (222)
-  WSL_INSTANCE_ID_PREFIX L18 · DesktopWslBackend L22-31 · layer L59-221
-- `DesktopWslEnvironment.test.ts` (380) — @effect-diagnostics nodeBuiltinImport:off - the executed suite runs the generated install script through a rea
+- `DesktopWslBackend.ts` (219)
+  WSL_INSTANCE_ID_PREFIX L18 · DesktopWslBackend L22-31 · layer L59-218
+- `DesktopWslEnvironment.test.ts` (380) — oxlint-disable effecttsgo/node-builtin-import -- the executed suite runs the generated install script through 
 - `DesktopWslEnvironment.ts` (1358)
   EnsureWslNodePtyOptions L37-40 · WslRuntimeArchive L42-46 · PrepareWslRuntimeResult L48-56 · EnsureWslNodePtyResult L58-70 · ProbeWslRuntimeResult L72-81 · DesktopWslDistroListError L83-90 · DesktopWslEnvironment L94-127 · ShellResult L146-151 · buildWslRuntimeInstallScript L280-382 · buildWslRuntimePruneScript L385-433 · parseWslRuntimeRoot L443-444 · buildWslRuntimeProbeScript L491-492 · ToolchainReport L514-517 · parseResolvedPath L555-563 · WslRuntimeInstallOutcome L796-798 · windowsToWslPathImpl L1016-1049 · makeIsAvailable L1161-1186 · DesktopWslEnvironmentTestStub L1188-1211 · layerTest L1213-1273 · layer L1275-1357
 - `DesktopWslServerTree.test.ts` (141) — Electron's asar-aware fs accepts a plain server.asar directory under Node for extraction checks.

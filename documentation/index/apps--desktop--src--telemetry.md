@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/telemetry/
-- `DesktopRendererHistory.ts` (287)
-  RendererIdentity L14-17 · DesktopRendererHistory L19-29 · RendererMemory L31-37 · RendererRecord L39-60 · TrackedRenderer L62-70 · layer L286
-- `DesktopTelemetryPublisher.test.ts` (208)
-  layerElectronApp L31-207
+- `DesktopRendererHistory.ts` (293)
+  RendererIdentity L14-17 · DesktopRendererHistory L19-29 · RendererMemory L31-37 · RendererRecord L39-60 · TrackedRenderer L62-70 · layer L292
+- `DesktopTelemetryPublisher.test.ts` (209)
+  layerElectronApp L31-208
 - `DesktopTelemetryPublisher.ts` (436)
   PowerEvent L39-44 · PowerState L46-56 · HostPowerIntervals L58-61 · DesktopTelemetryPublisher L63-79 · booleanState L81-83 · idleState L85-95 · updatePowerState L97-122 · sampleInterval L124-146 · make L147-433 · layer L435

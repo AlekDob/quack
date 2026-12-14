@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/keyboard/
-- `CommandPalette.tsx` (829)
-  itemIcon L111-114 · PaletteRow L116-233 · CommandPalette L234-828
-- `HardwareKeyboardCommandProvider.tsx` (211)
-  HardwareKeyboardCommandOverlay L49-51 · HardwareKeyboardCommandProvider L53-210
+- `CommandPalette.tsx` (831)
+  itemIcon L112-115 · PaletteRow L117-234 · CommandPalette L235-830
+- `HardwareKeyboardCommandProvider.tsx` (215)
+  HardwareKeyboardCommandOverlay L49-51 · HardwareKeyboardCommandProvider L53-214
 - `commandPaletteItems.test.ts` (48)
   item L7-21
 - `commandPaletteItems.ts` (121)
   CommandPaletteItem L17-29 · CommandPaletteResult L31-42 · filterCommandPaletteItems L43-116 · nextPaletteIndex L118-120
-- `hardwareKeyboardCommands.ts` (107)
-  HardwareKeyboardCommand L6-20 · CommandHandler L22 · useHardwareKeyboardCommand L28-56 · getRegisteredHardwareKeyboardCommands L58-60 · getHardwareKeyboardCommandRegistrationVersion L62-64 · subscribeToHardwareKeyboardCommandRegistrations L66-69 · dispatchHardwareKeyboardCommand L71-81 · parseActiveThreadPath L83-97 · nextEnvironmentId L99-106
+- `hardwareKeyboardCommands.ts` (108)
+  HardwareKeyboardCommand L6-21 · CommandHandler L23 · useHardwareKeyboardCommand L29-57 · getRegisteredHardwareKeyboardCommands L59-61 · getHardwareKeyboardCommandRegistrationVersion L63-65 · subscribeToHardwareKeyboardCommandRegistrations L67-70 · dispatchHardwareKeyboardCommand L72-82 · parseActiveThreadPath L84-98 · nextEnvironmentId L100-107
 - `keyboardControllerState.test.tsx` (70) — Exercises the patched library source with only its native bindings replaced.
   emit L24-36 · KeyboardState L38-43 · setup L44-47 · renderKeyboardState L49-69
 - `threadKeyboardShortcuts.ts` (43)

@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/source-control-cursor-origin/src/server/
 - `OriginCli.ts` (545) — Requests borrow the `origin` CLI's session token and go straight to `api.cursor.com/v1/origin`
   ORIGIN_COMMAND L33 · OriginCliError L35-58 · OriginAuthStatus L66 · parseOriginAuthStatus L68-73 · originAccount L74-77 · originRepositoryPath L90-92 · normalizeOriginRepositoryPath L98-118 · parseOriginRepository L119-141 · errorBodyMessage L142-154 · classifyOriginFailure L160-196 · classifyOriginResponse L197-233 · OriginApiInput L235-242 · OriginCli L244-268 · layer L544
-- `OriginPullRequestProvider.ts` (1015)
-  toProviderChangeRequest L99-124 · toThreads L130-166 · make L168-1014
+- `OriginPullRequestProvider.ts` (1016)
+  toProviderChangeRequest L99-124 · toThreads L130-166 · make L168-1015
 - `OriginSourceControlProvider.ts` (380)
   makeDiscovery L58-75 · make L87-379
 - `driver.ts` (30) — The Cursor Origin driver: repository operations, discovery, and pull requests through Origin's

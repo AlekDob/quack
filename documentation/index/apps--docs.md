@@ -6,5 +6,6 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/docs/
-- `blume.config.ts` (50) — The sidebar follows the "Documentation index" section of README.md.
-  sidebarFromReadme L9-49
+- `blume.config.ts` (73) — The sidebar follows the "Documentation index" section of README.md.
+  sidebarFromReadme L9-72
+- `components.ts` (6)

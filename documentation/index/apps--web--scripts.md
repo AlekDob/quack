@@ -6,6 +6,6 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/scripts/
-- `build-libghostty-wasm.sh` (127)
-- `verify-built-boot.ts` (58) — @effect-diagnostics nodeBuiltinImport:off - plain Node script CI runs against the built client.
-- `warm-dep-cache.ts` (24) — @effect-diagnostics nodeBuiltinImport:off - plain Node script that dev-runner spawns on a cold cache.
+- `build-libghostty-wasm.sh` (129)
+- `verify-built-boot.ts` (58) — oxlint-disable effecttsgo/node-builtin-import -- plain Node script CI runs against the built client.
+- `warm-dep-cache.ts` (24) — oxlint-disable effecttsgo/node-builtin-import -- plain Node script that dev-runner spawns on a cold cache.

@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `asset-url-state.ts` (40)
   AssetUrlFailureReason L4 · AssetUrlState L6-9 · deriveAssetUrlState L11-39
 - `assets.test.ts` (104)
-- `assets.ts` (230)
-  assetEnvironment L34 · projectFaviconUrlAtom L36-41 · useAssetUrlState L49-88 · useAssetUrl L90-98 · useRefreshAssetUrl L99-122 · refreshAssetUrl L123-143 · AuthorizedAssetUrl L145-148 · FreshAssetUrlKey L150-157 · AssetUrlUnavailableError L159-167 · useFreshAssetUrl L206-229
+- `assets.ts` (239)
+  assetEnvironment L34 · projectFaviconUrlAtom L36-41 · useAssetUrlState L49-88 · useAssetUrl L90-98 · useRefreshAssetUrl L99-107 · useRefreshAssetUrlSuccess L108-131 · refreshAssetUrl L132-152 · AuthorizedAssetUrl L154-157 · FreshAssetUrlKey L159-166 · AssetUrlUnavailableError L168-176 · useFreshAssetUrl L215-238
 - `atom-registry.ts` (15)
   appAtomRegistry L10-14
 - `attachments.test.ts` (86)
@@ -25,8 +25,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   authEnvironment L5
 - `client-cache-state.ts` (94)
   EnvironmentClientCacheSummary L9-14 · ClientCacheSummary L16-20 · ClientCacheClearScope L22-24 · aggregateCacheSummary L26-60 · clientCacheSummaryAtom L64-71 · clearClientCacheAtom L73-93
-- `composer-attachment-uploads.test.ts` (387)
-  UploadOptions L6-9 · DraftFault L10 · worker L239-243 · sendInput L245-253 · queuedMessage L255-302 · uploadState L304-386
+- `composer-attachment-uploads.test.ts` (386)
+  UploadOptions L6-9 · DraftFault L10 · worker L238-242 · sendInput L244-252 · queuedMessage L254-301 · uploadState L303-385
 - `composer-attachment-uploads.ts` (321)
   composerAttachmentUploadsAtom L53-55 · useComposerAttachmentUploadState L61-68 · retryComposerAttachmentUpload L70-73 · ComposerAttachmentUploadRequest L75-78 · composerAttachmentUploadRequests L80-128 · withUploadedAttachment L130-143 · composerAttachmentUploads L265-270 · uploadComposerAttachmentShared L271-297 · createComposerAttachmentUploadWorker L298-316 · installComposerAttachmentUploads L318-320
 - `composerDraftOperations.test.ts` (22)
@@ -63,8 +63,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useOlderSettledShelf L27-86 · showMoreOlderSettled L87-96 · useOlderSettledShelfGrowth L97-117 · readUnloadedThreadCount L118-139 · useOlderSettledCount L140-149
 - `orchestration.ts` (11)
   orchestrationEnvironment L7-10
-- `peerLinks.ts` (88)
-  peerLinkEnvironment L17-23 · useLinkedEnvironments L24-63 · useLinkableMachines L64-87
+- `peerLinks.ts` (123)
+  peerLinkEnvironment L23 · useLinkedEnvironments L49-98 · useLinkableMachines L99-122
 - `peerPairingCode.ts` (49)
   mintPairingCodeOn L20-35 · mintWebSessionCodeOn L36-48
 - `pending-new-tasks-model.test.ts` (126)
@@ -76,10 +76,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PendingThreadCreationOutcome L14-16 · PendingThreadCreation L18-21 · selectThreadCreationDetail L23-50 · resolvePendingThreadCreation L52-90 · pendingThreadCreationOutcomesAtom L92-94 · recordPendingThreadCreationOutcome L96-102 · clearPendingThreadCreationOutcome L104-114 · isPendingThreadCreationVisible L115-120 · pendingThreadCreationMessage L122-135 · withLaunchingThreads L136-163 · pendingThreadCreationShell L165-177
 - `preferences.test.ts` (128)
   makePreferencesState L32-127
-- `preferences.ts` (126)
-  OptimisticPreferences L8-11 · PreferencesUpdate L13-21 · createMobilePreferencesState L22-119 · mobilePreferencesAtom L124 · saveMobilePreferences L125
-- `presentation.ts` (46)
-  environmentPresentations L14-23 · threadListEnvironmentsAtom L25-28 · useEnvironmentPresentation L34-45
+- `preferences.ts` (151)
+  OptimisticPreferences L9-12 · PreferencesUpdate L14-22 · createMobilePreferencesState L23-120 · mobilePreferencesAtom L125 · saveMobilePreferences L126 · usageLimitsShowUsedAtom L127-131 · resizeImageAttachmentsFromPreferences L133-137 · loadResizeImageAttachments L139-150
+- `presentation.ts` (47)
+  environmentPresentations L14-24 · threadListEnvironmentsAtom L26-29 · useEnvironmentPresentation L35-46
 - `preview.test.ts` (225)
   makeSnapshot L14-25
 - `preview.ts` (232)
@@ -100,21 +100,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   providerWorkspaceSnapshotRefresh L6-9
 - `pull-request-observations.ts` (59)
   observePullRequestSummary L27-45 · useReconciledThreadPullRequests L46-58
-- `pull-requests.ts` (134)
-  pullRequestListPagesKey L23-28 · pullRequestListPagesFamily L34-40 · pullRequestListStatsFamily L41-45 · filesViewedReadsKey L47-52 · filesViewedReadsFamily L53-55 · composerPullRequests L57-129 · pullRequestStackAtom L130-133
+- `pull-requests.ts` (146)
+  pullRequestListPagesKey L24-29 · pullRequestListPagesFamily L35-41 · pullRequestListStatsFamily L42-46 · filesViewedReadsKey L48-53 · filesViewedReadsFamily L54-56 · composerPullRequests L58-141 · pullRequestStackAtom L142-145
 - `quack.ts` (61)
   quackEnvironment L17-22 · useQuackEnvironmentId L23-36 · useUnreachableQuackServer L37-42 · usePaperi L44-51 · usePaperoThreadKeys L52-60
 - `queries.debounce.test.tsx` (381)
   setup L109-133
 - `queries.filesystem.test.ts` (90)
-- `queries.ts` (582)
-  ComposerPathSearchTarget L94-98 · useDebouncedValue L100-114 · useComposerPullRequestSearch L116-226 · useThreadSearch L227-332 · useBranches L334-352 · usePaginatedBranches L354-473 · useComposerPathSearch L475-548 · useCheckpointDiff L550-561 · useTurnItemDetail L563-581
+- `queries.ts` (583)
+  ComposerPathSearchTarget L95-99 · useDebouncedValue L101-115 · useComposerPullRequestSearch L117-227 · useThreadSearch L228-333 · useBranches L335-353 · usePaginatedBranches L355-474 · useComposerPathSearch L476-549 · useCheckpointDiff L551-562 · useTurnItemDetail L564-582
 - `query.ts` (54)
   EnvironmentQueryView L12-22 · ENVIRONMENT_REQUEST_INTERRUPTED L23 · formatEnvironmentQueryError L25-34 · useEnvironmentQuery L36-53
 - `queryTargets.ts` (4)
   normalizeComposerPathSearchQuery L1-3
-- `question-attachment-preparation.ts` (129)
-  startQuestionImagePreparation L19-60 · resolveQuestionImagePreparations L62-66 · appendUnsentQuestionAttachments L68-85 · moveQuestionAttachmentsToThread L86-92 · QuestionAttachmentScope L94-97 · pickQuestionAttachments L99-128
+- `question-attachment-preparation.ts` (132)
+  startQuestionImagePreparation L19-60 · resolveQuestionImagePreparations L62-66 · appendUnsentQuestionAttachments L68-85 · moveQuestionAttachmentsToThread L86-92 · QuestionAttachmentScope L94-97 · pickQuestionAttachments L99-131
 - `question-attachments.ts` (30)
   questionAttachmentDraftPrefix L5-10 · questionAttachmentDraftKey L11-18 · questionAttachmentPreparationAtom L19-21 · changeQuestionAttachmentPreparation L22-29
 - `queued-edit-draft-key.ts` (11) — Keep edit keys separate to preserve original drafts.
@@ -186,11 +186,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   updatePins L21-31 · pinRepositoryToThread L33-38 · unpinRepositoryFromThread L40-42 · useThreadRepositoryPins L44-50
 - `thread-row-permissions-atom.ts` (21)
   threadRowPermissionsAtom L14-20
-- `thread-row-permissions.test.ts` (110)
-  sessionState L18-25 · serverConfig L27-109
-- `thread-row-permissions.ts` (91)
-  ThreadRowPermissions L14-19 · DEFAULT_THREAD_ROW_PERMISSIONS L21-26 · samePermissions L28-35 · sessionHasOperateScope L37-44 · createThreadRowPermissionsAtom L46-90
-- `thread-task-permissions.test.ts` (889)
+- `thread-row-permissions.test.ts` (103)
+  sessionState L18-25 · serverConfig L27-102
+- `thread-row-permissions.ts` (96)
+  ThreadRowPermissions L14-21 · DEFAULT_THREAD_ROW_PERMISSIONS L23-29 · samePermissions L31-39 · sessionHasOperateScope L41-48 · createThreadRowPermissionsAtom L50-95
+- `thread-task-permissions.test.ts` (891)
 - `thread-triage-outbox-storage.test.ts` (68)
 - `thread-triage-outbox-storage.ts` (40) — This process is the file's only writer, so once read, memory matches the file and the read
   outboxFile L9-15 · mobileThreadTriageOutboxStore L21-39
@@ -198,25 +198,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   threadHandoffEnvironment L9-11 · useCanMoveThreads L12-20
 - `threadOutboxDelivery.permissions.test.ts` (692)
   openDeleteConfirmation L211-232 · setOperateGrant L234-238 · runDrain L240-249 · startDelivery L250-691
-- `threadOutboxDelivery.test.ts` (456)
-  queuedMessage L176-201 · remainingMessages L203-455
-- `threadOutboxDelivery.ts` (1668)
-  isRpcClientDecodeDefect L113-129 · isOrdinaryThreadOutboxTransportFailure L131-133 · logThreadOutboxDeliveryFailure L135-153 · logThreadOutboxUploadFailure L155-166 · setQueuedMessageRetrying L168-177 · beginDispatchingQueuedMessage L179-186 · finishDispatchingQueuedMessage L188-193 · findThread L195-203 · findCreationProject L205-214 · settingsCommandId L216-220 · ThreadOutboxStorageError L221-244 · DeliveryRetry L257 · prepareQueuedMessageAttachments L269-306 · isQueuedMessagePayloadCurrent L308-318 · completeQueuedMessageDelivery L332-374 · queuedMessageThreadExists L375-387 · removeAcknowledgedExistingThreadMessage L389-409 · recoverEditedCreationAfterDelivery L410-475 · restoreRejectedQueuedMessage L476-621 · recoveryDraftKey L622-626 · stampRecoveryDraftProject L628-639 · deliveredSequence L721-725 · reportCommandFailure L740-764 · ThreadOutboxRetry L766-771 · ThreadFiber L772-778 · ThreadDeliveryStep L779-796 · createThreadOutboxDelivery L797-1638 · loadThreadOutbox L1640-1658 · installThreadOutboxDelivery L1659-1667
+- `threadOutboxDelivery.test.ts` (455)
+  queuedMessage L175-200 · remainingMessages L202-454
+- `threadOutboxDelivery.ts` (1665)
+  isRpcClientDecodeDefect L111-127 · isOrdinaryThreadOutboxTransportFailure L129-131 · logThreadOutboxDeliveryFailure L133-151 · logThreadOutboxUploadFailure L153-164 · setQueuedMessageRetrying L166-175 · beginDispatchingQueuedMessage L177-184 · finishDispatchingQueuedMessage L186-191 · findThread L193-201 · findCreationProject L203-212 · settingsCommandId L214-218 · ThreadOutboxStorageError L219-242 · DeliveryRetry L255 · prepareQueuedMessageAttachments L267-304 · isQueuedMessagePayloadCurrent L306-316 · completeQueuedMessageDelivery L330-372 · queuedMessageThreadExists L373-385 · removeAcknowledgedExistingThreadMessage L387-407 · recoverEditedCreationAfterDelivery L408-473 · restoreRejectedQueuedMessage L474-619 · recoveryDraftKey L620-624 · stampRecoveryDraftProject L626-637 · deliveredSequence L719-723 · reportCommandFailure L738-762 · ThreadOutboxRetry L764-769 · ThreadFiber L770-776 · ThreadDeliveryStep L777-794 · createThreadOutboxDelivery L795-1635 · loadThreadOutbox L1637-1655 · installThreadOutboxDelivery L1656-1664
 - `threads.test.ts` (103)
-- `threads.ts` (178)
-  threadFamilies L30-33 · olderSettledThreads L34-37 · threadEnvironment L38-43 · environmentThreads L44 · environmentThreadDetails L45-47 · environmentThreadShells L48-55 · foregroundReturnsAtom L56-63 · mountedFlag L64-74 · steadyShellsHoldingAtom L93-94 · staleThreadRowEnvironmentIdsAtom L95-96 · syncingThreadsEnvironmentIdsAtom L97-98 · unconfirmedEnvironmentAtom L99-101 · showLatestThreadRows L102-109 · useThreadListOnScreen L110-117 · useLiveThreadRows L118-120 · steadyNavigationThreadShellsAtom L128-129 · searchThreadShellsAtom L130 · childThreadApprovalsAtom L131-136 · startOpeningEnvironmentThread L143-157 · useEnvironmentThread L163-177
+- `threads.ts` (182)
+  threadFamilies L30-33 · olderSettledThreads L34-37 · threadEnvironment L38-43 · environmentThreads L44 · environmentThreadDetails L45-47 · environmentThreadShells L48-57 · foregroundReturnsAtom L58-65 · mountedFlag L66-76 · steadyShellsHoldingAtom L95-96 · staleThreadRowEnvironmentIdsAtom L97-98 · syncingThreadsEnvironmentIdsAtom L99-100 · unconfirmedEnvironmentAtom L101-103 · showLatestThreadRows L104-111 · useThreadListOnScreen L112-119 · useLiveThreadRows L120-122 · steadyNavigationThreadShellsAtom L132-133 · searchThreadShellsAtom L134 · childThreadApprovalsAtom L135-140 · startOpeningEnvironmentThread L147-161 · useEnvironmentThread L167-181
 - `usage.ts` (223)
   EnvironmentUsageStatus L27-37 · UsageView L113-122 · useUsage L124-222
 - `use-atom-command.ts` (22)
   useAtomCommand L10-21
 - `use-atom-query-runner.ts` (31)
   useAtomQueryRunner L10-30
-- `use-composer-attachment-actions.ts` (217)
-  useComposerAttachmentActions L31-216
-- `use-composer-drafts.test.ts` (1840)
-  modelReconciliationHarness L254-1839
-- `use-composer-drafts.ts` (2330)
-  composerContextImportsAtom L86-88 · setComposerContextImporting L90-95 · ComposerDraftSelection L97-104 · nextComposerDraftReset L121-124 · markComposerDraftReset L126-134 · useComposerDraftResetGeneration L135-146 · rememberComposerDraftSelection L148-154 · matchingComposerDraftSelection L156-164 · readComposerDraftSelection L165-173 · useComposerDraftSelection L175-183 · ComposerDraftInsertion L185-189 · captureComposerDraftInsertion L191-201 · mapCapturedRange L203-228 · caretAfterInsertion L229-241 · contextInsertionRange L243-253 · draftWithoutInsertionSelection L255-263 · countComposerDraftAttachmentsAfterSelection L265-270 · getComposerDraftAfterSelection L272-282 · cutComposerDraftImageIds L283-300 · withReferencedContextFiles L302-328 · ComposerDraftContextHistoryFiles L330-334 · createComposerDraftContextHistory L338-399 · setComposerDraftContext L401-409 · insertComposerDraftContext L411-444 · draftWithInsertedContext L446-468 · ComposerDraftPersistenceError L470-482 · ComposerDraft L486-498 · ComposerDraftProject L500-504 · ComposerDraftContent L506-511 · ComposerDraftWorkspaceSelection L513-530 · +83 more
+- `use-composer-attachment-actions.ts` (230)
+  useComposerAttachmentActions L32-229
+- `use-composer-drafts.test.ts` (1872)
+  modelReconciliationHarness L254-1871
+- `use-composer-drafts.ts` (2350)
+  composerContextImportsAtom L86-88 · setComposerContextImporting L90-95 · ComposerDraftSelection L97-104 · nextComposerDraftReset L121-124 · markComposerDraftReset L126-134 · useComposerDraftResetGeneration L135-146 · rememberComposerDraftSelection L148-154 · matchingComposerDraftSelection L156-164 · readComposerDraftSelection L165-173 · useComposerDraftSelection L175-183 · ComposerDraftInsertion L185-189 · captureComposerDraftInsertion L191-201 · mapCapturedRange L203-228 · caretAfterInsertion L229-241 · contextInsertionRange L243-253 · draftWithoutInsertionSelection L255-263 · countComposerDraftAttachmentsAfterSelection L265-270 · getComposerDraftAfterSelection L272-282 · cutComposerDraftImageIds L283-300 · withReferencedContextFiles L302-328 · ComposerDraftContextHistoryFiles L330-334 · createComposerDraftContextHistory L338-399 · setComposerDraftContext L401-409 · insertComposerDraftContext L411-444 · draftWithInsertedContext L446-468 · ComposerDraftPersistenceError L470-482 · ComposerDraft L486-498 · ComposerDraftProject L500-504 · ComposerDraftContent L506-511 · ComposerDraftWorkspaceSelection L513-530 · +84 more
 - `use-model-option-memory.ts` (78)
   recordModelOptionsInState L9-25 · lookupModelOptionsInState L27-33 · rememberModelOptions L35-49 · rememberedModelOptions L51-60 · withRememberedModelOptions L62-77
 - `use-pending-new-tasks.ts` (94)
@@ -230,19 +230,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   refreshFailureMessage L45-51 · useSelectedThreadGitActions L66-468
 - `use-selected-thread-git-state.ts` (56) — Git state for the selected thread's own folder, or for `repository` when given.
   useSelectedThreadGitState L16-55
-- `use-selected-thread-requests.ts` (510)
-  seededDraft L67-72 · setUserInputDraftOption L74-91 · setUserInputDraftCustomAnswer L93-112 · pruneResolvedRequestDrafts L113-153 · returnUnsentAttachmentsToThreadDraft L154-181 · collectAnsweredRequestDrafts L182-199 · useSelectedThreadRequests L201-509
+- `use-selected-thread-requests.ts` (511)
+  seededDraft L67-72 · setUserInputDraftOption L74-91 · setUserInputDraftCustomAnswer L93-112 · pruneResolvedRequestDrafts L113-153 · returnUnsentAttachmentsToThreadDraft L154-181 · collectAnsweredRequestDrafts L182-199 · useSelectedThreadRequests L201-510
 - `use-selected-thread-worktree.ts` (19)
   useSelectedThreadWorktree L5-18
 - `use-terminal-session.ts` (116)
   LegacyTerminalSessionState L22 · useAttachedTerminalSession L28-79 · useKnownTerminalSessions L81-115
-- `use-thread-composer-state.ts` (1125)
-  setKeepFullHistory L161-165 · appendReviewCommentToDraft L169-208 · activeComposerDraftKey L209-216 · useThreadDraftForThread L218-233 · useThreadComposerState L235-1124
+- `use-thread-composer-state.ts` (1153)
+  setKeepFullHistory L164-168 · appendReviewCommentToDraft L172-212 · activeComposerDraftKey L213-220 · useThreadDraftForThread L222-237 · useThreadComposerState L239-1152
 - `use-thread-detail.ts` (116)
   ThreadDetailTarget L27-30 · useSelectedThreadDetailState L32-38 · useThreadProjection L40-51 · useQuietThreadStructure L52-60 · useThreadContextWindow L61-63 · useSelectedThreadProjection L65-71 · useThreadVisibleTurnItems L73-84 · useSelectedThreadVisibleTurnItems L86-92 · useThreadWorktreePath L97-101 · useSelectedThreadWorktreePath L103-106 · useSelectedThreadPendingRequests L108-115
 - `use-thread-outbox.ts` (81)
   threadOutboxShellStatusesAtom L10-23 · editingQueuedMessageIdsAtom L24-29 · dispatchingQueuedMessageIdsAtom L30-34 · retryingQueuedMessageIdsAtom L35-37 · holdEditingQueuedMessage L39-45 · releaseEditingQueuedMessage L47-55 · useThreadOutboxMessages L57-59 · queuedThreadKeysAtom L61-73 · threadHasQueuedMessages L74-76 · useQueuedThreadKeys L78-80
-- `use-thread-pr.demand.test.tsx` (312)
+- `use-thread-pr.demand.test.tsx` (310)
   thread L79-88
 - `use-thread-pr.test.ts` (215)
   linkedPr L16-214

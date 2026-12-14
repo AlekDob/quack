@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/testUtils/
 - `gitConfig.setup.ts` (17) — Override inherited autocrlf, signing and init-branch settings through env so every git child gets stable fixtu
 - `managedServiceEnv.setup.ts` (7) — Agents inside a managed T3 service inherit its home and launcher context; CI has neither.
-- `processProbe.ts` (74) — @effect-diagnostics nodeBuiltinImport:off - a socket observes fixture processes after their parent exits.
-  makeProcessProbe L7-66 · processProbeSource L68-73
-- `weightedShardSequencer.ts` (36) — @effect-diagnostics nodeBuiltinImport:off - vitest loads this sequencer from the config,
+- `processProbe.ts` (73)
+  makeProcessProbe L6-65 · processProbeSource L67-72
+- `weightedShardSequencer.ts` (36) — oxlint-disable effecttsgo/node-builtin-import -- vitest loads this sequencer from the config,
   WeightedShardSequencer L15-35

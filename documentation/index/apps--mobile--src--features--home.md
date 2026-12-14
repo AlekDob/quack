@@ -13,14 +13,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AndroidHomeFab.tsx` (2)
 - `FabScrollContext.ts` (25) — The New thread FAB's top edge, so the undo toast can sit above it instead of covering it.
   FabScrollContext L4-6 · useFabScroll L8-12 · FabTopContext L13 · FabSuppressionContext L15 · useSuppressAndroidHomeFab L17-24
-- `HomeRouteScreen.tsx` (289)
-  HomeRouteScreen L58-288
-- `HomeScreen.tsx` (1118)
-  HomeScreenProps L136-193 · HomeListItem L196-199 · ListScrollTarget L202-205 · createListScrollAnchor L210-227 · HomeTopContentSpacer L229-231 · HomeScrollView L233-254 · renderHomeScrollView L256-259 · HomeScreen L261-1117
+- `HomeRouteScreen.tsx` (295)
+  HomeRouteScreen L60-294
+- `HomeScreen.tsx` (1136)
+  HomeScreenProps L137-194 · HomeListItem L197-200 · ListScrollTarget L203-206 · createListScrollAnchor L211-228 · HomeTopContentSpacer L230-232 · HomeScrollView L234-249 · renderHomeScrollView L251-254 · HomeScreen L256-1135
 - `HostPressurePill.tsx` (405)
   GT L36 · OpenThread L37-40 · Strained L41-54 · HostPressurePill L55-134 · Details L136-174 · HideOption L175-190 · machinesTitle L195-207 · kindTitle L209-223 · kindExplanation L224-237 · SingleMachineDetails L239-265 · MachinesDetails L266-305 · AgentRows L307-319 · HostPressureAgentRow L321-404
-- `ThreadListFilters.tsx` (122)
-  ThreadListFilters L13-121
+- `ThreadListFilters.tsx` (124)
+  ThreadListFilters L13-123
 - `ThreadSelectionToolbar.tsx` (152)
   ThreadSelectionToolbar L43-151
 - `ThreadUndoNotice.tsx` (183)
@@ -36,8 +36,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `home-launch-splash.test.ts` (26)
 - `home-launch-splash.ts` (76) — Whether the launch splash still waits for Home's list. A list holds the splash while it
   createLaunchSplashHomeRows L7-51 · holdLaunchSplashForHomeRows L55 · settleLaunchSplashHomeRows L56 · launchSplashHomeRowsPending L57 · useLaunchSplashHomeRowsPending L59-66 · splashCanHide L67-75
-- `home-list-filter-menu.ts` (107)
-  HomeListFilterMenuEnvironment L12-15 · homeListFilterEnvironments L17-32 · HomeListFilterMenuProject L34-37 · buildHomeListFilterMenuItems L39-106
+- `home-list-filter-menu.ts` (114)
+  HomeListFilterMenuEnvironment L13-17 · homeListFilterEnvironments L19-40 · HomeListFilterMenuProject L42-45 · buildHomeListFilterMenuItems L47-113
 - `home-list-options.ts` (112)
   HomeListOptions L12-16 · ResolvedHomeListOptions L18-20 · defaultHomeListOptions L22-31 · HomeListOptionsContextValue L33-37 · HomeListOptionsProvider L41-73 · useHomeListOptions L75-111
 - `home-route-visibility.test.tsx` (139) — The Thread in the detail column is the focused route on iPad split view.

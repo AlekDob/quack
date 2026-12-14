@@ -11,22 +11,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `aur-release.test.ts` (126)
 - `build-cli-archive.test.ts` (221)
   NotaryReply L21-23 · stubSpawner L24-53
-- `build-cli-archive.ts` (756) — Runtime archives must run without host Node, npm, or compilers.
-  BuildPlatform L38 · BuildArch L39 · CliArchiveLinuxArm64PageError L66-73 · CliArchiveCommandFailedError L75-82 · CliArchiveInputMissingError L84-91 · cliArchivePlatformKey L93-96 · cliArchiveStem L98-100 · cliArchiveFileName L102-105 · CliArchiveNotarizationRejectedError L334-341 · signMacArchiveContents L415-483 · awaitCliNotarization L484-508
-- `build-desktop-artifact.test.ts` (1063) — @effect-diagnostics nodeBuiltinImport:off - Tests use Node's glob matcher to verify electron-builder exclusion
-- `build-desktop-artifact.ts` (4446) — @effect-diagnostics nodeBuiltinImport:off - Node's typed junction API avoids Windows symlink privileges while 
-  WorkspaceConfig L78 · StageWorkspaceConfig L103-105 · readWorkspaceConfig L121-127 · DesktopBuildIconAssets L129-133 · PlatformConfig L135-139 · resolveResourceMonitorRustTargets L141-155 · resourceMonitorExecutableName L157-159 · BuildCliInput L179-192 · detectHostBuildPlatform L194-199 · MacPasskeySigningConfigurationResolutionError L210-227 · KeyringNativePackageMissingError L229-243 · ClerkPasskeyNativePackageMissingError L245-259 · UnsupportedHostBuildPlatformError L261-270 · UnsupportedDesktopBuildArchitectureError L272-283 · InvalidMockUpdateServerPortError L291-310 · DesktopBuildManifestRestoreError L312-319 · BuildCommandFailedError L321-339 · LINUX_DESKTOP_BUILD_PREREQUISITES L341-352 · LinuxDesktopBuildPrerequisitesMissingError L354-390 · MacDesktopBuildPrerequisitesMissingError L401-426 · WindowsDesktopBuildPrerequisitesMissingError L438-463 · ResourceMonitorBuildOutputMissingError L465-477 · LinuxBrowserSecretHostError L485-492 · DesktopIconSourceMissingError L494-504 · DesktopDmgBackgroundSourceMissingError L506-516 · BundledClientAssetsMissingError L518-530 · UnsupportedDesktopBuildPlatformError L532-541 · DesktopBuildDependencyResolutionError L554-565 · MissingServerProductionDependenciesError L567-576 · DesktopBuildInputArtifact L584 · +115 more
-- `build-npm-launcher.test.ts` (359) — @effect-diagnostics nodeBuiltinImport:off - Serves a fake GitHub Release over real HTTP to the published launc
+- `build-cli-archive.ts` (759) — Runtime archives must run without host Node, npm, or compilers.
+  BuildPlatform L39 · BuildArch L40 · CliArchiveLinuxArm64PageError L67-74 · CliArchiveCommandFailedError L76-83 · CliArchiveInputMissingError L85-92 · cliArchivePlatformKey L94-97 · cliArchiveStem L99-101 · cliArchiveFileName L103-106 · CliArchiveNotarizationRejectedError L337-344 · signMacArchiveContents L418-486 · awaitCliNotarization L487-511
+- `build-desktop-artifact.test.ts` (1063) — oxlint-disable effecttsgo/node-builtin-import -- Tests use Node's glob matcher to verify electron-builder excl
+- `build-desktop-artifact.ts` (4472) — oxlint-disable effecttsgo/node-builtin-import -- Node's typed junction API avoids Windows symlink privileges w
+  WorkspaceConfig L78 · StageWorkspaceConfig L103-105 · readWorkspaceConfig L121-127 · DesktopBuildIconAssets L129-133 · PlatformConfig L135-139 · resolveResourceMonitorRustTargets L141-155 · resourceMonitorExecutableName L157-159 · BuildCliInput L179-192 · detectHostBuildPlatform L194-199 · MacPasskeySigningConfigurationResolutionError L210-227 · KeyringNativePackageMissingError L229-243 · ClerkPasskeyNativePackageMissingError L245-259 · UnsupportedHostBuildPlatformError L261-270 · UnsupportedDesktopBuildArchitectureError L272-283 · InvalidMockUpdateServerPortError L291-310 · DesktopBuildManifestRestoreError L312-319 · BuildCommandFailedError L321-339 · LINUX_DESKTOP_BUILD_PREREQUISITES L341-352 · LinuxDesktopBuildPrerequisitesMissingError L354-390 · MacDesktopBuildPrerequisitesMissingError L401-426 · WindowsDesktopBuildPrerequisitesMissingError L438-463 · ResourceMonitorBuildOutputMissingError L465-477 · LinuxBrowserSecretHostError L485-492 · DesktopIconSourceMissingError L494-504 · DesktopDmgBackgroundSourceMissingError L506-516 · BundledClientAssetsMissingError L518-530 · UnsupportedDesktopBuildPlatformError L532-541 · DesktopBuildDependencyResolutionError L554-565 · MissingServerProductionDependenciesError L567-576 · DesktopBuildInputArtifact L584 · +116 more
+- `build-npm-launcher.test.ts` (359) — oxlint-disable effecttsgo/node-builtin-import -- Serves a fake GitHub Release over real HTTP to the published 
 - `build-npm-launcher.ts` (132) — GitHub archives avoid npm scanning delays; output <output-dir>/t3/ and publishable t3.tgz.
   NPM_LAUNCHER_PACKAGE_NAME L20 · NpmLauncherCommandFailedError L24-33 · npmLauncherPackageManifest L34-49 · buildNpmLauncher L63-113
-- `check-changed-command.ts` (20) — @effect-diagnostics nodeBuiltinImport:off
-  vitePlusCommand L4-19
-- `check-changed.test.ts` (439) — @effect-diagnostics nodeBuiltinImport:off
-  launcherFixture L139-438
-- `check-changed.ts` (799) — @effect-diagnostics nodeBuiltinImport:off - hashes inputs with node:crypto and sizes the budget with node:os.
-  defaultConcurrency L50-51 · Outcome L53-55 · compactStepOutput L61-92 · Step L94-104 · runSteps L105-152 · git L166-188 · gitLines L189-192 · InputCategory L210 · InputCategoryDigests L211 · changedInputCategories L220-229 · ignoredCheckInputs L230-263 · comparisonBase L265-294 · splitTests L299-305 · docReaderTests L324-327 · checkChangedCommand L748-798
+- `check-changed-command.ts` (19) — oxlint-disable-next-line t3code/no-global-process-runtime -- Standalone Node tooling has no Effect runtime; te
+  vitePlusCommand L3-18
+- `check-changed.test.ts` (444) — oxlint-disable effecttsgo/node-builtin-import -- runs the script with spawnSync against temp git repositories 
+  launcherFixture L139-443
+- `check-changed.ts` (806) — oxlint-disable effecttsgo/node-builtin-import -- hashes inputs with node:crypto and sizes the budget with node
+  defaultConcurrency L50-51 · Outcome L53-55 · compactStepOutput L61-92 · Step L94-104 · runSteps L105-152 · git L166-188 · gitLines L189-192 · InputCategory L210 · InputCategoryDigests L211 · changedInputCategories L220-229 · ignoredCheckInputs L230-263 · comparisonBase L265-294 · splitTests L299-305 · docReaderTests L324-327 · checkChangedCommand L755-805
 - `convert-device-model.py` (109) — Run with Blender 4.5.9:
-- `dev-runner.test.ts` (431) — @effect-diagnostics nodeBuiltinImport:off - builds real worktree layouts on disk.
+- `dev-runner.test.ts` (431) — oxlint-disable effecttsgo/node-builtin-import -- builds real worktree layouts on disk.
   mockProcess L30-51
 - `dev-runner.ts` (1116)
   isProxiableBindHost L53-70 · backendLoopbackHost L71-75 · DEFAULT_T3_HOME L77-79 · DevMode L105-106 · PortAvailabilityCheck L107-110 · isBrowserAllowedPort L114-116 · DevRunnerConfigurationError L118-128 · DevRunnerInvalidPortOffsetError L130-141 · DevRunnerPortExhaustedError L143-157 · DevRunnerProcessError L159-173 · DevRunnerProcessExitError L175-188 · DevRunnerHostNotProxiableError L190-200 · DevRunnerBuiltNeedsShareError L202-211 · resolveOffset L233-277 · CreateDevRunnerEnvInput L298-310 · createDevRunnerEnv L312-432 · portPairForOffset L434-442 · checkPortAvailabilityOnHosts L444-458 · devPortProbeHosts L460-469 · FindFirstAvailableOffsetInput L500-505 · findFirstAvailableOffset L507-565 · ResolveModePortOffsetsInput L567-573 · resolveModePortOffsets L575-629 · DevRunnerCliInput L749-764 · runDevRunnerWithInput L766-1004
@@ -38,21 +38,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IconPlatform L44 · VariantOutputs L46-57 · IconVariant L59-63 · IconComposerTool L65-70 · CommandResult L72-76 · IconExportFileSystemError L78-99 · IconExportProcessError L101-113 · IconExportCommandFailedError L115-130 · IconExportToolResolutionError L132-151 · IconExportSourceMissingError L153-162 · IconExportRenditionError L164-182 · IconExportEncodingError L184-194 · IconExportAssetsStaleError L196-205 · exportBrandIcons L702-770 · exportBrandIconsCommand L772-792
 - `generate-release-notes.ts` (396)
   EmptyReleaseRangeError L33-36 · ReleaseCommit L38-41 · PullRequest L56 · formatReleaseSummary L92-122 · isReleaseNoteCommit L130-135 · trimPullRequestBody L136-147 · buildSummaryInput L149-168 · countContributors L169-195 · buildReleaseHeader L196-201 · assembleReleaseNotes L202-205 · readReleaseHighlights L290-299
-- `i18n-check.ts` (33) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off - A one-shot CI check; synchronous Node APIs keep 
-- `i18n-untranslated.ts` (51) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off - a synchronous wrapper around one lint run.
+- `i18n-check.ts` (33) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- A one-shot CI check; synchronous N
+- `i18n-untranslated.ts` (51) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- a synchronous wrapper around one l
 - `install.sh` (403) — Installs the T3 Code CLI from a GitHub Release archive. Needs only sh, tar,
-- `install.test.ts` (436) — @effect-diagnostics nodeBuiltinImport:off - Drives the real shell installer against a local GitHub fixture.
+- `install.test.ts` (436) — oxlint-disable effecttsgo/node-builtin-import -- Drives the real shell installer against a local GitHub fixtur
   installOver L90-435
 - `knip-check.ts` (197) — Runs CI's unused-code check as one cached Knip pass: files and dependencies
   knipCheck L120-178
-- `knip-schemas.ts` (341) — @effect-diagnostics nodeBuiltinImport:off - Knip and the TypeScript compiler host use synchronous Node paths.
+- `knip-schemas.ts` (341) — oxlint-disable effecttsgo/node-builtin-import -- Knip and the TypeScript compiler host use synchronous Node pa
   Project L19-27 · findSchemas L36-125
-- `linux-after-pack.test.ts` (44) — @effect-diagnostics nodeBuiltinImport:off - Applies real file modes in a temporary app folder.
-- `linux-after-pack.ts` (50) — @effect-diagnostics nodeBuiltinImport:off
+- `lint-staged.ts` (23) — oxlint-disable effecttsgo/node-builtin-import -- a git hook entry point: it only spawns the linter and passes 
+- `linux-after-pack.test.ts` (44) — oxlint-disable effecttsgo/node-builtin-import -- Applies real file modes in a temporary app folder.
+- `linux-after-pack.ts` (50) — oxlint-disable effecttsgo/node-builtin-import -- electron-builder afterPack hook: a plain async function with 
   AfterPackContext L11-21 · afterPack L22-40 · removeSharedWriteAccess L41-49
-- `linux-glibc.test.ts` (114) — @effect-diagnostics nodeBuiltinImport:off - Exercises the packaging filesystem and readelf.
+- `linux-glibc.test.ts` (114) — oxlint-disable effecttsgo/node-builtin-import -- Exercises the packaging filesystem and readelf.
   elfFixture L40-113
-- `linux-glibc.ts` (93) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off - Runs in electron-builder's Node afterPack hook.
+- `linux-glibc.ts` (93) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- Runs in electron-builder's Node af
   compareVersions L11-19 · parseGlibcNeeds L21-37 · scanGlibcNeeds L39-92
 - `merge-release-update-manifests.test.ts` (76)
 - `merge-release-update-manifests.ts` (138)
@@ -62,22 +63,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UpdateManifestPlatform L20 · getPlatformLabel L22-24 · parsePlatformUpdateManifest L26-32 · mergePlatformUpdateManifests L34-40 · serializePlatformUpdateManifest L42-49 · mergeUpdateManifestFiles L51-77 · mergeUpdateManifestsCommand L79-112
 - `mobile-audit.ts` (484)
   MobileAuditError L38-49 · runCompare L249-349
-- `mobile-behavior.ts` (185) — @effect-diagnostics nodeBuiltinImport:off globalDate:off - Host-side device automation uses Node subprocess an
+- `mobile-behavior.ts` (185) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date -- Host-side device automation uses Node
   Target L31 · TargetRun L35-39 · runTarget L41-110 · main L112-184
-- `mobile-e2e.ts` (349) — @effect-diagnostics nodeBuiltinImport:off globalDate:off - Host-side device automation uses Node subprocess an
+- `mobile-e2e.ts` (349) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date -- Host-side device automation uses Node
   tailnetAddress L36-48 · mapConcurrent L50-66 · issuePairUrl L68-96 · runPose L98-147 · main L149-348
 - `mobile-native-client.test.ts` (90) — No PATH and no shared cache: a build or Blacksmith dispatch that slips through fails fast.
 - `mobile-native-client.ts` (1640)
-  NativePlatform L22 · NativeClientRecord L40 · NativeClientStatus L41 · NativeClientError L42-45 · clientStatus L47-55 · ArtifactSource L57-59 · ensureClient L60-84 · hashBundle L96-135 · FileSystemError L136-138 · ClientApp L139-149 · androidSdk L195-213 · resolveAdb L215-230 · installedBinary L420-455 · prebuildAndroid L456-487 · RemoteCache L509-516 · NativeBuildMode L946-951 · nativeBuildMode L952-967 · buildRunTitle L981-987 · RemoteBuildState L989-991 · remoteBuildState L992-1003 · resolveArtifact L1144-1227
+  NativePlatform L22 · NativeClientRecord L40 · NativeClientStatus L41 · NativeClientError L42-45 · clientStatus L47-55 · ArtifactSource L57-59 · ensureClient L60-84 · hashBundle L96-135 · FileSystemError L136-138 · ClientApp L139-149 · androidSdk L195-213 · resolveAdb L215-230 · installedBinary L420-455 · prebuildAndroid L456-487 · RemoteCache L509-516 · NativeBuildMode L947-952 · nativeBuildMode L953-968 · buildRunTitle L982-988 · RemoteBuildState L990-992 · remoteBuildState L993-1004 · resolveArtifact L1145-1228
 - `mobile-native-static-check.ts` (320)
   NativeStaticTool L15-18 · NativeStaticCheckSourceDiscoveryError L22-33 · NativeStaticCheckProcessError L35-49 · NativeStaticCheckCommandError L51-64 · NativeStaticCheckMissingToolError L68-79 · requireKotlinTools L136-144 · runCommand L146-197 · collectSources L199-252 · mobileNativeStaticCheckCommand L305-319
-- `mobile-showcase-environment.ts` (588) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off globalDate:off - This host-side fixture creates an 
-  SHOWCASE_SCENES L13-20 · ShowcaseScene L21 · environmentLabel L67-71 · RemoteHandoffCard L75-83 · SHOWCASE_PROJECTS L105-127 · SHOWCASE_ENVIRONMENTS L129-145 · SHOWCASE_THREADS L147-249 · minutesBefore L251-253 · runGit L255-266 · initializeRepository L268-277 · seedT3CodeWorkspace L279-306 · seedCompanionWorkspace L308-325 · insertThread L327-392 · hasSeedableSchema L403-428 · waitForSeedableSchema L430-437 · seedDatabase L439-530 · seedShowcaseEnvironment L532-587
+- `mobile-showcase-environment.ts` (590) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, effecttsgo/global-date -- This host-s
+  SHOWCASE_SCENES L13-20 · ShowcaseScene L21 · environmentLabel L68-73 · RemoteHandoffCard L77-85 · SHOWCASE_PROJECTS L107-129 · SHOWCASE_ENVIRONMENTS L131-147 · SHOWCASE_THREADS L149-251 · minutesBefore L253-255 · runGit L257-268 · initializeRepository L270-279 · seedT3CodeWorkspace L281-308 · seedCompanionWorkspace L310-327 · insertThread L329-394 · hasSeedableSchema L405-430 · waitForSeedableSchema L432-439 · seedDatabase L441-532 · seedShowcaseEnvironment L534-589
 - `mobile-showcase.config.ts` (233)
   ShowcaseAppearance L12 · SHOWCASE_THEMES L14 · ShowcaseTheme L16 · ShowcaseStoreAssetSpec L18-26 · ShowcaseIosDevice L28-39 · ShowcaseAndroidDevice L41-55 · ShowcaseDevice L57 · ShowcaseConfig L59-64 · resolveShowcaseAndroidAbi L68-78
 - `mobile-showcase.ts` (1690) — App Store / Google Play screenshot harness (`pnpm screenshots:mobile --list`).
   resolveAndroidSdkRoot L56-65 · CliOptions L83-94 · ShowcaseCapture L96-101 · IosCaptureCleanup L103-107 · AndroidCaptureCleanup L109-113 · NetworkAddress L115-119 · selectLanIpv4Address L121-128 · lanIpv4Address L130-138 · PngMetadata L140-146 · readPngMetadata L148-162 · readPngDimensions L164-170 · normalizeStorePng L172-180 · validateStoreAsset L182-221 · validateStoreAssetCount L223-238 · showcaseCaptureDirectory L240-250 · finalizeCapture L252-263 · validateCaptureSet L265-285 · argumentValue L287-293 · parseShowcaseCliArgs L295-383 · planShowcaseCaptures L385-420 · printUsage L422-452 · spawnProcess L454-465 · runCommand L467-487 · commandOutput L489-505 · delay L507-509 · stopProcess L511-523 · waitForPort L525-548 · waitForFileContent L550-565 · reserveAvailablePort L567-581 · createShowcaseShell L583-596 · +45 more
-- `mock-update-server.ts` (162) — @effect-diagnostics-next-line nodeBuiltinImport:off - NodeHttpServer.layer takes `NodeHttp.createServer` as ar
+- `mock-update-server.ts` (162) — oxlint-disable-next-line effecttsgo/node-builtin-import -- NodeHttpServer.layer takes `NodeHttp.createServer` 
   MockUpdateServerConfig L12-15 · makeMockUpdateRouteLayer L109-140
 - `notify-discord-release.test.ts` (335)
   assertDiscordLimits L66-203 · workflowRun L205-334
@@ -90,7 +91,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `prove-scenario.test.ts` (68)
 - `prove-scenario.ts` (383) — Runs one scenario with `e2e run` on a base and a head commit and says whether it fails on
   E2EReport L46 · SideResult L50-67 · readSide L68-127 · buildProof L137-192
-- `release-smoke.ts` (421) — @effect-diagnostics nodeBuiltinImport:off
+- `release-smoke.ts` (421) — oxlint-disable effecttsgo/node-builtin-import -- copies the repo to a temp dir and runs release commands with 
   copyWorkspaceManifestFixture L74-94 · writeMacManifestFixtures L96-136 · writeWindowsManifestFixtures L138-181 · writeWindowsBuilderDebugFixtures L183-204 · assertContains L205-209 · assertExists L211-215 · assertPackageVersion L217-225 · assertMissing L227-231
 - `resolve-nightly-release.ts` (238)
   NightlyReleaseMetadata L14-20 · InvalidDesktopPackageVersionError L32-41 · NightlyReleaseDesktopPackageError L43-54 · NightlyReleaseGitHubOutputConfigError L56-65 · NightlyReleaseGitHubOutputAppendError L67-77 · resolveNightlyBaseVersion L86 · resolveNightlyTargetVersion L88-97 · PrereleaseChannel L99 · PrereleaseChannel L100 · resolveNightlyReleaseMetadata L107-123 · readDesktopBaseVersion L125-153 · writeNightlyReleaseOutput L155-193
@@ -99,17 +100,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReleaseChannel L15 · InvalidReleaseTagError L17-27 · ReleaseTagListProcessError L37-48 · ReleaseTagListProcessExitError L50-62 · PreviousReleaseTagGitHubOutputConfigError L64-73 · PreviousReleaseTagGitHubOutputAppendError L75-85 · StableVersion L87-92 · NightlyVersion L94-100 · resolvePreviousReleaseTag L195-227 · listGitTags L238-303 · writePreviousReleaseTagOutput L305-334
 - `seed-issue-21397.py` (113) — python3 scripts/seed-issue-21397.py --home NEW_DIR [matching|absent|unrelated] [--now [ISO]] [--source DB].
   parse_iso L30-32 · shift L35-112
-- `setup-worktree.ts` (117) — @effect-diagnostics nodeBuiltinImport:off - runs before `vp i`, so only Node built-ins exist.
+- `setup-worktree.ts` (117) — oxlint-disable effecttsgo/node-builtin-import -- runs before `vp i`, so only Node built-ins exist.
 - `sign-macos.ts` (6)
   sign L3-5
 - `smoke-cli-archive.ts` (231)
   CliArchiveSmokeError L22-29
-- `smoke-desktop-app.ts` (142) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off globalTimers:off
+- `smoke-desktop-app.ts` (154) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console, effecttsgo/global-timers -- standalo
 - `sync-reference-repos.ts` (383)
   ReferenceRepoSyncOptions L18-23 · ReferenceRepoSyncPlan L25-30 · ReferenceRepoSelectionError L32-42 · ReferenceRepoVersionSourceError L44-56 · ReferenceRepoVersionResolutionError L58-69 · ReferenceRepoGitError L71-88 · ReferenceRepoFileSystemError L90-101 · ReferenceRepoSyncError L103-108 · readNestedString L122-131 · decodeVersionSource L133-153 · getSelectedRepos L155-171 · resolveReferenceRepoRef L173-213 · planReferenceRepoSync L214-234 · syncReferenceRepos L326-344 · syncReferenceReposCommand L346-382
-- `sync-third-party-license-notices.ts` (10) — @effect-diagnostics nodeBuiltinImport:off - This is a build-time filesystem script.
-- `test-cached.ts` (143) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off
+- `sync-third-party-license-notices.ts` (10) — oxlint-disable effecttsgo/node-builtin-import -- This is a build-time filesystem script.
+- `test-cached.ts` (143) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- standalone script with no Effect r
 - `update-release-package-versions.test.ts` (78)
 - `update-release-package-versions.ts` (178)
   ReleasePackageManifestError L17-28 · ReleaseGitHubOutputConfigurationError L30-37 · ReleaseGitHubOutputWriteError L39-51 · UpdateReleasePackageVersionsOptions L53-55 · updateReleasePackageVersions L62-121 · updateReleasePackageVersionsCommand L144-177
 - `verify-windows-desktop-artifact.ts` (49) — Runs the native-load probes a cross-built Windows desktop artifact skipped,
+- `whats-new-clip.ts` (329) — Turns one agent preview recording into a short, small clip for PRs and "what's new" posts.
+  ClipToolMissingError L19-26 · ClipCommandFailedError L28-35 · ClipOverBudgetError L37-50 · ClipInputMissingError L52-59 · keptSegments L94-108 · makeClip L146-279

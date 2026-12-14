@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/markdown/
 - `markdownText.ts` (86)
   replaceDirectives L17-47 · inlineDirectiveMarkdown L48-59 · renderCodexInlineDirectivesAsMarkdown L61-65 · renderCodexDirectivesForCopy L66-76 · decodeMarkdownLinkEscapes L77-85
-- `wordsHast.test.ts` (366)
-- `wordsHast.ts` (1681)
-  MarkdownExtensions L29-55 · WordsHastOptions L57-67 · RenderOptions L103 · renderToHtml L113-121 · properties L125-146 · Tokenized L148-157 · tokenize L158-323 · hasRawHeading L332-350 · parse L351-383 · openParagraph L384-393 · normalizeRawTables L394-420 · sanitizeMath L471-493 · Walk L495-512 · utf16Offsets L513-524 · directiveAttributes L537-552 · codexDirective L553-592 · stripPositions L596-605 · recoverIndentedCode L606-663 · isLooseList L664-679 · keepListNumbers L683-696 · linkText L705-736 · transform L738-883 · imageOwnsLine L884-894 · trailingImagesStart L900-908 · breakLines L910-996 · mathWrapper L1007-1036 · restoreMath L1038-1048 · InsightSource L1059-1072 · insightSource L1073-1179 · restorePositions L1180-1193 · +16 more
+- `wordsHast.test.ts` (506)
+- `wordsHast.ts` (1744)
+  MarkdownExtensions L29-62 · WordsHastOptions L64-74 · RenderOptions L123 · renderToHtml L133-141 · properties L145-166 · Tokenized L168-177 · tokenize L178-379 · hasRawHeading L388-406 · parse L407-439 · openParagraph L440-449 · normalizeRawTables L450-457 · normalizeRawTable L459-481 · sanitizeMath L532-554 · Walk L556-573 · utf16Offsets L574-585 · directiveAttributes L598-613 · codexDirective L614-653 · stripPositions L657-666 · recoverIndentedCode L667-724 · isLooseList L725-740 · keepListNumbers L744-757 · linkText L766-797 · transform L799-944 · imageOwnsLine L945-955 · trailingImagesStart L961-969 · breakLines L971-1057 · mathWrapper L1068-1097 · restoreMath L1099-1109 · InsightSource L1120-1133 · insightSource L1134-1240 · +17 more
 - `wordsWasm.d.ts` (5)

@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/desktop/src/permissions/
 - `MacPermission.ts` (18)
   MAC_PERMISSION_SETTINGS_URLS L3-9 · MacPermission L11 · MAC_PERMISSION_SETUP_TITLES L13-17
-- `MacPermissionHelper.ts` (220) — @effect-diagnostics globalTimers:off -- Poll TCC only while the native permission helper is open.
+- `MacPermissionHelper.ts` (220) — oxlint-disable effecttsgo/global-timers -- Poll TCC only while the native permission helper is open.
   macAppBundlePath L24-26 · helperHtml L44-68 · MacPermissionHelper L70-219
 - `MacPermissions.ts` (58)
   MacPermissions L11-20 · MacPermissionHelperError L22-29 · layer L31-57
 - `MacSettingsWindow.test.ts` (33)
-- `MacSettingsWindow.ts` (113) — @effect-diagnostics nodeBuiltinImport:off -- This native boundary keeps one JXA process open while the permiss
+- `MacSettingsWindow.ts` (113) — oxlint-disable effecttsgo/node-builtin-import -- This native boundary keeps one JXA process open while the per
   SettingsWindow L15 · run L24-57 · settingsHelperBounds L59-69 · watchMacSettingsWindow L71-112

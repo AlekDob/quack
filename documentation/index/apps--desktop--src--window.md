@@ -6,10 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/window/
+- `AltMenuTap.test.ts` (72)
+  press L15-71
+- `AltMenuTap.ts` (43) — A hidden title bar also hides the menu bar Alt would reveal off macOS, so a lone Alt tap
+  AltMenuKeyInput L1-12 · makeAltMenuTap L13-42
 - `ContextMenuImage.test.ts` (127)
 - `ContextMenuImage.ts` (108) — The clipboard is shared, so only the most recent Copy Image may write to it.
   copyContextMenuImage L8-107
-- `DesktopApplicationMenu.test.ts` (404)
+- `DesktopApplicationMenu.test.ts` (406)
   MenuServices L67-70
 - `DesktopApplicationMenu.ts` (485)
   DesktopApplicationMenuActionError L26-36 · DesktopApplicationMenu L38-43 · DesktopApplicationMenuRuntimeServices L45-55 · make L180-482 · layer L484
@@ -17,13 +21,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PICKER_ORIGIN L6 · GUIDE L7 · TERMS L8 · pickerHtml L46-118 · unavailableHtml L119-149
 - `DesktopFrontendPicker.ts` (171)
   pickCustomFrontend L19-170
-- `DesktopWindow.test.ts` (1042)
-  makeFakeBrowserWindow L68-172 · layerTest L232-388
-- `DesktopWindow.ts` (1400)
-  ContextMenuImageCopyError L59-67 · parseMailtoAddress L71-84 · syncMacosWindowButtons L86-95 · WindowTitleBarOptions L107-110 · DesktopWindowRuntimeServices L112-124 · DesktopWindowError L126-128 · MainWindowZoomDirection L130 · MainWindowContentsCommand L131 · DesktopWindow L133-164 · getIconOption L166-176 · getInitialWindowBackgroundColor L178-180 · DisplayBounds L182-184 · windowFitsWithinDisplay L187-198 · overlapArea L200-204 · displayMatching L206-222 · normalBoundsOnWindowDisplay L223-242 · readDisplayBoundsOrEmpty L244-250 · windowBoundsEqual L252-262 · resolveInitialMainWindowBounds L264-275 · buildConnectingSplashDataUrl L277-290 · isSameOriginRendererNavigation L292-308 · isRetryableDevelopmentRendererLoadFailure L310-324 · concealPendingQuitWindow L326-338 · getWindowTitleBarOptions L340-362 · syncWindowAppearance L364-381 · RevealSubscription L383 · bindFirstRevealTrigger L385-400 · make L401-1397 · layer L1399
+- `DesktopWindow.test.ts` (1051)
+  makeFakeBrowserWindow L69-173 · layerTest L233-389
+- `DesktopWindow.ts` (1471)
+  ContextMenuImageCopyError L60-68 · parseMailtoAddress L72-85 · syncMacosWindowButtons L87-96 · WindowTitleBarOptions L110-113 · DesktopWindowRuntimeServices L115-127 · DesktopWindowError L129-131 · MainWindowZoomDirection L133 · MainWindowContentsCommand L134 · DesktopWindow L136-169 · getIconOption L171-181 · getInitialWindowBackgroundColor L183-185 · DisplayBounds L187-189 · windowFitsWithinDisplay L192-203 · overlapArea L205-209 · displayMatching L211-227 · normalBoundsOnWindowDisplay L228-247 · readDisplayBoundsOrEmpty L249-255 · windowBoundsEqual L257-267 · resolveInitialMainWindowBounds L269-280 · buildConnectingSplashDataUrl L282-295 · isSameOriginRendererNavigation L297-313 · isRetryableDevelopmentRendererLoadFailure L315-329 · concealPendingQuitWindow L331-343 · getWindowTitleBarOptions L345-367 · syncWindowAppearance L369-386 · RevealSubscription L388 · bindFirstRevealTrigger L390-405 · make L406-1468 · layer L1470
 - `QuitHold.test.ts` (152)
   makeInput L11-22 · makeHarness L24-151
-- `QuitHold.ts` (197) — @effect-diagnostics globalDate:off globalTimers:off -- Synchronous before-input-event handler; key events must
+- `QuitHold.ts` (197) — oxlint-disable effecttsgo/global-date, effecttsgo/global-timers -- Synchronous before-input-event handler; key
   QUIT_HOLD_DURATION_MS L5 · QUIT_DOUBLE_PRESS_MS L6-9 · QuitHoldKeyInput L15-23 · QuitShortcutOptions L25-31 · makeQuitShortcutHandler L33-196
 - `RemoteRequestHeaders.test.ts` (134)
 - `RemoteRequestHeaders.ts` (130) — `*://` matches only http and https, so WebSocket schemes are listed separately.

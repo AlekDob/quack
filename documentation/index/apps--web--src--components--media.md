@@ -14,12 +14,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   hostSource L74-83 · openMenu L85-181
 - `MediaActions.tsx` (301)
   MediaActionSource L40-48 · mediaFileName L50-54 · allowsHostMedia L56-58 · canReadHostMedia L60-64 · useMediaActions L66-137 · MediaActions L139-300
-- `MediaVideoPlayer.browser.test.tsx` (48) — The observer never reports the video as visible, so it keeps preload="none" and never
-  HiddenIntersectionObserver L8-11 · expectVideoSrc L13-15 · loadMetadata L17-47
-- `MediaVideoPlayer.tsx` (220)
-  MediaVideoPlayerProps L14-31 · MediaVideoPlayer L33-219
+- `MediaVideoPlayer.browser.test.tsx` (80) — The observer never reports the video as visible, so it keeps preload="none" and never
+  HiddenIntersectionObserver L10-13 · expectVideoSrc L15-17 · loadMetadata L19-79
+- `MediaVideoPlayer.tsx` (226)
+  MediaVideoPlayerProps L14-31 · MediaVideoPlayer L33-225
 - `OpenMediaLink.tsx` (47)
   OpenMediaLink L8-46
+- `cancelDetachedImage.ts` (12) — Removing an img from the DOM leaves its download running. React also detaches refs
+  cancelDetachedImage L3-11
 - `mediaContent.test.ts` (37) — The desktop renderer's connect-src rejects data: URLs the way fetch rejects a CORS failure.
 - `mediaContent.ts` (140) — Resolves web references without inheriting the desktop renderer's custom app scheme.
   AttachPreviewFile L5-7 · resolveProtocolRelativeMediaUrl L8-15 · decodePercentBytes L16-29 · readDataUrlBlob L30-48 · fetchMediaBlob L50-72 · readMediaBlob L74-83 · downloadMedia L85-95 · readMediaPng L97-139

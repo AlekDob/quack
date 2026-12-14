@@ -8,5 +8,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/src/mcpApps/
 - `host.test.ts` (376)
   setup L40-375
-- `host.ts` (582) — @effect-diagnostics globalTimers:off - The bridge runs in the client, outside an Effect runtime.
+- `host.ts` (582) — oxlint-disable effecttsgo/global-timers -- The bridge runs in the client, outside an Effect runtime.
   JsonRpcId L13 · McpAppDisplayMode L15 · McpAppHostContext L17-42 · McpAppDownload L44-56 · mcpResourceBytes L58-66 · McpAppCallToolResult L68-73 · McpAppHostRefusal L75-78 · McpAppHostOptions L82-104 · McpAppHost L106-120 · stringifyJson L122-128 · isId L130-132 · isMcpContentBlock L141-159 · normalizeMcpAppToolResult L160-169 · makeMcpAppHost L178-498 · downloadName L502-516 · readDownloads L518-546 · mcpAppStyleVariables L548-581

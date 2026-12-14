@@ -12,10 +12,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreparedUpdate L34-42 · CommitClaim L44-48 · listen L50-551
 - `DesktopUpdatePolicy.ts` (90) — DesktopUpdatePolicy - what the administrator's managed policy allows the desktop updater to do.
   UpdatePolicy L20-26 · DesktopUpdatePolicy L28-30 · unmanagedUpdatePolicy L32-37 · resolveUpdatePolicy L39-50 · layer L86 · layerTest L88-89
-- `DesktopUpdates.test.ts` (807)
-- `DesktopUpdates.ts` (1562)
-  UpdateAction L72 · DesktopPreparedUpdateInstallResult L74-76 · AppUpdateYmlConfig L79 · DESKTOP_UPDATE_INSTALL_RECORD_FILE L93 · DesktopUpdateActionInProgressError L106-116 · DesktopUpdateChannelPersistenceError L118-128 · DesktopUpdatePollerError L130-140 · DesktopUpdateEventHandlingError L142-152 · DesktopUpdaterReportedError L154-164 · DesktopUpdateUnexpectedActionError L166-176 · DesktopUpdateChannelManagedError L178-188 · DesktopUpdateSetChannelError L190-194 · DesktopUpdateSetChannelError L195 · DesktopUpdates L197-236 · redactMessage L238-252 · summarizeCause L254-284 · describeUpdateErrorCause L286-294 · parseAppUpdateYml L296-309 · createBaseUpdateState L311-323 · getCanRetryFromState L325-327 · isOffered L329-331 · shouldBroadcastDownloadProgress L333-349 · getAutoUpdateDisabledReason L351-377 · isArm64HostRunningIntelBuild L386-390 · make L391-1559 · layer L1561
-- `githubUpdateFeed.test.ts` (99) — electron-updater's own dependency, which apps/desktop does not declare.
+- `DesktopUpdates.test.ts` (831)
+- `DesktopUpdates.ts` (1605)
+  UpdateAction L75 · DesktopPreparedUpdateInstallResult L77-79 · AppUpdateYmlConfig L82 · DESKTOP_UPDATE_INSTALL_RECORD_FILE L96 · DesktopUpdateActionInProgressError L113-123 · DesktopUpdateChannelPersistenceError L125-135 · DesktopUpdatePollerError L137-147 · DesktopUpdateEventHandlingError L149-159 · DesktopUpdaterReportedError L161-171 · DesktopUpdateUnexpectedActionError L173-183 · DesktopUpdateChannelManagedError L185-195 · DesktopUpdateSetChannelError L197-201 · DesktopUpdateSetChannelError L202 · DesktopUpdates L204-243 · redactMessage L245-259 · summarizeCause L261-291 · describeUpdateErrorCause L293-301 · parseAppUpdateYml L303-316 · createBaseUpdateState L318-330 · getCanRetryFromState L332-334 · isOffered L336-338 · shouldBroadcastDownloadProgress L340-356 · getAutoUpdateDisabledReason L358-384 · isArm64HostRunningIntelBuild L393-397 · make L398-1602 · layer L1604
+- `githubUpdateFeed.test.ts` (108) — electron-updater's own dependency, which apps/desktop does not declare.
   ProviderArgs L6-8
 - `releaseNotes.test.ts` (95)
 - `releaseNotes.ts` (226)

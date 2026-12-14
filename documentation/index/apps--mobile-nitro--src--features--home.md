@@ -6,17 +6,17 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/home/
-- `HomeScreen.tsx` (1585)
-  ShelfKind L174 · Rows L184-225 · sameListItem L311-322 · useThreadListSearchMatches L333-392 · observeInbox L393-398 · useConnectionStatus L406-424 · HomeScreen L426-433 · ChatsStartupTrace L435-447 · ChatsContent L449-1584
+- `HomeScreen.tsx` (1696)
+  ShelfKind L179 · Rows L189-231 · measureChatRows L281-344 · sameListItem L386-397 · useThreadListSearchMatches L408-467 · observeInbox L468-473 · useConnectionStatus L481-499 · HomeScreen L501-508 · ChatsStartupTrace L510-522 · ChatsContent L524-1695
 - `HostPressurePill.tsx` (500)
   OpenThread L46-50 · Strained L52-58 · useNowMinuteMs L62-71 · HostPressurePill L78-246 · HideOption L248-257 · machinesTitle L263-275 · kindTitle L277-293 · kindExplanation L295-322 · SingleMachineDetails L324-349 · MachinesDetails L351-392 · AgentRows L394-410 · HostPressureAgentRow L412-499
 - `PendingTaskRow.tsx` (271)
   confirmDelete L28-46 · openTask L48-78 · UnsentDivider L79-112 · PendingTaskRow L113-270
 - `ThreadArrangementSheet.tsx` (677)
   Section L63 · Destination L64 · Row L66-73 · Drag L75-81 · ArrangementRow L90-129 · DragHandle L131-199 · ThreadArrangementSheet L200-676
-- `ThreadListParts.tsx` (325)
-  ShelfHeader L28-67 · ProjectFolderHeader L76-162 · ProjectFolderMoreRow L164-198 · ShowMoreRow L199-230 · ListEmptyCard L231-256 · HomeEmptyState L257-324
-- `ThreadListRow.tsx` (1921)
+- `ThreadListParts.tsx` (326)
+  SHELF_MIN_HEIGHT L26-28 · ShelfHeader L29-68 · ProjectFolderHeader L77-163 · ProjectFolderMoreRow L165-199 · ShowMoreRow L200-231 · ListEmptyCard L232-257 · HomeEmptyState L258-325
+- `ThreadListRow.tsx` (1941)
   ThreadRowTone L236-244 · buildThemeRowStyles L246-284 · themeRowStyles L288-297 · ThreadRowContext L298-328 · sameProjects L330-337 · threadRowContextsEqual L339-346 · ENVIRONMENT_MACHINE_SYMBOLS L348-356 · rowSnoozeMenu L371-395 · StatusEntry L397-401 · preloadRowIcons L467-493 · StatusThread L495-498 · threadCardStatus L499-537 · Duration L539-559 · SearchMatchExcerpt L560-607 · RowMenuAction L609-615 · toMenuEntry L617-629 · filterMenu L631-633 · CardContext L635-648 · ThreadPrBadge L650-652 · ThreadCardLive L653-658 · ThreadCardProps L660-673 · threadCardProvider L675-694 · slimIssuesContent L699-719 · threadCardError L721-746 · threadCardLines L747-883 · renderStatusControl L885-945 · defaultThreadCard L946-1124 · ThreadRowData L1126-1129 · threadRowsEqual L1131-1136 · ThreadListRowView L1138-1680 · +3 more
 - `ThreadListSelectionBar.tsx` (483)
   ThreadListSelectionBar L24-482
@@ -36,5 +36,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadSearchHistory.ts` (23) — The Chats search as last typed or recalled, for whatever opens one of its results.
   setActiveThreadSearch L8-10 · rememberThreadSearch L12-19 · rememberActiveThreadSearch L20-22
 - `threadUndoNotice.test.ts` (38)
-- `threadUndoNotice.ts` (108)
-  ThreadUndoClaim L7-10 · UndoNotice L12-18 · noticeMessage L26-59 · dismiss L66-80 · showThreadUndoNotice L81-107
+- `threadUndoNotice.ts` (109)
+  ThreadUndoClaim L7-10 · UndoNotice L12-18 · noticeMessage L26-59 · dismiss L66-80 · showThreadUndoNotice L81-108

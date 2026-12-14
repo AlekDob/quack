@@ -8,61 +8,61 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/desktop/src/snapShot/
 - `ActiveWindow.test.ts` (168)
   stubMacLookup L13-22 · macLookup L24-167
-- `ActiveWindow.ts` (193) — @effect-diagnostics nodeBuiltinImport:off -- This platform boundary asks the OS for its foreground window with
+- `ActiveWindow.ts` (193) — oxlint-disable effecttsgo/node-builtin-import -- This platform boundary asks the OS for its foreground window 
   ActiveWindow L10-26 · run L65-101 · runMacLookup L103-115 · macActiveWindow L117-168 · windowsActiveWindow L170-186 · activeWindow L188-192
-- `CaptureShortcutConfig.test.ts` (118) — @effect-diagnostics nodeBuiltinImport:off -- Isolated config fixtures, never the user's desktop.
-- `CaptureShortcutConfig.ts` (315) — @effect-diagnostics nodeBuiltinImport:off -- Native, consent-gated compositor config I/O.
+- `CaptureShortcutConfig.test.ts` (118) — oxlint-disable effecttsgo/node-builtin-import -- Isolated config fixtures, never the user's desktop.
+- `CaptureShortcutConfig.ts` (315) — oxlint-disable effecttsgo/node-builtin-import -- Native, consent-gated compositor config I/O.
   Target L26 · Snapshot L27 · niriCaptureConfigPath L41-46 · readSnapshot L48-66 · CaptureShortcutConfig L96-314
 - `DesktopSnapShot.test.ts` (1558)
   concurrentCaptureFixture L530-1557
-- `DesktopSnapShot.ts` (1818) — @effect-diagnostics globalTimers:off -- Capture timeouts and Electron overlay animation timers run at native c
+- `DesktopSnapShot.ts` (1818) — oxlint-disable effecttsgo/global-timers -- Capture timeouts and Electron overlay animation timers run at nativ
   DesktopSnapShotError L139-169 · SnapShotShortcutError L173-180 · captureFailure L184-188 · DesktopSnapShot L190-224 · DesktopSnapShotSetupError L226-291 · macCommandFailure L293-299 · SnapShotSystemAnimationSettings L301-304 · captureMode L306-310 · shouldAnimateSnapShot L312-314 · snapShotThumbnailSize L316-322 · snapShotIconDataUrl L324-332 · appFileIcon L334-345 · iconDataUrl L347-360 · snapShotAppName L362-371 · requestMacScreenCapturePermission L373-391 · currentMacPermissions L393-398 · macPermissionMessage L400-412 · currentMacSnapShotPermissionMessage L414-423 · requestMacSnapShotPermissions L425-438 · snapShotImageSize L440-449 · captureSource L451-611 · createSnapShotFlashWindow L613-629 · SnapShotFlash L631-685 · snapShotFlashBounds L687-695 · showCaptureFeedback L697-731 · observedPairMessage L733-747 · probeGlobalShortcut L749-762 · make L764-1815 · layer L1817
-- `GlobalShiftShortcutProcess.ts` (62) — @effect-diagnostics globalTimers:off -- The child-process shutdown watchdog runs at a worker callback boundary
+- `GlobalShiftShortcutProcess.ts` (62) — oxlint-disable effecttsgo/global-timers -- The child-process shutdown watchdog runs at a worker callback bound
   startGlobalShiftShortcutProcess L8-61
-- `GlobalShiftShortcutWorker.ts` (147) — @effect-diagnostics globalTimers:off -- A plain Node child; the poll runs outside any Effect fiber.
+- `GlobalShiftShortcutWorker.ts` (147) — oxlint-disable effecttsgo/global-timers -- A plain Node child; the poll runs outside any Effect fiber.
   openKeyboardActivity L34-115 · poll L117-146
-- `GnomeCaptureSetup.test.ts` (97) — @effect-diagnostics nodeBuiltinImport:off -- Native extension installation uses isolated filesystem fixtures.
+- `GnomeCaptureSetup.test.ts` (97) — oxlint-disable effecttsgo/node-builtin-import -- Native extension installation uses isolated filesystem fixtur
   fixture L21-96
-- `GnomeCaptureSetup.ts` (244) — @effect-diagnostics nodeBuiltinImport:off -- GNOME's per-user installation is a native adapter boundary.
+- `GnomeCaptureSetup.ts` (244) — oxlint-disable effecttsgo/node-builtin-import -- GNOME's per-user installation is a native adapter boundary.
   SetupPaths L35 · installGnomeCaptureBundle L37-85 · GnomeCaptureSetup L87-243
-- `HyprlandSnapShot.test.ts` (133) — @effect-diagnostics nodeBuiltinImport:off -- Isolated installation/config fixtures; no user's desktop state.
-- `HyprlandSnapShot.ts` (229) — @effect-diagnostics nodeBuiltinImport:off -- Bundled Wayland helper installed only by explicit setup.
+- `HyprlandSnapShot.test.ts` (133) — oxlint-disable effecttsgo/node-builtin-import -- Isolated installation/config fixtures; no user's desktop stat
+- `HyprlandSnapShot.ts` (229) — oxlint-disable effecttsgo/node-builtin-import -- Bundled Wayland helper installed only by explicit setup.
   HYPRLAND_CAPTURE_EXECUTABLE L15 · HyprlandCapturePaths L16 · hyprlandCaptureExecutable L17-19 · hyprlandCaptureBinding L21-29 · hyprlandCaptureShortcut L30-48 · run L50-68 · regularFile L69-78 · HyprlandCaptureSetup L83-145 · captureHyprlandWindow L166-228
-- `KdeSnapShot.test.ts` (108) — @effect-diagnostics nodeBuiltinImport:off -- Isolated helper installation fixtures, never the user's data dire
-- `KdeSnapShot.ts` (281) — @effect-diagnostics nodeBuiltinImport:off -- KDE authorizes a dedicated, installed native executable.
+- `KdeSnapShot.test.ts` (108) — oxlint-disable effecttsgo/node-builtin-import -- Isolated helper installation fixtures, never the user's data 
+- `KdeSnapShot.ts` (281) — oxlint-disable effecttsgo/node-builtin-import -- KDE authorizes a dedicated, installed native executable.
   KDE_CAPTURE_EXECUTABLE L17 · KdeCapturePaths L23 · kdeCapturePaths L25-30 · kdeCaptureDesktopEntry L32-44 · run L46-83 · regularFile L85-96 · KdeCaptureSetup L98-197 · captureKdeWindow L213-280
-- `LinuxSnapShot.test.ts` (262) — @effect-diagnostics nodeBuiltinImport:off -- Real temporary files exercise the native portal URI boundary.
+- `LinuxSnapShot.test.ts` (262) — oxlint-disable effecttsgo/node-builtin-import -- Real temporary files exercise the native portal URI boundary.
   FakeBus L48-146
-- `LinuxSnapShot.ts` (420) — @effect-diagnostics globalTimers:off -- D-Bus deadlines run at a native async boundary.
+- `LinuxSnapShot.ts` (420) — oxlint-disable effecttsgo/global-timers -- D-Bus deadlines run at a native async boundary.
   LinuxWindowMetadata L49-52 · LinuxCaptureBackend L63-69 · LinuxWindowSnapshot L70-74 · LinuxCaptureFeedback L76-87 · FeedbackOptions L88 · unavailable L90-99 · LinuxCaptureConnection L100-362 · getLinuxCaptureSupport L364-382 · captureLinuxWindow L383-419
-- `MacModifierPairShortcutProcess.ts` (99) — @effect-diagnostics nodeBuiltinImport:off -- This macOS platform boundary spawns the native modifier-key polle
+- `MacModifierPairShortcutProcess.ts` (99) — oxlint-disable effecttsgo/node-builtin-import -- This macOS platform boundary spawns the native modifier-key p
   run L22-39 · startMacModifierPairShortcutProcess L41-98
-- `MacSnapShot.ts` (71) — @effect-diagnostics nodeBuiltinImport:off -- This macOS platform boundary spawns native capture tools and read
+- `MacSnapShot.ts` (71) — oxlint-disable effecttsgo/node-builtin-import -- This macOS platform boundary spawns native capture tools and 
   MacSnapShotSource L13-16 · macSnapShotArguments L18-20 · runMacSnapShot L22-34 · captureMacWindowSnapshot L36-70
-- `NativeCaptureFeedback.test.ts` (71) — @effect-diagnostics nodeBuiltinImport:off -- Isolated child-process streams; no desktop session is touched.
+- `NativeCaptureFeedback.test.ts` (71) — oxlint-disable effecttsgo/node-builtin-import -- Isolated child-process streams; no desktop session is touched
   event L37-70
-- `NativeCaptureFeedback.ts` (113) — @effect-diagnostics nodeBuiltinImport:off -- Short-lived native helper with private stdio, no shell.
+- `NativeCaptureFeedback.ts` (113) — oxlint-disable effecttsgo/node-builtin-import -- Short-lived native helper with private stdio, no shell.
   startNativeCaptureFeedback L17-112
-- `NiriCaptureShortcut.ts` (66) — @effect-diagnostics globalTimers:off -- Bound session-bus registration at a native callback boundary.
+- `NiriCaptureShortcut.ts` (66) — oxlint-disable effecttsgo/global-timers -- Bound session-bus registration at a native callback boundary.
   startNiriCaptureShortcut L9-65
-- `NiriSnapShot.test.ts` (141) — @effect-diagnostics nodeBuiltinImport:off -- Private Unix sockets exercise the real compositor transport.
+- `NiriSnapShot.test.ts` (141) — oxlint-disable effecttsgo/node-builtin-import -- Private Unix sockets exercise the real compositor transport.
   Request L27-29
-- `NiriSnapShot.ts` (262) — @effect-diagnostics nodeBuiltinImport:off -- Niri exposes its compositor API through a local Unix socket.
+- `NiriSnapShot.ts` (262) — oxlint-disable effecttsgo/node-builtin-import -- Niri exposes its compositor API through a local Unix socket.
   niriSocketPath L51-56 · NiriConnection L58-131 · request L133-144 · checkNiriCaptureSupport L146-152 · activateNiriWindow L154-187 · captureNiriWindow L189-261
-- `PortalCaptureShortcut.test.ts` (312) — @effect-diagnostics nodeBuiltinImport:off -- Event-driven fake of the portal transport.
-  Shortcut L18 · FakeBus L20-112 · start L114-311
-- `PortalCaptureShortcut.ts` (461) — @effect-diagnostics nodeBuiltinImport:off -- Stable shortcut IDs and unique portal request tokens.
+- `PortalCaptureShortcut.test.ts` (311)
+  Shortcut L17 · FakeBus L19-111 · start L113-310
+- `PortalCaptureShortcut.ts` (461) — oxlint-disable effecttsgo/node-builtin-import -- Stable shortcut IDs and unique portal request tokens.
   PortalShortcutState L53-60 · PortalCaptureShortcut L62-460
 - `RegionSnapShot.test.ts` (56)
   fakeChild L21-43
-- `RegionSnapShot.ts` (200) — @effect-diagnostics globalTimers:off -- Child-process deadlines run outside Effect fibers.
+- `RegionSnapShot.ts` (200) — oxlint-disable effecttsgo/global-timers -- Child-process deadlines run outside Effect fibers.
   RegionSnapShotRequest L11 · RegionSnapShotResult L12-19 · RegionSnapShotSource L21-24 · RegionSnapShotChild L26-31 · forkRegionSnapShotChild L33-48 · RegionSnapShotProcess L50-56 · startRegionSnapShotProcess L58-123 · RegionSnapShotPool L125-132 · makeRegionSnapShotPool L134-173 · captureRegionWindowSnapshot L175-199
 - `RegionSnapShotWorker.ts` (29) — Isolate native screenshot crashes and stalls in a Node-mode child.
   capture L6-28
-- `SnapShotAccessibility.ts` (252) — @effect-diagnostics globalTimers:off -- Accessibility timeouts run outside Effect fibers.
+- `SnapShotAccessibility.ts` (252) — oxlint-disable effecttsgo/global-timers -- Accessibility timeouts run outside Effect fibers.
   AccessibleWindowIdentity L20-26 · CapturedWindowAccessibilityContext L28-31 · SnapShotAccessibilityRequest L33-38 · AccessibilityApp L40 · AccessibilityReadProgress L42-50 · accessibilityReadSnapshot L52-99 · AccessibilityElement L101 · windowsForPid L103-112 · windowsFromAppList L113-116 · readCapturedWindowAccessibility L118-204 · raceAccessibleRead L208-229 · readAccessibleWindowContextWithApp L231-251
 - `SnapShotAccessibilityProcess.test.ts` (78)
-- `SnapShotAccessibilityProcess.ts` (176) — @effect-diagnostics globalTimers:off -- Helper timeouts run at child-process callback boundaries outside Effec
+- `SnapShotAccessibilityProcess.ts` (176) — oxlint-disable effecttsgo/global-timers -- Helper timeouts run at child-process callback boundaries outside Ef
   AccessibilityRead L14-17 · AccessibilityProcess L19-23 · AccessibilityProcessPool L25-30 · AccessibilityMessage L32-35 · startSnapShotAccessibilityProcess L48-133 · makeSnapShotAccessibilityProcessPool L135-175
 - `SnapShotAccessibilityWorker.ts` (30)
   readAccessibility L8-29
@@ -77,8 +77,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Token L5 · KdlNode L6-14 · readKdlNodes L16-173
 - `gnomeCaptureBundle.ts` (5)
   GNOME_CAPTURE_UUID L3 · GNOME_CAPTURE_FILES L4
-- `linuxCaptureSession.ts` (160) — @effect-diagnostics nodeBuiltinImport:off -- Reads portal-owned screenshot files at the native boundary.
+- `linuxCaptureSession.ts` (160) — oxlint-disable effecttsgo/node-builtin-import -- Reads portal-owned screenshot files at the native boundary.
   HYPRLAND_CAPTURE_ACTION L10 · CaptureSetupRequiredError L12-19 · NIRI_CAPTURE_PATH L20 · NIRI_CAPTURE_INTERFACE L21 · isDesktopSession L23-29 · isGnomeCaptureSession L31-33 · isKdeCaptureSession L35-37 · isHyprlandCaptureSession L39-41 · niriCaptureBinding L43-45 · portalShortcutTrigger L102-118 · resizeLinuxCapture L123-140 · readPortalPng L142-159
 - `snapShot.test.ts` (163)
-- `snapShot.ts` (613) — @effect-diagnostics globalTimers:off -- The Electron window-blur handshake uses a native timeout outside any E
-  AccessibilityTreeNode L19-23 · MAX_ACCESSIBILITY_TREE_DEPTH L28 · WINDOWS_MODIFIER_PAIR_VIRTUAL_KEYS L30-38 · snapShotShortcutRegistrationFailureMessage L40-50 · snapShotShortcutSystemConflict L68-93 · accessibleWindowText L95-124 · AccessibilityElement L126-143 · MutableAccessibilityNode L145-147 · CapturedImageSize L149 · safeProperty L151-157 · boundedSnapShotString L159-171 · capturedImageBounds L173-204 · accessibilityNode L206-268 · isAnonymousGroup L270-279 · compactAccessibilityNodes L281-299 · compactAccessibilityTree L301-342 · AccessibleWindowElementTreeOptions L344-353 · accessibleWindowElementTree L355-446 · WindowBounds L448-453 · findAccessibleWindow L455-519 · findBrowserTitleMatch L520-550 · sameSnapShotShortcut L561-570 · toElectronAccelerator L572-581 · isWaylandSession L583-612
+- `snapShot.ts` (612) — oxlint-disable effecttsgo/node-builtin-import -- This desktop-only platform check reads procfs and resolves Wa
+  AccessibilityTreeNode L18-22 · MAX_ACCESSIBILITY_TREE_DEPTH L27 · WINDOWS_MODIFIER_PAIR_VIRTUAL_KEYS L29-37 · snapShotShortcutRegistrationFailureMessage L39-49 · snapShotShortcutSystemConflict L67-92 · accessibleWindowText L94-123 · AccessibilityElement L125-142 · MutableAccessibilityNode L144-146 · CapturedImageSize L148 · safeProperty L150-156 · boundedSnapShotString L158-170 · capturedImageBounds L172-203 · accessibilityNode L205-267 · isAnonymousGroup L269-278 · compactAccessibilityNodes L280-298 · compactAccessibilityTree L300-341 · AccessibleWindowElementTreeOptions L343-352 · accessibleWindowElementTree L354-445 · WindowBounds L447-452 · findAccessibleWindow L454-518 · findBrowserTitleMatch L519-549 · sameSnapShotShortcut L560-569 · toElectronAccelerator L571-580 · isWaylandSession L582-611

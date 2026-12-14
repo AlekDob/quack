@@ -18,8 +18,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `acpSupport.ts` (374)
   FX_DRIVER_KIND L27-28 · FX_DEFAULT_MODEL_SLUG L29 · FX_MODE_CONFIG_ID L32 · FX_EFFORT_OPTION_DESCRIPTOR L45-56 · FX_SUPPORTED_RUNTIME_MODES L57-61 · FX_FULL_ACCESS_MODE_ID L62-63 · FX_ACP_CANCEL_BEHAVIOR L64-65 · FX_SESSION_META L66 · fxToolCallWasCancelled L99-124 · fxSessionModeForPolicy L125-142 · fxPermissionDisposition L143-162 · fxModeId L163-178 · withFxSessionMode L179-233 · FxModelChoice L234-239 · fxModelSlug L240-242 · parseFxModelSlug L243-249 · applyFxModelSelection L260-327 · applyFxEffortDefault L328-342 · FxAcpRuntimeInput L344-350 · makeFxAcpRuntime L352-373
 - `adapter.test.ts` (24)
-- `adapter.ts` (312)
-  fxSubagentOutcome L133-151 · extractFxSubagentUpdate L152-188 · FxAdapterV2Options L190-208 · makeFxAcpAdapterFlavor L210-248 · makeFxAdapterV2 L250-260 · FxAdapterV2DriverEnv L262-270 · makeFxAdapterV2Driver L272-311
+- `adapter.ts` (308)
+  fxSubagentOutcome L131-149 · extractFxSubagentUpdate L150-186 · FxAdapterV2Options L188-206 · makeFxAcpAdapterFlavor L208-247 · makeFxAdapterV2 L249-259 · FxAdapterV2DriverEnv L261-269 · makeFxAdapterV2Driver L271-307
 - `driver.ts` (220)
   FxDriverEnv L66-74 · FxDriver L76-219
 - `maintenance.test.ts` (265)
@@ -28,7 +28,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `skills.test.ts` (58) — fx 0.0.13 scans workspace roots from the workspace up to HOME, then
 - `skills.ts` (374) — Discovers fx skills for the `$` picker by scanning the SKILL.md folders fx
   SkillRoot L22-26 · decodeSkillFile L58-71 · concatBytes L73-82 · compareUtf8 L83-92 · recognizedValue L99-111 · parseSkillMetadata L112-196 · decodeBlockDescription L197-210 · validSkillName L211-226 · skillRoots L227-256 · discoverFxSkills L344-373
-- `status.test.ts` (328)
-  processHandle L24-47 · Invocation L59-70
-- `status.ts` (412)
-  FxBackendProbe L61-74 · buildInitialFxProviderSnapshot L137-150 · fxAuth L211-217 · checkFxProviderStatus L286-395 · readFxDefaultChoice L396-411
+- `status.test.ts` (402)
+  processHandle L24-57 · MockOutput L70-72 · Invocation L74-85
+- `status.ts` (436)
+  FxBackendProbe L63-76 · buildInitialFxProviderSnapshot L139-152 · fxAuth L228-234 · checkFxProviderStatus L310-419 · readFxDefaultChoice L420-435

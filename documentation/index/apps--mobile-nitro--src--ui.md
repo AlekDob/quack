@@ -10,14 +10,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ActivityIndicator L17-19
 - `AudioPlayer.ts` (8)
   createAudioPlayer L5-7
-- `Button.tsx` (67)
-  ButtonTone L7 · toneColors L9-22 · Button L23-66
-- `ComposerEditor.tsx` (190)
-  NativeProps L16-37 · ComposerEditorHandle L86-94 · ComposerEditorProps L96-130 · ComposerEditor L131-189
+- `Button.tsx` (69)
+  ButtonTone L7 · toneColors L9-24 · Button L25-68
+- `ComposerEditor.tsx` (197)
+  NativeProps L16-38 · ComposerEditorHandle L90-98 · ComposerEditorProps L100-136 · ComposerEditor L137-196
 - `ContextMenu.tsx` (107)
   NativeProps L5-14 · MenuEntry L27-36 · flattenUnder L38-54 · flattenMenu L55-64 · ContextMenu L65-106
 - `EnvironmentConnectionNotice.tsx` (174)
   ConnectionNoticeResource L16 · noticeTitle L18-41 · noticeDetail L65-98 · EnvironmentConnectionNotice L99-173
+- `GlassSurface.tsx` (45) — apps/mobile's floating glass: Liquid Glass on iOS 26+, else the theme's glass fallback with a rim.
+  GlassSurface L14-44
 - `Grouped.tsx` (145) — An inset grouped card, like the RN app's settings sections. Rows get hairlines between them.
   GroupedSection L9-52 · GroupedRow L54-126 · LargeTitle L127-144
 - `Icon.tsx` (191)
@@ -28,10 +30,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   KeyboardInset L17-25
 - `MenuButton.tsx` (67)
   NativeProps L7-17 · MenuItem L32-37 · MenuOverlay L38-66
-- `MenuChips.tsx` (262)
-  buildChipStyles L40-53 · chipStyle L55-67 · FilterMenuChip L68-104 · MenuChip L105-120 · ChipButton L121-131 · ButtonChip L133-164 · ChipRows L166-168 · ChipCell L172-177 · flattenChipChildren L183-196 · ChipRow L197-244 · MenuChips L245-261
-- `NavigationBar.tsx` (352)
-  NativeProps L16-40 · MenuItem L100-111 · HeaderMenu L112-122 · NavigationBar L123-314 · FilterGroup L315-318 · filterGroup L320-343 · filterMenu L344-351
+- `MenuChips.tsx` (271)
+  buildChipStyles L40-53 · chipStyle L55-67 · FilterMenuChip L68-104 · MenuChip L105-122 · ChipButton L123-133 · ButtonChip L135-166 · ChipRows L168-170 · ChipCell L174-179 · flattenChipChildren L185-198 · ChipRow L199-246 · MenuChips L247-270
+- `NavigationBar.tsx` (357)
+  NativeProps L16-40 · MenuItem L100-111 · HeaderMenu L112-122 · NavigationBar L123-314 · FilterGroup L315-318 · filterGroup L320-348 · filterMenu L349-356
 - `OpenLink.tsx` (30) — A tappable link that opens `url` in Safari; the label defaults to "Open on <host>".
   host L11-15 · OpenLink L16-29
 - `PdfView.tsx` (69)
@@ -48,8 +50,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Blocks L21 · flattenFragments L38-53 · ScrollPage L54-107
 - `SegmentedControl.tsx` (129)
   NativeSegmentedControlProps L8-24 · segmentedColors L61-79 · SegmentedControl L80-128
+- `Shimmer.tsx` (42)
+  NativeProps L5-13 · Shimmer L29-41
 - `SwipeActions.tsx` (156)
   NativeProps L8-21 · SwipeActionSpec L46-53 · flattenedSwipeMenu L58-65 · toneColors L67-76 · toNativeActions L78-94 · SwipeActions L95-155
+- `TreeRow.tsx` (266) — The leading column, wide enough for a status dot's halo.
+  TREE_TEXT_INSET L28 · TreeRowStop L30-33 · TreeRowProps L35-53 · TreeRow L105-227 · TreeCard L228-237 · TreeBranch L238-265
 - `TunnelWebView.tsx` (139)
   NativeProps L12-22 · TunnelFailureCause L40 · TunnelWebViewRef L42-47 · TunnelLoadFailure L49-68 · TunnelWebView L69-138
 - `UsageChartView.tsx` (54)
@@ -60,7 +66,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeProps L5-21 · PostToPage L55-57 · RunScript L58 · WebViewProps L60-86 · WebView L87-131
 - `chromePosture.logic.ts` (38)
   IOSChromePosture L1-6 · parseIOSChromePosture L8-18 · isDuoUnfoldedPosture L20-28 · usesLargeIOSComposerControls L29-37
-- `chromePosture.test.ts` (35)
 - `chromePosture.ts` (65)
   readInitialPosture L18-25 · getSnapshot L27-32 · ensureNativeSubscription L34-47 · subscribe L49-57 · readIOSChromePosture L58-60 · useIOSChromePosture L62-64
 - `dataImageUri.ts` (84)
@@ -73,10 +78,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Edge L4 · ViewController L5 · createSafeAreaStore L9-40 · useSafeArea L41-49
 - `sideSafe.tsx` (27) — Keeps a screen whose native content cannot pad itself (the review diff) clear of the side safe
   sideSafe L12-26
-- `theme.ts` (438)
-  applyAndroidThemeVariables L87-122 · applyIosThemeVariables L123-137 · withVisibleSelection L138-158 · buildTheme L159-250 · Theme L252 · themeFor L256-264 · subscribeAppearance L272-290 · getAppearance L292-296 · useTheme L297-306 · projectMonogramColor L329-337 · projectChipColors L339-345 · floatingNavigationContainerColor L347-356 · androidNavColors L358-389 · buildAndroidChromeConfigJson L390-437
-- `uikit.ts` (395)
-  dismissKeyboard L11-14 · isListScrolling L16-19 · waitForScrollIdle L21-26 · chooseOption L27-35 · setAlertButtonTitles L36-41 · installComposeTab L42-52 · rasterizeSvg L53-58 · presentImageViewer L59-85 · updateImageViewer L86-91 · videoPoster L92-95 · AlertAction L97-102 · showAlert L103-116 · confirmAlert L117-130 · alert L131-135 · confirm L136-146 · prompt L147-159 · promptSecrets L160-177 · promptSecret L178-193 · pickDate L194-207 · showToast L212-235 · hideToast L237-243 · preloadSymbols L244-251 · hitchRecorder L252-257 · impactHaptic L259-264 · setFocusedTextSelection L265-270 · setComposeTabHidden L271-276 · setAndroidNavigationStyle L277-282 · getChromePosture L283-288 · setOnChromePostureChanged L289-294 · confirmAction L295-310 · +9 more
+- `theme.ts` (441)
+  applyAndroidThemeVariables L89-124 · applyIosThemeVariables L125-139 · withVisibleSelection L140-160 · buildTheme L161-253 · Theme L255 · themeFor L259-267 · subscribeAppearance L275-293 · getAppearance L295-299 · useTheme L300-309 · projectMonogramColor L332-340 · projectChipColors L342-348 · floatingNavigationContainerColor L350-359 · androidNavColors L361-392 · buildAndroidChromeConfigJson L393-440
+- `uikit.ts` (397)
+  dismissKeyboard L11-14 · isListScrolling L16-19 · waitForScrollIdle L21-26 · chooseOption L27-35 · setAlertButtonTitles L36-41 · installComposeTab L42-52 · rasterizeSvg L53-58 · presentImageViewer L59-85 · updateImageViewer L86-91 · videoPoster L92-95 · AlertAction L97-102 · showAlert L103-116 · confirmAlert L117-130 · alert L131-135 · confirm L136-146 · prompt L147-159 · promptSecrets L160-177 · promptSecret L178-193 · pickDate L194-207 · showToast L212-237 · hideToast L239-245 · preloadSymbols L246-253 · hitchRecorder L254-259 · impactHaptic L261-266 · setFocusedTextSelection L267-272 · setComposeTabHidden L273-278 · setAndroidNavigationStyle L279-284 · getChromePosture L285-290 · setOnChromePostureChanged L291-296 · confirmAction L297-312 · +9 more
 
 ## apps/mobile-nitro/src/ui/icons/
 - `androidSymbols.ts` (323) — Generated by scripts/app-icons.ts.

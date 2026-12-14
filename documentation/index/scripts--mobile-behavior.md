@@ -10,21 +10,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Run L7-19 · Metrics L21-26 · Add a case L28-32
 - `cases.ts` (352) — Cases for the mobile behavior eval. `bad` fails on main today and must pass once fixed;
   MobileBehaviorCase L9-28 · CASES L34-351
-- `device.ts` (321) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - drives agent-device and the Hermes inspecto
-  DeviceError L28-31 · APP_ID L33 · SCHEME L34 · ProbeState L36-63 · FeedSample L65-77 · Recording L79-83 · AxNode L85-98 · DeviceOptions L100-107 · makeDevice L109-318 · Device L320
-- `environment.ts` (511) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - the eval owns a server subprocess and a scratch w
+- `device.ts` (322) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-json-in-effect -- drives agent-device and the
+  DeviceError L28-31 · APP_ID L33 · SCHEME L34 · ProbeState L36-63 · FeedSample L65-77 · Recording L79-83 · AxNode L85-98 · DeviceOptions L100-107 · makeDevice L109-319 · Device L321
+- `environment.ts` (511) — oxlint-disable effecttsgo/node-builtin-import -- the eval owns a server subprocess and a scratch workspace.
   EVAL_INSTANCE L39 · EVAL_MODEL L40 · uuid L42 · EnvironmentError L44-52 · spawnLogged L53-64 · freePort L66-75 · writeScratch L105-146 · EnvironmentOptions L147-155 · startEnvironment L156-508 · EvalEnvironment L510
-- `fake-fx.ts` (263) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off globalJsonInEffect:off globalConsole:off - a tiny s
+- `fake-fx.ts` (263) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, effecttsgo/global-console -- a tiny s
   Json L14 · Message L15-21 · request L53-59 · fillerText L60-76 · Script L78-85 · scriptOf L86-100 · waitForRelease L102-105 · streamText L107-118 · runPrompt L120-180 · handle L184-242 · main L244-262
 - `grade.ts` (234) — Pure grading for the mobile behavior eval: frame and scroll math, checks, and the summary.
   Metrics L4 · Check L6-11 · median L16-20 · frameStats L30-54 · TELEPORT_PX L55-61 · feedMotion L62-96 · checkFails L98-109 · SampleRow L111-120 · CaseResult L122-134 · caseResult L136-159 · summarize L165-203 · resultsFor L205-224 · blockingResults L225-233
-- `pool.ts` (117) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off globalFetch:off - host-side lease bookkeeping.
+- `pool.ts` (117) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, effecttsgo/global-fetch -- host-side 
   PoolAccess L11-20 · openPool L21-55 · leaseAndInstall L56-79 · renewWhileRunning L80-100 · releaseOnCrash L101-116
-- `release-bytecode.ts` (161) — @effect-diagnostics nodeBuiltinImport:off - proxies Metro's HTTP and inspector sockets.
+- `release-bytecode.ts` (161) — oxlint-disable effecttsgo/node-builtin-import -- proxies Metro's HTTP and inspector sockets.
   hermesc L23-35 · forward L81-109 · forwardUpgrade L110-128 · serveReleaseBytecode L129-160
 - `run.test.ts` (29)
-- `run.ts` (189) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - writes result files.
-- `scenarios.ts` (619) — @effect-diagnostics globalDate:off - scenario windows are wall-clock by nature.
-  Pose L22 · ScenarioContext L24-31 · ScenarioFailure L149-151 · Scenario L160-162 · SCENARIOS L164-565 · ScenarioName L567-569 · rowSelector L570-574 · settledFromEnd L586-594 · shelfCount L616-618
-- `session.ts` (233) — @effect-diagnostics nodeBuiltinImport:off - owns Metro.
+- `run.ts` (189) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-json-in-effect -- writes result files.
+- `scenarios.ts` (618) — Scenarios drive one flow on the device and return metrics. Cases in `cases.ts` name a
+  Pose L21 · ScenarioContext L23-30 · ScenarioFailure L148-150 · Scenario L159-161 · SCENARIOS L163-564 · ScenarioName L566-568 · rowSelector L569-573 · settledFromEnd L585-593 · shelfCount L615-617
+- `session.ts` (233) — oxlint-disable effecttsgo/node-builtin-import -- owns Metro.
   reachableHost L29-42 · Build L43-45 · startMetro L46-112 · SessionOptions L114-130 · startSession L132-230 · Session L232

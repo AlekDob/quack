@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/issue/
 - `IssueService.test.ts` (792)
   fakeStandaloneTracker L34-72 · project L74-104 · issue L106-129 · fakeTracker L131-155 · makeService L157-791
-- `IssueService.ts` (1066) — A project bound to a standalone tracker (Linear) in settings lists it beside its git host's.
-  DetailRead L71-86 · detailCacheKey L87-91 · trackerDetail L104-108 · ProjectTrackerBinding L109-117 · SupportedProject L118-126 · resolveGitHostBindings L127-135 · findStandaloneIssueUrl L137-147 · listCursorKey L148-153 · viewerKey L155-157 · isTrackerUnusable L159-161 · toIssueError L163-180 · IssueService L196-240 · layer L1065
+- `IssueService.ts` (1062) — A project bound to a standalone tracker (Linear) in settings lists it beside its git host's.
+  DetailRead L71-86 · detailCacheKey L87-91 · trackerDetail L104-108 · ProjectTrackerBinding L109-117 · SupportedProject L118-126 · resolveGitHostBindings L127-135 · findStandaloneIssueUrl L137-147 · listCursorKey L148-153 · viewerKey L155-157 · isTrackerUnusable L159-161 · toIssueError L163-180 · IssueService L196-240 · layer L1061
 - `IssueTrackerConnections.test.ts` (149)
 - `IssueTrackerConnections.ts` (366) — Standalone issue trackers as Settings manages them: one credential per tracker account in the
   IssueTrackerConnections L41-58 · layer L365

@@ -11,7 +11,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SourceControlDiscovery.test.ts` (179)
 - `SourceControlDiscovery.ts` (172)
   DiscoveryProbe L24-30 · VcsProbe L32-36 · DiscoveryProbeResult L38-47 · SourceControlDiscovery L68-75 · make L76-169 · layer L171
-- `SourceControlProviderRegistry.test.ts` (471)
+- `SourceControlProviderRegistry.test.ts` (472)
   makeRegistry L82-159
 - `SourceControlProviderRegistry.ts` (446)
   SourceControlProviderRegistration L37-41 · SourceControlProviderHandle L43-46 · SourceControlProviderRegistry L48-72 · unsupportedProvider L74-133 · selectProviderContext L135-161 · claimingKind L162-167 · UnknownRemoteLookup L168-191 · discoveryFingerprint L193-203 · bindProviderContext L205-264 · makeWithProviders L416-431 · layer L445

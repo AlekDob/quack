@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/devices/
-- `DevicePreviewScreen.tsx` (480)
-  DevicePreviewInspectorProps L40-48 · DevicePreviewScreen L49-415 · OpenDevicePreview L417-479
+- `DevicePreviewScreen.tsx` (461)
+  DevicePreviewInspectorProps L41-49 · DevicePreviewScreen L50-396 · OpenDevicePreview L398-460
 - `DeviceStreamWebView.tsx` (260)
   streamDetailText L22-33 · DeviceStreamRef L35-40 · NativeStreamBridge L42-46 · DeviceStreamWebView L48-102 · DeviceStreamDocumentView L104-259
 - `deviceStream.generated.d.ts` (4) — `vp run preview-stream` writes deviceStream.generated.ts (git-ignored) beside this file.

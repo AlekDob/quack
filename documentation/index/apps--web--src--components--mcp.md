@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/mcp/
-- `UseInAnotherAppDialog.tsx` (892)
-  UseInAnotherAppDialog L67-93 · Step L101 · Choice L102 · Wizard L104-203 · useGrantableLevels L212-236 · useGate L238-361 · Gate L363 · GateScreen L365-492 · GateMessage L494-516 · AppStep L518-560 · ConnectStep L562-636 · TextButton L638-654 · openLink L656-666 · PrimaryAction L668-740 · ApprovalCode L741-809 · CopyRow L811-831 · LinkedLine L836-870 · ManageAccessButton L871-891
+- `UseInAnotherAppDialog.tsx` (898)
+  UseInAnotherAppDialog L67-93 · Step L101 · Choice L102 · Wizard L104-203 · useGrantableLevels L212-236 · useGate L238-367 · Gate L369 · GateScreen L371-498 · GateMessage L500-522 · AppStep L524-566 · ConnectStep L568-642 · TextButton L644-660 · openLink L662-672 · PrimaryAction L674-746 · ApprovalCode L747-815 · CopyRow L817-837 · LinkedLine L842-876 · ManageAccessButton L877-897
 - `mcpApps.ts` (220) — How the Connect step hands T3 Code's MCP URL to an app. Every `link` is https.
   McpAppHandoff L15-32 · McpApp L34-46 · MCP_APPS L50-183 · OTHER_MCP_APP_STEPS L184-189 · mcpHandoffAction L190-219
 - `mcpGate.test.ts` (121)

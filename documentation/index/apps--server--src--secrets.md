@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/secrets/
-- `SecretCheck.test.ts` (253)
+- `SecretCheck.test.ts` (255)
 - `SecretCheck.ts` (40) — Reads one secret fresh for the Settings "check" button and never returns the value. A
   SecretCheck L9-18 · layer L39
 - `SecretRequests.test.ts` (569)

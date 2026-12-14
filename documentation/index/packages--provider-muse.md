@@ -18,10 +18,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MuseUsageHome L29-39 · layer L197
 - `adapter.test.ts` (1516)
   NativeCall L69-73 · pendingPromise L75-85
-- `adapter.ts` (2547)
-  MuseAdapterV2Options L205-220 · ActiveTurn L222-239 · MuseRetryRow L241-248 · PendingRequest L250-261 · ChildContext L262-270 · makeMuseAdapterV2 L294-2546
-- `driver.test.ts` (218)
-  nativeHost L50-217
+- `adapter.ts` (2551)
+  MuseAdapterV2Options L205-220 · ActiveTurn L222-239 · MuseRetryRow L241-248 · PendingRequest L250-261 · ChildContext L262-270 · makeMuseAdapterV2 L294-2550
+- `driver.test.ts` (220)
+  nativeHost L52-219
 - `driver.ts` (242)
   MuseDriverEnv L51-60 · MuseDriver L62-241
 - `itemPresentation.test.ts` (60)
@@ -36,10 +36,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `protocol.test.ts` (17)
 - `protocol.ts` (257)
   MuseItem L15-61 · MuseItem L62 · MuseSessionResult L64-84 · MuseTurnStartResult L85 · MuseApproval L87-115 · MuseApproval L116 · MuseUserInput L118-137 · MuseUserInput L138 · MuseTokenUsageEvent L140-144 · MuseContextUsage L145-148 · MuseTodoList L149-151 · MuseTurnCompleted L152-164 · LATEST_DATE_MS L165 · MuseSubscriptionUsage L171-183 · MuseSubscriptionUsage L184-185 · MuseRetryScheduled L186-196 · MuseCompactResult L197-200 · MuseItemEvent L202 · MuseDelta L203-207 · museApprovalDecision L209-233 · museApprovalChoices L234-248 · museApprovalOptions L250-256
-- `sdk.test.ts` (266) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Mock native realpath to exercise macOS case correction 
+- `sdk.test.ts` (266) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Mock native realpath to exercise macOS case correct
   pending L23-31 · mockSpawn L33-265
-- `sdk.ts` (262) — @effect-diagnostics globalTimers:off
-  MuseSdkError L19-26 · MuseSdkHost L28-44 · MuseLaunch L46-49 · MuseSdkHostOptions L51-64 · makeMuseEnvironment L66-77 · museVerbatimPath L79-84 · museCanonicalPath L85-92 · museWorkspaceRoot L93-103 · windowsEnvironmentValue L105-112 · museLaunch L113-135 · museApprovalMode L137-141 · musePermissionProfile L142-145 · museServeArgs L147-159 · museInitializeParams L161-168 · createMuseSdkHost L169-227 · createMuseSdkHostEffect L228-261
+- `sdk.ts` (264) — oxlint-disable effecttsgo/global-timers -- the SDK handshake is Promise-based and its startup deadline runs be
+  MuseSdkError L19-26 · MuseSdkHost L28-44 · MuseLaunch L46-49 · MuseSdkHostOptions L51-65 · makeMuseEnvironment L67-78 · museVerbatimPath L80-85 · museCanonicalPath L86-93 · museWorkspaceRoot L94-104 · windowsEnvironmentValue L106-113 · museLaunch L114-136 · museApprovalMode L138-142 · musePermissionProfile L143-146 · museServeArgs L148-160 · museInitializeParams L162-169 · createMuseSdkHost L170-229 · createMuseSdkHostEffect L230-263
 - `status.test.ts` (110)
 - `status.ts` (169)
   makePendingMuseProvider L40-59 · checkMuseProviderStatus L61-168

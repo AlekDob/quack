@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/projects/
-- `AddProjectDestinationRoute.tsx` (20)
-  AddProjectDestinationRouteParams L5-13 · AddProjectDestinationRoute L15-19
+- `AddProjectDestinationRoute.tsx` (21)
+  AddProjectDestinationRouteParams L5-14 · AddProjectDestinationRoute L16-20
 - `AddProjectLocalRoute.tsx` (17)
   AddProjectLocalRouteParams L4-6 · AddProjectLocalRoute L8-12 · ThreadWorkspaceFolderRoute L14-16
 - `AddProjectNewRoute.tsx` (13)
@@ -18,7 +18,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   StackRoute L4-8 · chooserDraftKey L17-31
 - `AddProjectScreen.test.ts` (491)
   loadRouters L41-198 · findAction L200-227 · renderScreen L233-244 · cloneAction L246-282 · mountProjectFlow L284-490
-- `AddProjectScreen.tsx` (1849)
+- `AddProjectScreen.tsx` (1852)
   EnvironmentOption L123-137 · platformFromOs L163-168 · errorMessage L170-174 · stringParam L176-179 · sourceFromParam L181-183 · SectionTitle L185-197 · AddProjectShell L199-219 · ListSection L221-233 · EnvironmentOptionRow L235-262 · ListRow L264-330 · PrimaryActionButton L332-339 · ProjectPathInput L341-360 · useBrowsePathInput L362-473 · useEnvironmentOptions L475-516 · useSelectedEnvironment L518-545 · EmptyEnvironmentState L547-566 · SourceControlRow L568-624 · AddProjectSourceScreen L626-775 · getActiveRoute L777-782 · isActiveRoute L784-796 · useOpenNewTaskDraft L798-831 · draftWithPrompt L833-842 · useOpenExistingProject L844-903 · useCreateProject L905-974 · useEnvironmentFromParam L976-982 · AddProjectRepositoryScreen L984-1108 · FolderBrowser L1110-1229 · AddProjectNewScreen L1231-1506 · WorkspaceFolderTarget L1508-1510 · AddProjectLocalFolderScreen L1512-1628 · +1 more
 - `AddProjectSourceRoute.tsx` (13)
   AddProjectSourceRouteParams L4-6 · AddProjectSourceRoute L8-12

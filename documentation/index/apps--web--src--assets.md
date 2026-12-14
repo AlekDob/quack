@@ -10,7 +10,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AssetUrlState L22 · useAssetUrlState L30-55 · useAssetUrlRefresh L57-73 · useAssetUrls L75-107 · isFileResource L109-116
 - `longLivedAssetUrls.test.ts` (82)
   MintResult L16 · setup L21-81
-- `longLivedAssetUrls.ts` (92)
-  AssetUrlTarget L17-20 · makeLongLivedAssetUrlFamily L29-65 · useLongLivedAssetUrl L72-91
-- `projectFaviconCache.ts` (93)
-  openDatabase L13-36 · completed L38-44 · withStore L46-54 · downscaleProjectFavicon L56-79 · projectFaviconCache L81-92
+- `longLivedAssetUrls.ts` (93)
+  AssetUrlTarget L16-21 · makeLongLivedAssetUrlFamily L30-66 · useLongLivedAssetUrl L73-92
+- `projectFaviconCache.ts` (120)
+  forget L14-18 · openDatabase L20-51 · completed L53-59 · withStore L61-81 · downscaleProjectFavicon L83-106 · projectFaviconCache L108-119

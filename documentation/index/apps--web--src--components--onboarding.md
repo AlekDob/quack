@@ -6,12 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/onboarding/
+- `DesktopSignInStep.tsx` (317)
+  SignInMethod L23 · hasEnvironment L35-39 · availableMethods L40-59 · likelyMethods L60-64 · isCancelled L66-79 · DesktopSignInStep L80-118 · SignedOutGate L119-135 · SignInPage L137-316
 - `FirstRunGate.tsx` (224)
   FirstRunGate L68-182 · FirstRunRecovery L184-223
 - `WelcomeAgentSetup.tsx` (1415)
   ComputerSettings L53 · Platform L54 · stopUnlessHeld L65-79 · RowIcon L80-88 · AgentRowLayout L89-123 · ReadyMark L125-132 · commandFailureMessage L134-145 · useWelcomeSetup L146-501 · WelcomeSetup L503-505 · openSignInPage L506-509 · SetupAgentRow L518-640 · InstallProgressText L642-648 · OpenAgentSetup L649-751 · StepStatus L753 · StepItem L755-784 · StepTitle L786-792 · StepText L794-796 · StepActions L798-800 · StepBody L802-1258 · CopyCodeStep L1260-1317 · CodeForm L1318-1362 · OtherWaysToSignIn L1363-1414
-- `WelcomePage.agents.browser.test.tsx` (821)
-  SessionResult L23 · Live L24 · liveAtom L71-128 · agent L134-155 · install L159-172 · signIn L174-185 · pageText L200-202 · button L204-211 · screenInput L213-217 · click L219-226 · setup L234-288 · signInsStartWith L289-297 · mountWelcome L299-305
+- `WelcomePage.agents.browser.test.tsx` (823)
+  SessionResult L23 · Live L24 · liveAtom L71-129 · agent L135-156 · install L160-173 · signIn L175-186 · pageText L201-203 · button L205-212 · screenInput L214-218 · click L220-227 · setup L235-289 · signInsStartWith L290-298 · mountWelcome L300-306
 - `WelcomePage.import.browser.test.tsx` (473)
   SessionResult L22 · Project L23 · CreateProjectInput L24-27 · session L213-224 · sessionAtom L226-228 · projectsAtom L230-232 · candidatesAtom L234-236 · setGrant L238-245 · candidate L248-261 · recordProject L263-272 · waitForRecordedProject L273-290 · deferred L292-298 · pageText L300-302 · button L304-310 · click L312-318 · mountWelcome L319-334 · setup L335-472
 - `WelcomePage.tsx` (2173)

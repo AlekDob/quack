@@ -10,27 +10,27 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueAssigneesScreen L29-123
 - `IssueCandidatesSheet.tsx` (132)
   Candidate L14-22 · IssueCandidatesSheet L23-131
-- `IssueCommentComposer.tsx` (369)
-  IssueCommentComposer L56-368
+- `IssueCommentComposer.tsx` (357)
+  IssueCommentComposer L48-356
 - `IssueEditScreen.tsx` (103)
   IssueEditParams L14 · IssueEditScreen L16-102
-- `IssueFilterSearchScreen.tsx` (96)
-  IssueFilterSearchScreen L19-95
-- `IssueLabelsScreen.tsx` (110)
-  IssueLabelsScreen L27-109
+- `IssueFilterSearchScreen.tsx` (98)
+  IssueFilterSearchScreen L21-97
+- `IssueLabelsScreen.tsx` (108)
+  IssueLabelsScreen L28-107
 - `IssueListRow.tsx` (122)
   IssueListRow L19-121
 - `IssueRouteScreen.tsx` (843)
   IssueAccess L73 · IssueReactions L75-106 · IssueStateControl L108-148 · IssueIdentity L150-247 · LinkedPullRequests L249-304 · LinkedThreads L305-366 · IssueCommentCard L368-409 · IssueEventRow L411-481 · IssueLoadingBody L483-512 · IssueRouteScreen L513-515 · IssueRoute L517-842
-- `IssuesScreen.tsx` (550)
-  choices L85-97 · IssuesScreen L108-549
-- `issueListFilters.ts` (11) — Shared by the list and the sheets that search a tracker for a label or person.
-  issueListFiltersAtom L7-10
+- `IssuesScreen.tsx` (652)
+  choices L88-100 · IssuesScreen L111-651
+- `issueListFilters.ts` (17) — Shared by the list and the sheets that search a tracker for a label or person.
+  issueListFiltersAtom L7-12 · issueProjectFilterAtom L13-16
 - `issueParams.ts` (89) — Route params that name one issue. Plain strings, so a link can carry them.
   IssueParams L11-20 · issueTarget L22-33 · issueIdentity L34-38 · issueParamsKey L39-51 · isSelectedIssueRow L52-61 · selectedIssueKeyOf L62-78 · selectedIssueKey L79-88
 - `issuePicks.ts` (16) — Outside the sheets: a sheet is gone before its write lands, and one reopened in between must
   issueLabelPicksFamily L9-11 · issueAssigneePicksFamily L13-15
 - `issuePresentation.tsx` (97)
   issueStatus L23-52 · useIssueAccess L53-69 · issueCommandError L71-79 · IssueLabelPill L81-96
-- `issueSavedViews.ts` (17)
-  IssueSavedViewScope L3 · issueViewMatches L5-16
+- `issueSavedViews.ts` (23)
+  IssueSavedViewScope L3 · issueViewMatches L5-22

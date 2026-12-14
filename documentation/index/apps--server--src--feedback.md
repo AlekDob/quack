@@ -8,9 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/feedback/
 - `FeedbackList.ts` (63) — `t3 feedback list` reads the local table directly through a read-only connection, so the list
   readFeedbackReports L22-54 · listFeedbackReports L55-62
-- `FeedbackReport.test.ts` (26)
-- `FeedbackReport.ts` (246) — Code points, as the scrubber caps them, so a valid input stays a valid report after redaction.
-  FEEDBACK_TRACE_TURNS L11 · FeedbackInput L25-32 · FeedbackTrace L34 · FeedbackTrace L35 · FeedbackReport L45-51 · FeedbackSubmitResult L52-56 · FEEDBACK_AWAITING_APPROVAL_NOTE L58-61 · FeedbackAwaitingApproval L62-65 · FeedbackAwaitingApproval L66 · FEEDBACK_OFF_MESSAGE L68-69 · FeedbackOffError L71-78 · FeedbackSource L80-82 · MAX_REPORTS_PER_TURN L83-84 · MAX_REPORTS_OUTSIDE_TURNS_PER_HOUR L85-88 · REPEAT_REPORT_WINDOW_HOURS L89 · FeedbackLimitError L91-105 · FeedbackNotRequestedError L107-116 · FeedbackStorageError L118-127 · FEEDBACK_CLI_CLIENT_LABEL L128-130 · FeedbackInput L218 · FeedbackReport L219-222 · resolveT3ToolName L226-240 · resolveFeedbackSubject L241-245
+- `FeedbackReport.test.ts` (39)
+- `FeedbackReport.ts` (247) — Code points, as the scrubber caps them, so a valid input stays a valid report after redaction.
+  FEEDBACK_TRACE_TURNS L11 · FeedbackInput L25-32 · FeedbackTrace L34 · FeedbackTrace L35 · FeedbackReport L45-51 · FeedbackSubmitResult L52-56 · FEEDBACK_AWAITING_APPROVAL_NOTE L58-61 · FeedbackAwaitingApproval L62-65 · FeedbackAwaitingApproval L66 · FEEDBACK_OFF_MESSAGE L68-69 · FeedbackOffError L71-78 · FeedbackSource L80-82 · MAX_REPORTS_PER_TURN L83-84 · MAX_REPORTS_OUTSIDE_TURNS_PER_HOUR L85-88 · REPEAT_REPORT_WINDOW_HOURS L89 · FeedbackLimitError L91-105 · FeedbackNotRequestedError L107-116 · FeedbackStorageError L118-127 · FEEDBACK_CLI_CLIENT_LABEL L128-130 · FeedbackInput L219 · FeedbackReport L220-223 · resolveT3ToolName L227-241 · resolveFeedbackSubject L242-246
 - `FeedbackService.test.ts` (856)
   CardRecord L326-329
 - `FeedbackService.ts` (217)

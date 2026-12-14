@@ -9,16 +9,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `WorkflowDefinitionEditor.logic.test.ts` (40)
 - `WorkflowDefinitionEditor.logic.ts` (34) — What a new version of the file on disk means for an editor holding `baseline`. A change that
   diskChange L5-16 · DiskChange L17-21 · staleAfterSave L22-25 · isSaveChord L26-33
-- `WorkflowDefinitionEditor.tsx` (593)
-  DefinitionEditor L36 · ProblemList L62-88 · Surface L90-349 · WorkflowDefinitionEditor L366-592
+- `WorkflowDefinitionEditor.tsx` (595)
+  DefinitionEditor L36 · ProblemList L62-88 · Surface L90-351 · WorkflowDefinitionEditor L368-594
 - `WorkflowInbox.browser.test.tsx` (258)
   desktop L182-187 · setup L192-257
-- `WorkflowInbox.tsx` (2261)
-  scrollReading L109-136 · FocusArea L150-169 · Answered L179-183 · WorkflowsScope L185-187 · WorkflowInbox L203-1418 · ItemGlyph L1420-1429 · InboxList L1430-1474 · InboxRowItem L1475-1554 · RunPhase L1556-1566 · RowAge L1568-1577 · InboxPreview L1579-1863 · RunContext L1864-1902 · LinkActions L1903-1929 · RunLayer L1930-1966 · LinkedViewer L1967-2061 · Evidence L2062-2095 · QueueClear L2097-2132 · Hint L2134-2151 · ShortcutLegend L2152-2260
+- `WorkflowInbox.tsx` (2265)
+  scrollReading L110-137 · FocusArea L151-170 · Answered L180-184 · WorkflowsScope L186-188 · WorkflowInbox L204-1421 · ItemGlyph L1423-1432 · InboxList L1433-1477 · InboxRowItem L1478-1557 · RunPhase L1559-1569 · RowAge L1571-1580 · InboxPreview L1582-1867 · RunContext L1868-1906 · LinkActions L1907-1933 · RunLayer L1934-1970 · LinkedViewer L1971-2065 · Evidence L2066-2099 · QueueClear L2101-2136 · Hint L2138-2155 · ShortcutLegend L2156-2264
 - `WorkflowReferences.tsx` (205)
   Shown L22-27 · referenceGlyph L28-48 · WorkflowReferenceMark L50-55 · WorkflowReferenceChip L56-89 · useOpenReferencePage L101-153 · WorkflowReferencePanel L154-204
-- `WorkflowRunFeed.tsx` (2094)
-  WorkflowThreadTarget L88-93 · reportFailure L101-112 · useNowMs L113-117 · useRunNowMs L126-134 · RelativeLabel L136-138 · WorkflowChip L149-164 · WorkflowStateWord L173-191 · WorkflowRunFeed L226-698 · StepTone L700-702 · StepMark L723-802 · TimelineRow L803-927 · Rail L928-944 · BranchOut L945-960 · BranchBack L962-988 · WorkflowTimeline L989-1240 · WorkflowBeatRow L1242-1408 · FeedCard L1417-1438 · CardHead L1440-1465 · ResultLines L1467-1487 · Facts L1488-1505 · Note L1506-1521 · WorkflowQuickStepsCard L1523-1537 · WorkflowBeatCard L1539-1731 · WorkflowAgentCard L1733-1854 · WorkflowPauseCard L1856-1918 · DecisionLink L1919-1941 · WorkflowQuestionCard L1943-2093
+- `WorkflowRunFeed.tsx` (2098)
+  WorkflowThreadTarget L89-94 · reportFailure L102-113 · useNowMs L114-118 · useRunNowMs L127-135 · RelativeLabel L137-139 · WorkflowChip L150-165 · WorkflowStateWord L174-192 · WorkflowRunFeed L227-701 · StepTone L703-705 · StepMark L726-805 · TimelineRow L806-930 · Rail L931-947 · BranchOut L948-963 · BranchBack L965-991 · WorkflowTimeline L992-1243 · WorkflowBeatRow L1245-1411 · FeedCard L1420-1441 · CardHead L1443-1468 · ResultLines L1470-1490 · Facts L1491-1508 · Note L1509-1524 · WorkflowQuickStepsCard L1526-1540 · WorkflowBeatCard L1542-1734 · WorkflowAgentCard L1736-1857 · WorkflowPauseCard L1859-1921 · DecisionLink L1922-1944 · WorkflowQuestionCard L1946-2097
 - `WorkflowRunProgress.tsx` (97) — Past this long without a change, a run that says it is working is worth a second look.
   WORKFLOW_TONE_TEXT L21-29 · WorkflowRunTrack L30-67 · useWorkflowRunPhase L68-96
 - `WorkflowRunsAbout.tsx` (59) — The workflow runs about `item` or that touched it, on that item's own view.
@@ -27,8 +27,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useOpenThreadPage L19-36 · WorkflowThreadPane L37-56 · ConnectedWorkflowThreadPane L58-91
 - `WorkflowsEmpty.tsx` (27)
   WorkflowsEmpty L6-26
-- `WorkflowsPage.tsx` (402)
-  WorkflowsSearch L44-54 · WorkflowsPage L56-401
+- `WorkflowsPage.tsx` (420)
+  WorkflowsSearch L47-57 · WorkflowsPage L59-419
 - `useWorkflowEnvironmentIds.ts` (65)
   useWorkflowEnvironmentIds L50-57 · useWorkflowsStarting L58-60 · readWorkflowEnvironmentIds L62-64
 - `useWorkflowThreadOpen.ts` (32) — How this client opens an agent's thread on `environmentId` from a run on `viaEnvironmentId`:

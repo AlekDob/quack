@@ -10,10 +10,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GuestHtmlRender L23-98
 - `GuestPage.browser.test.tsx` (358)
   fakeEventSource L161-182 · visit L184-357
-- `GuestPage.tsx` (792)
-  GuestEntry L72-76 · readAwaitingRowIds L84-95 · writeAwaitingRowIds L97-107 · takeGuestEntry L108-130 · fetchGuestHistoryPage L138-160 · postGuest L161-185 · GuestAccess L196 · GuestPage L198-257 · GuestSession L259-374 · Notice L376-383 · NameForm L385-437 · GuestThread L438-501 · ExpiryLabel L503-512 · UnplacedGuestMessage L525-560 · GuestModelLabel L561-584 · StagedFile L586-591 · StagedImage L592-605 · GuestComposer L607-791
-- `guestStream.logic.test.ts` (192)
-- `guestStream.logic.ts` (237)
-  GuestStreamState L28-36 · initialGuestStreamState L38-43 · withPendingFrom L48-55 · withoutPlaced L57-69 · parseGuestStreamEvent L76-79 · GuestHistoryPageLoaded L80-89 · applyGuestStreamEvent L90-142 · unplacedGuestMessages L143-157 · formatGuestExpiry L158-174 · inviteShareId L175-180 · guestAttachmentUrl L181-184 · guestMediaUrl L185-191 · guestFilesProblem L192-218 · createGuestAttachmentUrls L219-236
+- `GuestPage.tsx` (795)
+  GuestEntry L73-77 · readAwaitingRowIds L85-96 · writeAwaitingRowIds L98-108 · takeGuestEntry L109-131 · fetchGuestHistoryPage L139-161 · postGuest L162-186 · GuestAccess L197 · GuestPage L199-258 · GuestSession L260-375 · Notice L377-384 · NameForm L386-439 · GuestThread L440-503 · ExpiryLabel L505-514 · UnplacedGuestMessage L527-562 · GuestModelLabel L563-586 · StagedFile L588-593 · StagedImage L594-607 · GuestComposer L609-794
+- `guestStream.logic.test.ts` (262)
+- `guestStream.logic.ts` (262)
+  GuestStreamState L29-37 · initialGuestStreamState L39-44 · withPendingFrom L49-58 · withQueuedFrom L59-76 · withoutPlaced L78-90 · parseGuestStreamEvent L97-100 · GuestHistoryPageLoaded L101-110 · applyGuestStreamEvent L111-167 · unplacedGuestMessages L168-182 · formatGuestExpiry L183-199 · inviteShareId L200-205 · guestAttachmentUrl L206-209 · guestMediaUrl L210-216 · guestFilesProblem L217-243 · createGuestAttachmentUrls L244-261
 - `guestTurnItemSource.ts` (107)
   GuestItemReadError L26-28 · fetchGuestItemDetail L39-49 · guestTurnItemSource L102-106

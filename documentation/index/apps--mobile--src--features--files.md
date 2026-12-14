@@ -22,12 +22,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FilePasswordPrompt L9-45
 - `FilePreviewFeedback.tsx` (36)
   FilePreviewLoading L7-22 · FilePreviewNotice L24-35
-- `FileTreeBrowser.tsx` (299)
-  cachedFileTree L26-34 · FileTreeBrowser L105-298
-- `SourceFileSurface.tsx` (468)
-  SourceFileSurfaceProps L49-58 · SourceHighlightStatus L60 · useSourceFileModel L153-175 · SourceHighlightStatusView L177-191 · useSourceFileRefresh L193-205 · NativeSourceFileSurface L207-265 · JavaScriptSourceFileSurface L267-455 · SourceFileSurface L457-467
-- `ThreadFilesRouteScreen.tsx` (1205)
-  FilesBrowserHeader L93-118 · FileHeader L120-192 · FileViewMode L196 · firstRouteParam L198-201 · normalizeRoutePath L203-209 · normalizeRouteLine L211-217 · defaultViewMode L219-232 · FileSourceSurface L233-256 · FileContent L258-393 · ThreadFilesRouteScreenProps L395-400 · ThreadFileRouteScreenProps L402-409 · useThreadFilesWorkspace L411-442 · FilesUnavailable L444-472 · FilesToolbarBottomFade L474-500 · ThreadFilesTreeScreen L502-663 · ThreadFileScreen L665-1204
+- `FileTreeBrowser.tsx` (300)
+  cachedFileTree L26-34 · FileTreeBrowser L105-299
+- `SourceFileSurface.tsx` (489)
+  SourceFileSurfaceProps L49-62 · SourceHighlightStatus L64 · useSourceFileModel L164-186 · SourceHighlightStatusView L188-202 · useSourceFileRefresh L204-216 · NativeSourceFileSurface L218-277 · JavaScriptSourceFileSurface L279-476 · SourceFileSurface L478-488
+- `ThreadFilesRouteScreen.tsx` (1264)
+  FilesBrowserHeader L98-123 · FileHeader L125-197 · FileViewMode L201 · firstRouteParam L203-206 · normalizeRoutePath L208-214 · normalizeRouteLine L216-222 · defaultViewMode L224-234 · FileContent L236-378 · ThreadFilesRouteScreenProps L380-385 · ThreadFileRouteScreenProps L387-394 · useThreadFilesWorkspace L396-427 · FilesUnavailable L429-457 · FilesToolbarBottomFade L459-485 · ThreadFilesTreeScreen L487-650 · ThreadFileScreen L652-1263
 - `WorkspaceFileImagePreview.tsx` (93)
   ResolvedWorkspaceFileImagePreview L14-73 · WorkspaceFileImagePreview L75-92
 - `WorkspaceFilePreviewError.tsx` (58)
@@ -48,8 +48,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `fileTree.test.ts` (43)
 - `fileTree.ts` (135)
   FileTreeNode L3-9 · VisibleFileTreeNode L11-14 · MutableFileTreeNode L16-22 · createMutableNode L24-35 · freezeNode L37-45 · compareNodes L49-57 · buildFileTree L59-91 · flattenNode L93-121 · flattenFileTree L123-134
-- `nativeSourceFileAdapter.ts` (73)
-  NATIVE_SOURCE_CONTENT_WIDTH L9 · createNativeSourceStyle L11-30 · expandTabs L34-36 · nativeSourceRowId L38-40 · buildNativeSourceRows L42-53 · buildNativeSourceTokens L55-72
+- `nativeSourceFileAdapter.ts` (108)
+  NATIVE_SOURCE_CONTENT_WIDTH L11 · createNativeSourceStyle L13-32 · expandTabs L36-38 · nativeSourceRowId L40-42 · buildNativeSourceRows L44-55 · buildNativeSourceTokens L57-74 · buildNativeSourceCommentData L76-107
 - `preload-workspace-file.ts` (86)
   preloadKey L20-26 · preloadWorkspaceFileContents L28-85
 - `source-file-document.test.ts` (21)
@@ -68,5 +68,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MOBILE_FULL_FILE_MAX_BYTES L12-17 · useFullFileText L44-66
 - `workspaceFileAssetUrl.ts` (47)
   useWorkspaceFileAssetUrlState L12-46
-- `zipTree.ts` (163)
-  ZipEntry L5-12 · ZipTreeNode L14-20 · ZipTreeRow L22-25 · MutableNode L27-32 · freeze L36-62 · buildZipTree L64-86 · flatten L88-110 · flattenZipTree L112-121 · zipFolderLabel L123-128 · zipDownloadTimeLeft L130-162
+- `zipTree.ts` (164)
+  ZipEntry L6-13 · ZipTreeNode L15-21 · ZipTreeRow L23-26 · MutableNode L28-33 · freeze L37-63 · buildZipTree L65-87 · flatten L89-111 · flattenZipTree L113-122 · zipFolderLabel L124-129 · zipDownloadTimeLeft L131-163

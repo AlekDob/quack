@@ -8,14 +8,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/checkpointing/
 - `CheckpointDiffQuery.test.ts` (448)
   makeProjection L27-48 · layerFor L50-107 · makeProjectionAfterStoppedRun L109-200
-- `CheckpointDiffQuery.ts` (499)
-  batchFilePaths L42-59 · CheckpointDiffQuery L61-72 · buildTurnDiffResult L76-92 · ContextCheckpoint L94-100 · repositoryDiffRange L101-118 · make L119-496 · layer L498
-- `CheckpointStore.test.ts` (635) — @effect-diagnostics nodeBuiltinImport:off
-  checkpointRefForThreadTurn L23-25 · makeTmpDir L45-52 · writeTextFile L54-62 · git L64-86 · initRepoWithCommit L88-103 · buildLargeText L105-634
+- `CheckpointDiffQuery.ts` (502)
+  batchFilePaths L43-60 · CheckpointDiffQuery L62-73 · buildTurnDiffResult L77-93 · ContextCheckpoint L95-101 · repositoryDiffRange L102-119 · make L120-499 · layer L501
+- `CheckpointStore.test.ts` (666) — oxlint-disable effecttsgo/node-builtin-import -- joins fixture repo paths inline where yielding Path would onl
+  checkpointRefForThreadTurn L23-25 · makeTmpDir L45-52 · writeTextFile L54-62 · git L64-86 · initRepoWithCommit L88-103 · buildLargeText L105-665
 - `CheckpointStore.ts` (224) — The checkpoint this one follows, so a turn that switched branches starts where it landed.
   CaptureCheckpointInput L10-17 · CheckpointRange L19 · CaptureHeadCheckpointInput L21-31 · RestoreCheckpointInput L33-39 · DiffCheckpointsInput L41-56 · ListAuthoredPathsInput L58-64 · DeleteCheckpointRefsInput L66-69 · CheckpointStore L71-119 · make L120-221 · layer L223
 - `Diffs.test.ts` (33)
-- `Diffs.ts` (47)
-  TurnDiffFileSummary L1-6 · parseTurnDiffFilesFromNumstat L8-35 · isGitImport L37-46
-- `Errors.ts` (90)
-  CheckpointDiffOperation L6-9 · CheckpointDiffOperation L10 · CheckpointDiffResultInvalidError L12-24 · CheckpointThreadNotFoundError L26-36 · CheckpointWorkspacePathMissingError L38-50 · CheckpointTurnRangeUnavailableError L52-64 · CheckpointRefUnavailableError L66-78 · CheckpointStoreError L80 · CheckpointServiceError L82-89
+- `Diffs.ts` (50)
+  TurnDiffFileSummary L3-8 · parseTurnDiffFilesFromNumstat L10-38 · isGitImport L40-49
+- `Errors.ts` (91)
+  CheckpointDiffOperation L6-9 · CheckpointDiffOperation L10 · CheckpointDiffResultInvalidError L12-24 · CheckpointThreadNotFoundError L26-37 · CheckpointWorkspacePathMissingError L39-51 · CheckpointTurnRangeUnavailableError L53-65 · CheckpointRefUnavailableError L67-79 · CheckpointStoreError L81 · CheckpointServiceError L83-90

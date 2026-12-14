@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/archive/
-- `ArchivedThreadsRouteScreen.tsx` (98)
-  ArchivedThreadsRouteScreen L22-97
-- `ArchivedThreadsScreen.tsx` (461)
-  ArchivedThreadsHeaderEnvironment L38-41 · ArchivedThreadsHeader L43-122 · ArchivedThreadListItem L124-139 · ProjectGroupLabel L141-176 · ArchivedThreadRow L178-274 · ArchiveError L276-289 · ArchivedThreadsScreen L291-460
+- `ArchivedThreadsRouteScreen.tsx` (105)
+  ArchivedThreadsRouteScreen L20-104
+- `ArchivedThreadsScreen.tsx` (464)
+  ArchivedThreadsHeaderEnvironment L38-41 · ArchivedThreadsHeader L43-122 · ArchivedThreadListItem L124-140 · ProjectGroupLabel L142-177 · ArchivedThreadRow L179-275 · ArchiveError L277-290 · ArchivedThreadsScreen L292-463
 - `archivedThreadList.ts` (119)
   ArchivedThreadSortOrder L21 · ArchivedThreadGroup L23-27 · archiveTimestamp L29-32 · matchesQuery L34-36 · buildArchivedThreadGroups L38-118
 - `useArchivedThreadSnapshots.ts` (54)

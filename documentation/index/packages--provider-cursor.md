@@ -17,18 +17,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CursorAccountReader.ts` (33)
   CursorAccountReader L10-19 · layer L21-32
 - `CursorAgentSdk.test.ts` (516)
-- `CursorAgentSdk.ts` (1159)
-  CURSOR_AGENT_SDK_PROTOCOL L32 · CURSOR_PROVIDER L33 · CursorAgentSdkRunnerError L35-45 · cursorSdkFailureMessage L47-54 · isCursorUsageLimitError L58-72 · blockedInlineMcpServers L73-89 · sdkErrorReason L93-106 · isCursorAgentSdkRunnerError L108 · CursorAgentSdkOpenInput L110-117 · CursorAgentSdkSendInput L119-134 · CursorBackgroundShellRef L136-141 · CursorBackgroundShellEvent L143-152 · CursorAgentSdkRun L154-161 · CursorContextUsage L163-168 · CursorAgentSdkSession L174-200 · CursorAgentSdkTextGenerateInput L202-208 · CursorAgentSdkRunner L210-222 · CursorAgentSdkLoggedAgentOptions L224-241 · CursorAgentSdkLoggedSendOptions L243-253 · CursorAgentSdkProtocolLogEvent L255-376 · CursorAgentSdkProtocolLogger L378-380 · runnerError L382-386 · isActiveRunConflict L388-390 · isCursorCancellationError L392-405 · loggedCursorAgentOptions L407-434 · loggedCursorSendOptions L436-458 · makeCursorAgentSdkProtocolLogger L460-482 · CursorLocalStore L484 · DisposableCursorLocalStore L486-488 · isDisposableCursorLocalStore L490-501 · +5 more
-- `CursorAgentSdkProcessRunner.test.ts` (600)
-- `CursorAgentSdkProcessRunner.ts` (1195)
-  CursorSdkWorkerLaunch L38-43 · RunQueueItem L45-52 · ActiveWorkerRun L54-60 · toRunnerError L62-66 · fromSerializedFailure L68-75 · workerExitError L77-87 · SpawnedCursorWorker L89-124 · makeCursorAgentSdkProcessRunner L126-1177 · layer L1179-1194
+- `CursorAgentSdk.ts` (1158)
+  CURSOR_AGENT_SDK_PROTOCOL L31 · CURSOR_PROVIDER L32 · CursorAgentSdkRunnerError L34-44 · cursorSdkFailureMessage L46-53 · isCursorUsageLimitError L57-71 · blockedInlineMcpServers L72-88 · sdkErrorReason L92-105 · isCursorAgentSdkRunnerError L107 · CursorAgentSdkOpenInput L109-116 · CursorAgentSdkSendInput L118-133 · CursorBackgroundShellRef L135-140 · CursorBackgroundShellEvent L142-151 · CursorAgentSdkRun L153-160 · CursorContextUsage L162-167 · CursorAgentSdkSession L173-199 · CursorAgentSdkTextGenerateInput L201-207 · CursorAgentSdkRunner L209-221 · CursorAgentSdkLoggedAgentOptions L223-240 · CursorAgentSdkLoggedSendOptions L242-252 · CursorAgentSdkProtocolLogEvent L254-375 · CursorAgentSdkProtocolLogger L377-379 · runnerError L381-385 · isActiveRunConflict L387-389 · isCursorCancellationError L391-404 · loggedCursorAgentOptions L406-433 · loggedCursorSendOptions L435-457 · makeCursorAgentSdkProtocolLogger L459-481 · CursorLocalStore L483 · DisposableCursorLocalStore L485-487 · isDisposableCursorLocalStore L489-500 · +5 more
+- `CursorAgentSdkProcessRunner.test.ts` (601)
+- `CursorAgentSdkProcessRunner.ts` (1196)
+  CursorSdkWorkerLaunch L38-43 · RunQueueItem L45-52 · ActiveWorkerRun L54-60 · toRunnerError L62-66 · fromSerializedFailure L68-75 · workerExitError L77-87 · SpawnedCursorWorker L89-124 · makeCursorAgentSdkProcessRunner L126-1178 · layer L1180-1195
 - `CursorAgentSdkWorker.ts` (664)
   toRunnerFailure L31-42 · exitFailure L44-52 · scrubCursorWorkerEnvironment L591-598 · runCursorSdkWorker L600-663
 - `CursorAgentSdkWorkerProtocol.ts` (331)
   SerializedBackgroundShellEvent L20-35 · SerializedWorkerError L37-47 · serializeBlockedMcpServers L49-57 · SerializedRunnerFailure L59-62 · SerializedRunResult L64-66 · CursorWorkerRequest L68-146 · CursorWorkerResponsePayload L148-156 · CursorWorkerMessage L158-203 · safeGetProperty L207-213 · safeErrorString L215-222 · serializeWorkerError L224-262 · deserializeWorkerError L264-292 · serializeRunResult L294-302 · deserializeRunResult L304-312 · jsonReplacer L314-322 · encodeWorkerFrame L324-326 · decodeWorkerFrame L328-330
 - `CursorSdk.test.ts` (152)
   o L42-46
-- `CursorSdk.ts` (168) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off -- The guard runs in Node's unhandled-rejection ca
+- `CursorSdk.ts` (168) — oxlint-disable effecttsgo/global-console -- The guard runs in Node's unhandled-rejection callback, outside an 
   isCursorShellSpawnFailure L19-43 · isCursorClosedStreamWrite L44-62 · isCursorStallAbort L63-70 · onUnhandledRejection L72-90 · CursorSdk L126-134 · layer L135-167
 - `CursorSdkCatalog.test.ts` (145)
 - `CursorSdkCatalog.ts` (198)
@@ -40,39 +40,39 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CursorCredentialSource L5 · CURSOR_ACCOUNT_TTL_MS L7-9 · CursorAccountCache L12-18 · CursorFetchRange L20-23 · isCursorCacheFresh L25-37 · CURSOR_MIN_FETCH_SPAN_MS L38-43 · cursorFetchRange L44-62 · mergeCursorFetch L64-112 · CURSOR_ACCOUNT_CACHE_FILE_NAME L113 · SerializedRecord L116-126 · SerializedAccount L128-134 · encodeCursorAccountCaches L136-169 · decodeCursorAccountCaches L175-271
 - `accountUsage.test.ts` (410)
   DashboardRequest L21-26
-- `accountUsage.ts` (439)
-  object L20-24 · tokens L26-30 · cursorRateModel L31-36 · CursorAccountUsageReadResult L38-43 · CursorAccountUsageInvalidError L45-48 · canonicalJson L80-89 · boundaryOverlap L91-103 · makeCursorAccountUsageReader L106-438
-- `adapter.test.ts` (3840) — @effect-diagnostics nodeBuiltinImport:off -- A loopback fake of Cursor's backend drives the real SDK.
-  CursorTaskUpdate L3566-3572 · protoVarint L3788-3796 · protoField L3798-3800 · protoGet L3802-3831 · protoPath L3833-3839
+- `accountUsage.ts` (446)
+  object L20-24 · tokens L26-30 · cursorRateModel L31-36 · CursorAccountUsageReadResult L38-43 · CursorAccountUsageInvalidError L45-48 · canonicalJson L80-89 · boundaryOverlap L91-103 · makeCursorAccountUsageReader L106-445
+- `adapter.test.ts` (3775) — oxlint-disable effecttsgo/node-builtin-import -- A loopback fake of Cursor's backend drives the real SDK.
+  CursorTaskUpdate L3501-3507 · protoVarint L3723-3731 · protoField L3733-3735 · protoGet L3737-3766 · protoPath L3768-3774
 - `adapter.ts` (3942)
   CURSOR_DEFAULT_INSTANCE_ID L86 · CursorProviderCapabilitiesV2 L88-186 · CursorRuntimeAgentPolicy L188-191 · cursorRuntimeAgentPolicy L193-217 · cursorMcpServers L221-254 · providerSession L256-275 · makeProviderThread L277-313 · nativeThreadId L315-326 · cursorLoadsProjectConfig L336-344 · makeCursorAgentOptions L346-376 · CursorModelUnavailableError L378-388 · cursorBlockedMcpServersNotice L390-406 · stableJson L414-420 · unknownRecord L422-426 · nestedString L428-434 · cursorToolFailed L436-447 · cursorToolOutput L449-466 · cursorToolOutputText L468-484 · cursorToolName L486-493 · cursorToolFileName L495-508 · cursorToolSearchPattern L510-525 · CursorLsDirectoryNode L527-530 · cursorLsSearchResults L532-540 · cursorToolSearchResults L542-605 · cursorTodoSteps L607-624 · assistantTextsFromConversationSteps L626-636 · nestedToolResult L638-660 · nestedGrepWorkspaceResults L662-711 · nestedArray L713-715 · nestedLsDirectory L717-734 · +16 more
 - `apiKey.ts` (25) — Trades a user API key for the access token Cursor's RPCs accept, as `@cursor/sdk` does.
   DEFAULT_CURSOR_API_ENDPOINT L7 · exchangeCursorApiKey L12-24
 - `auth.test.ts` (279)
   Auth L85
-- `auth.ts` (530)
-  AuthFlow L39-43 · CursorAuth L45-53 · CursorAuthOptions L55-64 · makeCursorAuth L66-529
+- `auth.ts` (528)
+  AuthFlow L39-43 · CursorAuth L45-53 · CursorAuthOptions L55-64 · makeCursorAuth L66-527
 - `credentialStore.test.ts` (116)
-- `credentialStore.ts` (112)
-  makeCursorCredentialStore L25-94 · readStoredCursorApiKey L95-111
-- `driver.test.ts` (411) — @effect-diagnostics nodeBuiltinImport:off
+- `credentialStore.ts` (113)
+  makeCursorCredentialStore L25-95 · readStoredCursorApiKey L96-112
+- `driver.test.ts` (411)
 - `driver.ts` (357)
   CursorDriverEnv L53-60 · CursorDriver L62-356
-- `sdk.ts` (71) — @effect-diagnostics nodeBuiltinImport:off -- The SDK must load from disk beside its Webpack chunks.
-  loadCursorSdk L9-17 · loadCursorSqlite L19-27 · CursorSdkErrorKind L29 · tagCursorSdkError L33-36 · getCursorSdkErrorKind L38-54 · isCursorSdkError L55-70
+- `sdk.ts` (70) — createRequire preserves adjacent Webpack chunks and native modules in bundled/SEA builds.
+  loadCursorSdk L8-16 · loadCursorSqlite L18-26 · CursorSdkErrorKind L28 · tagCursorSdkError L32-35 · getCursorSdkErrorKind L37-53 · isCursorSdkError L54-69
 - `sdkModel.test.ts` (106)
 - `sdkModel.ts` (107)
   cursorSdkProviderOptionId L19-21 · cursorSdkParameterId L23-25 · cursorSdkParameterPriority L27-41 · cursorContextWindowTokens L43-62 · cursorSdkMaxMode L63-77 · cursorSdkModelSelection L79-106
-- `skills.test.ts` (179)
-- `skills.ts` (337) — Scan skills without opening an ACP session and starting its MCP servers.
-  CursorSkillFrontmatter L25-31 · CursorSkillScanBudget L33-39 · CursorSkillsProbeError L41-52 · parseFrontmatterBoolean L77-93 · parseSkillFrontmatter L95-132 · discoverCursorSkills L285-290 · probeCursorSkills L292-306 · hasCursorSkillMention L307-309 · rewriteCursorSkillMentions L311-320 · cursorSlashSkillNames L321-325 · appendCursorInvokedSkills L326-336
-- `status.test.ts` (292)
+- `skills.test.ts` (183)
+- `skills.ts` (343) — Scan skills without opening an ACP session and starting its MCP servers.
+  CursorSkillFrontmatter L31-37 · CursorSkillScanBudget L39-45 · CursorSkillsProbeError L47-58 · parseFrontmatterBoolean L83-99 · parseSkillFrontmatter L101-138 · discoverCursorSkills L291-296 · probeCursorSkills L298-312 · hasCursorSkillMention L313-315 · rewriteCursorSkillMentions L317-326 · cursorSlashSkillNames L327-331 · appendCursorInvokedSkills L332-342
+- `status.test.ts` (315)
   selectDescriptor L20-34 · booleanDescriptor L36-43
-- `status.ts` (373)
-  buildInitialCursorProviderSnapshot L39-75 · getCursorFallbackModels L77-81 · toTitleCaseWords L83-91 · cursorSdkDefaultParameterValue L93-97 · buildCursorCapabilitiesFromSdkModel L99-164 · buildCursorDiscoveredModelsFromSdk L166-188 · cursorSdkAuth L190-204 · CursorProviderProbeResult L206-211 · joinProviderMessages L213-222 · buildCursorProviderSnapshot L224-251 · checkCursorProviderStatus L253-372
-- `textGeneration.test.ts` (359)
-- `textGeneration.ts` (357)
-  workerTextGenerationDetail L35-37 · cursorSdkResultDetail L39-52 · cursorSandboxUnsupported L53-64 · runCursorTextGenerationInProcess L156-192 · makeCursorTextGeneration L194-356
+- `status.ts` (375)
+  buildInitialCursorProviderSnapshot L41-77 · getCursorFallbackModels L79-83 · toTitleCaseWords L85-93 · cursorSdkDefaultParameterValue L95-99 · buildCursorCapabilitiesFromSdkModel L101-166 · buildCursorDiscoveredModelsFromSdk L168-190 · cursorSdkAuth L192-206 · CursorProviderProbeResult L208-213 · joinProviderMessages L215-224 · buildCursorProviderSnapshot L226-253 · checkCursorProviderStatus L255-374
+- `textGeneration.test.ts` (335)
+- `textGeneration.ts` (355)
+  workerTextGenerationDetail L35-37 · cursorSdkResultDetail L39-52 · cursorSandboxUnsupported L53-64 · runCursorTextGenerationInProcess L156-192 · makeCursorTextGeneration L194-354
 - `transportFailure.test.ts` (37)
   failureFor L7-36
 - `transportFailure.ts` (51) — Cursor also uses RetriableError for agent-loop failures; preserve those diagnostics.

@@ -40,8 +40,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `attachmentDownload.test.ts` (180)
 - `attachmentDownload.ts` (349)
   downloadFileName L31-65 · removeDownloadDirectory L67-75 · AttachmentFileMetadata L77 · AttachmentPreviewFile L79-83 · availableSharing L85-94 · createCachedAttachmentFile L96-182 · nativeViewerErrorMessage L184-189 · openAttachmentInViewer L191-224 · downloadAttachmentForPreview L225-275 · downloadAndShareAttachment L277-291 · shareLocalAttachment L293-316 · writeGeneratedAttachmentFile L318-330 · shareGeneratedAttachment L332-348
-- `attachmentUpload.test.ts` (539)
-  prepare L130-147 · removeCallsFor L181-538
+- `attachmentUpload.test.ts` (538)
+  prepare L129-146 · removeCallsFor L180-537
 - `attachmentUpload.ts` (452)
   UploadedMobileAttachment L42-45 · withUploadedMobileAttachmentReferences L47-71 · releasePendingAttachmentUploads L73-104 · releaseCreatedUploadsQuietly L106-115 · PreparedTurnAttachments L117-122 · PrepareTurnAttachmentsResult L124-128 · composerAttachmentWireMimeType L129-132 · supportedImageWireMimeType L134-145 · uploadedReference L147-164 · attachmentUploadInput L166-171 · toUploadChatImageAttachments L173-185 · composerImageAttachmentDataUrl L187-207 · uploadFileBytes L211-282 · requireUploadAccess L284-294 · uploadComposerAttachment L295-380 · prepareTurnAttachments L381-451
 - `audioSession.ts` (173) — Native session calls are async. Finish an old activation before releasing it
@@ -77,8 +77,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   request L15-117
 - `composerAttachmentUploadQueue.ts` (111)
   ComposerAttachmentUploadRequest L10-13 · ComposerAttachmentUploadState L15 · composerAttachmentUploadKey L17-24 · composerDraftEnvironmentId L25-57 · UploadServerConfig L59-63 · canUploadComposerAttachment L65-79 · composerAttachmentUploadBlockReason L80-97 · composerAttachmentsStillUploading L99-110
-- `composerChipPresentation.ts` (187)
-  ContextChipIcon L17 · ContextChipPresentation L19-27 · contextChipAccent L66-90 · UNAVAILABLE_CONTEXT_CHIP_PRESENTATION L92-94 · contextChipLabel L96-108 · composerChipSizeSuffix L110-119 · contextChipPresentation L128-167 · ContextChipIconRef L169-171 · contextChipIcon L173-180 · contextRecordFileName L182-186
+- `composerChipPresentation.ts` (188)
+  ContextChipIcon L17 · ContextChipPresentation L19-27 · contextChipAccent L67-91 · UNAVAILABLE_CONTEXT_CHIP_PRESENTATION L93-95 · contextChipLabel L97-109 · composerChipSizeSuffix L111-120 · contextChipPresentation L129-168 · ContextChipIconRef L170-172 · contextChipIcon L174-181 · contextRecordFileName L183-187
 - `composerContext.test.ts` (266)
 - `composerContext.ts` (255)
   assistantCitationDraftWithinLimit L44-49 · composerContextSendBlockReason L51-63 · composerMentionPath L65-73 · ComposerDocumentAttachment L75-80 · composerDocumentAttachment L82-91 · composerDocumentAttachmentRecord L93-101 · createComposerContextHistory L103-121 · environmentComposerContext L122-133 · composerSkillLabels L135-150 · collectComposerModelTokens L151-164 · composerContextEditorTokens L166-208 · referencedComposerContext L210-228 · uploadedComposerContext L229-244 · serializeComposerMessageForServer L246-254
@@ -87,17 +87,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeContextClipboard L45-49 · checkAborted L51-53 · writeComposerContextClipboard L65-78 · attachComposerContextClipboard L79-95 · importComposerContextClipboard L97-197 · importAttachment L199-263 · persistImportedAttachment L265-297
 - `composerEnterBehavior.ts` (4)
   ComposerEnterBehavior L1 · DEFAULT_COMPOSER_ENTER_BEHAVIOR L3
-- `composerFiles.test.ts` (692) — Bytes of image files the tests create, so stored attachments can be read back and measured.
-  sizeOtherFilesAs L111-691
-- `composerImageFit.ts` (162) — Round up to a multiple of three so binary prefix reads match the previous base64 header boundary.
-  decodeBase64HeaderBytes L17-22 · readLocalImageHeaderBytes L24-45 · shrinkToByteLimit L47-59 · renderPhotoLoop L61-105 · renderPhoto L107-113 · renderPhotoFile L115-123 · fitComposerImage L124-141 · fitComposerImageFile L142-161
+- `composerFiles.test.ts` (715) — Bytes of image files the tests create, so stored attachments can be read back and measured.
+  sizeOtherFilesAs L113-714
+- `composerImageFit.ts` (191) — Round up to a multiple of three so binary prefix reads match the previous base64 header boundary.
+  decodeBase64HeaderBytes L17-22 · readLocalImageHeaderBytes L24-45 · shrinkToByteLimit L47-59 · renderPhotoLoop L61-106 · renderPhoto L108-115 · renderPhotoFile L117-126 · fitComposerImage L127-150 · readImageFileHeaderBytes L152-166 · fitComposerImageFile L167-190
 - `composerImageGallery.ts` (26)
   composerImageGallery L7-25
 - `composerImagePreview.ts` (85)
   materializeDataUrlPreview L11-33 · materializePreviewOnce L39-45 · ImagePreviewCacheError L47-60 · MaterializedPreviewKey L61-69 · materializedPreviewAtom L71-84
-- `composerImages.test.ts` (256)
-- `composerImages.ts` (792)
-  DraftComposerImageAttachment L38-47 · DraftComposerFileAttachment L49-59 · createPastedTextComposerAttachment L61-88 · DraftComposerAttachment L90-96 · composerStripAttachments L97-116 · isComposerImageAttachment L117-125 · FileBackedComposerAttachment L127 · isFileBackedComposerAttachment L129-135 · composerAttachmentInlineUri L136-141 · safeComposerAttachmentName L147-149 · persistComposerAttachmentFile L151-236 · ownedComposerImageAttachment L238-266 · removePersistedComposerAttachmentFile L268-282 · createComposerFileAttachment L284-318 · removeDocumentPickerCacheFiles L319-337 · pickComposerFiles L339-441 · loadImagePicker L443-449 · pickComposerImages L451-460 · ComposerMediaSource L462 · isCameraUnavailableIosSimulator L464-470 · pickComposerMedia L472-659 · mimeTypeFromUri L661-678 · isOwnedPastedImageUri L680-693 · convertPastedImagesToAttachments L694-791
+- `composerImages.test.ts` (299)
+- `composerImages.ts` (818)
+  DraftComposerImageAttachment L39-48 · DraftComposerFileAttachment L50-60 · createPastedTextComposerAttachment L62-89 · DraftComposerAttachment L91-97 · composerStripAttachments L98-117 · isComposerImageAttachment L118-126 · FileBackedComposerAttachment L128 · isFileBackedComposerAttachment L130-136 · composerAttachmentInlineUri L137-142 · safeComposerAttachmentName L148-150 · persistComposerAttachmentFile L152-237 · ownedComposerImageAttachment L239-267 · removePersistedComposerAttachmentFile L269-283 · createComposerFileAttachment L285-319 · removeDocumentPickerCacheFiles L320-338 · pickComposerFiles L340-449 · loadImagePicker L451-457 · ComposerMediaSource L459-461 · removeTemporaryPhoto L463-471 · pickComposerImages L473-486 · pickComposerMedia L488-553 · prepareComposerMedia L555-674 · mimeTypeFromUri L676-693 · isOwnedPastedImageUri L695-708 · convertPastedImagesToAttachments L709-817
 - `connection.ts` (18)
   SavedRemoteConnection L4-15 · RemoteClientConnectionState L17
 - `contextChipIconSource.ts` (33) — ACP registry icons are SVG, which native chips cannot decode.
@@ -121,8 +121,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `enrichedLinkPresentation.test.ts` (87)
 - `enrichedLinkPresentation.ts` (200)
   enrichedContextLinkPresentation L23-42 · enrichedThreadLinkPresentation L44-53 · ThreadChipTarget L55-60 · threadChipTargets L62-92 · enrichedLinkVariantPattern L94-96 · ENRICHED_INLINE_FILE_LINK_REGEX L98 · enrichedSkillLinkRegex L100-109 · enrichedSkillReference L111-117 · enrichedSkillInstructionsPath L119-121 · buildEnrichedModelReferences L123-165 · enrichedModelLinkRegex L167-178 · enrichedModelReference L180-185 · enrichedModelDetails L187-189 · enrichedTextLinkRegex L191-199
-- `filePreview.test.ts` (660)
-  previewPath L278-659
+- `filePreview.test.ts` (668)
+  previewPath L285-667
 - `filePreview.ts` (12)
   inlineFilePreviewKind L3-5 · isPdfFile L7-11
 - `filePreviewGallery.test.ts` (130)
@@ -130,8 +130,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   remoteAttachmentImageSource L5-23 · filePreviewKey L25-37 · filePreviewSourceIdentifier L38-40 · filePreviewGallery L42-56 · filePreviewName L58-76
 - `followUpBehavior.ts` (6)
   FollowUpBehavior L3 · DEFAULT_FOLLOW_UP_BEHAVIOR L5
-- `fontFamilies.ts` (50) — A system family has one name for every weight, so text picks its weight with fontWeight;
-  MobileFontId L3 · MobileMonoFontId L4 · MobileFontFamilies L6-10 · MOBILE_FONT_FAMILIES L17-20 · MOBILE_MONO_FONT_FAMILIES L22-25 · DEFAULT_MOBILE_FONT_ID L27 · DEFAULT_MOBILE_MONO_FONT_ID L28 · resolveMobileFontId L30-32 · resolveMobileMonoFontId L34-36 · resolveFontFamilyVariables L38-49
+- `fontFamilies.ts` (64) — Android drops weights below 700 for system families, so semibold needs Roboto's named medium face.
+  MobileFontId L3 · MobileMonoFontId L4 · MobileFontFamilies L6-11 · MOBILE_FONT_FAMILIES L20-33 · MOBILE_MONO_FONT_FAMILIES L35-38 · DEFAULT_MOBILE_FONT_ID L40 · DEFAULT_MOBILE_MONO_FONT_ID L41 · resolveMobileFontId L43-45 · resolveMobileMonoFontId L47-49 · resolveFontFamilyVariables L51-63
 - `foreground-handoff.ts` (18) — Android handoffs report background; deferred work must wait to avoid tearing down active flows.
   beginForegroundHandoff L5-13 · isForegroundHandoffActive L15-17
 - `foundation-fast-refresh.ts` (22)
@@ -259,12 +259,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `projectIcon.test.ts` (35)
 - `projectIcon.ts` (117) — Hermes lacks Intl.Segmenter; fold combining marks into base characters instead.
   ProjectIconGlyph L7-11 · countGlyphs L12-14 · projectMonogramColor L16-24 · projectAutoMonogram L26-33 · resolveProjectIconGlyph L35-49 · resolveProjectIconSymbol L55-61 · ProjectChipIcon L63 · resolveProjectChipIcon L65-80 · projectIconColorClassNames L114-116
-- `projectThreadStartTurn.test.ts` (88)
-- `projectThreadStartTurn.ts` (123)
-  ProjectThreadStartTurnSpec L23-44 · buildProjectThreadStartTurnInput L46-96 · deriveThreadTitleFromPrompt L98-105 · deriveUnsentThreadTitle L106-122
+- `projectThreadStartTurn.test.ts` (87)
+- `projectThreadStartTurn.ts` (121)
+  ProjectThreadStartTurnSpec L23-43 · buildProjectThreadStartTurnInput L45-94 · deriveThreadTitleFromPrompt L96-103 · deriveUnsentThreadTitle L104-120
 - `protectedData.test.ts` (122)
-- `protectedData.ts` (37) — A locked iOS background launch cannot read startup storage. Cache readiness
-  whenProtectedDataAvailable L12-36
+- `protectedData.ts` (41) — A locked iOS background launch cannot read startup storage. Cache readiness
+  isProtectedDataAvailableSync L10-15 · whenProtectedDataAvailable L16-40
 - `providerOptions.ts` (73)
   resolveProviderOptionDescriptors L15-28 · withImplicitFastModeSelection L29-43 · applyProviderOptionSelection L45-72
 - `pullRequestNavigation.test.ts` (35)
@@ -279,8 +279,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fakeContainer L21-46
 - `rootNavigation.ts` (63) — The app's single navigation container. Work that outlives a screen (a draft
   rootNavigationRef L12-18 · attachRootNavigation L19-26 · whenRootNavigationReady L31-39 · flushRootNavigationQueue L40-53 · linkToRootPath L54-62
-- `runtime.ts` (58)
-  configuredRelayUrl L18-20 · RuntimeLayerSource L24-30 · runtime L45-48 · layer L50-57
+- `runtime.ts` (64)
+  configuredRelayUrl L18-20 · RuntimeLayerSource L24-30 · runtime L51-54 · layer L56-63
 - `saveToMediaLibrary.ts` (31) — Photos only takes the containers AVFoundation reads; Android's MediaStore takes any of these.
   baseMimeType L12-16 · mediaLibraryKind L17-25 · saveToMediaLibrary L26-30
 - `scopedEntities.ts` (10)
@@ -295,7 +295,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   shareFileFromSource L8-14
 - `shareFileFromSource.ts` (10)
   shareFileFromSource L3-9
-- `storage.test.ts` (184)
+- `storage.test.ts` (196)
 - `svgDataUrl.ts` (31)
   INLINE_SVG_DATA_URL L3 · SVG_BASE64_MARKER L4 · decodeDataUriComponent L6-16 · nativeSvgPreviewUri L18-30
 - `time.test.ts` (37)
@@ -322,8 +322,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   collectUiRuntimeGarbage L4-14 · installUiRuntimeMemoryWarningGc L15-25
 - `useUniwindTheme.ts` (7)
   useUniwindTheme L4-6
-- `uuid.ts` (9)
-  uuidv4 L3 · randomHex L5-8
+- `uuid.ts` (4)
+  uuidv4 L3
 - `videoAudioSession.ts` (66) — Keep the session through seeks, buffering, and brief gaps between players.
   mediaPlaybackStarted L15-19 · mediaPlaybackStopped L20-28 · fullscreenVideoOpened L33-36 · fullscreenVideoClosed L38-41 · subscribeFullscreenVideo L43-48 · isFullscreenVideoOpen L50-52 · useFullscreenVideoOpen L54-56 · useMediaAudioSessionHold L58-65
 - `videoFrameFit.ts` (15) — Largest frame with the video's aspect ratio that fits the bounds and the inline width cap.

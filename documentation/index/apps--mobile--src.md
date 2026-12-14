@@ -6,13 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/
-- `App.tsx` (370)
-  getAppStateFromPath L133-144 · appLinkAction L183-187 · linkToAppPath L189-191 · handleNavigationStateChange L195-208 · handleNavigationReady L210-217 · installForegroundReturns L218-227 · SplashScreenCoordinator L262-292 · QuickActionsLanguage L294-305 · App L307-319 · AppContent L321-369
-- `Stack.tsx` (999)
-  workspaceLocationFromState L462-475 · rootPathnameFromState L477-480 · RootStackLayout L482-531 · NotFoundScreen L533-572 · GuardedScreenLayout L909-923 · ScreenRenderFallback L925-949 · RootStack L951-988 · RootStackType L990
+- `App.tsx` (394)
+  getAppStateFromPath L132-143 · appLinkAction L182-186 · linkToAppPath L188-190 · handleNavigationStateChange L194-207 · handleNavigationReady L209-216 · installForegroundReturns L217-226 · ConnectLaunch L257-280 · SplashScreenCoordinator L282-316 · QuickActionsLanguage L318-329 · App L331-343 · AppContent L345-393
+- `Stack.tsx` (1020)
+  workspaceLocationFromState L472-485 · rootPathnameFromState L487-490 · RootStackLayout L492-541 · NotFoundScreen L543-582 · GuardedScreenLayout L930-944 · ScreenRenderFallback L946-970 · RootStack L972-1009 · RootStackType L1011
 - `dependency-graph.test.ts` (210) — Dynamic imports cannot create Metro initialization cycles: they resolve after both modules initialize.
   Platform L14 · isRelevantForPlatform L24-30 · collectSourceFiles L32-42 · resolveRelative L44-64 · ParsedImport L66-69 · parseImports L71-86 · Layer L88 · layerOf L90-96 · PlatformGraph L98-103 · buildPlatformGraph L105-139 · findCycles L141-199
-- `reactCompilerCoverage.test.ts` (208) — @effect-diagnostics nodeBuiltinImport:off - compiles real source files on disk.
-  CompilerLoc L44 · CompilerEvent L46-59 · compileLikeMetro L60-85 · compilerBailouts L87-96 · AstNode L98-101 · walkAst L106-119 · compilerCachedCalls L120-207
+- `reactCompilerCoverage.test.ts` (207) — Remove bailout entries and manual memoization when compilation starts; this check rejects stale entries.
+  CompilerLoc L43 · CompilerEvent L45-58 · compileLikeMetro L59-84 · compilerBailouts L86-95 · AstNode L97-100 · walkAst L105-118 · compilerCachedCalls L119-206
+- `startup.ts` (151)
+  startRememberedThreadPreopen L33-77 · waitForEarlyStartup L98-150
 - `test-fixtures.ts` (73)
   makeRawThreadShell L16-54 · makeThreadShellFixture L56-72

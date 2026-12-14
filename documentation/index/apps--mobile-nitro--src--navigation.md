@@ -8,16 +8,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/navigation/
 - `SplitEmptyDetail.tsx` (160)
   SplitEmptyDetailKind L19-25 · SplitEmptyDetail L26-32 · ChatsEmptyDetail L34-59 · ForgeEmptyDetail L61-85 · SimpleEmptyDetail L87-107 · EmptyDetailFrame L109-159
-- `appLinks.test.ts` (198)
-- `appLinks.ts` (350) — Where a link opens. apps/mobile's paths (Stack.tsx), mapped onto Nitro's tabs: threads and
-  AppLink L8-83 · SettingsLinkScreen L85-112 · decode L149-156 · decodePathSegments L158-167 · withHost L169-176 · parseAppLink L177-349
-- `createSheetSplitNavigator.tsx` (798)
-  SheetSplitNavigationOptions L74-79 · NavigatorProps L81-102 · Builder L104-112 · Route L113 · isInspector L115-117 · inspectorConfigSignature L119-131 · createInspectorStore L132-173 · SheetSplitNavigator L174-745 · InspectorSheetStack L746-781 · SheetSplitTypeBag L783-793 · createSheetSplitNavigator L795-797
+- `appLinks.test.ts` (213)
+- `appLinks.ts` (349) — Where a link opens. apps/mobile's paths (Stack.tsx), mapped onto Nitro's tabs: threads and
+  AppLink L8-83 · SettingsLinkScreen L85-112 · decode L149-156 · decodePathSegments L158-167 · withHost L169-176 · parseAppLink L177-348
+- `createSheetSplitNavigator.tsx` (816)
+  SheetSplitNavigationOptions L74-79 · NavigatorProps L81-102 · Builder L104-112 · Route L113 · isInspector L115-117 · inspectorConfigSignature L119-131 · createInspectorStore L132-173 · SheetSplitNavigator L174-763 · InspectorSheetStack L764-799 · SheetSplitTypeBag L801-811 · createSheetSplitNavigator L813-815
 - `createSheetStackNavigator.tsx` (264)
   Presentation L37 · SheetStackNavigationOptions L39-43 · NavigatorProps L45-53 · Builder L55-63 · Route L64 · ModalHostProps L66-77 · isPresentedOptions L92-99 · SheetStackNavigator L100-177 · GroupStack L178-201 · PresentedGroup L203-227 · createSizeStore L229-243 · useViewControllerSize L244-247 · SheetStackTypeBag L249-259 · createSheetStackNavigator L261-263
 - `detailScreens.tsx` (385)
   StandaloneWorkflowsScreen L62-64 · detailScreens L68-384
-- `navigationTabs.test.ts` (70)
+- `navigationTabs.test.ts` (53)
 - `navigationTabs.ts` (82) — Maximum customizable tabs shown in the bottom bar beside Settings (total 4 tabs + compose).
   NAVIGATION_TAB_ORDER L3 · NavigationTab L4-6 · DEFAULT_NAVIGATION_TAB_CAPACITY L7 · NAVIGATION_TAB_LABELS L9-14 · NAVIGATION_TAB_SETTINGS_LABELS L16-21 · isNavigationTab L23-27 · resolveNavigationTabOrder L28-31 · moveNavigationTab L33-45 · resolveHiddenNavigationTabs L47-49 · toggleNavigationTabVisibility L51-57 · enabledNavigationTabs L59-65 · visibleNavigationTabs L67-73 · overflowNavigationTabs L75-81
 - `notificationLinks.ts` (30) — The thread a tapped notification opens, from the relay's `{ environmentId, threadId, deepLink }`

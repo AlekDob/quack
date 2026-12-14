@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerEditorProps L54-62 · ComposerEditor L64-368
 - `ComposerModelControl.tsx` (122)
   ComposerModelControl L13-121
-- `ComposerSurface.tsx` (286)
-  lowercaseMidline L34-36 · collapsedEditorInset L38-41 · useCompactComposerEditor L47-140 · COMPOSER_TRANSITION_DURATION_MS L142-143 · INLINE_EDITOR_MIN_WIDTH L167 · ComposerSurface L172-235 · COMPOSER_BOTTOM_GUTTER L236-238 · useComposerChrome L239-256 · useComposerBottomInset L257-282 · useComposerTextStyle L283-285
+- `ComposerSurface.tsx` (291)
+  lowercaseMidline L34-36 · collapsedEditorInset L38-41 · useCompactComposerEditor L48-145 · COMPOSER_TRANSITION_DURATION_MS L147-148 · INLINE_EDITOR_MIN_WIDTH L172 · ComposerSurface L177-240 · COMPOSER_BOTTOM_GUTTER L241-243 · useComposerChrome L244-261 · useComposerBottomInset L262-287 · useComposerTextStyle L288-290
 - `ComposerToolbar.tsx` (458)
   ComposerInlineControl L27-137 · ComposerToolbarRow L139-161 · ComposerToolbarScroller L163-284 · ComposerActionButton L286-346 · ComposerToolbarButton L348-457
 - `EnvironmentMachineSymbol.tsx` (42)
@@ -38,8 +38,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MediaPreviewHeader L10-35
 - `MediaSourceCaption.tsx` (19)
   MediaSourceCaption L5-18
-- `MediaVideoPlayer.tsx` (447)
-  LoadedMediaVideo L20-137 · MediaVideoPlayerProps L139-157 · VideoActionBar L159-304 · MediaVideoPlayerContent L306-442 · MediaVideoPlayer L444-446
+- `MediaVideoPlayer.tsx` (448)
+  LoadedMediaVideo L20-138 · MediaVideoPlayerProps L140-158 · VideoActionBar L160-305 · MediaVideoPlayerContent L307-443 · MediaVideoPlayer L445-447
 - `NewThreadButton.android.tsx` (22)
   NewThreadButton L7-21
 - `NewThreadButton.shared.tsx` (44)
@@ -85,14 +85,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AppActivityIndicator L3
 - `AppBar.android.test.tsx` (91) — React Navigation throws this outside a navigator, as for the Arrange threads sheet.
   render L54-90
-- `AppBar.android.tsx` (310)
-  selectMenuItem L22-25 · SearchState L27-32 · AppBar L34-50 · SearchableAppBar L51-78 · AppBarView L80-309
-- `AppBar.tsx` (326)
-  iosIcon L28-30 · MailMenu L32 · mailMenuItems L33-45 · AppBar L47-325
+- `AppBar.android.tsx` (315)
+  selectMenuItem L22-25 · SearchState L27-32 · AppBar L34-50 · SearchableAppBar L51-78 · AppBarView L80-314
+- `AppBar.test.tsx` (82)
+- `AppBar.tsx` (329)
+  iosIcon L28-30 · MailMenu L32 · mailMenuItems L33-45 · AppBar L47-328
 - `AppBar.types.ts` (132) — Android overflow menu: the row's second line.
   AppBarAction L5-22 · AppBarMenuItem L24-43 · AppBarMenu L45-51 · AppBarConfirm L53-58 · AppBarSearch L60-78 · AppBarProps L80-131
-- `AppSymbol.android.tsx` (417) — Package-root imports eagerly register the entire Tabler icon set in Metro.
-  AppSymbolName L376-381 · AppSymbolViewProps L383 · isAppSymbolName L385-387 · AppSymbolView L389-414 · SymbolView L416
+- `AppSymbol.android.tsx` (423) — Package-root imports eagerly register the entire Tabler icon set in Metro.
+  AppSymbolName L382-387 · AppSymbolViewProps L389 · isAppSymbolName L391-393 · AppSymbolView L395-420 · SymbolView L422
 - `AppSymbol.tabler.d.ts` (8) — Tabler 3.44 exports per-icon runtime modules but points their declarations at missing files.
 - `AppSymbol.tsx` (51)
   AppSymbolView L31-48 · SymbolView L50
@@ -100,10 +101,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AppTextProps L14-17 · AppText L19-31 · AppTextInputProps L33-36 · AppTextInput L38-53
 - `BottomSheetContext.ts` (5) — True inside a draggable bottom sheet, which owns the downward drag at the top of its content.
   BottomSheetContext L4
-- `Button.android.tsx` (117)
-  Button L21-116
-- `Button.tsx` (73) — A mark that is not a system symbol, such as a provider's logo; shown in place of `icon`.
-  ButtonProps L8-21 · Button L31-72
+- `Button.android.tsx` (120)
+  Button L21-119
+- `Button.tsx` (74) — A mark that is not a system symbol, such as a provider's logo; shown in place of `icon`.
+  ButtonProps L8-21 · Button L31-73
+- `CameraPanel.tsx` (55)
+  CameraPanel L9-54
 - `Chip.tsx` (91)
   Chip L15-90
 - `ContentBand.android.tsx` (47) — A rounded card floating in the content's margin.
@@ -198,8 +201,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Menu L45-120
 - `Menu.types.ts` (10)
   MenuProps L5-9
-- `MenuPopup.android.tsx` (187)
-  MenuIcon L21-56 · MenuPopupItems L58-151 · MenuPopup L153-186
+- `MenuPopup.android.tsx` (189)
+  MenuIcon L21-56 · MenuPopupItems L58-153 · MenuPopup L155-188
 - `MenuPopup.tsx` (23)
   MenuPopupProps L3-18 · MenuPopup L20-22
 - `NativeAppBar.android.tsx` (49) — Internal renderer. The surrounding screen owns status-bar and sheet insets.
@@ -279,8 +282,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SecretTextInput.types.ts` (19) — Receives the field's current text, so a submit never uses a stale render of it.
   SecretTextInputHandle L1-3 · SecretTextInputProps L5-18
 - `SegmentedControl.android.tsx` (2)
-- `SegmentedControl.shared.tsx` (94)
-  SegmentedControl L17-93
+- `SegmentedControl.shared.tsx` (191)
+  computeSegmentWidths L18-41 · SegmentedControl L43-190
 - `SegmentedControl.tsx` (56)
   SegmentedControl L24-55
 - `SegmentedControl.types.ts` (15) — Compact uses a 32-point capsule; default uses 36 points on iOS and 40 on Android.
@@ -337,12 +340,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ToolbarRoot L5-12 · Toolbar L14-22
 - `Toolbar.types.ts` (6)
   ToolbarProps L3-5
+- `TreeRow.android.tsx` (144)
+  TreeRow L26-102 · AndroidCompactStopButton L104-143
+- `TreeRow.shared.tsx` (185) — The leading column, wide enough for a status dot's halo.
+  TREE_PAD_X L28 · TREE_PAD_Y L29 · TREE_DISCLOSURE_SIZE L30-32 · TREE_TEXT_INSET L33 · TreeRowLeading L47-101 · TreeRowControls L102-108 · TreeRowDisclosure L110-120 · TreeRowBody L122-170 · TreeBranch L171-184
+- `TreeRow.tsx` (83) — The whole row is one VoiceOver element, so Stop sits inside it and is offered as a custom
+  TreeRow L16-57 · CompactStopButton L59-82
+- `TreeRow.types.ts` (44) — Depth in the tree. Each level indents one step; steps past the fourth are narrower.
+  TreeRowStop L5-9 · TreeRowProps L11-33 · TreeBranchProps L35-43
 - `VideoPreviewModal.android.tsx` (223)
   PlaybackState L27-34 · useMediaPlayback L36-60 · useLocalPlayback L62-78 · MediaPreviewModal L80-94 · LocalPreviewModal L96-108 · OpenVideoPreviewModal L110-195 · VideoPreviewModal L197-222
 - `VideoPreviewModal.tsx` (175)
   NativeVideoPreview L40-160 · VideoPreviewModal L162-174
-- `WorkspaceAppBar.android.tsx` (242)
-  WorkspaceAppBarProps L30-47 · createWorkspaceAppBarStore L49-76 · WorkspaceAppBarScope L86-99 · WorkspaceAppBarHost L101-105 · useHasWorkspaceAppBar L107-111 · WorkspaceAppBar L112-133 · WorkspaceAppBarView L134-241
+- `WelcomeIntro.tsx` (123)
+  LayerImage L29-72 · WelcomeIntro L74-122
+- `WindowOverlay.android.tsx` (26) — CameraX's SurfaceView bleeds outside rounded corners in a translucent window.
+  WindowOverlay L5-25
+- `WindowOverlay.tsx` (23)
+  WindowOverlay L5-22
+- `WorkspaceAppBar.android.tsx` (246)
+  WorkspaceAppBarProps L30-47 · createWorkspaceAppBarStore L49-76 · WorkspaceAppBarScope L86-99 · WorkspaceAppBarHost L101-105 · useHasWorkspaceAppBar L107-111 · WorkspaceAppBar L112-133 · WorkspaceAppBarView L134-245
 - `headerMenu.android.ts` (13)
   splitAndroidHeaderActions L1-12
 - `listMetrics.android.ts` (11) — Material's 48dp touch target and 56dp one-line list item.

@@ -6,7 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## oxlint-plugin-t3code/
-- `index.ts` (83)
+- `effectImports.ts` (92) — The Effect module an identifier was imported as, such as "Effect" for `import * as Effect from "effect/Effect"
+  importedEffectModule L4-32 · effectMemberName L33-49 · effectCallName L50-58 · previousPipeStep L73-80 · laterPipeSteps L81-91
+- `index.ts` (91)
 - `utils.ts` (59)
   ExpressionWrapper L4-9 · AstNode L11 · unwrapExpression L25-33 · getPropertyName L35-48 · isIdentifier L50-58
 
@@ -49,6 +51,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   propertyKey L18-22 · staticString L24-65
 - `no-mobile-uniwind-theme-escape-hatches.test.ts` (134)
 - `no-mobile-uniwind-theme-escape-hatches.ts` (213)
+- `no-mock-soup-in-tests.test.ts` (122)
+- `no-mock-soup-in-tests.ts` (97)
 - `no-native-title-tooltip.test.ts` (38)
 - `no-native-title-tooltip.ts` (40) — On these elements the title attribute names the embedded content for
 - `no-outset-state-indicators.ts` (121)
@@ -72,6 +76,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `no-test-in-loop.ts` (71) — node:test has no `.each`, so files written against it keep their loops.
 - `no-test-timeout-or-unreasoned-skip.test.ts` (158)
 - `no-test-timeout-or-unreasoned-skip.ts` (162) — Opt-in suites that drive real provider agents through whole turns; minutes are the
+- `no-unbounded-retry.test.ts` (84)
+- `no-unbounded-retry.ts` (81) — Adapted from anti-slop's `no-unbounded-retry` (https://github.com/K-Mistele/anti-slop, MIT),
 - `no-unreasoned-state-sync.test.ts` (47)
   Panel L16-29
 - `no-unreasoned-state-sync.ts` (63)
@@ -85,14 +91,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `prefer-catch-tags.ts` (59)
 - `prefer-effect-fn.test.ts` (136)
 - `prefer-effect-fn.ts` (117)
+- `prefer-redacted-config.test.ts` (31)
+- `prefer-redacted-config.ts` (32) — Adapted from enfect's `prefer-redacted-config` (https://github.com/mpsuesser/enfect, MIT).
 - `require-centered-scroll-gutter.ts` (140) — Both exemptions must be unprefixed: a variant such as lg: leaves every other state
   ClassNames L20-23 · collectClassNames L25-70 · classNamesOf L72-84
 - `require-disposable-render.test.ts` (93)
 - `require-disposable-render.ts` (227) — Locator methods that dispatch real input through the browser provider.
+- `require-error-cause.test.ts` (125)
+- `require-error-cause.ts` (132) — Adapted from anti-slop's `require-cause-when-narrowing` (https://github.com/K-Mistele/anti-slop, MIT).
+  FunctionNode L12
 - `require-registered-list-scroll.test.ts` (23)
 - `require-registered-list-scroll.ts` (41) — LegendList takes a render function; KeyboardAwareLegendList takes the component itself.
-- `require-suppression-reason.test.ts` (80) — oxlint-disable-next-line no-control-regex -- ANSI sequences start with ESC.
-- `require-suppression-reason.ts` (63)
+- `require-suppression-reason.test.ts` (91) — oxlint-disable-next-line no-control-regex -- ANSI sequences start with ESC.
+- `require-suppression-reason.ts` (73)
 
 ## oxlint-plugin-t3code/test/
 - `utils.ts` (177) — oxlint is only a transitive dependency (via vite-plus), so its bin placement

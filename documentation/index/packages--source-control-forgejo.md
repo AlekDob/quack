@@ -7,8 +7,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-forgejo/src/server/
 - `ForgejoCheckout.test.ts` (206)
-- `ForgejoCli.ts` (961) — @effect-diagnostics-next-line nodeBuiltinImport:off - fj storage paths use explicit Windows and POSIX layouts,
-  nodeErrorCode L35-50 · describeFjRequestFailure L51-61 · ForgejoCliError L66-85 · ForgejoLoginSchema L87-95 · GT_ACCOUNT_FIELDS L96 · parseGtAccounts L109-112 · parseForgejoLogins L114-121 · ForgejoKeysSchema L123-132 · forgejoKeysPaths L136-171 · ForgejoRepositoryInput L173-179 · ForgejoRepository L181-186 · ForgejoApiInput L188-192 · ForgejoCli L194-222 · NO_DEFAULT_GT_SERVER L224-230 · defaultGtLogin L231-243 · gtAccountArgs L244-248 · parseForgejoRemote L250-274 · matchForgejoLogin L276-314 · make L321-958 · layer L960
+- `ForgejoCli.ts` (963) — oxlint-disable-next-line effecttsgo/node-builtin-import -- fj storage paths use explicit Windows and POSIX lay
+  nodeErrorCode L35-50 · describeFjRequestFailure L51-61 · ForgejoCliError L66-85 · ForgejoLoginSchema L87-95 · GT_ACCOUNT_FIELDS L96 · parseGtAccounts L109-112 · parseForgejoLogins L114-121 · ForgejoKeysSchema L123-132 · forgejoKeysPaths L136-171 · ForgejoRepositoryInput L173-179 · ForgejoRepository L181-186 · ForgejoApiInput L188-192 · ForgejoCli L194-222 · NO_DEFAULT_GT_SERVER L224-230 · defaultGtLogin L231-243 · gtAccountArgs L244-248 · parseForgejoRemote L250-274 · matchForgejoLogin L276-314 · make L321-960 · layer L962
 - `ForgejoIssueTracker.test.ts` (545)
   answer L30-139 · tracker L141-167 · forgejoComment L168-179 · forge L195-544
 - `ForgejoIssueTracker.ts` (748) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
@@ -16,9 +16,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ForgejoPullRequestProvider.test.ts` (330) — Forgejo answers a `state=closed` query with merged and closed-unmerged rows alike.
 - `ForgejoPullRequestProvider.ts` (890)
   forgejoActionSummary L109-122 · make L124-889
-- `ForgejoSourceControlProvider.test.ts` (1733)
-- `ForgejoSourceControlProvider.ts` (728)
-  gtAuth L38-72 · discovery L74-110 · makeDiscovery L112-281 · repositoryNameFromRemoteUrl L283-290 · ForgejoPull L363 · UnfilteredPulls L369-375 · make L377-727
+- `ForgejoSourceControlProvider.test.ts` (1774)
+- `ForgejoSourceControlProvider.ts` (730)
+  gtAuth L39-73 · discovery L75-111 · makeDiscovery L113-283 · repositoryNameFromRemoteUrl L285-292 · ForgejoPull L365 · UnfilteredPulls L371-377 · make L379-729
 - `driver.ts` (28)
   driver L23-27
 - `forgejoChangeRequestTemplate.test.ts` (63)

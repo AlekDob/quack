@@ -6,19 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## scripts/scenarios/
-- `acp-failed-compaction-drops-cleared-summary.e2e.ts` (112) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
-- `acp-location-only-update-names-edited-file.e2e.ts` (110) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable and its release gate.
-- `acp-mode-change-keeps-literal-choice.e2e.ts` (129) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP replay.
-- `acp-question-requires-enough-choices.e2e.ts` (115) — @effect-diagnostics nodeBuiltinImport:off -- Seed a local recording for the dev Replay agent.
-- `acp-refresh-keeps-deleted-session-removed.e2e.ts` (143) — @effect-diagnostics nodeBuiltinImport:off -- The scenario supplies a local ACP agent with a gated list.
-- `acp-refused-model-keeps-native-session.e2e.ts` (168) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
-- `acp-session-list-keeps-empty-cursor.e2e.ts` (89) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
-- `acp-session-list-keeps-full-pages.e2e.ts` (88) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
-- `acp-session-list-keeps-pagination-token.e2e.ts` (90) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
-- `acp-short-answer-stays-visible.e2e.ts` (108) — @effect-diagnostics nodeBuiltinImport:off -- Seed a local recording for the dev Replay agent.
+- `acp-failed-compaction-drops-cleared-summary.e2e.ts` (112) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
+- `acp-location-only-update-names-edited-file.e2e.ts` (110) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable and its release ga
+- `acp-mode-change-keeps-literal-choice.e2e.ts` (129) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP replay.
+- `acp-question-requires-enough-choices.e2e.ts` (115) — oxlint-disable effecttsgo/node-builtin-import -- Seed a local recording for the dev Replay agent.
+- `acp-refresh-keeps-deleted-session-removed.e2e.ts` (143) — oxlint-disable effecttsgo/node-builtin-import -- The scenario supplies a local ACP agent with a gated list.
+- `acp-refused-model-keeps-native-session.e2e.ts` (168) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
+- `acp-session-list-keeps-empty-cursor.e2e.ts` (89) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
+- `acp-session-list-keeps-full-pages.e2e.ts` (88) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
+- `acp-session-list-keeps-pagination-token.e2e.ts` (90) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
+- `acp-short-answer-stays-visible.e2e.ts` (108) — oxlint-disable effecttsgo/node-builtin-import -- Seed a local recording for the dev Replay agent.
 - `acp-sign-in-error-keeps-whole-characters.e2e.ts` (89) — The key emoji straddles the 500-unit limit on the agent's diagnostic.
-- `acp-title-uses-replacement-after-clear.e2e.ts` (117) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
-- `acp-titled-empty-choice-label.e2e.ts` (109) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local Replay recording.
+- `acp-title-uses-replacement-after-clear.e2e.ts` (117) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
+- `acp-titled-empty-choice-label.e2e.ts` (109) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local Replay recording.
 - `action-shortcut-error-retries-same-id.e2e.ts` (88) — <reference lib="dom" />
   matchingActions L10-14
 - `add-project-tab-reaches-submit.e2e.ts` (24)
@@ -41,11 +41,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `branch-picker-keeps-offline-refs.e2e.ts` (69) — Read in a readwrite transaction so earlier app writes to the store have committed.
 - `branch-picker-sees-external-worktree.e2e.ts` (72) — <reference lib="dom" />
 - `branch-picker-shortcut-closes-open-popups.e2e.ts` (31)
-- `browser-dialog-keeps-whole-emoji.e2e.ts` (78) — @effect-diagnostics-next-line nodeBuiltinImport:off - one fixture page for the server's browser to load
+- `browser-dialog-keeps-whole-emoji.e2e.ts` (78) — oxlint-disable-next-line effecttsgo/node-builtin-import -- one fixture page for the server's browser to load
 - `browser-history-keeps-visits-from-both-tabs.e2e.ts` (77) — <reference lib="dom" />
 - `browser-paste-keeps-whole-flag.e2e.ts` (66) — <reference lib="dom" />
 - `browser-search-engine-read-only-in-project.e2e.ts` (21)
-- `browser-tab-follows-page-title.e2e.ts` (48) — @effect-diagnostics-next-line nodeBuiltinImport:off - one fixture page for the server's browser to load
+- `browser-tab-follows-page-title.e2e.ts` (48) — oxlint-disable-next-line effecttsgo/node-builtin-import -- one fixture page for the server's browser to load
 - `cancelled-thread-drop-stays-cancelled.e2e.ts` (100) — <reference lib="dom" />
 - `cancelled-worktree-setup-removes-its-worktree.e2e.ts` (94)
 - `caret-onto-trigger-leaves-keys-with-text.e2e.ts` (75)
@@ -63,9 +63,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `cleanup-retries-a-recovered-forge.e2e.ts` (151)
 - `cleanup-skips-dangling-log-symlink.e2e.ts` (74)
 - `cli-theme-publish-keeps-existing-directory.e2e.ts` (51) — <reference lib="dom" />
-- `clone-failure-after-dismissing-progress.e2e.ts` (114) — @effect-diagnostics-next-line nodeBuiltinImport:off -- The fixture holds Git's HTTP request open.
+- `clone-failure-after-dismissing-progress.e2e.ts` (114) — oxlint-disable-next-line effecttsgo/node-builtin-import -- The fixture holds Git's HTTP request open.
 - `clone-suggests-ssh-repository-leaf.e2e.ts` (25)
-- `closed-linked-thread-stays-closed-during-pairing.e2e.ts` (140) — <reference lib="dom" />
+- `closed-linked-thread-stays-closed-during-pairing.e2e.ts` (136) — <reference lib="dom" />
 - `closed-settings-stays-closed-on-forward.e2e.ts` (46) — <reference lib="dom" />
 - `closed-workflow-tab-reopens.e2e.ts` (61)
 - `closing-editor-retries-latest-autosave.e2e.ts` (124) — <reference lib="dom" />
@@ -89,7 +89,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `copied-list-tail-keeps-its-numbers.e2e.ts` (47) — <reference lib="dom" />
 - `copied-literal-markdown-sends-as-shown.e2e.ts` (42) — <reference lib="dom" />
 - `copied-multiline-heading-stays-one-heading.e2e.ts` (50) — <reference lib="dom" />
-- `corrected-telemetry-url-can-be-tested.e2e.ts` (57) — @effect-diagnostics-next-line nodeBuiltinImport:off -- The test runs a loopback OTLP receiver.
+- `corrected-telemetry-url-can-be-tested.e2e.ts` (57) — oxlint-disable-next-line effecttsgo/node-builtin-import -- The test runs a loopback OTLP receiver.
 - `create-mr-keeps-starting-branch.e2e.ts` (95)
 - `custom-model-edits-saved-before-echo-both-persist.e2e.ts` (160) — <reference lib="dom" />
   CodexInstance L15-17 · ConfigHold L19-29
@@ -122,7 +122,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `epub-narration-reports-playback-error.e2e.ts` (91) — <reference lib="dom" />
   readAlongBook L7-90
 - `expanding-visible-diffs-keeps-hidden-tests-folded.e2e.ts` (51)
-- `failed-acp-import-protects-native-session.e2e.ts` (85) — @effect-diagnostics nodeBuiltinImport:off -- The scenario launches a local ACP fixture.
+- `failed-acp-import-protects-native-session.e2e.ts` (85) — oxlint-disable effecttsgo/node-builtin-import -- The scenario launches a local ACP fixture.
 - `failed-background-worktree-setup-after-follow-up.e2e.ts` (111)
 - `failed-commit-keeps-excluded-files.e2e.ts` (52)
 - `failed-commit-message-stays-in-its-repository.e2e.ts` (70) — <reference lib="dom" />
@@ -148,14 +148,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `git-menu-branch-keeps-whole-characters.e2e.ts` (29) — The Git menu shows 12 units, "…" and the last 11; each emoji straddles one cut.
 - `github-closing-pr-after-first-page.e2e.ts` (225)
   arg L53-59 · page L61-72 · startFixtureServer L103-224
-- `handoff-picks-project-on-linked-machine.e2e.ts` (76)
+- `handoff-picks-project-on-linked-machine.e2e.ts` (72)
 - `held-scheduled-occurrence.e2e.ts` (79)
-- `hermes-wrapper-keeps-background-reply.e2e.ts` (131) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable and its wake gate.
+- `hermes-wrapper-keeps-background-reply.e2e.ts` (131) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable and its wake gate.
 - `history-reveals-thread-after-pull-requests.e2e.ts` (34)
 - `history-reveals-thread-after-unsent-draft.e2e.ts` (58)
 - `holding-stash-delete-keeps-other-prompts.e2e.ts` (48)
 - `holding-stash-shortcut-keeps-prompt-saved.e2e.ts` (27)
-- `home-path-tool-rows-show-as-written.e2e.ts` (117) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
+- `home-path-tool-rows-show-as-written.e2e.ts` (117) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
 - `html-report-in-dot-folder.e2e.ts` (28)
 - `ident-diff-expands-unchanged-lines.e2e.ts` (67) — <reference lib="dom" />
 - `idle-terminal-label-follows-language.e2e.ts` (43)
@@ -190,12 +190,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `late-model-start-failure-keeps-new-prompt-sendable.e2e.ts` (106) — <reference lib="dom" />
 - `late-queued-edit-keeps-focus.e2e.ts` (112) — <reference lib="dom" />
 - `late-workflow-delete-keeps-current-file.e2e.ts` (125) — <reference lib="dom" />
-- `linear-settings-name-another-team.e2e.ts` (60) — @effect-diagnostics-next-line nodeBuiltinImport:off - a fake Linear API for the server to call
+- `linear-settings-name-another-team.e2e.ts` (60) — oxlint-disable-next-line effecttsgo/node-builtin-import -- a fake Linear API for the server to call
 - `linked-items-unlink-keeps-scroll.e2e.ts` (118) — <reference lib="dom" />
 - `linked-pull-request-tab-shows-merged-state.e2e.ts` (181) — <reference lib="dom" />
-- `linked-thread-connects-before-fallback-timeout.e2e.ts` (89) — <reference lib="dom" />
-- `linked-thread-retry-reads-again.e2e.ts` (106) — <reference lib="dom" />
-- `live-thought-keeps-literal-double-asterisks.e2e.ts` (136) — @effect-diagnostics nodeBuiltinImport:off -- Seed a local recording for the dev Replay agent.
+- `linked-thread-connects-before-fallback-timeout.e2e.ts` (85) — <reference lib="dom" />
+- `linked-thread-retry-reads-again.e2e.ts` (102) — <reference lib="dom" />
+- `live-thought-keeps-literal-double-asterisks.e2e.ts` (127) — oxlint-disable effecttsgo/node-builtin-import -- Seed a local recording for the dev Replay agent.
 - `long-pr-description-keeps-video-preview.e2e.ts` (116) — <reference lib="dom" />
 - `long-search-keeps-whole-characters.e2e.ts` (37) — The emoji's two UTF-16 units straddle unit 200, where both pages cut the search.
 - `machine-switch-keeps-selected-models.e2e.ts` (89)
@@ -211,7 +211,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `markdown-reference-after-list-fence.e2e.ts` (28)
 - `markdown-reference-after-two-space-fence.e2e.ts` (29)
 - `markdown-reference-definition-in-blockquote.e2e.ts` (35)
-- `mention-finds-older-linked-thread.e2e.ts` (104) — A shell keeps an environment's 25 newest settled threads; older ones come from search.
+- `mention-finds-older-linked-thread.e2e.ts` (100) — A shell keeps an environment's 25 newest settled threads; older ones come from search.
 - `merged-request-recognizes-local-head.e2e.ts` (98) — <reference lib="dom" />
 - `merged-request-reuses-its-recorded-head.e2e.ts` (97)
 - `missing-nested-worktree-restore-details.e2e.ts` (102)
@@ -238,9 +238,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `odt-preview-list-start.e2e.ts` (42)
 - `offline-settle-keeps-newer-pin-order.e2e.ts` (100) — <reference lib="dom" />
 - `open-branch-picker-finds-newly-fetched-refs.e2e.ts` (95) — <reference lib="dom" />
-- `opencode-background-result-wakes-thread.e2e.ts` (250) — @effect-diagnostics nodeBuiltinImport:off - a plain Node server streams the fake OpenCode SSE feed.
+- `opencode-background-result-wakes-thread.e2e.ts` (250) — oxlint-disable effecttsgo/node-builtin-import -- a plain Node server streams the fake OpenCode SSE feed.
   fakeOpenCode L21-249
-- `orphan-worktree-cleanup-refreshes-size.e2e.ts` (86) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - the scenario seeds an 8 MB file and rewrite
+- `orphan-worktree-cleanup-refreshes-size.e2e.ts` (86) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-json-in-effect -- the scenario seeds an 8 MB 
 - `overlapping-image-pastes-keep-order.e2e.ts` (63) — Copies a PNG over the 2000 px limit, so pasting it compresses; noise keeps it large.
 - `overlapping-project-action-imports-both-persist.e2e.ts` (75) — <reference lib="dom" />
 - `oversized-markdown-block-has-no-footnote-backlink.e2e.ts` (30)
@@ -251,9 +251,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `partial-commit-keeps-excluded-staging.e2e.ts` (45)
 - `partially-removed-pull-request-labels.e2e.ts` (101)
 - `pasted-thread-link-with-nested-brackets.e2e.ts` (50) — <reference lib="dom" />
-- `pending-read-image-shows-loading-frame.e2e.ts` (140) — @effect-diagnostics nodeBuiltinImport:off -- The scenario stages a local ACP executable.
+- `pending-read-image-shows-loading-frame.e2e.ts` (140) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
 - `pending-terminal-input-follows-language-change.e2e.ts` (58)
-- `pi-catalog-gap-keeps-chosen-model.e2e.ts` (66) — @effect-diagnostics nodeBuiltinImport:off - the scenario writes a fake Pi CLI and its settings.
+- `pi-catalog-gap-keeps-chosen-model.e2e.ts` (66) — oxlint-disable effecttsgo/node-builtin-import -- the scenario writes a fake Pi CLI and its settings.
 - `pr-checkout-keeps-moved-draft-branch.e2e.ts` (110) — <reference lib="dom" />
 - `pr-video-url-inside-inline-code.e2e.ts` (109) — <reference lib="dom" />
 - `pr-worktree-refresh-keeps-a-branch-switched-during-fetch.e2e.ts` (108)
@@ -294,7 +294,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `removed-image-failure-keeps-send.e2e.ts` (72) — <reference lib="dom" />
 - `removing-environment-clears-permission-notice.e2e.ts` (48)
 - `renamed-fork-keeps-its-name.e2e.ts` (37)
-- `renamed-gzip-tar-keeps-archive-entries.e2e.ts` (38) — @effect-diagnostics nodeBuiltinImport:off -- The scenario builds a real gzip-compressed TAR with the system ta
+- `renamed-gzip-tar-keeps-archive-entries.e2e.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- The scenario builds a real gzip-compressed TAR with the syste
 - `rendered-markdown-keeps-reading-position.e2e.ts` (89) — <reference lib="dom" />
 - `reopen-closed-tab-finds-older-settled-thread.e2e.ts` (92) — A shell keeps an environment's 25 newest settled threads; older ones are paged in.
 - `reopened-repository-row-shows-terminal-changes.e2e.ts` (125) — <reference lib="dom" />
@@ -331,7 +331,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `semicolon-csv-keeps-names-in-one-column.e2e.ts` (21)
 - `sent-file-mention-punctuated-name-opens-file.e2e.ts` (40) — <reference lib="dom" />
 - `sent-message-keeps-leading-spaces.e2e.ts` (36) — <reference lib="dom" />
-- `server-preview-app-link-stops-loading.e2e.ts` (54) — @effect-diagnostics-next-line nodeBuiltinImport:off - one fixture page for the server's browser to load
+- `server-preview-app-link-stops-loading.e2e.ts` (54) — oxlint-disable-next-line effecttsgo/node-builtin-import -- one fixture page for the server's browser to load
 - `shell.ts` (65) — Replaces the inherited environment when given.
   ScenarioError L7-9 · RunOptions L11-19 · run L33-64
 - `short-window-file-suggestions-reach-last-file.e2e.ts` (30)
@@ -345,11 +345,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `sidebar-drag-escape-keeps-pull-requests-open.e2e.ts` (39) — <reference lib="dom" />
 - `slow-added-project-takes-the-draft.e2e.ts` (110) — <reference lib="dom" />
 - `slower-pull-request-reference-keeps-newer-selection.e2e.ts` (176) — <reference lib="dom" />
-- `start-app.ts` (265) — The app command of e2e.config.ts: starts the dev stack of the checkout it runs in on a fresh
+- `start-app.ts` (266) — The app command of e2e.config.ts: starts the dev stack of the checkout it runs in on a fresh
   SCENARIO_LINEAR_PORT L35 · SCENARIO_MACHINE_ENV L37-41 · prepareHome L45-86 · start L87-114
 - `stash-enter-restores-highlighted-prompt.e2e.ts` (26)
 - `steered-compact-waits-for-turn.e2e.ts` (72)
-- `stopped-question-keeps-preparing-image.e2e.ts` (129) — @effect-diagnostics nodeBuiltinImport:off -- The scenario starts a local ACP fixture.
+- `stopped-question-keeps-preparing-image.e2e.ts` (129) — oxlint-disable effecttsgo/node-builtin-import -- The scenario starts a local ACP fixture.
 - `stopped-worktree-turn-sends-in-checkout.e2e.ts` (52) — The question recording waits for an answer, so the turn is running in its new worktree.
 - `successful-autosave-clears-outdated-save-error.e2e.ts` (92) — <reference lib="dom" />
 - `symlinked-themes-follow-grandparent-restore.e2e.ts` (89)
@@ -412,7 +412,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `usage-provider-share-follows-app-language.e2e.ts` (107)
 - `utf16-merge-conflict-blocks-commit.e2e.ts` (53)
 - `voice-download-equal-size-still-in-progress.e2e.ts` (55) — The download stream reports received bytes before the file sink finishes writing them.
-- `voice-language-filter-search-takes-keyboard-open.e2e.ts` (56)
+- `voice-language-filter-search-takes-keyboard-open.e2e.ts` (57)
 - `voice-setup-keeps-connected-microphone.e2e.ts` (151) — <reference lib="dom" />
 - `volta-script-shim-offers-volta-update.e2e.ts` (80) — Windows Volta 2 writes `bin/<tool>` scripts that run `volta run`, not links to `volta-shim`.
 - `webhook-log-keeps-whole-emoji.e2e.ts` (76)
@@ -422,7 +422,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `workflow-step-time-follows-app-language.e2e.ts` (64)
 - `workflow-summary-keeps-nested-link-label.e2e.ts` (61)
 - `workspace-default-keeps-unsubmitted-text.e2e.ts` (83) — <reference lib="dom" />
-- `workspace-import-skips-unreadable-workspace.e2e.ts` (32) — @effect-diagnostics nodeBuiltinImport:off -- The scenario creates a sibling folder beside the project.
+- `workspace-import-skips-unreadable-workspace.e2e.ts` (32) — oxlint-disable effecttsgo/node-builtin-import -- The scenario creates a sibling folder beside the project.
 - `worktree-repositories-filter-takes-keyboard-open.e2e.ts` (58)
 - `worktree-selection-excludes-repositories-without-commits.e2e.ts` (63)
 - `xlsx-clicked-merge-keeps-arrow-navigation-visible.e2e.ts` (82) — <reference lib="dom" />

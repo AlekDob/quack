@@ -31,7 +31,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## native/kde-snap-shot/src/
 - `activate.js` (40) — targetPid, targetTitle, and reply are supplied by the one-shot native helper.
   finish L7-12 · confirm L13-15 · activate L16-27 · watch L28-39
-- `activate.test.ts` (72) — @effect-diagnostics nodeBuiltinImport:off -- Exercise the bundled KWin script in an isolated JS context.
+- `activate.test.ts` (72) — oxlint-disable effecttsgo/node-builtin-import -- Exercise the bundled KWin script in an isolated JS context.
   signal L7-13 · fixture L14-71
 - `feedback.rs` (292) — [derive(Deserialize, Serialize)]
   Options L10-18 · Event L19-23 · Bridge L25-29 · Bridge L30-39 · Bridge L40-70 · supported L72-84 · run L86-291

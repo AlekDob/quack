@@ -8,11 +8,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/diffs/
 - `AnnotatableCodeView.browser.test.tsx` (180)
   ViewerProps L11-54 · file L61-81 · view L83-104 · click L106-112 · editor L114-118 · typeComment L120-128 · setup L130-179
-- `AnnotatableCodeView.tsx` (372)
-  DiffCommentAnnotationEntry L26-32 · DiffCommentAnnotationGroup L34-37 · DiffCommentLineAnnotation L39 · AnnotatableCodeViewHandle L40 · annotationSide L43-45 · draftAnnotation L47-57 · appendAnnotationEntry L59-86 · AnnotatableCodeViewProps L88-120 · DiffSelectionContext L122-124 · AnnotatableCodeView L126-371
-- `DiffCommentAnnotation.browser.test.tsx` (46)
-- `DiffCommentAnnotation.tsx` (228)
-  DiffCommentSecondaryAction L22-27 · DiffCommentAnnotationProps L29-48 · DiffCommentAnnotation L50-227
+- `AnnotatableCodeView.tsx` (388)
+  DiffCommentAnnotationEntry L28-34 · DiffCommentAnnotationGroup L36-39 · DiffCommentLineAnnotation L41 · AnnotatableCodeViewHandle L42 · annotationSide L45-47 · draftAnnotation L49-59 · appendAnnotationEntry L61-88 · AnnotatableCodeViewProps L90-122 · DiffSelectionContext L124-126 · AnnotatableCodeView L128-387
+- `DiffCommentAnnotation.browser.test.tsx` (78)
+- `DiffCommentAnnotation.tsx` (231)
+  DiffCommentSecondaryAction L23-28 · DiffCommentAnnotationProps L30-49 · DiffCommentAnnotation L51-230
 - `DiffFileLoadingBoundary.browser.test.tsx` (53) — Like the real observer, every observe() reports the target's current state; this boundary
   stubIntersectionObserver L6-52
 - `DiffFileLoadingBoundary.tsx` (37) — A fresh observe redelivers the current intersection, so this ref must keep its identity
@@ -48,5 +48,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useHideTestFiles L7-9
 - `useReviewFilePatches.browser.test.tsx` (129)
   PatchAtom L10 · source L32-45 · Probe L47-128
-- `useReviewFilePatches.ts` (278)
-  useReviewFilePatches L22-186 · reviewFileQueries L188-241 · sortedReviewFiles L243-245 · ReviewPatchTarget L247
+- `useReviewFilePatches.ts` (279)
+  useReviewFilePatches L22-187 · reviewFileQueries L189-242 · sortedReviewFiles L244-246 · ReviewPatchTarget L248

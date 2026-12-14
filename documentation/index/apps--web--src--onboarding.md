@@ -24,9 +24,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   provider L6-22
 - `welcomePage.logic.ts` (150)
   ComputerSettings L15-17 · FoundState L19 · welcomeAgentState L33-47 · FirstClassAgentDriver L49 · isFirstClassAgentDriver L50-51 · welcomeGuidesInstance L65-75 · groupWelcomeAgents L76-111 · turnedOnInstance L112-126 · isBrokenVersion L127-134 · welcomeOffersPhone L135-149
-- `welcomeSetup.logic.test.ts` (301)
-  codex L25-40 · install L45-58 · auth L60-70 · settingsWith L72-300
-- `welcomeSetup.logic.ts` (260)
-  ComputerSettings L14 · isInstallRunning L23-24 · isAuthRunning L25-33 · WelcomeSetupStep L34-41 · welcomeSetupStep L43-79 · setUpInstance L80-93 · ownInstallState L94-99 · installOutcome L100-109 · signInHost L110-117 · CredentialFields L119-124 · AgentSetupStep L125-158 · AgentSetupMarks L159-162 · NO_SETUP_MARKS L164-169 · agentSetupSteps L170-194 · signInSteps L196-248 · enqueueSetup L249-257 · openSetupAgent L258-259
+- `welcomeSetup.logic.test.ts` (307)
+  codex L25-40 · install L45-58 · auth L60-70 · settingsWith L72-306
+- `welcomeSetup.logic.ts` (264)
+  ComputerSettings L14 · isInstallRunning L24-25 · isAuthRunning L26-34 · WelcomeSetupStep L35-42 · welcomeSetupStep L44-83 · setUpInstance L84-97 · ownInstallState L98-103 · installOutcome L104-113 · signInHost L114-121 · CredentialFields L123-128 · AgentSetupStep L129-162 · AgentSetupMarks L163-166 · NO_SETUP_MARKS L168-173 · agentSetupSteps L174-198 · signInSteps L200-252 · enqueueSetup L253-261 · openSetupAgent L262-263
 - `welcomeState.ts` (21) — A computer's project choices on the Welcome page. They are stored until setup finishes, so a
   WelcomeImportSelection L8-14 · WelcomeImportSelection L15 · StoredWelcomeImportSelection L17 · welcomeImportSelectionKey L19-20

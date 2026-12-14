@@ -6,41 +6,41 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/backend/
-- `DesktopBackendConfiguration.test.ts` (677)
+- `DesktopBackendConfiguration.test.ts` (681)
   layerEnvironment L62-106 · PackagedWslHarnessContext L138-145
 - `DesktopBackendConfiguration.ts` (957)
   DesktopBackendObservabilitySettingsReadError L37-47 · DesktopBackendConfiguration L49-66 · BackendObservabilitySettings L68-72 · resourceMonitorBinaryName L174-176 · SharedBootstrapInput L248-255 · WslPreflightRuntime L284-294 · WslPreflightSuccess L296-304 · WslPreflightFailure L306-311 · FailedNodePtyResult L323-326 · LaunchReadiness L595-598 · make L785-954 · layer L956
-- `DesktopBackendManager.test.ts` (1028)
-  makeProcess L92-114 · responseForRequest L116-121 · layerHttpClient L123-132 · decodeBootstrap L138-140 · MakeInstanceInput L142-168 · makeTestInstance L170-1027
-- `DesktopBackendManager.ts` (1371)
-  BACKEND_QUIT_STOP_TIMEOUT L54-57 · BackendProcessLayerServices L66-69 · BackendProcessRunRequirements L71 · BackendProcessOutputStream L73 · BackendProcessContext L75-80 · DesktopBackendBootstrapDelivery L82-84 · BackendReadinessProbe L85-88 · DesktopBackendStartConfig L90-109 · PreflightFailure L111-115 · BackendProcessExit L117-120 · BackendReadinessTimeoutError L129-141 · BackendProcessBootstrapEncodeError L143-153 · BackendProcessSpawnError L155-165 · BackendProcessOutputReadError L167-179 · BackendProcessOutputHandlingError L181-194 · BackendProcessOutputError L196-198 · BackendProcessExitStatusError L200-211 · BackendProcessError L213-217 · BackendProcessError L218 · TrackBackendProcess L220 · RunBackendProcessOptions L222-241 · DesktopBackendSnapshot L243-249 · BackendInstanceId L251 · BackendInstanceId L252 · PRIMARY_INSTANCE_ID L254-256 · BackendStartupFailure L258-264 · DesktopBackendInstance L266-275 · BackendInstanceSpec L277-292 · ActiveBackendRun L294-301 · BackendManagerState L303-312 · +4 more
-- `DesktopBackendPool.test.ts` (408)
-  layerPool L120-239
+- `DesktopBackendManager.test.ts` (1038)
+  makeProcess L93-115 · responseForRequest L117-122 · layerHttpClient L124-133 · decodeBootstrap L139-141 · MakeInstanceInput L143-169 · makeTestInstance L171-1037
+- `DesktopBackendManager.ts` (1395)
+  BACKEND_QUIT_STOP_TIMEOUT L57-60 · BackendProcessLayerServices L69-72 · BackendProcessRunRequirements L74 · BackendProcessOutputStream L76 · BackendProcessContext L78-83 · DesktopBackendBootstrapDelivery L85-87 · BackendReadinessProbe L88-91 · DesktopBackendStartConfig L93-112 · PreflightFailure L114-118 · BackendProcessExit L120-123 · BackendReadinessTimeoutError L132-144 · BackendProcessBootstrapEncodeError L146-156 · BackendProcessSpawnError L158-168 · BackendProcessOutputReadError L170-182 · BackendProcessOutputHandlingError L184-197 · BackendProcessOutputError L199-201 · BackendProcessExitStatusError L203-214 · BackendProcessError L216-220 · BackendProcessError L221 · TrackBackendProcess L223 · RunBackendProcessOptions L225-244 · DesktopBackendSnapshot L246-252 · BackendInstanceId L254 · BackendInstanceId L255 · PRIMARY_INSTANCE_ID L257-259 · BackendStartupFailure L261-266 · DesktopBackendInstance L268-277 · BackendInstanceSpec L279-294 · ActiveBackendRun L296-303 · BackendManagerState L305-314 · +4 more
+- `DesktopBackendPool.test.ts` (410)
+  layerPool L120-241
 - `DesktopBackendPool.ts` (467)
   recoverLocalBackend L63-67 · BackendInstanceId L73 · BackendInstanceId L74 · PRIMARY_INSTANCE_ID L75 · DesktopBackendInstance L76 · BackendInstanceSpec L77 · DesktopBackendPoolInstanceAlreadyRegisteredError L79-88 · DesktopBackendPoolCannotUnregisterPrimaryError L90-97 · DesktopBackendPool L99-112 · BackendInstanceFactoryRequirements L114-122 · ActiveRegisteredInstance L124-128 · ClosingRegisteredInstance L130-133 · RegisteredInstance L135 · RegisterAction L137-139 · UnregisterAction L141-144 · layer L146-437 · layerTest L439-466
-- `DesktopBackendRecovery.test.ts` (179) — @effect-diagnostics nodeBuiltinImport:off - Drive actual subprocesses and their file permissions.
+- `DesktopBackendRecovery.test.ts` (179) — oxlint-disable effecttsgo/node-builtin-import -- Drive actual subprocesses and their file permissions.
   spawnTrackedBackend L59-90 · checkPortIsFree L92-178
-- `DesktopBackendRecovery.ts` (303) — @effect-diagnostics nodeBuiltinImport:off - Secure record opens require O_NOFOLLOW and fstat.
+- `DesktopBackendRecovery.ts` (303) — oxlint-disable effecttsgo/node-builtin-import -- Secure record opens require O_NOFOLLOW and fstat.
   RecoveryRecord L34-40 · RecordReadResult L42 · decodeRecord L44-73 · readRecord L78-104 · ProcessStatus L106 · status L108-118 · waitForExit L120-132 · recoverRecord L134-160 · readBootId L162-170 · canonicalHome L177-184 · make L186-302
-- `DesktopBackendRecoveryDirectory.ts` (38) — @effect-diagnostics nodeBuiltinImport:off - Main and the standalone recovery worker share these ownership chec
+- `DesktopBackendRecoveryDirectory.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- Main and the standalone recovery worker share these ownership
   ownsPrivateFile L8-10 · recoveryDirectory L12-37
-- `DesktopBackendRecoveryProcess.ts` (123) — @effect-diagnostics globalTimers:off -- Worker deadlines run at child-process callback boundaries outside Effe
+- `DesktopBackendRecoveryProcess.ts` (123) — oxlint-disable effecttsgo/global-timers -- Worker deadlines run at child-process callback boundaries outside E
   RecoveryWorkerMessage L9-12 · make L20-122
 - `DesktopBackendRecoveryWorker.ts` (37)
   run L16-36
-- `DesktopHomeOwner.test.ts` (74)
-- `DesktopHomeOwner.ts` (126) — @effect-diagnostics nodeBuiltinImport:off - Probes the server's native SQLite ownership lock.
-  HomeOwner L23 · awaitHomeOwnershipRelease L68-81 · readLiveHomeOwner L82-92 · homeOwnedMessage L94-125
+- `DesktopHomeOwner.test.ts` (197) — oxlint-disable effecttsgo/node-builtin-import -- Spawns a real process that holds the ownership lock.
+- `DesktopHomeOwner.ts` (255) — oxlint-disable effecttsgo/node-builtin-import -- Probes the server's native SQLite ownership lock and an SSH-l
+  HomeOwner L28 · awaitHomeOwnershipRelease L75-88 · readLiveHomeOwner L89-99 · reclaimHomeFromSshServer L155-211 · awaitHomeAvailable L212-221 · homeOwnedMessage L223-254
 - `DesktopLocalEnvironmentAuth.test.ts` (329)
 - `DesktopLocalEnvironmentAuth.ts` (143)
   DesktopLocalEnvironmentAuthBackendNotConfiguredError L37-44 · DesktopLocalEnvironmentAuthSessionBootstrapError L46-53 · DesktopLocalEnvironmentAuthError L55-58 · DesktopLocalEnvironmentAuthError L59 · DesktopLocalEnvironmentAuth L61-68 · make L69-140 · layer L142
 - `DesktopNetworkInterfaces.ts` (54)
   DesktopNetworkInterfaceInfo L9-17 · NetworkInterfaces L19-21 · DesktopNetworkInterfacesReadError L23-33 · DesktopNetworkInterfaces L35-42 · make L43-51 · layer L53
-- `DesktopServerExposure.test.ts` (408)
+- `DesktopServerExposure.test.ts` (440)
   layerMockSpawner L44-69 · layerEnvironmentFor L71-91 · layer L93-117
-- `DesktopServerExposure.ts` (646)
-  ResolvedDesktopServerExposure L36-43 · DesktopAdvertisedEndpointInput L45-49 · DesktopServerExposureNoNetworkAddressError L212-221 · DesktopServerExposureModePersistenceError L223-233 · DesktopTailscaleServePersistenceError L235-246 · DesktopServerExposureSetModeError L248-251 · DesktopServerExposureSetModeError L252 · DesktopServerExposureError L254-258 · DesktopServerExposureError L259 · DesktopServerExposureBackendConfig L261-267 · DesktopServerExposureChange L269-272 · DesktopServerExposure L274-291 · RuntimeState L293-305 · ResolvedRuntimeState L307-310 · runtimeStateFromResolvedExposure L349-368 · resolveRuntimeState L370-414 · make L462-643 · layer L645
-- `LinuxProcessIdentity.ts` (60) — @effect-diagnostics nodeBuiltinImport:off - Recovery reads /proc synchronously inside its helper process.
+- `DesktopServerExposure.ts` (649)
+  ResolvedDesktopServerExposure L36-43 · DesktopAdvertisedEndpointInput L45-49 · DesktopServerExposureNoNetworkAddressError L215-224 · DesktopServerExposureModePersistenceError L226-236 · DesktopTailscaleServePersistenceError L238-249 · DesktopServerExposureSetModeError L251-254 · DesktopServerExposureSetModeError L255 · DesktopServerExposureError L257-261 · DesktopServerExposureError L262 · DesktopServerExposureBackendConfig L264-270 · DesktopServerExposureChange L272-275 · DesktopServerExposure L277-294 · RuntimeState L296-308 · ResolvedRuntimeState L310-313 · runtimeStateFromResolvedExposure L352-371 · resolveRuntimeState L373-417 · make L465-646 · layer L648
+- `LinuxProcessIdentity.ts` (60) — oxlint-disable effecttsgo/node-builtin-import -- Recovery reads /proc synchronously inside its helper process.
   readStat L12-29 · linuxProcessIdentity L30-59
 - `MacProcessAuditToken.ts` (122) — mach/task_info.h: TASK_AUDIT_TOKEN returns eight native uint32_t values.
   isProcessAuditToken L13-14 · auditTokenPid L16-17 · MacProcessAuditToken L19-24 · loadMacProcessAuditToken L29-121

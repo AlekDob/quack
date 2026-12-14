@@ -7,16 +7,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/ipc/
 - `DesktopIpc.test.ts` (68)
-- `DesktopIpc.ts` (323)
-  DesktopIpcInvokeEvent L10-13 · DesktopIpcSyncEvent L15-17 · DesktopIpcSenderGuard L19 · DesktopIpcHandleListener L21-24 · DesktopIpcSyncListener L26 · DesktopIpcMain L28-33 · DesktopIpcRegistrationError L35-46 · DesktopIpcUnregistrationError L48-59 · DesktopIpcUntrustedSenderError L61-68 · DesktopIpcError L70-73 · DesktopIpcError L74 · DesktopIpcMethod L76-79 · DesktopSyncIpcMethod L81-84 · DesktopIpc L86-98 · make L99-180 · layer L182-197 · layerTest L199-203 · DesktopIpcMethodRegistration L205-231 · makeIpcMethod L233-273 · DesktopSyncIpcMethodRegistration L275-291 · makeSyncIpcMethod L293-322
-- `DesktopIpcHandlers.ts` (209)
-  installDesktopIpcHandlers L103-208
+- `DesktopIpc.ts` (330)
+  DesktopIpcInvokeEvent L10-13 · DesktopIpcSyncEvent L15-17 · DesktopIpcSenderGuard L19 · DesktopIpcHandleListener L21-24 · DesktopIpcSyncListener L26 · DesktopIpcMain L28-33 · DesktopIpcRegistrationError L35-46 · DesktopIpcUnregistrationError L48-59 · DesktopIpcUntrustedSenderError L61-68 · DesktopIpcError L70-73 · DesktopIpcError L74 · DesktopIpcMethod L76-79 · DesktopSyncIpcMethod L81-85 · DesktopIpc L87-99 · make L100-183 · layer L185-200 · layerTest L202-206 · DesktopIpcMethodRegistration L208-234 · makeIpcMethod L236-276 · DesktopSyncIpcMethodRegistration L278-295 · makeSyncIpcMethod L297-329
+- `DesktopIpcHandlers.ts` (211)
+  installDesktopIpcHandlers L104-210
 - `SshOnboardingClaims.test.ts` (67)
   openRenderer L9-66
 - `SshOnboardingClaims.ts` (83)
   Renderer L4 · Claim L6-9 · watchDocument L13-37 · track L39-50 · finish L52-61 · save L63-82
-- `channels.ts` (165)
-  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · CONTEXT_MENU_CHANNEL L7 · OPEN_EXTERNAL_CHANNEL L8 · READ_MEDIA_CHANNEL L9 · WRITE_CLIPBOARD_PNG_CHANNEL L10 · OPEN_SYSTEM_SETTINGS_CHANNEL L11 · PROBE_REMOTE_EDITORS_CHANNEL L12 · MENU_ACTION_CHANNEL L13 · PASTE_AS_TEXT_CHANNEL L14 · REVEAL_WINDOW_CHANNEL L15 · ALLOW_THREAD_POPOUT_CHANNEL L16 · REVEAL_THREAD_POPOUT_CHANNEL L17 · SNAP_SHOT_EVENT_CHANNEL L18 · WEB_LINK_OPEN_CHANNEL L19 · WEB_LINK_READY_CHANNEL L20 · QUIT_SHORTCUT_CHANNEL L21 · TRACKPAD_SCROLL_BEGIN_CHANNEL L22 · TRACKPAD_SCROLL_END_CHANNEL L23 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L24 · WINDOW_FULLSCREEN_STATE_CHANNEL L25 · SYNC_HTML_FULLSCREEN_CHANNEL L26 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L27 · DESKTOP_APP_ACTIVATION_COMPLETE_CHANNEL L28 · DESKTOP_APP_ACTIVATION_REQUEST_CHANNEL L29 · UPDATE_STATE_CHANNEL L30 · +123 more
+- `channels.ts` (166)
+  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · CONTEXT_MENU_CHANNEL L7 · OPEN_EXTERNAL_CHANNEL L8 · READ_MEDIA_CHANNEL L9 · WRITE_CLIPBOARD_PNG_CHANNEL L10 · OPEN_SYSTEM_SETTINGS_CHANNEL L11 · PROBE_REMOTE_EDITORS_CHANNEL L12 · MENU_ACTION_CHANNEL L13 · PASTE_AS_TEXT_CHANNEL L14 · REVEAL_WINDOW_CHANNEL L15 · ALLOW_THREAD_POPOUT_CHANNEL L16 · REVEAL_THREAD_POPOUT_CHANNEL L17 · SNAP_SHOT_EVENT_CHANNEL L18 · WEB_LINK_OPEN_CHANNEL L19 · WEB_LINK_READY_CHANNEL L20 · QUIT_SHORTCUT_CHANNEL L21 · TRACKPAD_SCROLL_BEGIN_CHANNEL L22 · TRACKPAD_SCROLL_END_CHANNEL L23 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L24 · WINDOW_FULLSCREEN_STATE_CHANNEL L25 · SYNC_HTML_FULLSCREEN_CHANNEL L26 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L27 · DESKTOP_APP_ACTIVATION_COMPLETE_CHANNEL L28 · DESKTOP_APP_ACTIVATION_REQUEST_CHANNEL L29 · UPDATE_STATE_CHANNEL L30 · +124 more
 
 ## apps/desktop/src/ipc/methods/
 - `appActivation.ts` (28)
@@ -58,9 +58,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   getUpdateState L14-22 · setUpdateChannel L24-35 · downloadUpdate L37-45 · installUpdate L47-58 · checkForUpdate L60-68
 - `webLinks.ts` (17)
   setReady L8-16
-- `window.test.ts` (484)
-- `window.ts` (706)
-  toWebSocketBaseUrl L75-79 · getDatabaseMigrationProgress L81-89 · isCustomFrontend L91-97 · restoreBundledFrontend L99-106 · getAppBranding L108-121 · installRelayTelemetryEnabled L122-144 · getSystemLocale L146-153 · getPrimaryPasteEnabled L155-162 · getPreferredSystemLanguages L164-171 · getWindowFullscreenState L173-181 · getLocalEnvironmentBootstraps L183-235 · extractWslDistroFromEnvironmentId L237-243 · getLocalEnvironmentBearerToken L245-255 · pickFolder L287-343 · toLocalBackendPath L345-361 · pickProjectFavicon L363-387 · setTheme L389-397 · showContextMenu L399-419 · openExternal L421-429 · MediaReadError L434-439 · readMedia L440-479 · writeClipboardPng L481-494 · openSystemSettings L496-513 · probeRemoteEditors L517-535 · pasteAsText L537-561 · revealWindow L563-579 · allowThreadPopout L581-588 · revealThreadPopout L590-597 · syncHtmlFullscreen L619-647 · pickThemeFiles L651-686 · +2 more
+- `window.test.ts` (519)
+- `window.ts` (759)
+  toWebSocketBaseUrl L77-81 · getDatabaseMigrationProgress L83-91 · isCustomFrontend L93-99 · restoreBundledFrontend L101-108 · chooseCustomFrontend L110-122 · getAppBranding L124-137 · installRelayTelemetryEnabled L138-160 · getSystemLocale L162-173 · getPrimaryPasteEnabled L175-182 · getPreferredSystemLanguages L184-191 · getWindowFullscreenState L193-201 · getLocalEnvironmentBootstraps L203-257 · extractWslDistroFromEnvironmentId L259-265 · getLocalEnvironmentBearerToken L267-277 · pickFolder L309-365 · toLocalBackendPath L367-383 · pickProjectFavicon L385-409 · setTheme L411-419 · showContextMenu L421-441 · openExternal L443-451 · MediaReadError L456-461 · readMedia L462-525 · writeClipboardPng L527-540 · openSystemSettings L542-559 · probeRemoteEditors L563-581 · pasteAsText L583-614 · revealWindow L616-632 · allowThreadPopout L634-641 · revealThreadPopout L643-650 · syncHtmlFullscreen L672-700 · +3 more
 - `wsl.test.ts` (162)
   layerWslBackend L31-39 · layerLifecycle L41-52
 - `wsl.ts` (112)

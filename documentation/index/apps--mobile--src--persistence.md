@@ -10,11 +10,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   loadPreferences L25 · savePreferencesPatch L26-27 · updatePreferences L28-30 · loadOrCreateAgentAwarenessDeviceId L32-33 · loadAgentAwarenessDeviceId L34-35 · loadAgentAwarenessRegistrationRecord L36-37 · saveAgentAwarenessRegistrationRecord L38-40 · clearAgentAwarenessRegistrationRecord L41-42 · loadRecentThreadShortcuts L44-45 · saveRecentThreadShortcuts L46-48
 - `layer.ts` (19)
   layer L18
-- `mobile-database.test.ts` (150)
-- `mobile-database.ts` (363)
-  ClientCacheKind L13-20 · ClientCacheKind L21 · ClientCacheSummaryRow L23-28 · StoredPreferencesJson L30-33 · MobileDatabaseError L60-70 · databaseError L72-74 · MobileDatabase L76-120 · makeUnavailable L340-354 · make L356-360 · layer L362
-- `mobile-preferences.ts` (736)
-  IssueSavedView L46-56 · IssueSavedView L57 · ThreadListFilters L65 · PullRequestListPreferences L71-76 · WorkspaceSelections L111 · PullRequestActivityVisibility L117 · Preferences L129-201 · MobilePreferencesLoadError L203-210 · MobilePreferencesSaveError L212-219 · PreferencesFallback L223-227 · MobilePreferencesStore L229-240 · sanitizePreferences L246-533 · layer L735
+- `mobile-database.test.ts` (188)
+- `mobile-database.ts` (377)
+  ClientCacheKind L13-20 · ClientCacheKind L21 · ClientCacheSummaryRow L23-28 · StoredPreferencesJson L30-33 · MobileDatabaseError L61-71 · databaseError L73-75 · MobileDatabase L77-124 · openSqliteDatabase L125-132 · DatabaseReady L134-136 · make L367-371 · layer L373-376
+- `mobile-preferences.ts` (775)
+  IssueSavedView L48-60 · IssueSavedView L61 · ThreadListFilters L69 · PullRequestListPreferences L75-80 · WorkspaceSelections L115 · PullRequestActivityVisibility L121 · Preferences L133-214 · MobilePreferencesLoadError L216-223 · MobilePreferencesSaveError L225-232 · PreferencesFallback L236-240 · MobilePreferencesStore L242-253 · sanitizePreferences L259-572 · layer L774
 - `mobile-secure-storage.ts` (53)
   MobileSecureStorageError L9-20 · MobileSecureStorage L22-29 · layer L52
 - `mobile-storage.test.ts` (70)

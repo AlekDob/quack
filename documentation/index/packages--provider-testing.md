@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/provider-testing/src/
 - `TestProviderHost.ts` (88)
   TestProviderHostOptions L16-21 · TestProviderHostSettings L23-26 · layer L28-87
-- `fakeCli.ts` (53) — @effect-diagnostics nodeBuiltinImport:off globalJsonInEffect:off - synchronous fixture writer used from plain 
+- `fakeCli.ts` (53) — oxlint-disable effecttsgo/node-builtin-import -- synchronous fixture writer used from plain and Effect tests a
   FakeCliOptions L7-15 · writeFakeCli L16-52
 - `replayGate.ts` (115) — Replay scenarios must advance TestClock by the recorded debounce after finish is armed.
   ProviderReplayGate L3-13 · GateState L15-22 · makeProviderReplayGate L24-114

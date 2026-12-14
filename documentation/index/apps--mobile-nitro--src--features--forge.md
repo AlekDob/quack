@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/forge/
-- `ForgeListRow.tsx` (391)
-  themeRowStyles L86-99 · labelStyles L110-124 · avatarFallbackLayout L136-145 · PullRequestAvatar L146-164 · ForgeListRow L203-289 · Bar L291-301 · ForgeListRowSkeleton L302-330 · FORGE_LIST_SKELETON_ROWS L332-338 · ForgeListNotice L339-363 · ForgeListMoreRow L364-390
+- `ForgeListRow.tsx` (397)
+  themeRowStyles L87-100 · labelStyles L111-125 · avatarFallbackLayout L137-146 · PullRequestAvatar L147-165 · ForgeListRow L204-295 · Bar L297-307 · ForgeListRowSkeleton L308-336 · FORGE_LIST_SKELETON_ROWS L338-344 · ForgeListNotice L345-369 · ForgeListMoreRow L370-396
 - `ForgeMarkdown.tsx` (374)
   findMarkdownReferenceDefinitions L44-63 · ForgeMediaContext L65 · useForgeMediaLocation L67-89 · useForgeMediaUrl L91-101 · ForgeInlineImage L103-180 · ForgeMediaAttachment L182-229 · collectGalleryItems L231-266 · ForgeMarkdown L267-373
-- `ForgeUI.tsx` (301) — One row of mutually exclusive filter chips.
-  FilterChips L14-39 · Badge L41-56 · StatePill L57-85 · LabelPills L86-125 · labelColor L127-132 · ListMessage L133-156 · TextButton L157-181 · CommentComposer L190-300
+- `ForgeUI.tsx` (303) — One row of mutually exclusive filter chips.
+  FilterChips L14-39 · Badge L41-56 · StatePill L57-85 · LabelPills L86-125 · labelColor L127-132 · ListMessage L133-156 · TextButton L157-183 · CommentComposer L192-302
 - `ReactionPills.tsx` (126)
   ReactionPills L38-125
 - `SavedViews.tsx` (128)

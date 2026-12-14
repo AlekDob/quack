@@ -10,5 +10,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   thread L11-87
 - `appShortcuts.ts` (156)
   RecentThreadShortcut L7-11 · threadShortcutHref L18-20 · threadShortcutLabel L22-29 · shortcutHref L30-36 · withRecentThreadShortcut L38-54 · buildAppShortcutItems L56-79 · RecentThreadShortcutsDependencies L81-91 · createRecentThreadShortcuts L92-155
-- `appShortcutsRuntime.ts` (127) — @effect-diagnostics globalTimers:off - Initial shortcut sync defers past cold launch.
-  loadRecentThreadShortcuts L34-39 · saveRecentThreadShortcuts L41-45 · republishAppShortcuts L50-52 · installAppShortcuts L76-126
+- `appShortcutsRuntime.ts` (126)
+  loadRecentThreadShortcuts L33-38 · saveRecentThreadShortcuts L40-44 · republishAppShortcuts L49-51 · installAppShortcuts L75-125

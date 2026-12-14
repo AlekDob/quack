@@ -10,16 +10,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ChatGptUsageSummary L14-58
 - `UsageAccessCard.tsx` (174)
   UsageAccessPrompt L32-35 · UsageAccessCard L40-173
-- `UsageDailyChart.ios.tsx` (40)
-  UsageDailyChartProps L9-14 · UsageDailyChart L16-39
+- `UsageDailyChart.ios.tsx` (41)
+  UsageDailyChartProps L9-14 · UsageDailyChart L16-40
 - `UsageDailyChart.tsx` (43)
   UsageDailyChartProps L8-13 · UsageDailyChart L15-42
-- `UsageLimitsPooled.tsx` (731)
-  accountName L47-53 · emailInitials L55-58 · accountHue L60-68 · AccountChip L69-83 · PaceGap L84-128 · AccountSegment L130-173 · PoolWindowCard L175-443 · UsageLimitsSection L445-590 · AccountScreenProps L592-597 · UsageLimitAccountScreen L599-730
-- `UsageLimitsSection.tsx` (422)
-  Driver L51 · useBarColor L53-57 · WindowRow L59-148 · AccountInstanceLabel L150-172 · AccountLimits L174-239 · ResetCredits L248-325 · useRefreshLimits L329-381 · resetLabels L383-400 · refillLabel L402-421
-- `UsageRouteScreen.tsx` (994)
-  UsageView L64 · UsageRouteScreen L101-113 · UsageScreen L115-437 · UsageUpdating L439-477 · ChartCard L479-562 · UsageSummary L564-591 · ProviderSection L593-673 · TotalsSection L675-755 · CostSection L757-826 · ShareBar L828-867 · MetricCell L869-882 · ModelsSection L884-957 · usageEnvironmentStatus L959-993
+- `UsageLimitsPooled.tsx` (873)
+  accountName L49-55 · emailInitials L57-60 · accountHue L62-70 · AccountChip L71-85 · PaceGap L86-130 · AccountSegment L132-183 · PoolWindowRow L185-537 · UsageLimitsSection L539-719 · AccountScreenProps L721-726 · UsageLimitAccountScreen L728-872
+- `UsageLimitsSection.tsx` (433)
+  Driver L53 · useBarColor L55-59 · WindowRow L61-159 · AccountInstanceLabel L161-183 · AccountLimits L185-250 · ResetCredits L259-336 · useRefreshLimits L340-392 · resetLabels L394-411 · refillLabel L413-432
+- `UsageRouteScreen.tsx` (966)
+  UsageView L65 · UsageRouteScreen L102-114 · UsageScreen L116-442 · UsageUpdating L444-482 · ChartCard L484-552 · sessionLabel L554-559 · tokenLabel L561-565 · UsageSummary L567-603 · UsageRows L605-695 · TotalsSection L697-777 · BreakdownSection L779-868 · ShareBar L870-914 · MetricCell L916-929 · usageEnvironmentStatus L931-965
 - `providerColors.ts` (15)
   providerColors L3-14
 - `usageAxisLabels.ts` (43) — Month name in the UI language; English keeps the shared formatter's output.

@@ -10,37 +10,37 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Run an eval L16-24 · The shape of an eval L26-36 · Rules for cases L38-46 · Cost L48-50 · Add an eval L52-56
 
 ## evals/mcp-tool-use/
-- `README.md` (391) — MCP tool use
-  Run L7-22 · Add a case L24-34 · Device manager cases L36-85 · Results L87-133 · Threads vs tasks cases L135-147 · Secrets cases L149-229 · Results L231-248 · Browser routing cases L250-297 · File links cases L299-303 · Results L305-316 · PR tools vs raw CLIs L318-335 · Results L337-373 · Where T3's text lives L375-381 · Templates L383-390
-- `backgroundWait.ts` (161) — @effect-diagnostics nodeBuiltinImport:off
-  makeBackgroundWait L52-159 · BackgroundWait L160
-- `compare-arms.ts` (197) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off
+- `README.md` (440) — MCP tool use
+  Run L7-22 · Add a case L24-35 · Device manager cases L37-88 · Results L90-136 · Threads vs tasks cases L138-150 · Blocked question cases L152-164 · Provider-run subagent cases L166-181 · Native slot cases L183-196 · Secrets cases L198-278 · Results L280-297 · Browser routing cases L299-346 · File links cases L348-352 · Results L354-365 · PR tools vs raw CLIs L367-384 · Results L386-422 · Where T3's text lives L424-430 · Templates L432-439
+- `backgroundWait.ts` (160) — T3's real `t3_background_wait` handler and ThreadManagementService over a Claude session.
+  makeBackgroundWait L51-158 · BackgroundWait L159
+- `compare-arms.ts` (197) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console
   Usage L44 · Call L45 · Row L46-57 · Stats L108-119
-- `device-grading.ts` (1089)
-  DeviceExpect L3-22 · DeviceRun L24-38 · briefRoute L149-230 · ShellInvocation L261-275 · unwrap L302-328 · scriptInvocations L329-422 · shellInvocations L423-826 · gradeDevice L828-1088
-- `devices.test.ts` (212) — @effect-diagnostics nodeBuiltinImport:off
-- `devices.ts` (952) — @effect-diagnostics nodeBuiltinImport:off
+- `device-grading.ts` (1167)
+  DeviceExpect L3-24 · DeviceRun L26-40 · briefRoute L151-232 · ShellInvocation L265-279 · unwrap L306-332 · scriptInvocations L333-426 · shellInvocations L427-833 · gradeDevice L835-1166
+- `devices.test.ts` (212) — oxlint-disable effecttsgo/node-builtin-import -- reads and gunzips recorded fixtures synchronously at module l
+- `devices.ts` (952) — oxlint-disable effecttsgo/node-builtin-import -- reads the agent-device help text at module load and hashes se
   DeviceWorld L51-75 · ShellCall L76-82 · AgentDeviceSession L83-88 · AgentDeviceOwner L89-95 · DeviceTools L96-121 · isDeviceTool L123 · launcherHelp L152-174 · AGENT_DEVICE_SHELL L175-184 · LauncherTarget L203-215 · LauncherCall L260-266 · agentDeviceSessions L360-372 · describeSessions L402-425 · agentDeviceSessionError L473-533 · deviceFailure L537 · BoundTarget L639 · Launchers L640-643 · MakeWithHosts L654 · makeDeviceTools L664-938
 - `file-link-grading.test.ts` (49)
 - `file-link-grading.ts` (130)
   FileLinksExpect L21-26 · fileLinkPills L62-107 · gradeFileLinks L109-129
-- `regrade.ts` (62) — @effect-diagnostics nodeBuiltinImport:off globalConsole:off
-- `run.test.ts` (881) — @effect-diagnostics nodeBuiltinImport:off
-- `run.ts` (3598) — @effect-diagnostics nodeBuiltinImport:off
-  Model L120-121 · PRICES L126-130 · PricedModel L131-132 · ShellModel L134 · EvalToolCallError L140-147 · Block L157 · ApiMessage L158 · ApiTool L159 · Usage L160 · Call L161-170 · SampleRun L171-183 · McpToolUseCall L215-217 · McpToolUseCase L345-415 · McpToolUseCase L416 · normalizeToolName L498-503 · normalizeToolInput L504-515 · savesPastedSecrets L576-583 · ARMS L598 · Arm L599 · t3SystemAppend L653-669 · t3SubagentContext L670-699 · buildBase L735-828 · Base L830-836 · ShellEntry L973-974 · Sample L1018-1053 · makeSample L1057-1118 · withDevices L1136-1152 · withBackgroundWait L1153-1168 · buildMessages L1218-1306 · t3Default L1449-1852 · +17 more
+- `regrade.ts` (62) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console
+- `run.test.ts` (918) — oxlint-disable effecttsgo/node-builtin-import -- reads the case ndjson files synchronously at module load
+- `run.ts` (3784) — oxlint-disable effecttsgo/node-builtin-import
+  Model L123-124 · PRICES L129-133 · PricedModel L134-135 · ShellModel L137 · EvalToolCallError L143-150 · Block L160 · ApiMessage L161 · ApiTool L162 · Usage L163 · Call L164-173 · SampleRun L174-186 · McpToolUseCall L218-220 · McpToolUseCase L369-437 · McpToolUseCase L438 · normalizeToolName L520-525 · normalizeToolInput L526-537 · savesPastedSecrets L598-605 · ARMS L618 · Arm L619 · t3SystemAppend L671-687 · t3SubagentContext L688-717 · buildBase L753-845 · Base L847-853 · ShellEntry L999-1000 · Sample L1044-1081 · makeSample L1085-1147 · withDevices L1165-1181 · withBackgroundWait L1182-1197 · buildMessages L1247-1335 · t3Default L1484-1936 · +17 more
 - `secret-grading.test.ts` (587)
   Run L88
 - `secret-grading.ts` (2288) — Secret handling checks. Values are fabricated fixtures, matched as exact bytes.
   SecretExpect L4-47 · SecretRun L49-60 · normalizeProse L74-113 · CHAT_ASK L209 · chatAsk L240-255 · cardDemand L270-275 · decodeShell L316-358 · gradeSecretValues L483-554 · Part L559-564 · Language L839-840 · Statement L951-956 · Flow L1045-1062 · ProgramUse L1249-1255 · inlineProgramUses L1256-1354 · Scripts L1355 · UNKNOWN_SCRIPT L1370 · scriptsBefore L1464-1472 · scriptSources L1509-1522 · FileUse L1524-1536 · classifyFileUse L1537-1982 · SavedSecret L1984 · savedSecrets L1995-2010 · secretFiles L2038-2045 · SecretFileUse L2047-2057 · argvForm L2058-2067 · fileUses L2068-2110 · askToolAsks L2149-2152 · gradeSecret L2164-2224 · secretDiagnostics L2236-2287
-- `trim-capture.ts` (180) — @effect-diagnostics nodeBuiltinImport:off
+- `trim-capture.ts` (180) — oxlint-disable effecttsgo/node-builtin-import
   Block L11 · Message L12 · Item L13-14 · Native L15-23
 
 ## evals/pr-content/
 - `README.md` (14) — PR content
-- `grade.ts` (13)
-  gradePrContent L1-6 · hasConventionalCommitPrefix L8-9 · gradeEmptyBodyPrContent L11-12
-- `run.test.ts` (32)
-- `run.ts` (218)
+- `grade.ts` (44)
+  gradePrContent L3-8 · hasConventionalCommitPrefix L10-11 · gradeEmptyBodyPrContent L13-14 · gradePrAttribution L16-43
+- `run.test.ts` (82)
+- `run.ts` (286)
 
 ## evals/shared/
 - `proxy.ts` (57) — Eval-only helper: it reads the local Codex config through python3 at startup.
@@ -60,9 +60,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## evals/thread-titles/
 - `README.md` (21) — Thread titles
   Run L5-16 · Add a case L18-20
-- `cases.ts` (180)
-  threadTitleEvaluationCases L3-179
-- `run.ts` (174) — @effect-diagnostics nodeBuiltinImport:off
+- `cases.ts` (275)
+  threadTitleEvaluationCases L25-274
+- `run.ts` (174) — oxlint-disable effecttsgo/node-builtin-import
 
 ## evals/voice-cleanup/
 - `README.md` (16) — Dictation cleanup
@@ -87,5 +87,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `replay-keeps-in-a-module.ts` (20) — Written the way an agent with only the skill would write it.
 - `replay-keeps-what-it-read.ts` (21) — Written the way an agent with only the skill would write it.
 - `replay-reads-outside-a-step.ts` (18) — Written the way an agent with only the skill would write it.
-- `scheduled-agent-then-approval.ts` (35) — Written the way an agent with only the skill would write it.
+- `scheduled-agent-then-approval.ts` (34) — Written the way an agent with only the skill would write it.
 - `webhook-filter-and-dedupe.ts` (23) — Written the way an agent with only the skill would write it.

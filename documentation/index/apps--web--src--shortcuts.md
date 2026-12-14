@@ -6,19 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/shortcuts/
-- `chatRouteCommands.browser.test.ts` (142)
-  Match L12-16 · routerAt L18-26 · pressEscape L33-37 · pressMod L39-50 · selectThread L52-141
-- `chatRouteCommands.test.ts` (75)
-  project L16-74
-- `chatRouteCommands.ts` (219)
-  installChatRouteCommands L44-218
+- `chatRouteCommands.browser.test.ts` (184)
+  Match L17-23 · routerAt L25-33 · pressEscape L40-44 · pressMod L46-57 · selectThread L59-183
+- `chatRouteCommands.test.ts` (114)
+  project L20-113
+- `chatRouteCommands.ts` (249)
+  installChatRouteCommands L53-248
 - `commandPaletteCommands.browser.test.tsx` (54)
   MountedPalette L16-19 · setup L21-53
-- `commandPaletteCommands.ts` (150)
-  consume L20-23 · isImeComposing L25-27 · isCommandPaletteShortcutEvent L29-31 · installCommandPaletteCommands L47-149
-- `dispatcher.browser.test.ts` (167)
-  bindings L11-23 · press L31-166
-- `dispatcher.ts` (193) — Return `false` to let the next scope handle the event.
-  CommandHandler L12 · CommandHandlers L14 · CommandScopeOptions L16-40 · CommandScope L42-47 · readFocusContext L52-59 · blockConfirmationShortcut L61-70 · isInsideKeybindingCapture L72-74 · scopeCommandHandler L76-88 · runScope L90-103 · hasCommandForKeyDown L104-112 · runScopes L116-123 · dispatchCaptureKeyDown L125-128 · dispatchKeyDown L130-135 · ensureKeydownListener L138-145 · pushScope L147-156 · registerCommands L157-163 · MenuActionHandler L165 · dispatchMenuAction L169-172 · ensureMenuActionListener L174-182 · registerMenuAction L183-192
+- `commandPaletteCommands.ts` (149)
+  consume L20-23 · isImeComposing L25-27 · isCommandPaletteShortcutEvent L29-31 · installCommandPaletteCommands L47-148
+- `dispatcher.browser.test.ts` (191)
+  bindings L12-24 · press L32-190
+- `dispatcher.ts` (209) — Return `false` to let the next scope handle the event.
+  CommandHandler L13 · CommandHandlers L15 · CommandScopeOptions L17-41 · CommandScope L43-48 · readFocusContext L53-61 · blockConfirmationShortcut L63-72 · isInsideKeybindingCapture L74-76 · scopeCommandHandler L78-90 · runScope L92-105 · hasCommandForKeyDown L106-114 · runScopes L118-125 · dispatchCaptureKeyDown L127-130 · dispatchKeyDown L132-137 · ensureKeydownListener L140-147 · pushScope L149-158 · registerCommands L159-170 · runMainWindowCommand L171-179 · MenuActionHandler L181 · dispatchMenuAction L185-188 · ensureMenuActionListener L190-198 · registerMenuAction L199-208
 - `rightPanelShortcuts.ts` (8)
   isRightPanelShortcutBlockedByContextMenu L5-7

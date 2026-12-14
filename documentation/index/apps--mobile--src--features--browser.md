@@ -15,8 +15,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `LocalPreviewRouteScreen.test.tsx` (59)
 - `LocalPreviewRouteScreen.tsx` (231)
   LocalPreviewRouteScreenProps L20-23 · LocalPreviewRouteScreen L25-39 · LocalPreviewScreen L40-200 · portOf L202-209 · hostOf L211-219 · forDevice L220-222 · normalizedOrNull L224-230
-- `PreviewStreamWebView.tsx` (662)
-  PreviewStreamRef L47-51 · PreviewPictureInPictureState L53-56 · NativeStreamBridge L58-73 · sendFilesToPage L75-106 · offerDownload L108-126 · PreviewStreamWebView L130-177 · AuthorizedPreviewStream L179-235 · PreviewStreamDocumentView L237-661
+- `PreviewStreamWebView.tsx` (667)
+  PreviewStreamRef L47-51 · PreviewPictureInPictureState L53-56 · NativeStreamBridge L58-73 · sendFilesToPage L75-106 · offerDownload L108-126 · PreviewStreamWebView L130-177 · AuthorizedPreviewStream L179-235 · PreviewStreamDocumentView L237-666
 - `ThreadBrowserFloat.tsx` (145)
   ThreadBrowserFloat L22-79 · FloatingBrowserPlayer L81-144
 - `TunnelWebView.tsx` (134)
@@ -28,8 +28,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   latestBrowserTab L7-12 · browserTabUrl L14-16 · browserTabTitle L18-28 · loopbackUrlForDevice L29-42 · localPreviewUrlForDevice L43-52
 - `preview-stream-document.ts` (98)
   PreviewStreamConfiguration L10-23 · PreviewStreamMessage L25-47 · previewStreamDocument L49-89 · previewStreamMessage L91-97
-- `preview-stream.browser.ts` (713)
-  PresentationVideo L20-23 · WheelInput L25 · MouseInput L26 · Viewer L46-50 · stop L54-57 · command L59-61 · pictureInPicture L63-65 · start L67-712
+- `preview-stream.browser.ts` (718)
+  PresentationVideo L20-23 · WheelInput L25 · MouseInput L26 · Viewer L46-50 · stop L54-57 · command L59-61 · pictureInPicture L63-65 · start L67-717
 - `previewPromptText.ts` (17)
   Dialog L3 · previewPromptText L5-16
 - `useOpenLocalPreview.ts` (14) — Opens an environment's localhost page on this device: in the inspector pane where there is one.

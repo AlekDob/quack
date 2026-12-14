@@ -8,15 +8,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/platform/
 - `crypto.ts` (28) — Hermes has no WebCrypto here, so Effect's WebCrypto layers cannot back these services.
   layer L13-27
-- `deviceSignals.ts` (51) — T3Platform takes one native listener per signal; these fan each out to every subscriber.
-  Listener L7 · currentAppState L12-14 · lastBackgroundDurationMs L16-18 · currentNetworkPath L20-24 · onAppStateChange L25-38 · onNetworkPathChange L39-50
-- `globals.ts` (80) — Must load before any module that touches these globals. Nitro UI's runtime has no `crypto`.
-  platformFetch L14 · getRandomValues L16-24 · FormDataValue L40-42 · NitroFormData L43-79
-- `intlPolyfills.ts` (25) — Hermes has no Intl.Locale, Intl.DisplayNames or Intl.PluralRules; without them gt-i18n can't
+- `deviceSignals.ts` (58) — T3Platform takes one native listener per signal; these fan each out to every subscriber.
+  Listener L8 · currentAppState L13-15 · lastBackgroundDurationMs L17-19 · currentNetworkPath L21-25 · onAppStateChange L26-45 · onNetworkPathChange L46-57
+- `globals.ts` (81) — Must load before any module that touches these globals. Nitro UI's runtime has no `crypto`.
+  platformFetch L15 · getRandomValues L17-25 · FormDataValue L41-43 · NitroFormData L44-80
+- `intlPolyfills.ts` (50) — Hermes has no Intl.Locale, Intl.DisplayNames or Intl.PluralRules; without them gt-i18n can't
 - `native.ts` (54) — The app's native platform module, created on first use.
   t3Platform L6-9 · toArrayBuffer L11-19 · randomUUID L20-26 · subscribeClipboardWriteStart L31-36 · notifyClipboardWriteStart L38-44 · copyText L45-50 · openUrl L51-53
-- `startupTrace.ts` (55)
-  StartupTraceSink L1-4 · setStartupTraceSink L12-14 · onLiveThreadShellSubmitted L16-25 · markEnvironmentShellSubmitted L27-31 · markStartupPhase L33-35 · markFirstThreadRowsSubmitted L37-41 · markLiveThreadShellSubmitted L43-50 · startupTraceIsActive L52-54
+- `startupTrace.test.ts` (28)
+- `startupTrace.ts` (74)
+  StartupTraceSink L1-4 · setStartupTraceSink L13-17 · onLiveThreadShellDrawn L18-27 · markEnvironmentShellSubmitted L29-33 · markStartupPhase L35-37 · markFirstThreadRowsSubmitted L39-52 · markPerf L53-55 · markLiveThreadShellSubmitted L57-69 · startupTraceIsActive L71-73
 - `webSocket.ts` (75)
   openHeaderSocket L10-32 · layer L42-74
 - `webSocketConnection.test.ts` (207) — onSent: ((count: number) => void) | undefined;

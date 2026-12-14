@@ -8,17 +8,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/newChat/
 - `NewChatBranchScreen.tsx` (342)
   branchBadge L39-59 · useBranchPages L60-107 · MoreRow L108-116 · BranchRow L118-189 · BranchPicker L191-337 · NewChatBranchScreen L338-341
-- `NewChatEnvironmentScreen.tsx` (219)
-  EnvironmentRow L32-148 · EnvironmentPicker L150-214 · NewChatEnvironmentScreen L215-218
+- `NewChatEnvironmentScreen.tsx` (245)
+  EnvironmentRow L35-151 · EnvironmentPicker L153-240 · NewChatEnvironmentScreen L241-244
 - `NewChatProjectScreen.tsx` (340)
   selectionTarget L50-70 · middleEllipsis L72-76 · PickerRow L78-126 · ProjectPicker L128-335 · NewChatProjectScreen L336-339
 - `NewChatRepositoriesScreen.tsx` (99)
   RepositoriesChecklist L16-94 · NewChatRepositoriesScreen L95-98
-- `NewChatScreen.tsx` (567)
-  InlineControl L58-103 · WorkspaceIcon L104-116 · NewChatContent L118-562 · NewChatScreen L563-566
+- `NewChatScreen.tsx` (575)
+  InlineControl L59-104 · WorkspaceIcon L105-117 · NewChatContent L119-570 · NewChatScreen L571-574
 - `ProjectCloneBanner.tsx` (134)
   runCloneAction L22-40 · ProjectCloneBanner L41-133
 - `newChatContext.ts` (214)
   newChatTargetsAtom L30-45 · useDefaultProject L46-62 · useWorktreeRepositoryChoices L63-97 · useNewChatContext L98-213
-- `useDraftGitMenu.ts` (192)
-  useDraftGitMenu L40-191
+- `useDraftGitMenu.ts` (193)
+  useDraftGitMenu L40-192

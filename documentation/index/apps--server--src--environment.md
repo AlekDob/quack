@@ -6,19 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/environment/
-- `DirectEndpoints.test.ts` (410)
+- `DirectEndpoints.test.ts` (412)
 - `DirectEndpoints.ts` (281)
   NetworkInterfacesMap L36-38 · DirectEndpoints L41-50 · resolveBoundEndpoints L62-102 · make L174-256 · layer L258-264 · startDiscovery L265-280
-- `RemoteOpenTargets.test.ts` (169) — @effect-diagnostics nodeBuiltinImport:off -- replace the native OS lookup and sync its ESM bindings.
-  CommandResult L27-30
-- `RemoteOpenTargets.ts` (108)
-  RemoteOpenTargets L15-24 · make L25-105 · layer L107
+- `RemoteOpenTargets.test.ts` (194)
+  CommandResult L28-31
+- `RemoteOpenTargets.ts` (110) — Host addresses carry no zone, so dialing one leaves through an arbitrary interface.
+  RemoteOpenTargets L18-27 · make L28-107 · layer L109
 - `ServerEnvironment.test.ts` (372)
 - `ServerEnvironment.ts` (406)
-  ServerEnvironmentIdPersistenceError L35-49 · ServerEnvironment L51-57 · ServerEnvironmentIdentity L59-64 · platformOs L66-77 · platformArch L79-90 · make L192-398 · layerIdentity L400 · layer L402-405
-- `ServerEnvironmentLabel.test.ts` (54)
-- `ServerEnvironmentLabel.ts` (227)
-  ResolveServerEnvironmentLabelInput L10-12 · ServerEnvironmentLabelCommandProbe L18 · ServerEnvironmentLabelFileError L20-31 · ServerEnvironmentLabelCommandError L33-45 · normalizeLabel L47-50 · parseMachineInfoValue L52-68 · resolveServerEnvironmentLabel L202-226
+  ServerEnvironmentIdPersistenceError L35-49 · ServerEnvironment L51-57 · ServerEnvironmentIdentity L59-64 · platformOs L66-77 · platformArch L79-90 · make L188-398 · layerIdentity L400 · layer L402-405
+- `ServerEnvironmentLabel.test.ts` (76)
+- `ServerEnvironmentLabel.ts` (228)
+  ResolveServerEnvironmentLabelInput L10-12 · ServerEnvironmentLabelCommandProbe L18 · ServerEnvironmentLabelFileError L20-31 · ServerEnvironmentLabelCommandError L33-45 · normalizeLabel L47-50 · parseMachineInfoValue L52-69 · resolveServerEnvironmentLabel L203-227
 - `ServerEnvironmentMachine.ts` (172) — SMBIOS 3.x System Enclosure types (table 17).
   normalize L63-66 · machineKindFromAppleProductName L68-75 · machineKindFromDmi L77-92 · detectServerEnvironmentMachineKind L153-171
 - `staleWhileRevalidate.test.ts` (83)

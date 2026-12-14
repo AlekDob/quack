@@ -14,11 +14,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `testing.ts` (9)
 
 ## packages/provider-kiro/src/server/
-- `acpSupport.ts` (152)
-  KIRO_AUTOPILOT_CONFIG_ID L30-32 · KIRO_MODEL_CONFIG_ID L33-38 · KIRO_EFFORT_CONFIG_ID L39-45 · KIRO_AGENT_CONFIG_ID L46-51 · KIRO_SUPPORTED_RUNTIME_MODES L52-62 · kiroAutopilotValue L63-73 · KiroAcpRuntimeSettings L75 · buildKiroAcpSpawnInput L77-94 · kiroApprovalOptions L95-116 · kiroPermissionDisposition L117-126 · KiroAcpRuntimeInput L128-134 · makeKiroAcpRuntime L136-151
-- `adapter.ts` (654)
-  KIRO_PROVIDER L54-55 · KiroAdapterV2Options L197-220 · selectValues L341-347 · isKiroPromptActivity L356-378 · makeKiroCloudConfigFilter L389-411 · steeringNotePrefixLength L419-430 · makeKiroSteeringNoteFilter L431-480 · normalizeKiroSessionUpdate L496-506 · extractKiroSubagentUpdate L507-529 · kiroPromptFailure L530-536 · makeKiroAcpAdapterFlavor L538-589 · makeKiroAdapterV2 L591-601 · KiroAdapterV2DriverEnv L603-613 · makeKiroAdapterV2Driver L614-653
-- `driver.test.ts` (27) — Outputs recorded from `kiro-cli whoami --format json` on Kiro CLI 2.27.0.
+- `acpSupport.ts` (229)
+  KIRO_AUTOPILOT_CONFIG_ID L36-38 · KIRO_MODEL_CONFIG_ID L39-44 · KIRO_EFFORT_CONFIG_ID L45-51 · KIRO_AGENT_CONFIG_ID L52-57 · KIRO_SUPPORTED_RUNTIME_MODES L58-68 · kiroAutopilotValue L69-79 · KiroAcpRuntimeSettings L81 · buildKiroAcpSpawnInput L83-100 · kiroApprovalOptions L101-122 · kiroPermissionDisposition L123-137 · kiroApprovalPresentation L138-203 · KiroAcpRuntimeInput L205-211 · makeKiroAcpRuntime L213-228
+- `adapter.ts` (653)
+  KIRO_PROVIDER L55-56 · KiroAdapterV2Options L197-220 · selectValues L341-347 · isKiroPromptActivity L356-378 · makeKiroCloudConfigFilter L389-411 · steeringNotePrefixLength L419-430 · makeKiroSteeringNoteFilter L431-480 · normalizeKiroSessionUpdate L496-506 · extractKiroSubagentUpdate L507-529 · kiroPromptFailure L530-536 · makeKiroAcpAdapterFlavor L538-591 · makeKiroAdapterV2 L593-603 · KiroAdapterV2DriverEnv L605-615 · makeKiroAdapterV2Driver L616-652
+- `driver.test.ts` (201) — Outputs recorded from `kiro-cli whoami --format json` on Kiro CLI 2.27.0.
 - `driver.ts` (168)
   KiroDriverEnv L61-65 · KiroDriver L67-167
 - `status.ts` (475)

@@ -12,17 +12,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeProps L9-29 · TerminalAccessoryItem L75-82 · TerminalSurfaceHandle L84-88 · TerminalEvents L90-102 · TerminalSurface L103-192
 - `ThreadTerminalScreen.tsx` (847)
   ToolbarAction L82-90 · inferHostPlatform L92-100 · pickRunningTerminalSessionForBootstrap L102-113 · useTerminalAccess L115-131 · useTerminalThread L132-146 · ThreadTerminalInspectorProps L148-157 · ThreadTerminalScreen L158-198 · readLiveTerminalSessions L200-217 · ThreadTerminal L219-803 · TerminalSpinner L805-820 · TerminalMessage L822-846
-- `terminalInput.test.ts` (12)
-- `terminalInput.ts` (71)
-  PendingModifier L3 · HostPlatform L4 · ModifiedTerminalInput L6-8 · applyCtrlModifier L12-34 · resolveModifiedTerminalInput L35-59 · encodeTerminalPaste L60-64 · hostPlatformFromOs L65-70
 - `terminalLaunchContext.ts` (116)
   TerminalLocationLike L4-7 · PendingTerminalLaunchTarget L9-13 · PendingTerminalLaunch L15-21 · pendingTerminalLaunchKey L25-27 · stagePendingTerminalLaunch L29-40 · takePendingTerminalLaunch L42-52 · resolvePreferredThreadWorktreePath L54-59 · resolveTerminalOpenLocation L61-87 · useInitialTerminalLaunchLocation L88-115
 - `terminalMenu.ts` (168)
   TerminalMenuSession L14-21 · basename L31-41 · getTerminalStatusLabel L43-68 · nextOpenTerminalId L69-82 · buildTerminalMenuSessions L84-124 · previousLiveTerminalId L125-146 · resolveProjectScriptTerminalId L148-158 · projectScriptMenuIcon L160-167
 - `terminalOutputWriter.ts` (57) — One writer per mounted native view; intermediate snapshots can be coalesced safely.
   createTerminalOutputWriter L8-56
-- `terminalPaste.ts` (106)
-  WriteChunk L9 · TerminalPasteInput L11-15 · TerminalPasteSession L17-23 · createTerminalPasteSession L25-105
 - `terminalTheme.ts` (131)
   TerminalAppearanceScheme L8 · TerminalTheme L10-18 · TerminalPalette L20-37 · getPierreTerminalTheme L93-95 · getMobileTerminalTheme L97-115 · buildGhosttyThemeConfig L117-130
 - `terminalUiState.ts` (35)

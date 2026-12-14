@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/connection/
-- `appStateWakeups.test.ts` (73) — Simulates iOS suspending before JS ran the queued `background` callback.
-- `appStateWakeups.ts` (50) — Classifies a return to `active` as a brief switch (`probe`) or a long suspension (`long`).
-  NITRO_LONG_BACKGROUND_AFTER_MS L3 · NitroApplicationActiveWakeup L5-15 · resolveNitroApplicationActiveWakeup L16-40 · createForegroundReturnTracker L41-49
+- `appStateWakeups.test.ts` (87) — Simulates iOS suspending before JS ran the queued `background` callback.
+- `appStateWakeups.ts` (62) — A process that becomes active this soon after it started is launching, not returning.
+  NITRO_LONG_BACKGROUND_AFTER_MS L3-4 · NITRO_LAUNCH_ACTIVATION_WITHIN_MS L5 · NitroApplicationActiveWakeup L7-17 · resolveNitroApplicationActiveWakeup L18-52 · createForegroundReturnTracker L53-61
 - `backgroundActivity.ts` (39) — Same key as apps/mobile's agent-awareness device id; the keychain is per app, so it never shares.
   loadDeviceId L11-16 · loadOrCreateDeviceId L17-23 · layerObserver L37 · layerReporter L38
 - `cache.test.ts` (73)
 - `cache.ts` (242)
   Operation L34 · EncodedProviders L51 · makeStoredServerConfigEncoder L64-86 · queryStoreLayer L102-104 · environmentCacheSize L105-108 · layer L148-241
-- `platform.ts` (215)
-  layer L207-214
+- `platform.ts` (222)
+  layer L214-221
 - `queryCache.ts` (111) — Two independent 32-bit hashes so long JSON query keys map to short, safe filenames.
   hashQueryKey L9-18 · queryCachePath L20-21 · QueryStoreBackend L30-41 · createEnvironmentQueryStore L42-110
 - `relay.ts` (20) — The Keychain-backed key reports as "expo-secure-store", the only native store the contract names.

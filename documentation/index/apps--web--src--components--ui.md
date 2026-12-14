@@ -16,10 +16,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AutocompleteInput L11-75 · AutocompletePopup L77-122 · AutocompleteItem L124-137 · AutocompleteGroup L139-147 · AutocompleteGroupLabel L151-159 · AutocompleteListHeading L161-170 · AutocompleteListVirtualized L172-180 · AutocompleteEmpty L182-193 · AutocompleteList L195-218 · AutocompleteClear L220-233 · AutocompleteCollection L235-237 · AutocompleteTrigger L239-269
 - `badge.tsx` (60)
   BadgeProps L41-44 · Badge L46-59
-- `button.tsx` (147)
-  ButtonVariant L82 · ButtonSize L83 · ButtonProps L85-88 · Button L90-108 · InlineButton L129-146
-- `calendar.tsx` (137)
-  localizedFormatters L44-62 · Calendar L64-136
+- `button.tsx` (149)
+  ButtonVariant L84 · ButtonSize L85 · ButtonProps L87-90 · Button L92-110 · InlineButton L131-148
+- `calendar.tsx` (141)
+  localizedFormatters L44-62 · Calendar L64-140
 - `checkbox.tsx` (110)
   CheckboxVariant L16 · Checkbox L18-73 · CheckboxMark L74-109
 - `closing-positioner.tsx` (19)
@@ -30,12 +30,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Collapsible L5-7 · CollapsibleTrigger L9-17 · CollapsiblePanel L19-43
 - `color-picker.tsx` (240)
   clamp L14-16 · useColorDrag L18-53 · ColorControlProps L55-61 · ColorSaturationValuePlane L63-182 · ColorHueSlider L184-239
-- `combobox.test.tsx` (32)
-  matchingLabels L9-31
-- `combobox.tsx` (323)
-  Combobox L19-32 · ComboboxInput L34-110 · ComboboxSearchInput L112-130 · ComboboxTrigger L132-138 · ComboboxPopup L140-192 · ComboboxItem L194-223 · ComboboxEmpty L225-236 · ComboboxList L238-257 · ComboboxListVirtualized L258-266 · ComboboxClear L268-270 · ComboboxStatus L272-283 · ComboboxFilter L285-288 · composeAccents L289-296 · useComboboxFilter L298-322
-- `command.tsx` (321)
-  CommandDialogPortal L25-27 · CommandDialogTrigger L29-31 · CommandDialogBackdrop L33-41 · CommandDialogViewport L43-60 · CloseOpenPopups L68-78 · CommandDialogPopup L80-140 · Command L142-156 · CommandInput L158-178 · CommandList L180-188 · CommandListVirtualized L190-201 · CommandListHeading L203-210 · CommandPanel L212-222 · CommandGroup L224-226 · CommandGroupLabel L228-235 · CommandCollection L237-241 · CommandItem L242-261 · CommandShortcut L263-274 · CommandFooter L276-287 · CommandFooterAction L289-320
+- `combobox.test.tsx` (48)
+  matchingLabels L9-47
+- `combobox.tsx` (333)
+  Combobox L19-32 · ComboboxInput L34-110 · ComboboxSearchInput L112-132 · ComboboxTrigger L134-140 · ComboboxPopup L142-194 · ComboboxItem L196-226 · ComboboxEmpty L228-239 · ComboboxList L241-260 · ComboboxListVirtualized L261-276 · ComboboxClear L278-280 · ComboboxStatus L282-293 · ComboboxFilter L295-298 · composeAccents L299-306 · useComboboxFilter L308-332
+- `command.tsx` (323)
+  CommandDialogPortal L26-28 · CommandDialogTrigger L30-32 · CommandDialogBackdrop L34-42 · CommandDialogViewport L44-61 · CloseOpenPopups L69-79 · CommandDialogPopup L81-141 · Command L143-157 · CommandInput L159-179 · CommandList L181-189 · CommandListVirtualized L191-202 · CommandListHeading L204-211 · CommandPanel L213-223 · CommandGroup L225-227 · CommandGroupLabel L229-236 · CommandCollection L238-242 · CommandItem L243-264 · CommandShortcut L266-276 · CommandFooter L278-289 · CommandFooterAction L291-322
 - `dialog-styles.ts` (23)
 - `dialog.browser.test.tsx` (33)
 - `dialog.tsx` (288)
@@ -56,11 +56,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Kbd L5-26 · KbdGroup L28-38
 - `label.tsx` (23)
   Label L6-22
-- `menu.tsx` (443)
-  Menu L13-20 · MenuTrigger L22-28 · MenuPopup L30-87 · MenuSearchInput L88-130 · MenuGroup L132-134 · MenuItem L136-167 · MenuItemLabel L169-180 · MenuCheckboxItem L182-250 · MenuRadioGroup L252-254 · MenuRadioItem L256-276 · MenuRadioItemIndicator L278-293 · MenuGroupLabel L295-313 · MenuSeparator L315-323 · MenuShortcut L325-339 · MenuItemDetail L340-348 · MenuSub L350-352 · MenuSubTrigger L354-381 · MenuSubPopup L383-442
-- `middle-truncate.test.ts` (13)
+- `menu.tsx` (454)
+  Menu L13-20 · MenuTrigger L22-28 · MenuPopup L30-85 · MenuSearchInput L94-136 · MenuGroup L138-140 · MenuItem L142-174 · MenuItemLabel L176-187 · MenuCheckboxItem L189-258 · MenuRadioGroup L260-262 · MenuRadioItem L264-285 · MenuRadioItemIndicator L287-302 · MenuGroupLabel L304-322 · MenuSeparator L324-332 · MenuShortcut L334-348 · MenuItemDetail L349-357 · MenuSub L359-361 · MenuSubTrigger L363-392 · MenuSubPopup L394-453
+- `middle-truncate.test.ts` (33)
 - `middle-truncate.tsx` (190)
-  MiddleTruncate L6-65 · scheduleFit L68-75 · fitPendingHeads L76-90 · measureSlack L92-115 · collapseSegments L116-121 · splitForMiddleTruncate L132-189
+  MiddleTruncate L7-68 · scheduleFit L71-78 · fitPendingHeads L79-95 · measureSlack L97-123 · collapseSegments L124-129 · splitForMiddleTruncate L137-176 · snapToGraphemeStart L178-189
 - `number-field.tsx` (96)
   NumberField L6-25 · NumberFieldGroup L27-41 · NumberFieldDecrement L43-59 · NumberFieldIncrement L61-77 · NumberFieldInput L79-95
 - `open-popups.tsx` (41) — One entry per mounted popup; a submenu's popup shares its root menu's actions.
@@ -83,17 +83,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RefreshIcon L19-38
 - `scroll-area.tsx` (125)
   getVirtualizedScrollFadeClassName L5-20 · ScrollArea L22-99 · ScrollBar L101-124
-- `select.tsx` (242)
-  Select L12-21 · SelectTrigger L49-70 · SelectButton L72-97 · SelectValue L99-107 · SelectPopup L109-177 · SelectItem L179-204 · SelectGroup L206-208 · SelectGroupLabel L210-218 · SelectSeparator L220-241
+- `select.tsx` (243)
+  Select L12-21 · SelectTrigger L49-70 · SelectButton L72-97 · SelectValue L99-107 · SelectPopup L109-177 · SelectItem L179-205 · SelectGroup L207-209 · SelectGroupLabel L211-219 · SelectSeparator L221-242
 - `separator.tsx` (20)
   Separator L5-19
-- `shared-tooltip.tsx` (560)
-  SharedTooltipContent L39-49 · SharedTooltipState L51-57 · HoveredTrigger L59-62 · SafePolygonGuard L64-68 · SharedTooltipApi L70-82 · resolvePopupSide L84-90 · setAriaDescribedBy L92-104 · isLikePlacement L105-107 · createPositionAnchor L109-122 · SharedTooltipProvider L130-399 · SharedTooltipTriggerProps L401-412 · useSharedTooltip L413-471 · Handlers L473-475 · withSharedTooltip L476-499 · renderedDisabled L500-506 · SharedTooltipTrigger L507-559
+- `shared-tooltip.tsx` (568)
+  SharedTooltipContent L39-49 · SharedTooltipState L51-57 · HoveredTrigger L59-62 · SafePolygonGuard L64-68 · SharedTooltipApi L70-82 · resolvePopupSide L84-90 · setAriaDescribedBy L92-104 · isLikePlacement L105-107 · createPositionAnchor L109-125 · SharedTooltipProvider L133-406 · SharedTooltipTriggerProps L408-419 · useSharedTooltip L420-478 · Handlers L480-482 · withSharedTooltip L483-507 · renderedDisabled L508-514 · SharedTooltipTrigger L515-567
 - `sheet.tsx` (178)
   Sheet L10-16 · SheetPortal L18-20 · SheetBackdrop L22-33 · SheetViewport L35-59 · SheetPopup L61-132 · SheetHeader L134-145 · SheetTitle L147-155 · SheetDescription L157-177
 - `sidebar.browser.test.tsx` (37)
-- `sidebar.tsx` (1041)
-  SidebarContextProps L38-50 · SidebarResizableOptions L52-66 · SidebarResolvedResizableOptions L68-82 · SidebarInstanceContextProps L84-87 · SidebarMobileContextProps L89 · useSidebar L96-103 · useSidebarMobile L105-112 · useSidebarVisibility L114-119 · useMobileSidebarSheetMounted L120-125 · isMobileViewport L128-130 · readStoredSidebarOpen L132-142 · moveFocusOutOfCollapsingSidebar L143-153 · SidebarOpenState L155-160 · createSidebarOpenStore L161-204 · SidebarProvider L206-272 · resolveSidebarResizable L274-296 · Sidebar L298-445 · SidebarTrigger L447-474 · clampSidebarWidth L476-478 · commitSidebarWidth L480-494 · SidebarRestoreHandle L496-582 · SidebarRail L584-761 · SidebarInput L763-774 · SidebarInset L776-788 · SidebarHeader L790-799 · SidebarFooter L801-813 · SidebarContent L815-847 · SidebarGroup L849-861 · SidebarMenu L863-872 · SidebarMenuItem L874-883 · +4 more
+- `sidebar.tsx` (1042)
+  SidebarContextProps L38-50 · SidebarResizableOptions L52-66 · SidebarResolvedResizableOptions L68-82 · SidebarInstanceContextProps L84-87 · SidebarMobileContextProps L89 · useSidebar L96-103 · useSidebarMobile L105-112 · useSidebarVisibility L114-119 · useMobileSidebarSheetMounted L120-125 · isMobileViewport L128-130 · readStoredSidebarOpen L132-142 · moveFocusOutOfCollapsingSidebar L143-153 · SidebarOpenState L155-160 · createSidebarOpenStore L161-204 · SidebarProvider L206-272 · resolveSidebarResizable L274-296 · Sidebar L298-445 · SidebarTrigger L447-474 · clampSidebarWidth L476-478 · commitSidebarWidth L480-494 · SidebarRestoreHandle L496-582 · SidebarRail L584-761 · SidebarInput L763-774 · SidebarInset L776-788 · SidebarHeader L790-799 · SidebarFooter L801-813 · SidebarContent L815-848 · SidebarGroup L850-862 · SidebarMenu L864-873 · SidebarMenuItem L875-884 · +4 more
 - `sidebarState.ts` (10)
   ResponsiveSidebarState L1 · resolveSidebarState L3-9
 - `skeleton.tsx` (27)
@@ -111,16 +111,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `toast.browser.test.tsx` (33)
 - `toast.logic.ts` (116) — Base UI updates omit undefined; clear actions with defined actionProps and empty children, treated as
   hasVisibleToastAction L5-14 · shouldHideCollapsedToastContent L16-22 · ToastWithHeight L24-26 · ToastWithTransitionStatus L28-30 · ToastWithLayoutProps L32 · VisibleToastLayoutItem L34-38 · buildVisibleToastLayout L40-86 · normalizeToastHeight L88-90 · shouldRenderThreadScopedToast L92-115
-- `toast.tsx` (852)
-  ThreadToastData L39-74 · BaseToastManager L76 · ToastManagerListener L77 · ToastManagerEvent L78-84 · createBufferedToastManager L85-106 · ToastId L110 · errorDescriptionClampClass L122-134 · handleToastDismissClick L143-150 · CopyErrorButton L152-179 · ToastExpandableSection L184-214 · ToastDescriptionAndExpandable L216-306 · ToastIconComponent L308 · ToastBodyDescriptor L310-318 · deriveToastBodyDescriptor L320-354 · ToastBodyContentProps L356-361 · ToastBodyContent L363-457 · ToastPosition L459-465 · ToastProviderProps L467-469 · useActiveThreadRefFromRoute L471-487 · ThreadToastVisibleAutoDismiss L489-566 · ToastProvider L576-583 · Toasts L585-735 · AnchoredToastProvider L737-744 · AnchoredToasts L746-851
+- `toast.tsx` (881)
+  ThreadToastData L41-76 · BaseToastManager L78 · ToastManagerListener L79 · ToastManagerEvent L80-86 · createBufferedToastManager L87-108 · ToastId L112 · errorDescriptionClampClass L124-136 · handleToastDismissClick L145-152 · CopyErrorButton L154-181 · ToastExpandableSection L186-216 · ToastDescriptionAndExpandable L218-308 · ToastIconComponent L310 · ToastBodyDescriptor L312-320 · deriveToastBodyDescriptor L322-356 · ToastBodyContentProps L358-363 · ToastBodyContent L365-459 · ToastPosition L461-467 · ToastProviderProps L469-471 · useActiveThreadRefFromRoute L473-489 · ThreadToastVisibleAutoDismiss L491-572 · ToastProvider L586-593 · ToastWindowPortal L595-604 · Toasts L606-759 · AnchoredToastProvider L761-768 · AnchoredToasts L770-880
 - `toastHelpers.ts` (51)
   StackedThreadToastOptions L6-15 · stackedThreadToast L17-50
 - `toggle-group.tsx` (79)
   ToggleGroup L14-50 · Toggle L52-78
 - `toggle.tsx` (54)
   Toggle L38-53
-- `tooltip.browser.test.tsx` (115)
-  TimelineAction L9-114
+- `tooltip.browser.test.tsx` (174)
+  TimelineAction L9-173
 - `tooltip.tsx` (226)
   TooltipVariant L21 · TooltipActionsRef L23-25 · createTooltipHoverTracker L26-46 · TooltipHoverTracker L48 · TooltipScrollDismissArea L55-72 · Tooltip L74-94 · TooltipTrigger L96-113 · TooltipPositioner L115-139 · TooltipPath L141-151 · TooltipPopup L153-211
 - `wizard.tsx` (161)

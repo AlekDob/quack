@@ -7,20 +7,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/electron/
 - `ElectronApp.test.ts` (33)
-- `ElectronApp.ts` (256)
-  ElectronAppMetadata L10-16 · ElectronAppMetadataReadError L18-28 · ElectronAppWhenReadyError L30-40 · ElectronApp L42-82 · toSystemLocaleTag L98-113 · make L114-253 · layer L255
+- `ElectronApp.ts` (262)
+  ElectronAppMetadata L10-16 · ElectronAppMetadataReadError L18-28 · ElectronAppWhenReadyError L30-40 · ElectronApp L42-84 · toSystemLocaleTag L100-115 · make L116-259 · layer L261
 - `ElectronAudio.test.ts` (59)
-- `ElectronAudio.ts` (63) — @effect-diagnostics globalTimers:off -- The shared native restart deadline must outlive individual IPC callers
-  AudioServiceRestartError L9-12 · restart L16-62
-- `ElectronDialog.ts` (200)
-  ElectronDialogPickFolderError L9-22 · ElectronDialogPickFilesError L24-37 · ElectronDialogShowMessageBoxError L39-54 · ElectronDialogShowErrorBoxError L56-67 · ElectronDialogError L69-74 · ElectronDialogError L75 · ElectronDialogPickFolderInput L77-80 · ElectronDialogPickFilesInput L82-87 · ElectronDialog L89-107 · make L108-197 · layer L199
-- `ElectronHttpExecutor.test.ts` (217) — @effect-diagnostics nodeBuiltinImport:off -- Fake Electron net request and response emitters.
+- `ElectronAudio.ts` (62) — oxlint-disable effecttsgo/global-timers -- The shared native restart deadline must outlive individual IPC call
+  AudioServiceRestartError L8-11 · restart L15-61
+- `ElectronDialog.ts` (216)
+  ElectronDialogPickFolderError L9-22 · ElectronDialogPickFilesError L24-37 · ElectronDialogShowMessageBoxError L39-54 · ElectronDialogShowErrorBoxError L56-67 · ElectronDialogError L69-74 · ElectronDialogError L75 · ElectronDialogPickFolderInput L77-80 · ElectronDialogPickFilesInput L82-87 · ElectronDialog L89-110 · make L123-213 · layer L215
+- `ElectronHttpExecutor.test.ts` (217) — oxlint-disable effecttsgo/node-builtin-import -- Fake Electron net request and response emitters.
   DownloadOptions L12 · FakeRequest L13-15 · startRequest L31-42 · startDownload L43-116 · startResponse L118-126 · respond L128-216
 - `ElectronMenu.ts` (321)
   ElectronMenuPosition L11-14 · ElectronMenuContextInput L16-21 · ElectronMenuTemplateInput L23-28 · ElectronMenuOperationError L36-50 · ElectronMenu L52-64 · normalizeContextMenuItems L66-106 · menuIconImage L120-130 · make L131-318 · layer L320
 - `ElectronPowerMonitor.ts` (94)
   ElectronThermalState L8 · ElectronIdleState L9 · ElectronPowerMonitor L11-29 · make L79-91 · layer L93
-- `ElectronProtocol.test.ts` (326) — @effect-diagnostics nodeBuiltinImport:off -- Act as the Vite plugin with a real ML-DSA key.
+- `ElectronProtocol.test.ts` (326) — oxlint-disable effecttsgo/node-builtin-import -- Act as the Vite plugin with a real ML-DSA key.
 - `ElectronProtocol.ts` (275)
   DESKTOP_HOST L18 · getDesktopScheme L22-24 · getDesktopOrigin L26-28 · getDesktopUrl L30-32 · ElectronProtocolRegistrationError L34-44 · ElectronProtocolUnregistrationError L46-56 · DesktopProtocolRegistrationInput L58-62 · ElectronProtocol L64-71 · makeDesktopContentSecurityPolicy L73-102 · withContentSecurityPolicy L104-114 · registerDesktopSchemePrivilegesSync L115-140 · layerSchemePrivileges L146 · isDocumentRequest L196-203 · make L204-272 · layer L274
 - `ElectronSafeStorage.ts` (103)
@@ -32,17 +32,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L15-73
 - `ElectronTheme.ts` (99)
   ElectronThemeSetSourceError L13-23 · ElectronTheme L25-32 · WatchSystemColorScheme L34-36 · makeWith L38-92 · make L93-96 · layer L98
-- `ElectronUpdater.test.ts` (119) — @effect-diagnostics nodeBuiltinImport:off -- Intercepts the spawn electron-updater requires natively.
-- `ElectronUpdater.ts` (326) — @effect-diagnostics nodeBuiltinImport:off -- Runs the same shell command electron-updater would, without block
+- `ElectronUpdater.test.ts` (119) — oxlint-disable effecttsgo/node-builtin-import -- Intercepts the spawn electron-updater requires natively.
+- `ElectronUpdater.ts` (326) — oxlint-disable effecttsgo/node-builtin-import -- Runs the same shell command electron-updater would, without b
   AutoUpdater L12 · SpawnLog L13-18 · DebUpdaterInternals L34-54 · ElectronUpdaterFeedUrl L136 · ElectronUpdaterCheckForUpdatesError L138-148 · ElectronUpdaterDownloadUpdateError L150-160 · ElectronUpdaterQuitAndInstallError L162-174 · ElectronUpdaterError L176-180 · ElectronUpdaterError L181 · ElectronUpdater L183-208 · make L209-323 · layer L325
-- `ElectronUpdaterDeb.test.ts` (128) — @effect-diagnostics nodeBuiltinImport:off -- A synchronous fs watcher proves the main thread stays free.
+- `ElectronUpdaterDeb.test.ts` (128) — oxlint-disable effecttsgo/node-builtin-import -- A synchronous fs watcher proves the main thread stays free.
 - `ElectronWindow.test.ts` (110)
-- `ElectronWindow.ts` (410) — @effect-diagnostics nodeBuiltinImport:off -- This desktop-only service resolves its bundled helper beside the 
+- `ElectronWindow.ts` (410) — oxlint-disable effecttsgo/node-builtin-import -- This desktop-only service resolves its bundled helper beside 
   windowsForegroundFocusTarget L24-33 · isWindowsBrowserWindowForeground L35-43 · ElectronWindowCreateError L76-91 · ElectronWindowOperationError L93-108 · ElectronWindow L110-136 · make L137-407 · layer L409
-- `FrontendServer.ts` (269) — @effect-diagnostics nodeBuiltinImport:off -- Electron verifies signed Vite responses with Node's ML-DSA implem
+- `FrontendServer.ts` (269) — oxlint-disable effecttsgo/node-builtin-import -- Electron verifies signed Vite responses with Node's ML-DSA im
   ServerIdentity L24 · ProxySource L26 · ElectronProtocolFetchError L28-31 · frontendOrigin L81-88 · verifyServer L90-115 · serverFingerprint L117-118 · openDevFrontend L120-159 · proxyRequest L213-268
-- `LinuxColorScheme.test.ts` (79) — @effect-diagnostics nodeBuiltinImport:off -- Event-driven fake of the portal transport.
-  FakeBus L11-49 · watch L51-78
+- `LinuxColorScheme.test.ts` (78)
+  FakeBus L10-48 · watch L50-77
 - `LinuxColorScheme.ts` (92) — The portal reports 1 for prefer-dark, 2 for prefer-light and 0 for no preference. GNOME's
   LinuxColorScheme L10-14 · decodeColorScheme L15-19 · watchLinuxColorScheme L35-91
 - `WindowsForeground.test.ts` (57)
@@ -50,7 +50,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `WindowsForeground.ts` (224)
   WindowsForegroundApi L1-24 · nativeWindowHandle L28-32 · activateWindowsForegroundWithApi L34-55 · isWindowsShellHostedForegroundWithApi L57-63 · loadWindowsForegroundApi L69-213 · activateWindowsForeground L215-219 · isWindowsShellHostedForeground L221-223
 - `WindowsForegroundFocusThread.test.ts` (53)
-- `WindowsForegroundFocusThread.ts` (149) — @effect-diagnostics globalTimers:off -- The helper timeout runs at a worker callback boundary outside any Effe
-  WindowsForegroundFocusTarget L10-16 · WindowsForegroundFocusThread L18-22 · FocusRequest L24-28 · FocusResult L30-34 · startWindowsForegroundFocusThread L42-148
+- `WindowsForegroundFocusThread.ts` (148) — oxlint-disable effecttsgo/global-timers -- The helper timeout runs at a worker callback boundary outside any E
+  WindowsForegroundFocusTarget L9-15 · WindowsForegroundFocusThread L17-21 · FocusRequest L23-27 · FocusResult L29-33 · startWindowsForegroundFocusThread L41-147
 - `WindowsForegroundFocusWorker.ts` (94)
   FocusRequest L6-10 · matchesTarget L12-26 · findTarget L28-36 · prepareTarget L40-51 · focusTarget L53-70 · start L72-93

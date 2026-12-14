@@ -46,8 +46,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   make L21-64
 
 ## packages/source-control-tanstack-source/src/shared/
-- `definition.test.ts` (82)
-- `definition.ts` (208)
-  TANSTACK_SOURCE_HOST L19-21 · pullRequestRepository L39 · parseChangeRequestUrl L41-57 · withoutOwnerMark L58-63 · canonicalRepositoryKey L64-71 · repositoryKeyFromRemote L72-83 · tanStackSourceMediaUrl L84-105 · settings L107 · TanStackSourceSettings L108 · definition L110-199 · parsePullRequestUrl L201-207
+- `definition.test.ts` (111)
+- `definition.ts` (217)
+  TANSTACK_SOURCE_HOST L19-21 · pullRequestRepository L39 · parseChangeRequestUrl L41-57 · withoutOwnerMark L58-63 · canonicalRepositoryKey L64-69 · sameRepository L71-79 · repositoryKeyFromRemote L80-91 · tanStackSourceMediaUrl L92-113 · settings L115 · TanStackSourceSettings L116 · definition L118-208 · parsePullRequestUrl L210-216
 - `icon.ts` (13) — The TanStack Source favicon, drawn in the text colour as the site draws it per theme.
   icon L4-12

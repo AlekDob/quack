@@ -6,25 +6,26 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/provider-core/src/
-- `client.ts` (79)
-  ProviderSettingsSchema L4-6 · ProviderEnvironmentField L8-14 · ProviderIcon L16-25 · ProviderIconGradient L27-33 · ProviderClientDefinition L35-49 · defineProviderClient L51-55 · ProviderClientRegistry L57-62 · makeProviderClientRegistry L64-78
+- `client.ts` (81)
+  ProviderSettingsSchema L4-6 · ProviderEnvironmentField L8-14 · ProviderIcon L16-25 · ProviderIconGradient L27-33 · ProviderClientDefinition L35-51 · defineProviderClient L53-57 · ProviderClientRegistry L59-64 · makeProviderClientRegistry L66-80
 - `modelShortName.test.ts` (15)
 - `modelShortName.ts` (72) — Words that describe a variant within a family rather than name a model. Off the
   modelShortName L41-49 · withoutFamily L51-60 · nonVersionWords L62-67 · namesModel L69-71
 
 ## packages/provider-core/src/server/
-- `IdAllocator.ts` (481)
-  IdAllocatorV2Kind L34-54 · IdAllocatorV2Kind L55 · IdAllocatorV2AllocationError L57-68 · IdAllocatorV2Error L70 · IdAllocatorV2Error L71 · IdAllocatorV2Allocate L73-130 · IdAllocatorV2Derive L132-189 · IdAllocatorV2 L191-197 · deriveThreadFromProviderThread L204-225 · deriveProviderThread L235-252 · deriveReimportedProviderThread L254-259 · isDelegatedTaskThread L283-284 · derive L286-327 · layer L329-467 · layerWithLegacySubagentThreads L468-480
-- `McpProviderSessions.test.ts` (246)
-- `McpProviderSessions.ts` (508) — @effect-diagnostics nodeBuiltinImport:off -- Pure synchronous hashing keeps page matching bounded without a ru
-  KeptHtmlRender L28-36 · KeptToolResult L38-45 · T3ApprovalRequest L46-54 · KeptApprovalRequest L55-58 · ToolResultState L60-63 · hashToolInput L67-70 · McpProviderSessions L72-155 · PageInput L157-162 · layer L507
+- `IdAllocator.test.ts` (62)
+- `IdAllocator.ts` (489)
+  IdAllocatorV2Kind L35-55 · IdAllocatorV2Kind L56 · IdAllocatorV2AllocationError L58-69 · IdAllocatorV2Error L71 · IdAllocatorV2Error L72 · IdAllocatorV2Allocate L74-131 · IdAllocatorV2Derive L133-194 · IdAllocatorV2 L196-202 · deriveThreadFromProviderThread L209-230 · deriveProviderThread L240-257 · deriveReimportedProviderThread L259-264 · isDelegatedTaskThread L288-289 · derive L294-339 · layer L473-475 · layerWithLegacySubagentThreads L476-488
+- `McpProviderSessions.test.ts` (281)
+- `McpProviderSessions.ts` (579) — oxlint-disable effecttsgo/node-builtin-import -- Pure synchronous hashing keeps page matching bounded without 
+  KeptHtmlRender L36-44 · KeptToolResult L46-53 · T3ApprovalRequest L54-62 · KeptApprovalRequest L63-66 · ToolResultState L68-71 · hashToolInput L75-78 · StartupFailure L80 · McpProviderSessions L82-176 · PageInput L178-183 · ThreadStoreState L280-285 · layer L578
 - `ModelCatalog.test.ts` (94)
 - `ModelCatalog.ts` (127)
   ProviderCatalogModel L11-22 · ProviderCatalog L24-27 · ModelCatalog L29-38 · catalogServerModel L40-54 · CatalogMatching L56-58 · classifyCatalogModels L63-78 · applyCatalogDefault L80-110 · applyModelCatalog L112-126
-- `ProviderAdapter.ts` (954)
-  ProviderAdapterV2RuntimeWorkspace L52-62 · ProviderAdapterV2RuntimeWorkspace L63 · ProviderAdapterV2RuntimePolicy L65-77 · ProviderAdapterV2RuntimePolicy L78 · ProviderAdapterV2TurnMessage L80-88 · ProviderAdapterV2TurnMessage L89 · ProviderAdapterV2SessionStatus L91-98 · ProviderAdapterV2SessionStatus L99 · ProviderAdapterV2Event L101-252 · ProviderAdapterV2Event L253 · ProviderAdapterCapabilitiesError L255-265 · ProviderAdapterOpenSessionError L267-279 · ProviderAdapterCloseSessionError L281-292 · ProviderAdapterResumeThreadError L294-311 · ProviderAdapterThreadInUseError L312-328 · ProviderResumeUnsupportedError L329-336 · ProviderCompactionUnsupportedError L338-348 · ProviderAdapterEnsureThreadError L350-361 · ProviderAdapterReadThreadSnapshotError L363-374 · ProviderAdapterRollbackThreadError L376-388 · ProviderAdapterForkThreadError L390-401 · ProviderAdapterTurnStartError L403-418 · ProviderAdapterSteerRunUnsupportedError L420-430 · ProviderAdapterSteerDeclinedError L432-439 · ProviderAdapterSteerRunError L441-453 · ProviderAdapterInterruptError L455-469 · ProviderAdapterInterruptTimeoutError L470-482 · ProviderAdapterRuntimeRequestResponseError L484-495 · ProviderAdapterEventStreamError L497-514 · ProviderAdapterFailureReason L519 · +26 more
-- `ProviderContinuationRequests.ts` (59)
-  ProviderContinuationRequest L15-37 · ProviderContinuationRequests L38-43 · layer L45-58
+- `ProviderAdapter.ts` (1041)
+  ProviderAdapterV2RuntimeWorkspace L52-62 · ProviderAdapterV2RuntimeWorkspace L63 · ProviderAdapterV2RuntimePolicy L65-77 · ProviderAdapterV2RuntimePolicy L78 · ProviderAdapterV2TurnMessage L80-90 · ProviderAdapterV2TurnMessage L91 · ProviderAdapterV2SessionStatus L93-100 · ProviderAdapterV2SessionStatus L101 · ProviderAdapterV2Event L103-255 · ProviderAdapterV2Event L256 · ProviderAdapterCapabilitiesError L258-268 · ProviderAdapterOpenSessionError L270-282 · ProviderAdapterCloseSessionError L284-295 · ProviderAdapterResumeThreadError L297-314 · ProviderAdapterThreadInUseError L315-331 · ProviderResumeUnsupportedError L332-339 · ProviderCompactionUnsupportedError L341-351 · ProviderAdapterEnsureThreadError L353-364 · ProviderAdapterReadThreadSnapshotError L366-377 · ProviderAdapterRollbackThreadError L379-391 · ProviderAdapterForkThreadError L393-404 · ProviderAdapterTurnStartError L406-421 · ProviderAdapterSteerRunUnsupportedError L423-433 · ProviderAdapterSteerDeclinedError L435-442 · ProviderAdapterSteerRunError L444-456 · ProviderAdapterInterruptError L458-472 · ProviderAdapterInterruptTimeoutError L473-485 · ProviderAdapterRuntimeRequestResponseError L487-498 · ProviderAdapterEventStreamError L500-517 · ProviderAdapterFailureReason L522 · +27 more
+- `ProviderContinuationRequests.ts` (78)
+  ProviderContinuationRequest L16-36 · TrackedProviderContinuationRequest L38-43 · ProviderContinuationRequests L44-50 · layer L52-77
 - `ProviderEventLoggers.ts` (23)
   EventNdjsonLogger L5-9 · ProviderEventLoggers L11-17 · NoOpProviderEventLoggers L19-22
 - `ProviderHost.ts` (66)
@@ -32,8 +33,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProviderLatestVersions.test.ts` (82)
 - `ProviderLatestVersions.ts` (118)
   Entry L15-19 · ProviderLatestVersions L21-34 · make L36-115 · layer L117
-- `adapterDriver.ts` (38)
-  ProviderAdapterDriverCreateError L10-22 · ProviderAdapterDriver L24-35 · AnyProviderAdapterDriver L37
+- `adapterDriver.ts` (33)
+  ProviderAdapterDriverCreateError L10-22 · ProviderAdapterDriver L24-32
 - `attachmentPrompt.test.ts` (141)
 - `attachmentPrompt.ts` (239)
   SnapShotPromptAccessibilityNode L14-23 · SnapShotPromptAccessibility L25-37 · normalizedAccessibilityLabel L39-41 · isRedundantWindowButtonDescription L43-49 · isFullImageBounds L51-61 · compactAccessibilityNodeForPrompt L63-123 · accessibilityNodeHasBounds L125-127 · compactAccessibilityForPrompt L129-152 · isProviderNativeImageAttachment L154-158 · providerMessageTextWithAttachmentPaths L160-238
@@ -44,33 +45,34 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CollectedUint8StreamText L5-10 · decodeUtf8 L12-17 · CollectState L19-23 · CollectUint8StreamInput L25-28 · collectUint8StreamChunks L30-68 · collectUint8StreamText L70-84
 - `compatibility.ts` (24) — Rates a detected provider version against the host's compatibility policy.
   ProviderCompatibilityLookup L5-8 · noCompatibilityPolicy L10-12 · brokenVersionDetail L13-23
-- `driver.ts` (149) — Context tags are runtime singletons; drivers need multiple instances.
-  ProviderDriverMetadata L27-34 · ProviderWorkspaceSnapshot L36-42 · ProviderInstance L44-100 · ProviderContinuationIdentity L102-105 · defaultProviderContinuationIdentity L107-115 · ProviderDriverCreateInput L117-131 · ProviderDriver L132-143 · AnyProviderDriver L145 · ProviderUsageReaderEnv L147-148
+- `driver.ts` (153) — Context tags are runtime singletons; drivers need multiple instances.
+  ProviderDriverMetadata L27-34 · ProviderWorkspaceSnapshot L36-42 · ProviderInstance L44-104 · ProviderContinuationIdentity L106-109 · defaultProviderContinuationIdentity L111-119 · ProviderDriverCreateInput L121-135 · ProviderDriver L136-147 · AnyProviderDriver L149 · ProviderUsageReaderEnv L151-152
 - `errors.ts` (29)
   ProviderDriverError L4-16 · ProviderCredentialError L18-28
-- `failure.test.ts` (287)
-- `failure.ts` (465)
-  ContextHandoffBudgetError L23-30 · ContextHandoffBackgroundWorkError L32-39 · MAX_PROVIDER_FAILURE_MESSAGE_LENGTH L41 · providerProcessExitGuidance L80-86 · curatedCauseMessages L108-241 · processExitStatus L242-254 · knownProviderFailureMessage L255-257 · stringField L259-267 · redactUrl L269-282 · replaceUnsafeControlCharacters L284-298 · redactProviderFailureText L300-314 · boundedText L316-325 · makeProviderFailure L329-363 · makeProviderFailureTurnItem L365-410 · PROVIDER_RETRY_BUDGET_MS L411 · makeProviderRetryTurnItem L413-464
-- `handoffBudget.ts` (329)
-  DEFAULT_HANDOFF_TOKEN_CAP L15 · handoffTokenCapConfig L17-22 · latestNativeContextUsage L23-73 · contextUsageForHandoff L74-92 · attachmentTokenAllowance L94-104 · estimateTextTokens L105-107 · handoffByteCap L109-113 · handoffBudget L114-141 · limitCommandOutput L146-151 · historicalMessage L153-196 · renderHistoricalMessage L198-200 · historyResponseItems L202-219 · renderHistory L221-226 · historyCost L230-240 · selectHistory L245-316 · handoffCoverage L318-328
-- `instanceEnvironment.test.ts` (194)
+- `failure.test.ts` (305)
+- `failure.ts` (480)
+  ContextHandoffBudgetError L23-30 · ContextHandoffBackgroundWorkError L32-39 · MAX_PROVIDER_FAILURE_MESSAGE_LENGTH L41 · providerProcessExitGuidance L80-86 · curatedCauseMessages L112-253 · processExitStatus L254-266 · knownProviderFailureMessage L267-269 · stringField L271-279 · redactUrl L281-294 · replaceUnsafeControlCharacters L296-310 · redactProviderFailureText L312-326 · boundedText L330-340 · makeProviderFailure L344-378 · makeProviderFailureTurnItem L380-425 · PROVIDER_RETRY_BUDGET_MS L426 · makeProviderRetryTurnItem L428-479
+- `handoffBudget.ts` (344)
+  DEFAULT_HANDOFF_TOKEN_CAP L15 · handoffTokenCapConfig L17-22 · latestNativeContextUsage L23-73 · contextUsageForHandoff L74-92 · attachmentTokenAllowance L94-104 · estimateTextTokens L105-107 · handoffByteCap L109-113 · handoffBudget L114-141 · limitCommandOutput L146-151 · historicalMessage L153-196 · renderHistoricalMessage L198-211 · historyResponseItems L213-230 · renderHistory L232-240 · historyCost L244-254 · selectHistory L259-331 · handoffCoverage L333-343
+- `instanceEnvironment.test.ts` (236) — Effect's spawner extends the real process.env, so these cases set it and return what was there.
+  replaceServerEnv L16-235
 - `instanceEnvironment.ts` (72) — Appends the vendor CLI install folders after PATH's own entries, so a CLI T3 Code just installed
   withVendorCliInstallPath L14-40 · mergeProviderInstanceEnvironment L42-71
 - `instanceIdentity.ts` (22)
   withInstanceIdentity L6-21
-- `maintenance.ts` (44) — undefined defers to npm; null means the installer could not determine the latest version.
-  ProviderMaintenanceCapabilities L4-26 · ProviderMaintenanceManagedAction L28-34 · ProviderMaintenanceCommandAction L36-43
-- `maintenanceResolver.test.ts` (1372) — @effect-diagnostics nodeBuiltinImport:off
-  writeExecutable L99-103 · linkIntoPackage L105-112 · stdoutSpawner L118-147 · MiseLatestAnswer L149-151 · miseSpawner L152-216 · miseFixture L217-276 · linkShim L277-1371
-- `maintenanceResolver.ts` (1649) — @effect-diagnostics nodeBuiltinImport:off -- Synchronous hashing keeps env values out of cache keys.
-  ProviderMaintenanceResolutionContext L71-77 · ProviderMaintenanceResolverServices L79-82 · ProviderMaintenanceCapabilitiesResolver L84-88 · PackageManagedProviderMaintenanceDefinition L90-104 · MiseProviderTool L106-110 · nonEmptyString L116-118 · quoteShellWord L120-126 · quoteUpdateExecutable L128-132 · makeProviderMaintenanceCapabilities L134-169 · makeTargetedProviderUpdateAction L171-203 · resolveLatestProviderUpdateAction L204-211 · makeManualOnlyProviderMaintenanceCapabilities L213-234 · normalizeCommandPath L236-244 · isVitePlusGlobalCommandPath L245-249 · isBunGlobalCommandPath L251-253 · isYarnGlobalCommandPath L255-262 · isMiseCommandPath L263-292 · isMiseExecutablePath L293-297 · isNixStoreCommandPath L298-300 · isWinGetClaudeCommandPath L305-307 · isChocolateyClaudeCommandPath L314-326 · parseChocolateyLatestVersion L327-333 · isPnpmGlobalCommandPath L335-344 · npmGlobalPrefixFromCommandPath L346-363 · HomebrewOwnership L367-371 · homebrewOwnershipFromCommandPath L373-385 · parseHomebrewLatestVersion L400-414 · NpmGlobalLatestVersions L516 · parseNpmPackVersion L620-626 · parseBunOutdatedLatestVersion L664-674 · +18 more
+- `maintenance.ts` (52) — undefined defers to npm; null means the installer could not determine the latest version.
+  ProviderMaintenanceCapabilities L4-34 · ProviderMaintenanceManagedAction L36-42 · ProviderMaintenanceCommandAction L44-51
+- `maintenanceResolver.test.ts` (1532) — oxlint-disable effecttsgo/node-builtin-import -- lays out fake install trees with symlinks and executable bits
+  writeExecutable L99-103 · linkIntoPackage L105-112 · stdoutSpawner L118-147 · MiseLatestAnswer L149-151 · miseSpawner L152-216 · miseFixture L217-276 · linkShim L277-1531
+- `maintenanceResolver.ts` (1720) — oxlint-disable effecttsgo/node-builtin-import -- Synchronous hashing keeps env values out of cache keys.
+  ProviderMaintenanceResolutionContext L75-81 · ProviderMaintenanceResolverServices L83-86 · ProviderMaintenanceCapabilitiesResolver L88-92 · PackageManagedProviderMaintenanceDefinition L94-108 · MiseProviderTool L110-114 · nonEmptyString L120-122 · quoteShellWord L124-130 · quoteUpdateExecutable L132-136 · makeProviderMaintenanceCapabilities L138-173 · makeTargetedProviderUpdateAction L175-207 · resolveLatestProviderUpdateAction L208-215 · makeManualOnlyProviderMaintenanceCapabilities L217-238 · normalizeCommandPath L240-248 · isVitePlusGlobalCommandPath L249-253 · isBunGlobalCommandPath L255-257 · isYarnGlobalCommandPath L259-266 · isMiseCommandPath L267-296 · isMiseExecutablePath L297-301 · isNixStoreCommandPath L302-304 · isWinGetClaudeCommandPath L309-311 · isChocolateyClaudeCommandPath L318-330 · parseChocolateyLatestVersion L331-337 · isPnpmGlobalCommandPath L339-348 · npmGlobalPrefixFromCommandPath L350-367 · HOMEBREW_UPDATE_LOCK_KEY L370 · HomebrewOwnership L372-376 · homebrewOwnershipFromCommandPath L378-390 · parseHomebrewLatestVersion L405-419 · NpmGlobalLatestVersions L528 · parseNpmPackVersion L632-638 · +20 more
 - `managedProvider.test.ts` (1128)
   TestSettings L34-36 · layerProviderHost L100-128
 - `managedProvider.ts` (761)
   ProviderSnapshotState L31-39 · withUsageLimits L41-53 · keepKnownLatestVersion L54-65 · DeferringFailedCheck L75-77 · UsageLimitsProbeResult L79-88 · unpackUsageLimitsProbe L90-95 · makeManagedServerProvider L97-760
 - `mcpSession.test.ts` (25)
-- `mcpSession.ts` (92) — Sent by MCP clients that cannot defer tools themselves. `"deferred"` lists a core set plus
-  MCP_TOOL_EXPOSURE_HEADER L15-16 · MCP_DIRECT_TOOLS_HEADER L17 · CODEX_DIRECT_ONLY_T3_TOOLS L18 · CODEX_DIRECT_ONLY_T3_TOOL_SET L19-21 · McpToolExposureMode L23 · parseMcpToolExposureMode L25-36 · McpProviderSessionTools L37-47 · EMPTY_MCP_PROVIDER_SESSION_TOOLS L49-53 · McpProviderSessionConfig L55-75 · withAgentDeviceEnvironment L77-91
+- `mcpSession.ts` (98) — Sent by MCP clients that cannot defer tools themselves. `"deferred"` lists a core set plus
+  MCP_TOOL_EXPOSURE_HEADER L16-17 · MCP_DIRECT_TOOLS_HEADER L18 · CODEX_DIRECT_ONLY_T3_TOOLS L19 · CODEX_DIRECT_ONLY_T3_TOOL_SET L20-22 · McpToolExposureMode L24 · parseMcpToolExposureMode L26-37 · McpProviderSessionTools L38-50 · EMPTY_MCP_PROVIDER_SESSION_TOOLS L52-56 · McpProviderSessionConfig L58-81 · withAgentDeviceEnvironment L83-97
 - `mcpToolPresentation.test.ts` (19)
 - `mcpToolPresentation.ts` (71)
   normalizeMcpText L4-8 · normalizeMcpHttpUrl L10-20 · mcpToolPresentation L22-70
@@ -80,16 +82,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `notification.ts` (256)
   NotificationOutcome L10 · BackgroundWork L12-19 · BackgroundWorkReport L21 · reportLabel L25-36 · outcomeVerb L45-57 · combinedOutcome L59-66 · exitSuffix L68-72 · namedReport L74-79 · groupVerb L83-94 · joinNames L96-99 · reportsSummary L101-134 · reportsSource L136-151 · backgroundWorkNotification L153-155 · backgroundWorkNotification L156-158 · backgroundWorkNotification L159-172 · delegatedTaskReport L174-191 · delegatedCompletionNotification L193-229 · notificationTurnItem L231-255
 - `orchestrationInstructions.test.ts` (129)
-- `orchestrationInstructions.ts` (171) — Codex truncates entries over 4,000 bytes; keep each section self-contained and below that limit.
-  t3CodeOrchestrationSections L5-31 · T3_CODE_ORCHESTRATION_INSTRUCTIONS L33-36 · T3_CODE_BROWSER_TOOL_INSTRUCTIONS L38-43 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS L57-59 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS_WITH_TOOL_SEARCH L60-62 · T3AcpInstructionState L79-87 · t3AcpPromptWithInstructions L88-121 · prependT3OrchestrationInstructions L128-132 · t3OrchestrationPrompt L133-162 · t3OrchestrationSystemPrompt L164-170
-- `pathExpansion.ts` (19) — @effect-diagnostics nodeBuiltinImport:off
+- `orchestrationInstructions.ts` (179) — In the evals only an OpenAI model (GPT-6 Luna) edited files when asked to restyle T3 Code, so
+  t3CodeOrchestrationSections L10-39 · T3_CODE_ORCHESTRATION_INSTRUCTIONS L41-44 · T3_CODE_BROWSER_TOOL_INSTRUCTIONS L46-51 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS L65-67 · T3_CODE_DEVICE_TOOL_INSTRUCTIONS_WITH_TOOL_SEARCH L68-70 · T3AcpInstructionState L87-95 · t3AcpPromptWithInstructions L96-129 · prependT3OrchestrationInstructions L136-140 · t3OrchestrationPrompt L141-170 · t3OrchestrationSystemPrompt L172-178
+- `pathExpansion.ts` (19) — oxlint-disable effecttsgo/node-builtin-import -- pure synchronous ~/ expansion with no Effect context to yield
   expandHomePath L5-12 · expandHomeVariable L16-18
-- `processGroup.test.ts` (44) — @effect-diagnostics nodeBuiltinImport:off
+- `processGroup.test.ts` (44) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real shell process group for the helper to signal
 - `processGroup.ts` (10) — `kill(0)` signals this server's group; `kill(-1)` signals every process the user owns.
   signalProcessGroup L2-9
 - `providerAuthFlow.test.ts` (428)
-- `providerAuthFlow.ts` (546)
-  ProviderAuthFlowContext L26-37 · Flow L41-51 · make L53-545
+- `providerAuthFlow.ts` (545)
+  ProviderAuthFlowContext L26-37 · Flow L41-51 · make L53-544
 - `randomUuid.ts` (14)
   randomUuidV4 L4-13
 - `runtimeInstructions.test.ts` (90)
@@ -104,23 +106,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isWindowsCommandNotFound L35-43 · DEFAULT_TIMEOUT_MS L45 · AUTH_PROBE_TIMEOUT_MS L46 · resolveProviderProbeTimeoutMs L48-59 · COMPACT_SLASH_COMMAND L61-64 · CommandResult L66-70 · ProviderCommandNotFoundError L72-84 · ProviderProbeOutputLimitError L88-98 · ProviderProbeResult L100-107 · ServerProviderPresentation L109-116 · ServerProviderDraft L118 · nonEmptyTrimmed L120-124 · isCommandMissingCause L126-135 · providerProbeEnvironment L136-141 · withProbeForceKill L145-153 · spawnAndCollect L155-189 · parseGenericCliVersion L191-197 · parseCliVersionResult L198-203 · providerModelsFromSettings L205-239 · buildSelectOptionDescriptor L241-273 · buildBooleanOptionDescriptor L275-288 · buildServerProvider L290-341 · collectStreamAsString L343-347
 - `snapshotSettings.ts` (47)
   ProviderSnapshotSettings L8-11 · makeProviderSnapshotSettings L13-21 · haveProviderSnapshotSettingsChanged L23-28 · makeProviderSnapshotSettingsSource L30-46
-- `subagentProjection.ts` (650)
-  trimmed L30-33 · subagentThreadTitle L35-52 · makeSubagentChildThread L54-106 · makeSubagentConversationArtifacts L108-184 · withExecutedModelNote L185-195 · PROVIDER_STOP_REASON_SIGNAL L196-198 · SUBAGENT_RESULT_TURN_ITEM_TYPES L199-206 · subagentStopNotice L207-227 · withStopNotice L229-236 · MonitorNotice L238-244 · monitorUpdateRunIds L245-270 · delegatedTaskReportRuns L271-300 · subagentResultForRun L301-323 · resultOfRun L325-396 · subagentHoldsCompletion L398-415 · delegatedTaskProgress L416-472 · writtenIds L474-479 · endOrphanedNativeSubagent L481-557 · endRunlessRootTurns L559-649
+- `subagentProjection.ts` (663)
+  trimmed L30-33 · subagentThreadTitle L35-52 · makeSubagentChildThread L54-107 · makeSubagentConversationArtifacts L109-183 · reportsRequestedModel L188-197 · withExecutedModelNote L198-208 · PROVIDER_STOP_REASON_SIGNAL L209-211 · SUBAGENT_RESULT_TURN_ITEM_TYPES L212-219 · subagentStopNotice L220-240 · withStopNotice L242-249 · MonitorNotice L251-257 · monitorUpdateRunIds L258-283 · delegatedTaskReportRuns L284-313 · subagentResultForRun L314-336 · resultOfRun L338-409 · subagentHoldsCompletion L411-428 · delegatedTaskProgress L429-485 · writtenIds L487-492 · endOrphanedNativeSubagent L494-570 · endRunlessRootTurns L572-662
 - `textGeneration.ts` (149)
   CommitMessageGenerationInput L15-24 · CommitMessageGenerationResult L26-30 · PrContentGenerationInput L32-45 · PrContentGenerationResult L47-50 · BranchNameGenerationInput L52-61 · BranchNameGenerationResult L63-65 · ThreadTitleGenerationInput L67-78 · ThreadTitleGenerationResult L80-83 · ReviewGuideStackLayer L85-90 · ReviewGuideGenerationInput L92-107 · ReviewGuideGenerationResult L109-112 · TranscriptionPostProcessingInput L114-118 · TranscriptionPostProcessingResult L120-122 · ProviderTextGeneration L124-148
-- `textGenerationOperations.ts` (245)
-  TranscriptionPostProcessingOutput L23 · Operation L25 · Request L27-44 · investigationUnsupported L48-52 · Runner L54-56 · withoutInvestigation L58-63 · timeoutResponse L65-83 · decodeJsonReply L85-101 · generatedThreadTitle L103-114 · fromRunner L116-244
+- `textGenerationOperations.test.ts` (42)
+- `textGenerationOperations.ts` (256)
+  TranscriptionPostProcessingOutput L23-26 · Operation L30 · Request L32-49 · investigationUnsupported L53-57 · Runner L59-61 · withoutInvestigation L63-68 · timeoutResponse L70-88 · decodeJsonReply L90-106 · generatedThreadTitle L108-119 · fromRunner L121-255
 - `textGenerationPolicy.ts` (19)
   TextGenerationPolicyKind L3-8 · TextGenerationPolicyKind L9 · TextGenerationPolicy L11-17 · TextGenerationPolicy L18
 - `textGenerationPrompts.test.ts` (45)
 - `textGenerationPrompts.ts` (554)
   policyInstruction L12-18 · CommitMessagePromptInput L20-26 · buildCommitMessagePrompt L28-72 · PrContentPromptInput L74-86 · ChangeProducer L87-90 · buildPrContentPrompt L92-177 · ReviewGuidePromptInput L179-188 · reviewGuideStack L190-213 · reviewGuidePreferences L215-226 · buildReviewGuidePrompt L228-306 · BranchNamePromptInput L308-313 · PromptFromMessageInput L315-322 · buildPromptFromMessage L324-348 · buildBranchNamePrompt L350-386 · ThreadTitlePromptInput L388-398 · ThreadTitleForkSource L399-404 · avoidRule L405-410 · lengthRule L412-418 · initialThreadTitlePrompt L419-450 · regenerateThreadTitlePrompt L452-491 · preserveMessageEnd L493-502 · forkSourceSection L504-511 · threadTitlePromptSuffix L513-532 · buildThreadTitlePrompt L534-553
-- `textGenerationUtils.test.ts` (13)
-- `textGenerationUtils.ts` (129)
-  toJsonSchemaObject L10-18 · limitSection L20-26 · sanitizeCommitSubject L28-47 · sanitizePrTitle L49-55 · sanitizeThreadTitle L59-86 · cliLabel L88-91 · normalizeCliError L93-128
-- `threadTitleContext.test.ts` (45)
-- `threadTitleContext.ts` (108)
-  ThreadTitleMessage L5-9 · limitTitleMessage L16-28 · formatThreadTitleContext L30-107
+- `textGenerationUtils.test.ts` (18)
+- `textGenerationUtils.ts` (126)
+  toJsonSchemaObject L10-18 · limitSection L20-26 · sliceWholeGraphemes L30-37 · sanitizeCommitSubject L39-50 · sanitizePrTitle L52-58 · sanitizeThreadTitle L62-83 · cliLabel L85-88 · normalizeCliError L90-125
+- `threadTitleContext.test.ts` (81)
+- `threadTitleContext.ts` (127)
+  ThreadTitleMessage L10-16 · limitTitleMessage L28-40 · formatThreadTitleContext L42-126
 - `usage.ts` (156)
   UsageSpeed L12 · UsageRecord L14-29 · EMPTY_TOTALS L31-37 · totalTokens L39-47 · tokenCount L49-51 · parseTimestampMs L53-57 · SelectedFields L59 · TranscriptUsageFormat L61-80 · ProviderUsageInstance L82-88 · ProviderUsageScan L90-100 · ProviderUsageScanInput L102-114 · ProviderUsageRateModel L116-122 · ProviderUsageReader L124-155
 - `usageLimits.test.ts` (115)

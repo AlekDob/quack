@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/cloud/
 - `config.ts` (5) — Production T3 Connect public configuration, the same values the store builds embed.
   CLERK_PUBLISHABLE_KEY L2 · CLERK_RELAY_JWT_TEMPLATE L3 · RELAY_URL L4
-- `dpop.test.ts` (93) — @effect-diagnostics nodeBuiltinImport:off - node:crypto stands in for CryptoKit.
+- `dpop.test.ts` (93) — oxlint-disable effecttsgo/node-builtin-import -- node:crypto stands in for CryptoKit.
   FakeNative L16-92
 - `dpop.ts` (140)
   CloudDpopError L11-14 · DpopPrivateJwk L26 · DpopPublicJwk L27 · DPOP_PROOF_KEY_STORAGE_KEY L34-36 · DpopNative L37-45 · coordinateBytes L47-53 · uncompressedPublicKey L55-61 · publicJwkFromPoint L63-73 · makeLoadOrCreateProofKey L115-139

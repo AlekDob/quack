@@ -10,9 +10,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Manager.metadata.test.ts` (114)
 - `Manager.startup.test.ts` (131)
   fakePtyProcess L24-130
-- `Manager.test.ts` (3177)
-  FakePtyProcess L86-153 · FakePtyAdapter L155-199 · GatedPtyAdapter L218-235 · openInput L237-246 · CreateManagerOptions L253-280 · ManagerFixture L282-288 · retainedHistory L361-3176
-- `Manager.ts` (4989) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto digest is effectful; a sync hash keeps 
+- `Manager.test.ts` (3199)
+  FakePtyProcess L86-153 · FakePtyAdapter L155-199 · GatedPtyAdapter L218-235 · openInput L237-246 · CreateManagerOptions L253-281 · ManagerFixture L283-289 · retainedHistory L365-3198
+- `Manager.ts` (5010) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto digest is effectful; a sync hash ke
   TerminalSubprocessCheckError L159-179 · TerminalProcessSignalError L181-192 · TerminalCwdRecovery L194-196 · TerminalManager L198-287 · TerminalSubprocessInspectResult L289-293 · TerminalSubprocessInspector L295-300 · ShellCandidate L321-324 · TerminalStartInput L326-331 · TerminalOutputDeltaEntry L333-338 · TerminalSessionState L340-380 · TerminalGrid L382-387 · TerminalViewer L388-396 · PersistHistoryRequest L398-401 · PendingProcessEvent L403-405 · DrainProcessEventAction L407-425 · TerminalManagerState L427-430 · TerminalMetadataChange L432-436 · truncateTerminalWireLabel L438-441 · normalizeChildCommandName L443-458 · terminalWireLabel L460-468 · snapshot L470-493 · incrementalSnapshotHistory L495-545 · snapshotForAttach L547-585 · summary L587-601 · shouldPublishTerminalMetadataEvent L603-617 · terminalEventToAttachEvent L619-635 · isDuplicateAttachSnapshotEvent L637-647 · advanceEventSequence L649-657 · recordOmittedQueries L659-669 · DeliveredOutput L670-673 · +59 more
 - `NodePtyAdapter.test.ts` (258)
   makeNativeProcess L17-44 · preparePendingProcess L48-56

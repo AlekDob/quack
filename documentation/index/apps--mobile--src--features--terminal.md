@@ -16,9 +16,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TerminalHeader L98-223 · TerminalClipboardReadError L235-242 · TerminalToolbarAction L244-252 · firstRouteParam L254-257 · inferHostPlatform L259-278 · pickRunningTerminalSessionForBootstrap L280-294 · ThreadTerminalRouteScreenProps L296-300 · ThreadSelection L302 · useTerminalAccess L304-321 · ThreadTerminalRouteScreen L323-386 · readLiveTerminalSessions L388-405 · ThreadTerminal L407-1164
 - `nativeTerminalModule.ts` (127)
   ExpoGlobalWithViewConfig L9-13 · TerminalInputEvent L15-17 · TerminalPasteEvent L19-21 · TerminalResizeEvent L23-26 · NativeTerminalSurfaceProps L28-51 · NativeTerminalSurfaceHandle L53-57 · getExpoViewConfig L62-66 · resolveNativeTerminalSurfaceView L68-97 · getNativeTerminalHardwareKeyRevision L99-111 · hasNativeTerminalSurface L113-115 · supportsNativeTerminalOutput L117-126
-- `terminalInput.test.ts` (58)
-- `terminalInput.ts` (71)
-  PendingModifier L3 · HostPlatform L4 · ModifiedTerminalInput L6-8 · applyCtrlModifier L12-34 · resolveModifiedTerminalInput L35-59 · encodeTerminalPaste L60-64 · hostPlatformFromOs L65-70
 - `terminalKeyboardShowing.ts` (41) — The accessory leaves on willHide, before `useKeyboardState` sees didHide. Android
   subscribeKeyboardShowing L32-39 · getKeyboardShowEpoch L40
 - `terminalLaunchContext.test.ts` (52)
@@ -32,10 +29,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   append L11-45
 - `terminalOutputWriter.ts` (57) — One writer per mounted native view; intermediate snapshots can be coalesced safely.
   createTerminalOutputWriter L8-56
-- `terminalPaste.test.ts` (74)
-  deferred L6-73
-- `terminalPaste.ts` (106)
-  WriteChunk L9 · TerminalPasteInput L11-15 · TerminalPasteSession L17-23 · createTerminalPasteSession L25-105
 - `terminalPreferences.ts` (13)
   DEFAULT_TERMINAL_FONT_SIZE L1 · TERMINAL_FONT_SIZE_STEP L2 · MIN_TERMINAL_FONT_SIZE L3 · MAX_TERMINAL_FONT_SIZE L4 · normalizeTerminalFontSize L6-12
 - `terminalTheme.ts` (131)

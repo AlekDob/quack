@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReadAloudBar L42-65 · ReadAloudBarControls L67-187 · BarButton L189-209
 - `ReadAloudButton.tsx` (78) — The block and word being read in message `id` (the button's id), as markdown ranges of the
   useReadAloudHighlight L14-21 · alertReadAloudError L22-25 · ReadAloudButton L27-77
-- `ReadAloudMarkdownText.tsx` (131)
-  locator L35-47 · ReadAloudMarkdownText L48-130
+- `ReadAloudMarkdownText.tsx` (137)
+  locator L35-47 · ReadAloudMarkdownText L48-136
 - `playback.test.ts` (302)
 - `playback.ts` (265)
   pauseInBackground L24-28 · watchForeground L30-35 · systemPlayback L37-115 · warmReadAloud L123-129 · prepareReadAloudMath L130-146 · readAloudController L148-264

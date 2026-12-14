@@ -35,7 +35,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   provider L27-43 · presentations L44-182
 - `subscriptionUsageSnapshot.ts` (361)
   SubscriptionUsageText L21-37 · WidgetLimitAccount L39-48 · SubscriptionUsageSnapshot L50-71 · WIDGET_REFRESH_INTERVAL L73 · createWidgetRefresher L75-100 · accountName L101-108 · clockLabel L110-118 · widgetAccounts L120-158 · subscriptionUsageText L170-212 · subscriptionUsageProps L214-301 · buildSubscriptionUsageSnapshot L303-338 · subscriptionUsageTimeline L340-360
-- `subscriptionUsageWidgetGate.test.ts` (339)
+- `subscriptionUsageWidgetGate.test.ts` (298)
 - `subscriptionUsageWidgetGate.ts` (202)
   WidgetPresenceTracker L3-7 · WidgetInstallationProbe L9-20 · resolveSubscriptionUsageWidgetInstalled L21-42 · createWidgetPresenceTracker L44-79 · GatedSubscriptionUsageRefreshDeps L81-97 · installGatedSubscriptionUsageRefresh L98-201
 - `subscriptionUsageWidgetPresence.ts` (66)

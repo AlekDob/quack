@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/routes/
-- `__root.tsx` (441)
-  Route L71-122 · RootRouteNotFoundView L124-143 · RootRouteView L145-159 · RootRouteBranch L161-260 · RootRouteErrorView L262-307 · CopyErrorButton L309-325 · errorMessage L327-337 · errorDetails L339-354 · errorReport L359-373 · EventRouter L375-440
+- `__root.tsx` (447)
+  Route L76-132 · RootRouteNotFoundView L134-153 · RootRouteView L155-169 · RootRouteBranch L171-266 · RootRouteErrorView L268-313 · CopyErrorButton L315-331 · errorMessage L333-343 · errorDetails L345-360 · errorReport L365-379 · EventRouter L381-446
 - `_chat.$environmentId.$threadId.tsx` (5) — _chat owns ChatView; omitting component avoids fetching an empty code-split chunk on entry.
   Route L4
 - `_chat.draft.$draftId.tsx` (5) — _chat owns ChatView; omitting component avoids fetching an empty code-split chunk on entry.
@@ -18,7 +18,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L6-9
 - `_chat.linked.$viaEnvironmentId.$linkedEnvironmentId.$linkedThreadId.tsx` (41) — A thread on a linked environment this client is not connected to, read through `viaEnvironmentId`.
   Route L12-40
-- `_chat.new.tsx` (35) — The query is read raw: the router's own search parsing turns `prompt=123` into a number.
+- `_chat.new.tsx` (35)
   NewThreadLinkRoute L10-30 · Route L32-34
 - `_chat.notes.tsx` (10)
   Route L6-9
@@ -80,8 +80,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L4-6
 - `_chat.settings.tools.tsx` (5)
   Route L4
-- `_chat.settings.tsx` (232)
-  RestoreDeviceDefaultsButton L32-47 · SettingsScopeBoundary L49-142 · SettingsContentLayout L144-183 · SettingsRouteLayout L185-218 · Route L220-231
+- `_chat.settings.tsx` (226)
+  RestoreDeviceDefaultsButton L32-47 · SettingsScopeBoundary L49-142 · SettingsContentLayout L144-183 · SettingsRouteLayout L185-218 · Route L220-225
 - `_chat.settings.voice.tsx` (8)
   Route L5-7
 - `_chat.settings.worktrees.tsx` (7)
@@ -108,5 +108,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L3-17
 - `threads.$environmentId.$threadId.tsx` (10) — A copied thread link. On the hosted app its chooser shows first; this opens the thread after it.
   Route L4-9
-- `welcome.tsx` (79)
-  Route L15-27 · WelcomeRouteView L29-78
+- `welcome.tsx` (83)
+  Route L16-28 · WelcomeRouteView L30-82

@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/shell/
-- `DesktopShellEnvironment.test.ts` (959) — @effect-diagnostics nodeBuiltinImport:off -- The process fixture runs real shell commands with isolated config
-  envOutput L40-48 · makeProcess L50-66 · makeSlowProcess L68-90 · withProcessEnv L92-108 · runShellEnvironment L110-958
-- `DesktopShellEnvironment.ts` (956)
-  EnvironmentPatch L32 · ProbeBudget L34-39 · ShellEnvironmentConfig L41-45 · WindowsProbeOptions L47-49 · DesktopShellEnvironmentProbe L57 · DesktopShellEnvironmentCommandError L65-75 · DesktopShellEnvironmentCommandTimeoutError L77-87 · DesktopShellEnvironment L89-101 · ShellDiscovery L687-690 · make L743-953 · layer L955
+- `DesktopShellEnvironment.test.ts` (959)
+  envOutput L39-47 · makeProcess L49-65 · makeSlowProcess L67-89 · withProcessEnv L91-107 · runShellEnvironment L109-958
+- `DesktopShellEnvironment.ts` (940)
+  EnvironmentPatch L32 · ProbeBudget L34-39 · ShellEnvironmentConfig L41-45 · WindowsProbeOptions L47-49 · DesktopShellEnvironmentProbe L57 · DesktopShellEnvironmentCommandError L65-75 · DesktopShellEnvironmentCommandTimeoutError L77-87 · DesktopShellEnvironment L89-101 · ShellDiscovery L671-674 · make L727-937 · layer L939

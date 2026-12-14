@@ -6,26 +6,26 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/review/
-- `ReviewCommentCard.tsx` (248)
-  ReviewCommentColors L26-33 · useReviewCommentColors L35-46 · ReviewCommentCard L48-247
-- `ReviewCommentComposerSheet.tsx` (307)
-  ReviewCommentComposerSheetProps L39-42 · ReviewCommentComposerSheet L44-306
-- `ReviewSheet.tsx` (896)
-  ReviewHeader L64-192 · ReviewSelectionActionBar L207-268 · ReviewNavigatorFile L270-275 · ReviewFileNavigatorHandle L317-319 · ReviewFileNavigatorProps L321-326 · ReviewFileNavigator L328-401 · ReviewSheetProps L403-406 · ReviewSheet L408-895
+- `ReviewCommentCard.tsx` (259)
+  ReviewCommentColors L31-38 · useReviewCommentColors L40-51 · ReviewCommentCard L53-258
+- `ReviewCommentComposerSheet.tsx` (348)
+  ReviewCommentComposerSheetProps L41-44 · ReviewCommentComposerSheet L46-347
+- `ReviewSheet.tsx` (999)
+  ReviewHeader L75-203 · ReviewSelectionActionBar L218-348 · ReviewNavigatorFile L350-355 · ReviewFileNavigatorHandle L397-399 · ReviewFileNavigatorProps L401-406 · ReviewFileNavigator L408-481 · ReviewSheetProps L483-486 · ReviewSheet L488-998
 - `highlightReviewSelectedLines.ts` (112)
   applyWordAltDiffHighlightsToSelectedLines L7-79 · highlightReviewSelectedLines L81-111
 - `nativeReviewDiffAdapter.test.ts` (285)
   makeComment L23-35 · filesPatch L37-284
-- `nativeReviewDiffAdapter.ts` (684)
-  NATIVE_REVIEW_DIFF_CONTENT_WIDTH L36 · buildNativeReviewSnippetRows L38-57 · reviewCommentDiffText L59-61 · buildReviewCommentPatch L63-83 · opaqueNativeHexColor L85-104 · createNativeReviewDiffStyle L106-145 · NativeReviewDiffData L147-154 · NativeReviewDiffCommentTarget L156-160 · BuildNativeReviewDiffDataInput L162-165 · CachedNativeReviewDiffData L167-171 · PreparedNativeReviewFileRows L173-186 · PreparedNativeReviewDiffData L188-190 · buildReviewCommentsCacheKey L195-213 · createNativeReviewDiffTheme L215-267 · mapChangeType L269-281 · createNoticeRow L283-290 · noticeRowsForFile L292-324 · trimWordDiffRanges L326-346 · nonWhitespaceLength L348-350 · shouldUseWordDiffRanges L352-370 · addNativeWordDiffRanges L372-418 · mapLineRow L420-436 · prepareFileRows L438-509 · insertFileComments L511-558 · prepareNativeReviewDiffData L560-606 · pickCommentedFile L607-618 · buildCommentedNativeReviewDiffData L620-655 · buildNativeReviewDiffData L657-659 · buildNativeReviewDiffData L660 · buildNativeReviewDiffData L661-667 · +1 more
+- `nativeReviewDiffAdapter.ts` (693)
+  NATIVE_REVIEW_DIFF_CONTENT_WIDTH L37 · buildNativeReviewSnippetRows L39-66 · reviewCommentDiffText L68-70 · buildReviewCommentPatch L72-92 · opaqueNativeHexColor L94-113 · createNativeReviewDiffStyle L115-154 · NativeReviewDiffData L156-163 · NativeReviewDiffCommentTarget L165-169 · BuildNativeReviewDiffDataInput L171-174 · CachedNativeReviewDiffData L176-180 · PreparedNativeReviewFileRows L182-195 · PreparedNativeReviewDiffData L197-199 · buildReviewCommentsCacheKey L204-222 · createNativeReviewDiffTheme L224-276 · mapChangeType L278-290 · createNoticeRow L292-299 · noticeRowsForFile L301-333 · trimWordDiffRanges L335-355 · nonWhitespaceLength L357-359 · shouldUseWordDiffRanges L361-379 · addNativeWordDiffRanges L381-427 · mapLineRow L429-445 · prepareFileRows L447-518 · insertFileComments L520-567 · prepareNativeReviewDiffData L569-615 · pickCommentedFile L616-627 · buildCommentedNativeReviewDiffData L629-664 · buildNativeReviewDiffData L666-668 · buildNativeReviewDiffData L669 · buildNativeReviewDiffData L670-676 · +1 more
 - `review-section-menu.ts` (22)
   ReviewSectionMenu L3-8 · buildReviewSectionMenu L10-21
 - `reviewAvailability.ts` (20)
   resolveReviewAvailability L1-19
-- `reviewCommentSelection.test.ts` (184)
-  makeTarget L17-183
-- `reviewCommentSelection.ts` (439)
-  ReviewCommentTarget L29 · ReviewInlineComment L31-42 · ReviewCommentMessageSegment L44-55 · PendingReviewCommentRange L56-64 · ReviewCommentSelectionScope L65-69 · ReviewCommentSelection L71-75 · setSelection L84-87 · subscribeReviewCommentSelection L89-94 · getReviewCommentSelection L96-98 · nextReviewSheetId L103-106 · reviewCommentSelectionScope L108-116 · isSameScope L118-123 · setReviewCommentTarget L125-135 · completeReviewCommentRange L136-145 · startReviewCommentRange L147-152 · clearReviewCommentTarget L154-158 · selectReviewCommentSelection L159-164 · useReviewCommentSelection L166-177 · useReviewCommentTarget L179-185 · unescapeReviewCommentAttribute L187-193 · readReviewCommentAttributes L195-201 · readNonNegativeInteger L203-208 · extractReviewCommentBody L210-225 · reviewCommentRangeText L226-237 · reviewCommentChipLabel L238-246 · parseReviewInlineComment L248-280 · reviewCommentComposerDraft L285-291 · parseReviewInlineComments L292-354 · relocateDraftReviewComments L355-382 · parseReviewCommentMessageSegments L384-438
+- `reviewCommentSelection.test.ts` (242)
+  makeTarget L22-241
+- `reviewCommentSelection.ts` (462)
+  ReviewCommentTarget L30 · ReviewInlineComment L32-43 · ReviewCommentMessageSegment L45-56 · PendingReviewCommentRange L57-65 · ReviewCommentSelectionScope L66-70 · ReviewCommentSelection L72-76 · setSelection L85-88 · subscribeReviewCommentSelection L90-95 · getReviewCommentSelection L97-99 · nextReviewSheetId L104-107 · reviewCommentSelectionScope L109-117 · isSameScope L119-124 · setReviewCommentTarget L126-136 · completeReviewCommentRange L137-146 · startReviewCommentRange L148-155 · selectReviewCommentAnchor L156-162 · clearReviewCommentTarget L164-168 · selectReviewCommentSelection L169-174 · useReviewCommentSelection L176-187 · useReviewCommentTarget L189-195 · unescapeReviewCommentAttribute L197-203 · readReviewCommentAttributes L205-211 · readNonNegativeInteger L213-218 · extractReviewCommentBody L220-235 · reviewCommentRangeText L236-245 · reviewCommentSectionText L254-261 · reviewCommentChipLabel L262-270 · parseReviewInlineComment L272-304 · reviewCommentComposerDraft L309-314 · parseReviewInlineComments L315-377 · +2 more
 - `reviewDiffBridgeKeys.ts` (33)
   hashReviewDiffKey L3-14 · buildNativeReviewTokensResetKey L16-32
 - `reviewDiffHighlightScheduler.ts` (58)
@@ -38,10 +38,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   getReviewFileExpansionKeys L9-18 · getExpandedReviewFileKeys L20-27 · getValidReviewFileIds L29-39 · getValidExplicitReviewFileIds L41-50 · toggleReviewFileId L52-54 · removeReviewFileId L56-60 · withStoredOutsideView L61-70 · useReviewFileVisibility L72-167
 - `reviewHighlightedToken.types.ts` (7)
   ReviewHighlightedToken L1-6
-- `reviewModel.test.ts` (321)
-  makeSection L13-320
-- `reviewModel.ts` (821)
-  ReviewSectionKind L14 · ReviewGitSectionKind L15 · ReviewGitSource L16 · ReviewRepositoryGroup L27-31 · ReviewSectionItem L33-47 · ReviewRenderableHunkRow L49-54 · ReviewRenderableLineRow L56-72 · ReviewRenderableRow L74 · ReviewRenderableFile L76-101 · ReviewFilePreviewState L103-113 · ReviewParsedDiff L115-132 · checkpointTitle L134-136 · checkpointSubtitle L138-155 · checkpointRepositoryGroups L157-177 · compareCheckpointTurnCountDescending L179-188 · gitSubtitle L194-202 · stripTrailingNewline L204-206 · splitTruncationMarker L208-221 · runDiffParserSilently L223-231 · fnv1a32 L282-289 · buildPatchCacheKey L291-298 · getReviewPatchId L301-308 · getFileExtension L310-313 · countReviewRenderableLineRows L315-317 · countReviewRenderableCharacters L319-324 · getReviewFilePreviewState L326-354 · fallbackHunkHeader L356-358 · buildRenderableRows L360-464 · completePatchSource L466-527 · mapRenderableFile L529-556 · +9 more
+- `reviewModel.test.ts` (333)
+  makeSection L14-332
+- `reviewModel.ts` (845)
+  ReviewSectionKind L14 · ReviewGitSectionKind L15 · ReviewGitSource L16 · ReviewRepositoryGroup L27-31 · ReviewSectionItem L33-47 · ReviewRenderableHunkRow L49-54 · ReviewRenderableLineRow L56-72 · ReviewRenderableRow L74 · ReviewRenderableFile L76-101 · ReviewFilePreviewState L103-113 · ReviewParsedDiff L115-132 · checkpointTitle L134-136 · checkpointSubtitle L138-155 · checkpointRepositoryGroups L157-177 · compareCheckpointTurnCountDescending L179-188 · gitSubtitle L194-202 · stripTrailingNewline L204-206 · splitTruncationMarker L208-221 · runDiffParserSilently L223-231 · fnv1a32 L282-289 · buildPatchCacheKey L291-298 · getReviewPatchId L301-308 · getFileExtension L310-313 · countReviewRenderableLineRows L315-317 · countReviewRenderableCharacters L319-324 · getReviewFilePreviewState L326-354 · fallbackHunkHeader L356-358 · buildRenderableRows L360-464 · completePatchSource L466-527 · mapRenderableFile L529-556 · +11 more
 - `reviewPaneSelection.ts` (17)
   ReviewPaneFileSelection L1-4 · resolveSelectedReviewFileId L6-16
 - `reviewState.ts` (223)
@@ -52,15 +52,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useNativeReviewDiffBridge L11-131
 - `useNativeReviewDiffHighlighting.ts` (227)
   createEmptyTokenPatch L20-22 · useNativeReviewDiffHighlighting L24-226
-- `useReviewCommentSelectionController.ts` (149)
-  useReviewCommentSelectionController L27-148
-- `useReviewDiffData.ts` (356)
-  ParsedFilePatch L37-40 · getCachedReviewFile L51-107 · isReviewDiffDebugLoggingEnabled L109-111 · logReviewDiffDiagnostic L113-124 · formatHeaderDiffSummary L126-144 · useReviewDiffData L148-355
+- `useReviewCommentSelectionController.ts` (246)
+  ReviewSelectionActionState L29-34 · useReviewCommentSelectionController L36-245
+- `useReviewDiffData.ts` (358)
+  ParsedFilePatch L37-40 · getCachedReviewFile L51-107 · isReviewDiffDebugLoggingEnabled L109-111 · logReviewDiffDiagnostic L113-124 · formatHeaderDiffSummary L126-144 · useReviewDiffData L148-357
 - `useReviewDiffPrewarming.ts` (159)
   IdleDeadlineLike L13-16 · IdleCallback L18 · scheduleIdle L20-29 · cancelIdle L31-37 · prewarmReviewDiffSection L39-56 · getReviewDiffPrewarmSections L58-102 · useReviewDiffPrewarming L104-158
 - `useReviewHeaderPresentation.android.ts` (24)
   useReviewHeaderPresentation L5-23
 - `useReviewHeaderPresentation.tsx` (61)
   ReviewHeaderPresentation L12-18 · useReviewHeaderPresentation L20-60
-- `useReviewSections.ts` (246)
-  useReviewSections L45-237 · gitSectionState L239-245
+- `useReviewSections.ts` (259)
+  useReviewSections L48-250 · gitSectionState L252-258

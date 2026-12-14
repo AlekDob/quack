@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/vite/
-- `desktopFrontend.ts` (164) — @effect-diagnostics nodeBuiltinImport:off -- Vite's Connect middleware and its signing key run outside the Eff
+- `desktopFrontend.ts` (164) — oxlint-disable effecttsgo/node-builtin-import -- Vite's Connect middleware and its signing key run outside the
   worktreeKey L24-46 · desktopFrontendPlugin L48-163
 - `tailwind.ts` (13) — Rolldown lacks Vite ModuleNodes/server; bundled dev rebuilds from addWatchFile dependencies instead.
   tailwindPlugins L3-12

@@ -38,4 +38,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `016-sync-mobile-selezione-thread-doppia.md` (18) — Sync notturno: selezione thread su mobile esiste due volte
 - `017-contesto-duck-turni-normali.md` (16) — Il contesto dei Duck si perde sui turni normali
 - `018-build-mac-pnpm-vecchio.md` (18) — Build desktop sul MacBook: "packages field missing or empty
-- `019-sync-cataloghi-json-conflitti.md` (15) — Sync T3: conflitti nei cataloghi `translations/*.json`
+- `019-sync-cataloghi-json-conflitti.md` (29) — Sync T3: conflitti nei cataloghi `translations/*.json`

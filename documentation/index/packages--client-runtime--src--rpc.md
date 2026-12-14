@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/rpc/
-- `backgroundActivity.test.ts` (908)
+- `backgroundActivity.test.ts` (912)
   makeAppState L32-52
-- `backgroundActivity.ts` (652)
-  ReportStateKey L39-45 · LastSentReport L47-49 · ReportAttempt L51-54 · PendingGenerationLookup L56-61 · PendingRetry L63-67 · reportFingerprint L69-81 · AppStateSource L82-85 · normalizeAppState L87-94 · isForeground L95-97 · stableScopeKey L99-112 · scopeForSubscription L114-130 · makeBackgroundActivity L131-651
+- `backgroundActivity.ts` (654)
+  ReportStateKey L39-45 · LastSentReport L47-49 · ReportAttempt L51-54 · PendingStateLookup L56-61 · PendingRetry L63-67 · reportFingerprint L69-81 · AppStateSource L82-85 · normalizeAppState L87-94 · isForeground L95-97 · stableScopeKey L99-112 · scopeForSubscription L114-130 · makeBackgroundActivity L131-653
 - `client.test.ts` (511)
   session L52-63
 - `client.ts` (655)
@@ -19,12 +19,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `clientGroup.ts` (73)
   WsRpcClientGroup L66-72
 - `http.test.ts` (43)
-- `http.ts` (224)
-  RemoteEnvironmentAuthFetchError L25-32 · RemoteEnvironmentAuthInvalidJsonError L34-41 · RemoteEnvironmentAuthUndeclaredStatusError L43-59 · RemoteEnvironmentAuthTimeoutError L61-77 · RemoteEnvironmentRequestError L81-92 · layerRemoteHttpClient L94-100 · makeEnvironmentHttpApiClient L110-113 · EnvironmentHttpApiGroup L115 · makeEnvironmentHttpApiGroupClient L129-151 · makeEnvironmentHttpApiUrlBuilder L153-161 · executeEnvironmentHttpRequest L209-223
+- `http.ts` (248)
+  RemoteEnvironmentAuthFetchError L26-33 · RemoteEnvironmentAuthInvalidJsonError L35-42 · RemoteEnvironmentAuthUndeclaredStatusError L44-60 · RemoteEnvironmentAuthTimeoutError L62-78 · RemoteEnvironmentRequestError L82-93 · layerRemoteHttpClient L95-101 · makeEnvironmentHttpApiClient L111-114 · EnvironmentHttpApiGroup L116 · makeEnvironmentHttpApiGroupClient L130-152 · makeEnvironmentHttpApiUrlBuilder L154-162 · hedgeIdempotentRequest L217-231 · executeEnvironmentHttpRequest L233-247
 - `index.ts` (6)
 - `protocol.ts` (14) — A server busy for a few seconds stops answering pings. Allow 15 seconds
   makeWsRpcProtocolClient L6 · RpcClientFactory L7 · WsRpcProtocolClient L8-12 · PING_TIMEOUT L13
 - `session.test.ts` (2215)
   SocketEventType L55 · SocketEvent L56-61 · SocketListener L62 · TestWebSocket L64-118
-- `session.ts` (925)
-  resolveAckWindow L73-76 · withIdleOnlyClientPings L78-164 · RpcSession L166-179 · RpcSessionOptions L181-195 · RpcSessionFactory L197-204 · InitialConfigError L206-208 · ProbeError L209 · ServerConfigSubscriptionError L210-212 · ServerConfigSubscription L213-216 · ServerConfigSubscriptionInput L217-219 · EnvironmentThemesUpdatedEvent L220-223 · UsageLimitSourcesUpdatedEvent L224-227 · HostPressureUpdatedEvent L228-231 · ServerConfigReplayState L233-239 · BufferedServerConfigEvent L241-245 · serverConfigReplayEvents L247-261 · mapSessionRpcError L267-302 · socketFailureLocation L303-307 · make L308-922 · layer L924
+- `session.ts` (929)
+  resolveAckWindow L74-77 · withIdleOnlyClientPings L79-165 · RpcSession L167-182 · RpcSessionOptions L184-198 · RpcSessionFactory L200-207 · InitialConfigError L209-211 · ProbeError L212 · ServerConfigSubscriptionError L213-215 · ServerConfigSubscription L216-219 · ServerConfigSubscriptionInput L220-222 · EnvironmentThemesUpdatedEvent L223-226 · UsageLimitSourcesUpdatedEvent L227-230 · HostPressureUpdatedEvent L231-234 · ServerConfigReplayState L236-242 · BufferedServerConfigEvent L244-248 · serverConfigReplayEvents L250-264 · mapSessionRpcError L270-305 · socketFailureLocation L306-310 · make L311-926 · layer L928

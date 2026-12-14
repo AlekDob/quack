@@ -6,11 +6,11 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/relay/
-- `AgentAwarenessRelay.test.ts` (828)
-  shell L47-90 · waitingChild L94-115
-- `AgentAwarenessRelay.ts` (1067)
-  AgentAwarenessRelay L61-69 · eventThreadId L71-73 · isTurnItemPayload L75-81 · shouldPublishAgentAwarenessEvent L83-155 · makeAgentAwarenessPublishWorker L157-172 · agentAwarenessPublishIdentity L174-187 · hasLivePublishedState L192-198 · resolveAgentActivityPublishingStartupState L200-208 · sanitizeRelayAgentActivityState L218-230 · relayEnvironmentClient L232-234 · deliveryStats L236-273 · describeThreadShellForAwareness L299-315 · SubagentRequest L317-320 · SubagentAlert L322-325 · resolveAgentAwarenessRelayPublishSnapshot L330-380 · snoozedCompletion L381-391 · terminalWorkSinceStart L393-398 · resolveAgentAwarenessRelayActiveThreadIds L400-430 · make L431-1064 · layer L1066
+- `AgentAwarenessRelay.test.ts` (917)
+  shell L48-91 · waitingChild L95-116
+- `AgentAwarenessRelay.ts` (1152)
+  AgentAwarenessRelay L60-68 · eventThreadId L70-72 · isTurnItemPayload L74-80 · shouldPublishAgentAwarenessEvent L82-154 · makeAgentAwarenessPublishWorker L156-171 · agentAwarenessPublishIdentity L173-186 · hasLivePublishedState L191-197 · resolveAgentActivityPublishingStartupState L199-210 · isHeartbeatPhase L214-216 · isWaitingPhase L218-222 · waitIdentity L223-228 · sanitizeRelayAgentActivityState L238-250 · relayEnvironmentClient L252-254 · deliveryStats L256-293 · describeThreadShellForAwareness L319-335 · SubagentRequest L337-340 · SubagentAlert L342-345 · resolveAgentAwarenessRelayPublishSnapshot L350-400 · snoozedCompletion L401-411 · terminalWorkSinceStart L413-418 · resolveAgentAwarenessRelayActiveThreadIds L420-450 · make L451-1149 · layer L1151
 - `HeldHooksWaker.ts` (43)
   layer L22-42
-- `relayEnvironmentClient.ts` (18)
-  makeRelayEnvironmentClient L8-17
+- `relayEnvironmentClient.ts` (16)
+  makeRelayEnvironmentClient L6-15

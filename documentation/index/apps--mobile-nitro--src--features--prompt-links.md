@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/prompt-links/
 - `newTaskPromptLink.ts` (404)
   LinkedDraftRequest L58-63 · NewTaskPromptLinkNavigation L65-75 · dropPendingLink L92-96 · takeNewTaskPromptLink L98-101 · resolvePendingNewTaskPromptLink L103-118 · runQuery L120-125 · writeDraft L127-141 · openExistingThread L143-156 · findServerPullRequestThread L158-192 · openProjectDraft L194-254 · openScratchDraft L256-296 · cloneRepository L298-332 · resolveLink L334-403
-- `prompt-link-actions.ts` (46)
-  showPromptLinkNotice L11-13 · applyLinkedPromptToThreadDraft L15-41 · copyPromptLink L43-45
-- `prompt-link-model.test.ts` (72)
-- `prompt-link-model.ts` (114)
-  PROMPT_LINK_PARAM_KEYS L5 · RouteParams L7 · promptLinkSearchFromParams L9-20 · promptLinkSearchFromQuery L22-32 · withoutPromptLinkParams L34-40 · promptLinkNotice L42-69 · linkedThreadDraftAction L71-74 · promptLinkScratchEnvironmentId L76-85 · latestThreadEnvironmentIds L87-105 · stepPendingPromptLink L106-113
+- `prompt-link-actions.ts` (61)
+  showPromptLinkNotice L16-18 · replaceDraftWithPrompt L20-24 · applyLinkedPromptToThreadDraft L26-56 · copyPromptLink L58-60
+- `prompt-link-model.test.ts` (74)
+- `prompt-link-model.ts` (119)
+  PROMPT_LINK_PARAM_KEYS L5 · RouteParams L7 · promptLinkSearchFromParams L9-20 · promptLinkSearchFromQuery L22-32 · withoutPromptLinkParams L34-40 · promptLinkNotice L42-69 · linkedThreadDraftAction L71-79 · promptLinkScratchEnvironmentId L81-90 · latestThreadEnvironmentIds L92-110 · stepPendingPromptLink L111-118
 - `threadPromptLink.ts` (84)
   PendingThreadLink L15 · detailLoaded L21-25 · dropPendingLink L27-38 · takeThreadPromptLink L39-49 · resolvePendingThreadPromptLink L51-83

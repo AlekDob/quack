@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## infra/relay/
-- `README.md` (178) — T3 Connect Relay
-  Responsibilities L15-29 · Code Map L31-48 · Working Locally L50-75 · Deployment L77-116 · Deployment CI L118-177
-- `alchemy.run.ts` (84) — @effect-diagnostics anyUnknownInErrorContext:off layerMergeAllWithDependencies:off - Alchemy provider helpers 
+- `README.md` (176) — T3 Connect Relay
+  Responsibilities L15-29 · Code Map L31-48 · Working Locally L50-73 · Deployment L75-114 · Deployment CI L116-175
+- `alchemy.run.ts` (84) — oxlint-disable effecttsgo/layer-merge-all-with-dependencies -- Alchemy provider helpers expose framework-owned
 
 ## infra/relay/scripts/
-- `android-push-smoke.ts` (153) — @effect-diagnostics nodeBuiltinImport:off - This developer command reads local credential files.
+- `android-push-smoke.ts` (153) — oxlint-disable effecttsgo/node-builtin-import -- This developer command reads local credential files.
   SmokeUsageError L28-32 · SmokeCredentialReadError L34-41 · SmokeDeviceReadError L43-50 · SmokeUnregisteredDeviceError L52-59
-- `android-push-watch.ts` (243) — @effect-diagnostics nodeBuiltinImport:off - Local developer verification reads private credential files.
+- `android-push-watch.ts` (243) — oxlint-disable effecttsgo/node-builtin-import -- Local developer verification reads private credential files.
   WatchReadFileError L49-56 · WatchUnregisteredDeviceError L63-70 · WatchStoppedError L72-78
 - `tunnel-census.ts` (86)
   Tunnel L24
@@ -23,9 +23,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ApnsEnvironment L8 · ApnsEnvironment L9 · ManagedEndpointCleanupMode L11 · ManagedEndpointCleanupMode L12 · managedEndpointCleanupModeConfig L29 · legacyManagedEndpointCleanupModeConfig L30-32 · legacyTunnelGraceMinutesConfig L36-41 · ApnsCredentials L43-49 · T3ChatSettings L51-55 · RelayConfiguration L57-78 · layer L80-81
 - `WebCrypto.ts` (6)
   WebCrypto L3-5
-- `clientConfig.test.ts` (121) — @effect-diagnostics anyUnknownInErrorContext:off - ScratchStack.deploy is typed with `any` in its error channe
-- `clientConfig.ts` (122) — @effect-diagnostics nodeBuiltinImport:off - one sha256 over two strings; Effect.Crypto is async and the digest
+- `clientConfig.test.ts` (121) — oxlint-disable effecttsgo/any-unknown-in-error-context -- ScratchStack.deploy is typed with `any` in its error
+- `clientConfig.ts` (122) — oxlint-disable effecttsgo/node-builtin-import -- one sha256 over two strings; Effect.Crypto is async and the d
   RelayClientConfig L14-24 · RelayUrlUnavailableError L26-33 · EnvValueNotSingleLineError L46-55 · reconcileEnvFile L56-91 · tokenDigest L96-97 · PublishClientConfig L99-121
+- `databaseHealth.test.ts` (22)
+- `databaseHealth.ts` (207)
+  PlanetscaleMetricsSource L9-15 · HyperdriveAnalyticsSource L17-21 · DatabaseHealthError L23-30 · primaryPostgresCpu L75-87 · sample L177-206
 - `db.ts` (90)
   RelayDb L14-19 · RelayTransactions L21-36 · PlanetscaleDatabase L38-74 · RelayHyperdrive L76-89
 - `dbConfig.ts` (6)
@@ -33,10 +36,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `deploymentConfig.test.ts` (12)
 - `deploymentConfig.ts` (142) — Workers Logs bills per GB; keep a sample of console output and uncaught exceptions for
   MANAGED_ENDPOINT_ZONE_OWNER_STAGE L7-12 · RELAY_WORKER_OBSERVABILITY L13-16 · RelayPublicDomainLabelTooLongError L18-29 · normalizeZoneName L31-36 · isDnsName L38-51 · stableSuffix L53-55 · appendDnsSafeSuffix L57-64 · relayStageSlug L65-71 · relayResourceNameForStage L73-75 · relayOwnsManagedEndpointZone L77-79 · relayPublicDomainForStage L81-92 · managedEndpointDigestInput L94-100 · managedEndpointHostname L102-105 · isManagedEndpointHostname L107-116 · managedEndpointForHostname L118-124 · managedEndpointTunnelNamePrefix L126-128 · managedEndpointTunnelName L130-134 · MANAGED_ENDPOINT_KEY_PATTERN L135-137 · managedEndpointTunnelNameForKey L139-141
-- `monitoring.ts` (436) — The Cloudflare SDK client spans record the host but not the full URL.
-  Severity L39 · RelayMonitor L41-59 · QueryChart L232-237 · notifierConfig L373-384 · RelayMonitoring L385-435
-- `observability.ts` (304) — @effect-diagnostics nodeBuiltinImport:off - one sha256 inside a synchronous Output.map.
-  RelayObservability L31-117 · MobileSourceMapsUploadCredentials L126-152 · withSpanAttributes L154-159 · RelayTraceSpan L235-290 · withSchemaErrorSpanAttributes L298-303
+- `monitoring.ts` (497) — The Cloudflare SDK client spans record the host but not the full URL.
+  Severity L43 · RelayMonitor L45-63 · QueryChart L288-293 · notifierConfig L434-445 · RelayMonitoring L446-496
+- `observability.ts` (318) — oxlint-disable effecttsgo/node-builtin-import -- one sha256 inside a synchronous Output.map.
+  RelayObservability L31-131 · MobileSourceMapsUploadCredentials L140-166 · withSpanAttributes L168-173 · RelayTraceSpan L249-304 · withSchemaErrorSpanAttributes L312-317
 - `previewStages.test.ts` (39)
 - `previewStages.ts` (75) — Only pull-request stages may be torn down by the cleanup job. Anchoring the
   isPreviewStage L10-14 · isPreviewTunnelName L15-21 · isPreviewTunnelRecordName L22-37 · tunnelCnameContent L39-41 · SweepTunnel L43-46 · SweepRecord L48-56 · previewSweepTargets L57-74
@@ -45,8 +48,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewTunnelSweepProps L19-26 · PreviewTunnelSweepAttributes L28-32 · PreviewTunnelSweep L34-38 · PreviewTunnelSweep L40 · sweepPreviewStage L73-151 · PreviewTunnelSweepProvider L153-183
 - `queues.ts` (18) — Nothing consumes the dead-letter queues, and their jobs carry push tokens and thread titles.
   RelayApnsDeliveryDeadLetterQueue L6-9 · RelayApnsDeliveryQueue L11 · RelayFcmDeliveryQueue L13 · RelayFcmDeliveryDeadLetterQueue L14-17
-- `worker.ts` (694)
-  Api L123 · layer L125-693
+- `worker.ts` (733)
+  Api L124 · layer L126-732
 - `zone.ts` (74)
   withLogicalId L14-20 · RelayDeploymentConfig L22-46 · ManagedEndpointZone L48-61 · RelayApiZone L63-73
 
@@ -65,16 +68,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AgentActivityRows.test.ts` (55)
 - `AgentActivityRows.ts` (294)
   AgentActivityRowUpsertPersistenceError L16-27 · AgentActivityRowDeletePersistenceError L29-40 · AgentActivityRowPrunePersistenceError L42-51 · AgentActivityRowListPersistenceError L55-65 · AgentActivityRows L67-93 · layer L293
-- `ApnsClient.test.ts` (242) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
-- `ApnsClient.ts` (416)
-  ApnsLiveActivityEvent L31 · ApnsLiveActivityRequest L35-40 · ApnsPushNotificationRequest L42-46 · ApnsDeliveryResult L48-53 · ApnsHttpRequestError L55-71 · ApnsError L73 · contentState L82-87 · LiveActivityRequestBase L89-93 · MakeLiveActivityRequestInput L95-107 · liveActivityAlertPayload L108-121 · makeLiveActivityRequest L122-162 · fitsLiveActivityLimit L164-169 · buildLiveActivityRequest L171-206 · notificationThreadId L208-212 · makePushNotificationRequest L214-241 · causeWithoutRequestUrl L244-248 · apnsReasonFromBody L250-258 · ApnsClient L260-276 · layer L415
-- `ApnsDeliveries.test.ts` (1135) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
+- `ApnsClient.test.ts` (270) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
+- `ApnsClient.ts` (428)
+  ApnsLiveActivityEvent L32 · ApnsLiveActivityRequest L36-41 · ApnsPushNotificationRequest L43-47 · ApnsDeliveryResult L49-54 · ApnsHttpRequestError L56-72 · ApnsError L74 · contentState L83-88 · LiveActivityRequestBase L90-94 · MakeLiveActivityRequestInput L96-108 · liveActivityAlertPayload L109-122 · makeLiveActivityRequest L123-163 · fitsLiveActivityLimit L165-170 · buildLiveActivityRequest L172-210 · staleDateSeconds L211-218 · notificationThreadId L220-224 · makePushNotificationRequest L226-253 · causeWithoutRequestUrl L256-260 · apnsReasonFromBody L262-270 · ApnsClient L272-288 · layer L427
+- `ApnsDeliveries.test.ts` (1135) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
   layerFor L145-1134
 - `ApnsDeliveries.ts` (1100)
   LiveActivityDeliveryKind L64-67 · ChosenLiveActivityDelivery L69-81 · ChosenPushNotificationDelivery L83-87 · ChosenDelivery L89 · ApnsDeliveryError L91-97 · ApnsDeliveryJobClaimInFlight L99-108 · ApnsDeliveryTransportError L110-128 · parseAggregate L139-144 · parsePreferences L146-148 · aggregateNeedsAttention L150-154 · shouldUpdateLiveActivity L156-193 · notificationForState L194-208 · chooseLiveActivityDelivery L209-275 · chooseDelivery L277-299 · deliveryEvent L301-308 · isPermanentApnsTokenFailure L310-318 · duplicateJobResult L320-332 · staleJobResult L334-346 · deliveryAttemptOutcome L348-355 · LiveActivityDeliveryTarget L393-400 · credentialsForTarget L401-410 · expectedCurrentToken L412-423 · SendLiveActivityDeliveryInputBase L425-429 · SendLiveActivityDeliveryInput L431-441 · makeLiveActivityDeliveryRequest L443-478 · ApnsDeliveries L480-506 · layer L1099
 - `ApnsDeliveryQueue.ts` (232)
   ApnsDeliveryQueueSendError L29-43 · ApnsDeliveryQueueError L45 · ApnsDeliveryQueueSender L47-54 · ApnsDeliveryQueue L56-78 · layer L211 · layerCloudflareQueues L213-231
-- `ApnsProviderTokens.test.ts` (62) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
+- `ApnsProviderTokens.test.ts` (62) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
 - `ApnsProviderTokens.ts` (54) — Reuse JWTs within their 60-minute validity; frequent refreshes trigger APNs TooManyProviderTokenUpdates.
   APNS_JWT_REUSE_SECONDS L13 · ApnsProviderTokens L15-20 · CachedProviderToken L22-27 · __resetApnsProviderTokenCacheForTest L30-32 · quantizedApnsJwtIssuedAt L34-36 · layer L53
 - `DeliveryAttempts.test.ts` (122)
@@ -85,7 +88,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DeviceRegistrationPersistenceError L16-28 · DeviceUnregistrationPersistenceError L30-42 · DeviceListPersistenceError L44-54 · DevicePrunePersistenceError L56-65 · TOKENLESS_DEVICE_RETENTION_DAYS L67 · Devices L70-87 · layer L352
 - `FcmAssertionSigner.ts` (77)
   FcmAssertionSigningError L10-17 · base64Url L19-24 · FcmAssertionSigner L26-35 · layer L76
-- `FcmClient.test.ts` (186) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or verify.
+- `FcmClient.test.ts` (186) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or verif
   layerTest L56-185
 - `FcmClient.ts` (167)
   FcmClientError L42-50 · FcmClient L52-62 · layer L166
@@ -104,8 +107,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeDevices L52-62 · makeLiveActivities L64-78 · makeAgentActivityRows L80-104 · makeEnvironmentLinks L106-128 · makeDeliveryAttempts L130-139 · layerRegistrationReplay L160-247
 - `MobileRegistrations.ts` (121)
   MobileRegistrationError L17-21 · MobileRegistrations L23-45 · layer L120
-- `agentActivityAggregate.ts` (129)
-  statusForPhase L14-32 · aggregateRowForState L34-46 · terminalAggregateState L48-56 · TERMINAL_AGENT_ACTIVITY_DISPLAY_TTL_MS L58 · isRecentTerminalState L60-72 · makeAggregateState L74-121 · activityPhasePriority L123-128
+- `agentActivityAggregate.ts` (142)
+  statusForPhase L15-33 · aggregateRowForState L35-47 · terminalAggregateState L49-57 · TERMINAL_AGENT_ACTIVITY_DISPLAY_TTL_MS L59 · isRecentTerminalState L61-75 · aggregateExpiresAt L76-85 · makeAggregateState L87-134 · activityPhasePriority L136-141
 - `agentActivityAlerts.ts` (162)
   AgentActivityAlert L9-12 · isFreshTerminalNotification L16-21 · TransitionInput L23-27 · rowKey L29-31 · rowPhasesChanged L33-42 · isAttentionPhase L44-46 · alertAllowedForPhase L48-67 · attentionTransitionRows L68-79 · newlyTerminalRows L81-99 · terminalTransitionRows L101-114 · alertForActivityRows L116-128 · alertForAttentionTransition L130-132 · alertForNewlyTerminal L134-138 · alertForTerminalAggregate L140-147 · shouldAlertForActivity L149-161
 - `agentActivityPayloads.ts` (126) — Dead environments never publish terminal states; expire their rows so activeCount cannot remain inflated.
@@ -114,44 +117,44 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `apnsDeliveryJobs.test.ts` (61)
 - `apnsDeliveryJobs.ts` (429)
   ApnsNotificationPayload L32-40 · ApnsNotificationPayload L41 · ApnsLiveActivityAlert L43-46 · ApnsLiveActivityAlert L47 · ApnsDeliveryJobPayload L49-65 · ApnsDeliveryJobPayload L66 · SignedApnsDeliveryJob L68-72 · SignedApnsDeliveryJob L73 · ApnsDeliveryJobQueuePayloadInvalid L75-85 · ApnsDeliveryJobLiveActivityAggregateMissing L87-97 · ApnsDeliveryJobLiveActivityNotificationUnexpected L99-109 · ApnsDeliveryJobPushNotificationMissing L111-118 · ApnsDeliveryJobPushNotificationAggregateUnexpected L120-127 · ApnsDeliveryJobCreatedAtInvalid L129-140 · ApnsDeliveryJobExpiresAtInvalid L142-153 · ApnsDeliveryJobTimeWindowInvalid L155-167 · ApnsDeliveryJobTimeWindowTooLong L169-181 · ApnsDeliveryJobSignatureInvalid L183-193 · ApnsDeliveryJobInvalid L195-206 · ApnsDeliveryJobInvalid L207 · ApnsDeliveryJobExpired L209-220 · ApnsDeliveryJobVerificationError L222-225 · ApnsDeliveryJobVerificationError L226 · makeApnsDeliveryJobPayload L228-260 · expiresAtForJob L262-264 · validatePayloadShape L266-313 · signApnsDeliveryJob L321-335 · verifySignedApnsDeliveryJob L337-366 · validateSignedJobWindow L368-428
-- `apnsJwt.ts` (154) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no createPrivateKey.
+- `apnsJwt.ts` (154) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no createPrivateKey.
   ApnsJwtEncodingError L14-27 · ApnsJwtSigningError L29-41 · ApnsJwtError L43 · ApnsJwtSigningInput L62-67 · makeApnsJwt L69-120 · apnsSigningScalar L124-141 · apnsProviderTokenCacheKey L143-153
-- `fcmPayloads.ts` (101) — Lets the device ignore pushes for an account it no longer has without FCM
-  androidRecipientData L14-24 · androidActivityData L26-68 · fitFcmData L69-100
+- `fcmPayloads.ts` (90) — Lets the device ignore pushes for an account it no longer has without FCM
+  androidRecipientData L10-20 · androidActivityData L22-57 · fitFcmData L58-89
 
 ## infra/relay/src/auth/
 - `CloudMintSigner.ts` (93)
   CloudMintSigner L19-39 · layer L53-92
 - `DpopProofs.ts` (183)
   DpopProofReplayPersistenceError L16-30 · DpopProofFailureCode L32-35 · DpopProofFailureCode L36 · DpopProofRejected L38-47 · DpopProofReplay L49-68 · layer L182
-- `DpopProofs.verifyAndConsume.test.ts` (239) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
+- `DpopProofs.verifyAndConsume.test.ts` (239) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or sign.
   DpopProofInsertValues L18-24 · makeDpopProof L26-61 · layer L63-83 · consumeEachProofOnce L85-238
-- `RelayTokens.test.ts` (185) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
+- `RelayTokens.test.ts` (185) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
 - `RelayTokens.ts` (215)
   RELAY_DPOP_ACCESS_TOKEN_TTL L24 · LinkChallengeClaims L38 · RelayDpopAccessTokenClaims L51-53 · resolveDpopAccessTokenScopes L67-75 · RelayTokens L77-106 · layer L214
 
 ## infra/relay/src/environments/
 - `CloudflareApiPause.ts` (81) — Every SqlClient's transaction connection lives under a key with this prefix.
   CloudflareApiPause L29-36 · layer L80
-- `EnvironmentConnector.test.ts` (529) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
+- `EnvironmentConnector.test.ts` (529) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or sign.
   requestBodyText L57-59 · signTestJwt L80-85 · decodeRequestProof L87-91 · signMintResponse L93-117 · signHealthResponse L119-154 · layerConnectorTest L156-178 · makeAllocations L180-209 · makeLinks L211-528
 - `EnvironmentConnector.ts` (705)
   environmentConnectNotAuthorizedReasonMessage L52-73 · EnvironmentConnectNotAuthorized L75-86 · EnvironmentMintRequestFailed L88-101 · EnvironmentMintRequestTimedOut L103-113 · EnvironmentMintResponseInvalid L115-125 · EnvironmentConnectorError L127-133 · EnvironmentConnector L138-152 · offlineReasonFor L164-168 · environmentHealthRequestFailureMessage L170-174 · environmentHealthRequestFailureReason L176-187 · withoutRedirects L194-195 · verifyEnvironmentResponse L216-245 · verifyEnvironmentHealthResponse L247-288 · ManagedEndpointValidationFailure L290-296 · validateManagedEndpoint L298-369 · layer L704
 - `EnvironmentCredentials.test.ts` (236)
 - `EnvironmentCredentials.ts` (394)
   EnvironmentCredentialCreatePersistenceError L17-34 · EnvironmentCredentialAuthenticatePersistenceError L36-46 · EnvironmentCredentialRevokePersistenceError L48-58 · EnvironmentCredentialPrunePersistenceError L60-69 · REVOKED_ENVIRONMENT_CREDENTIAL_RETENTION_DAYS L71 · EnvironmentCredentialPrincipal L74-78 · EnvironmentCredentials L80-102 · makeIsolateCache L103-127 · __resetCredentialCachesForTest L137-140 · layer L393
-- `EnvironmentLinker.test.ts` (409) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
+- `EnvironmentLinker.test.ts` (409) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or sign.
   signTestJwt L55-60 · layerTest L113-408
 - `EnvironmentLinker.ts` (398)
   EnvironmentLinkProofExpired L28-39 · EnvironmentLinkProofInvalid L41-67 · EnvironmentLinkError L69-77 · EnvironmentLinker L79-97 · proofAuthorizesRequestedCapabilities L101-113 · isSecureManagedEndpoint L115-123 · normalizeHostname L125-130 · isLoopbackManagedTunnelOrigin L132-142 · layer L397
 - `EnvironmentLinks.test.ts` (118)
 - `EnvironmentLinks.ts` (613)
   RelayLinkedEnvironmentRecord L18-20 · AgentAwarenessDeliveryUserRecord L22-26 · EnvironmentLinkUpsertPersistenceError L28-40 · EnvironmentLinkUserListPersistenceError L42-52 · EnvironmentLinkListPersistenceError L54-64 · EnvironmentLinkLookupPersistenceError L66-77 · EnvironmentLinkEnvironmentLookupPersistenceError L79-89 · EnvironmentLinkRevokePersistenceError L91-102 · EnvironmentLinkPrunePersistenceError L104-113 · REVOKED_ENVIRONMENT_LINK_RETENTION_DAYS L115 · EnvironmentLinks L118-176 · agentAwarenessDeliveryUserKeyCondition L178-191 · layer L612
-- `EnvironmentPublishSignatures.test.ts` (195) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
+- `EnvironmentPublishSignatures.test.ts` (195) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or sign.
   signTestJwt L61-68 · layer L89-194
 - `EnvironmentPublishSignatures.ts` (211)
   EnvironmentPublishSignatureExpired L25-36 · EnvironmentPublishSignatureInvalid L38-58 · EnvironmentPublishSignatureError L60-63 · EnvironmentPublishSignatures L65-75 · environmentPublishReplayThumbprintData L77-87 · layer L210
-- `HostRequests.test.ts` (500) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
+- `HostRequests.test.ts` (500) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or sign.
   Keys L26 · sign L56-61 · makeHarness L113-258
 - `HostRequests.ts` (746)
   HOST_REQUEST_CREATE_RATE_LIMIT L49 · HostRequestRow L56 · HostRequestInvalid L58-65 · HostRequestNotFound L67-74 · HostRequestConflict L76-83 · HostRequestRateLimited L85-92 · HostRequestPersistenceError L94-101 · HostRequestDirectoryError L103-110 · HostRequestRateLimiter L112-115 · layerAllowAllRateLimiter L117-119 · HostRequestCreateResult L121-125 · HostRequestMatch L126-132 · HostRequestStore L133-171 · layerStore L178-320 · AccountAddresses L321-328 · layerClerkAccountAddresses L330-354 · effectiveStatus L355-358 · toClientRecord L360-375 · HostRequestError L377-383 · HostRequests L385-429 · layer L745
@@ -180,7 +183,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `HeldHooks.test.ts` (124)
 - `HeldHooks.ts` (129)
   endpointKeyForTunnelName L16-20 · PersistenceError L22-24 · HookEndpoint L26-30 · HeldHooks L32-49 · layer L128
-- `HookForwarder.test.ts` (572) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
+- `HookForwarder.test.ts` (572) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
   Harness L87-96 · makeHarness L98-188
 - `HookForwarder.ts` (449)
   RELAY_HOOK_MAX_BODY_BYTES L30 · RELAY_HOOK_RATE_LIMIT L31-32 · RELAY_HOOK_ENDPOINT_RATE_LIMIT L33-34 · isRelayHookPath L79-87 · redactRelayHookUrl L88-96 · HookRateLimiter L118-124 · HookForwarder L126-133 · HookBodyTooLarge L135 · parseHookPath L154-177 · forwardedHeaders L179-203 · layer L433 · layerApi L435-448
@@ -195,10 +198,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TUNNEL_OFFLINE_STATUS L19 · UpstreamHook L21-32 · UpstreamResponse L34-39 · ResponseTooLarge L43-45 · UpstreamRequestFailed L46-49 · sendUpstream L82-127
 
 ## infra/relay/src/http/
-- `Api.test.ts` (955) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
+- `Api.test.ts` (955) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
   layerRelayUnlinkTest L372-429
-- `Api.ts` (2064)
-  RELAY_HTTP_ROUTER_CONFIG L94-96 · layerCors L148-163 · layerNotFoundRoute L165-169 · layerDocsRedirectRoute L171-177 · traceRelayHttpRequestWith L286-301 · withoutCapturedParentSpan L303-311 · layerClientAuth L313-350 · layerEnvironmentAuth L352-383 · layerDpopClientAuth L385-417 · isDpopAuthorizationHeader L419-421 · readHttpAuthorizationCredential L423-426 · layerMetadataApi L428-460 · layerHealthApi L462-478 · unlinkEnvironmentRecord L507-572 · EnvironmentTunnelRecoveryProofInput L574-586 · verifyEnvironmentTunnelRecoveryProof L588-626 · registerEnvironmentTunnelRecovery L628-665 · recoverEnvironmentTunnelRecord L667-754 · layerMobileApi L756-821 · layerHostEnrollmentApi L966-1052 · layerClientApi L1054-1259 · layerTokenApi L1261-1319 · layerDpopClientApi L1321-1426 · layerServerApi L1428-1710 · ClerkTokenVerificationFailed L1712-1721 · RelayCommonPersistenceError L1754 · MapRelayCommonApiError L1757-1764 · relayDpopFailureReason L1766-1787 · relayInternalErrorResponse L1789-1795 · mapRelayCommonApiErrors L1797-1846 · +12 more
+- `Api.ts` (2067)
+  RELAY_HTTP_ROUTER_CONFIG L94-96 · layerCors L148-163 · layerNotFoundRoute L165-169 · layerDocsRedirectRoute L171-177 · traceRelayHttpRequestWith L286-301 · withoutCapturedParentSpan L303-311 · layerClientAuth L313-350 · layerEnvironmentAuth L352-383 · layerDpopClientAuth L385-417 · isDpopAuthorizationHeader L419-421 · readHttpAuthorizationCredential L423-426 · layerMetadataApi L428-460 · layerHealthApi L462-478 · unlinkEnvironmentRecord L507-572 · EnvironmentTunnelRecoveryProofInput L574-586 · verifyEnvironmentTunnelRecoveryProof L588-629 · registerEnvironmentTunnelRecovery L631-668 · recoverEnvironmentTunnelRecord L670-757 · layerMobileApi L759-824 · layerHostEnrollmentApi L969-1055 · layerClientApi L1057-1262 · layerTokenApi L1264-1322 · layerDpopClientApi L1324-1429 · layerServerApi L1431-1713 · ClerkTokenVerificationFailed L1715-1724 · RelayCommonPersistenceError L1757 · MapRelayCommonApiError L1760-1767 · relayDpopFailureReason L1769-1790 · relayInternalErrorResponse L1792-1798 · mapRelayCommonApiErrors L1800-1849 · +12 more
 
 ## infra/relay/src/mobileTelemetry/
 - `MobileTelemetry.test.ts` (234)
@@ -220,7 +223,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   relayMobileDevices L24-47 · relayLiveActivities L49-67 · relayEnvironmentLinks L69-92 · relayManagedEndpointAllocations L94-120 · relayUpstreamApiPauses L121-124 · relayManagedTunnelLimits L126-131 · relayEnvironmentCredentials L133-152 · relayAgentActivityRows L154-167 · relayDeliveryAttempts L169-190 · relayDpopProofs L192-210 · relayAccountDeletions L211-232 · relayHostRequests L233-258
 
 ## infra/relay/src/t3chat/
-- `T3ChatAccounts.test.ts` (126)
+- `T3ChatAccounts.test.ts` (127)
 - `T3ChatAccounts.ts` (167)
   T3ChatNotConfigured L25-32 · ClerkUserLookupFailed L34-41 · T3ChatRequestFailed L43-58 · T3ChatAccounts L59-75 · signLinkToken L76-87 · make L89-164 · layer L166
 
@@ -231,10 +234,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `install.sh` (4)
 
 ## infra/task-cache/scripts/
-- `install-ci.ts` (50) — @effect-diagnostics nodeBuiltinImport:off - installs the hook before running project tasks.
+- `install-ci.ts` (50) — oxlint-disable effecttsgo/node-builtin-import -- installs the hook before running project tasks.
 - `install.ts` (308) — oxlint-disable t3code/no-global-process-runtime -- Standalone setup must run before workspace dependencies are
 - `manage.ts` (81)
-- `smoke.ts` (131) — @effect-diagnostics nodeBuiltinImport:off - exercises real child processes and isolated workspaces.
+- `smoke.ts` (131) — oxlint-disable effecttsgo/node-builtin-import -- exercises real child processes and isolated workspaces.
   run L20-130
 
 ## infra/task-cache/src/
@@ -242,14 +245,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Admission.ts` (78)
   AdmissionRejected L9-12 · Admission L14-22 · AdmissionOptions L24-33 · defaults L34-40 · make L42-75 · layer L77
 - `Cache.test.ts` (104)
-- `Cache.ts` (260)
-  CacheError L15-20 · Bindings L22-30 · Cache L32-41 · layer L259
+- `Cache.ts` (265)
+  CacheError L15-21 · Bindings L23-31 · Cache L33-42 · layer L264
 - `Cleanup.ts` (14) — Three full batches stay below D1’s 1,000-query invocation limit.
   batchSize L4 · run L6-13
 - `NativeClients.test.ts` (138)
   memoryBucket L13-62
-- `NativeClients.ts` (194)
-  routePrefix L8 · NativeClientsError L10-13 · Bindings L15-24 · NativeClients L26-29 · layer L193
+- `NativeClients.ts` (196)
+  routePrefix L8 · NativeClientsError L10-13 · Bindings L15-24 · NativeClients L26-29 · layer L195
 - `Savings.ts` (141)
   Totals L9-23 · SavingsError L25-32 · Database L34-36 · Savings L38-48 · layer L140
 - `Summary.ts` (83)
@@ -275,12 +278,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   keys L18-20
 - `protocolTypes.ts` (15)
   ProtocolBindings L3-14
-- `remoteCache.ts` (31) — @effect-diagnostics nodeBuiltinImport:off - Vite configuration also loads before dependency installation.
+- `remoteCache.ts` (31) — oxlint-disable effecttsgo/node-builtin-import -- Vite configuration also loads before dependency installation.
   remoteCacheUrl L6-30
 - `resources.ts` (63)
   cacheName L10-13 · Index L15-22 · Artifacts L24-39 · NativeClients L40-53 · Savings L55-62
-- `runHook.test.ts` (162) — @effect-diagnostics nodeBuiltinImport:off - exercises the real native runner and local HTTP collector.
-- `runHook.ts` (42) — @effect-diagnostics nodeBuiltinImport:off - runs inside Vite+ before project services start.
+- `runHook.test.ts` (162) — oxlint-disable effecttsgo/node-builtin-import -- exercises the real native runner and local HTTP collector.
+- `runHook.ts` (42) — oxlint-disable effecttsgo/node-builtin-import -- runs inside Vite+ before project services start.
   start L7-41
 - `taskOutcomes.ts` (15) — Shared by the dependency-free collector and the Worker's report schema; keep both bounded.
   missReasons L2-11 · uploadFailures L12 · MissReason L13 · UploadFailure L14

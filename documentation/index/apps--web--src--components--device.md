@@ -22,10 +22,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DeviceHostUpdates L8-70
 - `DeviceLoadingView.tsx` (55)
   DeviceLoadingView L7-54
-- `DevicePanel.browser.test.tsx` (241)
-  CommandResult L17-19 · setup L157-240
-- `DevicePanel.tsx` (604)
-  DevicePanel L49-490 · DeviceNotice L492-516 · DeviceDiscoveryWarning L518-592 · groupDevices L594-603
+- `DevicePanel.browser.test.tsx` (250)
+  CommandResult L17-19 · setup L166-249
+- `DevicePanel.tsx` (625)
+  DevicePanel L51-511 · DeviceNotice L513-537 · DeviceDiscoveryWarning L539-613 · groupDevices L615-624
 - `DevicePhoneViewport.tsx` (127)
   DevicePhoneViewport L15-126
 - `DeviceSetup.test.ts` (76)
@@ -47,18 +47,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fitDeviceFrame L1-8
 - `deviceHubApi.ts` (243) — Normalized to the displayed screen: 0..1 on both axes.
   DeviceAxElement L5-14 · DeviceAxTree L16-19 · DeviceEventLogEntry L21-26 · DeviceForegroundInfo L28-33 · DeviceHubTarget L35-39 · fetchDeviceAxTree L102-158 · subscribeDeviceForeground L174-196 · DEVICE_EVENT_LOG_LIMIT L209-211 · appendDeviceEventLog L212-219 · subscribeDeviceEventLog L221-242
-- `deviceHubAtoms.ts` (133)
-  deviceForegroundAtom L26-31 · deviceEventLogAtom L33-44 · DeviceAxTreeFetchError L46-55 · deviceAxElementsAtom L56-69 · AndroidFoldView L71-75 · foldAngle L77-83 · androidFoldViewAtom L84-95 · androidFoldReadAtom L96-124 · NOOP_ATOM L126-128 · NO_FOREGROUND_ATOM L130-132
+- `deviceHubAtoms.ts` (134)
+  deviceForegroundAtom L26-31 · deviceEventLogAtom L33-44 · DeviceAxTreeFetchError L46-55 · deviceAxElementsAtom L56-69 · AndroidFoldView L71-75 · foldAngle L77-83 · androidFoldViewAtom L84-95 · androidFoldReadAtom L96-125 · NOOP_ATOM L127-129 · NO_FOREGROUND_ATOM L131-133
 - `deviceModels.ts` (37)
   deviceModel L20-23 · deviceKeyboard L31-36
 - `deviceStreamScreen.ts` (16) — The screen one view's stream last reported, null while that view streams nothing.
   deviceScreenKey L5-12 · deviceStreamScreenAtom L13-15
 - `deviceStreamSession.ts` (138)
   DeviceStreamState L17-28 · DeviceStreamSession L30-40 · DeviceStreamKey L42-52 · IDLE_DEVICE_STREAM_STATE L54-66 · deviceStreamSessionAtom L67-137
-- `mountDeviceViewer.ts` (111)
-  PhoneInteraction L5 · TrackpadPinch L6 · MountableViewer L8-19 · DeviceViewerReady L21-32 · mountDeviceViewer L33-110
-- `phoneTrackpad.ts` (137) — @effect-diagnostics globalTimers:off - Canvas-local wheel gesture expiry.
-  bindPhoneTrackpad L8-136
+- `mountDeviceViewer.ts` (113)
+  PhoneInteraction L5 · TrackpadPinch L6 · MountableViewer L8-19 · DeviceViewerReady L21-32 · mountDeviceViewer L33-112
+- `phoneTrackpad.ts` (136) — Safari reports cumulative pinch scale instead of Ctrl-wheel.
+  bindPhoneTrackpad L7-135
 - `useDeviceControls.browser.test.tsx` (149)
   Result L13-63 · deferred L85-91 · Probe L94-100 · setup L101-148
 - `useDeviceControls.ts` (75)

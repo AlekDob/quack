@@ -45,14 +45,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `StackHeader.tsx` (259)
   AppNativeStackNavigationOptions L23-38 · useNativeStackNavigation L40-43 · normalizeScreenOptions L45-69 · isReactObject L70-72 · identitySignature L77-87 · optionsSignature L89-129 · stabilizeOptionFunctions L131-172 · useScreenOptionsWriter L173-184 · NativeStackScreenOptions L186-258
 - `T3ComposerEditor.android.tsx` (7)
-- `T3ComposerEditor.ios.tsx` (448)
-  NativeEditorEvent L52-57 · NativeSelectionEvent L59-64 · NativePasteImagesEvent L66-68 · NativePasteImagesPendingEvent L70 · NativePasteTextEvent L72-78 · NativeComposerEditorRef L80-91 · NativeComposerEditorProps L93-131 · settleViewCommand L138-140 · ComposerEditor L142-447
-- `T3ComposerEditor.native.tsx` (440)
-  NativeEditorEvent L53-57 · NativeSelectionEvent L59-63 · NativePasteImagesEvent L65-67 · NativePasteTextEvent L69-74 · NativeComposerEditorRef L76-80 · NativeComposerEditorProps L82-119 · settleViewCommand L126-128 · ComposerEditor L130-439
-- `T3ComposerEditor.tsx` (77)
-  ComposerEditor L10-76
-- `T3ComposerEditor.types.ts` (97)
-  ComposerEditorSelection L10-13 · ComposerTextPaste L15-20 · ComposerEditorHandle L22-28 · ComposerEditorProps L30-96
+- `T3ComposerEditor.ios.tsx` (450)
+  NativeEditorEvent L52-57 · NativeSelectionEvent L59-64 · NativePasteImagesEvent L66-68 · NativePasteImagesPendingEvent L70 · NativePasteTextEvent L72-78 · NativeComposerEditorRef L80-91 · NativeComposerEditorProps L93-132 · settleViewCommand L139-141 · ComposerEditor L143-449
+- `T3ComposerEditor.native.tsx` (442)
+  NativeEditorEvent L53-57 · NativeSelectionEvent L59-63 · NativePasteImagesEvent L65-67 · NativePasteTextEvent L69-74 · NativeComposerEditorRef L76-80 · NativeComposerEditorProps L82-120 · settleViewCommand L127-129 · ComposerEditor L131-441
+- `T3ComposerEditor.tsx` (78)
+  ComposerEditor L10-77
+- `T3ComposerEditor.types.ts` (99)
+  ComposerEditorSelection L10-13 · ComposerTextPaste L15-20 · ComposerEditorHandle L22-28 · ComposerEditorProps L30-98
 - `T3KeyboardCommands.native.tsx` (32)
   NativeKeyboardCommandsProps L7-12 · T3KeyboardCommands L16-31
 - `T3KeyboardCommands.tsx` (14)
@@ -91,8 +91,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   EventType L6 · NativeEvents L8-18 · NativeModule L20-29 · Listener L31-36 · Connection L37-138 · Sockets L139-169 · layerFromModule L171-187 · layer L192-193
 - `nativeWebSocket.ts` (4)
   layer L3
-- `scrollEdgeEffects.ts` (34) — Avoid RN/navigation imports so node checks do not load their untranspiled Flow.
-  NativeTopScrollEdgeEffect L3 · NativeHeaderScrollEdgeEffects L4-9 · nativeTopScrollEdgeEffect L11-21 · nativeHeaderScrollEdgeEffects L23-33
+- `scrollEdgeEffects.ts` (22) — Avoid RN/navigation imports so node checks do not load their untranspiled Flow.
+  NativeTopScrollEdgeEffect L3 · NativeHeaderScrollEdgeEffects L4-9 · nativeHeaderScrollEdgeEffects L11-21
 - `selectionCopyComposerContext.test.ts` (45)
 - `selectionCopyComposerContext.ts` (35) — Attaches T3 context metadata when a copied selection includes a context reference backed by
   writeCopiedSelectionComposerContext L13-34

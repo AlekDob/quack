@@ -7,8 +7,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/zip/
 - `boundedZip.test.ts` (58)
-- `boundedZip.ts` (153) — @effect-diagnostics globalTimers:off globalDate:off - Plain promise code driving JSZip, outside an Effect runt
-  decodeFileName L22-31 · ARCHIVE_MAX_BYTES L33 · ARCHIVE_ENTRY_MAX_BYTES L34 · ARCHIVE_MAX_ENTRIES L35 · ARCHIVE_MAX_RATIO L36 · boundedZip L39-152
+- `boundedZip.ts` (154) — oxlint-disable effecttsgo/global-timers, effecttsgo/global-date -- Plain promise code driving JSZip, outside a
+  decodeFileName L22-31 · ARCHIVE_MAX_BYTES L33 · ARCHIVE_ENTRY_MAX_BYTES L34 · ARCHIVE_MAX_ENTRIES L35 · ARCHIVE_MAX_RATIO L36 · boundedZip L39-153
 - `encryptedZip.ts` (138)
   readEncryptedZip L17-88 · dosDateInUtc L90-101 · readEntry L103-137
 - `zipDirectory.ts` (81) — Reject oversized directories before JSZip allocates objects for their entries.

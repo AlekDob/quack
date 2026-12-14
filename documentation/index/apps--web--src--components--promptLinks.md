@@ -8,12 +8,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/promptLinks/
 - `HostedPromptLinkLanding.tsx` (217)
   LinkSummary L30-35 · summarize L37-102 · useHostedPromptLinkLanding L104-132 · HostedPromptLinkLanding L134-216
-- `NewThreadLinkView.tsx` (462)
-  LinkState L57-65 · LinkLaunch L67-74 · PullRequestThreadLookup L78-85 · NewThreadLinkView L108-394 · PullRequestLinkCheckout L395-438 · LinkPage L440-461
-- `ThreadLinkPrompt.tsx` (55)
-  ThreadLinkPrompt L16-54
+- `NewThreadLinkView.tsx` (476)
+  LinkState L58-66 · LinkLaunch L68-74 · PullRequestThreadLookup L78-85 · NewThreadLinkView L108-405 · PullRequestLinkCheckout L406-452 · LinkPage L454-475
+- `ThreadLinkPrompt.tsx` (56)
+  ThreadLinkPrompt L17-55
 - `copyPromptLink.test.ts` (59)
 - `copyPromptLink.ts` (96)
   promptLinkFor L32-44 · promptLinkRepositoryOf L46-53 · composerPromptLink L55-81 · copyPromptLink L83-95
-- `linkedPrompt.ts` (60)
-  warnAboutHiddenCharacters L9-25 · placeLinkedPrompt L27-59
+- `linkedPrompt.test.ts` (61)
+  preparingImage L23-60
+- `linkedPrompt.ts` (80)
+  warnAboutHiddenCharacters L17-33 · placeLinkedPrompt L35-79
+- `useRawLocationSearch.ts` (23) — The router's searchStr and href have already parsed and reserialized JSON values (`prompt=123`,
+  useRawLocation L6-14 · useRawLocationSearch L16-18 · useRawLocationHref L20-22

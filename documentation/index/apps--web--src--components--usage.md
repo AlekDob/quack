@@ -11,10 +11,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UsageAccessPrompt L37-43 · useUsageAccessChoices L48-119 · UsageAccessChoices L121 · usePromptLabels L123-138 · UsageAccessRows L140-193 · UsageAccessTitle L195-197 · UsageAccessIntro L199-201 · UsageAccessActions L203-223 · UsageAccessQuestion L224-256 · UsageAccessDialog L257-290
 - `UsageAccessReads.tsx` (24) — What turning on usage access lets T3 Code read for this agent. Keep in step with its usage reader.
   UsageAccessReads L5-23
-- `UsageLimits.tsx` (419)
-  barColor L59-64 · PaceIcon L66-87 · paceMarkStyles L88-109 · usePaceMark L110-121 · WindowBar L123-206 · LimitWindows L208-253 · useResetCredit L262-296 · ResetCreditDialog L297-330 · ResetCredits L332-377 · UsageLimitsSection L378-418
-- `UsageLimitsPooled.tsx` (805)
-  accountInitials L51-54 · accountHue L56-62 · AccountChip L64-77 · AccountAvatar L79-104 · AccountName L106-126 · Row L128-135 · SegmentPopover L137-246 · SegmentPayload L247 · ActiveSegmentPopover L252-302 · PoolSegment L303-321 · RedeemableSegment L323-350 · SegmentTriggers L352-482 · LegendRow L484-547 · PoolBar L549-596 · PoolWindowCard L598-647 · PoolSection L649-682 · UsageLimitsPooled L684-790 · LimitNotices L792-804
+- `UsageLimits.tsx` (438)
+  barColor L60-65 · PaceIcon L67-88 · paceMarkStyles L89-110 · usePaceMark L111-122 · WindowBar L124-222 · LimitWindows L224-272 · useResetCredit L281-315 · ResetCreditDialog L316-349 · ResetCredits L351-396 · UsageLimitsSection L397-437
+- `UsageLimitsPooled.tsx` (924)
+  accountInitials L52-55 · accountHue L57-63 · AccountChip L65-78 · AccountAvatar L80-105 · AccountName L107-127 · Row L129-136 · SegmentPopover L138-261 · SegmentPayload L262 · ActiveSegmentPopover L267-317 · PoolSegment L318-336 · RedeemableSegment L338-365 · SegmentTriggers L367-522 · LegendRow L524-590 · PoolBar L592-639 · PoolWindowCard L641-695 · ExternalUsageLink L697 · ExternalUsageMessage L699-708 · ManageUsageButton L710-724 · ExternalUsageInfo L725-753 · PoolSection L755-801 · UsageLimitsPooled L803-909 · LimitNotices L911-923
 - `UsageModelDialog.tsx` (179)
   UsageChartWindow L28-35 · UsageModelDialog L37-164 · SpeedPremium L166-178
 - `UsagePage.tsx` (1536)
@@ -23,8 +23,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SaveAttempt L94-104 · UsagePriceOverrides L106-677
 - `UsageProviderChart.tsx` (595)
   UsageChartMetric L24 · UsageProviderChartProps L26-38 · DayColumn L40-46 · Point L48-51 · valueFor L53-61 · buildPeriodColumns L63-76 · monotoneTangents L78-116 · CurveSegment L118-123 · smoothCurve L125-143 · curvePath L145-153 · areaPath L155-157 · niceScale L159-178 · chartScale L182-195 · valueToY L197-199 · buildChart L201-232 · UsageChartTooltip L234-293 · UsageChartPlot L295-418 · UsageProviderChart L420-594
-- `UsageShareBar.tsx` (74)
-  ShareSegment L6-10 · UsageShareBar L12-73
+- `UsageShareBar.tsx` (78)
+  ShareSegment L6-10 · UsageShareBar L12-77
 - `usageBreakdown.ts` (109) — A 24-hour window across spring-forward opens and closes on the same wall hour; date those two rows.
   breakdownHourLabel L15-30 · sortModelsByTokens L32-38 · modelShare L39-44 · cacheHitRate L45-50 · costPerMillionTokens L51-56 · costTypeSegments L69-85 · tokenTypeSegments L87-100 · speedCostSegments L102-108
 - `usagePagePreferences.ts` (32)

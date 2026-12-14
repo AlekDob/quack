@@ -6,30 +6,37 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/process/
-- `NonBlockingSpawner.test.ts` (182) — @effect-diagnostics nodeBuiltinImport:off - the spawner's checks are node:fs/promises calls, which the test sp
-- `NonBlockingSpawner.ts` (211) — @effect-diagnostics nodeBuiltinImport:off - execvp's X_OK test has no Effect FileSystem equivalent.
-  layer L210
+- `NonBlockingSpawner.test.ts` (184)
+- `NonBlockingSpawner.ts` (248) — oxlint-disable effecttsgo/node-builtin-import -- execvp's X_OK test has no Effect FileSystem equivalent.
+  layer L247
 - `ProcessLauncher.ts` (75) — Exposes the active Linux process-launcher helper PID so callers such as port discovery can
   ProcessLauncher L16-23 · layerServer L72-74
-- `SpawnWorker.test.ts` (208) — @effect-diagnostics nodeBuiltinImport:off processEnvInEffect:off - fixtures need real paths, the process resou
-- `SpawnWorker.ts` (581) — @effect-diagnostics nodeBuiltinImport:off - worker threads and Node streams implement the platform spawner bou
+- `SpawnWorker.test.ts` (208) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/process-env-in-effect -- fixtures need real paths, t
+- `SpawnWorker.ts` (581) — oxlint-disable effecttsgo/node-builtin-import -- worker threads and Node streams implement the platform spawne
   ToWorker L19-31 · SerializedError L33-36 · FromWorker L38-66 · WorkerChild L170-307 · SpawnWorker L309-462 · SpawnWorkerPool L464-538 · spawnPiped L543-559 · layer L561-572 · layerServer L573-580
-- `agentScope.test.ts` (400) — @effect-diagnostics nodeBuiltinImport:off -- fake systemd binaries live in a temp dir.
+- `agentScope.test.ts` (401) — oxlint-disable effecttsgo/node-builtin-import -- fake systemd binaries live in a temp dir.
   FakeUnit L30-35
-- `agentScope.ts` (542) — @effect-diagnostics nodeBuiltinImport:off -- unit names and RAM size come from the host.
-  ownedAgentSlice L32-35 · agentSliceMemoryLimits L44-49 · ScopeState L51-60 · classifyScope L61-78 · parseKeyValues L80-87 · parseCgroupCounter L89-95 · make L103-536 · layer L538-541
-- `externalLauncher.test.ts` (1176)
-  MockSpawnResult L29-34 · makeMockDetachedHandle L36-61
-- `externalLauncher.ts` (1119)
-  EditorLaunch L50-57 · ProcessLaunch L59-64 · TargetPathAndPosition L66-72 · parseTargetPathAndPosition L131-142 · resolveCommandEditorArgs L144-197 · encodeUtf16LeBase64 L199-207 · escapePowerShellStringLiteral L209-212 · resolveWindowsRoot L214-216 · resolvePowerShellPath L218-220 · resolveWslPowerShellPath L222-226 · shouldUseWindowsHostFromWsl L229-240 · resolveWindowsBrowserLaunch L242-261 · hasGraphicalLinuxSession L263-267 · fileManagerCommandForPlatform L269-287 · wslUncFallbackPath L403-410 · resolveWslFileManagerPath L411-436 · buildBrowserLaunch L438-468 · ExternalLauncher L528-542 · windowsFolderClass L644-650 · buildFileManagerRevealPowerShellSource L651-656 · powerShellFileManagerLaunch L658-669 · normalizeWindowsFileManagerPath L671-673 · make L1046-1116 · layer L1118
-- `launchedChild.ts` (174) — @effect-diagnostics nodeBuiltinImport:off - the Claude SDK's spawn hook takes a ChildProcess-shaped object.
+- `agentScope.ts` (570) — oxlint-disable effecttsgo/node-builtin-import -- unit names and RAM size come from the host.
+  ownedAgentSlice L33-36 · agentSliceMemoryLimits L45-50 · ScopeState L52-61 · classifyScope L62-79 · parseKeyValues L81-88 · parseCgroupCounter L90-96 · makeWindows L108-127 · make L129-564 · layer L566-569
+- `externalLauncher.test.ts` (1268)
+  MockSpawnResult L30-35 · makeMockDetachedHandle L37-62
+- `externalLauncher.ts` (1178)
+  EditorLaunch L51-58 · ProcessLaunch L60-65 · TargetPathAndPosition L67-73 · parseTargetPathAndPosition L132-143 · resolveCommandEditorArgs L145-198 · encodeUtf16LeBase64 L200-208 · escapePowerShellStringLiteral L210-213 · resolveWindowsRoot L215-217 · resolvePowerShellPath L219-221 · resolveWslPowerShellPath L223-227 · shouldUseWindowsHostFromWsl L230-241 · resolveWindowsBrowserLaunch L243-262 · hasGraphicalLinuxSession L264-268 · fileManagerCommandForPlatform L270-288 · wslUncFallbackPath L404-411 · resolveWslFileManagerPath L412-437 · buildBrowserLaunch L439-469 · ExternalLauncher L529-543 · windowsFolderClass L645-651 · buildFileManagerRevealPowerShellSource L652-657 · powerShellFileManagerLaunch L659-670 · normalizeWindowsFileManagerPath L672-674 · WindowsFolderHandlers L814-816 · make L1095-1175 · layer L1177
+- `launchedChild.ts` (174) — oxlint-disable effecttsgo/node-builtin-import -- the Claude SDK's spawn hook takes a ChildProcess-shaped objec
   LaunchOptions L13-20 · Spawn L22-26 · spawnNative L28-31 · LaunchedChild L35-76 · makeLaunch L92-173
-- `providerProcesses.test.ts` (180) — @effect-diagnostics nodeBuiltinImport:off -- real processes stand in for servers and CLIs.
-- `providerProcesses.ts` (149) — @effect-diagnostics nodeBuiltinImport:off -- the SDK's synchronous spawn callback must record ownership before
+- `providerProcesses.test.ts` (180) — oxlint-disable effecttsgo/node-builtin-import -- real processes stand in for servers and CLIs.
+- `providerProcesses.ts` (149) — oxlint-disable effecttsgo/node-builtin-import -- the SDK's synchronous spawn callback must record ownership be
   ProviderProcesses L40-43 · layer L148
+- `windowsJob.ts` (161) — A single-executable server resolves packages on disk only through `require`.
+  windowsKillJob L131-160
 - `windowsProcessEnvironment.ts` (117) — The variable's value, or null when the process does not have it.
   WindowsProcessEnvironment L10-19 · T3ProcessEnvironment L26-69 · queryWindowsProcessEnvironments L91-116
+- `windowsShellOpen.test.ts` (75) — oxlint-disable effecttsgo/node-builtin-import -- The test writes a stub worker script to disk.
+- `windowsShellOpen.ts` (130) — oxlint-disable effecttsgo/node-builtin-import -- the shell-open worker process is an external runtime boundary
+  WindowsFolderOpenResult L13 · WindowsFolderOpener L14-16 · Opener L17-26 · makeWindowsFolderOpener L27-114 · makeWorkerOpener L115-129
+- `windowsShellOpenWorker.ts` (67)
+  WindowsShellOpenRequest L4-7 · WindowsShellOpenReply L9-11 · runWindowsShellOpenWorker L25-66
 - `windowsTcpListeners.ts` (62) — `netstat -ano` lists every connection, not just listeners; ~80 bytes per row, sized for ~200k rows.
   WindowsTcpListener L11-14 · queryWindowsTcpListeners L43-61
-- `windowsVerbatimSpawn.ts` (43) — @effect-diagnostics nodeBuiltinImport:off - Effect's spawner has no windowsVerbatimArguments option.
+- `windowsVerbatimSpawn.ts` (43) — oxlint-disable effecttsgo/node-builtin-import -- Effect's spawner has no windowsVerbatimArguments option.
   WindowsVerbatimSpawner L8-13 · awaitDetachedSpawn L14-28 · WindowsVerbatimSpawn L39-42

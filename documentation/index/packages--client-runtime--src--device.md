@@ -16,7 +16,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `deviceViewSnap.ts` (26)
   nearestDeviceView L4-25
 - `duoControl.test.ts` (47)
-- `duoControl.ts` (142) — @effect-diagnostics globalTimers:off - The stream owns this browser control queue and its timeout.
+- `duoControl.ts` (142) — oxlint-disable effecttsgo/global-timers -- The stream owns this browser control queue and its timeout.
   DuoPose L4 · DuoOrientation L5-9 · DuoCommand L10-15 · DuoControlState L16-26 · duoScreenSettled L27-35 · duoFoldState L36-47 · duoHoldOrientation L49-55 · createDuoControl L57-111 · createDuoPinch L113-141
 - `duoScene.test.ts` (75)
   fixture L14-74
@@ -24,7 +24,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DuoPanelId L20 · DuoHingeLeaf L21 · DuoFrameLayout L22 · duoRawPoint L24-26 · duoFrameMatches L27-34 · duoDisplayKey L35-39 · createDuoScene L40-239
 - `duoSnap.ts` (80)
   DuoRestFace L5 · DuoRestFrame L6 · DuoViewSnap L7-13 · duoViewSnaps L23-77 · nearestDuoView L79
-- `duoViewer.ts` (584) — @effect-diagnostics globalTimers:off - Native display handoff has a bounded acknowledgement window.
+- `duoViewer.ts` (584) — oxlint-disable effecttsgo/global-timers -- Native display handoff has a bounded acknowledgement window.
   DuoViewer L34-51 · createDuoViewer L53-583
 - `frame.ts` (24) — A synchronous, borrowed frame. The producer releases its source after present returns.
   DeviceFrameSink L2-4 · createCanvasFrameSink L6-23
@@ -34,7 +34,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fixture L7-44
 - `model.ts` (87)
   DeviceModelId L3 · DeviceModelSource L5-8 · DeviceAccessorySource L10-14 · DeviceAssetSource L16 · resolveDeviceModelId L18-27 · createDeviceModelSlot L28-86
-- `modelScene.ts` (118) — @effect-diagnostics globalFetch:off - This browser-only renderer owns abortable asset requests without an Effe
+- `modelScene.ts` (118) — oxlint-disable effecttsgo/global-fetch -- This browser-only renderer owns abortable asset requests without an 
   disposeDeviceModel L8-31 · createImportedPhoneScene L33-101 · loadDeviceModel L103-117
 - `phoneInteraction.test.ts` (27)
 - `phoneInteraction.ts` (83) — Browser wheel units vary by device.
@@ -47,12 +47,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `renderScheduler.test.ts` (28)
 - `renderScheduler.ts` (23)
   createRenderScheduler L1-22
-- `screenshot.ts` (38) — @effect-diagnostics globalFetch:off - This browser transport runs without an Effect runtime, like the live str
+- `screenshot.ts` (38) — oxlint-disable effecttsgo/global-fetch -- This browser transport runs without an Effect runtime, like the live
   DeviceScreenshotError L9-20 · captureDeviceScreenshot L22-37
 - `shapeProfile.ts` (123)
   DeviceShapeProfile L3-24 · IOS_PHONE_SHAPE L26-50 · resolveDeviceShape L106-122
-- `stream.test.ts` (661)
-  MjpegImage L240-251 · recoveryFixture L253-660
-- `stream.ts` (1558) — @effect-diagnostics globalFetch:off globalTimers:off globalDate:off - This browser and WebView transport runs 
-  DeviceStreamStatus L17 · DeviceScreenSize L19-30 · WebRtcSettings L78 · DuoPanelSinks L93-98 · DeviceStreamEvents L100-118 · DeviceStreamTarget L120-130 · DeviceHardwareButton L132 · webRtcSessionId L175-181 · utf8ByteLength L188-193 · taggedJson L195-201 · avcCodecString L203-207 · parseSemuPacket L209-227 · scanAccessUnit L238-259 · AvccChunk L261-264 · AvccDemuxer L275-314 · DeviceStreamClient L316-334 · hidUsageForCode L385-390 · createDeviceStreamClient L414-1557
+- `stream.test.ts` (685)
+  MjpegImage L264-275 · recoveryFixture L277-684
+- `stream.ts` (1569) — oxlint-disable effecttsgo/global-fetch, effecttsgo/global-timers, effecttsgo/global-date -- This browser and W
+  DeviceStreamStatus L17 · DeviceScreenSize L19-30 · WebRtcSettings L78 · DuoPanelSinks L93-98 · DeviceStreamEvents L100-118 · DeviceStreamTarget L120-130 · DeviceHardwareButton L132 · webRtcSessionId L175-181 · utf8ByteLength L188-193 · taggedJson L195-201 · avcCodecString L203-207 · parseSemuPacket L209-227 · scanAccessUnit L238-259 · AvccChunk L261-264 · AvccDemuxer L275-314 · DeviceStreamClient L316-334 · hidUsageForCode L385-390 · createDeviceStreamClient L414-1568
 - `streamFrames.test.ts` (98)

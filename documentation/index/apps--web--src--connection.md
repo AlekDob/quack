@@ -10,15 +10,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   environmentCatalog L5
 - `clientMetadata.ts` (100)
   BrowserIdentity L8-12 · clientOsFromElectronPlatform L14-25 · isIpadosDesktopUserAgent L27-33 · browserClientOs L35-45 · browserFamily L47-56 · browserDeviceType L58-70 · clientPresentationMetadata L72-99
-- `desktopLocal.test.ts` (109)
-- `desktopLocal.ts` (103)
-  desktopLocalConnectionId L10-12 · isDesktopLocalConnectionTarget L14-21 · desktopLocalBackendId L23-27 · DesktopSecondaryBootstrapsRead L29-37 · DesktopSecondaryBootstrapsReader L39-44 · createDesktopSecondaryBootstrapsReader L45-90 · readDesktopSecondaryBootstrapsResult L96-98 · readDesktopSecondaryBootstraps L100-102
+- `desktopLocal.test.ts` (106)
+- `desktopLocal.ts` (88)
+  desktopLocalConnectionId L10-12 · isDesktopLocalConnectionTarget L14-21 · desktopLocalBackendId L23-27 · DesktopBootstrapsRead L29-40 · createDesktopBootstrapsReader L41-87
 - `onboarding.ts` (59)
   connectPairing L13-24 · connectSshEnvironment L26-37 · reachesEnvironment L39-45 · pairRouteDirectly L47-58
 - `platform.test.ts` (417)
   pendingSetup L42-55 · makeBridge L57-416
-- `platform.ts` (931)
-  currentNetworkStatus L73-78 · NetworkInformationLike L100-104 · currentClientMetadata L177-188 · sshPreparationError L190-205 · provisionDesktopSshEnvironment L255-284 · prepareDesktopSshEnvironment L342-390 · secondaryBearerExpiresAtEpochMs L580-585 · secondaryBearerRefreshAtEpochMs L587-596 · CachedPlatformRegistration L598-604 · PrimaryEnvironmentTargetRead L606-614 · readPrimaryEnvironmentTargetResult L616-624 · primaryRegistrationToRetainAfterTopologyRead L626-631 · canReuseCachedPlatformRegistration L633-642 · canRetainCachedPlatformRegistrationAfterRefreshFailure L644-654 · RejectedSecondaryBootstrap L659-665 · isRejectedSecondaryBootstrap L666-676 · nextRejectedSecondaryBootstrap L678-688 · isRejectedBootstrapCredentialError L690-692 · secondaryRegistrationsToRetainAfterTopologyRead L694-707 · ConnectionPlatformLayerSource L909-916 · layer L918-930
+- `platform.ts` (932)
+  currentNetworkStatus L73-78 · NetworkInformationLike L100-104 · currentClientMetadata L177-188 · sshPreparationError L190-205 · provisionDesktopSshEnvironment L255-284 · prepareDesktopSshEnvironment L342-390 · secondaryBearerExpiresAtEpochMs L580-585 · secondaryBearerRefreshAtEpochMs L587-596 · CachedPlatformRegistration L598-604 · PrimaryEnvironmentTargetRead L606-614 · readPrimaryEnvironmentTargetResult L616-625 · primaryRegistrationToRetainAfterTopologyRead L627-632 · canReuseCachedPlatformRegistration L634-643 · canRetainCachedPlatformRegistrationAfterRefreshFailure L645-655 · RejectedSecondaryBootstrap L660-666 · isRejectedSecondaryBootstrap L667-677 · nextRejectedSecondaryBootstrap L679-689 · isRejectedBootstrapCredentialError L691-693 · secondaryRegistrationsToRetainAfterTopologyRead L695-708 · ConnectionPlatformLayerSource L910-917 · layer L919-931
 - `runtime.browser.test.ts` (30)
   visit L7-29
 - `runtime.ts` (92)
@@ -27,7 +27,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `storage.test.ts` (236)
 - `storage.ts` (1206)
   catalogError L123-128 · persistenceError L163-168 · DatabaseHandle L218-221 · withDatabase L261-284 · readDatabaseValueOnConnection L286-304 · writeDatabaseValueOnConnection L306-331 · removeDatabaseValueOnConnection L333-356 · removeDatabaseValuesInRangeOnConnection L358-402 · saveQueryOnConnection L403-471 · readDatabaseValue L473-475 · writeDatabaseValue L477-486 · removeDatabaseValue L488-492 · removeDatabaseValuesInRange L494-502 · threadCacheKey L504-506 · queryCacheKey L508-510 · queryBatchKey L512-514 · vcsRefsCacheKey L516-518 · CatalogBackend L534-541 · makeCatalogBackend L543-578 · CatalogStore L580-588 · makeCatalogStore L590-656 · makeBrowserPullRequestRoutingPermissions L665-759 · layer L776-1205
-- `threadTriageOutboxStore.ts` (19) — In localStorage, so tabs share it and clearing the environment cache keeps unsynced changes.
-  browserThreadTriageOutboxStore L10-18
+- `threadTriageOutboxStore.ts` (34) — In localStorage, so tabs share it and clearing the environment cache keeps unsynced changes.
+  browserThreadTriageOutboxStore L12-33
 - `useDesktopLocalBootstraps.ts` (27) — The bridge exposes no change event, so this re-reads on an interval while
   useDesktopLocalBootstraps L24-26

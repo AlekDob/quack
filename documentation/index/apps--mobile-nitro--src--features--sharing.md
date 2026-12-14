@@ -9,5 +9,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `incomingShareModel.test.ts` (96)
 - `incomingShareModel.ts` (71) — Deduplicated text & URL payloads joined by blank lines, matching apps/mobile's sharedText.
   ParsedIncomingShare L4-11 · sharedTextFromPayloads L12-25 · incomingShareFingerprint L26-35 · parseIncomingSharePayloads L37-63 · mergeSharedText L64-70
-- `incomingShareRuntime.ts` (197) — @effect-diagnostics globalTimers:off - Initial share check defers past cold launch.
-  resolveNewChatEnvironmentId L34-42 · applyShareToTarget L44-62 · cleanupShareFiles L64-67 · presentShare L69-98 · ingestOnce L100-144 · triggerIngest L146-164 · installIncomingShareRuntime L165-196
+- `incomingShareRuntime.ts` (196)
+  resolveNewChatEnvironmentId L33-41 · applyShareToTarget L43-61 · cleanupShareFiles L63-66 · presentShare L68-97 · ingestOnce L99-143 · triggerIngest L145-163 · installIncomingShareRuntime L164-195

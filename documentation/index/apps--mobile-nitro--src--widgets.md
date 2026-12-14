@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/widgets/
-- `WidgetSyncCoordinator.tsx` (167) — @effect-diagnostics globalTimers:off - Widget sync intentionally debounces outside Effect.
-  makeSnapshotAtom L41-50 · snapshotAtom L52-59 · installSubscriptionUsageRefresh L81-117 · WidgetSyncCoordinator L118-166
-- `agentActivityWidget.test.ts` (85)
-  makeAggregate L9-84
+- `WidgetSyncCoordinator.tsx` (166)
+  makeSnapshotAtom L40-49 · snapshotAtom L51-58 · installSubscriptionUsageRefresh L80-116 · WidgetSyncCoordinator L117-165
+- `agentActivityWidget.test.ts` (74)
+  makeAggregate L9-73
 - `agentActivityWidget.ts` (45)
   publishAgentActivityWidget L19-26 · republishAgentActivityWidget L28-31 · writeAgentActivityWidget L33-44
 - `agentActivityWidgetTimeline.ts` (172)
   AGENT_ACTIVITY_WIDGET_STALE_AFTER_MS L6 · AgentActivityPhase L8-15 · AgentActivityRowProps L17-27 · AgentActivityText L29-43 · AgentActivityProps L45-52 · AgentActivityWidgetSource L54-58 · countTable L60-66 · agentActivityText L67-126 · buildAgentActivityWidgetPayload L128-171
-- `subscriptionUsageSnapshot.test.ts` (169)
-  presentation L13-168
+- `subscriptionUsageSnapshot.test.ts` (152)
+  presentation L12-151
 - `subscriptionUsageSnapshot.ts` (345)
   SubscriptionUsageText L15-31 · WidgetLimitAccount L33-41 · SubscriptionUsageSnapshot L43-62 · WIDGET_REFRESH_INTERVAL L65 · createWidgetRefresher L72-97 · accountName L98-106 · clockLabel L108-117 · widgetAccounts L119-154 · subscriptionUsageText L167-209 · subscriptionUsageProps L211-299 · buildSubscriptionUsageSnapshot L301-336 · subscriptionUsageDeadlines L337-344
 - `subscriptionUsageWidgetGate.ts` (131) — apps/mobile's subscriptionUsageWidgetGate, without its checks for older native binaries.

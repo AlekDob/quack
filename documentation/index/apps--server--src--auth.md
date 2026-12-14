@@ -6,41 +6,41 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/auth/
-- `EnvironmentAuth.test.ts` (1091)
-- `EnvironmentAuth.ts` (1884)
-  INTERNAL_ADMINISTRATIVE_BOOTSTRAP_SUBJECT L62-63 · CLOUD_CONNECT_SUBJECT L64 · IssuedPairingLink L66-74 · IssuedBearerSession L76-86 · McpClientSession L99-109 · clientSessionLabel L110-113 · AuthenticatedSession L115-122 · ServerAuthBootstrapCredentialValidationError L128-137 · ServerAuthSessionCredentialValidationError L139-148 · ServerAuthAuthenticatedSessionIssueError L150-159 · ServerAuthAuthenticatedAccessTokenIssueError L161-170 · ServerAuthPairingLinkCreationError L172-181 · ServerAuthPairingLinksListError L183-192 · ServerAuthPairingLinkRevocationError L194-203 · ServerAuthSessionTokenIssueError L205-214 · ServerAuthSessionsListError L216-225 · ServerAuthSessionRevocationError L227-236 · ServerAuthOtherSessionsRevocationError L238-247 · ServerAuthWebSocketTokenIssueError L249-258 · ServerAuthDpopReplayStateRecordError L260-269 · ServerAuthDpopReplayKeyCalculationError L271-280 · ServerAuthLinkedCloudAccountVerificationError L282-291 · ServerAuthLinkedCloudAccountReadError L293-302 · ServerAuthLinkedCloudAccountMissingError L304-311 · ServerAuthCloudLinkJwtSigningError L313-322 · ServerAuthCloudMintPublicKeyMissingError L324-331 · ServerAuthCloudRelayIssuerMissingError L333-340 · ServerAuthCloudHealthJwtSigningError L342-351 · ServerAuthCloudMintJwtSigningError L353-362 · ServerAuthConnectDevicesError L364-373 · +32 more
+- `EnvironmentAuth.test.ts` (1098)
+- `EnvironmentAuth.ts` (1920)
+  INTERNAL_ADMINISTRATIVE_BOOTSTRAP_SUBJECT L64-65 · CLOUD_CONNECT_SUBJECT L66 · IssuedPairingLink L68-76 · IssuedBearerSession L78-88 · McpClientSession L101-111 · clientSessionLabel L112-115 · AuthenticatedSession L117-124 · ServerAuthBootstrapCredentialValidationError L130-139 · ServerAuthSessionCredentialValidationError L141-150 · ServerAuthAuthenticatedSessionIssueError L152-161 · ServerAuthAuthenticatedAccessTokenIssueError L163-172 · ServerAuthPairingLinkCreationError L174-183 · ServerAuthPairingLinksListError L185-194 · ServerAuthPairingLinkRevocationError L196-205 · ServerAuthSessionTokenIssueError L207-216 · ServerAuthSessionsListError L218-227 · ServerAuthSessionRevocationError L229-238 · ServerAuthOtherSessionsRevocationError L240-249 · ServerAuthWebSocketTokenIssueError L251-260 · ServerAuthDpopReplayStateRecordError L262-271 · ServerAuthDpopReplayKeyCalculationError L273-282 · ServerAuthLinkedCloudAccountVerificationError L284-293 · ServerAuthLinkedCloudAccountReadError L295-304 · ServerAuthLinkedCloudAccountMissingError L306-313 · ServerAuthCloudLinkJwtSigningError L315-324 · ServerAuthCloudMintPublicKeyMissingError L326-333 · ServerAuthCloudRelayIssuerMissingError L335-342 · ServerAuthCloudHealthJwtSigningError L344-353 · ServerAuthCloudMintJwtSigningError L355-364 · ServerAuthConnectDevicesError L366-375 · +33 more
 - `EnvironmentAuthAdmin.test.ts` (157)
 - `EnvironmentAuthPolicy.test.ts` (71)
 - `EnvironmentAuthPolicy.ts` (65)
   EnvironmentAuthPolicy L14-21 · resolveServerAuthPolicy L22-29 · make L30-62 · layer L64
 - `McpOAuth.test.ts` (917)
   AuthTestApi L38-40 · Handler L108
-- `McpOAuth.ts` (668)
-  McpOAuthUrls L70-73 · requestUrls L75-81 · protectedResourceMetadata L83-91 · authorizationServerMetadata L93-107 · redirectMatches L124-134 · McpOAuthClient L157-162 · McpOAuthPageError L164-171 · McpOAuthRedirectError L173-181 · AuthorizationRequest L183-190 · PendingCode L192-202 · ApprovalDecision L204 · McpOAuth L206-241 · redirectForError L256-262 · layer L614 · layerMcpClientAuthenticator L616-667
+- `McpOAuth.ts` (672)
+  McpOAuthUrls L71-74 · requestUrls L76-82 · protectedResourceMetadata L84-92 · authorizationServerMetadata L94-108 · redirectMatches L125-135 · McpOAuthClient L159-164 · McpOAuthPageError L166-173 · McpOAuthRedirectError L175-183 · AuthorizationRequest L185-192 · PendingCode L194-204 · ApprovalDecision L206 · McpOAuth L208-243 · redirectForError L258-264 · layer L619 · layerMcpClientAuthenticator L621-671
 - `PairingGrantStore.test.ts` (243)
-- `PairingGrantStore.ts` (881)
-  BootstrapGrant L37-44 · UnknownBootstrapCredentialError L46-53 · ExpiredBootstrapCredentialError L55-62 · BootstrapCredentialProofKeyMismatchError L64-71 · UnavailableBootstrapCredentialError L73-80 · BootstrapCredentialScopeNotGrantedError L82-91 · BootstrapCredentialConnectApprovalPendingError L92-101 · BootstrapCredentialInvalidError L103-109 · BootstrapCredentialInvalidError L110 · ActivePairingLinksLoadError L112-121 · PairingLinkRevokeError L123-133 · PairingCredentialIssueError L135-147 · PairingCredentialRandomGenerationError L149-159 · BootstrapCredentialConsumeError L161-170 · BootstrapCredentialConsumeAvailableError L172-181 · ConnectDevicesError L183-193 · BootstrapCredentialLookupError L195-204 · BootstrapCredentialInternalError L206-215 · BootstrapCredentialInternalError L216 · isBootstrapCredentialInternalError L217 · BootstrapCredentialError L219-223 · BootstrapCredentialError L224 · IssuedBootstrapCredential L226-232 · BootstrapCredentialChange L234-245 · PairingGrantStore L247-309 · StoredBootstrapGrant L311-313 · ConsumeResult L315-324 · layer L877-880
+- `PairingGrantStore.ts` (870)
+  BootstrapGrant L37-44 · UnknownBootstrapCredentialError L46-53 · ExpiredBootstrapCredentialError L55-62 · BootstrapCredentialProofKeyMismatchError L64-71 · UnavailableBootstrapCredentialError L73-80 · BootstrapCredentialScopeNotGrantedError L82-91 · BootstrapCredentialConnectApprovalPendingError L92-101 · BootstrapCredentialInvalidError L103-109 · BootstrapCredentialInvalidError L110 · ActivePairingLinksLoadError L112-121 · PairingLinkRevokeError L123-133 · PairingCredentialIssueError L135-147 · PairingCredentialRandomGenerationError L149-159 · BootstrapCredentialConsumeError L161-170 · BootstrapCredentialConsumeAvailableError L172-181 · ConnectDevicesError L183-193 · BootstrapCredentialLookupError L195-204 · BootstrapCredentialInternalError L206-215 · BootstrapCredentialInternalError L216 · isBootstrapCredentialInternalError L217 · BootstrapCredentialError L219-223 · BootstrapCredentialError L224 · IssuedBootstrapCredential L226-232 · BootstrapCredentialChange L234-245 · PairingGrantStore L247-309 · StoredBootstrapGrant L311-313 · ConsumeResult L315-324 · layer L866-869
 - `PayloadSigner.ts` (60) — HMAC-SHA256 signatures over UTF-8 payloads, as unpadded base64url.
   PayloadSigner L9-12 · fromSecret L35-41 · make L42-59
-- `ReusableDevAuth.ts` (34) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Digest is effectful; this resolves the dev tok
+- `ReusableDevAuth.ts` (34) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Digest is effectful; this resolves the dev
   REUSABLE_DEV_SESSION_PREFIX L10-11 · REUSABLE_DEV_SESSION_EXPIRES_AT L12 · resolveReusableDevAuth L14-33
-- `RpcAuthorization.test.ts` (915)
+- `RpcAuthorization.test.ts` (927)
 - `RpcAuthorization.ts` (405)
   WsRpcMethod L44 · RPC_REQUIRED_SCOPES L46-271 · requiredScopeForRpcMethod L273-282 · rpcAuthorizationError L284-288 · layer L387-400 · requiredScopeForDeviceList L401-404
 - `ServerSecretStore.test.ts` (124)
 - `ServerSecretStore.ts` (378)
   SecretStoreSecureError L21-30 · SecretStoreNameError L32-41 · SecretStoreReadError L43-52 · SecretStoreTemporaryPathError L54-63 · SecretStorePersistError L65-74 · SecretStoreRandomGenerationError L76-85 · SecretStoreConcurrentReadError L87-96 · SecretStoreRemoveError L98-107 · SecretStoreDecodeError L109-118 · SecretStoreEncodeError L120-129 · SecretStoreError L131-142 · SecretStoreError L143 · isSecretStoreError L144 · isSecretAlreadyExistsError L149-150 · ServerSecretStore L152-167 · make L168-375 · layer L377
-- `SessionStore.test.ts` (575)
-- `SessionStore.ts` (1365)
+- `SessionStore.test.ts` (583)
+- `SessionStore.ts` (1362)
   IssuedSession L46-54 · VerifiedSession L56-68 · VerifiedWebSocketTicket L70-72 · SessionCredentialChange L74-82 · MalformedSessionTokenError L84-91 · InvalidSessionTokenSignatureError L93-100 · InvalidSessionTokenPayloadError L102-111 · SessionTokenExpiredError L113-124 · UnknownSessionTokenError L126-135 · SessionTokenNotRenewableError L137-146 · SessionTokenRevokedError L148-158 · InvalidSessionExpirationClaimError L160-170 · MalformedWebSocketTokenError L172-179 · InvalidWebSocketTokenSignatureError L181-188 · InvalidWebSocketTokenPayloadError L190-199 · WebSocketTokenExpiredError L201-212 · UnknownWebSocketSessionError L214-223 · WebSocketSessionExpiredError L225-236 · WebSocketSessionRevokedError L238-248 · SessionCredentialInvalidError L250-266 · SessionCredentialInvalidError L267 · isSessionCredentialInvalidError L268 · SessionClaimsEncodingError L274-285 · SessionCredentialIssueError L287-297 · SessionCredentialVerificationError L299-309 · WebSocketTokenIssueError L311-321 · WebSocketTokenVerificationError L323-333 · ActiveSessionsListError L335-344 · SessionRevocationError L346-356 · OtherSessionsRevocationError L358-368 · +12 more
-- `dpop.testkit.ts` (40) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync or sign.
+- `dpop.testkit.ts` (40) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or sign.
   makeDpopKey L11-39
 - `dpop.ts` (140)
   DPOP_REPLAY_MARKER_PREFIX L22 · checkRequestDpopProof L57-131 · verifyRequestDpopProof L133-139
-- `http.test.ts` (246)
-  AuthTestApi L33
-- `http.ts` (616)
-  annotateEnvironmentRequest L76-99 · failEnvironmentAuthInvalid L101-117 · failEnvironmentInvalidRequest L119-125 · failEnvironmentScopeRequired L127-139 · failEnvironmentOperationForbidden L141-153 · failEnvironmentNotFound L155-167 · authenticateMediaRequest L168-190 · failEnvironmentInternal L192-215 · requireEnvironmentScope L243-251 · layerAuthenticatedAuth L253-284 · layer L286-615
+- `http.test.ts` (306)
+  AuthTestApi L37
+- `http.ts` (628)
+  annotateEnvironmentRequest L78-102 · failEnvironmentAuthInvalid L104-122 · failEnvironmentInvalidRequest L124-130 · failEnvironmentScopeRequired L132-144 · failEnvironmentOperationForbidden L146-158 · failEnvironmentNotFound L160-172 · authenticateMediaRequest L173-196 · failEnvironmentInternal L198-221 · requireEnvironmentScope L249-257 · layerAuthenticatedAuth L259-291 · layer L293-627
 - `mcpOAuthHtml.ts` (42)
   renderErrorPage L34-41
 - `mcpOAuthHttp.ts` (224)
@@ -48,8 +48,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `replayMarkers.test.ts` (92)
 - `replayMarkers.ts` (68)
   REPLAY_MARKER_MAX_AGE L22-24 · pruneExpiredReplayMarkers L25-56 · layer L58-67
-- `serverInternalPaths.ts` (30) — @effect-diagnostics nodeBuiltinImport:off - Effect's realPath keeps the requested letter case.
+- `serverInternalPaths.ts` (30) — oxlint-disable effecttsgo/node-builtin-import -- Effect's realPath keeps the requested letter case.
   makeIsServerInternalPath L11-29
-- `utils.test.ts` (78)
-- `utils.ts` (199) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Digest is effectful; the cookie name stays a p
-  resolveSessionCookieName L18-44 · resolveLegacySessionCookieName L46-60 · loopbackBindAddress L61-68 · isRemoteReachableHost L70-71 · base64UrlEncode L73-77 · base64UrlDecodeUtf8 L79-81 · timingSafeEqualBase64Url L83-91 · normalizeNonEmptyString L93-99 · normalizeIpAddress L101-107 · inferDeviceType L109-125 · inferBrowser L127-139 · inferOs L141-152 · readRemoteAddressFromSource L154-167 · resolveClientIpAddress L173-180 · deriveAuthClientMetadata L182-198
+- `utils.test.ts` (142)
+- `utils.ts` (233) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Digest is effectful; the cookie name stays
+  resolveSessionCookieName L23-49 · resolveLegacySessionCookieName L51-65 · loopbackBindAddress L66-73 · isRemoteReachableHost L75-76 · base64UrlEncode L78-82 · base64UrlDecodeUtf8 L84-86 · timingSafeEqualBase64Url L88-98 · normalizeNonEmptyString L100-106 · normalizeIpAddress L108-114 · inferDeviceType L116-132 · inferBrowser L134-146 · inferOs L148-159 · readRemoteAddressFromSource L161-174 · resolveClientIpAddress L180-192 · isDirectRouteRequest L193-205 · isTailscalePeerRequest L206-214 · deriveAuthClientMetadata L216-232

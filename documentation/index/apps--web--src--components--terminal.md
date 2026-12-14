@@ -10,9 +10,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   deferred L6-34
 - `closingTerminals.ts` (30) — Lifecycle commands run in order, so a queued close ends whichever shell holds its ID by then.
   closingTerminalIds L8-10 · holdTerminalIdWhileClosing L12-29
-- `terminalInputWriter.test.ts` (179) — A `send` whose calls stay pending until the test settles them.
-  heldSend L11-178
-- `terminalInputWriter.ts` (136) — Sends one chunk of terminal input; resolves false when it failed and the rest should drop.
-  SendTerminalChunk L11-21 · createTerminalInputWriter L22-122 · terminalInputWriter L127-135
-- `useThreadTerminalActions.ts` (155)
-  TerminalLaunchLocation L23-28 · useThreadTerminalActions L29-154
+- `terminalInputWriter.test.ts` (182) — A `send` whose calls stay pending until the test settles them.
+  heldSend L11-181
+- `terminalInputWriter.ts` (146) — Sends one chunk of terminal input; resolves false when it failed and the rest should drop.
+  SendTerminalChunk L11-21 · createTerminalInputWriter L22-122 · isInterrupt L126-132 · terminalInputWriter L137-145
+- `useThreadTerminalActions.ts` (167)
+  TerminalLaunchLocation L24-29 · useThreadTerminalActions L30-166

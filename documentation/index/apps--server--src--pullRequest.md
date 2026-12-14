@@ -11,18 +11,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PullRequestReadCache.test.ts` (109)
 - `PullRequestReadCache.ts` (266)
   ReadError L40 · Read L47-71 · PullRequestReadCache L73-83 · make L85-208 · layer L237-265
-- `PullRequestReviewGuideService.test.ts` (535)
-  Repositories L228-231
-- `PullRequestReviewGuideService.ts` (542)
-  PullRequestReviewGuideService L45-58 · layer L541
+- `PullRequestReviewGuideService.test.ts` (576)
+  Repositories L237-240
+- `PullRequestReviewGuideService.ts` (573)
+  PullRequestReviewGuideService L48-61 · layer L572
 - `PullRequestService.test.ts` (3999)
   project L44-77 · changeRequest L79-97 · hostedChangeRequest L99-150 · unusable L152-159 · makeService L202-418 · batchedChangeRequest L420-2373
-- `PullRequestService.ts` (5007)
-  PullRequestMergeEvent L113-115 · PullRequestReading L117-120 · supersedesReading L122-129 · PullRequestError L177 · CredentialRef L184 · PullRequestService L186-338 · SupportedProject L371-381 · IndexedProjectRepo L383-388 · WorkspaceProjects L390-404 · RepositoryBatch L410-416 · ListCursor L418-420 · parseListCursor L425-435 · listCursorKey L437-439 · splitRepositoryKey L441-445 · azureLegacyHost L447-453 · nextListCursor L454-466 · listCursorAt L468-481 · isProviderUnusable L483-485 · UnavailableRequirementOf L487-489 · unavailableRequirement L491-498 · providerDetail L500-511 · mayHaveWritten L512-517 · toPullRequestErrorWith L519-539 · withRateLimitBackoff L541-738 · rankFilterOptions L746-790 · httpRemoteHost L796-807 · isHeadSha L808-813 · make L819-5004 · layer L5006
-- `PullRequestWatchService.test.ts` (307)
-  makeProject L33-57 · makeThread L59-77 · makeLink L79-109 · HarnessOptions L111-124
-- `PullRequestWatchService.ts` (236)
-  PullRequestWatchFailedError L30-37 · PullRequestWatchFromSubagentError L39-46 · PullRequestWatchThreadNotFoundError L48-55 · PullRequestWatchService L57-81 · layer L235
+- `PullRequestService.ts` (5009)
+  PullRequestMergeEvent L113-115 · PullRequestReading L117-120 · supersedesReading L122-129 · PullRequestError L177 · CredentialRef L184 · PullRequestService L186-338 · SupportedProject L371-381 · IndexedProjectRepo L383-388 · WorkspaceProjects L390-404 · RepositoryBatch L410-416 · ListCursor L418-420 · parseListCursor L425-435 · listCursorKey L437-439 · splitRepositoryKey L441-445 · azureLegacyHost L447-453 · nextListCursor L454-466 · listCursorAt L468-481 · isProviderUnusable L483-485 · UnavailableRequirementOf L487-489 · unavailableRequirement L491-498 · providerDetail L500-511 · mayHaveWritten L512-517 · toPullRequestErrorWith L519-539 · withRateLimitBackoff L541-738 · rankFilterOptions L746-790 · httpRemoteHost L796-807 · isHeadSha L808-813 · make L819-5006 · layer L5008
+- `PullRequestWatchService.test.ts` (376)
+  makeProject L34-58 · makeThread L60-78 · makeLink L80-110 · HarnessOptions L112-126
+- `PullRequestWatchService.ts` (256)
+  PullRequestWatchFailedError L32-39 · PullRequestWatchFromSubagentError L41-48 · PullRequestWatchThreadNotFoundError L50-57 · PullRequestWatchService L59-85 · layer L255
 - `http.test.ts` (99)
   PullRequestTestApi L23-25
 - `http.ts` (25) — Large patches benefit from HTTP compression and flow control.
@@ -36,7 +36,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   oneLine L7-17 · settledReviewSummary L19-30 · reviewGuideInputFromPullRequest L32-45
 - `pullRequestReviewGuideNormalize.test.ts` (111)
 - `pullRequestReviewGuideNormalize.ts` (180)
-  LineRange L7-10 · FileHunks L12-15 · ReviewGuideChange L17-20 · HUNK_HEADER L22 · headerPath L33-39 · parseReviewGuideChange L41-70 · clampExcerpt L72-85 · mergeExcerpts L87-118 · normalizeReviewGuide L122-179
+  LineRange L7-10 · FileHunks L12-15 · ReviewGuideChange L17-20 · HUNK_HEADER L22 · headerPath L33-39 · parseReviewGuideChange L41-70 · clampExcerpt L72-86 · mergeExcerpts L88-119 · normalizeReviewGuide L123-179
 - `pullRequestReviewPosition.test.ts` (93)
 - `pullRequestReviewPosition.ts` (70) — `new` numbers a line in the PR's head, `old` in its base.
   ReviewLineSide L6 · ReviewPatchPosition L8-14 · reviewPositionInPatch L15-69

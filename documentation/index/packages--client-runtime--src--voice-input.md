@@ -6,17 +6,17 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/voice-input/
-- `controller.test.ts` (472)
-  deferred L14-22 · TestRecorder L24-29 · preparedTranscription L31-35 · preparedStreamingTranscription L37-41 · draft L43-50 · createHarness L52-471
-- `controller.ts` (812)
-  VOICE_RECORDING_LIMIT_SECONDS L15 · MICROPHONE_PERMISSION_ERROR L17-19 · isMicrophonePermissionError L21-28 · VoiceInputPhase L30-38 · VoiceInputErrorCode L39-53 · VoiceInputState L55-60 · VoiceInputFailure L62 · voiceInputBlocksSubmission L64-71 · VoiceDraftSnapshot L73-77 · VoiceRecorderStatus L79-84 · VoiceRecorder L86-91 · VoiceInputControllerDependencies L93-124 · TranscriptCommitResult L126-133 · mapPosition L141-159 · resolveTranscriptCommit L161-217 · VoiceInputSession L219-223 · acquireSession L228-237 · releaseSession L239-244 · runTranscriptionOperation L246-258 · errorCode L260-263 · preparationFailure L265-281 · transcriptionFailure L283-300 · VoiceInputController L304-806 · resetVoiceInputGlobalsForTests L808-811
-- `environment.test.ts` (129)
-- `environment.ts` (526)
-  EnvironmentApiClient L36-38 · getEnvironmentSpeechStatus L73-80 · getCloudSpeechKeys L82-89 · getCloudSpeechModels L91-98 · requireCloudSpeechKey L100-115 · setCloudSpeechKey L117-139 · startOpenRouterSignIn L140-159 · finishOpenRouterSignIn L160-170 · getOpenRouterSignInStatus L171-178 · transcribeCloudPcm L180-213 · getEnvironmentSpeechStreamUrl L215-234 · getEnvironmentSpeechModels L236-248 · downloadEnvironmentSpeechModel L250-258 · selectEnvironmentSpeechModel L260-267 · getSpeechModelDownloadOutcome L269-279 · installEnvironmentSpeechModel L280-286 · cancelEnvironmentSpeechModelDownload L288-298 · transcribeEnvironmentPcm L300-320 · postProcessEnvironmentTranscript L321-340 · updateEnvironmentSpeechAcceleration L342-352 · updateEnvironmentSpeechModelUnloadTimeout L354-365 · linkEnvironmentSpeechModels L367-376 · removeEnvironmentSpeechModel L378-385 · unloadEnvironmentSpeechModel L387-394 · getSpeechSynthesisModels L396-408 · startSpeechSynthesis L409-442 · getSpeechSynthesisTimings L443-459 · speakSpeechMath L460-477 · prepareSpeechSynthesis L478-486 · downloadSpeechSynthesisModel L488-496 · +3 more
+- `controller.test.ts` (489)
+  deferred L13-21 · TestRecorder L23-28 · preparedTranscription L30-34 · preparedStreamingTranscription L36-40 · draft L42-49 · createHarness L51-488
+- `controller.ts` (827)
+  MICROPHONE_PERMISSION_ERROR L15-17 · isMicrophonePermissionError L19-26 · isMicrophoneNotFoundError L28-32 · VoiceInputPhase L34-42 · VoiceInputErrorCode L43-58 · VoiceInputState L60-65 · VoiceInputFailure L67 · voiceInputBlocksSubmission L69-76 · VoiceDraftSnapshot L78-82 · VoiceRecorderStatus L84-89 · VoiceRecorder L91-96 · VoiceInputControllerDependencies L98-130 · TranscriptCommitResult L132-139 · mapPosition L147-165 · resolveTranscriptCommit L167-223 · VoiceInputSession L225-229 · acquireSession L234-243 · releaseSession L245-250 · runTranscriptionOperation L252-264 · errorCode L266-269 · preparationFailure L271-287 · transcriptionFailure L289-306 · VoiceInputController L310-821 · resetVoiceInputGlobalsForTests L823-826
+- `environment.test.ts` (202)
+- `environment.ts` (601)
+  EnvironmentApiClient L42-44 · getEnvironmentSpeechStatus L79-86 · getCloudSpeechKeys L88-95 · getCloudSpeechModels L97-104 · requireCloudSpeechKey L106-121 · setCloudSpeechKey L123-145 · startOpenRouterSignIn L146-165 · finishOpenRouterSignIn L166-182 · getOpenRouterSignInStatus L183-192 · transcribeCloudPcm L198-231 · getEnvironmentSpeechStreamUrl L233-252 · getEnvironmentSpeechModels L254-266 · downloadEnvironmentSpeechModel L268-276 · selectEnvironmentSpeechModel L278-288 · getSpeechModelDownloadOutcome L290-300 · installEnvironmentSpeechModel L301-307 · cancelEnvironmentSpeechModelDownload L309-319 · transcribeEnvironmentPcm L321-341 · postProcessEnvironmentTranscript L342-361 · updateEnvironmentSpeechAcceleration L363-373 · updateEnvironmentSpeechModelUnloadTimeout L375-388 · linkEnvironmentSpeechModels L390-399 · removeEnvironmentSpeechModel L401-411 · prewarmEnvironmentSpeech L436-456 · unloadEnvironmentSpeechModel L458-469 · getSpeechSynthesisModels L471-483 · startSpeechSynthesis L484-517 · getSpeechSynthesisTimings L518-534 · speakSpeechMath L535-552 · prepareSpeechSynthesis L553-561 · +4 more
 - `index.ts` (61)
-- `stream.test.ts` (100)
-  TestSocket L6-19 · connect L21-99
-- `stream.ts` (180) — @effect-diagnostics globalTimers:off - imperative WebSocket callbacks own and clear their response deadline.
-  openSpeechStream L16-179
+- `stream.test.ts` (148)
+  TestSocket L6-19 · connect L21-147
+- `stream.ts` (187) — oxlint-disable effecttsgo/global-timers -- imperative WebSocket callbacks own and clear their response deadlin
+  openSpeechStream L17-186
 - `transcription.ts` (58) — Cancellation is cooperative: settle only after the underlying work has stopped.
   VoiceTranscriptionOptions L6-8 · VoiceStreamingSession L10-12 · PreparedVoiceTranscription L14-25 · VoiceTranscriber L27-29 · VoiceTranscriptionErrorCode L38 · VoiceTranscriptionError L40-48 · throwIfVoiceTranscriptionAborted L50-57

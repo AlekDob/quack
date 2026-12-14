@@ -9,29 +9,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `RelayDeliveryProof.ts` (83) — Trust relay headers only with a mint-key-signed proof; otherwise handle the webhook as a direct request.
   RelayDeliveryProof L25-35 · layer L82
 - `Schedule.test.ts` (101)
-- `Schedule.ts` (105)
-  parseTimeOfDay L7-11 · effectiveIntervalMs L13-15 · nextScheduledRunAt L17-49 · weekdayKey L51-55 · isSameSchedule L57-76 · isMissedFixedTimeRun L80-92 · currentFixedTimeSlot L93-104
-- `ScheduledTaskService.interval.test.ts` (167)
-- `ScheduledTaskService.schedule.test.ts` (494)
-- `ScheduledTaskService.test.ts` (1107)
-- `ScheduledTaskService.ts` (2910)
-  WEBHOOK_ROUTE_PREFIX L94-96 · scheduledTaskIdForCommand L97-98 · WebhookOrigin L132-134 · relayHookBaseUrl L138-148 · ScheduledTaskWebhookOrigin L150-155 · WebhookDeliverySkipped L157-160 · RateWindow L162-165 · WebhookTriggerRequest L167-173 · WebhookDeliveryOutcome L175-188 · WebhookTriggerResult L190-204 · resolveThreadMode L231-238 · ScheduledTaskRow L240-264 · WebhookDeliveryRow L266-282 · ScheduledTaskService L284-326 · taskError L328-334 · iso L336-338 · nextRunAt L351-370 · nextRunAfterRun L371-385 · requireFutureOnce L386-394 · errorMessage L396-399 · dispatchErrorMessage L401-415 · threadMovedAway L416-419 · webhookPath L421-423 · webhookEndpoint L425-438 · listDueTasks L482-513 · layer L515-2909
-- `ScheduledTaskService.webhook.test.ts` (906) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no createHmac.
+- `Schedule.ts` (106)
+  parseTimeOfDay L7-11 · effectiveIntervalMs L13-15 · nextScheduledRunAt L17-50 · weekdayKey L52-56 · isSameSchedule L58-77 · isMissedFixedTimeRun L81-93 · currentFixedTimeSlot L94-105
+- `ScheduledTaskService.interval.test.ts` (295)
+- `ScheduledTaskService.schedule.test.ts` (544)
+- `ScheduledTaskService.test.ts` (1182)
+- `ScheduledTaskService.ts` (3021)
+  WEBHOOK_ROUTE_PREFIX L96-98 · scheduledTaskIdForCommand L99-100 · WebhookOrigin L135-137 · relayHookBaseUrl L141-151 · ScheduledTaskWebhookOrigin L153-158 · WebhookDeliverySkipped L160-163 · RateWindow L165-168 · WebhookTriggerRequest L170-176 · WebhookDeliveryOutcome L178-191 · WebhookTriggerResult L193-207 · resolveThreadMode L234-241 · ScheduledTaskRow L243-268 · WebhookDeliveryRow L270-286 · ScheduledTaskService L288-335 · taskError L337-343 · iso L345-347 · nextRunAt L360-379 · nextRunAfterRun L380-394 · requireFutureOnce L395-403 · errorMessage L405-408 · dispatchErrorMessage L410-424 · threadMovedAway L425-428 · webhookPath L430-432 · webhookEndpoint L434-447 · listDueTasks L492-523 · layer L525-3020
+- `ScheduledTaskService.webhook.test.ts` (906) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no createHmac.
   LaunchInput L52
-- `webhookDedupe.ts` (129) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Keys need a deterministic digest, not random bytes.
+- `webhookDedupe.ts` (129) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Keys need a deterministic digest, not random bytes.
   key L9-15 · releaseWebhookReplay L17-22 · acceptWebhookDedupe L45-92 · acceptImmediateWebhookDedupe L94-111 · encodePendingTask L114 · decodePendingTask L115 · decodePendingRequest L126 · dedupeError L127-128
-- `webhookFilter.test.ts` (40)
-- `webhookFilter.ts` (72)
-  FailedWebhookFilter L9-12 · scalarText L14-18 · matchesScalar L20-40 · matchesWebhookFilter L41-55 · findFailedWebhookFilter L56-68 · describeFailedWebhookFilter L69-71
-- `webhookRoute.test.ts` (271) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect's Crypto has no generateKeyPairSync.
+- `webhookFilter.test.ts` (56)
+- `webhookFilter.ts` (74)
+  FailedWebhookFilter L10-13 · scalarText L15-20 · matchesScalar L22-42 · matchesWebhookFilter L43-57 · findFailedWebhookFilter L58-70 · describeFailedWebhookFilter L71-73
+- `webhookRoute.test.ts` (271) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
   WebhookTestApi L37
 - `webhookRoute.ts` (195)
   WEBHOOK_MAX_BODY_BYTES L21-23 · layer L37-194
-- `webhookTemplate.test.ts` (174)
-- `webhookTemplate.ts` (194) — Frame untrusted values with unpredictable per-request tags and break their mentions, preserving template menti
-  WebhookRequest L4-10 · RenderedWebhookPrompt L12-15 · redactHeaders L21-28 · redactQuery L30-47 · paramsObject L58-62 · parseBody L64-75 · hasWebhookWildcard L80-89 · lookup L90-109 · stringify L111-115 · formatWebhookRequest L117-133 · webhookExpressionResolver L134-162 · renderWebhookPrompt L164-193
+- `webhookTemplate.test.ts` (219)
+- `webhookTemplate.ts` (218) — Frame untrusted values with unpredictable per-request tags and break their mentions, preserving template menti
+  WebhookRequest L4-10 · RenderedWebhookPrompt L12-15 · redactHeaders L21-28 · redactQuery L30-47 · paramsObject L58-62 · isWebhookRawNumber L73-77 · parseBody L86-94 · hasWebhookWildcard L99-108 · lookup L109-129 · stringify L131-135 · formatWebhookRequest L137-153 · webhookExpressionResolver L154-186 · renderWebhookPrompt L188-217
 - `webhookUrlToken.ts` (11) — Shows a webhook URL with its last segment withheld, as Settings is where the full URL lives.
   WITHHELD L1 · withoutWebhookUrlToken L9-10
-- `webhookVerification.test.ts` (72) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Node's HMAC is an independent oracle for the Effect imp
-- `webhookVerification.ts` (49) — Compares hashes so the comparison does not leak either string's length.
-  constantTimeEquals L12-22 · verifyWebhookSignature L24-48
+- `webhookVerification.test.ts` (72) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Node's HMAC is an independent oracle for the Effect
+- `webhookVerification.ts` (52) — Compares hashes so the comparison does not leak either string's length.
+  constantTimeEquals L12-22 · verifyWebhookSignature L24-51

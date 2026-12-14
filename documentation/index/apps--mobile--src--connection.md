@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `migration.test.ts` (56)
 - `migration.ts` (114)
   LegacyConnectionMigrationError L36-41 · isRelayManaged L43-45 · migrateConnection L47-88 · migrateLegacyConnectionCatalog L92-113
-- `network-state.test.ts` (550)
-  DeferredRead L18-22 · makeDeferredRead L24-32 · makeFakeNetworkAdapter L34-125 · collectStream L127-549
+- `network-state.test.ts` (553) — oxlint-disable-next-line typescript/no-unsafe-enum-assignment -- expo-network is a type-only import here so th
+  DeferredRead L21-25 · makeDeferredRead L27-35 · makeFakeNetworkAdapter L37-128 · collectStream L130-552
 - `network-state.ts` (294)
   RemovableSubscription L8-10 · MobileNetworkAdapter L12-20 · PendingRead L22-25 · PendingForegroundBroadcast L27-30 · networkStatusFromState L32-40 · createMobileNetworkState L42-293
 - `onboarding.ts` (64)

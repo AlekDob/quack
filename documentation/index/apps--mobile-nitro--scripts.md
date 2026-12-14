@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/scripts/
-- `app-icons.ts` (303) — @effect-diagnostics nodeBuiltinImport:off - a one-off generator script, not app code.
+- `app-icons.ts` (303) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
   SvgNode L31 · tablerIcon L33-46 · scriptObject L82-86 · spriteSymbol L88-95 · fileSvg L96-106
-- `ios-release-identity.ts` (41) — @effect-diagnostics nodeBuiltinImport:off - a build step script, not app code.
-- `native-fingerprint.test.ts` (63) — @effect-diagnostics nodeBuiltinImport:off - builds a throwaway checkout on disk.
-- `native-fingerprint.ts` (112) — @effect-diagnostics nodeBuiltinImport:off - a build step script, not app code.
+- `ios-release-identity.ts` (41) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
+- `native-fingerprint.test.ts` (63) — oxlint-disable effecttsgo/node-builtin-import -- builds a throwaway checkout on disk.
+- `native-fingerprint.ts` (112) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
   NativePlatform L11 · hashFile L47-49 · walk L51-61 · hashTree L62-66 · nativeFingerprint L68-111
-- `preview-stream.ts` (65) — @effect-diagnostics nodeBuiltinImport:off - a build step script, not app code.
-- `provider-icons.ts` (116) — @effect-diagnostics nodeBuiltinImport:off - a one-off generator script, not app code.
+- `preview-stream.ts` (65) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
+- `provider-icons.ts` (116) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
   Icon L11-26 · svg L58-82
-- `source-control-icons.ts` (105) — @effect-diagnostics nodeBuiltinImport:off - a one-off generator script, not app code.
+- `source-control-icons.ts` (105) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
   svg L36-68

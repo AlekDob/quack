@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/cloud/
 - `CloudAuthProvider.test.ts` (112)
   ClerkListener L59 · fakeClerk L61-111
-- `CloudAuthProvider.tsx` (33) — Build-time constant: null when this build has no cloud config.
-  CloudAuthProvider L22-32
+- `CloudAuthProvider.tsx` (42) — Build-time constant: null when this build has no cloud config.
+  CloudAuthProvider L27-41
 - `ConnectOnboardingRouteScreen.tsx` (124)
   ConnectOnboardingRouteScreen L28-30 · ConfiguredConnectOnboardingRouteScreen L32-123
 - `HostRequestsSection.tsx` (147)
@@ -28,7 +28,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `connectOnboardingOptOut.ts` (20) — Lives apart from connectOnboarding.ts so cloudAccountService.ts (which
   isConnectOnboardingOptedOut L7-10 · optOutOfConnectOnboarding L12-19
 - `dpop.test.ts` (101) — <reference types="node" />
-- `dpop.testing.ts` (49) — @effect-diagnostics nodeBuiltinImport:off
+- `dpop.testing.ts` (49) — oxlint-disable effecttsgo/node-builtin-import -- the test stand-in signs DPoP proofs with Node's P-256 in plac
   publicKeyFor L6-15 · createNodeDpopKeysModule L16-48
 - `dpop.ts` (223)
   CloudDpopError L18-21 · cloudDpopError L23-25 · toExpoDigestAlgorithm L36-51 · layer L59-70 · DpopPrivateJwk L72 · DpopProofKeyPair L74-77 · NativeDpopKeys L81-90 · base64UrlToBytes L94-96 · coordinateBytes L98-104 · uncompressedPublicKeyFromJwk L106-112 · publicJwkFromUncompressedPublicKey L114-124 · privateJwkFromPrivateKey L126-131 · generateDpopProofKeyPair L133-145 · prewarmDpopProofKeyPair L178-180 · loadOrCreateDpopProofKeyPair L182-206 · loadOrCreateProofKey L207-222

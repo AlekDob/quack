@@ -10,11 +10,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CloudSpeech.ts` (879)
   synthesisErrorReason L159-165 · SynthesisBackend L167-197 · SpeechSynthesisPart L198-210 · wave L215-238 · elevenLabsAudioBody L240-258 · audioBody L260-287 · openRouterBody L289-296 · CloudSpeech L298-323 · layer L325-878
 - `LocalSpeechSynthesis.test.ts` (258)
-- `LocalSpeechSynthesis.ts` (1892) — @effect-diagnostics nodeBuiltinImport:off - worker parallelism comes from the host's CPU count.
-  LocalVoice L45-52 · LocalModel L54-77 · LocalSynthesisUnknownModel L1164-1167 · LocalSynthesisUnsupportedPlatform L1168-1171 · LocalSynthesisBusy L1172-1175 · LocalSynthesisModelNotFound L1176-1179 · LocalSynthesisInstallFailed L1180-1183 · LocalSynthesisInstallError L1186-1191 · LocalSpeechSynthesis L1193-1228 · localSynthesisLanguage L1238-1246 · localSynthesisRuntime L1255-1275 · layer L1891
+- `LocalSpeechSynthesis.ts` (1890)
+  LocalVoice L44-51 · LocalModel L53-76 · LocalSynthesisUnknownModel L1163-1166 · LocalSynthesisUnsupportedPlatform L1167-1170 · LocalSynthesisBusy L1171-1174 · LocalSynthesisModelNotFound L1175-1178 · LocalSynthesisInstallFailed L1179-1182 · LocalSynthesisInstallError L1185-1190 · LocalSpeechSynthesis L1192-1227 · localSynthesisLanguage L1237-1245 · localSynthesisRuntime L1254-1274 · layer L1889
 - `MathSpeech.test.ts` (24)
-- `MathSpeech.ts` (78) — @effect-diagnostics nodeBuiltinImport:off - Speech Rule Engine is required from disk, beside its rule files.
-  Formula L10 · SpeechRuleEngine L12-18 · MathSpeech L19-28 · layer L77
+- `MathSpeech.ts` (77)
+  Formula L9 · SpeechRuleEngine L11-17 · MathSpeech L18-27 · layer L76
 - `OpenRouterSignIn.test.ts` (98)
 - `OpenRouterSignIn.ts` (148)
   OpenRouterSignIn L32-45 · layer L147
@@ -22,29 +22,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SpeechAligner.ts` (187) — A star before every word lets the alignment pass over speech the text does not spell, such as
   AlignmentAudio L30-37 · AlignmentSession L38-43 · SpeechAligner L45-59 · alignerSpelling L60-74 · timeSpanWords L75-105 · layer L186
 - `SpeechModelStore.test.ts` (245)
-- `SpeechModelStore.ts` (391) — @effect-diagnostics nodeBuiltinImport:off - Effect has no incremental digest.
+- `SpeechModelStore.ts` (391) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest.
   ModelFile L23-25 · SpeechModelDownloadError L27-38 · SpeechModelDownloadProgress L40-43 · SpeechModelStore L45-73 · layer L390
-- `SpeechService.test.ts` (695)
-- `SpeechService.ts` (1012)
-  MAX_SPEECH_BYTES L47-48 · SpeechInvalidAudioError L50-53 · decodeSpeechPcm L55-78 · SpeechOperationError L80-87 · SpeechUnsupportedPlatformError L89-92 · SpeechBusyError L94-96 · SpeechModelNotFoundError L98-101 · SpeechDownloadCancelledError L103-106 · SpeechError L108-114 · LoadedModel L127 · SpeechModels L128 · SpeechStream L130-135 · SpeechService L137-166 · layer L1011
+- `SpeechService.test.ts` (781)
+- `SpeechService.ts` (1111)
+  SpeechInvalidAudioError L50-53 · decodeSpeechPcm L59-89 · SpeechOperationError L91-98 · SpeechUnsupportedPlatformError L100-103 · SpeechBusyError L105-107 · SpeechModelNotFoundError L109-112 · SpeechDownloadCancelledError L114-117 · SpeechError L119-125 · LoadedModel L138 · SpeechModels L139 · SpeechStream L141-146 · SpeechStreamWire L148-151 · SpeechService L154-184 · layer L1110
 - `audio.test.ts` (59)
 - `audio.ts` (175) — Self-contained because the native worker embeds this factory in Node, Electron and SEA.
   createSpeechAudio L2-174
-- `customWords.ts` (229) — These scripts are written without spaces, so a neighbor in one of them still ends a word.
-  makeSpeechTextCorrector L10-196 · applySpeechAliases L198-202 · speechRecognitionWords L203-206 · normalizeSpeechCustomWords L210-228
+- `customWords.ts` (238) — These scripts are written without spaces, so a neighbor in one of them still ends a word.
+  makeSpeechTextCorrector L10-205 · applySpeechAliases L207-211 · speechRecognitionWords L212-215 · normalizeSpeechCustomWords L219-237
 - `fillerWords.ts` (46)
   removeSpeechFillerWords L25-45
-- `http.test.ts` (557) — @effect-diagnostics nodeBuiltinImport:off globalFetch:off globalFetchInEffect:off - real HTTP streaming bounda
-- `http.ts` (513)
-  isOpenRouterCallback L104-116 · signInPage L129-131 · speechHttpApiLayer L133-512
-- `localSynthesisWorker.ts` (361) — @effect-diagnostics nodeBuiltinImport:off - native inference and IPC cleanup need killable Promise boundaries 
+- `http.test.ts` (548) — oxlint-disable effecttsgo/global-fetch-in-effect -- real HTTP streaming boundary test.
+- `http.ts` (515)
+  isOpenRouterCallback L106-118 · signInPage L131-133 · speechHttpApiLayer L135-514
+- `localSynthesisWorker.ts` (361) — oxlint-disable effecttsgo/node-builtin-import -- native inference and IPC cleanup need killable Promise bounda
   runLocalSynthesisWorker L146-152 · Reply L159-168 · SpeechSpan L169 · LocalSynthesisModel L171 · LocalAlignmentModel L172 · LocalSynthesisRequest L174-179 · WorkerOptions L181-192 · startWorker L193-302 · loadLocalSynthesisModel L303-340 · loadLocalAlignmentModel L341-360
 - `model.test.ts` (25)
 - `model.ts` (34)
   SpeechModel L4-22 · SPEECH_MODELS L23-27 · DEFAULT_SPEECH_MODEL_ID L29 · getSpeechModel L30-33
-- `native.test.ts` (229)
-- `native.ts` (479) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - native inference and IPC cleanup need killable Pr
-  Reply L189-205 · runNativeSpeechWorker L238-246 · speechWorkerArgs L248-263 · keepStderrTail L265-275 · listNativeSpeechGpuDevices L277-319 · loadNativeSpeechModel L320-332 · loadNativeSpeechModelOnce L334-470 · NativeSpeechOptions L472-478
+- `native.test.ts` (266)
+- `native.ts` (513) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers -- native inference and IPC cleanup ne
+  Reply L210-226 · runNativeSpeechWorker L259-267 · speechWorkerArgs L269-284 · keepStderrTail L286-296 · listNativeSpeechGpuDevices L298-340 · loadNativeSpeechModel L341-354 · loadNativeSpeechModelOnce L356-504 · NativeSpeechOptions L506-512
 - `nativeLanguage.test.ts` (14)
 - `nativeLanguage.ts` (22) — transcribe.cpp accepts a language only when it equals an entry of the GGUF's
   nativeSpeechLanguage L6-21
@@ -54,14 +54,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SpeechPostProcessing L18-25 · layer L68
 - `silero.ts` (9) — MIT-licensed internal helper; acquired and verified by the existing model store.
   SILERO_VAD L2-8
-- `stream.test.ts` (201)
-  client L18-43
-- `stream.ts` (139)
-  runSpeechSocket L27-115 · speechStreamRouteLayer L117-138
-- `synthesis.test.ts` (628)
-  mp3SampleRate L120-627
-- `synthesisAudio.ts` (290) — @effect-diagnostics nodeBuiltinImport:off - lamejs loads from disk outside the bundle.
-  MAX_SYNTHESIS_BYTES L21-26 · mp3Kbps L27-33 · speechSentenceSpans L34-49 · splitAtPunctuation L50-64 · supertonicText L80-93 · ENCODE_SLICE_SAMPLES L96-101 · pcm16Mono L102-114 · isEncodablePcm L115-129 · wavAudio L130-159 · peakLimiter L160-209 · isEncodableFormat L211-218 · streamingMp3Encoder L219-240 · monoPcm16 L241-249 · encodeMp3 L250-280 · concat L281-289
+- `stream.test.ts` (263)
+  client L18-45
+- `stream.ts` (142)
+  runSpeechSocket L30-118 · speechStreamRouteLayer L120-141
+- `synthesis.test.ts` (644)
+  mp3SampleRate L136-643
+- `synthesisAudio.ts` (291) — oxlint-disable effecttsgo/node-builtin-import -- lamejs loads from disk outside the bundle.
+  MAX_SYNTHESIS_BYTES L21-26 · mp3Kbps L27-33 · speechSentenceSpans L34-49 · splitAtPunctuation L50-64 · supertonicText L80-93 · ENCODE_SLICE_SAMPLES L96-101 · pcm16Mono L102-114 · isEncodablePcm L115-129 · wavAudio L130-159 · peakLimiter L160-210 · isEncodableFormat L212-219 · streamingMp3Encoder L220-241 · monoPcm16 L242-250 · encodeMp3 L251-281 · concat L282-290
 - `synthesisStreams.test.ts` (346)
 - `synthesisStreams.ts` (441)
   joined L47-55 · Job L57-76 · SpeechSynthesisStreams L78-104 · layer L412 · speechSynthesisAudioRouteLayer L414-440
@@ -71,3 +71,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `wordAlignment.test.ts` (18) — two." carries a sentence pause, so it lasts longer than "One".
 - `wordAlignment.ts` (36) — The whitespace-separated words of `text`, as UTF-16 offsets.
   textWords L4-14 · estimateWords L15-35
+
+## apps/server/src/speech/cleanup/
+- `CleanupTagger.ts` (294) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest.
+  SpeechCleanupInstallError L43-53 · SpeechCleanupTagger L55-71 · layer L293
+- `atoms.ts` (75)
+  Atom L3 · Atoms L4 · isCjk L6-17 · DASHES L21 · atomize L29-72 · modelWords L73-74
+- `bpe.ts` (200) — GPT-2's pre-tokenizer without its whitespace branches; a word never holds whitespace.
+  Window L9-15 · Bpe L17-26 · byteChars L28-37 · loadBpe L76-199
+- `clock.ts` (247) — Clock times in the rendered line: "meet at 2.30" is "meet at 2:30", "1830 UTC" is "18:30 UTC",
+  clockTime L86-109 · timeContext L124-140 · splitTimeContext L141-144 · militaryTime L146-154 · clockLookahead L156-160 · clockTimes L162-197 · formatClockText L202-246
+- `config.ts` (159)
+  Asr L5 · Decode L7-15 · Config L17-28 · OUTPUTS L30-36 · WIDTHS L37 · parseConfig L140-158
+- `crf.ts` (207) — Indexed `[from][to]`.
+  Crf L1-6 · argmax L10-20 · lse L22-30 · viterbi L34-54 · forward L56-66 · posteriors L68-87 · gated L88-117 · gatedBio L118-157 · actionAllowed L161-183 · actionCrf L184-197 · spanCrf L198-206
+- `decode.ts` (393)
+  Logits L25-31 · winner L45-55 · casing L56-63 · punctuation L67-84 · danglingNonseamTerminal L153-164 · preservesLowercaseSentenceStart L209-219 · render L229-354 · decodeLine L355-392
+- `itn.ts` (677) — Closed, deterministic grammars for model-tagged spans. An unrecognised span gives
+  Kind L8 · CODE_MARK L217 · IDENTIFIER L218 · bareCase L225-227 · norm L228 · isAmountWord L232 · parseInteger L240-244 · grouped L246-254 · Last L262-264 · intWords L265-320 · Parsed L322 · numberValue L324-345 · number L353-354 · numberInContext L356-438 · unit L439-463 · symbolJoin L465-484 · email L485-510 · url L511-528 · endsSentence L531 · TIME_LEADS L533-544 · MERIDIEMS L545-547 · isClockZone L554-558 · time L570-622 · formatInContext L624-647 · formatWithContext L648-676
+- `itnCode.ts` (557) — A model-tagged CODE span: spoken symbol joins (`foo_bar`, `src/main.rs`, `--dry-run`) and
+  Piece L340 · parsePieces L342-372 · symbolCode L375-431 · hasInternalUpper L435-438 · Word L440 · lowerCamel L449-462 · isUnprefixedCamelIdentifier L464-531 · code L532-556
+- `runtime.ts` (287) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, effecttsgo/global-date -- the ONNX wo
+  TOKENIZER L13 · RUNTIME L14 · MODEL L15-17 · Head L63 · WorkerReply L64-68 · CleanupTagger L78-91 · LOADING_BUDGET_MS L94 · loadCleanupTagger L105-286
+- `safety.ts` (507)
+  Action L20 · bare L25-33 · ProtectedTerms L34-48 · surfaceLocked L53-65 · caseLocked L67 · isProtected L85-95 · startsUppercaseLetter L100-103 · quotative L115-164 · subordinateIMean L165-178 · grammaticalVerbLike L179-246 · clauseBoundaryRepeat L254-321 · clauseFinalActually L323-337 · pairedReplacementAllows L339-376 · repeatedMask L385-436 · enforce L437-506
+- `text.ts` (85) — Rust's char classes, which the reference decoder was written against. JS `\s` and
+  isWhitespace L9 · isAlphabetic L10 · isNumeric L11 · isAlphanumeric L12 · isUppercase L13 · isLowercase L14 · isAsciiDigit L15 · chars L17 · firstChar L18-19 · lastChar L20 · utf8Length L22 · CharTest L24 · trimStartChars L28-36 · trimEndChars L38-44 · trimChars L46-47 · trimEndWhitespace L49 · endsWithAny L51-54 · startsWithAny L56-59 · containsAny L61-64 · whitespaceWords L65-82 · splitWhitespace L84

@@ -12,14 +12,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   authEnvironment L5
 - `clientCache.ts` (21) — Drops the cached shell, threads and server config of each environment through the cache store.
   clearEnvironmentCaches L9-20
-- `cloud.ts` (243)
-  CloudAccount L39-44 · cloudAccountAtom L45-48 · relayEnvironmentDiscovery L50-53 · availableRelayEnvironmentsAtom L54-66 · cloudAccountLoadedAtom L67-72 · managedRelayQueries L73-76 · deregisterRelayEnvironment L78-86 · decideManagedRelayHostRequestCommand L88-93 · useManagedRelayHostRequests L100-112 · ensureRetryOnActive L120-128 · activate L139-157 · deactivate L159-163 · restoreClerkSession L165-172 · startCloudAccount L173-191 · presentCloudAccount L192-209 · signOutOfConnect L218-229 · connectRelayEnvironment L230-242
-- `composerAttachments.test.ts` (121)
-- `composerAttachments.ts` (723)
-  DraftAttachment L52-56 · Draft L58-61 · UploadRequest L62-65 · useDraftAttachments L83-85 · useAttachmentUploadStatus L87-92 · UploadConfig L94-96 · canUpload L97-106 · imageMimeType L108-114 · uploadInput L116-121 · attachmentReference L123-136 · transfer L141-185 · createRegistry L264-287 · uploads L288-291 · retryAttachmentUpload L293-295 · setDraft L297-308 · readDraftAttachments L310-314 · discardAttachmentFiles L315-326 · removeDraftAttachment L328-336 · clearDraftAttachments L338-344 · restoreDraftAttachments L345-360 · takeDraftAttachments L361-378 · attachmentSendBlockReason L379-395 · useAttachmentUploadStatuses L397-401 · uploadAttachmentsForSend L424-458 · pickerOptions L462-470 · addPastedImages L475-515 · addPastedTextAttachment L516-563 · previewDraftAttachments L564-582 · pickDraftAttachments L583-658 · addSharedAttachmentFiles L659-722
-- `composerDrafts.test.ts` (36)
-- `composerDrafts.ts` (200) — apps/mobile's composer drafts: each composer's unsent text and the context records its mention
-  ComposerDraft L22-25 · load L48-65 · scheduleSave L67-96 · update L98-106 · readComposerDraft L108-112 · waitForComposerDraftsLoaded L113-117 · useComposerDraftsReady L118-121 · setComposerDraftText L123-131 · addComposerDraftRecord L132-147 · composerDraftContext L148-154 · clearComposerDraft L156-162 · restoreComposerDraft L163-177 · freshSessionAtom L182-184 · setFreshSessionPending L186-188 · keepFullHistoryAtom L193-195 · setKeepFullHistory L197-199
+- `cloud.ts` (247)
+  CloudAccount L40-45 · cloudAccountAtom L46-49 · relayEnvironmentDiscovery L51-54 · availableRelayEnvironmentsAtom L55-67 · cloudAccountLoadedAtom L68-73 · managedRelayQueries L74-77 · deregisterRelayEnvironment L79-87 · decideManagedRelayHostRequestCommand L89-94 · useManagedRelayHostRequests L101-113 · ensureRetryOnActive L121-129 · activate L140-160 · deactivate L162-167 · restoreClerkSession L169-176 · startCloudAccount L177-195 · presentCloudAccount L196-213 · signOutOfConnect L222-233 · connectRelayEnvironment L234-246
+- `composerAttachments.test.ts` (135)
+- `composerAttachments.ts` (754)
+  DraftAttachment L53-57 · Draft L59-62 · UploadRequest L63-66 · useDraftAttachments L84-86 · useAttachmentUploadStatus L88-93 · UploadConfig L95-97 · canUpload L98-107 · imageMimeType L109-115 · uploadInput L117-122 · attachmentReference L124-137 · transfer L142-189 · createRegistry L268-291 · uploads L292-295 · retryAttachmentUpload L297-299 · setDraft L301-312 · readDraftAttachments L314-318 · discardAttachmentFiles L319-330 · removeDraftAttachment L332-340 · clearDraftAttachments L342-348 · restoreDraftAttachments L349-364 · takeDraftAttachments L365-382 · attachmentSendBlockReason L383-399 · useAttachmentUploadStatuses L401-405 · uploadAttachmentsForSend L428-462 · pickerOptions L470-480 · addPastedImages L485-537 · addPastedTextAttachment L538-590 · previewDraftAttachments L591-609 · pickDraftAttachments L610-687 · addSharedAttachmentFiles L688-753
+- `composerDrafts.test.ts` (53)
+- `composerDrafts.ts` (205) — apps/mobile's composer drafts: each composer's unsent text and the context records its mention
+  ComposerDraft L22-25 · load L48-65 · scheduleSave L67-96 · update L98-106 · readComposerDraft L108-112 · waitForComposerDraftsLoaded L113-117 · useComposerDraftsReady L118-121 · setComposerDraftText L123-131 · addComposerDraftRecord L132-147 · composerDraftContext L148-154 · clearComposerDraft L156-162 · restoreComposerDraft L163-182 · freshSessionAtom L187-189 · setFreshSessionPending L191-193 · keepFullHistoryAtom L198-200 · setKeepFullHistory L202-204
 - `connectionTraces.ts` (17) — Start off until the saved preference loads, mirroring apps/mobile/src/features/observability/diagnosticsSettin
   connectionTracesEnabled L5-7 · applyLoadedConnectionTraces L9-11 · setConnectionTracesEnabled L13-16
 - `device.ts` (89)
@@ -30,28 +30,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   environmentPresentations L17-21 · environmentShell L23 · environmentSnapshotAtom L24-26 · updateBearerConnection L27-37 · connectPairingUrl L39-46 · connectExpectedPairingUrl L48-62 · reachesEnvironment L64-70 · pairRouteDirectly L72-82
 - `filesystem.ts` (37) — Folders on an environment's disk: a project's tracked folders and its workspace file's.
   filesystemEnvironment L16-18 · useFilesystemReadAccess L19-36
-- `forge.ts` (343)
-  pullRequestListPagesKey L48-53 · pullRequestListPagesFamily L60-66 · pullRequestListStatsFamily L67-73 · pullRequests L74-142 · pullRequestStackAtom L143-146 · inferProviderKind L148-161 · findCachedPullRequestSummary L162-236 · issues L238-240 · formatQueryError L241-255 · commandError L256-268 · mergedIssueLists L270-272 · mergedIssueCandidates L273-276 · ForgeEnvironment L278-286 · sameForgeEnvironments L290-316 · forgeEnvironmentsAtom L317-337 · PullRequestListTarget L339-342
+- `forge.ts` (355)
+  pullRequestListPagesKey L49-54 · pullRequestListPagesFamily L61-67 · pullRequestListStatsFamily L68-74 · pullRequests L75-154 · pullRequestStackAtom L155-158 · inferProviderKind L160-173 · findCachedPullRequestSummary L174-248 · issues L250-252 · formatQueryError L253-267 · commandError L268-280 · mergedIssueLists L282-284 · mergedIssueCandidates L285-288 · ForgeEnvironment L290-298 · sameForgeEnvironments L302-328 · forgeEnvironmentsAtom L329-349 · PullRequestListTarget L351-354
 - `mcpApps.ts` (7) — MCP app requests (tool calls, resources, model context), as apps/mobile sends them.
   mcpAppEnvironment L6
 - `newChat.test.ts` (89)
-- `newChat.ts` (296)
-  NewChatDraft L40-54 · selectNewChatProject L67-70 · newChatDraftAtom L72-77 · beginNewChat L78-101 · beginNewChatFromPullRequest L102-116 · updateNewChat L118-131 · projectSettingsOf L133-145 · defaultNewThreadModel L146-170 · defaultNewThreadRuntimeMode L172-177 · defaultWorkspaceMode L179-192 · startNewChat L193-295
+- `newChat.ts` (298)
+  NewChatDraft L40-54 · selectNewChatProject L67-70 · newChatDraftAtom L72-77 · beginNewChat L78-101 · beginNewChatFromPullRequest L102-116 · updateNewChat L118-131 · projectSettingsOf L133-145 · defaultNewThreadModel L146-170 · defaultNewThreadRuntimeMode L172-177 · defaultWorkspaceMode L179-192 · startNewChat L193-289 · resetNewChat L290-297
 - `optionalAtom.ts` (14) — `atom`'s value, or null without mounting anything while there is no atom to read.
   useOptionalAtomValue L6-13
 - `orchestration.ts` (10) — Thread reads beyond the live projection: a work row's full output, as apps/mobile fetches it.
   orchestrationEnvironment L7-9
 - `peerLinks.ts` (159)
   peerLinkEnvironment L33 · threadHandoffEnvironment L34 · useCanMoveThreads L42-56 · useLinkableMachines L57-76 · LinkedEnvironmentConnectState L78-85 · useConnectLinkedEnvironment L86-144 · mintPairingCodeOn L145-158
-- `preferences.logic.test.ts` (188)
-- `preferences.logic.ts` (525)
-  DEFAULT_BASE_FONT_SIZE L24 · DEFAULT_BODY_LINE_HEIGHT L25 · MIN_BASE_FONT_SIZE L26 · MAX_BASE_FONT_SIZE L27 · BASE_FONT_SIZE_STEP L28 · DEFAULT_CODE_FONT_SIZE L30 · DEFAULT_CODE_LINE_NUMBER_FONT_SIZE L31 · DEFAULT_CODE_ROW_HEIGHT L32 · MIN_CODE_FONT_SIZE L33 · MAX_CODE_FONT_SIZE L34 · CODE_FONT_SIZE_STEP L35 · DEFAULT_TERMINAL_FONT_SIZE L37 · TERMINAL_FONT_SIZE_STEP L38 · MIN_TERMINAL_FONT_SIZE L39 · MAX_TERMINAL_FONT_SIZE L40 · normalizeBaseFontSize L42-45 · normalizeCodeFontSize L47-50 · normalizeTerminalFontSize L52-56 · deriveCodeFontSize L58-61 · deriveTerminalFontSize L63-66 · ResolvedAppearance L68-75 · resolveAppearance L77-98 · ResolvedMarkdownFontSizes L100-107 · resolveMarkdownFontSizes L109-134 · ResolvedCodeSurfaceMetrics L136-140 · resolveCodeSurfaceMetrics L142-150 · ThemePreference L152 · ThemePreference L153-155 · ThemeId L156 · ThemeId L157 · +24 more
-- `preferences.ts` (103)
-  preferencesAtom L25-28 · preferencesLoadedAtom L30-35 · systemLocales L36-46 · applyAndroidNav L52-62 · loadPreferences L63-79 · readPreferences L81-85 · savePreferences L86-102
+- `preferences.logic.test.ts` (180)
+- `preferences.logic.ts` (573)
+  DEFAULT_BASE_FONT_SIZE L25 · DEFAULT_BODY_LINE_HEIGHT L26 · MIN_BASE_FONT_SIZE L27 · MAX_BASE_FONT_SIZE L28 · BASE_FONT_SIZE_STEP L29 · DEFAULT_CODE_FONT_SIZE L31 · DEFAULT_CODE_LINE_NUMBER_FONT_SIZE L32 · DEFAULT_CODE_ROW_HEIGHT L33 · MIN_CODE_FONT_SIZE L34 · MAX_CODE_FONT_SIZE L35 · CODE_FONT_SIZE_STEP L36 · DEFAULT_TERMINAL_FONT_SIZE L38 · TERMINAL_FONT_SIZE_STEP L39 · MIN_TERMINAL_FONT_SIZE L40 · MAX_TERMINAL_FONT_SIZE L41 · normalizeBaseFontSize L43-46 · normalizeCodeFontSize L48-51 · normalizeTerminalFontSize L53-57 · deriveCodeFontSize L59-62 · deriveTerminalFontSize L64-67 · ResolvedAppearance L69-76 · resolveAppearance L78-99 · ResolvedMarkdownFontSizes L101-108 · resolveMarkdownFontSizes L110-135 · ResolvedCodeSurfaceMetrics L137-141 · resolveCodeSurfaceMetrics L143-151 · ThemePreference L153 · ThemePreference L154-156 · ThemeId L157 · ThemeId L158 · +25 more
+- `preferences.ts` (105)
+  preferencesAtom L25-28 · preferencesLoadedAtom L30-35 · systemLocales L36-46 · applyAndroidNav L51-65 · loadPreferences L66-82 · readPreferences L84-88 · savePreferences L89-104
 - `preview.ts` (275)
   previewEnvironment L29 · ThreadPreviewTabs L31-36 · applyEvent L48-75 · ServerBrowserTabs L146-149 · useThreadServerBrowserTabs L173-187 · useThreadServerBrowserTabCount L188-202 · useServerBrowserEnabled L203-210 · useEnvironmentPreviewTunnelOff L211-216 · readEnvironmentPreviewTunnelOff L218-223 · usePreviewStreamAccess L245-269 · readPreviewTunnelUrl L270-274
-- `projectClones.ts` (41) — `pending` until the clone stream loads, so a project mid-clone never briefly reads as ready.
-  ProjectCloneState L9 · projectCloneAtom L33-40
+- `projectClones.test.ts` (55)
+- `projectClones.ts` (81) — `pending` until the clone stream loads, so a project mid-clone never briefly reads as ready.
+  ProjectCloneState L10 · projectCloneAtom L34-43 · listedCloneStarts L44-51 · waitForProjectClone L52-80
 - `projects.ts` (55)
   projectEnvironment L13-17 · projectGroupsAtom L18-34 · waitForProject L35-54
 - `providerWorkspace.ts` (13) — Providers load their skills and slash commands per checkout on demand; subscribing scans the
@@ -62,34 +63,36 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   load L36-49 · flush L50-79 · usePullRequestReviewDraft L80-101
 - `registry.ts` (4)
   appAtomRegistry L3
+- `relaySessionRestore.ts` (82)
+  ClerkTokenReader L10 · cancelHandoff L20-29 · restoreRelaySession L30-57 · rememberRelayAccount L58-72 · forgetRelayAccount L73-81
 - `review.ts` (7) — Git diff previews for a thread's folder, as apps/mobile's review reads them.
   reviewEnvironment L6
-- `reviewComments.test.ts` (44)
-- `reviewComments.ts` (134)
-  PendingReviewComment L25-28 · pendingReviewCommentsAtom L38-40 · addReviewComment L45-62 · addPullRequestContext L63-83 · relocateReviewComments L84-103 · removeReviewComment L105-116 · takeReviewComments L117-133
-- `server.ts` (69)
-  environmentSession L19-24 · serverEnvironment L25-29 · describeOutdatedServer L31 · updateOutdatedServer L32-34 · sessionHasScope L35-41 · readEnvironmentScope L43-51 · useEnvironmentScope L58-68
+- `reviewComments.test.ts` (85)
+- `reviewComments.ts` (137)
+  PendingReviewComment L24-27 · pendingReviewCommentsAtom L37-39 · addReviewComment L44-65 · addPullRequestContext L66-86 · relocateReviewComments L87-106 · removeReviewComment L108-119 · takeReviewComments L120-136
+- `server.ts` (85)
+  environmentSession L22-27 · serverEnvironment L28-32 · describeOutdatedServer L34 · updateOutdatedServer L35-37 · sessionHasScope L38-44 · readEnvironmentScope L46-54 · useEnvironmentScope L61-73 · useEnvironmentScopeDenied L74-84
 - `shell.ts` (6)
   shellEnvironment L5
 - `sourceControl.ts` (11) — Source control providers each server found, and the app sign-in flow for hosts that have one.
   sourceControlEnvironment L7-9 · issueTrackerEnvironment L10
 - `terminal.ts` (124)
   terminalEnvironment L26 · useResult L33-40 · terminalErrorText L42-50 · useAttachedTerminalSession L51-90 · useKnownTerminalSessions L91-123
-- `threadList.ts` (264)
-  OperateScopeState L40-43 · environmentOperateScopesAtom L45-57 · environmentServerConfigsAtom L59-69 · threadListEnvironmentsAtom L70-73 · workspaceConnections L75-79 · threadShellSyncAtom L81-93 · workspaceStateAtom L112-120 · useDebouncedValue L142-155 · useThreadSearch L156-226 · useDeadlinePassed L227-232 · useNowAfter L233-251 · useThreadListNow L252-263
+- `threadList.ts` (261)
+  OperateScopeState L37-40 · environmentOperateScopesAtom L42-54 · environmentServerConfigsAtom L56-66 · threadListEnvironmentsAtom L67-70 · workspaceConnections L72-76 · threadShellSyncAtom L78-90 · workspaceStateAtom L109-117 · useDebouncedValue L139-152 · useThreadSearch L153-223 · useDeadlinePassed L224-229 · useNowAfter L230-248 · useThreadListNow L249-260
 - `threadOrder.ts` (22) — apps/mobile's pending thread order: a moved row keeps its new place while its save runs.
   threadDropBusyAtom L18-21
-- `threadOutbox.ts` (471) — @effect-diagnostics globalTimers:off - The retry backoff runs outside an Effect runtime.
-  QueuedNewChat L92 · threadOutboxAtom L101-106 · MessageIdSet L107 · toggle L111-114 · readEnvironmentReady L138-142 · launchingChatsAtom L143-153 · PendingTask L155-157 · pendingTasksAtom L158-166 · withLaunchingThreads L167-197 · setOutbox L201-207 · replaceChat L211-218 · Outcome L220-222 · settle L227-230 · finish L232-237 · scheduleRetry L239-245 · fail L247-255 · deliver L266-344 · retryOrFail L346-361 · pullRequestWorkspace L362-399 · drain L401-405 · startThreadOutbox L410-433 · enqueueNewChat L434-449 · retryQueuedChat L450-455 · holdQueuedChat L456-461 · removeQueuedChat L462-470
+- `threadOutbox.ts` (518)
+  QueuedNewChat L97 · threadOutboxAtom L106-111 · MessageIdSet L112 · toggle L116-119 · readEnvironmentReady L143-147 · launchingChatsAtom L148-158 · PendingTask L160-162 · pendingTasksAtom L163-171 · withLaunchingThreads L172-202 · publishOutbox L210-214 · setOutbox L216-222 · replaceChat L226-233 · DeliveredChat L242-245 · PendingThreadMessage L251-256 · threadPendingMessageAtom L257-264 · pruneDelivered L269-285 · finish L287-302 · scheduleRetry L304-311 · fail L312-321 · deliver L322-399 · retryOrFail L401-416 · pullRequestWorkspace L417-454 · drain L456-460 · startThreadOutbox L465-488 · enqueueNewChat L489-496 · retryQueuedChat L497-502 · holdQueuedChat L503-508 · removeQueuedChat L509-517
 - `threadRequests.ts` (179)
   ThreadRef L30-32 · userInputDraftsAtom L33-37 · respondingRequestsAtom L38-49 · userInputDrafts L50-59 · updateDraft L61-74 · selectUserInputOption L76-85 · setUserInputCustomAnswer L87-96 · whileResponding L98-108 · respondToApproval L110-137 · declineForSend L138-153 · submitUserInput L155-169 · dismissUserInput L171-178
-- `threadRun.ts` (251)
-  ThreadRef L35 · ThreadRunControls L40-46 · useThreadRunControls L56-78 · stopThread L80-87 · resumeThreadRun L88-117 · resumeQueue L119-126 · sendQueuedRunNow L127-142 · removeQueuedRun L144-149 · QueuedRunEdit L151-158 · useQueuedRunEdit L173-175 · useQueuedRunEditSaving L177-181 · beginQueuedRunEdit L182-194 · endQueuedRunEdit L196-200 · removeQueuedRunEditAttachment L201-213 · saveQueuedRunEdit L214-250
-- `threads.ts` (360)
-  environmentThreads L43 · environmentThreadDetails L44-46 · threadEnvironment L49-56 · environmentThreadShells L60-68 · mountedFlag L86-96 · steadyShellsHoldingAtom L117-118 · staleThreadRowEnvironmentIdsAtom L119-120 · syncingThreadsEnvironmentIdsAtom L121-122 · unconfirmedEnvironmentAtom L123-124 · steadyShellsHoldingEnvironmentIdsAtom L125-127 · showLatestThreadRows L128-135 · useThreadListOnScreen L136-143 · useLiveThreadRows L144-148 · steadyNavigationThreadShellsAtom L149-155 · environmentProjects L157-160 · childThreadApprovalsAtom L162-165 · projectAtomOrNone L170-177 · ThreadRef L179-181 · ComposerSettings L182-185 · composerSettingsAtom L191-192 · updateComposerSettings L194-206 · selectThreadModel L207-224 · setComposerRuntimeMode L225-227 · sendMessage L241-334 · visitThread L335-353 · warmThread L354-359
+- `threadRun.ts` (285)
+  ThreadRef L37 · ThreadRunControls L42-48 · useThreadRunControls L58-80 · stopThread L82-89 · resumeThreadRun L90-119 · resumeQueue L121-128 · sendQueuedRunNow L129-144 · removeQueuedRun L146-151 · reorderQueuedRun L153-158 · QueuedRunEdit L160-168 · useQueuedRunEdit L183-185 · useQueuedRunEditSaving L187-191 · beginQueuedRunEdit L192-204 · endQueuedRunEdit L206-210 · removeQueuedRunEditAttachment L211-223 · saveQueuedRunEdit L224-284
+- `threads.ts` (427)
+  environmentThreads L45-50 · undeliveredThreadKeysAtom L52-55 · ThreadStateResult L57 · threadStateAtom L69-70 · environmentThreadDetails L72 · threadFamilies L74-77 · threadEnvironment L78-85 · environmentThreadShells L89-99 · mountedFlag L117-127 · steadyShellsHoldingAtom L148-149 · staleThreadRowEnvironmentIdsAtom L150-151 · syncingThreadsEnvironmentIdsAtom L152-153 · unconfirmedEnvironmentAtom L154-155 · steadyShellsHoldingEnvironmentIdsAtom L156-158 · showLatestThreadRows L159-166 · useThreadListOnScreen L167-174 · useLiveThreadRows L175-177 · useSidebarRowThreadKey L198-204 · steadyNavigationThreadShellsAtom L205-213 · environmentProjects L215-218 · childThreadApprovalsAtom L220-223 · projectAtomOrNone L228-235 · ThreadRef L237-239 · ComposerSettings L240-243 · composerSettingsAtom L249-250 · updateComposerSettings L252-264 · selectThreadModel L265-282 · releaseSavedModelPick L283-291 · setComposerRuntimeMode L292-294 · sendMessage L308-401 · +2 more
 - `usage.ts` (156)
   EnvironmentUsageStatus L21-29 · UsageView L75-83 · useUsage L84-155
 - `vcs.ts` (15) — Checks out a pull request's worktree for a thread started from it.
   gitEnvironment L10-11 · vcsEnvironment L12-13 · vcsActionManager L14
-- `voice.ts` (315)
-  getNativeVoice L49 · voiceGrantAtom L60-64 · CloudVoiceDestination L68 · cloudVoiceDestination L70-79 · chooseVoiceDestination L81-98 · pendingCloudVoiceChoice L100-109 · voiceConnectionAtom L130-132 · cloudVoiceConnectionAtom L133 · runSpeech L135-159 · makeEnvironmentTranscriber L161-225 · voiceRouteAtom L226-244 · voiceStatusAtom L246-253 · voiceModelsAtom L255-262 · cloudVoiceKeysAtom L264-271 · cloudVoiceModelsAtom L273-281 · ModelTarget L283-286 · installVoiceModel L288-291 · selectVoiceModel L293-296 · cancelVoiceModelDownload L298-302 · CloudKeyTarget L304-308 · setCloudVoiceKey L310-314
+- `voice.ts` (371)
+  getNativeVoice L52 · voiceGrantAtom L63-67 · CloudVoiceDestination L71 · cloudVoiceDestination L73-82 · chooseVoiceDestination L84-101 · pendingCloudVoiceChoice L103-112 · voiceConnectionAtom L133-135 · cloudVoiceConnectionAtom L136 · refreshOnActive L138-142 · dictationEnabledAtom L144-163 · voicePrewarmConnectionAtom L164-172 · prewarmVoiceDestination L173-179 · runSpeech L181-205 · makeEnvironmentTranscriber L207-271 · voiceRouteAtom L272-290 · voiceStatusAtom L292-299 · voiceModelsAtom L301-310 · voiceBenchmarksAtom L311-318 · cloudVoiceKeysAtom L320-327 · cloudVoiceModelsAtom L329-337 · ModelTarget L339-342 · installVoiceModel L344-347 · selectVoiceModel L349-352 · cancelVoiceModelDownload L354-358 · CloudKeyTarget L360-364 · setCloudVoiceKey L366-370

@@ -6,11 +6,11 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/htmlRender/
-- `HtmlRender.test.ts` (542) — @effect-diagnostics nodeBuiltinImport:off - plain local servers stand in for LAN services.
+- `HtmlRender.test.ts` (542) — oxlint-disable effecttsgo/node-builtin-import -- plain local servers stand in for LAN services.
 - `HtmlRender.ts` (760)
   HtmlRenderFileError L53-60 · HtmlRenderFileTooLargeError L62-69 · HtmlRenderImagesNotFoundError L71-78 · HtmlRenderLocalImagesDeniedError L80-87 · HtmlRenderImageTooLargeError L89-96 · HtmlRenderPageTooLargeError L98-105 · HtmlRenderViewportHeightError L107-118 · HtmlRenderStoreError L186-193 · HtmlRenderPrepareError L195-200 · HtmlRenderSource L202 · HtmlPreview L204-211 · HtmlRender L213-254 · layer L759
 - `headlessChrome.ts` (639)
   HtmlRenderBrowserError L16-35 · BrowserFailure L37 · ConsoleMessage L39-42 · PageEvents L170-178 · captureHtmlScreenshot L572-611 · measureHtmlHeights L612-638
-- `publicProxy.test.ts` (150) — @effect-diagnostics nodeBuiltinImport:off - raw sockets speak SOCKS5 to the proxy.
-- `publicProxy.ts` (225) — @effect-diagnostics nodeBuiltinImport:off - Effect has no SOCKS proxy or address block list.
-  publicProxy L129-224
+- `publicProxy.test.ts` (149)
+- `publicProxy.ts` (224)
+  publicProxy L128-223

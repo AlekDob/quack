@@ -137,6 +137,7 @@
   "5fc83e63e028cfed": "Anteprima del browser",
   "9a977b37cce7d9ea": "Passkey senza nome",
   "8cfcc2b2943aae3e": "Scegli una passkey",
+  "1cf3eda3c00343a1": "Se hai estratto un AppImage, fai puntare il collegamento all'AppImage originale oppure installa il .deb su Ubuntu o Debian. Se hai usato un gestore di pacchetti, aggiorna da lì.",
   "936b24e87270b744": "Nightly",
   "e0b83984bb26f730": "Stabile",
   "401d077e95c45668": "Sei aggiornato!",
@@ -232,5 +233,8 @@
   "699e785bd8e7ccee": "Copia l'indirizzo email",
   "7b82ecc522028dbb": "Copia l'immagine",
   "a99041bf11de0677": "Configurazione desktop",
-  "4188ef53a7b02ef1": "Immagini"
+  "4188ef53a7b02ef1": "Immagini",
+  "c38ec1ad5100c82e": "Aggiornamento manuale necessario",
+  "50423d47fe8e463f": "Questa copia non può installare gli aggiornamenti. Avvia direttamente l'AppImage oppure installa il .deb su Ubuntu o Debian.",
+  "9836bb67559ddebc": "Apri i download"
 }

@@ -15,11 +15,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TestRpcs L16-19 · TestRpc L20
 - `DefectReporter.ts` (19) — RpcServer reports typed failures too; log only defects.
   layer L18
-- `EventLoopMonitor.ts` (260) — @effect-diagnostics nodeBuiltinImport:off - only node:perf_hooks exposes the event loop delay histogram, and n
-  EventLoopMonitor L31-41 · EventLoopReadings L42-63 · StallLogOptions L134-137 · layer L250-259
-- `HeapAttribution.ts` (109) — @effect-diagnostics nodeBuiltinImport:off - only node:v8 exposes a heap reading cheap enough to take per span.
-  Growth L19-27 · make L28-108
-- `HeapSnapshot.ts` (50) — @effect-diagnostics nodeBuiltinImport:off - v8.writeHeapSnapshot has no Effect equivalent.
+- `EventLoopMonitor.ts` (259)
+  EventLoopMonitor L30-40 · EventLoopReadings L41-62 · StallLogOptions L133-136 · layer L249-258
+- `HeapAttribution.ts` (108) — Smaller growth is noise from concurrent fibers; an attribute on every span would bloat exports.
+  Growth L18-26 · make L27-107
+- `HeapSnapshot.ts` (50) — oxlint-disable effecttsgo/node-builtin-import -- v8.writeHeapSnapshot has no Effect equivalent.
   HeapSnapshotWriteError L14-21 · layer L38-49
 - `Metrics.ts` (227)
   rpcRequestsTotal L10-13 · rpcRequestDuration L15-17 · orchestrationEffectClaimsTotal L28-34 · orchestrationEffectQueueWait L36-42 · otlpExportAttemptFailuresTotal L43-50 · providerSessionsTotal L52-55 · providerTurnsTotal L57-60 · providerTurnDuration L62-66 · serverResidentBytes L67-70 · serverHeapUsedBytes L72-75 · serverCpuUtilization L77-79 · serverEventLoopUtilization L81-83 · serverEventLoopDelayMax L85-88 · runsTotal L90-93 · runDuration L95-97 · runQueueWait L99-101 · gitCommandsTotal L103-106 · gitCommandDuration L108-110 · terminalSessionsTotal L112-115 · webhookDeliveriesTotal L117-120 · webhookDeliveryDuration L122-124 · webhookHeldDelay L126-129 · webhookRunsTotal L131-134 · secretRequestsTotal L136-139 · secretRefsConsumedTotal L141-144 · metricAttributes L146-148 · increment L150-154 · WithMetricsOptions L156-165 · withMetrics L210-217 · withCommandMetrics L218-226

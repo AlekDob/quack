@@ -21,24 +21,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeAgent L34-44 · makeRegistry L46-48 · settings L50-55 · layerResolver L57-73
 - `AcpRegistrySupport.ts` (2432)
   AcpRegistryAgent L162 · AcpRegistryPackageInstallReceipt L181 · AcpRegistryIndex L187-190 · AcpRegistryErrorReason L208 · AcpRegistryErrorReason L209 · AcpRegistryError L211-219 · toAcpRegistryOperationError L221-227 · AcpRegistryPlatformTarget L231-238 · resolveAcpRegistryPlatformTarget L240-256 · resolveAcpRegistryPlatformTargetCandidates L258-267 · ExactPackageSpec L269-272 · parseNpxPackageSpec L274-280 · parseUvxPackageSpec L282-290 · packageManagerFor L292-294 · packageCommandCandidates L296-308 · readEnvironmentPath L310-321 · withoutNpmPrefix L322-330 · withPreferredPath L332-341 · acpRegistryManagedBinaryDirectories L343-433 · ResolvedAcpRegistryDistribution L435-441 · resolveAcpRegistryDistribution L443-484 · ResolvedAcpRegistryAgent L486-490 · AcpRegistryInspection L492-525 · AcpRegistryCatalog L527-554 · layerFromHost L559-573 · AcpRegistryCatalogOptions L575-583 · registryLaunchIdentity L591-614 · isAlreadyExists L616-618 · normalizeRegistryCommandPath L620-632 · validateArchiveEntries L634-640 · +6 more
-- `adapter.ts` (488)
-  ACP_REGISTRY_PROVIDER L70 · ACP_REGISTRY_DEFAULT_INSTANCE_ID L71 · AcpRegistryAdapterV2Options L76-93 · registerMistralVibeAcpExtensions L103-122 · acpRegistryPromptFailure L124-138 · makeAcpRegistryRuntime L140-184 · makeAcpRegistryAdapterV2 L190-434 · AcpRegistryAdapterV2DriverEnv L436-445 · AcpRegistryAdapterV2Driver L447-487
+- `adapter.ts` (500)
+  ACP_REGISTRY_PROVIDER L68 · ACP_REGISTRY_DEFAULT_INSTANCE_ID L69 · AcpRegistryAdapterV2Options L73-90 · registerMistralVibeAcpExtensions L100-119 · acpRegistryPromptFailure L121-135 · makeAcpRegistryRuntime L137-181 · makeAcpRegistryAdapterV2 L187-449 · AcpRegistryAdapterV2DriverEnv L451-460 · AcpRegistryAdapterV2Driver L462-499
 - `auth.test.ts` (454)
 - `auth.ts` (445)
   Runtime L94-97 · makeAcpRegistryAuth L99-444
 - `authenticationState.test.ts` (102)
 - `authenticationState.ts` (83)
   makeAcpRegistryAuthenticationState L27-82
-- `claudeAcp.ts` (120)
-  isClaudeProvisionalSubagentTool L25-32 · extractClaudeSubagentUpdate L34-58 · extractClaudeSubagentSessionEvent L81-119
+- `claudeAcp.ts` (54)
+  isClaudeProvisionalSubagentTool L20-27 · extractClaudeSubagentUpdate L29-53
 - `copilotAcp.ts` (265) — The opt-in raw feed identifies each chunk by the preceding assistant.*_delta task call id.
   copilotClientCapabilitiesMeta L16-30 · isCopilotLostSessionError L40-50 · record L59-63 · CopilotToolIdentity L68-70 · CopilotSessionAttribution L74-78 · copilotToolIdentity L80-87 · makeCopilotSubagentRouting L89-240 · extractCopilotSubagentUpdate L242-264
-- `devinAcp.ts` (64)
-  record L5-9 · normalizeDevinSessionUpdate L11-30 · normalizeDevinToolCall L32-37 · extractDevinSubagentUpdate L39-58 · devinAnswerablePermissionOptions L59-63
+- `devinAcp.ts` (72)
+  record L6-10 · normalizeDevinSessionUpdate L12-31 · normalizeDevinToolCall L33-38 · extractDevinSubagentUpdate L40-59 · rewriteDevinSkillMentions L60-66 · devinAnswerablePermissionOptions L67-71
 - `driver.test.ts` (1049)
   catalogWithInspection L51-63 · providerWithModels L65-531
-- `driver.ts` (1386)
-  acpRegistryProbeTtlMs L83-86 · AcpRegistryEnrichmentCache L88-95 · isAcpRegistryCacheValid L97-109 · updateAcpRegistryEnrichmentCache L111-142 · modelsFromDiscovery L149-207 · acpRegistrySnapshotReadiness L209-264 · SnapshotIdentity L266-271 · baseSnapshot L273-332 · applyAcpRegistryAvailableCommands L334-342 · applyAcpRegistryLiveConfiguration L344-393 · withAcpRegistryDefaultModel L395-410 · applyAcpRegistryUrlAuthAction L412-424 · buildCheckedAcpRegistrySnapshot L443-505 · AcpRegistryDriverEnv L611-614 · AcpRegistryDriver L616-1385
+- `driver.ts` (1382)
+  acpRegistryProbeTtlMs L83-86 · AcpRegistryEnrichmentCache L88-95 · isAcpRegistryCacheValid L97-109 · updateAcpRegistryEnrichmentCache L111-142 · modelsFromDiscovery L149-207 · acpRegistrySnapshotReadiness L209-264 · SnapshotIdentity L266-271 · baseSnapshot L273-332 · applyAcpRegistryAvailableCommands L334-342 · applyAcpRegistryLiveConfiguration L344-393 · withAcpRegistryDefaultModel L395-410 · applyAcpRegistryUrlAuthAction L412-424 · buildCheckedAcpRegistrySnapshot L443-505 · AcpRegistryDriverEnv L611-614 · AcpRegistryDriver L616-1381
 - `droidAcp.ts` (85)
   extractDroidElicitationForm L29-84
 - `kimiAcp.test.ts` (79) — Records trimmed from Kimi Code 2.5.3's wire.jsonl after the follow-up model request failed.
@@ -55,11 +55,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ElicitationRequest L6
 - `opencodeAcp.ts` (137)
   Option L49 · extractOpenCodeElicitationForm L57-136
-- `probe.ts` (1084)
-  advertisedReasoningEffort L77-104 · normalizeAcpRegistryWebUrl L106-110 · normalizedModel L112-121 · normalizeModels L123-144 · AcpRegistryAuthSpawnContext L146-149 · shellDisplayToken L153-155 · terminalAuthCommand L157-167 · normalizeAcpRegistryAuthMethods L169-210 · AcpRegistryAvailableCommands L212-215 · AcpRegistryLiveConfiguration L217-225 · acpRegistryLiveCatalogKey L227-234 · normalizeAcpRegistryLiveConfiguration L236-289 · acpRegistryAdvertisesModelCatalog L296-305 · normalizeAcpRegistryCommands L307-340 · acpRegistryProbeResult L342-374 · acpRegistryProbeFailure L376-399 · AcpRegistryModelDiscovery L400-409 · AcpRegistryConfigurationProbeInput L411-417 · AcpRegistryManagementInput L419 · AcpRegistryConfigurationProbeResult L421-426 · AcpRegistryConfigurationProbe L428-430 · probeAcpRegistryConfiguration L522-743 · makeAcpRegistryManagementRuntime L747-813 · managementFailure L815-870 · listAcpRegistrySessions L872-940 · deleteAcpRegistrySession L942-962 · listAcpRegistryProviders L964-1012 · setAcpRegistryProvider L1014-1039 · disableAcpRegistryProvider L1041-1061 · logoutAcpRegistry L1063-1083
+- `probe.ts` (1085)
+  advertisedReasoningEffort L77-104 · normalizeAcpRegistryWebUrl L106-110 · normalizedModel L112-121 · normalizeModels L123-144 · AcpRegistryAuthSpawnContext L146-149 · shellDisplayToken L153-155 · terminalAuthCommand L157-167 · normalizeAcpRegistryAuthMethods L169-210 · AcpRegistryAvailableCommands L212-215 · AcpRegistryLiveConfiguration L217-225 · acpRegistryLiveCatalogKey L227-234 · normalizeAcpRegistryLiveConfiguration L236-289 · acpRegistryAdvertisesModelCatalog L296-305 · normalizeAcpRegistryCommands L307-341 · acpRegistryProbeResult L343-375 · acpRegistryProbeFailure L377-400 · AcpRegistryModelDiscovery L401-410 · AcpRegistryConfigurationProbeInput L412-418 · AcpRegistryManagementInput L420 · AcpRegistryConfigurationProbeResult L422-427 · AcpRegistryConfigurationProbe L429-431 · probeAcpRegistryConfiguration L523-744 · makeAcpRegistryManagementRuntime L748-814 · managementFailure L816-871 · listAcpRegistrySessions L873-941 · deleteAcpRegistrySession L943-963 · listAcpRegistryProviders L965-1013 · setAcpRegistryProvider L1015-1040 · disableAcpRegistryProvider L1042-1062 · logoutAcpRegistry L1064-1084
 - `sessionPages.test.ts` (72)
 - `sessionPages.ts` (80)
   Continuation L12-22 · makeAcpRegistrySessionPages L23-79
+- `subagentSessions.ts` (95)
+  extractAcpSubagentSessionEvent L37-94
 - `textGeneration.ts` (135)
   makeAcpRegistryTextGeneration L24-134
 

@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/secret-provider-onepassword/src/server/
-- `driver.test.ts` (162) — @effect-diagnostics nodeBuiltinImport:off -- the fake `op` reads the template the driver wrote.
+- `driver.test.ts` (162) — oxlint-disable effecttsgo/node-builtin-import -- the fake `op` reads the template the driver wrote.
   OpResult L22-28 · fakeOp L30-70
 - `driver.ts` (121) — Bounds a read long enough to reach for a fingerprint reader, short enough not to wedge a rebuild.
   driver L91-120

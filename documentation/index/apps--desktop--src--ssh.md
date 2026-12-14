@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/ssh/
-- `DesktopSshEnvironment.ts` (227)
-  DesktopSshEnvironmentRuntimeServices L39-46 · DesktopSshEnvironmentOperationError L48-55 · DesktopSshEnvironmentDiscoverError L57 · DesktopSshEnvironment L59-78 · DesktopSshEnvironmentLayerOptions L80-83 · resolveDesktopSshCliRunner L85-104 · readOrCreateLauncherId L105-122 · discoverDesktopSshHostsEffect L124-126 · isDesktopSshPasswordPromptCancellation L130-137 · unexpectedPasswordPromptError L139-141 · toSshPasswordPromptError L143-171 · make L182-212 · layer L214-226
+- `DesktopSshEnvironment.ts` (233)
+  DesktopSshEnvironmentRuntimeServices L40-47 · DesktopSshEnvironmentOperationError L49-56 · DesktopSshEnvironmentDiscoverError L58 · DesktopSshEnvironment L60-79 · DesktopSshEnvironmentLayerOptions L81-84 · resolveDesktopSshCliRunner L86-105 · readOrCreateLauncherId L106-123 · discoverDesktopSshHostsEffect L125-127 · isDesktopSshPasswordPromptCancellation L131-138 · unexpectedPasswordPromptError L140-142 · toSshPasswordPromptError L144-172 · make L183-218 · layer L220-232
 - `DesktopSshPasswordPrompts.test.ts` (196)
   SentMessage L17-20 · makeTestWindow L22-90 · layerElectronWindow L92-109 · layer L111-195
 - `DesktopSshPasswordPrompts.ts` (486)

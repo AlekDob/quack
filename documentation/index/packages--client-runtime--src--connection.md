@@ -15,22 +15,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Connectivity L8-14 · layer L18-19
 - `credentialStore.ts` (37)
   ConnectionCredentialStore L9-21 · make L23-26 · layerMemory L27-36
-- `diagnosis.test.ts` (99)
-- `diagnosis.ts` (441)
-  ConnectionHopResult L17 · ConnectionDiagnosisHop L19-23 · ConnectionDiagnosis L25-33 · ConnectionDiagnosisInput L35-47 · Located L49-60 · locate L67-98 · headline L100-163 · steps L165-280 · helpSection L282-334 · hopLabel L343-359 · presentConnectionDiagnosis L360-426 · connectionDiagnosisText L431-440
-- `driver.test.ts` (287)
-- `driver.ts` (329)
-  ConnectionDriverProgress L35-43 · RouteConnection L45-48 · EnvironmentConnectionLease L50-53 · RouteCheck L55-59 · RoutePreflight L60 · RouteOrder L62-67 · ConnectionRouteOrder L68-71 · ConnectionDriver L79-93 · connectOverRoutes L95-200 · preflightRoute L202-221 · make L222-326 · layer L328
-- `errors.test.ts` (41)
-- `errors.ts` (346)
-  profileMissingError L20-26 · credentialMissingError L28-36 · isHostCredentialRefusal L37-44 · environmentMismatchError L46-56 · relayProtectedError L58-183 · mapManagedRelayError L185-228 · mapRemoteEnvironmentError L230-327 · mapRemoteDpopEnvironmentError L328-345
+- `diagnosis.test.ts` (253)
+- `diagnosis.ts` (510)
+  ConnectionHopResult L17 · ConnectionDiagnosisHop L19-23 · ConnectionDiagnosis L25-33 · ConnectionDiagnosisInput L35-47 · Located L49-60 · locate L67-98 · headline L100-176 · steps L178-345 · helpSection L347-403 · hopLabel L412-428 · presentConnectionDiagnosis L429-495 · connectionDiagnosisText L500-509
+- `driver.test.ts` (444)
+- `driver.ts` (378)
+  ConnectionDriverProgress L36-44 · RouteConnection L46-49 · EnvironmentConnectionLease L51-54 · RouteCheck L56-60 · RoutePreflight L61 · RouteOrder L63-68 · ConnectionRouteOrder L69-72 · ConnectionDriver L80-94 · connectOverRoutes L96-201 · preflightRoute L203-222 · make L223-375 · layer L377
+- `errors.test.ts` (128)
+- `errors.ts` (394)
+  profileMissingError L24-30 · credentialMissingError L32-40 · isHostCredentialRefusal L41-48 · environmentMismatchError L50-60 · relayProtectedError L62-191 · mapManagedRelayError L193-236 · mapEnvironmentAuthInvalidError L238-291 · mapRemoteEnvironmentError L293-384 · mapRemoteDpopEnvironmentError L385-393
 - `hostFreeze.ts` (39) — Says why a host stopped answering, from the recent stall it reports on
   HostFreezeNotice L5-13 · hostFreezeNotice L14-38
 - `index.ts` (25)
-- `layer.ts` (206)
-  watchDiscoveredCompatibility L22-79 · adoptDiscoveredEnvironments L80-143 · ConnectionLayerOptions L145-148 · layerWithOptions L150-203 · layer L205
-- `model.ts` (237)
-  PrimaryConnectionTarget L12-19 · BearerConnectionTarget L21-27 · RelayConnectionTarget L29-34 · SshConnectionTarget L36-42 · ConnectionTarget L44-49 · ConnectionTarget L50 · PersistedConnectionTarget L52-56 · PersistedConnectionTarget L57 · NetworkStatus L59 · ConnectionTransientReason L61-70 · ConnectionTransientReason L71 · ConnectionBlockedReason L73-78 · ConnectionBlockedReason L79-81 · ConnectionHop L82 · ConnectionHop L83-85 · ConnectionFailureCause L86-94 · ConnectionFailureCause L95-101 · ConnectionTransientError L109-124 · ConnectionBlockedError L126-141 · ConnectionAttemptError L143 · DPOP_ACCESS_TOKEN_REFRESH_SKEW_MS L145 · PreparedHttpAuthorization L147-158 · DirectDpopConnection L160-164 · PreparedConnection L166-176 · SupervisorConnectionPhase L178-184 · ConnectionAttemptStage L186 · SupervisorConnectionState L188-204 · NO_REFUSED_ROUTES L206 · ConnectionProjectionPhase L208 · connectionProjectionPhase L210-224 · +1 more
+- `layer.ts` (254)
+  watchDiscoveredCompatibility L22-78 · wakeBackedOffDiscoveredEnvironments L79-126 · adoptDiscoveredEnvironments L127-190 · ConnectionLayerOptions L192-195 · layerWithOptions L197-251 · layer L253
+- `model.ts` (241)
+  PrimaryConnectionTarget L12-19 · BearerConnectionTarget L21-27 · RelayConnectionTarget L29-34 · SshConnectionTarget L36-42 · ConnectionTarget L44-49 · ConnectionTarget L50 · PersistedConnectionTarget L52-56 · PersistedConnectionTarget L57 · NetworkStatus L59 · ConnectionTransientReason L61-70 · ConnectionTransientReason L71 · ConnectionBlockedReason L73-78 · ConnectionBlockedReason L79-81 · ConnectionHop L82 · ConnectionHop L83-85 · ConnectionFailureCause L86-98 · ConnectionFailureCause L99-105 · ConnectionTransientError L113-128 · ConnectionBlockedError L130-145 · ConnectionAttemptError L147 · DPOP_ACCESS_TOKEN_REFRESH_SKEW_MS L149 · PreparedHttpAuthorization L151-162 · DirectDpopConnection L164-168 · PreparedConnection L170-180 · SupervisorConnectionPhase L182-188 · ConnectionAttemptStage L190 · SupervisorConnectionState L192-208 · NO_REFUSED_ROUTES L210 · ConnectionProjectionPhase L212 · connectionProjectionPhase L214-228 · +1 more
 - `onboarding.ssh.test.ts` (113)
 - `onboarding.test.ts` (926)
   layerPairingHttp L61-173 · layerPairingOnboarding L175-214
@@ -38,8 +38,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PairingConnectionInput L64-69 · SshConnectionInput L71-75 · DirectPairingInput L77-81 · BearerConnectionUpdateInput L83-86 · ConnectionOnboarding L88-120 · bearerConnectionId L137-139 · differentMachineError L141-148 · preparePairingRegistration L150-236 · supportsDirectPairing L257-264 · prepareBearerConnectionUpdate L421-481 · make L551-597 · layer L599
 - `outdatedHostUpdate.test.ts` (348)
   Listener L53 · OutdatedHostSocket L55-347
-- `outdatedHostUpdate.ts` (255)
-  OutdatedHostUpdateError L47-54 · OutdatedHostUpdateStage L56 · describeOutdatedHost L74-81 · updateOutdatedHost L82-250 · isCompatibleDescriptor L252-254
+- `outdatedHostUpdate.ts` (253)
+  OutdatedHostUpdateError L47-54 · OutdatedHostUpdateStage L56 · describeOutdatedHost L74-81 · updateOutdatedHost L82-248 · isCompatibleDescriptor L250-252
 - `presentation.test.ts` (162)
   supervisorState L42-161
 - `presentation.ts` (221)
@@ -48,21 +48,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectionProfileStore L8-17 · make L19-20
 - `pullRequestRoutingPermissions.ts` (176)
   PullRequestRoutingPermission L15 · PullRequestRoutingPermission L16 · StoredPullRequestRoutingPermission L17-21 · StoredPullRequestRoutingPermission L22-28 · pullRequestRoutingConnectionKey L29-40 · routeConnectionKey L42-78 · pullRequestRoutingPermissionFor L80-88 · PullRequestRoutingPermissions L90-113 · makePullRequestRoutingPermissions L115-175
-- `registry.test.ts` (2151)
-  SessionControl L144-146 · routesOf L543-545 · hasRoutes L547-549 · replaceRoutes L551-564 · registrySpanNames L566-575 · awaitConnectionState L577-2150
-- `registry.ts` (1390)
-  unsupportedState L67-76 · EnvironmentNotRegisteredError L78-87 · PlatformEnvironmentRemovalError L89-98 · RegistrationOptions L100-105 · EnvironmentRegistry L107-232 · EnvironmentServiceScope L234-240 · make L241-1387 · layer L1389
+- `registry.test.ts` (2269)
+  SessionControl L148-150 · routesOf L547-549 · hasRoutes L551-553 · replaceRoutes L555-568 · registrySpanNames L570-579 · awaitConnectionState L581-2268
+- `registry.ts` (1391)
+  unsupportedState L67-76 · EnvironmentNotRegisteredError L78-87 · PlatformEnvironmentRemovalError L89-98 · RegistrationOptions L100-105 · EnvironmentRegistry L107-232 · EnvironmentServiceScope L234-240 · make L241-1388 · layer L1390
 - `resolver.test.ts` (362)
   catalogEntry L49-54
 - `resolver.ts` (344)
   ConnectionResolver L56-74 · primarySocketUrl L80-91 · make L278-341 · layer L343
-- `routes.test.ts` (334)
-  direct L31-48 · learned L58-333
-- `routes.ts` (576)
-  ConnectionRouteKind L25-32 · connectionRouteId L36-46 · connectionRoutes L48-50 · entryWithRoutes L52-67 · routeEntry L69-74 · targetWithLabel L76-89 · routesWithLabel L90-96 · entryWithLabel L98-104 · routeHttpBaseUrl L106-110 · routeHostname L112-120 · directAddressKind L122-127 · connectionRouteKind L129-153 · routeKeepsItsHost L154-159 · isNearbyAddress L160-167 · insertRoute L179-193 · upsertRoute L195-205 · findRouteToSameAddress L207-213 · routeAddressKey L215-225 · connectionRouteLabelText L230-255 · connectionRouteAddress L257-265 · hasSavedBearerRoute L266-267 · hasRelayRoute L269-275 · mergeLearnedRoutes L277-387 · tokenAllowsPlainHttp L388-405 · sendsTokenInClear L406-424 · usableRoutes L425-428 · ReportedEndpoint L430-433 · withNetwork L435-455 · learnedConnectionId L457-465 · credentialConnectionId L467-472 · +10 more
-- `supervisor.test.ts` (2357)
+- `routes.test.ts` (354)
+  direct L32-49 · learned L59-353
+- `routes.ts` (598)
+  ConnectionRouteKind L26-33 · connectionRouteId L37-47 · connectionRoutes L49-51 · entryWithRoutes L53-68 · routeEntry L70-75 · targetWithLabel L77-90 · routesWithLabel L91-97 · entryWithLabel L99-105 · routeHttpBaseUrl L107-111 · routeHostname L113-121 · directAddressKind L123-128 · connectionRouteKind L130-154 · routeKeepsItsHost L155-166 · isDirectUploadConnection L167-181 · isNearbyAddress L182-189 · insertRoute L201-215 · upsertRoute L217-227 · findRouteToSameAddress L229-235 · routeAddressKey L237-247 · connectionRouteLabelText L252-277 · connectionRouteAddress L279-287 · hasSavedBearerRoute L288-289 · hasRelayRoute L291-297 · mergeLearnedRoutes L299-409 · tokenAllowsPlainHttp L410-427 · sendsTokenInClear L428-446 · usableRoutes L447-450 · ReportedEndpoint L452-455 · withNetwork L457-477 · learnedConnectionId L479-487 · +11 more
+- `supervisor.test.ts` (2386)
   preparedFor L138-143 · transient L149-154 · blocked L156-161 · hostRefusal L163-169 · awaitState L171-180 · recordLogs L182-192
-- `supervisor.ts` (1963)
-  SupervisorIntent L109-112 · SupervisorSignal L114-123 · ConnectedLeaseSignal L124 · PendingRetryTrace L126-131 · ConnectedLease L133-139 · mergeRefusedRoutes L141-153 · setIfChanged L154-162 · TracedAttemptFailure L179-182 · AttemptOutcome L184-196 · EstablishedLease L198-204 · Replacement L205-208 · EstablishmentEvent L210-216 · EnvironmentSupervisorOptions L218-231 · retryDelayMs L233-236 · SilentRoute L238-241 · backOffSilentRoute L243-250 · annotateTarget L252-258 · availableState L260-272 · offlineState L274-291 · connectingState L293-311 · failureFromCause L313-325 · unexpectedFailure L327-335 · EnvironmentSupervisor L337-352 · make L354-1962
+- `supervisor.ts` (1997)
+  SupervisorIntent L109-112 · SupervisorSignal L114-123 · ConnectedLeaseSignal L124 · PendingRetryTrace L126-131 · ConnectedLease L133-139 · mergeRefusedRoutes L141-153 · setIfChanged L154-162 · TracedAttemptFailure L179-182 · AttemptOutcome L184-196 · EstablishedLease L198-204 · Replacement L205-208 · EstablishmentEvent L210-216 · EnvironmentSupervisorOptions L218-231 · retryDelayMs L233-236 · SilentRoute L238-241 · backOffSilentRoute L243-250 · annotateTarget L252-258 · availableState L260-272 · offlineState L274-291 · connectingState L293-311 · failureFromCause L313-325 · unexpectedFailure L327-335 · EnvironmentSupervisor L337-353 · make L355-1996
 - `wakeups.ts` (56)
   ConnectionWakeup L5-11 · isApplicationActiveWakeup L13-19 · resetsRetryBackoff L21-26 · shouldResubscribeAfterWakeup L27-31 · shouldRelistAccountAfterWakeup L32-40 · reachesConnectionSupervisor L41-43 · ConnectionWakeups L45-50 · layer L54-55

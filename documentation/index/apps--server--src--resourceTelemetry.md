@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/resourceTelemetry/
-- `DesktopTelemetryReceiver.test.ts` (128) — @effect-diagnostics nodeBuiltinImport:off
-- `DesktopTelemetryReceiver.ts` (850) — @effect-diagnostics nodeBuiltinImport:off
+- `DesktopTelemetryReceiver.test.ts` (128) — oxlint-disable effecttsgo/node-builtin-import -- inspects and restores Node's process-wide TLS CA list, which 
+- `DesktopTelemetryReceiver.ts` (850) — oxlint-disable effecttsgo/node-builtin-import -- writes to a raw file descriptor and edits Node's default TLS 
   DesktopTelemetryDescriptorUnavailable L48-57 · DesktopTelemetryProtocolMismatch L59-69 · DesktopTelemetryDecodeFailed L71-80 · DesktopTelemetryStreamFailed L82-92 · DesktopTelemetryStreamClosed L94-103 · DesktopTelemetryStale L105-115 · DesktopTelemetryReceiverError L117-122 · DesktopTelemetryControlFailed L124-135 · DesktopTelemetryControlStalled L137-147 · DesktopTelemetryControlError L149-151 · DesktopTelemetryReceiverHealth L153-159 · DesktopTrackSwitch L160-163 · DesktopTelemetryReceiver L165-217 · DesktopShellCertificatesUpdateFailed L219-226 · makeApplyDesktopShellEnvironmentSnapshot L228-281 · isDesktopTelemetryContactStale L292-300 · resolveDesktopTelemetrySnapshotStaleAfterMs L302-310 · initialDesktopTelemetryContactAt L312-317 · normalizeReceiverError L335-345 · writeAllToFileDescriptor L347-394 · requireDesktopTelemetryWriteProgress L396-404 · makeDesktopShellEnvironmentUpdates L406-425 · make L426-785 · layer L787 · layerTest L789-849
-- `HostResources.test.ts` (759)
-- `HostResources.ts` (1199) — @effect-diagnostics-next-line nodeBuiltinImport:off -- Effect has no free-space query.
-  HostResources L33-44 · parseCpuList L45-55 · pinnedCpu L56-69 · readCpu L71-81 · CpuLimit L83-89 · CpuReading L90-100 · cpuIdleBetween L101-131 · darwinAvailableMemory L133-144 · psiAverage L145-148 · PressureSample L150-168 · PressureLevels L170-175 · CALM L177 · grade L189-200 · whileCpusBusy L210-219 · diskLevel L221-232 · nextPressureLevels L233-281 · roundCoarsely L291-297 · roundCores L298-303 · heaviestAgents L304-319 · DiscoveredMount L328-332 · parseLinuxMounts L415-492 · parseDarwinMounts L506-573 · parseWindowsDrives L578-603 · cgroupNumber L605-608 · layer L1198
+- `HostResources.test.ts` (796)
+- `HostResources.ts` (1212) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect has no free-space query.
+  HostResources L35-46 · parseCpuList L47-57 · pinnedCpu L58-71 · readCpu L73-83 · CpuLimit L85-91 · CpuReading L92-102 · cpuIdleBetween L103-133 · darwinAvailableMemory L135-146 · psiAverage L147-150 · PressureSample L152-170 · PressureLevels L172-177 · CALM L179 · grade L191-202 · whileCpusBusy L212-221 · diskLevel L223-234 · nextPressureLevels L235-283 · roundCoarsely L293-299 · roundCores L300-305 · heaviestAgents L306-321 · DiscoveredMount L330-334 · parseLinuxMounts L417-494 · parseDarwinMounts L508-575 · parseWindowsDrives L580-605 · cgroupNumber L607-610 · layer L1211
 - `Model.test.ts` (293)
   processSample L16-34 · nativeSnapshot L36-52 · electronMetric L54-65 · desktopSnapshot L67-93 · merge L95-292
 - `Model.ts` (635)

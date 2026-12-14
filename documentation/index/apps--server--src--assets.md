@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/assets/
-- `AssetAccess.test.ts` (2027) — @effect-diagnostics nodeBuiltinImport:off - tests inject swaps at the native open boundary.
+- `AssetAccess.test.ts` (2048) — oxlint-disable effecttsgo/node-builtin-import -- tests inject swaps at the native open boundary.
 - `AssetAccess.ts` (1220)
   ASSET_ROUTE_PREFIX L77 · AssetClaims L214 · ResolvedAsset L220-242 · decodeClaims L244-250 · decodeRelativePath L252-258 · readMcpAppHtml L260-274 · issueAssetUrl L646-1028 · resolveAsset L1030-1219
 - `AssetSigner.ts` (14) — Signs asset and attachment-upload URLs; both share one key.
   AssetSigner L8-11 · layer L13
-- `AttachmentUpload.test.ts` (228) — @effect-diagnostics nodeBuiltinImport:off
-- `AttachmentUpload.ts` (290) — @effect-diagnostics nodeBuiltinImport:off -- exclusive copy and streaming hashes are filesystem boundaries mis
-  ATTACHMENT_UPLOAD_ROUTE_PREFIX L36 · AttachmentUploadClaims L53 · decodeClaims L59-65 · issueAttachmentUploadUrl L67-118 · validateAttachmentUploadToken L120-144 · StoreAttachmentUploadResult L146-148 · storeAttachmentUpload L150-268 · deletePendingAttachment L270-289
-- `MediaFile.ts` (145) — @effect-diagnostics nodeBuiltinImport:off - FileSystem does not expose no-follow
+- `AttachmentUpload.test.ts` (296) — oxlint-disable effecttsgo/node-builtin-import -- mocks node:fs/promises statfs and inspects the files an uploa
+- `AttachmentUpload.ts` (349) — oxlint-disable effecttsgo/node-builtin-import -- exclusive copy and streaming hashes are filesystem boundaries
+  ATTACHMENT_UPLOAD_ROUTE_PREFIX L37 · AttachmentUploadClaims L54 · decodeClaims L60-66 · issueAttachmentUploadUrl L68-119 · validateAttachmentUploadToken L121-145 · StoreAttachmentUploadResult L189-191 · storeAttachmentUpload L193-324 · deletePendingAttachment L326-348
+- `MediaFile.ts` (145) — oxlint-disable effecttsgo/node-builtin-import -- FileSystem does not expose no-follow
   MediaFileOpenError L10-17 · MediaFileReadError L19-26 · MediaFileStatError L28-35 · OpenMediaFile L37-40 · realPathWithoutNativeResolver L48-49 · openMediaFile L51-100 · mediaFileRevision L101-104 · readFileRevision L105-108 · readMediaFileHeader L110-118 · statMediaFile L120-128 · streamMediaFile L130-144
 - `NativeAppIconResolver.ts` (280)
   NativeAppIconResolver L29-34 · appCacheKey L36-38 · appFromCacheKey L40-42 · escapeSpotlightString L83-85 · containsControlCharacter L87-92 · make L220-277 · layer L279

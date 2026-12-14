@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/guest/
 - `GuestShareService.test.ts` (1378)
   RecordedAnalytics L121-124
-- `GuestShareService.ts` (844)
-  GuestShareAccessError L98-120 · SessionClaims L138 · GuestShareService L143-208 · SentReply L209-214 · layer L843
+- `GuestShareService.ts` (845)
+  GuestShareAccessError L99-122 · SessionClaims L140 · GuestShareService L145-210 · SentReply L211-216 · layer L844
 - `guestAttachments.test.ts` (22) — Shown as a link, in code, or not at all: the guest sees no image, so none loads.
 - `guestAttachments.ts` (145) — A file from a guest's message request, saved by the multipart parser to a temporary path.
   GuestUpload L12-18 · InspectedGuestUpload L19-25 · GuestUploadRejection L27-29 · GuestAttachmentDraft L30-37 · GUEST_UPLOAD_HEADER_BYTES L38 · matchesImageSignature L53-54 · guestHostImageType L68-76 · repliesShowImage L77-94 · classifyGuestUploads L107-144

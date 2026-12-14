@@ -9,15 +9,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `checks.test.ts` (86)
 - `checks.ts` (204) — One node of an agent-device `snapshot --json`, on iOS or Android.
   Rect L1-8 · SnapshotNode L9-23 · Snapshot L25-30 · Check L32-36 · check L38-44 · describeRect L64-67 · ancestors L81-91 · keyboardRect L95-98 · tabBarRect L103-119 · layoutChecks L129-194 · findLabel L196-203
-- `device.ts` (261) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off globalDate:off - Host-side device automation uses N
+- `device.ts` (261) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, effecttsgo/global-date -- Host-side d
   BUNDLE_ID L11 · RunResult L13-17 · run L19-47 · delay L49-51 · Pool L52-63 · AgentDeviceError L65-67 · poolError L76-80 · Device L82-260
-- `journey.ts` (298) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off - Host-side device automation.
+- `journey.ts` (298) — oxlint-disable effecttsgo/node-builtin-import -- Host-side device automation.
   StepResult L20-28 · runJourney L67-297
 - `poses.ts` (118) — A model name from the pool's catalog (`GET /v1/catalog`).
   Pose L1-14 · POSES L18-117
-- `report.ts` (97) — @effect-diagnostics nodeBuiltinImport:off - Writes a static HTML report.
+- `report.ts` (97) — oxlint-disable effecttsgo/node-builtin-import -- Writes a static HTML report.
   Finding L9-13 · PoseResult L15-22 · failedChecks L24-27 · poseFailed L29-32 · poolBlocked L33-34 · renderReport L50-96
-- `review.ts` (71) — @effect-diagnostics nodeBuiltinImport:off - Runs the Claude Code CLI as a reviewer.
-  reviewPose L32-70
-- `video.ts` (149) — @effect-diagnostics nodeBuiltinImport:off - Host-side video analysis shells out to ffmpeg.
+- `review.ts` (69)
+  reviewPose L30-68
+- `video.ts` (149) — oxlint-disable effecttsgo/node-builtin-import -- Host-side video analysis shells out to ffmpeg.
   pixelWidth L10-25 · grayFrames L26-67 · FrameProgress L76-85 · lagCheck L97-148

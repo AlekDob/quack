@@ -6,8 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/connection/
-- `ConnectDeviceApprovalCoordinator.tsx` (360)
-  ConnectDeviceApprovalCoordinator L36-62 · ManagedHostWatchers L64-86 · NewDeviceNotice L88-91 · NewConnectDeviceWatcher L200-249 · ApprovalAnswer L251 · QueuedApprovalPrompt L253-257 · EnvironmentApprovalWatcher L301-359
-- `connectDeviceApproval.test.ts` (49)
+- `ConnectDeviceApprovalCoordinator.tsx` (352)
+  ConnectDeviceApprovalCoordinator L36-62 · ManagedHostWatchers L64-86 · NewDeviceNotice L88-91 · NewConnectDeviceWatcher L194-241 · ApprovalAnswer L243 · QueuedApprovalPrompt L245-249 · EnvironmentApprovalWatcher L293-351
+- `WelcomeCoordinator.tsx` (72)
+  WelcomeRoutes L22 · Welcome L38-46 · WelcomeCoordinator L48-71
+- `WelcomeIntro.tsx` (129)
+  loadLayers L19-31 · Images L33 · WelcomeIntro L35-128
+- `WelcomeScreen.tsx` (106)
+  WelcomeScreen L24-105
+- `connectDeviceApproval.test.ts` (40)
 - `connectDeviceApproval.ts` (93)
   ConnectDeviceApprovalPrompt L6-10 · describeConnectDevice L12-19 · connectDeviceApprovalPrompts L20-47 · createApprovalPromptQueue L48-92

@@ -13,6 +13,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `HostPowerMonitor.test.ts` (44)
 - `HostPowerMonitor.ts` (102)
   HostPowerMonitor L13-20 · samePowerState L38-49 · make L51-82 · layer L84-101
-- `KeepAwake.test.ts` (37)
-- `KeepAwake.ts` (256)
-  inhibitorCommand L31-99 · holdWhileWanted L100-116 · KeepAwakeInhibitorExited L130-137 · layer L139-255
+- `KeepAwake.test.ts` (92)
+- `KeepAwake.ts` (298)
+  inhibitorCommand L47-117 · holdWhileWanted L118-134 · KeepAwakeInhibitorExited L149-161 · hasActiveWork L162-190 · layer L192-297

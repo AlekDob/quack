@@ -16,9 +16,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MetricsError L23-28 · output L29-33 · powershell L34-37 · nowMs L38 · httpServerOn L40-43 · descendantsOf L44-78 · freePort L79-85 · machineLoad L87-106 · watchMachine L170-213 · runAbRounds L214-253
 
 ## scripts/metrics/mobile/
-- `cases.ts` (487) — @effect-diagnostics globalDate:off globalJsonInEffect:off - probe windows are wall-clock; the probe types its 
-  CaseFailure L16-20 · Fixtures L21-26 · CaseContext L28-38 · SCROLL_HOME_THREAD_COUNT L201 · CaseRun L203-205 · CASES L320-483 · CaseName L485 · CASE_NAMES L486
-- `mobile-metrics.ts` (822) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalJsonInEffect:off - leases go through mobile-beh
+- `cases.ts` (487) — oxlint-disable effecttsgo/global-json-in-effect -- probe windows are wall-clock; the probe types its own JSON.
+  CaseFailure L16-21 · Fixtures L22-27 · CaseContext L29-39 · SCROLL_HOME_THREAD_COUNT L202 · CaseRun L204-206 · CASES L322-483 · CaseName L485 · CASE_NAMES L486
+- `mobile-metrics.ts` (822) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-json-in-effect -- leases go through mobile-be
   Platform L132 · MeasureOptions L134-149 · BenchmarkDriver L357-360
 - `report.test.ts` (68)
 - `report.ts` (385) — The pure half of mobile-metrics.ts: what one probe window measured, the JSON a run
@@ -34,8 +34,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## scripts/metrics/web/
 - `client-metrics.test.ts` (218)
-- `client-metrics.ts` (2155) — Measures thread switching, right-panel cost and client memory/CPU in the real web app: a
-  ThreadName L164 · Seeded L166-180 · measureLoads L667-686 · Harness L732-744 · Mode L745-748 · Driver L902-904 · MeasureOptions L1310-1328
+- `client-metrics.ts` (2157) — Measures thread switching, right-panel cost and client memory/CPU in the real web app: a
+  ThreadName L164 · Seeded L166-180 · measureLoads L669-688 · Harness L734-746 · Mode L747-750 · Driver L904-906 · MeasureOptions L1312-1330
 - `probes.ts` (192) — Scripts client-metrics.ts runs inside the page. They are strings because they run in
   RENDER_PROBE L12-117 · ProbeReading L120-126 · ProbeReading L127-129 · rendersOf L130-140 · DOM_CENSUS L141-174 · Census L176-191
 - `report.ts` (544) — The pure half of client-metrics.ts: the JSON it writes, its tables, how two files
@@ -48,4 +48,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WireByteTotalsSchema L5-12 · WireByteTotals L13 · WireMetricCeilingSchema L15-18 · WireScenarioSchema L20-34 · WireScenario L35 · WireBucketSchema L37-44 · WireModeSummarySchema L46-58 · WireTransferBenchmarkSchema L60-66 · WireTransferBenchmark L67 · ClientWireMetricSchema L69-75 · ClientWireMetric L76 · ClientWireBenchmarkSchema L78-81 · ClientWireBenchmark L82 · WireSnapshotSchema L84-88 · WireSnapshot L89 · hasConsistentServerAggregates L104-159 · normalizeWireSnapshot L161-186 · formatBytes L188-192 · formatValue L194-196 · formatDelta L198-209 · modeLabel L213-215 · isRemoteNoise L217-220 · formatWireSummary L222-305 · WireComparisonResult L307-311 · compareWireSnapshots L313-520
 - `wire-metrics.test.ts` (366)
   makeServerBenchmark L12-110 · makeClientBenchmark L112-365
-- `wire-metrics.ts` (271) — Runs and compares T3 Code's bidirectional server wire transfer benchmark and client wire
+- `wire-metrics.ts` (283) — Runs and compares T3 Code's bidirectional server wire transfer benchmark and client wire

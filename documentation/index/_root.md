@@ -16,10 +16,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   The best way to help L38-50 · Rules for a PR L52-58 · Fix a bug L60-78 · One problem per PR L80-85 · Show that it works L87-94 · Models we do not accept L96-105 · 3 open PRs per person L107-112 · Keep your PR mergeable L114-120 · Bans L122-131 · When your PR is closed L133-139 · Forks and branding L141-143 · Setup L145-147
 - `QUACK.md` (78) — Quack
   What changes vs upstream L11-21 · Files we touch L23-62 · Nightly sync L64-72 · Still open L74-77
-- `README.md` (132) — Quack
-  What you get L40-48 · Install L50 · Desktop app L52-62 · Command line L64-78 · Phone L80-82 · Sign in to an agent L84-88 · "Wait, what are you selling me?" L90-94 · Documentation L96-105 · Contributing L107-114 · License L116-118 · Trademarks and forks L120-131
+- `README.md` (134) — Quack
+  What you get L40-48 · Install L50 · Desktop app L52-64 · Command line L66-80 · Phone L82-84 · Sign in to an agent L86-90 · "Wait, what are you selling me?" L92-96 · Documentation L98-107 · Contributing L109-116 · License L118-120 · Trademarks and forks L122-133
 - `SECURITY.md` (180) — Security
   The model in one paragraph L14-22 · Principals L24-40 · A real finding crosses one of these L42-70 · Intended, not vulnerabilities L72-132 · Where enforcement lives L134-143 · How to audit and triage L145-179
 - `TRADEMARK.md` (39) — Trademark and Branding Policy
   Protected marks and brand assets L5-11 · Forks and derivative projects L13-19 · Prohibited uses and enforcement L21-25 · Official channels L27-34 · Contact L36-38
-- `vite.config.ts` (718)
+- `vite.config.ts` (949)

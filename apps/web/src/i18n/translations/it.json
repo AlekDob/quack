@@ -3,6 +3,7 @@
   "ee478f4526b4ca8f": "Thread",
   "e059497cb4d3306a": ["Thread su ", ["machine"]],
   "921d084f1108785b": "Computer",
+  "d168aa43f84324d6": "Controlla progetto e branch di base",
   "246f4ced8ab2303e": "Scarica il branch di base",
   "3086508951da85a5": "Estrai i file",
   "fcf990eb937638a9": "Inizializza i submodule",
@@ -220,6 +221,12 @@
   "883d489d2c10e9c0": ["Accettato per ", ["machine"]],
   "9438f05ee269d191": "Rifiutato",
   "d507ee6caf81d7fd": "Chiuso",
+  "127f416f5b8ac336": "Su macOS il totale della memoria di Quack può includere gli agenti locali e i loro strumenti.",
+  "0720c6a62e83b5b4": [
+    "Local agents and their tools use about ",
+    ["usage"],
+    ". macOS can include this in T3 Code’s memory total."
+  ],
   "cd1f04ec5213bc69": ["ha chiuso questo elemento come ", ["reason"]],
   "37e7b53aa3d58048": "ha chiuso questo elemento",
   "1dde5015333c008e": "ha riaperto questo elemento",
@@ -488,6 +495,8 @@
     ["number"],
     " ha bisogno di un percorso in body, headers o query e di un valore."
   ],
+  "ae5217891f33d8de": "Accesso agente per 24 ore",
+  "e2e8254c030c566c": "Nascosto all'agente",
   "56bee13ecd65205d": "Salvato in modo sicuro, mai mostrato all'agente",
   "8e204ff0a93b163a": "Tenuto fuori dalla chat, in un file privato che i comandi di questo agente possono leggere per 24 ore",
   "a378af4be3c2c500": "Tenuto fuori dalla chat, in file privati che i comandi di questo agente possono leggere per 24 ore",
@@ -6607,9 +6616,9 @@
   "f438670e424867a6": "Impossibile copiare il percorso",
   "715bb3406a22f84d": "Ogni repository parte dal proprio branch predefinito",
   "5b971ee9c0fee782": ["I repository partono da ", ["branch"], " dove ce l'hanno"],
-  "094778b30d68d027": "Ogni modello parte nel proprio worktree.",
   "a1ebe663f55465b5": "Esegui su",
   "3ee53199085cd423": ["Contesto di esecuzione: ", ["context"]],
+  "094778b30d68d027": "Ogni modello parte nel proprio worktree.",
   "e7fa4b36cd271dda": "Bilanciamento automatico",
   "0835c108d19201de": "Esegui su",
   "b969a1b480d68ad4": "Area di lavoro",
@@ -6854,6 +6863,9 @@
   "8253bf01dd74b3f5": "Vai al file",
   "a98430e73239726f": "Aggiungi progetto",
   "5e80a98bcdfca4b7": "Apri cartella WSL",
+  "36cb362e5532a52c": "Disattiva barra laterale semplice",
+  "2538540e3b2f58ed": "Attiva barra laterale semplice",
+  "ccc1e5c173b087a2": "Barra laterale semplice (raggruppa per progetto)",
   "62b66356b58cb841": "Apri le pull request",
   "6e63446be265174c": "Apri le issue",
   "c239ef746faef305": "Usa Quack in un'altra app (MCP)",
@@ -6866,6 +6878,7 @@
   "518bcedca1107e81": "Fissa progetto",
   "48ac658eee08010e": "Impostazioni del progetto",
   "7bb1f03cc97c271a": "Impossibile aggiungere il progetto",
+  "49bebc42afdc9546": "Il nome di questa cartella finisce con uno spazio, che i percorsi dei progetti non possono mantenere. Rinomina la cartella, poi scegline di nuovo una.",
   "26e917e1e9996511": "I percorsi in stile Windows sono supportati solo su Windows.",
   "2f2d2f8df1924538": "I percorsi relativi richiedono un progetto attivo.",
   "d147f1131d17866e": "Impossibile ripristinare il progetto dall'archivio",
@@ -8127,29 +8140,6 @@
   "6392f9e0f61ae70c": "Ancora nessun progetto",
   "19df05d390e2c3ae": "Mostra tutti i progetti",
   "84fa7d3765db7e84": "Ancora nessun thread",
-  "57f6a7a84e965183": [
-    [
-      "count",
-      "plural",
-      {
-        "one": [["count"], " richiesta"],
-        "other": [["count"], " richieste"]
-      }
-    ],
-    " in attesa da più di ",
-    ["thresholdSeconds"],
-    "s."
-  ],
-  "f9bc0acb1ca61d7a": "Nascondi richieste",
-  "6e31427d97fded16": "Mostra richieste",
-  "c53fad41bd81565b": "Alcune richieste sono lente",
-  "66a2c5194e53910c": [
-    "Avviato ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
   "5a1318ba39deca58": [
     {
       "i": 1,
@@ -8553,6 +8543,40 @@
       }
     ]
   ],
+  "0c48e9d021669ff5": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          ["count"],
+          " ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change request",
+              "mr": "merge request",
+              "other": "pull request"
+            }
+          ]
+        ],
+        "other": [
+          ["count"],
+          " ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change requests",
+              "mr": "merge requests",
+              "other": "pull requests"
+            }
+          ]
+        ]
+      }
+    ]
+  ],
   "156e2b42b0b5133e": [
     [
       "count",
@@ -8581,8 +8605,7 @@
     },
     " altri negli elementi collegati"
   ],
-  "56f37ff8ca568059": "pila",
-  "6831e9a46cbd8939": "catena",
+  "4d6f7abb7c73b034": "Stack",
   "3326a14ee3ac5341": "Aggiungi alla chat",
   "54346cbaeca965aa": "Copia",
   "e210444d674a40d1": "Incolla",
@@ -8717,6 +8740,7 @@
   "0a9ab095e055f9f1": "Questo Mac ha Apple Silicon, ma Quack sta ancora usando la versione Intel con Rosetta. Scarica l'aggiornamento disponibile per passare alla versione nativa Apple Silicon.",
   "f7fa423b8e364a86": "Questo Mac ha Apple Silicon, ma Quack sta ancora usando la versione Intel con Rosetta. Riavvia per installare la versione Apple Silicon scaricata.",
   "8f474b265b1c1c18": "Questo Mac ha Apple Silicon, ma Quack sta ancora usando la versione Intel con Rosetta. Il prossimo aggiornamento dell'app la sostituirà con la versione nativa Apple Silicon.",
+  "50423d47fe8e463f": "Questa copia non può installare aggiornamenti. Avvia direttamente l'AppImage oppure installa il .deb su Ubuntu o Debian.",
   "58403ab5a809153d": [
     "L'aggiornamento ",
     ["version"],
@@ -8735,6 +8759,7 @@
     " scaricato. Clicca per riavviare e installare."
   ],
   "048f1619c9b7a71d": "Aggiornamento non riuscito",
+  "c38ec1ad5100c82e": "Aggiornamento manuale necessario",
   "b80079f025b79057": [
     "Questa build ",
     ["build"],
@@ -8826,7 +8851,6 @@
   "f5abe37d221769d7": "Nuovo gruppo…",
   "78b96e6088c4cb45": "Rimuovi dal gruppo",
   "53f81ff92ff07943": "ID del thread",
-  "5d17cc8341b19ee1": "Link del thread",
   "f9849d33b5718e2e": "Rimuovi dai fissati",
   "1d0c0c1419decff5": "Fissa",
   "7e902de2e09b5afc": "Riattiva",
@@ -8845,6 +8869,8 @@
   "4e4aef4304d3d46b": "Torna alla finestra principale",
   "fdce7a834dd0dc4e": "Apri in una finestra",
   "4412f47232ce48f8": "Passa ad altro",
+  "3e8600bbd366d3b6": "Copia link",
+  "dbffeb94bb6f66bb": "Copia altro",
   "232e5d23fb153493": "Archivia",
   "3929694003d683ca": "Elimina…",
   "22cdd22bba830acc": "Elimina",
@@ -10045,6 +10071,9 @@
   "a8175464e9a87042": "Altre opzioni di approvazione",
   "6c11f1262e9345cf": "Mostra la domanda e le sue opzioni",
   "8d81f55316b149aa": "Nascondi la domanda e le sue opzioni",
+  "4664bc74668eba7f": "Domanda",
+  "495fcf43280549d1": [["provider"], " needs an answer"],
+  "f2491d1cd8ba6272": "L'agente aspetta una risposta",
   "2b5e43938bc6c7cf": "Chiudi la domanda senza rispondere",
   "346fddb23d2a6f27": "Plan mode is on. Click to return to build mode.",
   "040aa8e39252c816": "Piano",
@@ -10237,12 +10266,12 @@
   "51e0f242bd644054": "Anteprima del video ingrandita",
   "3ec8b826fe5d5456": "Anteprima dell'immagine ingrandita",
   "d9a3a57899d29e65": "Annulla disegno",
+  "5e042a9c692125e7": "Media precedente",
+  "99a118d99dd0626c": "Disegna sull'immagine",
   "10f12314e3757c24": "Chiudi anteprima video",
   "1b151e9e571d226f": "Chiudi anteprima immagine",
-  "5e042a9c692125e7": "Media precedente",
   "ee904ce2d9eb12e8": "Non è stato possibile caricare questa immagine.",
   "66641d0669ac2b37": "Immagine non disponibile. Il file potrebbe essere stato spostato o eliminato.",
-  "99a118d99dd0626c": "Disegna sull'immagine",
   "2b36dc7c5be8ad4e": "Media successivo",
   "49e543f73bb88d18": "Riconnettiti a questo ambiente e riapri il media.",
   "d6b607cda6d4b09c": "L'ambiente ha restituito un URL del media non valido.",
@@ -10250,8 +10279,8 @@
   "87d0ae0723ba75d1": "Questo è tutto ciò che lascia il tuo computer. Non viene inviato nulla finché non premi Invia.",
   "bf19826f81484328": "Includi la conversazione",
   "ddb7e6f8ce99e657": "Solo chi può eseguire agenti su questo computer può inviarlo o rifiutarlo.",
-  "03c1eb603c112f47": "Non inviare",
   "653405e4ed498d9f": "Invia",
+  "03c1eb603c112f47": "Non inviare",
   "f983c86e40757526": ["Riga ", ["lineStart"]],
   "a2d36524ccd2b5fb": ["Righe ", ["lineStart"], "–", ["lineEnd"]],
   "f63fb71a692af97e": "Contenuto del file",
@@ -10309,9 +10338,9 @@
   "f857fb59247dda45": "Spostare questo thread su un'altra macchina?",
   "1ad453f8658db1fe": "Viene spostato con la sua conversazione e il suo codice, comprese le modifiche non committate. Questa copia diventa di sola lettura.",
   "6b2743e5e1d65c18": "Solo chi può avviare agenti su questa macchina può spostarlo o rifiutare.",
-  "21d0ab2cb7685f9c": "Non ora",
   "599ad83173ef7607": "Sposta",
   "8d565e4ae2a09706": "Collega e sposta",
+  "21d0ab2cb7685f9c": "Non ora",
   "7a8be2a02eeeb420": ["Anteprima espansa di ", ["title"]],
   "d14a69aabac45068": "Riduci zoom",
   "f4dee37d2c7da429": "Reimposta zoom",
@@ -11179,6 +11208,8 @@
   "552e139c0166cffe": "In linea col ritmo",
   "e9a32d3bc6c4b17d": "Sotto il ritmo",
   "0424f7ef1bbd30f8": "Limiti",
+  "1d28859f957f9a4b": "Usato",
+  "b542cf2e60ab1a0a": "Resta",
   "4dd4656ecbf1e048": "Configura",
   "000eb0d8ff801e9b": "Contesto",
   "0f31682a17c49180": [["used"], "% usato"],
@@ -11187,16 +11218,17 @@
   "f706aecb14cff5d5": ["Input: ", ["tokens"], ", ", ["cached"], " cached"],
   "4dfea773d58f15a8": ["Input: ", ["tokens"]],
   "a9de1f058a7e1f55": ["Output: ", ["tokens"]],
-  "95937b8d260b6a03": [["timeLeft"], "% della finestra rimasto"],
-  "faee49a94a7f52f7": ["Si azzera tra ", ["duration"], " · ", ["time"]],
-  "97e259062514b692": [["left"], "% rimasto"],
-  "ce5c14971ba74aae": [["label"], ": ", ["used"], "% usato"],
-  "b2623d5adf5b4887": [["label"], ": ", ["left"], "% rimasto"],
+  "41f3328940bf1211": ["Account ", ["initials"]],
   "8e3bdf76bd97ef90": "Account connessi",
+  "95937b8d260b6a03": [["timeLeft"], "% della finestra rimasto"],
   "f6729ad1815600e9": ["+", ["percent"], "% tra ", ["duration"], " · ", ["time"]],
+  "faee49a94a7f52f7": ["Si azzera tra ", ["duration"], " · ", ["time"]],
   "cc79e9adf707d227": ["Da ", ["sources"]],
   "ca834f7ebabb9f37": [["label"], ": ", ["used"], "% usato su ", ["accounts"], " account"],
+  "ce5c14971ba74aae": [["label"], ": ", ["used"], "% usato"],
   "bdcef6cf8a531442": [["label"], ": ", ["left"], "% rimasto su ", ["accounts"], " account"],
+  "b2623d5adf5b4887": [["label"], ": ", ["left"], "% rimasto"],
+  "97e259062514b692": [["left"], "% rimasto"],
   "fb9a968239b0bfc2": [["label"], ": ", ["value"]],
   "3484ce88f43275a5": "L'API Appunti non è disponibile durante la copia della richiesta all'admin.",
   "2009fe299751c846": "Impossibile copiare la richiesta all'admin negli appunti.",
@@ -11294,9 +11326,10 @@
   "3e43ba38dc317506": ["Riporta questa conversazione in ", ["parentTitle"]],
   "74a75caba8d196d3": "Fai il merge di questa conversazione di nuovo nella sua origine",
   "70072b424c800470": ["Ferma il subagente ", ["threadTitle"]],
+  "dff03ea9a1e7f90c": "Chiudi pannello destro",
+  "06dea1c0b1c820eb": "Apri i subagent nel pannello",
   "010274c4de338057": ["Genealogia · ", ["runningCount"], " in corso"],
   "205aebd39280171b": "Genealogia",
-  "06dea1c0b1c820eb": "Apri i subagent nel pannello",
   "e9cc11706d0f04d4": "Altre azioni del thread",
   "e570baebc968676c": ["Chat laterali · ", ["runningSideChats"], " in corso"],
   "f3867dc4375508d8": "Chat laterali",
@@ -11709,6 +11742,7 @@
   "c9be494877701d18": "Configurazione del worktree annullata",
   "0064c9cb5e658322": "saltato",
   "b45e82f739d3d83f": "Configurazione del worktree",
+  "80d58a3fd4e4212a": "Progetto",
   "8747248ce40d33be": "Branch",
   "6769d95831ddd2d2": "Base",
   "8a26eab2f53bfc4e": "Percorso",
@@ -14085,8 +14119,18 @@
   "f0e72f780902f355": "URL della pull request o #42",
   "ec4bf0bce12d6b9c": "Collegamento...",
   "3e42814d5a07cf27": "Link",
+  "d623762e04508b76": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " wants to merge into ",
+    {
+      "i": 2,
+      "v": "v"
+    }
+  ],
   "2fa87a620c5db1e0": "Collega pull request",
-  "49c4ec00e1d9271b": "Collega una pull request a questo thread con il suo URL, oppure con il suo numero per il repository di questo thread.",
   "0c29d9cc83d6b7a4": "Impossibile salvare l'accesso dei maintainer",
   "df7748381aa2e73b": [
     "Non sono riuscito a copiare il numero della ",
@@ -15163,6 +15207,12 @@
   "4b06ecc433d44388": "Nessuna persona con accesso corrisponde.",
   "5b111d965d62ac52": "Non è stato possibile leggere le persone con accesso.",
   "6f3a7b3922cc79e5": "Già richiesta",
+  "f123603fdca4349c": "Controlli falliti",
+  "f73f0112ae73e143": "La tua revisione",
+  "a96d64f451f486ff": "Controlli in corso",
+  "c4da46c1c7f9360f": "Revisione richiesta",
+  "8bab2d861adc005b": "Pronto per il merge",
+  "6b283ade3bc91978": "Controlli superati",
   "3625557b4fc8ba68": "Trovato nella descrizione",
   "ad822604a0059e71": "trovato nella descrizione",
   "e11c623ba869d152": "Nessun metodo di merge disponibile per questo repository.",
@@ -15772,24 +15822,33 @@
   "4b45e056cfaefaf6": "Rimuovi dal thread",
   "5f029a6440de2840": "Elementi collegati non disponibili",
   "f4c3f09d10b451b3": "L'ambiente del thread non è disponibile.",
-  "7079fde621bea037": [
+  "d2645d42c8609ac7": [
     [
-      "openCount",
+      "count",
       "plural",
       {
-        "one": [["openCount"], " aperta"],
-        "other": [["openCount"], " aperte"]
-      }
-    ],
-    " · ",
-    [
-      "linkCount",
-      "plural",
-      {
-        "one": [["linkCount"], " collegata"],
-        "other": [["linkCount"], " collegate"]
+        "one": [["count"], " linked"],
+        "other": [["count"], " linked"]
       }
     ]
+  ],
+  "5b244ccb8a5d771e": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " open"],
+        "other": [["count"], " open"]
+      }
+    ]
+  ],
+  "a3d03da7c8b9912e": [
+    "linked",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    }
   ],
   "106c1bf3308a8c33": "In osservazione: l'agente si sveglia quando i controlli finiscono, qualcuno commenta o il branch va in conflitto",
   "15a560968264b0ed": "Aperte",
@@ -15875,7 +15934,6 @@
   "a47b852425d1385a": "Unita",
   "1b604ba15b1939c0": "Apri sull'host",
   "90affb45e8855742": ["Apri su ", ["host"]],
-  "3e8600bbd366d3b6": "Copia link",
   "6a3ad942ccef649c": "Impossibile copiare il link",
   "aa33f1bf18961089": "Revisione richiesta",
   "01ae2533bad86ff9": "Create da te",
@@ -16345,6 +16403,10 @@
   "b248f0d328e78d43": "Caricamento dei thread archiviati",
   "27c561953cf60eb0": "Impossibile caricare i thread archiviati",
   "d0091af66f464127": "Controllo degli ambienti connessi.",
+  "a1cf50ddc345b7f3": "Cerca thread archiviati",
+  "7396d44bd1e6a2d7": "Cancella ricerca",
+  "17465962a6b31078": "Nessun thread archiviato corrispondente",
+  "bf48d23c0e9359d6": "Prova con un altro titolo, progetto o ambiente.",
   "5792186af998d39a": [
     "Archiviato",
     " ",
@@ -18003,10 +18065,10 @@
   "a0027242afc82925": "Gli agenti non inviano feedback al team di T3.",
   "a5660eb857f3a3e2": "Quando lo chiedi, gli agenti ti mostrano un breve resoconto su Quack e lo inviano al team di T3 se lo approvi.",
   "f3bab99c3035d8e4": "Gli agenti segnalano anche da soli i problemi che incontrano in Quack, per esempio uno strumento di T3 che non ha funzionato.",
+  "7fb7ec3e37bcad13": "Impossibile salvare. Riprova.",
   "9d32746c0e493ffb": "Beta",
   "305873990baf4738": "Raggruppa i thread della barra laterale in cartelle di progetto. I thread fissati restano in alto, mentre Posticipati e Conclusi restano sotto le cartelle.",
-  "ccc1e5c173b087a2": "Barra laterale semplice (raggruppa per progetto)",
-  "450a2adc716f74ab": "Tieni insieme nella barra laterale i thread correlati di questa macchina, insieme a quelli di altri progetti e altre macchine. I suoi agenti possono leggere e modificare i gruppi. Attivalo per ogni macchina. Se è disattivato, i thread mantengono i loro gruppi ma nessuno li mostra.",
+  "163de303cac06994": "Nella barra laterale scegli Aggiungi al gruppo… o Sposta nel gruppo… (sotto Organizza, se presente). I fork e i thread avviati dall'agente si uniscono in automatico. I subagenti restano separati.",
   "2f50aa20dc2b1bf0": "Gruppi di thread",
   "d15c3375b72fa1de": "Mostra i thread delle cartelle su due righe: il titolo, poi gli elementi che metti sulla scheda del thread nella barra laterale in Aspetto.",
   "6601877529f4e924": "Righe cartella su due righe",
@@ -18028,6 +18090,11 @@
   "eaa192350a5a77de": "Checkout rapido dei worktree",
   "c883c4e2a030429c": "Le macchine selezionate usano modalità diverse di feedback degli agenti.",
   "81db114dcfa23e26": "Feedback degli agenti",
+  "6a1d62b29c4562f0": "Le funzioni di Labs non sono stabili",
+  "d35a2f7b216acf35": "Tutto ciò che c'è in Labs è ancora in sviluppo. Le funzioni qui possono cambiare, rompersi o sparire a ogni aggiornamento, e alcune agiscono sui tuoi thread e sulle tue macchine.",
+  "66825eec862c9c1c": "Attiva solo quello che vuoi provare. Puoi disattivarle qui in qualsiasi momento.",
+  "454bb336dd9f898e": "Indietro",
+  "0cba1f5dd57f69fe": "Ho capito",
   "ec7623deed751c05": [
     "Condividi un thread con un ospite che lo guarda in diretta in un browser e ti invia messaggi che approvi tu. Richiede T3 Connect: accedi e collega questa macchina in",
     " ",
@@ -19942,6 +20009,7 @@
   "3f03f3e80b3c8c28": "Come gestiamo i tuoi dati, inclusi i dati di utilizzo del prodotto in forma pseudonima che Quack raccoglie.",
   "839480a750be0623": ["Come trattiamo i tuoi dati. ", ["telemetryOff"]],
   "54519fa37a8ba2b2": "Avvisi per le dipendenze, le risorse e gli strumenti opzionali usati da Quack.",
+  "bfd4ecb7c3b3287e": "Apri download",
   "e39a57514be028e9": "Revisione",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -20929,7 +20997,6 @@
   "bd4222786f070821": "Elimina le catture del browser salvate dopo questo numero di giorni. I link alle catture più vecchie non si apriranno più.",
   "2c7c50c2fa083703": "Elimina i vecchi log ruotati",
   "9b4cb2120752a649": "Elimina i file di log ruotati inattivi dopo questo numero di giorni. I log attuali vengono mantenuti.",
-  "80d58a3fd4e4212a": "Progetto",
   "de770505be25f1ff": "Cartella",
   "ada7b9a4d96959d2": "Thread",
   "3c0300c97b7abfeb": [
@@ -21820,7 +21887,7 @@
   "97159b8f9c3349a4": "utilizzo quota rate limit reset recupera continua",
   "cac7d70a0cd22347": "nascondi comprimi thread in esecuzione monitoraggio posta in arrivo barra laterale ripiano",
   "743dda5e37bdd614": "beta cartelle albero del progetto classica barra laterale",
-  "cb6e8342b756a092": "beta gruppo thread correlati barra laterale macchine",
+  "5e44213d3518a6cd": "beta raggruppa thread correlati barra laterale macchine aggiungi al gruppo sposta nel gruppo organizza per argomento progetti fork subagenti",
   "43eeee8c6cc810b8": "beta sobria barra laterale righe delle cartelle più righe dettagli branch pull request",
   "0419a86dcbff1088": "beta popout pop out detach floating standalone thread window finestra separata staccare staccata fluttuante thread",
   "87826b0c9c56666e": "nascondi chiamate agli strumenti comandi modifiche ricerche log di lavoro attività silenzioso chat zen solo risposte finali",
@@ -22082,7 +22149,6 @@
   "975137f883225ea8": "Si possono aggiungere come progetti solo le cartelle",
   "b1334089f58d4000": "Trascina i file su un thread per allegarli.",
   "ba96aa0a018ba351": "Trascina le cartelle per aggiungere progetti",
-  "48fd5559566d388a": "Chiudi avviso",
   "8331636ba4228be0": [["agent"], " (condiviso)"],
   "c153f5c952ec25fd": [["count"], " macchine richiedono attenzione"],
   "dbf65348c52b51c2": [["count"], " macchine hanno poca memoria"],
@@ -22135,6 +22201,17 @@
     ]
   ],
   "0d3c18666db35887": ["Azioni del gruppo ", ["name"]],
+  "9440a93941cd8f94": "Configurazione in corso",
+  "9d97a7f9e1151ede": "Obiettivo",
+  "a64bf8a49e0b84ca": "In corso",
+  "9842880493c5d4b3": "In attesa",
+  "4e36ecfa529e06a6": "Approvazione",
+  "853f8ef3cf7eddc8": "Input",
+  "6a2627f2d443b9d1": "Richiesta",
+  "4e2cda7e59c8b279": "Limitato",
+  "f2c2d92538d121a6": "Non riuscito",
+  "615d2fdc0a93bb24": "Risvegliato",
+  "3289313a9cc92802": "Fatto",
   "fff4e0dabbb7668d": "Nuovo thread nel gruppo",
   "e63f39d2dec63ede": "Rimuovi gruppo dai fissati",
   "9f574222c0dc9b59": "Fissa gruppo",
@@ -22173,17 +22250,6 @@
   "5b43574dce682f85": "Si è verificato un errore",
   "db54c53b467c8bd7": "Elimina thread",
   "f923e3ed6cf7fd31": "Posticipa thread",
-  "9440a93941cd8f94": "Configurazione in corso",
-  "9d97a7f9e1151ede": "Obiettivo",
-  "a64bf8a49e0b84ca": "In corso",
-  "9842880493c5d4b3": "In attesa",
-  "4e36ecfa529e06a6": "Approvazione",
-  "853f8ef3cf7eddc8": "Input",
-  "6a2627f2d443b9d1": "Richiesta",
-  "4e2cda7e59c8b279": "Limitato",
-  "f2c2d92538d121a6": "Non riuscito",
-  "615d2fdc0a93bb24": "Risvegliato",
-  "3289313a9cc92802": "Fatto",
   "915c92ecde05b381": "In attesa",
   "5d951bbad16901a1": "Fissato",
   "c44f94c59e5d5430": [
@@ -22285,6 +22351,7 @@
   "f2b9f0ec0a0cdd88": "Impossibile avviare il download dell'aggiornamento",
   "090e7070ddac5217": "Controllo degli aggiornamenti…",
   "8c7ca771b5379228": "Impossibile aggiornare tutto",
+  "f463760dbdf1e4fa": ["Update T3 Code to ", ["version"], " manually on this machine."],
   "59872434619c8cae": [["tooltip"], ": ", ["detail"]],
   "27800417c1db21cd": "Note di rilascio dell'aggiornamento",
   "9dd53d8800e2c835": "Build Intel su Apple Silicon",
@@ -22783,11 +22850,8 @@
   "59e6cdf357f52c19": "La linea indica dove sarebbe un consumo uniforme.",
   "82f94ffdb2c10992": "Usare un credito di reset?",
   "2ddc8e12899a5f25": "Usa credito",
-  "41f3328940bf1211": ["Account ", ["initials"]],
   "21fbd82ecb2862c7": "Piano",
   "542b6cc324265cb6": "Tramite",
-  "1d28859f957f9a4b": "Usato",
-  "b542cf2e60ab1a0a": "Resta",
   "d842db45f35ec58e": "Reset",
   "e686e0ac1986b577": "Ritmo uniforme",
   "4817dcff4ca87b3a": [["elapsed"], "% usato finora"],
@@ -23014,6 +23078,7 @@
   "28b61d66af6934a2": "Lettura cache",
   "8a51da6d48b38844": "Scrittura cache",
   "0d0ebe731397aaf5": "Output",
+  "df402692553d8fd4": "Altro output",
   "d1d1a52cef61e4ec": "Standard",
   "713e62905a105d79": "Veloce",
   "b451c62a2d45932a": "Ultraveloce",

@@ -9,14 +9,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `GlobalVoiceInputControl.tsx` (70) — Mirrors apps/mobile's GlobalVoiceInputControl: renders a floating edge-docked dictation pill
   GlobalVoiceInputControl L15-69
 - `environmentTranscriber.test.ts` (69)
-- `environmentTranscriber.ts` (78)
-  createEnvironmentTranscriber L14-77
+- `environmentTranscriber.ts` (63)
+  createEnvironmentTranscriber L11-62
 - `microphonePriority.test.ts` (54)
 - `microphonePriority.ts` (116)
   MicrophoneKind L3 · MicrophoneDevice L5-9 · MicrophoneEntry L11 · MicrophoneInput L13-19 · isMicrophoneKind L35-37 · isMicrophoneDevice L39-41 · microphoneEntryKey L43-45 · microphoneOrder L47-74 · rememberMicrophones L76-100 · preferredMicrophoneInput L101-115
 - `voiceGrantStorage.ts` (46) — Both Keychain and cache marker must name the same grant; clearing either revokes it on relaunch.
   VoiceGrant L14 · readVoiceGrant L17-28 · writeVoiceGrant L30-45
-- `voiceInputPresentation.ts` (74)
-  VoiceComposerPresentation L6-13 · formatVoiceElapsed L15-18 · resolveVoiceComposerPresentation L20-73
-- `voiceSession.ts` (426)
-  deviceMicrophoneOrder L39-45 · normalizeDecibels L46-53 · prepareAppleLocale L54-75 · VoiceInputTarget L121-126 · VoiceInputSnapshot L128-135 · capturesAudio L146-153 · GlobalVoiceSession L154-342 · globalVoiceSession L344-347 · probeLocalSpeech L353-363 · subscribeLocalSpeech L367-382 · isLocalAppleSpeechAvailable L384-397 · useLocalSpeechAvailable L399-405 · useGlobalVoiceInput L407-425
+- `voiceInputPresentation.ts` (94)
+  VoiceComposerPresentation L6-13 · formatVoiceElapsed L15-18 · resolveVoiceComposerPresentation L20-77 · resolvePendingVoiceSend L78-93
+- `voiceSession.ts` (490)
+  deviceMicrophoneOrder L39-45 · normalizeDecibels L46-53 · prepareAppleLocale L54-75 · VoiceInputTarget L121-126 · VoiceInputSnapshot L128-139 · capturesAudio L152-159 · GlobalVoiceSession L160-405 · globalVoiceSession L407-410 · probeLocalSpeech L416-426 · subscribeLocalSpeech L430-445 · isLocalAppleSpeechAvailable L447-460 · useLocalSpeechAvailable L462-468 · useGlobalVoiceInput L470-489

@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `TriageService.test.ts` (118)
 - `TriageService.ts` (218)
   TriageService L31-38 · pickSourceRef L52-66 · layer L217
-- `triagePrompt.test.ts` (17) — @effect-diagnostics nodeBuiltinImport:off
+- `triagePrompt.test.ts` (17) — oxlint-disable effecttsgo/node-builtin-import -- reads the repository playbook synchronously to compare it wit
 - `triagePrompt.ts` (326) — Keep TRIAGE_PLAYBOOK byte-identical to .github/triage/PLAYBOOK.md after unescaping backticks and backslashes.
   TRIAGE_PLAYBOOK L5-169 · TriageEntry L170-174 · buildTriageLaunchPrompt L175-182 · buildTriageAppPrompt L183-184 · buildTriageSeedPrompt L186-206 · TriageSourceClone L207-215 · TriageContextInput L217-239 · buildTriageContext L297-325
-- `triageSession.ts` (103) — @effect-diagnostics nodeBuiltinImport:off
-  describeServerProcess L23-40 · triageSourceCacheDir L41-47 · writeTriageSession L48-102
+- `triageSession.ts` (102)
+  describeServerProcess L22-39 · triageSourceCacheDir L40-46 · writeTriageSession L47-101

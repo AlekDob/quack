@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/preview/
-- `serverBrowserStream.test.ts` (240)
+- `serverBrowserStream.test.ts` (267)
   FakeSocket L7-31
-- `serverBrowserStream.ts` (590) — @effect-diagnostics globalTimers:off globalFetch:off - This browser and WebView transport runs without an Effe
-  PREVIEW_STREAM_BASE_PATH L12 · PreviewStreamViewport L14-17 · PreviewStreamMouseButton L19 · PreviewStreamControl L21-32 · previewStreamControlLabel L34-48 · PreviewStreamInput L63-112 · PreviewStreamDownload L114-119 · PreviewStreamFileChooser L121-127 · uploadPreviewStreamFiles L142-154 · previewStreamDownloadUrl L156-169 · PreviewStreamSelectMenu L170-178 · PreviewStreamProbe L190-194 · PreviewStreamPointer L196-201 · previewStreamModifiers L203-212 · PreviewStreamTarget L214-225 · PreviewStreamEvents L227-246 · PreviewStreamClient L248-252 · createPreviewStreamClient L257-509 · PreviewFramePainter L511-516 · createPreviewFramePainter L517-560 · previewStreamHostSetupMessage L575-589
+- `serverBrowserStream.ts` (611) — oxlint-disable effecttsgo/global-timers, effecttsgo/global-fetch -- This browser and WebView transport runs wi
+  PREVIEW_STREAM_BASE_PATH L12 · PreviewStreamViewport L14-17 · PreviewStreamMouseButton L19 · PreviewStreamControl L21-32 · previewStreamControlLabel L34-48 · PreviewStreamInput L63-112 · PreviewStreamDownload L114-119 · PreviewStreamFileChooser L121-127 · uploadPreviewStreamFiles L142-154 · previewStreamDownloadUrl L156-169 · PreviewStreamSelectMenu L170-178 · PreviewStreamProbe L190-194 · PreviewStreamPointer L196-201 · previewStreamModifiers L203-212 · PreviewStreamTarget L214-225 · PreviewStreamEvents L227-246 · PreviewStreamClient L248-257 · createPreviewStreamClient L262-530 · PreviewFramePainter L532-537 · createPreviewFramePainter L538-581 · previewStreamHostSetupMessage L596-610

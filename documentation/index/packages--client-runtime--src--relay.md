@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/relay/
-- `cloudAccountService.test.ts` (229)
-  Emit L5 · makeSource L7-20 · makeService L22-228
-- `cloudAccountService.ts` (237) — The slice of a Clerk instance the account service needs. Clerk emits on
-  CloudAccountSource L8-21 · CloudAccountSignIn L26-32 · CloudAccountStep L34-49 · planCloudAccountStep L50-65 · CloudAccountHandlers L67-90 · CloudAccountState L92-107 · CloudAccountService L109-116 · createCloudAccountService L118-236
+- `cloudAccountService.test.ts` (231)
+  Emit L5 · makeSource L7-20 · makeService L22-230
+- `cloudAccountService.ts` (239) — The slice of a Clerk instance the account service needs. Clerk emits on
+  CloudAccountSource L8-22 · CloudAccountSignIn L28-34 · CloudAccountStep L36-51 · planCloudAccountStep L52-67 · CloudAccountHandlers L69-92 · CloudAccountState L94-109 · CloudAccountService L111-118 · createCloudAccountService L120-238
 - `discovery.test.ts` (625)
   status L50-60
 - `discovery.ts` (421)

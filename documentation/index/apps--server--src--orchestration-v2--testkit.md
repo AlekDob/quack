@@ -6,42 +6,36 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/orchestration-v2/testkit/
-- `AcpRegistryReplayFixtures.integration.test.ts` (209)
+- `AcpRegistryReplayFixtures.integration.test.ts` (358)
 - `CapturingCodexAdapter.ts` (207)
   CapturedTurn L23-27 · makeCapturingCodexAdapter L39-206
-- `ClaudeReplayFixtures.integration.test.ts` (274)
-  readClaudeTranscriptFixture L38-40 · runClaudeReplayFixture L42-273
-- `CodexReplayFixtures.integration.test.ts` (118) — A transcript borrowed from another scenario names the thread after that scenario's title.
+- `ClaudeReplayFixtures.integration.test.ts` (277)
+  readClaudeTranscriptFixture L39-41 · runClaudeReplayFixture L43-276
+- `CodexReplayFixtures.integration.test.ts` (123)
 - `CommandOutputRecorder.ts` (54)
   RecordedCommandOutput L15-18 · CommandOutputRecorder L20-23 · layer L25-53
-- `CursorReplayFixtures.integration.test.ts` (36)
+- `CursorReplayFixtures.integration.test.ts` (40)
 - `DeterministicRuntime.ts` (14)
   provideDeterministicTestRuntime L5-13
-- `FxReplayFixtures.integration.test.ts` (28) — Recorded where fx's snapshot offers no Full access (0.0.13), so a thread
-- `KiroReplayFixtures.integration.test.ts` (11)
-- `MuseReplayFixtures.integration.test.ts` (18)
-- `OpenCodeReplayFixtures.integration.test.ts` (69)
-  runOpenCodeReplayFixture L19-62 · undecodableEvent L64-68
-- `OrchestratorReplayRecovery.integration.test.ts` (617)
+- `FxReplayFixtures.integration.test.ts` (30) — Recorded where fx's snapshot offers no Full access (0.0.13), so a thread
+- `KiroReplayFixtures.integration.test.ts` (15)
+- `MuseReplayFixtures.integration.test.ts` (20)
+- `OpenCodeReplayFixtures.integration.test.ts` (71)
+  runOpenCodeReplayFixture L20-64 · undecodableEvent L66-70
+- `OrchestratorReplayRecovery.integration.test.ts` (625)
   splitAfterFirstIdle L166-180
-- `OrchestratorReplayRestartBackgroundNote.integration.test.ts` (299)
+- `OrchestratorReplayRestartBackgroundNote.integration.test.ts` (301)
 - `OrchestratorScenario.ts` (809)
   OrchestratorV2ScenarioStep L31-107 · OrchestratorV2Scenario L109-114 · OrchestratorV2ScenarioResult L116-124 · OrchestratorV2ScenarioStepError L126-136 · commandThreadIds L138-204 · scenarioSteps L206-217 · scenarioCommands L219-223 · collectProjectionThreadIds L254-266 · runOrchestratorV2Scenario L268-808
-- `PiReplayFixtures.integration.test.ts` (11)
+- `PiReplayFixtures.integration.test.ts` (15)
 - `ProjectionReplay.ts` (183)
   ProjectionReplayVerification L13-21 · ProjectionReplayError L23-31 · ProjectionReplay L32-38 · ProjectionMetadataRow L40-43 · layer L45-182
-- `ProviderReplayFixtures.ts` (232)
-  readReplayFixtureTranscript L50-54 · normalizeTestError L56-58 · transcriptEntriesThroughLabel L60-77 · isStreamingAssistantEvent L79-90 · ReplayFixtureCase L92-99 · ReplayFixtureRun L101-112 · runReplayFixture L202-208 · findReplayFixture L210-217 · itRunsReplayFixtures L218-231
-- `ProviderReplayHarness.ts` (675)
-  makeReplayServerConfig L86-174 · OrchestratorV2ProviderReplayScenario L176-181 · OrchestratorV2ProviderReplayHarness L183-199 · runOrchestratorV2ProviderReplayScenario L201-248 · layerProviderReplay L250-281 · layerWithRegistry L283-674
-- `ProviderSwitch.integration.test.ts` (5923)
-  CapturedTurn L81-91 · unimplemented L93-95 · makeTestAdapter L97-591 · ClaudeMcpRegistrationTimeoutError L623-626 · failInlineDeliveryWrite L628-5922
+- `ProviderReplayFixtures.ts` (233)
+  readReplayFixtureTranscript L51-55 · normalizeTestError L57-59 · transcriptEntriesThroughLabel L61-78 · isStreamingAssistantEvent L80-91 · ReplayFixtureCase L93-100 · ReplayFixtureRun L102-113 · runReplayFixture L203-209 · findReplayFixture L211-218 · itRunsReplayFixtures L219-232
+- `ProviderReplayHarness.ts` (434)
+  makeReplayServerConfig L63-151 · OrchestratorV2ProviderReplayScenario L153-158 · OrchestratorV2ProviderReplayHarness L160-178 · enabledInstanceSettings L179-186 · ProviderReplayLayerOptions L188-221 · runOrchestratorV2ProviderReplayScenario L223-257 · layerProviderReplay L259-276 · layerWithRegistry L278-433
 - `ReplayRuntimeInstructions.ts` (351)
   materializeReplayTranscriptRuntimeInstructions L5-320 · promptPartText L322-331 · ReplayFrame L333-342 · isRecord L344-346 · asFrame L348-350
-- `ThreadFork.integration.test.ts` (676)
-  ThreadForkGitCommandError L56-66 · runGit L68-86 · readTranscript L101-107 · metadataString L109-115 · metadataStringArray L117-126 · userAndAssistantText L128-675
-- `ThreadMergeBack.integration.test.ts` (524)
-  ProviderVariant L101-104 · transcriptPath L118-121 · readTranscript L123-129 · compactExpectedText L131-134 · forkDeltaSummary L136-153 · providerMessage L155-163 · replaceExactString L165-178 · parameterizeHandoffs L180-189 · nativeSourceThreadId L191-212 · visibleConversationText L214-220 · normalizePipeSpacing L222-224 · makeCreateCommand L226-523
 - `pullRequestFixtures.ts` (75)
   PullRequestTestThread L12-31 · v2PullRequestThread L33-74
 
@@ -192,10 +186,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fxSubagentStopInput L7-15
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/
-- `index.ts` (2005)
-  ORCHESTRATOR_REPLAY_FIXTURES L256-2004
-- `shared.ts` (1506)
-  SIMPLE_PROMPT L34 · MULTI_TURN_FIRST_PROMPT L35 · MULTI_TURN_SECOND_PROMPT L36 · PROVIDER_THREAD_RESUME_FIRST_PROMPT L37-38 · PROVIDER_THREAD_RESUME_SECOND_PROMPT L39-40 · TOOL_CALL_READ_ONLY_WORKSPACE_ROOT L41 · TOOL_CALL_READ_ONLY_PROMPT L42 · CLAUDE_LOCAL_BASH_TASK_PROMPT L43-44 · CLAUDE_RESULT_IS_ERROR_PROMPT L45 · CLAUDE_RESULT_IS_ERROR_FOLLOW_UP L46 · TOOL_CALL_WRITE_PROMPT L47-48 · MESSAGE_STEERING_INITIAL_PROMPT L49-50 · SUBAGENT_PROMPT L51-52 · SUBAGENT_V2_NESTED_PROMPT L53-54 · SUBAGENT_V2_PROMPT L55-56 · SUBAGENT_V2_APPROVAL_PROMPT L57-58 · SUBAGENT_V2_NESTED_APPROVAL_PROMPT L59-60 · OPENCODE_SUBAGENT_PROMPT L61-62 · OPENCODE_BACKGROUND_WAKE_PROMPT L63-64 · SUBAGENT_CONTINUE_PROMPT L65-66 · SUBAGENT_CONTINUE_PARENT_PROMPT L67-68 · SUBAGENT_CONTINUE_CHILD_PROMPT L69 · OPENCODE2_SIMPLE_PROMPT L70-71 · OPENCODE2_TOOL_CALL_PROMPT L72-73 · OPENCODE2_INTERRUPT_PROMPT L74-75 · OPENCODE2_PERMISSION_PROMPT L76-77 · OPENCODE2_STEER_PROMPT L78-79 · OPENCODE2_STEER_TEXT L80 · OPENCODE2_QUEUED_PROMPT L81 · OPENCODE2_CANCELLED_PROMPT L82 · +96 more
+- `index.ts` (2004)
+  ORCHESTRATOR_REPLAY_FIXTURES L258-2003
+- `shared.ts` (1495)
+  SIMPLE_PROMPT L34 · MULTI_TURN_FIRST_PROMPT L35 · MULTI_TURN_SECOND_PROMPT L36 · PROVIDER_THREAD_RESUME_FIRST_PROMPT L37-38 · PROVIDER_THREAD_RESUME_SECOND_PROMPT L39-40 · TOOL_CALL_READ_ONLY_WORKSPACE_ROOT L41 · TOOL_CALL_READ_ONLY_PROMPT L42 · CLAUDE_LOCAL_BASH_TASK_PROMPT L43-44 · CLAUDE_RESULT_IS_ERROR_PROMPT L45 · CLAUDE_RESULT_IS_ERROR_FOLLOW_UP L46 · TOOL_CALL_WRITE_PROMPT L47-48 · MESSAGE_STEERING_INITIAL_PROMPT L49-50 · SUBAGENT_PROMPT L51-52 · SUBAGENT_V2_NESTED_PROMPT L53-54 · SUBAGENT_V2_PROMPT L55-56 · SUBAGENT_V2_APPROVAL_PROMPT L57-58 · SUBAGENT_V2_NESTED_APPROVAL_PROMPT L59-60 · OPENCODE_SUBAGENT_PROMPT L61-62 · OPENCODE_BACKGROUND_WAKE_PROMPT L63-64 · SUBAGENT_CONTINUE_PROMPT L65-66 · SUBAGENT_CONTINUE_PARENT_PROMPT L67-68 · SUBAGENT_CONTINUE_CHILD_PROMPT L69 · OPENCODE2_SIMPLE_PROMPT L70-71 · OPENCODE2_TOOL_CALL_PROMPT L72-73 · OPENCODE2_INTERRUPT_PROMPT L74-75 · OPENCODE2_PERMISSION_PROMPT L76-77 · OPENCODE2_STEER_PROMPT L78-79 · OPENCODE2_STEER_TEXT L80 · OPENCODE2_QUEUED_PROMPT L81 · OPENCODE2_CANCELLED_PROMPT L82 · +94 more
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/kiro_compaction/
 - `input.ts` (20)
@@ -230,8 +224,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/orchestration-v2/testkit/fixtures/kiro_permission_modes/
 - `input.ts` (32) — Supervised: the user approves the write, then accepts it again in Kiro's
   KIRO_PERMISSION_PROMPT L5-13 · kiroSupervisedWriteInput L14-25 · kiroFullAccessWriteInput L26-31
-- `output.ts` (99)
-  Frame L13-17 · frames L19-23 · autopilotWrites L25-34 · PermissionParams L36-41 · permissionRequestKinds L42-54 · assertCompletedWrite L56-70 · assertKiroSupervisedWriteOutput L71-89 · assertKiroFullAccessWriteOutput L90-98
+- `output.ts` (114)
+  Frame L13-17 · frames L19-23 · autopilotWrites L25-34 · PermissionParams L36-41 · permissionRequestKinds L42-54 · assertCompletedWrite L56-70 · assertKiroSupervisedWriteOutput L71-104 · assertKiroFullAccessWriteOutput L105-113
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/kiro_subagent_interrupt/
 - `input.ts` (20) — Stop lands while the sub-agent's command runs.
@@ -376,8 +370,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/orchestration-v2/testkit/fixtures/opencode2_subagent/
 - `input.ts` (6)
   openCode2SubagentInput L3-5
-- `output.ts` (68)
-  assertOpenCode2SubagentOutput L18-67
+- `output.ts` (79)
+  assertOpenCode2SubagentOutput L18-78
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/opencode2_tool_call/
 - `input.ts` (6)
@@ -414,6 +408,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PI_COMPACTION_MARKER L3 · piCompactionInput L9-23
 - `output.ts` (87)
   field L12-14 · assertPiCompactionOutput L16-86
+
+## apps/server/src/orchestration-v2/testkit/fixtures/pi_late_extension_output/
+- `input.ts` (32) — Each run has stopped ingesting before Pi sends the extension output that follows it.
+  piLateExtensionOutputInput L8-31
+- `output.ts` (31)
+  assertPiLateExtensionOutput L11-30
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/plan_questions/
 - `codex_output.ts` (66)
@@ -573,8 +573,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   toolCallReadOnlyInput L3-7
 
 ## apps/server/src/orchestration-v2/testkit/fixtures/tool_call_read_only_on_request/
-- `fx_output.ts` (52)
-  assertToolCallReadOnlyOnRequestFxOutput L17-51
+- `fx_output.ts` (58)
+  assertToolCallReadOnlyOnRequestFxOutput L17-57
 - `input.ts` (25) — Kiro under an explicit approval policy runs Supervised, so after the write
   toolCallReadOnlyOnRequestInput L3-15 · toolCallReadOnlyOnRequestKiroInput L16-24
 - `output.ts` (109)

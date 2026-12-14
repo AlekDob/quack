@@ -9,11 +9,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CodexUsageHistory.ts` (121)
   CodexUsageHistoryReadError L13-20 · CodexUsageHistoryRequest L25-29 · CodexUsageHistory L31-41 · layer L120
 - `UsageLimitSources.test.ts` (814)
-- `UsageLimitSources.ts` (438)
-  UsageLimitSources L64-74 · sourceLabel L76-89 · keepLastGoodReadings L90-121 · samePlainValue L123-150 · watchedUsageLimitSettings L152-162 · missingManagementKey L164-170 · make L171-374 · layer L376-380 · hubPoolResetAt L381-403 · UsageLimitResetFallback L405-413 · layerResetFallback L415-437
-- `UsageService.test.ts` (3095) — @effect-diagnostics nodeBuiltinImport:off - the suite seeds and grows real
+- `UsageLimitSources.ts` (439)
+  UsageLimitSources L64-74 · sourceLabel L76-89 · keepLastGoodReadings L90-121 · samePlainValue L123-150 · watchedUsageLimitSettings L152-162 · missingManagementKey L164-170 · make L171-375 · layer L377-381 · hubPoolResetAt L382-404 · UsageLimitResetFallback L406-414 · layerResetFallback L416-438
+- `UsageService.test.ts` (3098) — oxlint-disable effecttsgo/node-builtin-import -- the suite seeds and grows real
   claudeLine L80-99 · claudeCopy L100-110 · totalOutputTokens L308-310 · makeFakeCursor L315-360 · cursorSource L362-364
-- `UsageService.ts` (2415) — @effect-diagnostics-next-line nodeBuiltinImport:off -- A synchronous digest inside the pure usage summary buil
+- `UsageService.ts` (2415) — oxlint-disable-next-line effecttsgo/node-builtin-import -- A synchronous digest inside the pure usage summary 
   TranscriptSource L127-134 · grokInstanceEnabled L170-179 · isLaterRead L181-183 · FileMeta L191-203 · getFileMeta L207-263 · sharedSessions L264-293 · UsageService L301-307 · make L309-2392 · computeUsageSummaryRevision L2396-2412 · layer L2414
 - `cliproxyApi.test.ts` (378)
   RequestBody L45 · fixture L49-377
@@ -24,7 +24,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GROK_COST_USD_TICKS_PER_DOLLAR L10 · grokCostTicksToUsd L12-15 · GrokUsageTotals L17-25 · readGrokUsageTotals L27-42 · grokTotalsToUsage L44-60 · parseGrokLine L62-70 · parseGrokRecord L72-186 · grokUsageFormat L188-200
 - `usageAggregation.test.ts` (197)
   record L29-47 · aggregate L49-196
-- `usageAggregation.ts` (669) — @effect-diagnostics globalDate:off
+- `usageAggregation.ts` (669) — oxlint-disable effecttsgo/global-date -- pure aggregation that formats record timestamps with Date and Intl; i
   makeDayFormatter L16-49 · MutableBucket L55-68 · AggregateOptions L70-82 · usageTimestampFilter L84-98 · resolveModelAliases L100-127 · keepsUsageRecord L128-135 · canonicalModelFilter L147-157 · PreAggregatedDayBucket L159-175 · PreAggregatedFileRollup L177-181 · PreAggregateOptions L183-191 · preAggregateFileRecords L192-273 · makeUsageDayFormatter L275-277 · accumulateRecord L279-321 · AggregateResult L323-332 · mergeUsageCopies L333-377 · smallestGrokCopy L378-401 · Contribution L403-409 · UsageAggregator L410-658 · roundUsd L660-662 · resolveCostSource L664-668
 - `usagePricing.test.ts` (218)
 - `usagePricing.ts` (457) — Cache writes with a 1-hour TTL; the 5-minute rate when unpublished.
@@ -35,9 +35,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SCAN_CACHE_FILE_NAME L21 · LEGACY_SCAN_CACHE_FILE_NAMES L22-37 · CachedFile L41-51 · ScanCache L53 · SerializedRecord L55-71 · SerializedFile L73-86 · SerializedCache L88-93 · InternTables L95-100 · makeInternTables L102-104 · intern L106-113 · serializeFile L115-159 · makeScanCacheWriter L160-181 · isRecordArray L183-185 · decodeScanCache L187-408 · makeStateValidators L410-424 · dedupeWithinFile L425-440
 - `usageTestFormats.ts` (24)
   TEST_FORMATS L10-19 · TEST_FORMAT_MAP L21-23
-- `usageTranscriptReader.test.ts` (304) — @effect-diagnostics nodeBuiltinImport:off - resume coverage writes, appends
+- `usageTranscriptReader.test.ts` (304) — oxlint-disable effecttsgo/node-builtin-import -- resume coverage writes, appends
   claudeLine L29-41 · codexMetaLine L43-49 · codexModelLine L51-57 · codexTierLine L59-65 · codexUsageLine L67-303
-- `usageTranscriptReader.ts` (516) — @effect-diagnostics nodeBuiltinImport:off
+- `usageTranscriptReader.ts` (516) — oxlint-disable effecttsgo/node-builtin-import -- node:fs buffer streaming over ~1.4 GB of transcripts is ~10x 
   hashCacheDiscriminator L21-23 · TranscriptFile L25-31 · TranscriptParsePosition L32-39 · TranscriptParseResult L41-49 · GUARD_LENGTH L51 · selectUsageFields L61-71 · fnv1a L73-82 · listTranscriptFiles L83-150 · readDirectoryVolumeId L152-165 · DESKTOP_HOST_SCOPE_ENV L166 · windowsMountFor L184-228 · onDiskNames L229-251 · physicalSourceIdOf L253-264 · readPhysicalSourceId L265-290 · guardMatches L292-311 · readChunks L312-334 · transcriptLineGate L335-338 · CompiledFormatHelpers L340-345 · formatHelpersFor L349-366 · readTranscriptRecords L367-515
-- `usageTranscriptStreaming.test.ts` (209) — @effect-diagnostics nodeBuiltinImport:off - exercise the real byte reader.
+- `usageTranscriptStreaming.test.ts` (209) — oxlint-disable effecttsgo/node-builtin-import -- exercise the real byte reader.
   scan L98-208

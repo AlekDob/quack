@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/projects/
-- `AddProjectScreens.tsx` (1118)
-  useEnvironmentFromParam L92-100 · Field L101-120 · EmptyEnvironmentState L122-134 · EnvironmentChoices L136-165 · AddProjectScreen L166-283 · AddProjectRepositoryScreen L284-379 · usePathInput L380-418 · FolderBrowser L420-515 · WorkspaceFolderTarget L517 · LocalFolderScreen L519-680 · AddProjectLocalScreen L681-686 · ThreadWorkspaceFolderScreen L687-692 · AddProjectDestinationScreen L693-916 · AddProjectNewScreen L917-1117
+- `AddProjectScreens.tsx` (1097)
+  useEnvironmentFromParam L92-100 · Field L101-120 · EmptyEnvironmentState L122-134 · EnvironmentChoices L136-165 · AddProjectScreen L166-283 · AddProjectRepositoryScreen L284-379 · usePathInput L380-418 · FolderBrowser L420-515 · WorkspaceFolderTarget L517 · LocalFolderScreen L519-680 · AddProjectLocalScreen L681-686 · ThreadWorkspaceFolderScreen L687-692 · AddProjectDestinationScreen L693-895 · AddProjectNewScreen L896-1096
 - `addProject.ts` (234)
   AnyStack L36-38 · AddProjectEnvironment L39-51 · platformFromOs L53-58 · addProjectEnvironmentsAtom L60-97 · sortAddProjectEnvironmentsByLabel L99-107 · failureMessage L109-115 · NOT_ARRIVED_MESSAGE L117-124 · openNewChatOnProject L125-158 · openExistingProject L159-207 · suggestAppAccessForRemote L208-233
 - `addProjectStack.tsx` (60)

@@ -6,23 +6,23 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/connection/
-- `CloudEnvironmentRows.tsx` (498)
-  CloudEnvironmentRowsProps L37-46 · CloudEnvironmentRows L48-58 · SignedInCloudEnvironmentRows L60-64 · ConnectedOnlyCloudEnvironmentRows L66-69 · CloudEnvironmentRowsContent L71-182 · ConnectedCloudEnvironmentRow L184-241 · CloudEnvironmentRow L243-285 · CloudEnvironmentRowShell L287-483 · CopyTraceIdButton L485-497
+- `CloudEnvironmentRows.tsx` (476)
+  CloudEnvironmentRowsProps L37-46 · CloudEnvironmentRows L48-58 · SignedInCloudEnvironmentRows L60-64 · ConnectedOnlyCloudEnvironmentRows L66-69 · CloudEnvironmentRowsContent L71-181 · ConnectedCloudEnvironmentRow L183-240 · CloudEnvironmentRow L242-282 · CloudEnvironmentRowShell L284-461 · CopyTraceIdButton L463-475
 - `ConnectDeviceApprovalCoordinator.tsx` (335)
   ConnectDeviceApprovalCoordinator L33-65 · NewDeviceNotice L67-73 · NewConnectDeviceWatcher L179-227 · ApprovalAnswer L228 · QueuedApprovalPrompt L230-234 · EnvironmentApprovalWatcher L282-334
 - `ConnectionDiagnosisDetails.tsx` (113)
   useConnectionDiagnosis L27-52 · ConnectionDiagnosisDetails L54-112
-- `ConnectionEnvironmentRow.tsx` (358)
-  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-357
+- `ConnectionEnvironmentRow.tsx` (361)
+  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-360
 - `ConnectionFormField.tsx` (29)
   ConnectionFormFieldProps L6-9 · ConnectionFormField L11-28
 - `ConnectionStatusDot.tsx` (88)
   ConnectionStatusDotState L7 · statusDotTone L9-42 · ConnectionStatusDot L44-87
 - `ConnectionTraceId.tsx` (54)
   ConnectionTraceId L6-53
-- `ConnectionsNewRouteScreen.test.tsx` (169) — The app-wide error slot other features (composer sends, branch refreshes) write to.
-- `ConnectionsNewRouteScreen.tsx` (457)
-  ConnectionsNewRouteParams L43-50 · ConnectionsNewRouteScreen L52-69 · PairingForm L71-300 · PairingScanCard L307-393 · T3ConnectSection L395-428 · PairingInputRow L430-456
+- `ConnectionsNewRouteScreen.test.tsx` (170) — The app-wide error slot other features (composer sends, branch refreshes) write to.
+- `ConnectionsNewRouteScreen.tsx` (493)
+  ConnectionsNewRouteParams L44-51 · ConnectionsNewRouteScreen L53-71 · PairingFormProps L73-77 · CloudPairingForm L79-87 · PairingForm L89-334 · PairingScanCard L341-441 · T3ConnectSection L443-464 · PairingInputRow L466-492
 - `ConnectionsRouteScreen.tsx` (141)
   ConnectionsRouteScreen L18-140
 - `EnvironmentConnectionNotice.tsx` (151)
@@ -35,6 +35,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   EnvironmentRowProps L10 · LocalEnvironmentList L12-73
 - `PullRequestRoutingSettings.tsx` (120)
   PullRequestRoutingSettings L44-119
+- `WelcomeRouteScreen.tsx` (110)
+  WelcomeRouteScreen L16-109
 - `connectDeviceApproval.test.ts` (59)
 - `connectDeviceApproval.ts` (97)
   ConnectDeviceApprovalPrompt L6-10 · describeConnectDevice L12-19 · connectDeviceApprovalPrompts L20-48 · createApprovalPromptQueue L49-96

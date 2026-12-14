@@ -32,18 +32,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   InlineCommentParams L22-29 · PullRequestInlineCommentScreen L30-170
 - `PullRequestLabelDot.tsx` (12) — A label's color mark in pickers; uncolored labels keep its room so names line up.
   PullRequestLabelDot L4-11
-- `PullRequestLabelsScreen.tsx` (194)
-  PullRequestLabelsScreen L35-193
-- `PullRequestListFilters.tsx` (457)
-  choices L59-65 · PullRequestFilterMenu L67-77 · usePullRequestListFilters L78-369 · PullRequestListFilters L371-456
+- `PullRequestLabelsScreen.tsx` (193)
+  PullRequestLabelsScreen L36-192
+- `PullRequestListFilters.tsx` (461)
+  choices L59-65 · PullRequestFilterMenu L67-77 · usePullRequestListFilters L78-373 · PullRequestListFilters L375-460
 - `PullRequestListRow.tsx` (264)
   ListRowLabel L37-55 · PullRequestListRow L57-263
 - `PullRequestMarkdown.tsx` (268)
   PullRequestMarkdownRepository L50-83 · MarkdownImage L85-111 · PullRequestMarkdown L113-157 · PullRequestBodySegmentView L159-229 · PullRequestMarkdownContent L231-267
 - `PullRequestMedia.tsx` (199)
   PullRequestMediaVisibleContext L31 · PullRequestMediaContext L33 · usePullRequestMediaUrl L37-55 · PullRequestMedia L57-163 · PullRequestImageAttachment L165-198
-- `PullRequestMergeControls.tsx` (410)
-  PullRequestMergeControls L43-409
+- `PullRequestMergeControls.tsx` (419)
+  PullRequestMergeControls L43-418
 - `PullRequestOverviewLoading.tsx` (121)
   PullRequestOverviewLoading L13-120
 - `PullRequestPresentation.tsx` (98)
@@ -70,8 +70,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   collapsedTimelineCommentMarkdown L3-5
 - `PullRequestTimeline.tsx` (384)
   TimelineEvent L32-72 · CommentActions L74-77 · TimelineComment L79-241 · pullRequestTimelineRows L243-383
-- `PullRequestsScreen.tsx` (457)
-  PullRequestListError L59-92 · PullRequestsScreen L94-456
+- `PullRequestsScreen.tsx` (464)
+  PullRequestListError L60-93 · PullRequestsScreen L95-463
 - `SourceControlAppAccessNotice.tsx` (68)
   SourceControlAppAccessNotice L19-67
 - `botBadgeImages.test.ts` (26)
@@ -128,8 +128,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestGlyph L3-11
 - `pullRequestLink.ts` (23)
   PullRequestLink L5-9 · copyPullRequestLink L11-15 · sharePullRequestLink L17-22
-- `pullRequestList.test.ts` (329)
-  entry L22-49 · page L50-328
+- `pullRequestList.test.ts` (340)
+  entry L22-49 · page L50-339
 - `pullRequestList.ts` (346)
   PR_LIST_PAGE_SIZE L23-40 · EnvironmentPullRequestListEntry L42-44 · scopedPullRequestListKey L46-47 · pullRequestStatKey L49-54 · readPullRequestStat L55-66 · PullRequestStatsCache L67-71 · EMPTY_PULL_REQUEST_STATS_CACHE L73-84 · withListedPullRequests L85-115 · withAnsweredPullRequestStats L117-134 · withShownPullRequestStats L135-157 · mergeEnvironmentPullRequestPages L159-181 · mergePullRequestListEntries L183-194 · PullRequestListPages L196-203 · pullRequestListHead L205-222 · shownPullRequestListPages L223-228 · patchPullRequestListEntry L230-248 · pullRequestListInput L250-263 · nextPullRequestListInput L265-274 · appendPullRequestListPage L276-289 · pullRequestListReviewStatus L291-324 · pullRequestListDiffStatsLabel L326-345
 - `pullRequestMediaSource.test.ts` (24)
@@ -149,6 +149,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   pullRequestStatus L49-55 · pullRequestConflict L57-72 · checkStatus L74-119 · isFailingCheck L121-123 · pullRequestChecksSummary L125-229 · normalizedReviewState L230-232 · pullRequestReviewSummary L234-340 · pullRequestBranchSummary L342-363 · pullRequestChecksStatus L365-371
 - `pullRequestTabScroll.ts` (8)
   pullRequestTabOffset L1-7
+- `useOpenPullRequestReference.ts` (43) — A pull request URL submitted in the list search opens it, as a tap on that link would.
+  useOpenPullRequestReference L12-42
 - `usePullRequestAction.ts` (88)
   usePullRequestAction L22-87
 - `usePullRequestActivityFilter.ts` (57) — Bot and resolved visibility is a saved preference. A timeline link shows everything for this

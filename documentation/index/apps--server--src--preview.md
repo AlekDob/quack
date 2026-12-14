@@ -7,7 +7,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/preview/
 - `DesktopBrowserChannel.test.ts` (69)
-- `DesktopBrowserChannel.ts` (301) — @effect-diagnostics nodeBuiltinImport:off - Bridges Playwright's WebSocket transport to the desktop's fds.
+- `DesktopBrowserChannel.ts` (301) — oxlint-disable effecttsgo/node-builtin-import -- Bridges Playwright's WebSocket transport to the desktop's fds
   DesktopTabKey L32-35 · DesktopBrowserChannel L39-66 · layer L300
 - `Manager.test.ts` (233)
   EventCollector L15-19
@@ -15,13 +15,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewManager L32-72 · PreviewSessionState L74-78 · ManagerState L80-83 · PreviewEventDraft L87-91 · make L130-515 · layer L517
 - `PdfDocumentNavigation.ts` (94) — A session has one `Fetch.enable`, so HTTP auth challenges share it. Chromium
   isPdfAssetUrl L7-15 · installPdfDocumentNavigation L16-93
-- `PortScanner.test.ts` (986)
-- `PortScanner.ts` (1459)
-  PortDiscovery L35-85 · AGENT_THREAD_ENV L86 · AgentCommandStopWatcher L88-96 · Listener L116 · ListenerSubscription L118-121 · ScannerState L123-133 · TerminalProcessOwner L135-138 · ServerOwner L140 · ProcessTableRow L147-151 · WebProbeCacheEntry L153-157 · WebProbeGroup L159-163 · WebProbeSnapshot L165-168 · AgentListener L402-405 · agentCommandsInGroup L501-513 · stoppableProcessGroup L532-558 · make L592-1449 · layer L1451-1453 · layerTest L1454-1458
+- `PortScanner.test.ts` (1103)
+- `PortScanner.ts` (1518)
+  PortDiscovery L35-85 · AGENT_THREAD_ENV L86 · AgentCommandStopWatcher L88-96 · Listener L116 · ListenerSubscription L118-121 · ScannerState L123-133 · TerminalProcessOwner L135-138 · ServerOwner L140 · ProcessTableRow L147-151 · WebProbeCacheEntry L153-157 · WebProbeGroup L159-163 · WebProbeSnapshot L165-168 · AgentListener L403-406 · PsEnvironmentRow L431-440 · agentCommandsInGroup L513-525 · stoppableProcessGroup L544-570 · make L604-1503 · layer L1505-1507 · layerTestWith L1508-1515 · layerTest L1517
 - `PreviewAgentActivity.ts` (61) — Whether an agent turn runs on a thread, model thinking included, so its preview tab
   PreviewAgentTurnChange L8-16 · PreviewAgentActivity L17-30 · layer L60
 - `PreviewBrowser.test.ts` (201)
-- `PreviewBrowser.ts` (448) — @effect-diagnostics nodeBuiltinImport:off - Effect has no incremental digest.
+- `PreviewBrowser.ts` (448) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest.
   VERSION L28 · PreviewBrowserRelease L70-76 · PreviewBrowserInstallError L95-102 · PreviewBrowserInstallingError L105-115 · PreviewBrowserUnsupportedError L117-124 · PreviewBrowser L126-136 · PreviewBrowserOptions L138-143 · InstallState L151-158 · makePreviewBrowser L160-439 · layer L441-447
 - `PreviewBrowserHost.test.ts` (103) — What `ldd` printed for the pinned headless shell in a bare debian:trixie-slim container.
 - `PreviewBrowserHost.ts` (147) — What chrome-headless-shell prints itself when started sandboxed as root.
@@ -33,19 +33,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PreviewTunnel.test.ts` (266)
 - `PreviewTunnel.ts` (219) — Carries a remote desktop's preview traffic to this machine's loopback ports, one TCP
   PREVIEW_TUNNEL_PORT_REFUSED_HEADER L27-28 · PREVIEW_TUNNEL_DISABLED_HEADER L29 · PreviewTunnelPortRefusedError L33-40 · PreviewTunnelDisabledError L42-49 · PreviewTunnelConnectError L51-58 · PreviewTunnel L60-78 · layer L124 · routeLayer L218
-- `ServerBrowser.test.ts` (4168) — @effect-diagnostics-next-line nodeBuiltinImport:off - Playwright download mocks perform real file operations o
+- `ServerBrowser.test.ts` (4218) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Playwright download mocks perform real file operati
   makeFrame L87-95 · makeSession L118-179 · fileChooserElement L181-191 · makeContext L193-332 · makeEncoderPage L333-405
-- `ServerBrowser.ts` (4235) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
-  ServerBrowserTabNotFoundError L282-289 · ServerBrowserDownloadsCleanupError L300-307 · ServerBrowserLaunchError L309-316 · ServerBrowserViewerOutput L318-378 · ServerBrowserViewer L380-384 · ProfileReporter L386 · ServerBrowser L388-425 · ViewerState L427-447 · EncoderWindow L449-457 · Recording L459-465 · DialogResponse L467-473 · PendingDialog L475-483 · ServerTab L485-569 · ServerDownload L571-580 · layer L4234
-- `ServerBrowserContexts.test.ts` (231) — @effect-diagnostics nodeBuiltinImport:off - Hands a real file on disk to a real desktop browser.
-- `ServerBrowserContexts.ts` (352) — @effect-diagnostics nodeBuiltinImport:off globalTimers:off -- Owns Playwright resources and their idle timer o
-  CdpSession L19-26 · Options L54-71 · presentAsChrome L127-134 · ServerBrowserContexts L136-351
-- `ServerBrowserPage.test.ts` (583)
-- `ServerBrowserPage.ts` (1526) — @effect-diagnostics nodeBuiltinImport:off globalDate:off globalTimers:off - Playwright callbacks run outside t
-  DIAGNOSTIC_BUFFER_LIMIT L40 · ServerBrowserOperationError L42-50 · toOperationError L54-92 · invalidateRefs L114-120 · PointerReporter L160-163 · withoutDataPayload L213-238 · consoleText L239-244 · SnapshotStage L283-288 · SnapshotStages L289-292 · captureViewport L602-683 · captureFinalRecordingFrame L685-701 · SnapshotInput L714-725 · snapshot L884-885 · snapshotMetadata L887-890 · click L891-912 · FocusCandidate L975-987 · type L1081-1115 · hover L1117-1131 · select L1133-1175 · drag L1177-1197 · setInputFiles L1199-1204 · press L1206-1208 · scroll L1210-1219 · stopUnresponsiveScript L1227-1241 · evaluate L1242-1299 · waitFor L1301-1340 · parseNetError L1355-1359 · recordingEncoderScript L1361-1525
-- `ServerBrowserStream.test.ts` (665)
-- `ServerBrowserStream.ts` (394)
-  Frame L47 · routeLayer L383-393
+- `ServerBrowser.ts` (4280) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date, effecttsgo/global-timers -- Playwright 
+  ServerBrowserTabNotFoundError L282-289 · ServerBrowserDownloadsCleanupError L300-307 · ServerBrowserLaunchError L309-316 · ServerBrowserViewerOutput L318-378 · ServerBrowserViewer L380-386 · ProfileReporter L388 · ServerBrowser L390-427 · ViewerState L429-449 · EncoderWindow L451-459 · Recording L461-467 · DialogResponse L469-475 · PendingDialog L477-485 · ServerTab L487-571 · ServerDownload L573-582 · layer L4279
+- `ServerBrowserContexts.test.ts` (268) — oxlint-disable effecttsgo/global-timers -- Hands a real file on disk to a real desktop browser; a fake timer h
+- `ServerBrowserContexts.ts` (356) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers -- Owns Playwright resources and their
+  CdpSession L19-26 · Options L54-71 · presentAsChrome L127-134 · ServerBrowserContexts L136-355
+- `ServerBrowserPage.test.ts` (656)
+- `ServerBrowserPage.ts` (1539) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date, effecttsgo/global-timers -- Playwright 
+  DIAGNOSTIC_BUFFER_LIMIT L40 · ServerBrowserOperationError L42-50 · toOperationError L54-92 · invalidateRefs L114-120 · PointerReporter L160-163 · withoutDataPayload L213-238 · consoleText L239-244 · SnapshotStage L283-288 · SnapshotStages L289-292 · captureViewport L602-683 · captureFinalRecordingFrame L685-701 · SnapshotInput L714-725 · snapshot L884-885 · snapshotMetadata L887-890 · click L891-912 · FocusCandidate L975-987 · type L1081-1115 · hover L1117-1131 · select L1133-1175 · drag L1177-1197 · setInputFiles L1199-1204 · press L1206-1208 · scroll L1210-1219 · stopUnresponsiveScript L1227-1241 · evaluate L1242-1299 · waitFor L1301-1340 · parseNetError L1355-1361 · RECORDING_CURSOR_GLIDE_MS L1362 · recordingEncoderScript L1364-1538
+- `ServerBrowserStream.test.ts` (687)
+- `ServerBrowserStream.ts` (423)
+  Frame L54 · routeLayer L412-422
 - `SessionControl.test.ts` (144)
 - `SessionControl.ts` (215)
   BrowserControlInterrupted L5-17 · SessionControl L26-214

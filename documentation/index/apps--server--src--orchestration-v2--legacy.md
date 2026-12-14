@@ -8,6 +8,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/orchestration-v2/legacy/
 - `LegacyV1Cutover.integration.test.ts` (1141)
   CapturedTurn L439-443 · CapturedLog L693-696 · LegacyTableSnapshot L712-718
-- `LegacyV1ThreadImporter.test.ts` (677)
-- `LegacyV1ThreadImporter.ts` (837)
-  LegacyThreadRow L41-66 · LegacyRepairRow L68-70 · LegacyMessageRow L72-83 · LegacyImportRow L85-88 · LegacyV1ImportSummary L90-93 · LegacyV1ThreadImportError L95-108 · LegacyV1ThreadImporterShape L110-117 · LegacyV1ThreadImporter L119-122 · parseJson L133-139 · modelSelectionFor L141-150 · attachmentsFor L152-155 · contextFor L157-160 · linkedPullRequestFor L162-165 · branchPullRequestFor L167-170 · runtimeModeFor L172-179 · interactionModeFor L181-183 · settledOverrideFor L185-189 · dateTimeOr L190-194 · nullableDateTime L195-197 · importedThread L199-255 · messageEvents L257-335 · chunks L337-343 · layer L832-836
+- `LegacyV1ThreadImporter.test.ts` (759)
+- `LegacyV1ThreadImporter.ts` (842)
+  LegacyThreadRow L41-66 · LegacyRepairRow L68-70 · LegacyMessageRow L72-83 · MessageCursor L85 · TranscriptRow L86-88 · LegacyImportRow L90-93 · LegacyV1ImportSummary L95-98 · LegacyV1ThreadImportError L100-113 · LegacyV1ThreadImporterShape L115-122 · LegacyV1ThreadImporter L124-127 · parseJson L138-144 · modelSelectionFor L146-155 · attachmentsFor L157-160 · contextFor L162-165 · linkedPullRequestFor L167-170 · branchPullRequestFor L172-175 · runtimeModeFor L177-184 · interactionModeFor L186-188 · settledOverrideFor L190-194 · dateTimeOr L195-199 · nullableDateTime L200-202 · importedThread L204-260 · messageEvents L262-340 · layer L837-841

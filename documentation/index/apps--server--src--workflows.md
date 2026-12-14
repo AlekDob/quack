@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/workflows/
-- `WorkflowAgentLinks.test.ts` (381)
+- `WorkflowAgentLinks.test.ts` (382)
   Call L15-22
-- `WorkflowAgentLinks.ts` (367) — Agent steps in a linked environment: the same three operations, as that environment's T3 tools.
-  Service L55 · make L57-366
+- `WorkflowAgentLinks.ts` (363) — Agent steps in a linked environment: the same three operations, as that environment's T3 tools.
+  Service L55 · make L57-362
 - `WorkflowAgentThreads.ts` (386) — Agent steps as threads: a step's turn is an ordinary thread turn that was asked for a result.
   layer L385
 - `WorkflowAgents.ts` (123)
   WorkflowAgentError L15-22 · AgentModel L24-31 · AgentLaunch L32-37 · AgentTurn L39-48 · AgentTurn L49 · AgentResult L51-61 · AgentResult L62-64 · launchOnContinue L65-70 · isProjectPath L71-74 · WorkflowAgents L75-122
-- `WorkflowEngine.ts` (1675) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
-  Sent L100-103 · layer L1647-1674
+- `WorkflowEngine.ts` (1709) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
+  Sent L100-103 · layer L1681-1708
 - `WorkflowForge.test.ts` (87)
 - `WorkflowForge.ts` (624) — Issues and pull requests for workflows: the same trackers and hosts the app's own Issues and
   WorkflowForgeError L40-52 · Issue L53 · Issue L54-55 · PullRequest L56 · PullRequest L57-60 · IssueAddress L61-64 · PullRequestAddress L65-69 · PullRequestStanding L70-76 · PullRequestStanding L77 · PullRequestUntil L78-79 · PullRequestWatch L80-93 · standingOf L97-121 · isSettled L122-131 · IssueQuery L133-144 · PullRequestQuery L145-153 · PullRequestPage L154-157 · PullRequestSeen L159-160 · pullRequestReferenceOf L161-178 · linkedPullRequestReferences L179-206 · SubjectInput L207-217 · subjectReference L241-290 · WorkflowForge L292-335 · unavailable L344-359 · layer L361-623
@@ -25,7 +25,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `WorkflowStore.test.ts` (912)
 - `WorkflowStore.ts` (1998)
   SignalAddress L29-36 · SignalSender L37-43 · RunParent L44-49 · RunSummaryRow L50-72 · RunRow L73-75 · RunningThread L78-85 · StepRow L87-101 · WaitRow L102-115 · ReferenceInput L116-124 · ReferenceRow L125-136 · jsonText L137 · jsonValue L138 · subjectOf L190 · WorkflowMilestone L194-195 · WorkflowMilestoneNews L196-214 · WAITING_LISTED L221 · detailCut L223 · prefixUpperBound L248-261 · WorkflowStore L263-576 · PlaceRow L577-583 · make L585-1995 · layer L1997
-- `Workflows.test.ts` (3981)
+- `Workflows.test.ts` (4008)
   Latch L71-79 · Started L635-637
 - `Workflows.ts` (301)
   HOOK_PREFIX L23-25 · hookId L28-29 · WorkflowNotRegisteredError L31-40 · WorkflowRunNotFoundError L42-49 · WorkflowInputError L51-60 · WorkflowHookBusyError L61-70 · WorkflowError L72-76 · Workflows L78-215 · disabled L225-258 · layerDisabled L259-261 · wholeLists L262-271 · OFF L273-274 · off L284-300
@@ -40,7 +40,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   KeyValues L29-40 · SendSignal L42-48 · EveryoneAt L49-52 · SendSignalToAll L53-55 · RunSummary L56-68 · RunFilter L69-82 · Signals L83-93 · StartRun L95-105 · CancelRun L107 · WithdrawQuestion L108-112 · ListRuns L113-115 · Runs L116-128 · InStep L130-135 · EngineLink L136-167 · InFlight L168-179 · layerEngineLink L208-211 · forStep L223-290 · layerKeyValues L292-332 · StoreValueError L333-346 · store L409-411 · WorkflowName L412 · signal L420-447 · start L448-469 · signalAll L470-489 · cancel L490-497 · withdraw L498-512 · runs L513-556
 - `triggers.ts` (191) — What starts a run by itself. A trigger hands its workflow one value, so a workflow that lists
   Tick L11 · Tick L12-14 · WebhookRequest L15-20 · WebhookRequest L21 · ScheduleTrigger L23-34 · WebhookTrigger L35-40 · OpenedTrigger L41-49 · Trigger L50-54 · every L55-66 · currentScheduleId L82-94 · daily L95-124 · webhook L125-133 · checkTriggers L134-156 · issuesOpened L171-183 · pullRequestsOpened L184-190
-- `workflow.ts` (1227) — The author-facing primitives. A workflow body is replayed after a restart, so anything that
-  StepFailed L45-54 · WorkflowStop L55-65 · RunContext L66-88 · InRun L89-95 · claim L96-125 · text L126-146 · journaled L195-239 · ChildEnd L240-244 · StepRetry L246-251 · StepAttempt L260-262 · step L277-316 · sleep L369-403 · Woke L405-412 · wakeOf L420 · jsonSchemaOf L477-485 · waitAs L486-492 · WaitOptions L494-510 · answerStamped L511-535 · wait L675-687 · within L752-773 · stop L774-781 · skip L782-785 · title L786-808 · tags L809-838 · subject L839-858 · AskKinds L859-861 · WorkflowDefinition L879-904 · RunEnd L905-915 · invoke L916-937 · END_STEP L981 · +5 more
-- `workflowAgent.ts` (670) — The steps that involve someone else: an agent that returns data, and a person who answers.
-  AgentThread L34-38 · AgentOptions L42-65 · Attempt L67-69 · TurnWatch L99-109 · TurnWatch L110-112 · TurnEnd L113-116 · TurnEnd L117-119 · settleTurn L120-187 · agent L503-516 · AskChoice L517-523 · AskLink L524-527 · ChoiceValue L529-531 · AskAnswer L532-540 · ask L595-655 · answerProblem L656-669
+- `workflow.ts` (1238) — The author-facing primitives. A workflow body is replayed after a restart, so anything that
+  StepFailed L45-54 · WorkflowStop L55-65 · RunContext L66-88 · InRun L89-95 · claim L96-125 · text L126-146 · journaled L195-239 · ChildEnd L240-244 · StepRetry L246-251 · StepAttempt L260-262 · step L277-316 · sleep L376-410 · Woke L412-419 · wakeOf L427 · jsonSchemaOf L484-492 · waitAs L493-499 · WaitOptions L501-517 · answerStamped L518-542 · wait L682-694 · within L759-780 · stop L781-788 · skip L789-792 · title L793-815 · tags L816-845 · subject L846-865 · AskKinds L866-868 · WorkflowDefinition L886-911 · RunEnd L912-922 · invoke L923-944 · END_STEP L988 · +5 more
+- `workflowAgent.ts` (671) — The steps that involve someone else: an agent that returns data, and a person who answers.
+  AgentThread L34-38 · AgentOptions L42-65 · Attempt L67-69 · TurnWatch L99-109 · TurnWatch L110-112 · TurnEnd L113-116 · TurnEnd L117-119 · settleTurn L120-187 · agent L504-517 · AskChoice L518-524 · AskLink L525-528 · ChoiceValue L530-532 · AskAnswer L533-541 · ask L596-656 · answerProblem L657-670

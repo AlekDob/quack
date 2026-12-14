@@ -10,32 +10,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TextRuntime L31 · PromptContext L43-54
 - `AntigravityTextGeneration.ts` (380)
   AntigravityTextRuntime L36-57 · AntigravityTextGenerationOptions L59-71 · isAntigravityTextGenerationAvailable L72-105 · makeAntigravityTextGeneration L107-379
-- `ClaudeTextGeneration.test.ts` (390)
-  makeFakeClaudeBinary L33-54 · withFakeClaudeEnv L56-117
-- `ClaudeTextGeneration.ts` (500)
-  investigationSettings L66-78 · claudeErrorResult L112-126 · makeClaudeTextGeneration L128-499
-- `CodexTextGeneration.test.ts` (738)
-  FakeCodexInput L46-64 · makeFakeCodexBinary L66-204 · withFakeCodexEnv L206-457
-- `CodexTextGeneration.ts` (469)
-  CodexTextGenerationSnapshot L69-70 · makeCodexTextGeneration L92-468
+- `ClaudeTextGeneration.test.ts` (428)
+  makeFakeClaudeBinary L38-59 · withFakeClaudeEnv L61-124
+- `ClaudeTextGeneration.ts` (501)
+  investigationSettings L66-78 · claudeErrorResult L112-126 · makeClaudeTextGeneration L128-500
+- `CodexTextGeneration.test.ts` (847)
+  FakeCodexInput L47-68 · makeFakeCodexBinary L70-221 · setTempDirectory L223-230 · withFakeCodexEnv L232-538
+- `CodexTextGeneration.ts` (491)
+  CodexTextGenerationSnapshot L71-72 · makeCodexTextGeneration L94-490
 - `OpenCode2TextGeneration.fixture.ts` (366) — The free tier refuses deny-all sessions.
   OPENCODE2_TITLE_GENERATION L4-365
-- `OpenCode2TextGeneration.test.ts` (142)
+- `OpenCode2TextGeneration.test.ts` (205)
 - `TextGeneration.ts` (249)
-  TextGeneration L40-42 · TextGenerationOp L44-50 · make L74-244 · layer L246-248
+  TextGeneration L40-42 · TextGenerationOp L44-50 · make L71-244 · layer L246-248
 - `TextGenerationPresets.ts` (28)
   conventionalCommitsTextGenerationPolicy L3-10 · repositoryConventionsTextGenerationPolicy L12-19 · customTextGenerationPolicy L21-27
 - `TextGenerators.test.ts` (191)
-- `TextGenerators.ts` (195)
-  TextGenerators L31-42 · CachedModels L44-49 · make L60-190 · layer L192-194
+- `TextGenerators.ts` (198)
+  TextGenerators L31-42 · CachedModels L44-49 · make L60-193 · layer L195-197
 - `ThreadTitleLinks.test.ts` (100)
 - `ThreadTitleLinks.ts` (60)
   resolveThreadTitleLinks L10-59
-- `TranscriptionPostProcessing.ts` (42) — Builds the cleanup prompt: instructions, the transcript, and the draft around the insertion point.
-  buildTranscriptionPostProcessingPrompt L4-41
+- `TranscriptionPostProcessing.ts` (40) — Builds the cleanup prompt: instructions, the transcript, and the draft around the insertion point.
+  buildTranscriptionPostProcessingPrompt L4-39
 - `textGeneratorDrivers.ts` (270) — Where a text generator is reached, with its key already read from wherever settings keep it.
   TextGeneratorConnection L12-19 · TextGeneratorRequestError L20-23 · TextGeneratorDriver L25-39 · TEXT_GENERATOR_DRIVERS L266-269
 
 ## apps/server/src/textGeneration/testing/
-- `ClaudeTextGeneration.fixture.mjs` (108)
+- `ClaudeTextGeneration.fixture.mjs` (113)
   fail L6-9

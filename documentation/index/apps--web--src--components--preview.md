@@ -18,8 +18,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Props L14-21 · PreviewEmptyState L23-106
 - `PreviewFaviconIcon.tsx` (60)
   FaviconImage L9-23 · FaviconImageAttempt L25-43 · PreviewFaviconIcon L45-59
-- `PreviewFindBar.tsx` (142)
-  PreviewFindBarProps L9-13 · PreviewFindBar L15-141
+- `PreviewFindBar.tsx` (71)
+  PreviewFindBarProps L6-10 · PreviewFindBar L12-70
 - `PreviewLocalServerCard.tsx` (33)
   Props L10-14 · PreviewLocalServerCard L16-27 · describeServer L29-32
 - `PreviewMoreMenu.tsx` (210)
@@ -36,12 +36,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Props L8-14 · PreviewFileNotShown L16-57 · PreviewUnreachable L59-133 · ErrorIcon L135-149 · safeHost L151-157
 - `PreviewView.browser.test.tsx` (307)
   view L215-227 · setup L228-306
-- `PreviewView.tsx` (1161)
-  SavedCaptureArtifact L121-124 · Props L126-135 · previewProfileName L137-145 · ServerTabFileNotShown L149-171 · focusPreviewWebview L173-177 · focusPreviewPage L179-189 · PreviewView L191-1160
+- `PreviewView.tsx` (1189)
+  SavedCaptureArtifact L123-127 · Props L129-138 · previewProfileName L140-148 · ServerTabFileNotShown L152-174 · focusPreviewWebview L176-180 · focusPreviewPage L182-192 · PreviewView L194-1188
 - `RightPanelResizeHandle.tsx` (34)
   Props L5-12 · RightPanelResizeHandle L14-33
-- `ThreadPreviewMiniPlayer.tsx` (594)
-  Props L74-77 · ThreadPreviewMiniPlayer L95-112 · BrowserMiniPlayer L114-263 · DeviceMiniPlayer L265-324 · MiniPlayerShell L325-593
+- `ThreadPreviewMiniPlayer.tsx` (597)
+  Props L75-78 · ThreadPreviewMiniPlayer L96-113 · BrowserMiniPlayer L115-264 · DeviceMiniPlayer L266-325 · MiniPlayerShell L326-596
 - `ThreadPreviewMiniPlayerHost.tsx` (30)
   preloadThreadPreviewMiniPlayer L14-16 · Props L18-21 · ThreadPreviewMiniPlayerHost L23-29
 - `ZoomIndicator.tsx` (49)
@@ -50,10 +50,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   addBrowserSurface L12-50
 - `agentBrowserCursorLogic.ts` (7)
   BrowserController L1 · agentBrowserCursorOpacity L3-6
-- `agentOpenedPreviews.test.ts` (890)
-  setup L82-87
-- `agentOpenedPreviews.ts` (463)
-  revealServerTabs L47-72 · followPreviewSessions L73-120 · freshlyRevealedServerTabs L121-133 · followThread L135-159 · hasLiveSession L171-189 · applyDeviceSnapshot L190-247 · floatDeviceSurface L248-257 · floatBrowserSurface L258-268 · panelSurfaceMiniPlayerSource L269-279 · dockFloatingPreviewInPanel L280-292 · floatPanelSurfaceOnClose L293-308 · resetDeviceSessionBaselinesForTests L310-312 · shouldWatchEnvironmentDevices L314-323 · watchEnvironmentDevices L325-338 · startEnvironmentDeviceWatches L340-440 · startAgentOpenedPreviews L441-462
+- `agentOpenedPreviews.test.ts` (975)
+  setup L84-89
+- `agentOpenedPreviews.ts` (515)
+  revealServerTabs L47-68 · panelBrowserTabId L74-92 · followPreviewSessions L93-144 · freshlyRevealedServerTabs L145-157 · followThread L159-183 · trackUserDeviceOpen L204-216 · hasLiveSession L218-236 · applyDeviceSnapshot L237-298 · floatDeviceSurface L299-308 · floatBrowserSurface L309-319 · panelSurfaceMiniPlayerSource L320-330 · dockFloatingPreviewInPanel L331-343 · floatPanelSurfaceOnClose L344-359 · resetDeviceSessionBaselinesForTests L361-364 · shouldWatchEnvironmentDevices L366-375 · watchEnvironmentDevices L377-390 · startEnvironmentDeviceWatches L392-492 · startAgentOpenedPreviews L493-514
 - `closePreviewSession.test.ts` (142)
 - `closePreviewSession.ts` (59)
   ClosePreviewSessionInput L19-27 · closePreviewSession L29-58
@@ -68,8 +68,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   OpenPreviewSessionInput L20-32 · openPreviewSession L34-73
 - `openTerminalLinkInPreview.ts` (89)
   TerminalLinkPreviewOpenError L20-27 · OpenTerminalLinkInPreviewInput L29-35 · openTerminalLinkInPreview L37-88
-- `previewActionBus.ts` (28)
-  PreviewAction L1-10 · dispatchPreviewAction L14-17 · subscribePreviewAction L19-27
+- `previewActionBus.ts` (36) — An action for the right panel of one window: `view`, which is this page's unless a thread
+  PreviewAction L1-10 · dispatchPreviewAction L18-21 · subscribePreviewAction L23-35
 - `previewBridge.ts` (29) — Decode here because contextBridge strips custom properties from rejected Errors.
   unwrapPreviewCaptureResult L8-12 · previewBridge L17-28
 - `previewConstants.ts` (21) — Another environment's localhost tab, when its tunnel or the port on that machine is unreachable.
@@ -79,9 +79,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `previewMiniPlayerGesture.test.ts` (35)
 - `previewMiniPlayerGesture.ts` (94)
   PreviewMiniPlayerGesture L12-23 · GesturePointer L25-30 · PreviewMiniPlayerGestureStep L32-38 · stepPreviewMiniPlayerGesture L39-76 · settlePreviewMiniPlayerResize L77-93
-- `previewMiniPlayerLayout.test.ts` (85)
-- `previewMiniPlayerLayout.ts` (327) — The mini-player shell straddles this webview at 47 and 49: above --z-sheet, under dialogs (50).
-  PREVIEW_MINI_PLAYER_EDGE_GAP L12 · PREVIEW_MINI_PLAYER_CORNER_RADIUS L13-14 · PREVIEW_MINI_PLAYER_WEBVIEW_Z_INDEX L15 · PREVIEW_MINI_PLAYER_MIN_SIZE L17 · PreviewMiniPlayerFrame L19 · resolvePreviewMiniPlayerSourceSize L21-32 · resolveDeviceMiniPlayerSourceSize L34-50 · resolveDeviceMiniPlayerCornerRadius L51-60 · HorizontalSpan L62-65 · PreviewMiniPlayerObstacles L67-70 · floorFor L81-90 · ceilingFor L92-95 · fitPreviewMiniPlayerWidth L113-126 · defaultPreviewMiniPlayerWidth L128-133 · clampPreviewMiniPlayerPosition L170-224 · resolvePreviewMiniPlayerFrame L225-261 · resizePreviewMiniPlayer L263-326
+- `previewMiniPlayerLayout.test.ts` (102)
+- `previewMiniPlayerLayout.ts` (337) — The mini-player shell straddles this webview at 47 and 49: above --z-sheet, under dialogs (50).
+  PREVIEW_MINI_PLAYER_EDGE_GAP L12 · PREVIEW_MINI_PLAYER_CORNER_RADIUS L13-14 · PREVIEW_MINI_PLAYER_WEBVIEW_Z_INDEX L15 · PREVIEW_MINI_PLAYER_MIN_SIZE L17 · PreviewMiniPlayerFrame L19 · resolvePreviewMiniPlayerSourceSize L21-32 · resolveDeviceMiniPlayerSourceSize L34-50 · resolveDeviceMiniPlayerCornerRadius L51-60 · HorizontalSpan L62-65 · PreviewMiniPlayerObstacles L67-70 · floorFor L81-90 · ceilingFor L92-95 · fitPreviewMiniPlayerWidth L113-126 · defaultPreviewMiniPlayerWidth L128-133 · clampPreviewMiniPlayerPosition L170-224 · resolvePreviewMiniPlayerFrame L225-271 · resizePreviewMiniPlayer L273-336
 - `showPreviewPopup.ts` (20)
   showPreviewPopup L7-19
 - `threadPreviewMiniPlayerState.ts` (134)

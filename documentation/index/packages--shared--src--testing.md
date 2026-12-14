@@ -10,7 +10,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `gitEnv.ts` (11) — A test run started from `git bisect run`, `git rebase --exec` or a hook inherits GIT_DIR. Every git
 - `gitRepositoryEnv.ts` (25) — Mirrors the server's set in apps/server/src/vcs/VcsProcess.ts, which shared cannot import.
   unsetInheritedGitRepositoryEnv L16-24
-- `longTempDir.ts` (14) — @effect-diagnostics nodeBuiltinImport:off - runs once at test setup, outside any Effect runtime.
+- `longTempDir.ts` (14) — oxlint-disable effecttsgo/node-builtin-import -- runs once at test setup, outside any Effect runtime.
 - `providerEnv.ts` (28) — Agent shells carry real provider credentials (CLIProxy sets ANTHROPIC_AUTH_TOKEN and
-- `symlinks.ts` (22) — @effect-diagnostics nodeBuiltinImport:off - one synchronous probe at module load, outside any Effect runtime.
+- `symlinks.ts` (22) — oxlint-disable effecttsgo/node-builtin-import -- one synchronous probe at module load, outside any Effect runt
   symlinksSupported L7-21

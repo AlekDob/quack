@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/observability/
-- `browserTraceExporter.test.ts` (176)
-- `browserTraceExporter.ts` (176)
-  UploadPolicy L21 · PendingSpan L22-26 · makeBrowserTraceExporter L28-175
+- `browserTraceExporter.test.ts` (224)
+- `browserTraceExporter.ts` (281)
+  UploadPolicy L25 · PendingSpan L26-30 · makeBrowserTraceExporter L32-280
 - `clientTracer.ts` (28) — `service.instance.id` for this page load, shared by every resource the UI exports.
   serviceInstanceId L7 · setDelegate L11-13 · hasDelegate L15-19 · layer L20-27
-- `clientTracing.ts` (154)
-  NavigatorUserAgentData L21-31 · configureClientTracing L79-85 · applyClientTracingConfig L87-141 · disposeTracerRuntime L143-153
+- `clientTracing.ts` (165)
+  NavigatorUserAgentData L21-31 · configureClientTracing L79-85 · applyClientTracingConfig L87-152 · disposeTracerRuntime L154-164

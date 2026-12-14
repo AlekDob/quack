@@ -6,53 +6,57 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/orchestration-v2/Adapters/
-- `AcpAdapterV2.test.ts` (10256) — large file, probably generated
+- `AcpAdapterV2.test.ts` (10938) — large file, probably generated
 - `AcpAdapterV2.testkit.ts` (318)
   AcpReplayTranscript L31-38 · AcpReplayTranscript L39 · AcpReplayTranscriptDecodeError L44-57 · metadataFromTranscript L61-71 · decodeAcpReplayTranscript L73-101 · ReplayStatus L103-107 · decodeReplayStatus L109-120 · makeAcpReplayCompletenessAssertion L122-161 · acpReplayAgentArgs L163-165 · holdGatedReplayLines L167-187 · makeAcpReplayRuntime L189-254 · makeTurnInput L256-317
-- `AcpRegistryAdapterV2.test.ts` (3461)
-- `AcpRegistryAdapterV2.testkit.ts` (108)
-  layerAcpRegistryProviderAdapterRegistryReplay L36-95 · AcpRegistryOrchestratorReplayHarness L97-107
-- `AntigravityAdapterV2.test.ts` (4831) — @effect-diagnostics nodeBuiltinImport:off - Tests run the native status fixture on a loopback HTTP server.
+- `AcpRegistryAdapterV2.test.ts` (3875)
+- `AcpRegistryAdapterV2.testkit.ts` (115)
+  layerAcpRegistryProviderAdapterRegistryReplay L36-102 · AcpRegistryOrchestratorReplayHarness L104-114
+- `AntigravityAdapterV2.test.ts` (6007) — oxlint-disable effecttsgo/node-builtin-import -- Tests run the native status fixture on a loopback HTTP server
   permissionRequest L89-166
-- `AntigravityAdapterV2.ts` (444)
-  AntigravityAdapterV2RuntimeInput L92-98 · AntigravityAdapterV2Options L100-128 · AntigravityFlavorServices L155-160 · makeAntigravityAcpAdapterFlavor L162-423 · makeAntigravityAdapterV2 L425-443
-- `ClaudeAdapterV2.test.ts` (19745) — large file, probably generated
-- `ClaudeAdapterV2.testkit.ts` (2860)
+- `AntigravityAdapterV2.ts` (461)
+  AntigravityAdapterV2RuntimeInput L94-100 · AntigravityAdapterV2Options L102-130 · AntigravityFlavorServices L157-162 · makeAntigravityAcpAdapterFlavor L164-440 · makeAntigravityAdapterV2 L442-460
+- `ClaudeAdapterV2.test.ts` (19329) — large file, probably generated
+- `ClaudeAdapterV2.testkit.ts` (2858)
   CLAUDE_AGENT_SDK_REPLAY_PROTOCOL L50 · claudeBackgroundWakeResultLabel L51-52 · ClaudeAgentSdkReplayTranscript L64 · ClaudeReplayTranscriptDecodeError L66-78 · ClaudeReplayExhaustedError L80-91 · ClaudeReplayUnexpectedOutboundError L93-105 · ClaudeReplayFrameMismatchError L107-120 · ClaudeReplayRuntimeExitError L122-134 · ClaudeReplayIncompleteError L136-147 · ClaudeReplayDriverError L149-159 · ClaudeAgentSdkReplayError L161-169 · ClaudeAgentSdkReplayError L170 · ClaudeOrchestratorReplayHarnessError L171-174 · ClaudeOrchestratorReplayHarnessError L175 · ClaudeQueryOpenFrame L177-180 · ClaudePromptOfferFrame L182-185 · ClaudeQuerySetModelFrame L187-190 · ClaudeQuerySetPermissionModeFrame L192-195 · ClaudeQueryInterruptFrame L197-199 · ClaudePermissionRequestFrame L201-215 · ClaudePermissionResponseFrame L217-220 · ClaudeSessionForkFrame L222-230 · ClaudeSessionForkedFrame L232-235 · ClaudeSubagentLookupFrame L237-241 · ClaudeSubagentFoundFrame L243-246 · ClaudeOutboundFrame L248-264 · ClaudeQueryRunner L266-277 · stableStringify L279-291 · normalizeContextHandoffText L293-304 · normalizeReplayFrame L306-319 · +52 more
-- `ClaudeAdapterV2.ts` (17319) — large file, probably generated
-- `ClaudeAgentSdkQueryRunner.test.ts` (731) — @effect-diagnostics nodeBuiltinImport:off -- the fake CLI and its leftover child are real processes.
-  fakeClaudeCli L321-326
+- `ClaudeAdapterV2.ts` (18043) — large file, probably generated
+- `ClaudeAgentSdkQueryRunner.test.ts` (770) — oxlint-disable effecttsgo/node-builtin-import -- the fake CLI and its leftover child are real processes.
+  fakeClaudeCli L322-327
 - `ClaudeTaskOutputTail.test.ts` (113)
 - `ClaudeTaskOutputTail.ts` (127) — The SDK withholds stdout until tool results; tail task_started files for live output.
   claudeTaskOutputRoot L17-35 · tailClaudeTaskOutput L61-126
-- `CodexAdapterV2.test.ts` (12807) — large file, probably generated
-- `CodexAdapterV2.testkit.ts` (197)
-  CodexReplayTranscriptDecodeError L27-39 · CodexOrchestratorReplayHarnessError L41-45 · CodexOrchestratorReplayHarnessError L46 · withCodexReplayChildMetadata L48-85 · metadataFromTranscript L87-97 · layer L99-152 · CodexOrchestratorReplayHarness L158-196
-- `CodexAdapterV2.ts` (10338) — large file, probably generated
+- `CodexAdapterV2.test.ts` (13421) — large file, probably generated
+- `CodexAdapterV2.testkit.ts` (195)
+  CodexReplayTranscriptDecodeError L27-39 · CodexOrchestratorReplayHarnessError L41-45 · CodexOrchestratorReplayHarnessError L46 · withCodexReplayChildMetadata L48-85 · metadataFromTranscript L87-97 · layer L99-150 · CodexOrchestratorReplayHarness L156-194
+- `CodexAdapterV2.ts` (10937) — large file, probably generated
+- `CodexSteerReceipts.ts` (46) — Stop can drop a steer after acknowledgement. Only its recorded user message proves delivery.
+  CodexSteerUpdate L4-7 · CodexSteerState L9-13 · Turn L15 · recordCodexSteers L17-45
 - `CursorAdapterV2.testkit.ts` (954)
-  CursorAgentSdkReplayTranscript L41 · CursorReplayTranscriptDecodeError L46-58 · CursorReplayExhaustedError L60-71 · CursorReplayFrameMismatchError L73-85 · CursorReplayIncompleteError L87-98 · CursorReplayRuntimeError L100-111 · CursorAgentSdkReplayError L113-119 · CursorAgentSdkReplayError L120 · CursorOrchestratorReplayHarnessError L124-127 · CursorOrchestratorReplayHarnessError L128 · CursorProtocolPayload L130 · CursorOutgoingFrame L131-134 · stableStringify L136-148 · normalizeContextHandoffText L150-161 · normalizeFrame L163-176 · sameFrame L178-180 · makeSignal L182-191 · replayRunnerError L193-211 · makeCursorAgentSdkReplayRunner L213-519 · layerCursorAgentSdkReplay L521-540 · layer L542-577 · metadataFromTranscript L579-589 · CursorOrchestratorReplayHarness L591-607 · sanitizeReplayText L609-617 · sanitizeReplayValue L619-638 · serializeCursorRecordingError L640-651 · recordingRuntimePolicy L653-668 · CursorReplayRecordingError L670-680 · CursorReplayRecordingInput L682-699 · recordCursorAgentSdkReplayTranscript L701-953
-- `FxAdapterV2.test.ts` (418)
-  Frame L59
-- `FxAdapterV2.testkit.ts` (104)
-  layerFxProviderAdapterRegistryReplay L34-94 · FxOrchestratorReplayHarness L96-103
-- `KiroAdapterV2.test.ts` (1220)
-  Frame L81
-- `KiroAdapterV2.testkit.ts` (87)
-  layerKiroProviderAdapterRegistryReplay L29-77 · KiroOrchestratorReplayHarness L79-86
-- `MuseAdapterV2.testkit.ts` (487)
-  MUSE_PROVIDER_KIND L31 · MUSE_MSP_REPLAY_PROTOCOL L32 · MuseReplayTranscript L45 · MuseReplayTranscriptDecodeError L48-55 · MuseReplayMismatchError L57-70 · MuseReplayIncompleteError L72-84 · isRecord L86-88 · replayValueMatches L90-105 · clientRequestId L107-111 · withRequestId L113-120 · startsTurn L121-125 · entryHost L127-131 · entryLabel L133-136 · museRecordLabel L138-157 · LineQueue L159-191 · MuseReplayHost L193-203 · MuseReplayController L204-360 · connectMuseTransport L362-386 · makeReplayCreateHost L388-407 · layer L411-439 · materializeMuseReplayWorkspace L440-462 · MuseOrchestratorReplayHarness L464-486
-- `OpenCode2AdapterV2.test.ts` (5463)
-- `OpenCode2AdapterV2.testkit.ts` (413)
-  OPENCODE2_HTTP_PROTOCOL L36 · OpenCode2ReplayTranscript L49 · replayServer L226-281 · layerRegistry L323-336 · openCode2ReplayRuntime L338-392 · OpenCode2OrchestratorReplayHarness L394-412
+  CursorAgentSdkReplayTranscript L42 · CursorReplayTranscriptDecodeError L47-59 · CursorReplayExhaustedError L61-72 · CursorReplayFrameMismatchError L74-86 · CursorReplayIncompleteError L88-99 · CursorReplayRuntimeError L101-112 · CursorAgentSdkReplayError L114-120 · CursorAgentSdkReplayError L121 · CursorOrchestratorReplayHarnessError L125-128 · CursorOrchestratorReplayHarnessError L129 · CursorProtocolPayload L131 · CursorOutgoingFrame L132-135 · stableStringify L137-149 · normalizeContextHandoffText L151-162 · normalizeFrame L164-177 · sameFrame L179-181 · makeSignal L183-192 · replayRunnerError L194-212 · makeCursorAgentSdkReplayRunner L214-520 · layerCursorAgentSdkReplay L522-541 · layer L543-577 · metadataFromTranscript L579-589 · CursorOrchestratorReplayHarness L591-607 · sanitizeReplayText L609-617 · sanitizeReplayValue L619-638 · serializeCursorRecordingError L640-651 · recordingRuntimePolicy L653-668 · CursorReplayRecordingError L670-680 · CursorReplayRecordingInput L682-699 · recordCursorAgentSdkReplayTranscript L701-953
+- `FxAdapterV2.test.ts` (414)
+  Frame L55
+- `FxAdapterV2.testkit.ts` (106)
+  layerFxProviderAdapterRegistryReplay L34-96 · FxOrchestratorReplayHarness L98-105
+- `KiroAdapterV2.test.ts` (1216)
+  Frame L77
+- `KiroAdapterV2.testkit.ts` (89)
+  layerKiroProviderAdapterRegistryReplay L29-79 · KiroOrchestratorReplayHarness L81-88
+- `MuseAdapterV2.testkit.ts` (486)
+  MUSE_PROVIDER_KIND L32 · MUSE_MSP_REPLAY_PROTOCOL L33 · MuseReplayTranscript L46 · MuseReplayTranscriptDecodeError L49-56 · MuseReplayMismatchError L58-71 · MuseReplayIncompleteError L73-85 · isRecord L87-89 · replayValueMatches L91-106 · clientRequestId L108-112 · withRequestId L114-121 · startsTurn L122-126 · entryHost L128-132 · entryLabel L134-137 · museRecordLabel L139-158 · LineQueue L160-192 · MuseReplayHost L194-204 · MuseReplayController L205-361 · connectMuseTransport L363-387 · makeReplayCreateHost L389-408 · layer L412-438 · materializeMuseReplayWorkspace L439-461 · MuseOrchestratorReplayHarness L463-485
+- `OpenCode2AdapterV2.test.ts` (5577)
+- `OpenCode2AdapterV2.testkit.ts` (414)
+  OPENCODE2_HTTP_PROTOCOL L36 · OpenCode2ReplayTranscript L49 · replayServer L226-282 · layerRegistry L324-339 · openCode2ReplayRuntime L341-393 · OpenCode2OrchestratorReplayHarness L395-413
 - `OpenCodeAdapterV2.testkit.ts` (474)
-  OpenCodeSdkReplayTranscript L33 · OpenCodeReplayTranscriptDecodeError L36-48 · OpenCodeReplayMismatchError L50-62 · OpenCodeReplayIncompleteError L64-75 · OpenCodeReplayError L77-81 · OpenCodeReplayError L82 · OpenCodeOrchestratorReplayHarnessError L83-86 · OpenCodeOrchestratorReplayHarnessError L87-88 · replayValueMatches L90-107 · frameRecord L109-111 · materializeMessageIds L113-130 · OpenCodeReplayController L132-332 · makeReplayClient L334-369 · layerOpenCodeReplayRuntime L371-422 · layerOpenCodeProviderAdapterRegistryReplay L424-447 · transcriptMetadata L449-455 · OpenCodeOrchestratorReplayHarness L457-473
-- `PiAdapterV2.testkit.ts` (477)
-  PI_RPC_REPLAY_PROTOCOL L25 · PI_REPLAY_ANY L26 · PiRpcReplayTranscript L36 · PiReplayTranscriptDecodeError L39-51 · PiReplayMismatchError L53-68 · PiReplayIncompleteError L70-82 · entryLabel L84-87 · PiOrchestratorReplayHarnessError L93 · isRecord L95-97 · replayValueMatches L99-114 · adapterRequestId L118-123 · withRequestId L124-132 · startsTurn L134-138 · processStartFrame L140-143 · entryProcess L145-149 · recordLabel L151-161 · makeLineSplitter L166-175 · PiReplayProcess L177-184 · PiReplayController L185-332 · makePiReplaySpawner L335-363 · layer L365-394 · metadataString L396-399 · PiOrchestratorReplayHarness L401-432 · makePiRecordingSpawner L434-476
+  OpenCodeSdkReplayTranscript L34 · OpenCodeReplayTranscriptDecodeError L37-49 · OpenCodeReplayMismatchError L51-63 · OpenCodeReplayIncompleteError L65-76 · OpenCodeReplayError L78-82 · OpenCodeReplayError L83 · OpenCodeOrchestratorReplayHarnessError L84-87 · OpenCodeOrchestratorReplayHarnessError L88-89 · replayValueMatches L91-108 · frameRecord L110-112 · materializeMessageIds L114-131 · OpenCodeReplayController L133-333 · makeReplayClient L335-370 · layerOpenCodeReplayRuntime L372-423 · layerOpenCodeProviderAdapterRegistryReplay L425-447 · transcriptMetadata L449-455 · OpenCodeOrchestratorReplayHarness L457-473
+- `PiAdapterV2.testkit.ts` (493)
+  PI_RPC_REPLAY_PROTOCOL L27 · PI_REPLAY_ANY L28 · PiRpcReplayTranscript L38 · PiReplayTranscriptDecodeError L41-53 · PiReplayMismatchError L55-70 · PiReplayIncompleteError L72-84 · entryLabel L86-89 · PiOrchestratorReplayHarnessError L95 · isRecord L97-99 · replayValueMatches L101-116 · adapterRequestId L120-125 · withRequestId L126-134 · startsTurn L136-140 · processStartFrame L142-145 · entryProcess L147-151 · recordLabel L153-163 · makeLineSplitter L168-177 · PiReplayProcess L179-186 · PiReplayController L187-350 · makePiReplaySpawner L353-381 · layer L383-410 · metadataString L412-415 · PiOrchestratorReplayHarness L417-448 · makePiRecordingSpawner L450-492
 - `ProviderTextDeltaCoalescer.ts` (165)
   ProviderTextDeltaUpdate L7-13 · ProviderTextDeltaCoalescer L15-31 · BufferedProviderText L33-38 · providerTextBufferKey L40-42 · makeProviderTextDeltaCoalescer L44-164
 - `claudeAutoMemoryRollback.test.ts` (122)
-- `claudeAutoMemoryRollback.ts` (115) — What the newest removed write left on disk; anything else means another session wrote since.
-  ClaudeAutoMemoryRestore L3-9 · fileWrite L13-33 · isUnchangedSinceRemovedWrite L41-55 · claudeAutoMemoryRestores L56-114
+- `claudeAutoMemoryRollback.ts` (148) — What the newest removed write left on disk; anything else means another session wrote since.
+  ClaudeAutoMemoryRestore L3-9 · fileWrite L13-33 · isUnchangedSinceRemovedWrite L41-49 · FileWrite L51-53 · TranscriptEntrySummary L54-63 · createClaudeAutoMemoryRestoreCollector L64-110 · claudeAutoMemoryRestores L112-121 · finalizeClaudeAutoMemoryRestores L123-147
+- `claudePreparedCompaction.ts` (427) — Reads Claude Code's undocumented session transcript. Anything this does not recognize makes
+  Entry L8-10 · CLAUDE_COMPACTION_TITLE L11 · parseTranscript L57-75 · isUnusedClaudeCompaction L76-94 · activeChain L95-118 · tailWithParallelCalls L135-225 · claudeCompactionCutPoint L226-274 · claudePreparedCompactionTail L275-391 · claudeCursorInTranscript L392-410 · claudeCopyOf L411-426
 - `claudeWorkflowProgress.test.ts` (147)
 - `claudeWorkflowProgress.ts` (187)
   CLAUDE_WORKFLOW_TASK_TYPE L10 · hasClaudeWorkflowSnapshot L12-17 · count L26-28 · timestamp L30-35 · preview L37-39 · optional L41-43 · parsePhase L45-49 · parseAgent L51-90 · parseClaudeWorkflowRunHandles L91-101 · parseClaudeWorkflowProgress L103-123 · mergeClaudeWorkflowProgress L124-186
