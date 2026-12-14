@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-14</title>
+    <style>
+      :root { --bg:#fff; --fg:#111; --muted:#666; --card:#f4f4f6; --border:#e2e2e6; --accent:#2433ff; --ok:#12805c; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg:#0b0b0d; --fg:#f2f2f4; --muted:#9a9aa3; --card:#16161a; --border:#26262c; --accent:#7b86ff; --ok:#3ecf9a; }
+      }
+      body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui,sans-serif; }
+      main { max-width:720px; margin:0 auto; padding:20px 16px 40px; }
+      h1 { font-size:20px; margin:0 0 4px; }
+      h2 { font-size:15px; margin:26px 0 8px; color:var(--accent); }
+      .sub { color:var(--muted); margin:0 0 16px; }
+      .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px; }
+      .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:10px 12px; }
+      .n { font-size:22px; font-weight:700; }
+      .l { color:var(--muted); font-size:12px; }
+      .ok { color:var(--ok); font-weight:600; }
+      ul { margin:0; padding-left:18px; }
+      li { margin:3px 0; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 14 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">ok</span>. Fatto in un worktree pulito perché il checkout principale
+        ha lavoro non committato.
+      </p>
+      <div class="grid">
+        <div class="card"><div class="n">297</div><div class="l">commit di T3 entrati</div></div>
+        <div class="card"><div class="n">65</div><div class="l">chiavi italiane nuove (web 34, mobile 27, desktop 4)</div></div>
+        <div class="card"><div class="n">27</div><div class="l">file in conflitto (5 di codice, 22 cataloghi)</div></div>
+        <div class="card"><div class="n">6 su 6</div><div class="l">controlli ok: i18n, shared, web, desktop, server, mobile</div></div>
+      </div>
+
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>Mobile: personalizzi i gesti di scorrimento sulle chat e agisci su rimanda e chiudi dal titolo.</li>
+        <li>Nei dettagli della chat vedi i limiti di utilizzo (comprimibili) e macchina e cartella su righe separate.</li>
+        <li>Cerchi anche tra le chat archiviate dalle Impostazioni e copi il link di una chat dal suo menu.</li>
+        <li>Le domande dell'agente mostrano l'argomento e le opzioni sono righe con il numero tasto.</li>
+        <li>Le sessioni MCP si rinnovano in background prima di scadere.</li>
+        <li>Su macOS vedi quanta memoria usano gli agenti quando il sistema avvisa che ne manca.</li>
+        <li>Mobile: grafici e totali di utilizzo filtrabili per fornitore.</li>
+      </ul>
+      <p><b>Velocità</b></p>
+      <ul>
+        <li>Chat in streaming e barra laterale ridisegnano molto meno: scrivere una bozza o cambiare chat non rifà ogni riga.</li>
+        <li>Le chat lunghe si aprono con meno lavoro, anche i fork e le liste di workflow.</li>
+        <li>Git: stato, elenchi di rami e diff leggono meno processi per volta.</li>
+        <li>Il server resta reattivo quando molti agenti lanciano comandi insieme.</li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>Dopo un riavvio le chat restano aperte mentre il recupero è in corso e si vede quali sono state saltate.</li>
+        <li>Cancellare un progetto grande non blocca più l'avvio degli agenti negli altri progetti.</li>
+        <li>I messaggi sui limiti di utilizzo usano parole semplici.</li>
+        <li>Le anteprime di PR collegate alle chat sono più chiare: raggruppate, con numero giusto e stato separato.</li>
+        <li>Desktop: il pulsante di aggiornamento sparisce se non c'è nulla da aggiornare.</li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>Cataloghi json (22 file): uniti chiave per chiave, vince T3, restano le nostre chiavi.</li>
+        <li>Test del Claude adapter: T3 ha riscritto tutta la suite; abbiamo preso la sua e riportato il nostro test sul dettaglio del contesto, con un'opzione <code>contextUsage</code> nel falso Claude di test.</li>
+        <li>Barra di ramo (web): presa la nuova divisione in "macchina" e "cartella" di T3; i nostri elenchi di worktree precedenti restano.</li>
+        <li>Lista chat mobile: i nostri gesti stile Mail (Altro + Elimina a sinistra, letto/non letto a destra) restano; il menu "Altro" ora usa i pulsanti scelti dall'utente nelle impostazioni di T3.</li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>Mobile: se l'utente toglie tutti i pulsanti di scorrimento nelle impostazioni, anche il nostro scorrimento "Elimina" sparisce. Da controllare a occhio sul telefono.</li>
+        <li>Il repo principale segnala un oggetto git rovinato (<code>bad tree object</code>) durante la pulizia automatica. Non blocca push e merge, ma conviene guardarlo.</li>
+      </ul>
+    </main>
+  </body>
+</html>

@@ -26,3 +26,8 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - Claude adapter: T3 ha sostituito `announceMcpSignIns` con `reportMcpStartupFailures`. Tieni la sua e il nostro `readContextCategories`, togli la vecchia.
 - `pnpm exec vp fmt` va lanciato anche sui file di codice toccati dal merge, non solo sui json.
 
+
+**2026-12-14**: nuovi conflitti di codice.
+- T3 ha riscritto `ClaudeAdapterV2.test.ts` (suite su `makeClaudeHarness` e `ClaudeQueryFake`). Prendi il lato T3 (`git checkout --theirs`) e riporta i nostri test dentro la nuova suite; per il test del contesto basta `query: { contextUsage }` e l'opzione `contextUsage` in `ClaudeQueryFake.ts`.
+- Lista thread mobile: `resolveThreadListV2SwipeActions` ora sta in `@t3tools/client-runtime/state/thread-list`, e T3 ha i pulsanti di scorrimento scelti dall'utente (`resolveThreadSwipeButtons`). I gesti Mail nostri restano; il menu "Altro" si costruisce da `[buttons.primary, buttons.secondary]`. Senza pulsanti configurati la riga non scorre (come in T3).
+- `BranchToolbar`: T3 ha un solo `runContextProps` con `mode` "machine"/"workspace". Prendi il suo lato e rinomina dentro `runContextProps` le nostre prop (`worktreeSeeds`, `onUseWorktree`).
