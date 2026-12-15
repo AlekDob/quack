@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-15</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 15 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">ok</span>. Fatto in un worktree pulito perché il checkout principale
+        ha lavoro non committato.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <div class="n">427</div>
+          <div class="l">commit di T3 entrati</div>
+        </div>
+        <div class="card">
+          <div class="n">74</div>
+          <div class="l">chiavi italiane nuove (web 56, mobile 18, desktop 0)</div>
+        </div>
+        <div class="card">
+          <div class="n">42</div>
+          <div class="l">file in conflitto (20 di codice, 22 cataloghi)</div>
+        </div>
+        <div class="card">
+          <div class="n">7 su 7</div>
+          <div class="l">
+            controlli ok: i18n, shared, web, desktop, server, mobile, client-runtime
+          </div>
+        </div>
+      </div>
+
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>
+          Gli agenti possono riordinare le righe delle chat nella barra laterale, e le chat in
+          gruppo hanno icona, colore e sfondo.
+        </li>
+        <li>
+          Ctrl+Tab passa tra le chat usate di recente; Ctrl+Maiusc+virgola e punto regolano lo
+          sforzo di ragionamento.
+        </li>
+        <li>
+          Puoi aprire una chat dal tuo ultimo messaggio (opzionale) e vedere quota e orari di reset
+          per account.
+        </li>
+        <li>
+          Alcuni modelli ascoltano le registrazioni vocali dal composer; Pi e gli agenti ACP
+          suggeriscono il prossimo prompt.
+        </li>
+        <li>
+          Nei dettagli della chat macchina e cartella di lavoro stanno su righe separate; ogni
+          ambiente può scegliere gli aggiornamenti automatici delle CLI.
+        </li>
+        <li>
+          Mobile: schermata di benvenuto chiara, uscita dolce quando non resta nessun ambiente,
+          gruppi di chat comprimibili, icone di stato piene e stato Woke blu.
+        </li>
+        <li>
+          Desktop: all'avvio vedi i passaggi dell'aggiornamento del database e un avviso se sarà
+          lungo.
+        </li>
+      </ul>
+      <p><b>Velocità</b></p>
+      <ul>
+        <li>
+          Circa 127 miglioramenti: finestre e barra laterale non si ridisegnano più a ogni parola in
+          streaming (barra rami, gruppi, compositore, anteprime).
+        </li>
+        <li>
+          Le chat lunghe partono più in fretta: meno passate sui messaggi e sulle esecuzioni già
+          chiuse.
+        </li>
+        <li>
+          Git e ricerca nei file leggono meno: sondaggi saltati per progetti senza remoto e indici
+          non riscritti se invariati.
+        </li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>
+          Un riavvio non lancia più le attività di domani oggi, e le risposte programmate restano
+          nel contesto dei messaggi dopo.
+        </li>
+        <li>
+          Spostare chat con grandi report di subagenti tiene l'ultimo scambio; eliminare un progetto
+          non cancella chat non contate.
+        </li>
+        <li>
+          Claude: rispetta il rifiuto di compattare in background e non ripete i riassunti; il login
+          remoto dal telefono chiede il codice.
+        </li>
+        <li>
+          Web: caret, chip e file con nome da destra a sinistra si comportano meglio nel
+          compositore; gli errori Git mostrano il motivo vero.
+        </li>
+        <li>
+          Desktop: chi usa Nightly resta su Nightly anche se si installa una stabile con la stessa
+          versione.
+        </li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          Cataloghi json (22 file): uniti chiave per chiave, vince T3, restano le nostre chiavi (320
+          web, 119 mobile).
+        </li>
+        <li>
+          T3 ha tolto il suffisso "V2" dalla lista chat mobile e dagli adapter del server: riportati
+          sui nomi nuovi i nostri gesti Mail, l'anteprima a due righe, il pallino non letto e le
+          categorie del contesto di Claude.
+        </li>
+        <li>
+          Barra rami (web): presa la versione a atom di T3 (non si ridisegna più a ogni messaggio) e
+          fatta restare la nostra lista di tutti i worktree. Il default delle righe chat mostra il
+          ramo, ora in <code>packages/shared/src/sidebarRowLayout.ts</code>.
+        </li>
+        <li>
+          Server: i nostri gestori Paperi, task e calendario sono nel nuovo gruppo di
+          <code>ws.ts</code>; i mock di test dei servizi Quack ora stanno in
+          <code>testkit/McpToolkitSupport.ts</code>.
+        </li>
+        <li>
+          T3 ha tolto il <code>m</code> globale delle traduzioni: <code>DuckBrainEditor</code> e il
+          Sidebar usano <code>useMessages()</code>.
+        </li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          Non provato sul telefono: lista chat mobile (gesti Mail, anteprima, pallino). I test e i
+          tipi passano, ma è un riadattamento su codice riscritto.
+        </li>
+        <li>
+          Girano solo i test mirati (soglie, lista chat mobile, barra rami, adapter Claude, ws), non
+          tutta la suite.
+        </li>
+        <li>
+          Il repo principale segnala un oggetto git rovinato (<code>bad tree object</code>) durante
+          la pulizia automatica. Non blocca merge e push.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

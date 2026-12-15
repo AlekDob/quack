@@ -16,18 +16,30 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 **2026-12-10**: la cartella principale aveva 294 file modificati a mano, quindi `sync-upstream.sh` si ferma (albero sporco). Il merge è stato fatto in un worktree pulito (HEAD = origin/main) con gli stessi passi a mano e poi `git push origin HEAD:main` (fast-forward). Non toccare il lavoro non committato della cartella principale.
 
 **2026-12-12**: tre trappole nuove nel sync a mano.
+
 - Il typecheck non e' piu' `vp run typecheck` nei pacchetti: ora e' `pnpm exec effect-tsgo tsrs --noEmit` dentro `packages/shared`, `apps/web`, `apps/desktop`, `apps/server` (e `apps/mobile`). `sync-upstream.sh` e' aggiornato.
 - Dopo il merge con conflitti, `vp run i18n:generate` riempie `it.json` con il testo inglese delle chiavi nuove, e `translate-it.mjs` poi dice "0 keys to translate". Prima di tradurre togli da `it.json` le chiavi nuove uguali a `en.json` (web e mobile), poi lancia lo script.
 - L'hook di pre-commit `vp staged` si pianta su un merge da centinaia di file. Commit del merge con `git commit --no-verify` (i cataloghi sono gia' formattati con `vp fmt`).
 - Conflitti di codice: se T3 e noi aggiungiamo funzioni sorelle nello stesso punto (es. Claude: categorie del contesto nostre e soglia di compattazione di T3) tieni tutte e due. Dopo, il typecheck trova i pezzi sparsi (nomi rinominati come `routeThreadRef` -> `panelThreadRef`, `archivedShellSnapshot` doppio).
 
 **2026-12-13**: stessi passi a mano, nuovi conflitti di codice.
+
 - T3 ha tolto `ClientSettingsPatch` come Schema (ora `type ClientSettingsPatch = Partial<ClientSettings>`): prendi il lato T3 e tieni solo il nostro campo dentro `ClientSettingsSchema`.
 - Claude adapter: T3 ha sostituito `announceMcpSignIns` con `reportMcpStartupFailures`. Tieni la sua e il nostro `readContextCategories`, togli la vecchia.
 - `pnpm exec vp fmt` va lanciato anche sui file di codice toccati dal merge, non solo sui json.
 
-
 **2026-12-14**: nuovi conflitti di codice.
+
 - T3 ha riscritto `ClaudeAdapterV2.test.ts` (suite su `makeClaudeHarness` e `ClaudeQueryFake`). Prendi il lato T3 (`git checkout --theirs`) e riporta i nostri test dentro la nuova suite; per il test del contesto basta `query: { contextUsage }` e l'opzione `contextUsage` in `ClaudeQueryFake.ts`.
 - Lista thread mobile: `resolveThreadListV2SwipeActions` ora sta in `@t3tools/client-runtime/state/thread-list`, e T3 ha i pulsanti di scorrimento scelti dall'utente (`resolveThreadSwipeButtons`). I gesti Mail nostri restano; il menu "Altro" si costruisce da `[buttons.primary, buttons.secondary]`. Senza pulsanti configurati la riga non scorre (come in T3).
 - `BranchToolbar`: T3 ha un solo `runContextProps` con `mode` "machine"/"workspace". Prendi il suo lato e rinomina dentro `runContextProps` le nostre prop (`worktreeSeeds`, `onUseWorktree`).
+
+**2026-12-15**: T3 ha tolto il suffisso "V2" quasi ovunque (git lo vede come rinomina, ma i file che abbiamo modificato vanno in conflitto).
+
+- Per file grossi con le nostre modifiche (`ClaudeAdapter.ts`, `ClaudeQueryFake.ts`, `ws.ts`): `git checkout --theirs`, poi rimetti le nostre modifiche come patch. Si prende il nostro diff dalla base (`git diff <merge-base> HEAD -- <vecchio nome>`), si rinomina `ClaudeAdapterV2` -> `ClaudeAdapter` con sed e si applica con `patch -p0`. Il pezzo che non entra (hunk fallito) si rimette a mano.
+- Lista chat mobile: `threadListV2.ts` -> `threadList.ts`, `thread-list-v2-items.tsx` -> `thread-list-items.tsx`, `THREAD_LIST_V2_*` -> `THREAD_LIST_*`. Nostri nomi rinominati di conseguenza (`resolveThreadListMailSwipe`, `threadListPreviewText`, `ThreadListPreview`). In `HomeScreen.tsx` `listHeader` ora e' `topSpacer` e `v2ListHeader` e' `listHeader`.
+- `ws.ts`: i gestori sono divisi in piu' gruppi; i nostri `...quackHandlers` vanno dentro `RemainingWsRpcGroup.of({ ... })`. `ws.test.ts` non mocka piu' i servizi: i mock dei servizi Quack stanno in `testkit/McpToolkitSupport.ts`.
+- Mobile: i cataloghi si caricano da `i18n/initializeI18n.ts` (non piu' da `I18nProvider.tsx`): li' va la riga `it`.
+- Web: il `m` globale di `~/i18n/messages` non esiste piu'. Dentro componenti e hook usa `const messages = useMessages()`; fuori da React `mSource` (da `gt-i18n`) al posto di `mFallback`.
+- Layout righe della barra laterale: il default ora sta in `packages/shared/src/sidebarRowLayout.ts` (non piu' in `threadRowLayout.ts`); il nostro "ramo visibile" va li'.
+- La barra "worktree" usa un atom (`worktreeSeedsAtomFamily`) al posto di `useThreadShellsForProjectRefs`, cosi' non si ridisegna a ogni messaggio in streaming (regola di T3).
