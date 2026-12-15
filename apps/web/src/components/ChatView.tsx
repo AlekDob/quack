@@ -1,6 +1,5 @@
-import { m } from "../i18n/messages";
 import { thrownErrorMessage } from "@t3tools/client-runtime/errors";
-import { useGT, useMessages, plural, part as gtPart } from "gt-react";
+import { msg, useGT, useMessages, plural, part as gtPart } from "gt-react";
 import { ChildThreadApprovals } from "./chat/ChildThreadApprovals";
 import {
   draftRuntimeModeLimitsInstance,
@@ -720,6 +719,16 @@ export default function ChatView(props: ChatViewProps) {
   );
   const serverVisibleTurnItems = useQuietThreadVisibleTurnItems(routeThreadDetailRef);
   const serverThreadHistory = useThreadHistory(routeThreadDetailRef);
+  const loadOldestTimelineHistory = (signal: AbortSignal) => {
+    if (routeThreadDetailRef === null) return;
+    return loadEarlierThreadHistory(
+      {
+        environmentId: routeThreadDetailRef.environmentId,
+        input: { threadId: routeThreadDetailRef.threadId, throughStart: true },
+      },
+      { signal },
+    );
+  };
   const hasDeferredTurnWork = serverVisibleTurnItems.some(
     (row) => row.item.deferredWork?.deferredTurn === true,
   );
@@ -1716,11 +1725,6 @@ export default function ChatView(props: ChatViewProps) {
     composerRef,
     setThreadError,
   });
-  const questionProvider = activePendingUserInput
-    ? serverProjection?.runtimeRequests.find(
-        (request) => request.id === activePendingUserInput.requestId,
-      )?.nativeRequestRef?.driver
-    : undefined;
   const [heldApprovalRequestIds, setHeldApprovalRequestIds] = useState<ReadonlySet<string>>(
     () => new Set(),
   );
@@ -1878,7 +1882,7 @@ export default function ChatView(props: ChatViewProps) {
       toastManager.add({
         type: "error",
         title: gt`Could not download ${{ name: attachment.name }}`,
-        description: thrownErrorMessage(error, m) ?? gt`The attachment is unavailable.`,
+        description: thrownErrorMessage(error, messages) ?? gt`The attachment is unavailable.`,
       });
     }
   };
@@ -1996,6 +2000,9 @@ export default function ChatView(props: ChatViewProps) {
     panelAnimationDurationMs,
   );
   const turnDiffSummaries = useThreadCheckpointSummaries(routeThreadDetailRef);
+  // The revert dialog reads only checkpoints, which keep their identity through tool updates.
+  const checkpoints = serverProjection?.checkpoints;
+  const checkpointScopes = serverProjection?.checkpointScopes;
   const availableRevertTurnCounts = deriveAvailableRevertTurnCounts(serverProjection);
   const threadStartCheckpointAvailable = hasThreadStartCheckpoint(
     serverProjection,
@@ -2045,6 +2052,11 @@ export default function ChatView(props: ChatViewProps) {
     ),
     refresh: useEnvironmentQueryRefresh(gitStatusAtom).refresh,
   };
+  // A checkout, reset or pull changes files without a workspace mutation, so Files also keys on
+  // Git's HEAD commit, or on its branch from a server that does not send the commit.
+  const filesHead = gitStatusQuery.data?.headSha ?? gitStatusQuery.data?.refName ?? null;
+  const filesMutationId =
+    filesHead === null ? workspaceMutationId : `${workspaceMutationId ?? ""}:${filesHead}`;
   const keybindings = useAtomValue(primaryServerKeybindingsAtom);
   const backgroundThread = use(BackgroundThreadContext);
   const ownerDocument = view.document;
@@ -2246,7 +2258,7 @@ export default function ChatView(props: ChatViewProps) {
       const error = squashAtomCommandFailure(result);
       setThreadError(
         activeThread.id,
-        thrownErrorMessage(error, m) ?? gt`Failed to interrupt the current turn.`,
+        thrownErrorMessage(error, messages) ?? gt`Failed to interrupt the current turn.`,
       );
     }
   };
@@ -2472,6 +2484,7 @@ export default function ChatView(props: ChatViewProps) {
   useProactivePanels({
     threadRef: isServerThread && !embedded ? activeThreadRef : null,
     enabled: settings.proactivePanelsEnabled && !shouldUsePlanSidebarSheet && !embedded,
+    poppedOut,
     settingsHydrated: clientSettingsHydrated,
     threadDetailLoading,
     runningTurnId: activeRunningTurnId,
@@ -2591,6 +2604,7 @@ export default function ChatView(props: ChatViewProps) {
     attachComposerOverlay: attachFollowComposerOverlay,
   } = useTimelineFollow({
     legendListRef,
+    loadOldestHistory: serverThreadHistory.hasMoreHistory ? loadOldestTimelineHistory : undefined,
     composerTimelineInset,
     routeThreadKey,
     activeThreadKey,
@@ -3605,6 +3619,8 @@ export default function ChatView(props: ChatViewProps) {
   const sendPreviewAnnotationStable = useStableCallback(sendPreviewAnnotation);
   const onComposerResumeStable = useStableCallback(onResume);
   const onComposerCompactContextStable = useStableCallback(onCompactContext);
+  // Rebuilt on every item update but only read from key handlers, so the composer can skip those.
+  const readPromptHistoryStable = useStableCallback(readPromptHistory);
   // Read from the projection the footer renders, so the scroll below sees the new message.
   const pendingGuestMessageIds =
     serverProjection?.thread.guestShare?.messages.flatMap((message) =>
@@ -3683,7 +3699,7 @@ export default function ChatView(props: ChatViewProps) {
         toastManager.add({
           type: "error",
           title: gt`Unable to add to chat`,
-          description: thrownErrorMessage(error, m) ?? gt`The attachment is unavailable.`,
+          description: thrownErrorMessage(error, messages) ?? gt`The attachment is unavailable.`,
         });
       })
       .finally(() => pendingDraftWork.end(draftKey));
@@ -3910,7 +3926,7 @@ export default function ChatView(props: ChatViewProps) {
       composerDraftTarget={composerDraftTarget}
       keybindings={keybindings}
       previewScripts={activeProject ? activeProjectScripts : undefined}
-      workspaceMutationId={workspaceMutationId}
+      workspaceMutationId={filesMutationId}
       workspaceRevision={workspaceRevision.revision}
       getShortcutContext={getShortcutContextStable}
       onSendAnnotation={sendPreviewAnnotationStable}
@@ -4372,7 +4388,7 @@ export default function ChatView(props: ChatViewProps) {
                                 activeThreadId={activeThreadId}
                                 activeThread={activeThread}
                                 activeThreadRuns={serverProjection?.runs ?? EMPTY_RUNS}
-                                readPromptHistory={readPromptHistory}
+                                readPromptHistory={readPromptHistoryStable}
                                 forceExpandedOnMobile={
                                   forceExpandedMobileComposer && isDraftHeroState
                                 }
@@ -4437,7 +4453,6 @@ export default function ChatView(props: ChatViewProps) {
                                 pendingApprovals={pendingApprovals}
                                 onHeldRequestIdsChange={onHeldRequestIdsChange}
                                 pendingUserInputs={pendingUserInputs}
-                                questionProvider={questionProvider}
                                 activePendingIsResponding={activePendingIsResponding}
                                 respondingRequestIds={respondingRequestIds}
                                 runtimeMode={runtimeMode}
@@ -4792,7 +4807,14 @@ export default function ChatView(props: ChatViewProps) {
           onOpenInMainView={openSurfaceInMainView}
           onRenameDevice={(surfaceId, title) => {
             if (activeThreadRef)
-              useRightPanelStore.getState().renameDevice(activeThreadRef, surfaceId, title);
+              useRightPanelStore
+                .getState()
+                .renameDevice(
+                  activeThreadRef,
+                  surfaceId,
+                  title,
+                  messages(msg({ context: "a simulator or emulator" })`Device`),
+                );
           }}
           onCloseOtherSurfaces={closeOtherRightPanelSurfacesStable}
           onCloseSurfacesToRight={closeRightPanelSurfacesToRightStable}
@@ -4831,7 +4853,7 @@ export default function ChatView(props: ChatViewProps) {
         threadKey={routeThreadKey}
         environmentId={environmentId}
         taskFolderPath={activeThreadWorktreePath}
-        projection={serverProjection}
+        projection={checkpoints && checkpointScopes ? { checkpoints, checkpointScopes } : null}
         worktreePath={activeThread?.worktreePath ?? null}
         onConfirm={onConfirmRevertStable}
       />

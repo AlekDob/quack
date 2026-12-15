@@ -1,4 +1,4 @@
-import { msg, T, useGT, useLocale, Var } from "gt-react";
+import { msg, T, useGT, useLocale, useMessages, Var } from "gt-react";
 import { HistoryIcon } from "lucide-react";
 import { type ReactNode, useState } from "react";
 
@@ -7,7 +7,6 @@ import { Menu, MenuItem, MenuPopup, MenuTrigger } from "~/components/ui/menu";
 import { Skeleton } from "~/components/ui/skeleton";
 import { Textarea } from "~/components/ui/textarea";
 import { toastManager } from "~/components/ui/toast";
-import { m } from "~/i18n/messages";
 import { DUCK_SHORT_MEMORY_LIMIT, type DuckVersion } from "./duckBrain";
 import { type DuckBrainTarget, listBrainVersions, saveBrainFile } from "./duckBrainFiles";
 
@@ -24,6 +23,7 @@ interface BrainEditorProps {
 
 /** `loaded` is what the file held when we last read or wrote it: the base for conflict checks. */
 function useBrainEditor(props: BrainEditorProps) {
+  const messages = useMessages();
   const [loaded, setLoaded] = useState(props.initial);
   const [draft, setDraft] = useState(props.initial);
   const [saving, setSaving] = useState(false);
@@ -35,7 +35,7 @@ function useBrainEditor(props: BrainEditorProps) {
         setConflict(current);
         if (current === null) setLoaded(draft);
       })
-      .catch(() => toastManager.add({ type: "error", title: m(msg("Could not save")) }))
+      .catch(() => toastManager.add({ type: "error", title: messages(msg("Could not save")) }))
       .finally(() => setSaving(false));
   };
   const reload = (current: string) => {

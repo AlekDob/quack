@@ -1,7 +1,7 @@
 // @effect-diagnostics globalDate:off -- Times format through Intl on a local Date.
 // Adapted from Up.computer (MIT), packages/tasks-web/src/planner/logic/time.ts
 /** Wall-clock times and durations of schedule entries; ported from wande's calendar time helpers. */
-import { mFallback, msg } from "gt-i18n";
+import { mSource, msg } from "gt-i18n";
 import type { M } from "gt-i18n";
 
 export const MINUTES_IN_DAY = 24 * 60;
@@ -93,7 +93,7 @@ export function formatHourLabel(hour: number, locale?: string): string {
 }
 
 /** Components pass their `useMessages()`; without it the text stays English. */
-export function formatDuration(minutes: number, resolve: M = mFallback): string {
+export function formatDuration(minutes: number, resolve: M = mSource): string {
   const hours = Math.floor(minutes / 60);
   const rest = minutes % 60;
   if (hours === 0) {
@@ -115,7 +115,7 @@ export function formatDuration(minutes: number, resolve: M = mFallback): string 
 export function entryTimingLabel(
   entry: EntryTiming,
   locale?: string,
-  resolve: M = mFallback,
+  resolve: M = mSource,
 ): string {
   return [
     entry.startTime ? formatTime(entry.startTime, locale) : null,
