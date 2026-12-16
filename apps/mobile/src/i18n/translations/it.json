@@ -92,6 +92,7 @@
   "35325225704f953e": "Riprova o rimuovi l'allegato non riuscito",
   "3b7e9f240a52a34f": "Questo server non supporta il caricamento di immagini.",
   "e2255e49d1938b75": "Questo server non supporta gli allegati.",
+  "f18e7c514079a1a3": "Tocca per una foto o tieni premuto per registrare un video con audio",
   "a8f24103897e078c": ["Puoi allegare fino a ", ["max"], " allegati per messaggio."],
   "646d46d0975c2a7b": "Impossibile incollare le immagini",
   "988da29897defaed": "Riprova.",
@@ -2237,6 +2238,7 @@
   "3ec5fb24a1d31358": "Cancella",
   "2175b734b4bd7172": "Report",
   "8250168b4848d840": "Serve l'accesso alla fotocamera",
+  "48a6fa34da982072": "Consenti l'accesso al microfono nelle Impostazioni per registrare video con audio.",
   "9d66c6d090b00f0d": "L'accesso alla fotocamera è stato negato a questa app. Apri le Impostazioni per attivarlo.",
   "82d9625338708d43": "Apri Impostazioni",
   "01b45ad6a6f25940": "Codice QR non valido",
@@ -2854,6 +2856,9 @@
   "330452831840724c": "Su tutti gli ambienti",
   "3a974b8cdd5bd597": "I valori predefiniti di chiusura automatica sono diversi",
   "5c596848e31e0797": "Applica le impostazioni predefinite di chiusura automatica",
+  "c3634a39f8c033a6": "Revoca",
+  "fffe0c4762768026": "Reimposta tutto",
+  "87fb3f6be3f8e816": ["Revoke approval for ", ["tool"]],
   "e2c145d54ad3df58": "Rimuovi i crediti degli agenti al merge",
   "a3fb8ed4e97fd182": "Rimuove i crediti degli agenti riconosciuti dai messaggi di merge e squash sugli host che lo supportano, mantenendo i co-autori umani. Include l'auto-merge. Esclude merge queue, merge di stack e commit esistenti.",
   "35aeafc51ae40ad1": "Branch predefinito",
@@ -3525,6 +3530,7 @@
   "9291d0f6e8eeb956": "Libreria foto",
   "bff221736dc3a885": "Scegli file",
   "cfa7bb72203c70a8": "Aggiungi allegato",
+  "d6515e16e908a762": "Scatta una foto o un video",
   "a1aa5adb2216d8b8": ["Approvazione da ", ["title"]],
   "fe3bfcfb45f5b2b3": "Scegli come inviare questo messaggio",
   "58340a699c9ec941": "Chat laterale",
@@ -3535,7 +3541,6 @@
   "63fb55da2b0d1aa9": "Modifica del messaggio in coda",
   "13f7bdd4cffdd47c": "Modello non disponibile. Apri le impostazioni del modello.",
   "d718fdf33b5ef28a": "Il tuo prossimo messaggio avvia una nuova sessione. L'agente non vedrà i messaggi precedenti di questo thread.",
-  "4fd2650e76e97386": "Trascrizione in corso",
   "771962ef67527f6f": "Spazio da usare",
   "59d08d0655f9c685": "Questa connessione non può controllare questa attività. Puoi comunque modificare la tua bozza.",
   "0fd616f271df36e3": "aperta",
@@ -7999,6 +8004,8 @@
     "."
   ],
   "bea831d808c58a30": "Aggiornamento del server non riuscito:",
+  "806f44c2bf6a1aa6": "Strumenti di Quack",
+  "4794fd5ae2302a97": [["count"], " always allowed"],
   "7d58eea9b7b3617b": "Non è stato possibile sincronizzare i dati dell'ambiente.",
   "1f18ce565b54190e": [
     [
@@ -8173,6 +8180,7 @@
     ]
   ],
   "a413c99814db28ad": "Approvazione degli hook di push",
+  "c28f422543af48ca": "Consenti sempre in questo progetto",
   "a27e1df3756e7612": "Eseguire gli hook di push di questo repository?",
   "cd0fd292769f4198": "File dell'hook",
   "86fd5e56fce46f08": "Hook configurato",
@@ -14071,6 +14079,9 @@
   "aee6ee218f9a6d73": "Deseleziona questo thread.",
   "7e2ae05570ad9a39": "Seleziona questo thread.",
   "56ef974c72b05473": "Scatta foto",
+  "140118abcfb24271": "Registrazione video in corso",
+  "551ac50634a4b00e": "Registra video",
+  "3191668c53a48a74": "Interrompi registrazione video",
   "b3e9819921187846": "Impossibile aprire la fotocamera.",
   "ee904ce2d9eb12e8": "Impossibile caricare questa immagine.",
   "3b4425712658dc07": "Consenti a Quack di aggiungere foto nelle Impostazioni.",
@@ -14340,6 +14351,109 @@
         "stopped": "Stopped searching T3 tools"
       }
     ]
+  ],
+  "5743338afcf5b9ca": "Chiedi a un agente in Quack di creare un widget",
+  "16c8e9fab922a117": "Questo widget è stato eliminato",
+  "78ec8705c8d14b46": "Aggiornato {time}",
+  "90edb9eecfedfd91": "Widget della schermata Home",
+  "ae51556a21bc11d2": "Chiedi a un agente un widget, ad esempio «un widget con le mie pull request aperte». Poi aggiungi il widget di Quack alla schermata Home e scegli quello.",
+  "c543325e531ea56f": "La connessione si è interrotta prima che i widget si caricassero.",
+  "4d7489f5c0d58939": "Il server di questo ambiente non supporta ancora i widget della schermata Home.",
+  "1a6d5148c6afc7b2": "Caricamento dei widget…",
+  "ddec2a75ea2105f3": "Ancora nessun widget.",
+  "872dfeaefa15511e": "Eliminare il widget?",
+  "d0851f9b44862d3e": "Impossibile eliminare il widget",
+  "e4d992a3791defa9": "widget",
+  "b4ed5e8267765416": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Set a Home Screen widget ", ["count"], " time"],
+        "other": ["Set Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "47aa325158f38dbc": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to set a Home Screen widget ", ["count"], " time"],
+        "other": ["Tried to set Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "b987a78de71290c0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Listed Home Screen widgets ", ["count"], " time"],
+        "other": ["Listed Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "a08fea400d088350": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to list Home Screen widgets ", ["count"], " time"],
+        "other": ["Tried to list Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "08021c171417a26b": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Deleted a Home Screen widget ", ["count"], " time"],
+        "other": ["Deleted Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "e80093ecda79faa5": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to delete a Home Screen widget ", ["count"], " time"],
+        "other": ["Tried to delete Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "c2b9464a71145c2c": "Scegli un widget",
+  "25bccb6a4e3571f5": "Questo thread non si è caricato. Controlla che il suo ambiente sia connesso.",
+  "159da61a487ae4d0": ["Sent to ", ["title"], "."],
+  "200b4b8a0e780bff": "Questo progetto non si è caricato. Controlla che il suo ambiente sia connesso.",
+  "bde35a67a94a3e42": [
+    "Saved a chat in ",
+    ["project"],
+    ". It starts when the environment connects."
+  ],
+  "6310de4b0aa9e385": ["Started a chat in ", ["project"], "."],
+  "af14d98ea14638ce": ["Started ", ["title"], "."],
+  "96443cf98fb8d972": "Quack non è riuscito a farlo.",
+  "d1ff4e050cceab22": "Ci ha messo troppo tempo, quindi Quack non l'ha fatto. Riprova.",
+  "62fbb03140bb2a52": "Quack non è riuscito a leggere i branch del progetto. Riprova.",
+  "f4b11cba3f95acdb": "Widget della schermata Home",
+  "3de27c47288a73e8": "Caricamento del widget…",
+  "79660b93d914e497": "Questo widget è stato eliminato.",
+  "c9dfe145a351c5d0": "Widget della schermata Home",
+  "2c8c9a369371dbc7": "I widget della schermata Home non sono supportati in questa app.",
+  "6759f4c70136add9": "Aggiungi alla schermata Home",
+  "24efeff49e81ac53": [
+    "Touch and hold an empty spot on your Home Screen, tap Edit, then Add Widget. Search for T3 Code and add Custom Widget. Then touch and hold it, tap Edit Widget, and choose “",
+    ["title"],
+    "”."
+  ],
+  "4db0f99622091c2c": "Questo widget non si è caricato. Controlla che il suo ambiente sia connesso.",
+  "443675ffe9650859": [
+    "Touch and hold an empty spot on your Home Screen, tap Widgets, and add Custom Widget from T3 Code. Then choose “",
+    ["title"],
+    "”."
   ],
   "bb8a46128d8fe8ce": [["minutes"], "m"],
   "86b052243da32752": [["hours"], "h"],

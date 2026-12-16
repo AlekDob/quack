@@ -27,18 +27,8 @@
     " è disponibile. Può contenere una correzione."
   ],
   "72dea87608e4858d": ["Aggiorna a ", ["version"]],
-  "f5d6ce2d99bfd656": [
-    "Download di ",
-    ["version"],
-    " in corso. Quack si riavvia al termine del download."
-  ],
-  "0bd4046617777107": [
-    "Download di ",
-    ["version"],
-    " in corso (",
-    ["percent"],
-    "%). Quack si riavvia al termine del download."
-  ],
+  "6c20f0e321c37953": ["Scarico la versione ", ["version"], "."],
+  "c94fd55a1205c79a": ["Scarico la versione ", ["version"], " (", ["percent"], "%)."],
   "542df728e6d87def": "Controlla la pagina delle versioni per trovare aggiornamenti.",
   "c53bda742e62e95f": "Apri le release",
   "d9798df2bfdb7606": "La policy gestita della tua organizzazione ha impedito l'avvio di Quack. Invia i dettagli qui sotto al tuo amministratore IT.",
@@ -59,21 +49,30 @@
   "1d2cdba7f33a334f": "Il backend WSL non è riuscito ad avviarsi",
   "c3833e8fb4e7d79b": "Passo al backend Windows così Quack può aprirsi. Riattiva il backend WSL da Impostazioni > Condivisione e accesso quando la distro WSL è a posto.",
   "f2fcf18e12c0e62e": "Un altro server di Quack, come il servizio in background, sta usando questa cartella dati, oppure per questa cartella è configurato un vecchio servizio in background. Ferma quel server o prova `t3 update`. Se il vecchio launcher non riesce ad aggiornarsi, esegui `t3 service uninstall` e, se vuoi, reinstalla con `t3 service install` da una CLI aggiornata. Usa `npx t3@latest` se `t3` manca o è vecchio, e passa `--base-dir` con la home T3 del servizio a ogni comando. Poi riapri Quack. Puoi anche impostare una T3CODE_HOME separata e collegarti al server in esecuzione.",
-  "f8a451b31416092a": [
-    "Il servizio in background di Quack sta usando questa home di T3 (PID ",
+  "f0c0472d40ded9c8": [
+    "Un altro server Quack, come il servizio in background, sta usando questa cartella dati, oppure per questa cartella è configurato un vecchio servizio in background. Ferma quel server o prova `t3 update`. Se il vecchio launcher non riesce ad aggiornarsi, esegui `t3 service uninstall` e, se vuoi, reinstalla con `t3 service install` da una CLI aggiornata. Usa `npx t3@latest` se `t3` manca o è vecchio, e aggiungi `",
+    ["flag"],
+    "` a ogni comando. Poi riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
+  ],
+  "da633553704329ef": [
+    "Il servizio in background di Quack sta usando questa cartella T3 (PID ",
     ["pid"],
     ", porta ",
     ["port"],
     ", versione ",
     ["version"],
-    "). Fermalo con `t3 service uninstall`, passando `--base-dir` con questa home di T3, e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
+    "). Fermalo con `",
+    ["command"],
+    "` e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
   ],
-  "d330689bf4d09b3c": [
-    "Il servizio in background di Quack sta usando questa home di T3 (PID ",
+  "8d2a42527fff502b": [
+    "Il servizio in background di Quack sta usando questa cartella T3 (PID ",
     ["pid"],
     ", porta ",
     ["port"],
-    "). Fermalo con `t3 service uninstall`, passando `--base-dir` con questa home di T3, e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
+    "). Fermalo con `",
+    ["command"],
+    "` e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
   ],
   "57a607f86f2e172e": [
     "Un altro server Quack (per esempio `t3 serve`, o uno avviato via SSH) sta usando questa home di T3 (PID ",

@@ -3528,6 +3528,8 @@
     "."
   ],
   "bea831d808c58a30": "Aggiornamento del server non riuscito:",
+  "806f44c2bf6a1aa6": "Strumenti di Quack",
+  "4794fd5ae2302a97": [["count"], " always allowed"],
   "7d58eea9b7b3617b": "Impossibile sincronizzare i dati dell'ambiente.",
   "1f18ce565b54190e": [
     [
@@ -3716,6 +3718,7 @@
     ]
   ],
   "a413c99814db28ad": "Approvazione degli hook di push",
+  "c28f422543af48ca": "Consenti sempre in questo progetto",
   "a27e1df3756e7612": "Vuoi eseguire gli hook di push di questo repository?",
   "cd0fd292769f4198": "File dell'hook",
   "86fd5e56fce46f08": "Hook configurato",
@@ -10238,6 +10241,9 @@
     " token"
   ],
   "5e304d3afa0b58f1": "Interrotto da una correzione di rotta",
+  "4e3942af3dfcf2dc": "Sincronizza la minimappa con l'audio di sistema",
+  "73b77a70fe8f8de2": "Quando la minimappa è visibile, segue in automatico tutto l'audio di questo dispositivo, comprese chiamate e avvisi. Serve l'accesso allo schermo per iniziare. Il video si ferma subito. L'audio resta su questo dispositivo e non viene mai salvato.",
+  "823d3d690f50920d": "Impossibile avviare la sincronizzazione dell'audio di sistema. Controlla i permessi per lo schermo e l'audio di sistema.",
   "a060187e70ab99ff": "Nuovo modello",
   "9c02cb24883723b8": "Nuovo",
   "6be60e9733a1cef6": "Rimuovi dai preferiti",
@@ -15492,6 +15498,7 @@
   "7b11edc242a29002": "In revisione",
   "5fdab46eb9ca236f": "Create da te",
   "bfe64d19a9ab2aa8": "Pronta al merge",
+  "414c9ade40857df8": "Numero",
   "b6edb2d330721604": "In attesa di me",
   "331f9006b4859f9c": "Prima le più recenti",
   "982b7558f3bba684": "Prima le più vecchie",
@@ -17544,6 +17551,7 @@
   "7e162f5e585f704e": "Thread: Ferma",
   "fc6b079f314157b8": "Thread: Precedente",
   "1c49865d3474a6fc": "Thread: Successivo",
+  "30d79ff11cedf981": "Thread: segna come letto/non letto",
   "f3d8f81de0f3f663": "Thread: Concludi",
   "81af34b9e2bb4ed7": "Thread: Fissa",
   "8298dd9ebe225f36": "Thread: Rigenera titolo",
@@ -20790,6 +20798,7 @@
   "4a1a459e284d0d3e": "Tieni i titoli di poche parole. Parti dall'argomento principale.",
   "66029954dc3532cb": "Server MCP",
   "c5f83d20a9dc96d6": "I server MCP valgono per tutto l'ambiente. Seleziona Tutti i progetti per modificarli.",
+  "87fb3f6be3f8e816": ["Revoke approval for ", ["tool"]],
   "f0636125267e255b": ["Impossibile uscire da ", ["server"]],
   "7f29049c25857579": ["Uscito da ", ["server"]],
   "50c4ca8304c74866": ["Impossibile rimuovere ", ["server"]],
@@ -23700,6 +23709,89 @@
         "stopped": "Stopped searching T3 tools"
       }
     ]
+  ],
+  "b4ed5e8267765416": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Set a Home Screen widget ", ["count"], " time"],
+        "other": ["Set Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "47aa325158f38dbc": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to set a Home Screen widget ", ["count"], " time"],
+        "other": ["Tried to set Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "b987a78de71290c0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Listed Home Screen widgets ", ["count"], " time"],
+        "other": ["Listed Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "a08fea400d088350": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to list Home Screen widgets ", ["count"], " time"],
+        "other": ["Tried to list Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "08021c171417a26b": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Deleted a Home Screen widget ", ["count"], " time"],
+        "other": ["Deleted Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "e80093ecda79faa5": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to delete a Home Screen widget ", ["count"], " time"],
+        "other": ["Tried to delete Home Screen widgets ", ["count"], " times"]
+      }
+    ]
+  ],
+  "c9dfe145a351c5d0": "Widget della schermata Home",
+  "f50e3d0a2b067ba7": "I widget della schermata Home non sono supportati su questa piattaforma. La prossima versione dell'app Quack per telefono potrà aggiungere questo widget.",
+  "a0a40e4f3b7652dd": [["label"], " entries"],
+  "6bfbb7478e35f0f6": "dizionario",
+  "08af79b31299d04c": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "span",
+      "i": 2,
+      "c": [
+        " ",
+        "via",
+        " ",
+        {
+          "i": 3,
+          "v": "v"
+        }
+      ]
+    }
   ],
   "bb8a46128d8fe8ce": [["minutes"], "m"],
   "86b052243da32752": [["hours"], "h"],
