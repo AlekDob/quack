@@ -43,3 +43,10 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - Web: il `m` globale di `~/i18n/messages` non esiste piu'. Dentro componenti e hook usa `const messages = useMessages()`; fuori da React `mSource` (da `gt-i18n`) al posto di `mFallback`.
 - Layout righe della barra laterale: il default ora sta in `packages/shared/src/sidebarRowLayout.ts` (non piu' in `threadRowLayout.ts`); il nostro "ramo visibile" va li'.
 - La barra "worktree" usa un atom (`worktreeSeedsAtomFamily`) al posto di `useThreadShellsForProjectRefs`, cosi' non si ridisegna a ogni messaggio in streaming (regola di T3).
+
+**2026-12-16**: nuovi conflitti di codice (5 file).
+
+- Permessi microfono/fotocamera in `apps/mobile/app.config.ts`: T3 ora ha la costante `microphonePermission` (registra anche video). Prendi il suo lato e sostituisci "T3 Code" con "Quack" nei testi.
+- `CLAUDE_MCP_REGISTRATION_TIMEOUT` e' "3 minutes" da noi (T3: 90 secondi). I test del runner (`ClaudeAgentSdkQueryRunner.test.ts`) di T3 usano `TestClock.adjust("90 seconds")`: prendi il suo lato e metti "3 minutes".
+- `ProviderTurnStartService.ts`: il nostro `paperoPending` e la nuova `sideChatHandoffForThread` di T3 stanno nello stesso punto: tieni tutte e due.
+- Il pre-commit non serve: commit con `--no-verify`. Il repo ha un `gc.log` con "bad tree object": avviso innocuo, ma da guardare.

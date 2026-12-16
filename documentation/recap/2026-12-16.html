@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-16</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 16 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">ok</span>. Fatto in un worktree pulito perché il checkout principale
+        ha lavoro non committato.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <div class="n">389</div>
+          <div class="l">commit di T3 entrati</div>
+        </div>
+        <div class="card">
+          <div class="n">50</div>
+          <div class="l">chiavi italiane nuove (web 10, mobile 35, desktop 5)</div>
+        </div>
+        <div class="card">
+          <div class="n">27</div>
+          <div class="l">file in conflitto (5 di codice, 22 cataloghi)</div>
+        </div>
+        <div class="card">
+          <div class="n">9 su 9</div>
+          <div class="l">
+            controlli ok: i18n, shared, web, desktop, server, mobile e 3 test mirati
+          </div>
+        </div>
+      </div>
+
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>
+          Gli agenti possono creare widget per la schermata Home del telefono, anche interattivi
+          (pulsanti, liste, contatori), con una scheda per aggiungerli.
+        </li>
+        <li>iPhone: scorciatoie per Siri, Comandi rapidi e Spotlight (App Intents).</li>
+        <li>
+          Le pagine aperte da un comando nel terminale compaiono nel browser della chat; i progetti
+          SvelteKit mostrano la loro icona.
+        </li>
+        <li>
+          Gli agenti uniscono una pila di pull request in una chiamata sola (GitHub e Source); le
+          pull request collegate a una chat si possono ordinare.
+        </li>
+        <li>La riga di comando stampa l'indirizzo MCP del server in esecuzione.</li>
+      </ul>
+      <p><b>Velocità</b></p>
+      <ul>
+        <li>
+          Decine di miglioramenti sul web: chip, link, righe di lavoro e terminali non si
+          ridisegnano più a ogni aggiornamento delle chat.
+        </li>
+        <li>
+          Mobile: avvio a freddo più rapido su Android, apertura di chat e Archivio senza blocchi su
+          iPhone.
+        </li>
+        <li>
+          Server: la pulizia del database offline è circa 7 volte più veloce; ricerca file, worktree
+          e Git leggono meno.
+        </li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>
+          Fermare una chat con molte attività remote finite non richiede più secondi; le attività a
+          intervallo mantengono il ritmo dopo un ritardo.
+        </li>
+        <li>
+          Claude: un compito delegato aspetta il risveglio del figlio dopo un agente in background;
+          il genitore si sveglia se un'attività collegata fa una domanda bloccante.
+        </li>
+        <li>
+          Web: Esc chiude prima cassetto o menu e poi la dettatura; chiudere il pannello destro non
+          fa più rimbalzare la chat; cliccare la chat aperta lascia il focus nel compositore.
+        </li>
+        <li>
+          I link dei terminali aprono gli errori di molti strumenti (Rollup, javac, CMake, Prettier)
+          alla riga giusta.
+        </li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          Cataloghi json (22 file): uniti chiave per chiave, vince T3, restano le nostre chiavi (320
+          web, 119 mobile).
+        </li>
+        <li>
+          Permessi microfono e fotocamera mobile: T3 ora registra anche video, quindi tenuta la sua
+          formulazione con "Quack" al posto di "T3 Code".
+        </li>
+        <li>
+          Registrazione MCP di Claude: teniamo il nostro limite di 3 minuti (T3 ha 90 secondi) e il
+          test nuovo di T3 sui tentativi bloccati è stato adattato.
+        </li>
+        <li>
+          Avvio dei turni: tenuto il contesto del Papero accanto alla nuova gestione dei side chat
+          di T3. Esportazioni dei contratti: teniamo le nostre (<code>quack/*</code>) e
+          <code>homeWidget</code>. Test desktop: nome "Quack" con il controllo di T3 sul
+          <code>T3CODE_HOME</code>.
+        </li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          Disco quasi pieno sul VPS (circa 4,8 GB liberi): conviene fare pulizia. Ci sono vecchi
+          worktree dei sync passati (fino a 5 GB l'uno).
+        </li>
+        <li>
+          Git segnala un errore di pulizia automatica (<code>gc.log</code>, oggetto
+          <code>aca0a54a86</code> non valido) nel repo: non blocca nulla, ma va guardato.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
