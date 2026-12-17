@@ -50,3 +50,9 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - `CLAUDE_MCP_REGISTRATION_TIMEOUT` e' "3 minutes" da noi (T3: 90 secondi). I test del runner (`ClaudeAgentSdkQueryRunner.test.ts`) di T3 usano `TestClock.adjust("90 seconds")`: prendi il suo lato e metti "3 minutes".
 - `ProviderTurnStartService.ts`: il nostro `paperoPending` e la nuova `sideChatHandoffForThread` di T3 stanno nello stesso punto: tieni tutte e due.
 - Il pre-commit non serve: commit con `--no-verify`. Il repo ha un `gc.log` con "bad tree object": avviso innocuo, ma da guardare.
+
+**2026-12-17**: T3 ha spostato i tipi del runner Claude (`ClaudeAgentSdkQuerySession` e gli altri) in `ClaudeAdapterSupport.ts`.
+
+- `ClaudeAdapter.ts`: `git checkout --theirs`, poi `patch -p1` col nostro diff dalla base. Due pezzi non entrano: il campo `contextUsage?` va nell'interfaccia dentro `ClaudeAdapterSupport.ts` (con l'import `SDKControlGetContextUsageResponse`), e `contextUsage: Effect.tryPromise(...)` va nel runner dopo `mcpServerStatus`.
+- `use-thread-detail.ts` (mobile) e `ManagedProjectFolders.test.ts`: tieni tutte e due le parti (`useThreadContextWindow` nostra e `useSelectedQuietThreadStructure` di T3; i due test). `SidebarThreadRow.tsx`: classi di T3 (`mt-1 ... overflow-x-clip`).
+- Disco: i worktree `~/.t3/worktrees/astronave/t3-*` pesano 3-5 GB ciascuno (node_modules) e si accumulano uno a notte. Dopo il push si possono togliere con `git worktree remove --force`, se il loro HEAD e' gia' in origin/main. Oggi il disco era a 651 MB liberi: sotto 5 GB il sync si ferma.

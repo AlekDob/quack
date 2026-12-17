@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-17</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 17 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">ok</span>. Fatto in un worktree pulito: il checkout principale ha
+        lavoro non committato. Prima ho liberato il disco (era a 651 MB).
+      </p>
+      <div class="grid">
+        <div class="card">
+          <div class="n">637</div>
+          <div class="l">commit di T3 entrati</div>
+        </div>
+        <div class="card">
+          <div class="n">18</div>
+          <div class="l">chiavi italiane nuove (web 15, mobile 3, desktop 0)</div>
+        </div>
+        <div class="card">
+          <div class="n">26</div>
+          <div class="l">file in conflitto (4 di codice, 22 cataloghi)</div>
+        </div>
+        <div class="card">
+          <div class="n">9 su 9</div>
+          <div class="l">
+            controlli ok: i18n, shared, web, desktop, server, mobile e 2 file di test
+          </div>
+        </div>
+      </div>
+
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>
+          Mobile: il pannello dei lavori in background raggruppa sotto-agenti, comandi e pull
+          request seguite.
+        </li>
+        <li>
+          Web: i dettagli dei lavori in background si aprono sotto la riga di stato della chat.
+        </li>
+        <li>
+          Web: scorciatoie per saltare al turno precedente o successivo; il terminale è più facile
+          da mostrare e nascondere.
+        </li>
+        <li>Web: le azioni Git sono nascoste di default e un push si può fermare.</li>
+        <li>
+          Mobile: si può fissare una chat dal menu del titolo. Android a schermo diviso tiene la
+          barra delle schede nella colonna laterale.
+        </li>
+        <li>
+          Nel campo di scrittura i comandi con i due punti espandono le skill locali in testo.
+        </li>
+      </ul>
+      <p><b>Velocità</b></p>
+      <ul>
+        <li>
+          Server: molte letture del database passano da un indice invece di scorrere tutto
+          (workflow, turni, inviti, pulizia, migrazioni).
+        </li>
+        <li>
+          Server: Antigravity parte fino all'87% più veloce sull'attesa degli MCP; gli accessi ai
+          consumi aspettano meno.
+        </li>
+        <li>
+          Web: ricerca nei file, PDF, liste di PR e barra laterale fanno meno lavoro a ogni
+          aggiornamento.
+        </li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>I turni in coda non restano più bloccati dietro gli auto-steer degli agenti.</li>
+        <li>Cambiare l'elenco dei modelli di un provider non ferma più le sessioni in corso.</li>
+        <li>
+          Codex: le chat non falliscono più quando i requisiti gestiti vietano l'accesso completo.
+          Claude segue il modello della sessione dopo un ripiego.
+        </li>
+        <li>
+          Allegati Word, PowerPoint, EPUB e fogli di calcolo: esponenti, radici e nomi dei fogli
+          restano corretti.
+        </li>
+        <li>I link nel terminale aprono gli errori di altri strumenti alla riga giusta.</li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          Cataloghi json (22 file): uniti chiave per chiave, vince T3, restano le nostre chiavi (320
+          web, 119 mobile).
+        </li>
+        <li>
+          Adattatore Claude: T3 ha spostato i tipi del runner in
+          <code>ClaudeAdapterSupport.ts</code>. Abbiamo preso il suo file e rimesso le nostre
+          modifiche (lettura delle categorie del contesto, limite MCP di 3 minuti).
+        </li>
+        <li>
+          Mobile <code>use-thread-detail.ts</code> e test di <code>ManagedProjectFolders</code>:
+          tenute le due parti (la nostra e quella di T3). Riga della barra laterale web: classi di
+          T3.
+        </li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          Disco: cancellati 9 worktree vecchi di astronave (HEAD già su origin/main). Ora 8,9 GB
+          liberi: ne resta uno nuovo a notte, da togliere dopo il push.
+        </li>
+        <li>
+          Git segnala ancora l'errore di pulizia automatica (<code>gc.log</code>, oggetto
+          <code>aca0a54a86</code> non valido): non blocca nulla, ma va guardato.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
