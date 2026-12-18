@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-18</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+        --warn: #b45309;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+          --warn: #f5a524;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      .warn {
+        color: var(--warn);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 18 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="warn">fermo, niente push</span>. Il merge e' pronto in locale, ma il
+        controllo dei tipi del desktop fallisce per un errore nel codice nuovo di T3.
+      </p>
+
+      <h2>Numeri</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="n">287</div>
+          <div class="l">commit di T3 entrati</div>
+        </div>
+        <div class="card">
+          <div class="n">37</div>
+          <div class="l">chiavi italiane web</div>
+        </div>
+        <div class="card">
+          <div class="n">36</div>
+          <div class="l">chiavi italiane mobile</div>
+        </div>
+        <div class="card">
+          <div class="n">0</div>
+          <div class="l">chiavi italiane desktop</div>
+        </div>
+        <div class="card">
+          <div class="n">23</div>
+          <div class="l">file in conflitto</div>
+        </div>
+      </div>
+      <p>
+        Controlli: <span class="ok">ok</span> traduzioni, tipi di shared, web, server e mobile, test
+        del compositore. <span class="warn">Fallito</span> il tipo del desktop.
+      </p>
+
+      <h2>Novita' da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>Impostazione per usare la stessa larghezza del pannello destro in tutte le chat.</li>
+        <li>Se la macchina e' sovraccarica, T3 propone di spostare le chat pesanti altrove.</li>
+        <li>Le chiavi API incollate si controllano nel testo e si mettono al sicuro insieme.</li>
+        <li>Nelle pull request si vedono anche gli artefatti di GitHub.</li>
+      </ul>
+      <p><b>Piu' veloce</b></p>
+      <ul>
+        <li>Meno ridisegni dell'app quando cambia solo l'ora dei controlli dei provider.</li>
+        <li>
+          Ricerca nei file e nei rami piu' rapida, anteprime dei file e cronologia piu' leggere.
+        </li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>
+          Terminale: link agli errori che aprono il file alla riga giusta, mouse e incolla piu'
+          affidabili.
+        </li>
+        <li>
+          Allegati Word, PowerPoint, EPUB e Calc: formule, apici e pedici non si perdono piu'.
+        </li>
+        <li>
+          Desktop: Cmd+Q con "tieni premuto" non si salta, aggiornamenti Windows piu' robusti.
+        </li>
+        <li>
+          Mobile: icone e colori dei gruppi di chat, ricerche recenti in linea, tastiera piu'
+          stabile.
+        </li>
+        <li>Chat: compattazione Claude e cambio provider senza riprendere sessioni vecchie.</li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          22 cataloghi di traduzione uniti chiave per chiave, poi 73 frasi nuove tradotte in
+          italiano.
+        </li>
+        <li>
+          <code>composer-logic.ts</code>: preso il codice di T3, che copre anche i nostri segmenti
+          papero.
+        </li>
+        <li>
+          <code>ChatView.tsx</code>: il nostro pannello Skills riceve di nuovo la lista completa
+          delle skill.
+        </li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          Il tipo del desktop si rompe in <code>packages/shared/src/markdownLinks.ts</code> (codice
+          nuovo di T3, non nostro). Serve decidere: aspettare la correzione di T3 o aggiungere un
+          import di tipi nel file.
+        </li>
+        <li>Il merge e' nel branch locale <code>t3/nightly-upstream-sync-4</code>, non su main.</li>
+      </ul>
+    </main>
+  </body>
+</html>
