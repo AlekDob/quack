@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-19</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+        --warn: #b45309;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+          --warn: #f5a524;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      .warn {
+        color: var(--warn);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 19 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">fatto, pubblicato su main</span>. Dentro anche il lavoro di ieri,
+        che era rimasto fermo in locale.
+      </p>
+
+      <h2>Numeri</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="n">614</div>
+          <div class="l">commit di T3 entrati</div>
+        </div>
+        <div class="card">
+          <div class="n">20</div>
+          <div class="l">chiavi italiane web</div>
+        </div>
+        <div class="card">
+          <div class="n">53</div>
+          <div class="l">chiavi italiane mobile</div>
+        </div>
+        <div class="card">
+          <div class="n">0</div>
+          <div class="l">chiavi italiane desktop</div>
+        </div>
+        <div class="card">
+          <div class="n">14</div>
+          <div class="l">file in conflitto</div>
+        </div>
+      </div>
+      <p>
+        Controlli: <span class="ok">ok</span> traduzioni, tipi di shared, web, server e mobile,
+        controllo di T3 sul desktop, test del compositore.
+      </p>
+
+      <h2>Novita' da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>Comando /fork: si riparte dall'ultima risposta dell'agente in una nuova chat.</li>
+        <li>La barra laterale si filtra per ambiente (progetti e chat).</li>
+        <li>Durante la condivisione schermo i dati sensibili si nascondono.</li>
+        <li>
+          Le chiavi API incollate nel messaggio si controllano e si mettono al sicuro insieme.
+        </li>
+        <li>Dettatura locale con i modelli Cohere Transcribe 2.</li>
+        <li>
+          Pull request: si vedono anche gli artefatti di GitHub; su Bitbucket si leggono e
+          rilanciano le Pipelines.
+        </li>
+        <li>Se la macchina e' sovraccarica, T3 propone di spostare le chat pesanti altrove.</li>
+        <li>Impostazione per tenere la stessa larghezza del pannello destro in tutte le chat.</li>
+      </ul>
+      <p><b>Piu' veloce</b></p>
+      <ul>
+        <li>
+          Oltre 130 miglioramenti di velocita': meno ridisegni nella pagina web, chat e terminale
+          piu' leggeri.
+        </li>
+        <li>
+          Server: riprendere un workflow non rilegge i passi gia' fatti, pagine caricate piu' in
+          fretta, scansione dell'uso Antigravity piu' rapida.
+        </li>
+      </ul>
+      <p><b>Correzioni principali</b></p>
+      <ul>
+        <li>
+          Terminale: i link agli errori aprono il file alla riga giusta, mouse e tasto Kitty piu'
+          affidabili, testo leggibile dagli screen reader.
+        </li>
+        <li>
+          Chat: compattazione di Claude corretta, incolla di immagini e file anche con il campo non
+          attivo, accesso Claude con codice incollato.
+        </li>
+        <li>
+          Desktop: riapertura se l'app e' ancora in chiusura, aggiornamenti macOS e Windows piu'
+          robusti.
+        </li>
+        <li>Mobile: apre il terminale, il browser o il dispositivo collegato dentro la chat.</li>
+      </ul>
+
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          11 cataloghi web uniti chiave per chiave (320 nostre chiavi tenute), poi 73 frasi nuove
+          tradotte.
+        </li>
+        <li>
+          <code>mentions.ts</code>: T3 ha spostato il file in <code>client-runtime</code>, teniamo i
+          nostri segmenti papero.
+        </li>
+        <li>
+          <code>DesktopUserData.ts</code>: preso il nuovo override di T3, resta il nome profilo
+          "astronave".
+        </li>
+        <li>
+          <code>ThreadDetailsUsage.tsx</code>: teniamo il nostro misuratore del contesto e la lista
+          provider di T3.
+        </li>
+      </ul>
+
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          Il controllo dei tipi del solo desktop da un falso errore su un file di T3. Nello script
+          ora usiamo il controllo di T3, che passa.
+        </li>
+        <li>
+          La cartella principale ha ancora modifiche non salvate: il sync e' stato fatto a parte.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

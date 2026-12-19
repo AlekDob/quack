@@ -56,3 +56,11 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - `ClaudeAdapter.ts`: `git checkout --theirs`, poi `patch -p1` col nostro diff dalla base. Due pezzi non entrano: il campo `contextUsage?` va nell'interfaccia dentro `ClaudeAdapterSupport.ts` (con l'import `SDKControlGetContextUsageResponse`), e `contextUsage: Effect.tryPromise(...)` va nel runner dopo `mcpServerStatus`.
 - `use-thread-detail.ts` (mobile) e `ManagedProjectFolders.test.ts`: tieni tutte e due le parti (`useThreadContextWindow` nostra e `useSelectedQuietThreadStructure` di T3; i due test). `SidebarThreadRow.tsx`: classi di T3 (`mt-1 ... overflow-x-clip`).
 - Disco: i worktree `~/.t3/worktrees/astronave/t3-*` pesano 3-5 GB ciascuno (node_modules) e si accumulano uno a notte. Dopo il push si possono togliere con `git worktree remove --force`, se il loro HEAD e' gia' in origin/main. Oggi il disco era a 651 MB liberi: sotto 5 GB il sync si ferma.
+
+**2026-12-19**: sync bloccato due notti (18 e 19) dal typecheck di `apps/desktop`.
+
+- Errore `markdownLinks.ts: ... "inlineMath" have no overlap`. Il file e' identico a T3: nel programma di solo `apps/desktop` mancano i tipi `mdast` di remark-math (si caricano da altri file di `shared`). E' un falso positivo: il controllo di T3 (`pnpm exec vp run check apps/desktop/src`) passa. `sync-upstream.sh` ora usa quello per desktop.
+- Se un merge di una notte e' stato risolto ma non pubblicato, riusalo: `git merge <commit del merge>` nel worktree pulito, poi `git merge upstream/main` per il resto. Cosi' i conflitti gia' risolti non si rifanno.
+- `apps/web/src/composer-editor-mentions.ts` e' passato a `packages/client-runtime/src/composerEditor/mentions.ts` (git porta le nostre righe `papero` da solo, resta solo l'import di `markdownMath.ts` da unire a `collectPaperoMentions`).
+- `DesktopUserData.ts`: T3 ha il nuovo `userDataDirectoryOverride` (solo sviluppo); tieni il suo blocco e il nostro nome profilo "astronave".
+- `ThreadDetailsUsage.tsx`: tieni `deriveContextWindowGauge` (nostra) e `resolveProvidersForCwd` (T3).

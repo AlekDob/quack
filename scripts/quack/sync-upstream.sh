@@ -30,9 +30,11 @@ node scripts/quack/translate-it.mjs
 
 # Cheapest checks that catch a broken merge: catalogs in sync, and typecheck of the packages we patch.
 pnpm run i18n:check
-for pkg in packages/shared apps/web apps/desktop apps/server; do
+for pkg in packages/shared apps/web apps/server; do
   (cd "$pkg" && pnpm exec effect-tsgo tsrs --noEmit)
 done
+# Desktop alone can't see the mdast math types that shared/markdownLinks.ts needs (false positive), so use T3's own check.
+pnpm exec vp run check apps/desktop/src
 
 if [[ -n "$(git status --porcelain)" ]]; then
   git add -A
