@@ -9538,6 +9538,8 @@
   "cd4d7b3556bc9fdf": "L'immagine incollata non è ancora stata copiata. Riprova a incollare tra un momento.",
   "3a630343c380cc91": "L'output del terminale non può essere aggiunto alla risposta di una domanda.",
   "f18898795b277134": "Prima rispondi alla domanda o chiudila, poi aggiungilo alla chat.",
+  "f375755981ab2e2b": "Risolvi i nomi di chiave duplicati prima di inviare.",
+  "32137d14e14a2f21": "Proteggi o rimuovi le chiavi in sospeso prima di inviare.",
   "8178a60ae9696668": "Aggiorna questo server per inviare file insieme alle risposte alle domande",
   "ed9c6eb7c5321dcf": "Allega di nuovo il file interrotto oppure rimuovilo",
   "9c1fd8d1616cfe23": "Allega di nuovo i file interrotti oppure rimuovili",
@@ -9559,6 +9561,8 @@
   "bbe74fb72b580e54": "Impossibile aggiungere la cartella",
   "3d8f1885a3a44cc6": "Le cartelle possono essere usate solo con un server in esecuzione su questo computer",
   "06b27eebdd3f33be": "Impossibile aprire il selettore di cartelle",
+  "107939c6a1f8b95e": "Questa risposta richiede una selezione. Controlla le chiavi incollate nella tua bozza dopo aver risposto.",
+  "ceb38970ff933095": "Non è stato possibile proteggere tutte le chiavi. Riprova.",
   "e09777ac514010b6": "Caricamento del contesto del thread…",
   "479375e8d537cea3": [
     [
@@ -9591,6 +9595,8 @@
   "dda50387fe076103": "Scegli un progetto qui sopra per iniziare un thread",
   "94722bcbd8fb621e": "Attiva un provider nelle Impostazioni per inviare un messaggio",
   "aa043d5d3cbc027c": "Usa il prompt suggerito",
+  "6f4555929091e289": "Proteggi chiave",
+  "c26bcadea290b1d5": ["Proteggi tutte (", ["count"], ")"],
   "f8f53a7be3e36bb7": [
     "Passa a",
     " ",
@@ -10341,6 +10347,11 @@
   "c49793ad30124210": "Ingrandisci il pannello",
   "624adfca6a962529": ["Ripristina dimensione del pannello (", ["shortcut"], ")"],
   "045ede436cff0fe1": ["Ingrandisci il pannello (", ["shortcut"], ")"],
+  "e899a947a2091ee6": "Nome della chiave",
+  "0754bbb9be3c7dbc": "Incolla così com'è",
+  "9b20df3e21a3d401": "Rinomina",
+  "8cbef9d49220e19b": "Nome di chiave duplicato",
+  "8322e484448eb9c1": "Sostituisci quella esistente",
   "6235ffd3f9e6e53e": "L'API degli appunti non è disponibile durante la copia del piano.",
   "b2087513c8c98673": "Impossibile copiare il piano negli appunti.",
   "4ec45d8f95fdcfe2": "Impossibile copiare il piano",
@@ -10483,6 +10494,7 @@
   "9d4dd7d1d3c2c1bf": "Issue non disponibili",
   "c9036646186708d6": "Aggiorna il server di Quack di questo ambiente per sfogliare le issue.",
   "d11234c744676a1e": ["Mostra ", ["label"]],
+  "fe7cbb7c366db384": "La chiave completa comparirà nella tua bozza e nella cronologia della chat se la invii.",
   "993dcd04611f9571": "Salva in modo sicuro",
   "c4e024a0269050de": ["Eliminare la chat laterale \"", ["title"], "\"?"],
   "a64b88f40d61fcbb": "Questo cancella per sempre la cronologia della conversazione.",
@@ -10651,7 +10663,6 @@
       }
     ]
   ],
-  "84abaaf04253aea5": "Il lavoro aspetta una CPU libera o il disco, quindi gli agenti vanno lenti.",
   "74e11fa4858279e7": "Memoria",
   "1c528b5b00db717f": [["available"], " disponibili"],
   "2a38ecc77815d9a8": "Gli agenti restano in attesa mentre il sistema libera memoria.",
@@ -11655,6 +11666,7 @@
   "742ce4cd7cd769fd": "Alcuni allegati non sono stati ripristinati",
   "6ca648b265e746d8": "La voce messa da parte potrebbe tornare",
   "989a6088ad746efc": "Lo spazio del browser ha rifiutato l'eliminazione, quindi questo prompt potrebbe ricomparire dopo un ricaricamento.",
+  "fca93266dde179b4": "Proteggi o rimuovi le chiavi in sospeso prima di mettere da parte.",
   "b345a9b725d6628f": "Rimettilo da parte quando il suo chip è pronto.",
   "eb62502ae9bd9efb": "Sto ancora comprimendo un'immagine incollata.",
   "007822d7fd32df98": "Rimettilo da parte quando ha finito di comprimersi.",
@@ -13873,6 +13885,12 @@
       }
     }
   ],
+  "8ee720af9d54a762": "Anteprima non disponibile",
+  "21143872c444ccc5": "Non è stato possibile caricare gli artefatti",
+  "8a1f9bbe21d7c3c8": "Precedente",
+  "5eb8c8980296dbfb": "Successivo",
+  "c317fa79a76d4963": "Sorgente",
+  "552a619e54d5a384": "Nessun artefatto per questa revisione",
   "92bb23bf0e906311": ["Questo branch è indietro rispetto a ", ["baseBranch"], "."],
   "03183bdbc98d63e5": [
     [
@@ -14266,6 +14284,7 @@
   "024ec064a9f0b185": "Guida",
   "74e3163daa24f352": "Cronologia",
   "260d3f90ee2189e8": "Codice",
+  "fbbc0fcfaa7c13a2": "Artefatti",
   "2b93a48530141456": "Non è stato possibile copiare il comando di checkout",
   "3024842038c65a19": [
     "L'API degli appunti non è disponibile durante la copia del riferimento della ",
@@ -16366,6 +16385,25 @@
     "Un altro t3 in ",
     ["path"],
     " viene eseguito per primo in un nuovo terminale. Rimuovilo per usare quello di Quack."
+  ],
+  "fa6555b0b7d0ae5c": [
+    "Esegui la CLI di Quack come `t3` da qualsiasi terminale in WSL (",
+    ["distro"],
+    ")."
+  ],
+  "985671631c3dd1db": [
+    "Installato in WSL (",
+    ["distro"],
+    ") in ",
+    ["path"],
+    ". Apri un nuovo terminale WSL per usarlo."
+  ],
+  "b5de56eab5cea1d8": [
+    "Installato in WSL (",
+    ["distro"],
+    ") in ",
+    ["path"],
+    ", ma non è ancora nel tuo PATH. Aggiungi la sua cartella al PATH per eseguire `t3`."
   ],
   "003d296d65c98d09": "Esegui la CLI di Quack come `t3` da qualsiasi terminale.",
   "497204e7b2dfae2d": ["Installato in ", ["path"], ". Apri un nuovo terminale per usarlo."],
@@ -21596,11 +21634,14 @@
   "c153f5c952ec25fd": [["count"], " macchine richiedono attenzione"],
   "dbf65348c52b51c2": [["count"], " macchine hanno poca memoria"],
   "a7bebb258ce00a08": [["count"], " macchine hanno quasi finito lo spazio su disco"],
+  "5941295d99a5750d": [["count"], " macchine hanno attese di I/O del disco"],
   "363c45212a7c270b": [["count"], " macchine sono sovraccariche"],
   "a5f1381358ff85c4": "Poca memoria",
   "17cd422cc04c96ad": [["name"], " ha poca memoria"],
   "73c1c19ec2b2398d": "Spazio su disco quasi esaurito",
   "ac73cf5a2fe2e009": [["name"], " ha quasi finito lo spazio su disco"],
+  "761dcc4ab9495a43": "Attese di I/O del disco",
+  "7a223883fd320bba": ["Attese di I/O del disco su ", ["name"]],
   "d931ea4a823c5243": "Macchina sovraccarica",
   "20de429f218cecde": [["name"], " è sovraccarica"],
   "cc68f10e6c5a1150": "Gli agenti restano in attesa mentre il sistema libera memoria, quindi potrebbero smettere di rispondere. Fermare l'agente più grande aiuta gli altri.",
@@ -21610,8 +21651,8 @@
     ["free"],
     " dove Quack tiene i suoi dati e i worktree. Quando lo spazio finisce, gli agenti vanno in errore. Elimina i worktree che non ti servono più."
   ],
-  "79c1175191d93fb9": "Il lavoro aspetta una CPU libera quasi sempre, quindi agenti e build vanno lenti.",
-  "a6932d527b6e3772": "Il lavoro aspetta quasi sempre la lettura e la scrittura del disco, quindi gli agenti vanno lenti.",
+  "a2ef71d438eccb33": "Alcune attività sono in attesa di una CPU libera.",
+  "17fa2f20e4ca5c3f": "Alcune attività sono in attesa di letture o scritture su disco.",
   "3bcac46e6636e88c": [
     [
       "count",
@@ -23295,6 +23336,9 @@
   "dad537d19fd2b20d": [["free"], " liberi su ", ["total"]],
   "5e392fe6184a9cfd": [["percent"], "% usato"],
   "41301931ddd142c7": [["used"], " usati su ", ["total"], ", ", ["free"], " liberi"],
+  "1e8399e4f616e26d": "I/O del disco",
+  "e8b1eff0331c7115": "Tempo di attesa alto",
+  "4c87b38125336ea7": "Tempo di attesa elevato",
   "8c4d63afc3ec27fc": "Spazio su disco in esaurimento",
   "efe351f7ec99eea8": "Impossibile leggere questa risposta.",
   "15dd6ee655517763": "Impossibile riprendere la voce.",
@@ -23820,8 +23864,14 @@
     }
   ],
   "1d39176684bf17b3": "Impossibile inserire le istruzioni della skill. Scegli un file di skill locale completo e leggibile.",
+  "c626556267b04869": "La dettatura non è stata inviata. Proteggi o rimuovi le chiavi nella bozza originale, poi invia di nuovo.",
   "215ec8bfe5df602c": "Sto ancora inserendo le istruzioni della skill in questo messaggio.",
   "3f03e263cdc77407": "Invia di nuovo quando compaiono nella bozza.",
+  "b782e83d7a9d58a7": "Usa un'unica larghezza del pannello destro in ogni thread. Se è disattivato, ogni thread mantiene la sua larghezza.",
+  "73002d07c97d5cdf": "Ripristina la larghezza predefinita del pannello condiviso",
+  "7617d40445b3d64c": "Usa la stessa larghezza del pannello destro in ogni thread",
+  "1774ab1bf4f8947d": "Larghezza del pannello condivisa",
+  "0a29678f5952bd2d": "pannello laterale destro diff modifiche browser ridimensiona dimensione tutti i thread",
   "bb8a46128d8fe8ce": [["minutes"], "m"],
   "86b052243da32752": [["hours"], "h"],
   "3e234f9461309435": [["hours"], "h ", ["minutes"], "m"],
