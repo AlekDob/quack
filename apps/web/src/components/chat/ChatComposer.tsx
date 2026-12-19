@@ -1,11 +1,12 @@
 import { copySnapshot } from "./copySnapshot";
+import { composerRequiresModifier } from "@t3tools/client-runtime/composer-shortcut-context";
 import { voiceMessageDuration } from "@t3tools/shared/speech";
 import { recordingFile } from "../files/voiceWaveform";
 import { VoiceInputSetup } from "./VoiceInputSetup";
 import { useComposerTypingGuard } from "./useComposerTypingGuard";
 import { useComposerPlanMode } from "./useComposerPlanMode";
 import { insertAttachmentReferencesForDraft } from "./composerAttachmentReferences";
-import type { ComposerAttachmentInsertion } from "../composerAttachmentInsertion";
+import type { ComposerAttachmentInsertion } from "@t3tools/client-runtime/composer-editor/attachment-insertion";
 import { DESKTOP_PASTE_AS_TEXT_EVENT } from "../../lib/desktopPasteAsText";
 import { useOwnerWindow } from "../../lib/ownerWindow";
 import { isPreviewFocused } from "../../lib/previewFocus";
@@ -116,7 +117,6 @@ import {
   type ComposerTrigger,
   type ComposerSubmissionIntent,
   collapseExpandedComposerCursor,
-  composerRequiresModifier,
   composerSubmissionIntentForKey,
   composerStateAtPromptEnd,
   detectComposerTrigger,
@@ -212,6 +212,7 @@ import {
   type TerminalContextSelection,
 } from "../../lib/terminalContext";
 import {
+  environmentContextRecord,
   formatComposerContextReference,
   threadContextRecord,
   toKindScopedComposerContextId,
@@ -238,7 +239,7 @@ import {
   insertInlineContextReference,
   inlineContextReferenceReplacement,
   leadingBoundary,
-} from "~/lib/composerContextReferences";
+} from "@t3tools/client-runtime/composer-editor/inline-context-references";
 import {
   attachmentContextRecord,
   copyableAttachmentContextRecord,
@@ -250,7 +251,6 @@ import {
   terminalContextReference,
   terminalContextRecord,
   threadContextReference,
-  environmentContextRecord,
   environmentContextReference,
 } from "~/lib/composerContextRecords";
 import { rememberCopiedComposerAttachments } from "~/lib/copiedComposerAttachments";
@@ -333,6 +333,7 @@ import {
   composerRunsDraftLocally,
   resolveComposerDispatchMode,
   type ComposerDispatchMode,
+  type ForkLatest,
 } from "@t3tools/client-runtime/state/composer-dispatch";
 import { parseCodexFeedbackCommand } from "@t3tools/client-runtime/state/threads";
 import type { ContextWindowSnapshot } from "@t3tools/client-runtime/state/context-window";
@@ -535,6 +536,7 @@ export interface ChatComposerProps {
   onUsageLimitsCommand?: (() => void) | undefined;
   sideChatAvailable?: boolean;
   sideChatDisabledReason?: string | null;
+  onForkLatest?: ForkLatest | undefined;
   /** Arms a fresh session for the next message; absent where `/clear` is unavailable. */
   onFreshSession?: (() => void) | undefined;
   environmentUnavailable: {
@@ -1107,9 +1109,12 @@ export const ChatComposer = memo(function ChatComposer(props: ChatComposerProps)
     names.add(key.name);
     return false;
   });
-  const config = useAtomValue(serverEnvironment.configValueAtom(environmentId));
+  const supportsPastedSecretFiles = useAtomValue(
+    serverEnvironment.configValueAtom(environmentId),
+    (config) => config?.pastedSecretFiles === true,
+  );
   const permitted = useAtomValue(serverEnvironment.storePastedSecret.permissionAtom(environmentId));
-  const canStorePastedSecrets = canOperateThread && permitted && config?.pastedSecretFiles === true;
+  const canStorePastedSecrets = canOperateThread && permitted && supportsPastedSecretFiles;
   const storeKey = useAtomCommand(serverEnvironment.storePastedSecret, {
     label: "store pasted secret",
     // Failure causes can contain the key.
@@ -1530,6 +1535,7 @@ export const ChatComposer = memo(function ChatComposer(props: ChatComposerProps)
     threadPullRequests,
     sideChatAvailable: props.sideChatAvailable === true,
     sideChatDisabledReason: props.sideChatDisabledReason ?? null,
+    forkAvailable: props.onForkLatest !== undefined,
     freshSessionAvailable: props.onFreshSession !== undefined,
     compactSlashCommandAvailable,
     slashCommandAtPromptStart,
@@ -2633,14 +2639,20 @@ export const ChatComposer = memo(function ChatComposer(props: ChatComposerProps)
         }
         return;
       }
-      if (item.command === "clear") {
-        const applied = applyPromptReplacement(trigger.rangeStart, trigger.rangeEnd, "", {
-          expectedText: snapshot.value.slice(trigger.rangeStart, trigger.rangeEnd),
-        });
-        if (applied) {
-          setComposerHighlightedItemId(null);
-          props.onFreshSession?.();
-        }
+      if (item.command === "clear" || item.command === "fork") {
+        const clearCommand = () => {
+          if (
+            !composerMountedRef.current ||
+            composerDraftTargetKeyRef.current !== composerDraftTargetKey ||
+            promptRef.current !== snapshot.value
+          )
+            return false;
+          const applied = applyPromptReplacement(trigger.rangeStart, trigger.rangeEnd, "");
+          if (applied) setComposerHighlightedItemId(null);
+          return applied;
+        };
+        if (item.command === "fork") void props.onForkLatest?.(clearCommand);
+        else if (clearCommand()) props.onFreshSession?.();
         return;
       }
       if (item.command === "side" || item.command === "btw") {
@@ -3412,6 +3424,11 @@ export const ChatComposer = memo(function ChatComposer(props: ChatComposerProps)
     usageLimits:
       props.onUsageLimitsCommand !== undefined && !composerDraftHasNonPromptContent(composerDraft),
     codexFeedback: codexFeedbackOffered,
+    fork:
+      !isEditingQueuedMessage &&
+      pendingApprovals.length === 0 &&
+      incomingPendingUserInputs.length === 0 &&
+      !composerDraftHasNonPromptContent(composerDraft),
     freshSession: props.onFreshSession !== undefined,
   });
   // `/feedback` runs with a pending reply too, which then stays in the bar.
