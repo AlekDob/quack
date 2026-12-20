@@ -5992,6 +5992,7 @@
   "68a6002c522ab033": ["File letto +", ["count"], " altri"],
   "27b24e3e8eaada60": ["Letto ", ["path"], " +", ["count"], " altri"],
   "1eda8f0046341481": ["Letto ", ["path"]],
+  "9934be8a15d616f3": [["amount"], " (parziale)"],
   "730cbd27813906fc": [
     [
       "count",
@@ -8036,6 +8037,7 @@
   "08ff4b5e32bc46b8": "Nessun progetto corrispondente.",
   "6392f9e0f61ae70c": "Ancora nessun progetto",
   "19df05d390e2c3ae": "Mostra tutti i progetti",
+  "2c9a9539e606d4fd": "Nessun thread negli ambienti selezionati",
   "84fa7d3765db7e84": "Ancora nessun thread",
   "5a1318ba39deca58": [
     {
@@ -9029,6 +9031,17 @@
   "3b890173a6021412": "Aggiorna il server di questo ambiente per riordinare i thread attivi.",
   "54604e3f4e62f601": ["Vuoi togliere il gruppo \"", ["name"], "\" dai fissati?"],
   "a7c968e6e1d16e87": "I thread del gruppo verranno spostati fuori dalla sezione dei fissati.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Vuoi rimuovere dai fissati ", ["count"], " thread?"],
+        "other": ["Vuoi rimuovere dai fissati ", ["count"], " thread?"]
+      }
+    ]
+  ],
+  "d6c1accd646153b4": "Questi thread usciranno dalla sezione dei thread fissati.",
   "d1b05dce314d9c1e": "Sbloccare il thread \"questo thread\"?",
   "d76787f796274a3c": ["Rimuovere dai fissati il thread \"", ["title"], "\"?"],
   "6695b76e97426e7a": "Il thread verrà tolto dalla sezione dei thread fissati.",
@@ -10231,28 +10244,9 @@
   "af6bc7ae73374c91": "Caricamento della cronologia del lavoro",
   "015a485547489ae6": "Ancora nessun messaggio",
   "70267e0b78c1df51": "Invia un messaggio per iniziare la conversazione.",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " token"
-  ],
-  "1ef62b9636671aea": [
-    "Contesto compattato ",
+  "34cd7ecdba15034c": "Contesto compattato",
+  "6e66ea25a61c51a4": [
+    "(",
     {
       "i": 1,
       "v": "v"
@@ -10265,7 +10259,7 @@
       "i": 3,
       "v": "v"
     },
-    " token"
+    " token)"
   ],
   "5e304d3afa0b58f1": "Interrotto da una correzione di rotta",
   "a060187e70ab99ff": "Nuovo modello",
@@ -11241,6 +11235,7 @@
       }
     }
   ],
+  "08e4f118ba567126": "In attesa di riprovare",
   "46119b67f9a0235a": ["Riprende ", ["time"]],
   "d476966d0432c477": ["Azzerato ", ["time"]],
   "48ccf4190b671dc7": ["Si azzera ", ["time"]],
@@ -12810,6 +12805,7 @@
   "6040bfe66c32b5d2": "Ricerca nello spazio di lavoro non riuscita.",
   "ba30c99f384b47e2": ["'", ["path"], "' non esiste."],
   "889dc706634b035f": "Impossibile caricare la cartella.",
+  "fd0322cdd77dacec": "Preparazione del download del file…",
   "5b1c5de444b1e917": "Impossibile scaricare il file",
   "d498e8e9a32fe62b": "Impossibile raggiungere il server.",
   "0f6d03b1323bca27": "Qualcosa è andato storto. Riprova.",
@@ -13953,6 +13949,7 @@
       }
     ]
   ],
+  "ddadb39f4b251309": [["count"], "+ file"],
   "f192df1431dc553d": ["visto in ", ["app"]],
   "b220feac2662ad6e": "visto",
   "5ed25b84783d8069": "Queste spunte sono salvate qui, non sull'host",
@@ -23923,6 +23920,8 @@
   "4b0d04596075e4c8": "Ogni repository usa l'account predefinito. Aggiungi un'eccezione per usare un altro accesso per un proprietario o un repository.",
   "1c62629150f90c20": "Tutti i repository di questo proprietario",
   "d474542c17ada902": "Aggiungi eccezione",
+  "8077d6efcae6cf94": "Caricamento delle issue",
+  "cd87cdd348f8dc82": "Impossibile caricare le issue",
   "bb8a46128d8fe8ce": [["minutes"], "m"],
   "86b052243da32752": [["hours"], "h"],
   "3e234f9461309435": [["hours"], "h ", ["minutes"], "m"],
