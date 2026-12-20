@@ -64,3 +64,10 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - `apps/web/src/composer-editor-mentions.ts` e' passato a `packages/client-runtime/src/composerEditor/mentions.ts` (git porta le nostre righe `papero` da solo, resta solo l'import di `markdownMath.ts` da unire a `collectPaperoMentions`).
 - `DesktopUserData.ts`: T3 ha il nuovo `userDataDirectoryOverride` (solo sviluppo); tieni il suo blocco e il nostro nome profilo "astronave".
 - `ThreadDetailsUsage.tsx`: tieni `deriveContextWindowGauge` (nostra) e `resolveProvidersForCwd` (T3).
+
+**2026-12-20**: tre conflitti di codice.
+
+- `DiffPanel.tsx`: T3 mostra "Ultimo turno" solo se `latestTurn` esiste; la voce "Whole session" e' nostra (barra modifiche sopra il composer). Tieni la condizione di T3 e rimetti la nostra voce dopo.
+- `server.ts`: il nostro `layerProjectStatusWorker` sta accanto al nuovo `StorageCleanup.layer` di T3 (con `ThreadCommandExecutor.layer`): tieni tutti e due.
+- `ProviderTurnStartService.ts`: il nostro `paperoPending` e il nuovo blocco `handedOffAttachments` di T3 stanno nello stesso punto: tieni tutti e due.
+- Un worktree nuovo non ha `node_modules`: `pnpm install --frozen-lockfile` (25 secondi con lo store condiviso). Se il disco e' sotto 7 GB togli prima un vecchio worktree di sync gia' in origin/main.
