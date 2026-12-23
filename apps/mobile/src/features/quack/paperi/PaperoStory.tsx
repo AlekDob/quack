@@ -10,7 +10,7 @@ import { cn } from "../../../lib/cn";
 import { useThreadShell } from "../../../state/entities";
 import { quackEnvironment } from "../../../state/quack";
 import { useAtomCommand } from "../../../state/use-atom-command";
-import { threadHasUnseenCompletion } from "../../threads/threadList";
+import { threadHasUnseenCompletion } from "@t3tools/client-runtime/state/thread-list";
 import { DuckImage, paperoDuckId } from "./PaperoDuck";
 
 type StoryAction = "settings" | "rename" | "left" | "right";

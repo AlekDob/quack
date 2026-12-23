@@ -13,7 +13,7 @@ import { Button } from "~/components/ui/button";
 import { Skeleton } from "~/components/ui/skeleton";
 import { cn } from "~/lib/utils";
 import { useEnvironmentQuery } from "~/state/query";
-import { formatRelativeTimeLabel } from "~/timestampFormat";
+import { formatRelativeTimeLabel } from "@t3tools/client-runtime/relative-time";
 import { useNote, useNotesActions, useNotesList } from "../notes/notesData";
 import { quackEnvironment, useQuackEnvironmentId } from "../state";
 import { ProjectTaskRing } from "./ProjectTaskRing";
@@ -67,7 +67,7 @@ function ProjectStatusBody(props: {
       <header className="flex items-center gap-2.5 px-5 pt-4">
         <HealthPill health={status.health} />
         <span className="text-muted-foreground text-xs">
-          {formatRelativeTimeLabel(props.note.updatedAt, undefined, messages)}
+          {formatRelativeTimeLabel(props.note.updatedAt, messages)}
         </span>
         <Button
           size="xs"

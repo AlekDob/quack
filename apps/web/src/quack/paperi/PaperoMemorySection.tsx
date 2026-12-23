@@ -20,7 +20,7 @@ import { cn, randomUUID } from "~/lib/utils";
 import { ensureLocalApi } from "~/localApi";
 import { useEnvironmentQuery } from "~/state/query";
 import { useAtomCommand } from "~/state/use-atom-command";
-import { formatRelativeTimeLabel } from "~/timestampFormat";
+import { formatRelativeTimeLabel } from "@t3tools/client-runtime/relative-time";
 import { quackEnvironment } from "../state";
 
 /** The Papero's memory, null until the first read returns. */
@@ -181,6 +181,7 @@ function MemoryEntry({
     setText(null);
     if (save && value !== "" && value !== entry.text) onSave(value);
   };
+  const messages = useMessages();
   const owner = entry.owner === "user" ? gt`You` : gt`Duck`;
   return (
     <div
@@ -227,7 +228,7 @@ function MemoryEntry({
         <p className="truncate text-xs text-muted-foreground">
           {editing
             ? gt`Enter to save · Esc to cancel`
-            : `${owner} · ${formatRelativeTimeLabel(entry.updatedAt)}`}
+            : `${owner} · ${formatRelativeTimeLabel(entry.updatedAt, messages)}`}
         </p>
       </div>
       {editing ? null : (

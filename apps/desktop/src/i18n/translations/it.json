@@ -2,30 +2,17 @@
   "eb8939d7f18bd058": "Quack non è riuscito ad avviarsi",
   "eb7a98801da6a8d7": "Questa home di Quack non è disponibile",
   "a296e790f9a214aa": ["Passare a ", ["requestedApp"], "?"],
-  "0ce4afa127b42905": [
-    "Se passi a un'altra app, ",
-    ["runningApp"],
-    " verrà chiuso. I comandi nei terminali locali si fermeranno e gli agenti in esecuzione potrebbero essere interrotti."
-  ],
+  "0ce4afa127b42905": ["Se passi a un'altra app, ", ["runningApp"], " verrà chiuso. I comandi nei terminali locali si fermeranno e gli agenti in esecuzione potrebbero essere interrotti."],
   "ca6445ddae9080f7": ["Passa a ", ["requestedApp"]],
   "a1f25b9eb19f653d": ["Impossibile passare a ", ["requestedApp"]],
   "e596d72661bcd5cc": "Controlla che l'app sia ancora installata e che tu abbia il permesso di aprirla.",
-  "bc6141a0927f0417": [
-    ["runningApp"],
-    " verrà chiuso dopo questo messaggio. Apri ",
-    ["requestedApp"],
-    " tu stesso per continuare."
-  ],
+  "bc6141a0927f0417": [["runningApp"], " verrà chiuso dopo questo messaggio. Apri ", ["requestedApp"], " tu stesso per continuare."],
   "64e0499bb84f2dbc": "Inserisci l'URL principale di un server di sviluppo di Quack in esecuzione su questo dispositivo, nella tua rete locale o nella tua tailnet.",
   "be9c862bf6362cf6": "Inserisci il percorso completo di una cartella di build che contiene index.html.",
   "2fcf62b16083c240": "Impossibile salvare la preferenza del frontend",
   "e65bbe9fcd576a10": "OK",
   "0d4569fb5cff90e0": "Cerco una versione più recente…",
-  "be924a534cb8ecc5": [
-    "La versione ",
-    ["version"],
-    " è disponibile. Può contenere una correzione."
-  ],
+  "be924a534cb8ecc5": ["La versione ", ["version"], " è disponibile. Può contenere una correzione."],
   "72dea87608e4858d": ["Aggiorna a ", ["version"]],
   "6c20f0e321c37953": ["Scarico la versione ", ["version"], "."],
   "c94fd55a1205c79a": ["Scarico la versione ", ["version"], " (", ["percent"], "%)."],
@@ -38,12 +25,7 @@
   "36376190a4b2e0fa": "Esci",
   "8ac85f6f6b935f15": "Il server non ha scritto nessun output.",
   "4b99117c06a10209": ["Versione ", ["version"], ". Log: ", ["logDir"]],
-  "c7854618856ecd2f": [
-    "Versione ",
-    ["version"],
-    ". Quack riprova in background. Log: ",
-    ["logDir"]
-  ],
+  "c7854618856ecd2f": ["Versione ", ["version"], ". Quack riprova in background. Log: ", ["logDir"]],
   "4f12f349194f1c68": "Il backend WSL non è ancora disponibile",
   "1f0546c43b56fda7": "Quack userà il backend Windows per questo avvio e riproverà con WSL al prossimo avvio dell'app.",
   "1d2cdba7f33a334f": "Il backend WSL non è riuscito ad avviarsi",
@@ -54,26 +36,8 @@
     ["flag"],
     "` a ogni comando. Poi riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
   ],
-  "da633553704329ef": [
-    "Il servizio in background di Quack sta usando questa cartella T3 (PID ",
-    ["pid"],
-    ", porta ",
-    ["port"],
-    ", versione ",
-    ["version"],
-    "). Fermalo con `",
-    ["command"],
-    "` e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
-  ],
-  "8d2a42527fff502b": [
-    "Il servizio in background di Quack sta usando questa cartella T3 (PID ",
-    ["pid"],
-    ", porta ",
-    ["port"],
-    "). Fermalo con `",
-    ["command"],
-    "` e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."
-  ],
+  "da633553704329ef": ["Il servizio in background di Quack sta usando questa cartella T3 (PID ", ["pid"], ", porta ", ["port"], ", versione ", ["version"], "). Fermalo con `", ["command"], "` e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."],
+  "8d2a42527fff502b": ["Il servizio in background di Quack sta usando questa cartella T3 (PID ", ["pid"], ", porta ", ["port"], "). Fermalo con `", ["command"], "` e riapri Quack. Puoi anche impostare un T3CODE_HOME separato e collegarti al server in esecuzione."],
   "57a607f86f2e172e": [
     "Un altro server Quack (per esempio `t3 serve`, o uno avviato via SSH) sta usando questa home di T3 (PID ",
     ["pid"],
@@ -157,17 +121,7 @@
   "2a756fa33474e953": "Riavvia",
   "ff98238d55935e08": "Controllo aggiornamenti non riuscito",
   "fd5639b545281ae6": "Non è stato possibile cercare aggiornamenti.",
-  "e370358afa225f8f": [
-    "Questa build ",
-    ["build"],
-    " non può aggiornarsi da sola dal canale ",
-    ["saved"],
-    ". Rimetti il canale di aggiornamento su ",
-    ["build"],
-    ", oppure usa Rivedi accanto a Canale di aggiornamento per riprovare il passaggio a ",
-    ["saved"],
-    "."
-  ],
+  "e370358afa225f8f": ["Questa build ", ["build"], " non può aggiornarsi da sola dal canale ", ["saved"], ". Rimetti il canale di aggiornamento su ", ["build"], ", oppure usa Rivedi accanto a Canale di aggiornamento per riprovare il passaggio a ", ["saved"], "."],
   "1f5f812f6dfbddce": "Si è verificato un errore sconosciuto. Riprova più tardi.",
   "21f3082feec7a4a3": "Aggiornamenti non disponibili",
   "f50c240922fc42a6": "Gli aggiornamenti automatici non sono disponibili al momento.",
