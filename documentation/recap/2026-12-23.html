@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-23</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+        --warn: #b45309;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+          --warn: #f5a524;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      .warn {
+        color: var(--warn);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 23 dicembre 2026</h1>
+      <p class="sub">
+        Esito: <span class="ok">fatto, pubblicato su main</span>. Fatto in un worktree pulito,
+        perche' la cartella principale ha modifiche non salvate.
+      </p>
+      <h2>Numeri</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="n">1222</div>
+          <div class="l">commit di T3 entrati</div>
+        </div>
+        <div class="card">
+          <div class="n">92</div>
+          <div class="l">chiavi italiane web</div>
+        </div>
+        <div class="card">
+          <div class="n">172</div>
+          <div class="l">chiavi italiane mobile</div>
+        </div>
+        <div class="card">
+          <div class="n">0</div>
+          <div class="l">chiavi italiane desktop</div>
+        </div>
+        <div class="card">
+          <div class="n">36</div>
+          <div class="l">file in conflitto</div>
+        </div>
+      </div>
+      <p>
+        Controlli: <span class="ok">ok</span> (cataloghi, typecheck di shared, contracts, web,
+        server e mobile, check T3 per desktop, test di telemetria).
+      </p>
+      <h2>Novita' da T3</h2>
+      <p class="l">Nuove funzioni</p>
+      <ul>
+        <li>Link ai file nella chat si aprono in una finestra.</li>
+        <li>Doppio clic seleziona tutto il codice in linea.</li>
+        <li>Su mobile, tieni premuto Cmd o Ctrl per vedere i numeri di salto dei thread.</li>
+        <li>
+          Ogni client apre un thread salvato compresso; i thread salvati sul telefono occupano circa
+          un sesto dello spazio.
+        </li>
+        <li>
+          Impostazione Labs per cancellare le vecchie chiamate agli strumenti e ridurre il database.
+        </li>
+        <li>I criteri gestiti si possono caricare da un file remoto firmato.</li>
+        <li>Comando <code>t3 thread send --fresh</code> per ripartire con una sessione nuova.</li>
+      </ul>
+      <p class="l">Piu' veloce</p>
+      <ul>
+        <li>
+          Server: commit, apertura di una pull request, ricerca nei messaggi e ripresa dei thread
+          leggono molto meno dal disco e da git.
+        </li>
+        <li>Snooze di un thread non rilegge piu' tutta la cronologia.</li>
+        <li>
+          Client: i thread salvati si aprono senza ricontrollare ogni riga; foto e screenshot su
+          mobile pesano meno.
+        </li>
+      </ul>
+      <p class="l">Correzioni principali</p>
+      <ul>
+        <li>
+          Claude: i thread non si riavviano piu' tra un messaggio e l'altro, e le compattazioni
+          fallite non lasciano copie.
+        </li>
+        <li>Desktop: se il processo grafico si blocca, server e agenti restano vivi.</li>
+        <li>
+          Mobile: bozza illeggibile non blocca l'accesso a T3 Connect; Android mostra gli arresti
+          all'avvio in Diagnostica.
+        </li>
+        <li>
+          Web: incolla grandi con link tornano allegati; comandi con barra e lingue trovano le
+          parole anche senza accenti.
+        </li>
+      </ul>
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          22 cataloghi (web e mobile) uniti chiave per chiave, 2 <code>package.json</code> (export
+          di shared e client-runtime).
+        </li>
+        <li>
+          12 file di codice: lista thread mobile (T3 ha spostato la logica in client-runtime,
+          abbiamo rimesso anteprima e gesti Mail), ChatView e composer, pannello destro (Skills),
+          ClaudeAdapter, telemetria, tracce RPC.
+        </li>
+        <li>
+          Analytics: T3 ha introdotto i livelli. Il nostro spento di default ora e'
+          <code>DEFAULT_TELEMETRY_TIER = off</code>; adattati 3 test T3 che contavano su minimal.
+        </li>
+        <li>
+          Sistemati 3 file nostri per i nomi spostati (<code>formatRelativeTimeLabel</code>,
+          <code>threadHasUnseenCompletion</code>).
+        </li>
+      </ul>
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          Il merge e' molto grande (2850 file): vale una prova rapida dell'app prima del prossimo
+          rilascio, soprattutto lista thread mobile e impostazioni analytics.
+        </li>
+        <li>
+          Disco al 93% (7 GB liberi): tolto un vecchio worktree di sync; resta quello
+          <code>t3-60ef87fc</code> (5 GB) non ancora in main.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
