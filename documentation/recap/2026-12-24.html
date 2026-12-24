@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-24</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+        --ok: #12805c;
+        --warn: #b45309;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+          --ok: #3ecf9a;
+          --warn: #f5a524;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 20px 16px 40px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        margin: 26px 0 8px;
+        color: var(--accent);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      .n {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .l {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .ok {
+        color: var(--ok);
+        font-weight: 600;
+      }
+      .warn {
+        color: var(--warn);
+        font-weight: 600;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 24 dicembre 2026</h1>
+      <p class="sub">Esito: <span class="warn">fermato, non fatto</span>. Poco spazio sul disco del server.</p>
+      <h2>Numeri</h2>
+      <div class="grid">
+        <div class="card"><div class="n">4,7 GB</div><div class="l">liberi sul disco (soglia 5 GB)</div></div>
+        <div class="card"><div class="n">0</div><div class="l">commit di T3 entrati</div></div>
+        <div class="card"><div class="n">342</div><div class="l">commit di T3 in attesa</div></div>
+        <div class="card"><div class="n">0</div><div class="l">chiavi tradotte</div></div>
+      </div>
+      <h2>Cosa e' successo</h2>
+      <p>Il disco era al 96% con 4,1 GB liberi. Ho fatto la pulizia sicura (cache di build Docker, cache npm, file vecchi in /tmp): 4,7 GB, ancora sotto soglia. Un merge con install e controlli rischia di riempire il disco e fermare T3, quindi non ho toccato niente.</p>
+      <h2>Novita' da T3 in attesa</h2>
+      <ul>
+        <li>Nuove funzioni: suoni di OpenAI nei thread Codex, impostazioni applicate a tutti gli ambienti, comandi da terminale per chiudere e riaprire i thread, ordine dei commenti delle pull request ricordato.</li>
+        <li>Velocita': i terminali chiusi liberano memoria, fermare un thread o un sotto-agente non rilegge piu' tutta la cronologia.</li>
+        <li>Correzioni: circa 270 sistemate tra server, web e mobile.</li>
+      </ul>
+      <h2>Cosa abbiamo toccato noi</h2>
+      <p>Niente: nessun merge, nessun conflitto. Solo diario e questo recap.</p>
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>Liberare spazio sul VPS: progetti 36 GB (astronave 7,3 GB), worktree T3 11 GB, .local 5,8 GB, .cache 3,3 GB. Servono decisioni tue su cosa togliere.</li>
+        <li>Stasera il sync riparte da solo e fara' entrare tutti i 342 commit in una volta.</li>
+      </ul>
+    </main>
+  </body>
+</html>
