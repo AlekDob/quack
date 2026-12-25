@@ -9,34 +9,35 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ForgejoCheckout.test.ts` (206)
 - `ForgejoCli.ts` (963) — oxlint-disable-next-line effecttsgo/node-builtin-import -- fj storage paths use explicit Windows and POSIX lay
   nodeErrorCode L35-50 · describeFjRequestFailure L51-61 · ForgejoCliError L66-85 · ForgejoLoginSchema L87-95 · GT_ACCOUNT_FIELDS L96 · parseGtAccounts L109-112 · parseForgejoLogins L114-121 · ForgejoKeysSchema L123-132 · forgejoKeysPaths L136-171 · ForgejoRepositoryInput L173-179 · ForgejoRepository L181-186 · ForgejoApiInput L188-192 · ForgejoCli L194-222 · NO_DEFAULT_GT_SERVER L224-230 · defaultGtLogin L231-243 · gtAccountArgs L244-248 · parseForgejoRemote L250-274 · matchForgejoLogin L276-314 · make L321-960 · layer L962
-- `ForgejoIssueTracker.test.ts` (545)
-  answer L30-139 · tracker L141-167 · forgejoComment L168-179 · forge L195-544
-- `ForgejoIssueTracker.ts` (748) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
-  parseNumber L84-91 · CommentKey L92-95 · parseCommentsCursor L97-102 · parseIssuesCursor L115-121 · reasonFor L123-143 · permissions L144-159 · make L161-747
-- `ForgejoPullRequestProvider.test.ts` (330) — Forgejo answers a `state=closed` query with merged and closed-unmerged rows alike.
-- `ForgejoPullRequestProvider.ts` (890)
-  forgejoActionSummary L109-122 · make L124-889
-- `ForgejoSourceControlProvider.test.ts` (1774)
-- `ForgejoSourceControlProvider.ts` (730)
-  gtAuth L39-73 · discovery L75-111 · makeDiscovery L113-283 · repositoryNameFromRemoteUrl L285-292 · ForgejoPull L365 · UnfilteredPulls L371-377 · make L379-729
+- `ForgejoIssueTracker.test.ts` (707)
+  answer L32-141 · tracker L143-169 · forgejoComment L170-181 · forge L197-706
+- `ForgejoIssueTracker.ts` (792) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
+  parseNumber L86-93 · CommentKey L94-97 · parseCommentsCursor L99-104 · parseIssuesCursor L117-129 · reasonFor L131-151 · permissions L152-167 · make L169-791
+- `ForgejoPullRequestProvider.test.ts` (507) — Forgejo answers a `state=closed` query with merged and closed-unmerged rows alike.
+- `ForgejoPullRequestProvider.ts` (989)
+  forgejoActionSummaryFromPullRequest L115-129 · forgejoActionSummary L130-134 · make L136-988
+- `ForgejoSourceControlProvider.test.ts` (1844)
+- `ForgejoSourceControlProvider.ts` (745)
+  gtAuth L45-79 · discovery L81-117 · makeDiscovery L119-289 · repositoryNameFromRemoteUrl L291-298 · ForgejoPull L371 · UnfilteredPulls L377-383 · make L385-744
 - `driver.ts` (28)
   driver L23-27
 - `forgejoChangeRequestTemplate.test.ts` (63)
 - `forgejoChangeRequestTemplate.ts` (64) — Forgejo's Markdown lookup order also preserves Gitea's root, .gitea, .github order.
   ExecuteGit L15 · detect L17-63
-- `forgejoIssueJson.ts` (171) — Forgejo's issue shapes, beside the pull request ones they share users, labels and comments
-  ForgejoIssue L21-37 · ForgejoIssueRepository L39-45 · ForgejoTimelineEntry L46-68 · ForgejoIssueTemplate L70-78 · ForgejoIssueConfig L80-82 · toIsoUtc L84-86 · ISSUE_STATES L92 · forgejoIssue L94-109 · forgejoIssueComment L111-121 · forgejoIssueEvent L122-155 · forgejoIssueTemplate L156-170
-- `forgejoPullRequestJson.ts` (312)
-  ForgejoUser L17-21 · ForgejoLabel L22-27 · ForgejoRepository L28-38 · ForgejoPullRequest L45-72 · ForgejoTimelineEvent L73-78 · forgejoAutoMergeScheduled L79-88 · ForgejoComment L89-96 · ForgejoReview L97-106 · ForgejoReviewComment L107-115 · ForgejoCommit L116-127 · ForgejoStatus L128-135 · ForgejoReaction L136-139 · forgejoActor L141-147 · forgejoChangeRequest L149-175 · forgejoComment L177-191 · forgejoReview L193-211 · forgejoReviewThread L213-227 · forgejoCommit L229-244 · forgejoCheckStatus L245-259 · forgejoChecks L261-280 · FORGEJO_REACTIONS L282-291 · forgejoReactions L292-311
+- `forgejoIssueJson.ts` (190) — Forgejo's issue shapes, beside the pull request ones they share users, labels and comments
+  ForgejoIssue L21-37 · ForgejoIssueRepository L39-45 · ForgejoTimelineEntry L46-79 · ForgejoLinkedPull L80-87 · ForgejoIssueTemplate L89-97 · ForgejoIssueConfig L99-101 · toIsoUtc L103-105 · ISSUE_STATES L111 · forgejoIssue L113-128 · forgejoIssueComment L130-140 · forgejoIssueEvent L141-174 · forgejoIssueTemplate L175-189
+- `forgejoPullRequestJson.test.ts` (57)
+- `forgejoPullRequestJson.ts` (321)
+  ForgejoUser L17-21 · ForgejoLabel L22-27 · ForgejoRepository L28-38 · ForgejoPullRequest L45-73 · ForgejoTimelineEvent L74-79 · forgejoAutoMergeScheduled L80-89 · ForgejoComment L90-97 · ForgejoReview L98-107 · ForgejoReviewComment L108-116 · ForgejoCommit L117-131 · ForgejoStatus L132-139 · ForgejoReaction L140-143 · forgejoActor L145-151 · forgejoChangeRequest L153-181 · forgejoComment L183-197 · forgejoReview L199-217 · forgejoReviewThread L219-233 · forgejoCommit L235-253 · forgejoCheckStatus L254-268 · forgejoChecks L270-289 · FORGEJO_REACTIONS L291-300 · forgejoReactions L301-320
 - `forgejoPullRequests.test.ts` (51)
-- `forgejoPullRequests.ts` (67)
-  forgejoHeadBranch L20-30 · ForgejoPullRequestSchema L31-44 · toForgejoChangeRequest L45-66
-- `forgejoRequiredChecks.ts` (74) — The branch endpoint reports the governing protection rule with repository read access.
-  ForgejoBranchStatusChecks L5-12 · markRequiredForgejoChecks L41-73
+- `forgejoPullRequests.ts` (84) — Forgejo marks a draft by its title; these are its default `WORK_IN_PROGRESS_PREFIXES`.
+  FORGEJO_TITLE_MAX_BYTES L10 · isForgejoWipTitle L12 · addForgejoWipPrefix L14-15 · stripForgejoWipPrefix L17-18 · exceedsForgejoTitleByteLimit L20-21 · forgejoHeadBranch L37-47 · ForgejoPullRequestSchema L48-61 · toForgejoChangeRequest L62-83
+- `forgejoRequiredChecks.ts` (197) — The branch endpoint reports the governing protection rule with repository read access.
+  ForgejoBranchStatusChecks L5-8 · GlobNode L10-13 · GlobState L15-19 · markRequiredForgejoChecks L152-196
 
 ## packages/source-control-forgejo/src/shared/
-- `definition.test.ts` (79)
-- `definition.ts` (174)
-  isForgejoHost L32-39 · resolvedWebUrl L47-57 · changeRequestHost L58-70 · definition L72-173
+- `definition.test.ts` (113)
+- `definition.ts` (179)
+  isForgejoHost L34-41 · resolvedWebUrl L49-59 · changeRequestHost L60-72 · definition L74-178
 - `icon.ts` (14) — The view box starts at -6 to move the mark 6 units in, as the published artwork's group does.
   icon L4-13

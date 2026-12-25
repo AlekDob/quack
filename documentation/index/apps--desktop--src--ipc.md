@@ -7,16 +7,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/ipc/
 - `DesktopIpc.test.ts` (68)
-- `DesktopIpc.ts` (330)
-  DesktopIpcInvokeEvent L10-13 · DesktopIpcSyncEvent L15-17 · DesktopIpcSenderGuard L19 · DesktopIpcHandleListener L21-24 · DesktopIpcSyncListener L26 · DesktopIpcMain L28-33 · DesktopIpcRegistrationError L35-46 · DesktopIpcUnregistrationError L48-59 · DesktopIpcUntrustedSenderError L61-68 · DesktopIpcError L70-73 · DesktopIpcError L74 · DesktopIpcMethod L76-79 · DesktopSyncIpcMethod L81-85 · DesktopIpc L87-99 · make L100-183 · layer L185-200 · layerTest L202-206 · DesktopIpcMethodRegistration L208-234 · makeIpcMethod L236-276 · DesktopSyncIpcMethodRegistration L278-295 · makeSyncIpcMethod L297-329
-- `DesktopIpcHandlers.ts` (211)
-  installDesktopIpcHandlers L104-210
+- `DesktopIpc.ts` (324)
+  DesktopIpcInvokeEvent L10-13 · DesktopIpcSyncEvent L15-17 · DesktopIpcSenderGuard L19 · DesktopIpcHandleListener L21-24 · DesktopIpcSyncListener L26 · DesktopIpcMain L28-33 · DesktopIpcRegistrationError L35-46 · DesktopIpcUnregistrationError L48-59 · DesktopIpcUntrustedSenderError L61-68 · DesktopIpcMethod L70-73 · DesktopSyncIpcMethod L75-79 · DesktopIpc L81-93 · make L94-177 · layer L179-194 · layerTest L196-200 · DesktopIpcMethodRegistration L202-228 · makeIpcMethod L230-270 · DesktopSyncIpcMethodRegistration L272-289 · makeSyncIpcMethod L291-323
+- `DesktopIpcHandlers.ts` (213)
+  installDesktopIpcHandlers L105-212
 - `SshOnboardingClaims.test.ts` (67)
   openRenderer L9-66
 - `SshOnboardingClaims.ts` (83)
   Renderer L4 · Claim L6-9 · watchDocument L13-37 · track L39-50 · finish L52-61 · save L63-82
-- `channels.ts` (166)
-  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · CONTEXT_MENU_CHANNEL L7 · OPEN_EXTERNAL_CHANNEL L8 · READ_MEDIA_CHANNEL L9 · WRITE_CLIPBOARD_PNG_CHANNEL L10 · OPEN_SYSTEM_SETTINGS_CHANNEL L11 · PROBE_REMOTE_EDITORS_CHANNEL L12 · MENU_ACTION_CHANNEL L13 · PASTE_AS_TEXT_CHANNEL L14 · REVEAL_WINDOW_CHANNEL L15 · ALLOW_THREAD_POPOUT_CHANNEL L16 · REVEAL_THREAD_POPOUT_CHANNEL L17 · SNAP_SHOT_EVENT_CHANNEL L18 · WEB_LINK_OPEN_CHANNEL L19 · WEB_LINK_READY_CHANNEL L20 · QUIT_SHORTCUT_CHANNEL L21 · TRACKPAD_SCROLL_BEGIN_CHANNEL L22 · TRACKPAD_SCROLL_END_CHANNEL L23 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L24 · WINDOW_FULLSCREEN_STATE_CHANNEL L25 · SYNC_HTML_FULLSCREEN_CHANNEL L26 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L27 · DESKTOP_APP_ACTIVATION_COMPLETE_CHANNEL L28 · DESKTOP_APP_ACTIVATION_REQUEST_CHANNEL L29 · UPDATE_STATE_CHANNEL L30 · +124 more
+- `channels.ts` (169)
+  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · CONTEXT_MENU_CHANNEL L7 · OPEN_EXTERNAL_CHANNEL L8 · READ_MEDIA_CHANNEL L9 · TAKE_WSL_IMAGE_PASTE_CHANNEL L10 · WRITE_CLIPBOARD_PNG_CHANNEL L11 · OPEN_SYSTEM_SETTINGS_CHANNEL L12 · PROBE_REMOTE_EDITORS_CHANNEL L13 · MENU_ACTION_CHANNEL L14 · PASTE_AS_TEXT_CHANNEL L15 · REVEAL_WINDOW_CHANNEL L16 · ALLOW_THREAD_POPOUT_CHANNEL L17 · REVEAL_THREAD_POPOUT_CHANNEL L18 · SNAP_SHOT_EVENT_CHANNEL L19 · WEB_LINK_OPEN_CHANNEL L20 · WEB_LINK_READY_CHANNEL L21 · QUIT_SHORTCUT_CHANNEL L22 · SYSTEM_RESUME_CHANNEL L23 · TRACKPAD_SCROLL_BEGIN_CHANNEL L24 · TRACKPAD_SCROLL_END_CHANNEL L25 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L26 · WINDOW_FULLSCREEN_STATE_CHANNEL L27 · WINDOW_HIDDEN_STATE_CHANNEL L28 · SYNC_HTML_FULLSCREEN_CHANNEL L29 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L30 · +127 more
 
 ## apps/desktop/src/ipc/methods/
 - `appActivation.ts` (28)
@@ -58,10 +58,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   getUpdateState L14-22 · setUpdateChannel L24-35 · downloadUpdate L37-45 · installUpdate L47-58 · checkForUpdate L60-68
 - `webLinks.ts` (17)
   setReady L8-16
-- `window.test.ts` (519)
-- `window.ts` (759)
-  toWebSocketBaseUrl L77-81 · getDatabaseMigrationProgress L83-91 · isCustomFrontend L93-99 · restoreBundledFrontend L101-108 · chooseCustomFrontend L110-122 · getAppBranding L124-137 · installRelayTelemetryEnabled L138-160 · getSystemLocale L162-173 · getPrimaryPasteEnabled L175-182 · getPreferredSystemLanguages L184-191 · getWindowFullscreenState L193-201 · getLocalEnvironmentBootstraps L203-257 · extractWslDistroFromEnvironmentId L259-265 · getLocalEnvironmentBearerToken L267-277 · pickFolder L309-365 · toLocalBackendPath L367-383 · pickProjectFavicon L385-409 · setTheme L411-419 · showContextMenu L421-441 · openExternal L443-451 · MediaReadError L456-461 · readMedia L462-525 · writeClipboardPng L527-540 · openSystemSettings L542-559 · probeRemoteEditors L563-581 · pasteAsText L583-614 · revealWindow L616-632 · allowThreadPopout L634-641 · revealThreadPopout L643-650 · syncHtmlFullscreen L672-700 · +3 more
-- `wsl.test.ts` (162)
+- `window.test.ts` (522)
+- `window.ts` (776)
+  toWebSocketBaseUrl L78-82 · getDatabaseMigrationProgress L84-92 · isCustomFrontend L94-100 · restoreBundledFrontend L102-109 · chooseCustomFrontend L111-123 · getAppBranding L125-138 · installRelayTelemetryEnabled L139-161 · getSystemLocale L163-174 · getPrimaryPasteEnabled L176-183 · getPreferredSystemLanguages L185-192 · getWindowFullscreenState L194-202 · getLocalEnvironmentBootstraps L204-258 · extractWslDistroFromEnvironmentId L260-266 · getLocalEnvironmentBearerToken L268-278 · pickFolder L310-370 · toLocalBackendPath L372-388 · pickProjectFavicon L390-414 · setTheme L416-424 · showContextMenu L426-446 · openExternal L448-456 · MediaReadError L461-466 · readMedia L467-530 · takeWslImagePaste L532-542 · writeClipboardPng L544-557 · openSystemSettings L559-576 · probeRemoteEditors L580-598 · pasteAsText L600-631 · revealWindow L633-649 · allowThreadPopout L651-658 · revealThreadPopout L660-667 · +4 more
+- `wsl.test.ts` (190)
   layerWslBackend L31-39 · layerLifecycle L41-52
 - `wsl.ts` (112)
   getWslState L38-45 · setWslBackendEnabled L47-73 · setWslDistro L75-94 · setWslOnly L96-111

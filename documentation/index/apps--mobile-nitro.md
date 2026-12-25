@@ -6,6 +6,6 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/
-- `README.md` (154) — T3 Code on Nitro UI (trial)
-  Installing a cached build L76-97 · Building L99-126 · Running against a dev server on another machine L128-132 · Runtime traps L134-153
-- `vite.config.ts` (22) — Vitest reads and rewrites these caches while running otherwise unchanged tests.
+- `README.md` (153) — T3 Code on Nitro UI (trial)
+  Installing a cached build L76-97 · Building L99-125 · Running against a dev server on another machine L127-131 · Runtime traps L133-152
+- `vite.config.ts` (26) — Vitest reads and rewrites these caches while running otherwise unchanged tests.

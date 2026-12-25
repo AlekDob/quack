@@ -6,18 +6,28 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/android/app/
-- `build.gradle.kts` (43)
+- `build.gradle.kts` (55) — CI writes the Firebase config for published builds; without it, push stays off.
 
 ## apps/mobile-nitro/android/app/src/main/java/com/t3tools/nitrotrial/
 - `AgentActivityWidgetProvider.kt` (193)
   AgentActivityWidgetProvider L19-192
-- `MainActivity.kt` (115)
-  MainActivity L14-114
+- `HomeWidgetActionActivity.kt` (40) — Hands a widget button's prompt or task run to JS, then brings the app forward.
+  HomeWidgetActionActivity L15-39
+- `HomeWidgetConfigureActivity.kt` (103) — Lets the user pick which agent-made widget a placed Home Screen widget shows.
+  HomeWidgetConfigureActivity L14-102
+- `HomeWidgetEditReceiver.kt` (127) — Records a tap on a toggleable list item or a counter until the app syncs it to the server.
+  HomeWidgetEditReceiver L14-126
+- `HomeWidgetPinnedReceiver.kt` (25) — Gives a widget the app asked the launcher to place the agent widget it was placed for. Pinned
+  HomeWidgetPinnedReceiver L13-24
+- `HomeWidgetProvider.kt` (473)
+  HomeWidgetProvider L22-472
+- `MainActivity.kt` (119)
+  MainActivity L15-118
 - `SubscriptionUsageWidgetProvider.kt` (203)
   SubscriptionUsageWidgetProvider L20-202
-- `T3WidgetExpiryReceiver.kt` (74) — Refreshes Android widgets when a snapshot's expiry deadline arrives while the app is closed.
-  T3WidgetExpiryReceiver L10-73
+- `T3WidgetExpiryReceiver.kt` (75) — Refreshes Android widgets when a snapshot's expiry deadline arrives while the app is closed.
+  T3WidgetExpiryReceiver L10-74
 
 ## apps/mobile-nitro/android/
-- `build.gradle.kts` (6)
+- `build.gradle.kts` (17) — For T3Clerk's clerk-android UI; Compose's compiler plugin must match the Kotlin version.
 - `settings.gradle.kts` (29)

@@ -41,8 +41,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `no-layout-command-approval-writes.test.ts` (36)
 - `no-layout-command-approval-writes.ts` (40)
 - `no-low-value-comments.ts` (141) — `regression: #123` and `quarantine: #123` test markers exist to carry the number.
-- `no-manual-effect-runtime-in-tests.test.ts` (92)
-- `no-manual-effect-runtime-in-tests.ts` (98)
+- `no-manual-effect-runtime-in-tests.test.ts` (61)
+- `no-manual-effect-runtime-in-tests.ts` (67)
 - `no-manual-memo.test.ts` (46)
 - `no-manual-memo.ts` (84) — use no memo" and "use no forget" skip a component the compiler would bail on,
   manualMemoHookName L18-83
@@ -51,8 +51,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   propertyKey L18-22 · staticString L24-65
 - `no-mobile-uniwind-theme-escape-hatches.test.ts` (134)
 - `no-mobile-uniwind-theme-escape-hatches.ts` (213)
-- `no-mock-soup-in-tests.test.ts` (122)
-- `no-mock-soup-in-tests.ts` (97)
+- `no-mock-soup-in-tests.test.ts` (353)
+- `no-mock-soup-in-tests.ts` (495)
 - `no-native-title-tooltip.test.ts` (38)
 - `no-native-title-tooltip.ts` (40) — On these elements the title attribute names the embedded content for
 - `no-outset-state-indicators.ts` (121)
@@ -81,9 +81,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `no-unreasoned-state-sync.test.ts` (47)
   Panel L16-29
 - `no-unreasoned-state-sync.ts` (63)
-- `no-unscoped-has.test.ts` (110) — oxlint-disable t3code/no-unscoped-has -- the fixtures are invalid on purpose
-- `no-unscoped-has.ts` (169) — A class, id, attribute, or leading tag narrows a compound. Negated ones don't,
-  variantGroups L18-35 · closingParen L37-44 · isWrapperSubject L46-63 · hasCompounds L65-97 · withoutNegations L99-116 · findUnscopedHasVariants L118-168
+- `no-unscoped-has.test.ts` (124) — oxlint-disable t3code/no-unscoped-has -- the fixtures are invalid on purpose
+- `no-unscoped-has.ts` (220) — A class, id, attribute, or leading tag narrows a compound. Negated ones don't,
+  variantGroups L23-45 · closingParen L47-54 · isWrapperSubject L56-73 · hasCompounds L75-107 · withoutNegations L109-126 · findUnscopedHasVariants L128-151 · siblingCompounds L152-166 · hasArguments L168-172 · findNegatedPositionVariants L174-219
 - `no-untranslated-copy.ts` (455) — Props and object keys whose string values users read.
 - `no-wall-clock-in-tests.test.ts` (48)
 - `no-wall-clock-in-tests.ts` (108)
@@ -106,5 +106,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `require-suppression-reason.ts` (73)
 
 ## oxlint-plugin-t3code/test/
-- `utils.ts` (177) — oxlint is only a transitive dependency (via vite-plus), so its bin placement
-  OxlintFixtureFailure L20-27 · OxlintFixtureExpectedFailure L31-38 · RuleHarness L42-59 · RuleHarnessOptions L61-64 · createOxlintRuleHarness L91-176
+- `utils.ts` (421) — oxlint is only a transitive dependency (via vite-plus), so its bin placement
+  OxlintFixtureFailure L21-28 · OxlintHarnessFailure L32-40 · OxlintFixtureExpectedFailure L42-49 · OxlintJsonDiagnostic L59 · RuleHarness L71-91 · RuleHarnessOptions L93-96 · BatchFixtureCase L98-103 · BatchCaseResult L105-109 · BatchError L111-115 · BatchOutcome L117-119 · BatchState L121-126 · createOxlintRuleHarness L348-420

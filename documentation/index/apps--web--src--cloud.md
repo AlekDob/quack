@@ -13,12 +13,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   resolveConnectCliOAuthClientId L12-14 · hasConnectCliAuthConfig L16-20 · connectCliAuthRoutesEnabled L22-24 · buildConnectCliClerkAuthorizeUrl L26-42 · connectCliSignInRedirectUrl L43-48
 - `connectOnboarding.ts` (15) — Sign-out clears environments, so the wizard opt-out must persist separately.
   CONNECT_ONBOARDING_OPT_OUT_STORAGE_KEY L4 · ConnectOnboardingOptOutSchema L6-8 · ConnectOnboardingOptOutState L10 · EMPTY_CONNECT_ONBOARDING_OPT_OUT_STATE L12-14
-- `dpop.ts` (168)
-  BrowserDpopKey L12-16 · BrowserDpopError L18-21 · layer L31-33 · dpopError L35-37 · openDpopDatabase L39-56 · readStoredBrowserDpopKey L58-81 · writeStoredBrowserDpopKey L83-104 · loadOrCreateProofKey L145-167
+- `dpop.ts` (170)
+  BrowserDpopKey L12-16 · BrowserDpopError L18-22 · layer L32-34 · dpopError L36-41 · openDpopDatabase L43-58 · readStoredBrowserDpopKey L60-83 · writeStoredBrowserDpopKey L85-106 · loadOrCreateProofKey L147-169
 - `linkEnvironment.test.ts` (244)
   layerRelay L66-75 · layerRegistry L77-171 · layerServices L173-175 · withServices L177-243
-- `linkEnvironment.ts` (500)
-  relayUrl L37-39 · CloudEnvironmentLinkError L41-48 · isCloudEnvironmentLinkError L50 · decodedRelayClientError L129-140 · findEnvironmentCloudApiError L142-152 · EnvironmentFailureCopy L153-156 · endpointOrigin L168-174 · ensureLinkedEnvironmentMatches L179-195 · CloudLinkTarget L197-199 · CloudLinkState L201-203 · ConnectedEnvironmentHttpRequest L206-210 · CloudLinkServices L261 · readCloudLinkState L263-284 · checkCloudReachability L285-304 · updateCloudPreferences L306-331 · unlinkEnvironmentFromCloud L333-378 · CloudLinkMode L380 · linkEnvironmentToCloud L384-499
+- `linkEnvironment.ts` (513)
+  relayUrl L37-39 · CloudEnvironmentLinkError L41-49 · isCloudEnvironmentLinkError L51 · decodedRelayClientError L131-142 · findEnvironmentCloudApiError L144-154 · EnvironmentFailureCopy L155-158 · endpointOrigin L170-176 · ensureLinkedEnvironmentMatches L181-200 · CloudLinkTarget L202-204 · CloudLinkState L206-208 · ConnectedEnvironmentHttpRequest L211-215 · CloudLinkServices L266 · readCloudLinkState L268-289 · checkCloudReachability L290-309 · updateCloudPreferences L311-336 · unlinkEnvironmentFromCloud L338-385 · CloudLinkMode L387 · linkEnvironmentToCloud L391-512
 - `linkEnvironmentAtoms.ts` (62)
   linkEnvironment L23-32 · unlinkEnvironment L34-40 · updateEnvironmentPreferences L42-51 · checkReachability L53-56 · readLinkState L58-61
 - `managedAuth.test.ts` (48)
@@ -26,22 +26,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   deactivateManagedRelayAuthentication L21-23 · activateManagedRelayAuthentication L25-33 · ClerkInstance L35 · clerkTokenReader L37-42 · cleanUpManagedRelayAccount L43-57 · ManagedRelayAuthProvider L67-74
 - `managedRelayLayer.ts` (16)
   layer L12-15
-- `managedRelayState.ts` (234)
-  deregisterManagedRelayEnvironmentCommand L50-62 · createManagedRelayT3ChatLinkRequestCommand L69-78 · unlinkManagedRelayT3ChatCommand L80-86 · decideManagedRelayHostRequestCommand L88-94 · useManagedRelayHostRequests L101-111 · useManagedRelayT3ChatLink L117-131 · useManagedRelayEnvironments L141-160 · useManagedRelayDevices L162-181 · ManagedTunnelUpgrade L182-184 · managedTunnelCap L185-205 · refreshManagedTunnelUsage L206-213 · useManagedTunnelUsage L214-233
+- `managedRelayState.ts` (310)
+  deregisterManagedRelayEnvironmentCommand L62-74 · createManagedRelayT3ChatLinkRequestCommand L81-90 · unlinkManagedRelayT3ChatCommand L92-98 · updateNotice L109-111 · mute L113-121 · useHostRequestNotice L129-148 · decideManagedRelayHostRequestCommand L150-170 · useManagedRelayHostRequests L177-187 · useManagedRelayT3ChatLink L193-207 · useManagedRelayEnvironments L217-236 · useManagedRelayDevices L238-257 · ManagedTunnelUpgrade L258-260 · managedTunnelCap L261-281 · refreshManagedTunnelUsage L282-289 · useManagedTunnelUsage L290-309
 - `publicConfig.test.ts` (80)
-- `publicConfig.ts` (145)
-  CloudPublicConfigMissingError L10-19 · CloudPublicConfig L21-30 · trimNonEmpty L32-34 · normalizeSecureUrl L36-43 · resolveConnectConfig L45-56 · resolveCloudPublicConfig L58-74 · setServerRelayTelemetry L79-81 · relayTelemetryEnabled L83-90 · resolveRelayTracingConfig L92-105 · hasCloudPublicConfig L107-136 · resolveRelayClerkTokenOptions L138-144
+- `publicConfig.ts` (174)
+  CloudPublicConfigMissingError L12-21 · CloudPublicConfig L23-32 · trimNonEmpty L34-36 · normalizeSecureUrl L38-45 · resolveConnectConfig L47-58 · resolveCloudPublicConfig L60-76 · relayTracingConsent L85-90 · setServerRelayTelemetry L92-95 · setClientTelemetryTier L97-100 · getClientTelemetryTier L102-104 · setClientLabsReader L106-109 · getClientLabs L110 · relayTelemetryEnabled L112-119 · resolveRelayTracingConfig L121-134 · hasCloudPublicConfig L136-165 · resolveRelayClerkTokenOptions L167-173
 - `relayClientInstallDialog.ts` (120)
   RelayClientInstallConfirmationConflictError L8-20 · RelayClientInstallDialogState L22-39 · publish L46-51 · readRelayClientInstallDialogState L53-55 · subscribeRelayClientInstallDialog L57-62 · requestRelayClientInstallConfirmation L64-83 · respondToRelayClientInstallConfirmation L85-98 · reportRelayClientInstallProgress L100-105 · finishRelayClientInstall L107-113 · completeRelayClientInstallDialogClose L115-119
-- `relayFailureReason.ts` (29) — One short line for an error toast saying why a T3 Connect request failed.
-  relayFailureReason L11-28
+- `relayFailureReason.ts` (27) — One short line for an error toast saying why a T3 Connect request failed.
+  relayFailureReason L9-26
 - `t3ConnectState.test.ts` (65)
   linkState L6-64
 - `t3ConnectState.ts` (83) — Require managed discovery: stale tunnel config after a publish-only switch causes endpoint_provider_not_manage
   isManagedTunnelActive L9-24 · cloudChangeReplacesLink L25-38 · t3ConnectMcpUrl L46-61 · T3ConnectTurnOn L62-70 · resolveT3ConnectTurnOn L71-82
 - `useCloudLinkController.browser.test.tsx` (234)
   Controller L112 · ControllerProbe L114-120 · mountController L122-143 · expectNoMutations L145-149 · setup L151-233
-- `useCloudLinkController.ts` (267)
-  CloudLinkDesiredState L37-41 · tunnelLimitFromLinkFailure L47-54 · useCloudLinkController L56-266
+- `useCloudLinkController.ts` (268)
+  CloudLinkDesiredState L37-41 · tunnelLimitFromLinkFailure L47-54 · useCloudLinkController L56-267
 - `useT3ConnectTurnOn.ts` (30) — Whether this client can turn on T3 Connect for `environmentId`, and if not, why.
   useT3ConnectTurnOn L15-29

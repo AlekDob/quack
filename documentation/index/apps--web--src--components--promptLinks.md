@@ -6,18 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/promptLinks/
-- `HostedPromptLinkLanding.tsx` (217)
-  LinkSummary L30-35 · summarize L37-102 · useHostedPromptLinkLanding L104-132 · HostedPromptLinkLanding L134-216
-- `NewThreadLinkView.tsx` (476)
-  LinkState L58-66 · LinkLaunch L68-74 · PullRequestThreadLookup L78-85 · NewThreadLinkView L108-405 · PullRequestLinkCheckout L406-452 · LinkPage L454-475
+- `HostedPromptLinkLanding.tsx` (239)
+  Opener L29 · LinkSummary L31-36 · summarize L38-103 · useHostedPromptLinkLanding L105-131 · HostedPromptLinkLanding L133-238
+- `NewThreadLinkView.tsx` (483)
+  LinkState L62-70 · LinkLaunch L72-78 · PullRequestThreadLookup L82-89 · NewThreadLinkView L112-411 · PullRequestLinkCheckout L412-459 · LinkPage L461-482
 - `ThreadLinkPrompt.tsx` (56)
-  ThreadLinkPrompt L17-55
+  ThreadLinkPrompt L16-55
 - `copyPromptLink.test.ts` (59)
 - `copyPromptLink.ts` (96)
-  promptLinkFor L32-44 · promptLinkRepositoryOf L46-53 · composerPromptLink L55-81 · copyPromptLink L83-95
-- `linkedPrompt.test.ts` (61)
-  preparingImage L23-60
-- `linkedPrompt.ts` (80)
-  warnAboutHiddenCharacters L17-33 · placeLinkedPrompt L35-79
+  promptLinkFor L31-43 · promptLinkRepositoryOf L45-52 · composerPromptLink L54-80 · copyPromptLink L82-95
+- `linkedPrompt.test.ts` (88)
+  preparingImage L26-29 · attachDraft L31-37 · seedPendingKey L39-48 · expectReplaceDraft L50-87
+- `linkedPrompt.ts` (84)
+  warnAboutHiddenCharacters L17-33 · placeLinkedPrompt L35-83
 - `useRawLocationSearch.ts` (23) — The router's searchStr and href have already parsed and reserialized JSON values (`prompt=123`,
   useRawLocation L6-14 · useRawLocationSearch L16-18 · useRawLocationHref L20-22

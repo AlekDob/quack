@@ -9,7 +9,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DuckAvatar.tsx` (24) — The duck the person picked, as a plain image.
   DuckAvatarSize L9-11 · DuckAvatar L12-23
 - `DuckBrainEditor.tsx` (197)
-  BrainEditorProps L16-25 · useBrainEditor L26-47 · BrainEditorState L49 · BrainTextEditor L51-66 · EditorActions L68-92 · ShortMemoryCounter L95-104 · ConflictNotice L106-121 · NoticeButton L123-131 · VersionsMenu L132-156 · VersionItems L158-186 · useVersionLabel L187-196
+  BrainEditorProps L15-24 · useBrainEditor L25-47 · BrainEditorState L49 · BrainTextEditor L51-66 · EditorActions L68-92 · ShortMemoryCounter L95-104 · ConflictNotice L106-121 · NoticeButton L123-131 · VersionsMenu L132-156 · VersionItems L158-186 · useVersionLabel L187-196
 - `DuckBrainEditors.tsx` (307)
   BrainEditorSkeleton L24-34 · useBrainFileContents L35-49 · BrainFileSection L51-81 · ReadFailed L83-89 · SkillList L91-93 · useSkillFiles L94-107 · SkillsSection L109-122 · SkillsSkeleton L124-131 · SkillsBody L133-150 · NoSkills L152-158 · SkillRows L160-171 · UnreadableSkills L173-184 · ReadError L185-192 · RetryButton L194-200 · SkillRow L202-234 · Chevron L236-244 · ArchiveView L245-265 · ArchiveContents L267-279 · ArchiveSkeleton L281-288 · ArchiveFiles L290-306
 - `DuckCustomizer.tsx` (115)

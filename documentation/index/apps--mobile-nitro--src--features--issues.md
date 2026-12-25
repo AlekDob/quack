@@ -10,14 +10,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueCandidate L13-19 · CandidateRow L21-73 · IssueCandidatesScreen L74-194
 - `IssueEditScreen.tsx` (141)
   focusOnMount L21-25 · IssueEditScreen L26-140
-- `IssueFilterSearchScreen.tsx` (102)
-  IssueFilterSearchScreen L25-101
-- `IssuePickerScreens.tsx` (146)
-  LabelDot L24-34 · IssueLabelsScreen L35-84 · IssueAssigneesScreen L85-145
-- `IssueScreen.tsx` (1059)
-  IssueAccess L63 · Rows L65-84 · useIssueContext L92-96 · Avatar L98-105 · SectionHeading L107-116 · SmallChip L117-142 · StateControl L144-185 · Identity L187-271 · ErrorRow L273-280 · Bar L282-299 · LoadingRow L300-324 · IssueSkeleton L325-336 · Reactions L338-369 · Description L371-390 · LinkCard L392-420 · LinkedPullRequests L422-460 · LinkedThreads L461-513 · LinkedThreadsRow L514-523 · WorkflowRunsRow L524-538 · Heading L540-546 · OlderRow L548-560 · EmptyRow L562-570 · CommentRow L572-609 · EventRow L611-671 · IssueDetailsInspectorPane L708-739 · IssueScreen L741-745 · IssueRoute L747-1058
-- `IssuesScreen.tsx` (688)
-  Rows L72-83 · IssueRow L107-158 · MoreRow L162-172 · issueListModel L188-273 · IssuesScreen L285-687
+- `IssueFilterSearchScreen.tsx` (104)
+  IssueFilterSearchScreen L26-103
+- `IssuePickerScreens.tsx` (147)
+  LabelDot L25-35 · IssueLabelsScreen L36-85 · IssueAssigneesScreen L86-146
+- `IssueScreen.tsx` (1069)
+  IssueAccess L70 · Rows L72-91 · useIssueContext L99-103 · Avatar L105-112 · SectionHeading L114-123 · SmallChip L124-149 · StateControl L151-192 · Identity L194-281 · ErrorRow L283-290 · Bar L292-309 · LoadingRow L310-334 · IssueSkeleton L335-346 · Reactions L348-379 · Description L381-400 · LinkCard L402-430 · LinkedPullRequests L432-470 · LinkedThreads L471-523 · LinkedThreadsRow L524-533 · WorkflowRunsRow L534-544 · Heading L546-552 · OlderRow L554-566 · EmptyRow L568-576 · CommentRow L578-615 · EventRow L617-678 · IssueDetailsInspectorPane L715-746 · IssueScreen L748-752 · IssueRoute L754-1068
+- `IssuesScreen.tsx` (693)
+  Rows L74-85 · IssueRow L109-160 · MoreRow L164-174 · issueListModel L190-276 · IssuesScreen L288-692
 - `issueAccess.ts` (90)
   IssueParams L20 · issueTarget L22-33 · issueIdentity L34-38 · issueParamsKey L39-47 · useIssueConnected L49-57 · useIssueAccess L58-74 · refreshIssueLists L75-80 · issueLabelPicksFamily L83-85 · issueAssigneePicksFamily L87-89
 - `issueListFilters.ts` (9) — Shared by the issue list and the screens that search a tracker for a label or person.

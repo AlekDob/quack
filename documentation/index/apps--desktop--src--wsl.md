@@ -6,17 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/wsl/
-- `DesktopWslBackend.test.ts` (203)
+- `DesktopWslBackend.test.ts` (218)
   makeStubInstance L20-35
-- `DesktopWslBackend.ts` (219)
-  WSL_INSTANCE_ID_PREFIX L18 · DesktopWslBackend L22-31 · layer L59-218
-- `DesktopWslEnvironment.test.ts` (380) — oxlint-disable effecttsgo/node-builtin-import -- the executed suite runs the generated install script through 
-- `DesktopWslEnvironment.ts` (1358)
-  EnsureWslNodePtyOptions L37-40 · WslRuntimeArchive L42-46 · PrepareWslRuntimeResult L48-56 · EnsureWslNodePtyResult L58-70 · ProbeWslRuntimeResult L72-81 · DesktopWslDistroListError L83-90 · DesktopWslEnvironment L94-127 · ShellResult L146-151 · buildWslRuntimeInstallScript L280-382 · buildWslRuntimePruneScript L385-433 · parseWslRuntimeRoot L443-444 · buildWslRuntimeProbeScript L491-492 · ToolchainReport L514-517 · parseResolvedPath L555-563 · WslRuntimeInstallOutcome L796-798 · windowsToWslPathImpl L1016-1049 · makeIsAvailable L1161-1186 · DesktopWslEnvironmentTestStub L1188-1211 · layerTest L1213-1273 · layer L1275-1357
+- `DesktopWslBackend.ts` (222)
+  WSL_INSTANCE_ID_PREFIX L18 · DesktopWslBackend L22-31 · layer L59-221
+- `DesktopWslEnvironment.test.ts` (489) — oxlint-disable effecttsgo/node-builtin-import -- the executed suite runs the generated install script through 
+- `DesktopWslEnvironment.ts` (1453)
+  EnsureWslNodePtyOptions L37-40 · WslRuntimeArchive L42-46 · PrepareWslRuntimeResult L48-56 · EnsureWslNodePtyResult L58-70 · ProbeWslRuntimeResult L72-81 · DesktopWslDistroListError L83-90 · DesktopWslEnvironment L94-131 · ShellResult L150-155 · WSL_RUNTIME_CURRENT_LINK L276 · buildWslRuntimeInstallScript L286-394 · buildWslRuntimePruneScript L397-445 · parseWslRuntimeRoot L455-456 · buildWslRuntimeProbeScript L503-504 · ToolchainReport L526-529 · parseResolvedPath L567-575 · WslRuntimeInstallOutcome L808-810 · windowsToWslPathImpl L1028-1061 · KoffiModule L1149 · WslServiceRegistryReader L1151 · makeWslServiceRegistryReader L1153-1197 · WslServiceRegistry L1198-1201 · makeIsAvailable L1250-1275 · DesktopWslEnvironmentTestStub L1277-1302 · layerTest L1304-1367 · layer L1369-1452
 - `DesktopWslServerTree.test.ts` (141) — Electron's asar-aware fs accepts a plain server.asar directory under Node for extraction checks.
-- `DesktopWslServerTree.ts` (219) — WSL's plain Node cannot read server.asar. Electron's patched fs also reads its unpacked native siblings.
-  WslServerTreeResult L13-15 · DesktopWslServerTreeExtractError L24-34 · DesktopWslServerTree L36-42 · CopyTreeEntry L64-67 · make L97-199 · layer L201 · DesktopWslServerTreeTestStub L203-206 · layerTest L208-218
-- `wslPathParsing.test.ts` (49)
-  makeUtf16LeBuffer L5-48
-- `wslPathParsing.ts` (121) — Literal spaces only; \s would accept controls and corrupt UNC distro paths.
-  WslDistro L1-5 · WslConfig L7-12 · parseWslDistroList L15-41 · extractDistroFromUncPath L42-47 · wslUncPathToLinuxPath L49-60 · resolveWslHomeUncPath L62-65 · resolveWslPickFolderDefaultPath L67-116 · isValidDistroName L118-120
+- `DesktopWslServerTree.ts` (222) — WSL's plain Node cannot read server.asar. Electron's patched fs also reads its unpacked native siblings.
+  WslServerTreeResult L14-16 · DesktopWslServerTreeExtractError L25-35 · DesktopWslServerTree L37-43 · CopyTreeEntry L65-69 · make L100-202 · layer L204 · DesktopWslServerTreeTestStub L206-209 · layerTest L211-221
+- `wslCliCommand.ts` (157)
+  WslCliCommandAction L4 · WslCliCommandReport L6-12 · buildWslCliCommandScript L37-136 · parseWslCliCommandReport L138-156
+- `wslPathParsing.test.ts` (55)
+  makeUtf16LeBuffer L5-54
+- `wslPathParsing.ts` (124) — Literal spaces only; \s would accept controls and corrupt UNC distro paths.
+  WslDistro L1-5 · WslConfig L7-12 · parseWslDistroList L15-41 · extractDistroFromUncPath L42-49 · wslUncPathToLinuxPath L50-63 · resolveWslHomeUncPath L65-68 · resolveWslPickFolderDefaultPath L70-119 · isValidDistroName L121-123

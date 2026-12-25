@@ -9,5 +9,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `intentCatalog.test.ts` (27)
 - `intentCatalog.ts` (124) — Matches ios/T3Intents/T3IntentCatalog.swift.
   IntentCatalog L8-36 · IntentCatalogSource L41-55 · buildIntentCatalog L57-123
-- `intentsRuntime.ts` (260)
-  ThreadRef L28 · IntentRequest L74 · Reply L85-90 · waitForValue L91-106 · perform L118-221 · installAppIntents L222-259
+- `intentsRuntime.ts` (261)
+  ThreadRef L28 · IntentRequest L74 · Reply L85-90 · waitForValue L91-106 · perform L118-222 · installAppIntents L223-260

@@ -20,10 +20,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/modules/t3-composer-editor/android/src/main/java/expo/modules/t3composereditor/
 - `T3ChipIcons.kt` (61)
   T3ChipIcons L12-60
-- `T3ComposerEditorModule.kt` (245) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
-  T3ComposerClipboard L11-133 · T3ComposerEditorModule L135-244
-- `T3ComposerEditorView.kt` (1097)
-  T3ComposerEditorView L50-562 · singleLineContentWidth L563-564 · Int L566 · Context L568-571 · ComposerToken L573-583 · ComposerChipSpan L585-623 · parseTokens L625-643 · SelectionAwareEditText L645-1048 · HintPillSpan L1049-1096
+- `T3ComposerEditorModule.kt` (248) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
+  T3ComposerClipboard L11-133 · T3ComposerEditorModule L135-247
+- `T3ComposerEditorView.kt` (1139)
+  T3ComposerEditorView L52-582 · singleLineContentWidth L583-584 · Int L586 · Context L588-591 · ComposerToken L593-603 · ComposerChipSpan L605-643 · parseTokens L645-663 · SelectionAwareEditText L665-1090 · HintPillSpan L1091-1138
 - `T3ContextChip.kt` (117)
   T3ContextChip L16-116
 
@@ -36,16 +36,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerPlaceholderTest L17-68
 - `ComposerSubmitTest.kt` (112)
   ComposerSubmitTest L18-111
+- `ComposerTouchTest.kt` (87)
+  ComposerTouchTest L24-86
 
 ## apps/mobile/modules/t3-composer-editor/ios/
 - `T3ComposerEditorModule.swift` (202) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
   T3ComposerClipboard L4-95 · T3ComposerEditorModule L96-201
-- `T3ComposerEditorView.swift` (1559)
-  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-37 · ComposerThemePayload L39-42 · ComposerEnterBehavior L44-47 · ComposerTextAttachment L49-64 · ComposerContextAccessibilityElement L66-75 · ComposerBackGestureBlocker L76-107 · ComposerTextView L109-527 · T3ComposerEditorView L529-1508 · UIColor L1510-1540 · composerHintPill L1541-1558
+- `T3ComposerEditorView.swift` (1652)
+  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-38 · ComposerThemePayload L40-43 · ComposerEnterBehavior L45-48 · ComposerTextAttachment L50-65 · ComposerContextAccessibilityElement L67-76 · ComposerBackGestureBlocker L77-108 · ComposerTextView L110-602 · T3ComposerEditorView L604-1601 · UIColor L1603-1633 · composerHintPill L1634-1651
 
 ## apps/mobile/modules/t3-composer-editor/tests/ios/
-- `main.swift` (329)
-  check L4-9 · T3ComposerEditorView L11-17 · document L19-29 · replace L31-37 · mention L39-41 · makeEditor L43-189 · ImmediateImageProvider L219-237 · interceptedPaste L255-265
+- `main.swift` (345)
+  check L4-9 · T3ComposerEditorView L11-17 · document L19-30 · replace L32-38 · mention L40-42 · makeEditor L44-205 · ImmediateImageProvider L235-253 · interceptedPaste L271-281
 
 ## apps/mobile/modules/t3-composer-editor/tests/
 - `run-ios.sh` (38) — Compile the real editor view; only the Expo bridge and clipboard are stubbed.
@@ -119,14 +121,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3DpopKeys L18-115
 - `T3FoldPostureModule.kt` (130)
   T3FoldPostureModule L21-34 · T3FoldPostureView L35-129
-- `T3KeyboardCommandsModule.kt` (50)
-  T3KeyboardCommandsModule L11-22 · T3KeyboardCommandsView L24-49
-- `T3NativeControlsModule.kt` (210)
-  T3NativeControlsModule L24-146 · isConsumableLaunchIntent L150-174 · saveToMediaLibrary L175-209
+- `T3KeyboardCommandsModule.kt` (150)
+  T3KeyboardCommandsModule L12-23 · T3KeyboardCommandsView L25-100 · JumpModifierTracker L101-135 · KeyCaptureCallback L136-149
+- `T3NativeControlsModule.kt` (224)
+  T3NativeControlsModule L27-160 · isConsumableLaunchIntent L164-188 · saveToMediaLibrary L189-223
 - `T3SecretInputModule.kt` (180)
   T3SecretInputModule L25-63 · T3SecretInputView L64-179
-- `T3WorkspaceNavigationModule.kt` (462)
-  T3WorkspaceNavigationModule L67-127 · T3WorkspaceNavigationView L128-461
+- `T3WorkspaceNavigationModule.kt` (474)
+  T3WorkspaceNavigationModule L69-129 · T3WorkspaceNavigationView L130-473
 
 ## apps/mobile/modules/t3-native-controls/android/src/test/java/expo/modules/t3nativecontrols/
 - `T3DpopKeysTest.kt` (67)
@@ -139,14 +141,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3DpopKeys L5-20
 - `T3FrostedCutoutView.swift` (50) — One continuous blur with a rounded-rect hole, horizontally centered. A
   T3FrostedCutoutView L6-49
-- `T3KeyboardCommandsModule.swift` (183)
-  T3KeyboardCommandsModule L4-15 · T3KeyboardCommandsView L17-172 · UIView L174-182
+- `T3KeyboardCommandsModule.swift` (274)
+  T3KeyboardCommandsModule L4-15 · T3KeyboardCommandsView L17-186 · UIView L188-199 · T3JumpModifierMonitor L200-265 · UIApplication L267-273
 - `T3LayoutMetricsView.swift` (114) — Reports geometry in the observing view's coordinate space, including system
   T3LayoutMetricsView L6-113
 - `T3MenuDismissTouchGate.swift` (76) — UIKit menu-dismiss taps still reach RN's surface handler (react-native#58983).
   T3MenuDismissTouchGate L7-59 · T3MenuDismissTouchGateSubscriber L61-75
-- `T3NativeControlsModule.swift` (406) — The last file preview that closed. Written on main, read synchronously from JS.
-  T3NativeControlsModule L10-405
+- `T3NativeControlsModule.swift` (415) — The last file preview that closed. Written on main, read synchronously from JS.
+  T3NativeControlsModule L10-414
 - `T3NativeFilePresentation.swift` (273)
   FilePreviewItem L6-9 · FilePreviewController L11-28 · T3NativeFilePresentation L32-272
 - `T3NativeImageViewer.swift` (953) — Full-screen image gallery modelled on Messages. It opens at once from the tapped thumbnail's
@@ -159,8 +161,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3ScrollEdgeBleedView L10-194
 - `T3SegmentedControlView.swift` (62)
   T3SegmentedControlView L4-61
-- `T3SidebarTabBarView.swift` (183) — iOS 26.6 doesn't copy item identifiers onto its tab buttons; the bar holds no other controls.
-  WorkspaceTabBar L4-34 · T3SidebarTabBarView L36-182
+- `T3SidebarTabBarView.swift` (181) — iOS 26.6 doesn't copy item identifiers onto its tab buttons; the bar holds no other controls.
+  WorkspaceTabBar L4-34 · T3SidebarTabBarView L36-180
 - `T3WorkspaceOrientationSubscriber.swift` (21)
   T3WorkspaceOrientationSubscriber L4-20
 
@@ -201,11 +203,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReviewDiffCodeLineStarts L4-19 · ReviewDiffCodeNote L20-24 · ReviewDiffCodeLayout L26-143 · ReviewDiffTextLayout L145-169
 - `T3ReviewDiffModule.swift` (123)
   T3ReviewDiffModule L3-122
-- `T3ReviewDiffView.swift` (3047)
-  ReviewDiffNativeRow L4-28 · ReviewDiffNativeWordDiffRange L30-33 · ReviewDiffNativeToken L35-39 · ReviewDiffNativeTokenPatch L41-45 · ReviewDiffNativeThemePayload L47-63 · ReviewDiffNativeTheme L65-154 · ReviewDiffNativeStylePayload L156-188 · ReviewDiffNativeStyle L190-333 · T3ReviewDiffView L335-1031 · ReviewDiffHorizontalPanKind L1033-1036 · ReviewDiffFileHeaderPathLayout L1038-1041 · ReviewDiffFileHeaderInteractiveRects L1043-1048 · ReviewDiffStickyFileHeaderIndex L1050-1053 · ReviewDiffFileHeaderCounts L1055-1063 · formatReviewDiffCount L1071-1073 · ReviewDiffStickyFileHeaderTarget L1075-1079 · ReviewDiffViewportRowAnchor L1081-1084 · ReviewDiffScrollAnchor L1086-1089 · ReviewDiffRowPreparation L1091-1106 · ReviewDiffGeometryConfiguration L1108-1121 · ReviewDiffRowGeometryInput L1123-1130 · ReviewDiffRowGeometry L1132-1140 · ReviewDiffNativeRow L1142-1150 · ReviewDiffContentView L1152-2989 · UIColor L2991-3032 · reviewDiffFont L3033-3046
+- `T3ReviewDiffView.swift` (3048)
+  ReviewDiffNativeRow L4-28 · ReviewDiffNativeWordDiffRange L30-33 · ReviewDiffNativeToken L35-39 · ReviewDiffNativeTokenPatch L41-45 · ReviewDiffNativeThemePayload L47-63 · ReviewDiffNativeTheme L65-154 · ReviewDiffNativeStylePayload L156-188 · ReviewDiffNativeStyle L190-333 · T3ReviewDiffView L335-1031 · ReviewDiffHorizontalPanKind L1033-1036 · ReviewDiffFileHeaderPathLayout L1038-1041 · ReviewDiffFileHeaderInteractiveRects L1043-1048 · ReviewDiffStickyFileHeaderIndex L1050-1053 · ReviewDiffFileHeaderCounts L1055-1063 · formatReviewDiffCount L1071-1073 · ReviewDiffStickyFileHeaderTarget L1075-1079 · ReviewDiffViewportRowAnchor L1081-1084 · ReviewDiffScrollAnchor L1086-1089 · ReviewDiffRowPreparation L1091-1106 · ReviewDiffGeometryConfiguration L1108-1121 · ReviewDiffRowGeometryInput L1123-1130 · ReviewDiffRowGeometry L1132-1140 · ReviewDiffNativeRow L1142-1150 · ReviewDiffContentView L1152-2990 · UIColor L2992-3033 · reviewDiffFont L3034-3047
 
 ## apps/mobile/modules/t3-review-diff/tests/android/
-- `README.md` (34) — Android native regressions
+- `README.md` (36) — Android native regressions
 
 ## apps/mobile/modules/t3-review-diff/tests/android/src/test/kotlin/expo/modules/t3reviewdiff/
 - `ReviewDiffGeometryTest.kt` (495)
@@ -214,6 +216,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TokenDecodeProbe L22-46 · ReviewDiffTokenDecodeTest L47-294
 - `ReviewDiffViewportTest.kt` (241)
   ReviewDiffViewportTest L24-240
+
+## apps/mobile/modules/t3-review-diff/tests/android/stubs/com/facebook/react/common/assets/
+- `ReactFontManager.kt` (13) — Resolves family names to system typefaces; the isolated JVM harness bundles no font assets.
+  ReactFontManager L7-12
 
 ## apps/mobile/modules/t3-review-diff/tests/android/stubs/expo/modules/kotlin/
 - `AppContext.kt` (7) — Per-view event sink for the isolated JVM harness; no React Native bridge is loaded.
@@ -374,8 +380,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GhosttyBridge L3-64
 - `T3TerminalModule.kt` (92) — Bumped when native hardware-keyboard handling changes; surfaced in the JS debug
   T3TerminalModule L6-91
-- `T3TerminalView.kt` (551)
-  T3TerminalView L22-550
+- `T3TerminalView.kt` (561)
+  T3TerminalView L22-560
 - `TerminalCanvasView.kt` (617)
   TerminalTypefaces L24-35 · TerminalSelectionDelegate L36-46 · TerminalCanvasView L48-616
 - `TerminalEnterListener.kt` (23)
@@ -384,8 +390,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TerminalFrame L6-82
 - `TerminalInputConnection.kt` (71) — Text the terminal already received from the hidden input. The input is empty
   TerminalSentText L10-46 · TerminalInputConnection L47-70
-- `TerminalNavigationKeyListener.kt` (29) — Unconsumed arrow and Tab key events move focus off the terminal input.
-  TerminalNavigationKeyListener L6-28
+- `TerminalNavigationKeyListener.kt` (38) — Unconsumed arrow and Tab key events move focus off the terminal input.
+  TerminalNavigationKeyListener L6-37
 - `TerminalOutputBuffer.kt` (72) — Keep only replay history for intentional terminal recreation.
   TerminalOutputBuffer L9-71
 
@@ -400,14 +406,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/modules/t3-terminal/ios/
 - `T3TerminalModule.swift` (86) — Bumped when native hardware-keyboard handling changes; surfaced in the JS debug
   T3TerminalModule L3-85
-- `T3TerminalView.swift` (773) — While a text field is first responder, iPadOS may consume presses before pressesBegan.
-  TerminalHardwareKeyEncoder L7-91 · TerminalInputSequence L93-106 · TerminalInputField L108-157 · UIColor L159-170 · T3TerminalView L172-765 · terminalMonoFont L767-772
+- `T3TerminalView.swift` (780) — While a text field is first responder, iPadOS may consume presses before pressesBegan.
+  TerminalHardwareKeyEncoder L7-96 · TerminalInputSequence L98-111 · TerminalInputField L113-162 · UIColor L164-175 · T3TerminalView L177-772 · terminalMonoFont L774-779
 - `TerminalOutputBuffer.swift` (29) — Keep only replay history for intentional surface recreation (font/theme changes).
   TerminalOutputBuffer L4-28
 - `TerminalTextSelectionViewController.swift` (60)
   TerminalTextSelectionViewController L3-59
-- `VTTerminalViewport.swift` (625) — Swift's C importer omits the casted flag macros declared in ghostty/vt/style.h.
-  VTTerminalViewport L5-624
+- `VTTerminalViewport.swift` (638) — Swift's C importer omits the casted flag macros declared in ghostty/vt/style.h.
+  VTTerminalViewport L5-637
 
 ## apps/mobile/modules/t3-terminal/scripts/
 - `build-libghostty-android.sh` (153)

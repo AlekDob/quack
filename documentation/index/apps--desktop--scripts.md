@@ -9,21 +9,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `browser-secret-native.test.mjs` (72) — oxlint-disable-next-line t3code/no-global-process-runtime -- Native compilation only runs on the actual Linux 
 - `build-apple-speech.mjs` (77) — oxlint-disable-next-line t3code/no-global-process-runtime -- The Swift compiler targets the actual host; this 
 - `build-browser-secret.mjs` (65) — oxlint-disable-next-line t3code/no-global-process-runtime -- The native compiler targets the actual host; this
-- `build-preview-annotation-css.mjs` (50)
+- `build-preview-annotation-css.mjs` (64)
 - `dev-app-cleanup.ts` (65) — Every Electron main process for this checkout, including copies no child handle points at,
   devAppPattern L12-16 · findDevApps L17-25 · terminateDevApps L44-61 · runDevAppCleanup L62-64
-- `dev-electron.mjs` (344)
-  killChildTreeByPid L105-111 · log L113-117 · findDevApps L118-122 · terminateDevApps L124-128 · startApp L130-186 · restartAfterUnexpectedExit L188-212 · stopApp L214-240 · scheduleRestart L242-262 · startWatchers L264-283 · killChildTree L285-293 · shutdown L295-343
+- `dev-electron.mjs` (349)
+  killChildTreeByPid L105-111 · log L113-117 · findDevApps L121-125 · terminateDevApps L127-131 · startApp L133-191 · restartAfterUnexpectedExit L193-217 · stopApp L219-245 · scheduleRestart L247-267 · startWatchers L269-288 · killChildTree L290-298 · shutdown L300-348
 - `electron-launcher.mjs` (475)
-  desktopDir L11 · setPlistString L32-57 · setPlistJson L59-85 · runChecked L87-95 · resolveMacCodeSignArguments L97-99 · signMacLauncherBundle L101-103 · shellSingleQuote L105-107 · makeDevelopmentEnvironmentScript L109-128 · makeDevelopmentLauncherScript L130-142 · writeDevelopmentEnvironmentScript L150-156 · writeDevelopmentLauncherScript L158-175 · registerMacLauncherBundle L177-203 · resolveMacLauncherIconPaths L204-212 · ensureMacIconIcns L214-261 · resolveMacBundleInfoPlistStrings L263-274 · patchMainBundleInfoPlist L276-293 · patchHelperBundleInfoPlists L295-324 · readJson L326-332 · resolveMacLauncherPaths L334-342 · buildMacLauncher L344-407 · isLinuxSetuidSandboxConfigured L409-421 · resolveLinuxSandboxArgs L423-432 · resolveElectronPath L434-442 · resolveElectronLaunchCommand L444-450 · resolveElectronBinaryPath L452-461 · resolveDevProtocolClient L463-474
-- `electron-launcher.test.mjs` (65) — oxlint-disable-next-line t3code/no-global-process-runtime -- Native pgrep is unavailable on Windows.
+  desktopDir L11 · setPlistString L32-57 · setPlistJson L59-85 · runChecked L87-95 · resolveMacCodeSignArguments L97-99 · signMacLauncherBundle L101-103 · shellSingleQuote L105-107 · makeDevelopmentEnvironmentScript L109-129 · makeDevelopmentLauncherScript L131-143 · writeDevelopmentEnvironmentScript L151-157 · writeDevelopmentLauncherScript L159-176 · registerMacLauncherBundle L178-203 · resolveMacLauncherIconPaths L204-212 · ensureMacIconIcns L214-261 · resolveMacBundleInfoPlistStrings L263-274 · patchMainBundleInfoPlist L276-293 · patchHelperBundleInfoPlists L295-324 · readJson L326-332 · resolveMacLauncherPaths L334-342 · buildMacLauncher L344-407 · isLinuxSetuidSandboxConfigured L409-421 · resolveLinuxSandboxArgs L423-432 · resolveElectronPath L434-442 · resolveElectronLaunchCommand L444-450 · resolveElectronBinaryPath L452-461 · resolveDevProtocolClient L463-474
+- `electron-launcher.test.mjs` (77) — oxlint-disable-next-line t3code/no-global-process-runtime -- Native pgrep is unavailable on Windows.
 - `ensure-electron-runtime.mjs` (221) — oxlint-disable-next-line t3code/no-global-process-runtime -- Standalone repair script has no Effect runtime.
   getPlatformPath L14-27 · ensureExecutable L29-33 · repairPathFile L35-44 · getRequiredRuntimePaths L46-65 · isMachO L67-77 · missingRuntimePaths L79-83 · invalidRuntimePaths L85-102 · runChecked L104-122 · installFromElectronCache L123-136 · downloadElectronRuntime L138-169 · resetRuntime L171-174 · ensureElectronRuntime L176-210 · setup L212-220
 - `main-process-bundle.test.mjs` (178)
 - `preview-preload-bundle.test.mjs` (71)
 - `start-electron.mjs` (34)
-- `verify-preload-bundle.mjs` (158)
-  verifyPreloadBundle L125-157
+- `verify-preload-bundle.mjs` (159)
+  verifyPreloadBundle L126-158
 - `verify-preload-bundle.test.mjs` (46)
 - `wait-for-resources.mjs` (120)
   fileExists L8-15 · tcpPortIsReady L17-44 · resolvePendingResources L46-72 · waitForResources L74-119

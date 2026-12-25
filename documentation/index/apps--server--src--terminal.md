@@ -8,20 +8,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/terminal/
 - `Manager.clear.test.ts` (124)
 - `Manager.metadata.test.ts` (114)
-- `Manager.startup.test.ts` (131)
-  fakePtyProcess L24-130
-- `Manager.test.ts` (3199)
-  FakePtyProcess L86-153 · FakePtyAdapter L155-199 · GatedPtyAdapter L218-235 · openInput L237-246 · CreateManagerOptions L253-281 · ManagerFixture L283-289 · retainedHistory L365-3198
-- `Manager.ts` (5010) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto digest is effectful; a sync hash ke
-  TerminalSubprocessCheckError L159-179 · TerminalProcessSignalError L181-192 · TerminalCwdRecovery L194-196 · TerminalManager L198-287 · TerminalSubprocessInspectResult L289-293 · TerminalSubprocessInspector L295-300 · ShellCandidate L321-324 · TerminalStartInput L326-331 · TerminalOutputDeltaEntry L333-338 · TerminalSessionState L340-380 · TerminalGrid L382-387 · TerminalViewer L388-396 · PersistHistoryRequest L398-401 · PendingProcessEvent L403-405 · DrainProcessEventAction L407-425 · TerminalManagerState L427-430 · TerminalMetadataChange L432-436 · truncateTerminalWireLabel L438-441 · normalizeChildCommandName L443-458 · terminalWireLabel L460-468 · snapshot L470-493 · incrementalSnapshotHistory L495-545 · snapshotForAttach L547-585 · summary L587-601 · shouldPublishTerminalMetadataEvent L603-617 · terminalEventToAttachEvent L619-635 · isDuplicateAttachSnapshotEvent L637-647 · advanceEventSequence L649-657 · recordOmittedQueries L659-669 · DeliveredOutput L670-673 · +59 more
+- `Manager.startup.test.ts` (129)
+  fakePtyProcess L22-128
+- `Manager.test.ts` (3369)
+  FakePtyProcess L92-149 · FakePtyAdapter L151-181 · GatedPtyAdapter L200-217 · openInput L219-228 · CreateManagerOptions L235-261 · ManagerFixture L263-269 · retainedHistory L355-3368
+- `Manager.ts` (5188) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto digest is effectful; a sync hash ke
+  TerminalSubprocessCheckError L164-184 · TerminalProcessSignalError L186-197 · TerminalCwdRecovery L199-201 · TerminalManager L203-295 · TerminalSubprocessInspectResult L297-301 · TerminalSubprocessInspector L303-308 · ShellCandidate L329-332 · TerminalStartInput L334-339 · TerminalOutputDeltaEntry L341-346 · TerminalSessionState L348-388 · TerminalGrid L390-395 · TerminalViewer L396-404 · PersistHistoryRequest L406-409 · PendingProcessEvent L411-413 · DrainProcessEventAction L415-433 · TerminalManagerState L435-438 · TerminalMetadataChange L440-444 · truncateTerminalWireLabel L446-449 · normalizeChildCommandName L451-466 · terminalWireLabel L468-476 · snapshot L478-501 · incrementalSnapshotHistory L503-553 · snapshotForAttach L555-593 · summary L595-609 · shouldPublishTerminalMetadataEvent L611-625 · terminalEventToAttachEvent L627-643 · isDuplicateAttachSnapshotEvent L645-655 · advanceEventSequence L657-665 · recordOmittedQueries L667-677 · DeliveredOutput L678-681 · +63 more
 - `NodePtyAdapter.test.ts` (258)
   makeNativeProcess L17-44 · preparePendingProcess L48-56
 - `NodePtyAdapter.ts` (390)
   NodePtyModuleLoadError L14-25 · NodePtyCancelError L27-34 · NodePtyModuleLoader L36-38 · NodePtyModuleLoaderRef L44-47 · createWindowsInitialClearRewriter L187-232 · NodePtyProcess L234-319 · layer L389
-- `OutputProtocol.test.ts` (574)
-- `OutputProtocol.ts` (342)
-  Window L66-69 · OutputWindowOptions L71-73 · withOutputWindow L75-167 · coalesceBatch L174-222 · Listener L224-225 · Subscribe L226-229 · terminalOutputStream L231-341
+- `OutputProtocol.test.ts` (627)
+- `OutputProtocol.ts` (393)
+  Window L68-76 · recordSend L83-97 · recordAck L98-110 · OutputWindowOptions L114-116 · withOutputWindow L118-218 · coalesceBatch L225-273 · Listener L275-276 · Subscribe L277-280 · terminalOutputStream L282-392
+- `browserCommand.test.ts` (50)
+- `browserCommand.ts` (45) — Writes the script integrated terminals get as BROWSER: it runs `t3 browser open` against this
+  writeTerminalBrowserCommand L17-44
 - `nodePtyConsoleList.test.ts` (53) — The agent forks via the shared CJS module at call time; replace it to stub the helper on every platform.
   getConsoleProcessList L20-52
-- `nodePtyFlushDataAndCleanUp.test.ts` (111)
-  FakeAgent L17-25 · Timer L41-45
+- `nodePtyFlushDataAndCleanUp.test.ts` (142)
+  Agent L13-20 · Timer L47-51

@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/terminal/
-- `NativeTerminalSurface.test.tsx` (187)
-  RawView L22-65 · setup L67-186
+- `NativeTerminalSurface.test.tsx` (172)
+  RawView L21-57 · setup L59-171
 - `NativeTerminalSurface.tsx` (316)
   TerminalInputEvent L35-37 · TerminalResizeEvent L39-42 · TerminalSurfaceHandle L44-49 · TerminalSurfaceProps L51-68 · ReadyTerminalSurfaceProps L70-72 · estimateGridSize L74-85 · TerminalSurface L207-215
-- `TerminalContextSheet.tsx` (128)
-  TerminalContextSheet L20-127
-- `ThreadTerminalRouteScreen.tsx` (1165)
-  TerminalHeader L98-223 · TerminalClipboardReadError L235-242 · TerminalToolbarAction L244-252 · firstRouteParam L254-257 · inferHostPlatform L259-278 · pickRunningTerminalSessionForBootstrap L280-294 · ThreadTerminalRouteScreenProps L296-300 · ThreadSelection L302 · useTerminalAccess L304-321 · ThreadTerminalRouteScreen L323-386 · readLiveTerminalSessions L388-405 · ThreadTerminal L407-1164
-- `nativeTerminalModule.ts` (127)
-  ExpoGlobalWithViewConfig L9-13 · TerminalInputEvent L15-17 · TerminalPasteEvent L19-21 · TerminalResizeEvent L23-26 · NativeTerminalSurfaceProps L28-51 · NativeTerminalSurfaceHandle L53-57 · getExpoViewConfig L62-66 · resolveNativeTerminalSurfaceView L68-97 · getNativeTerminalHardwareKeyRevision L99-111 · hasNativeTerminalSurface L113-115 · supportsNativeTerminalOutput L117-126
+- `TerminalContextSheet.tsx` (129)
+  TerminalContextSheet L20-128
+- `ThreadTerminalRouteScreen.tsx` (1169)
+  TerminalHeader L97-222 · TerminalClipboardReadError L234-241 · TerminalToolbarAction L243-251 · firstRouteParam L253-256 · inferHostPlatform L258-277 · pickRunningTerminalSessionForBootstrap L279-293 · ThreadTerminalRouteScreenProps L295-299 · ThreadSelection L301 · useTerminalAccess L303-320 · ThreadTerminalRouteScreen L322-385 · readLiveTerminalSessions L387-405 · ThreadTerminal L407-1168
+- `nativeTerminalModule.ts` (113)
+  ExpoGlobalWithViewConfig L9-13 · TerminalInputEvent L15-17 · TerminalPasteEvent L19-21 · TerminalResizeEvent L23-26 · NativeTerminalSurfaceProps L28-51 · NativeTerminalSurfaceHandle L53-57 · getExpoViewConfig L62-66 · resolveNativeTerminalSurfaceView L68-97 · hasNativeTerminalSurface L99-101 · supportsNativeTerminalOutput L103-112
 - `terminalKeyboardShowing.ts` (41) — The accessory leaves on willHide, before `useKeyboardState` sees didHide. Android
   subscribeKeyboardShowing L32-39 · getKeyboardShowEpoch L40
 - `terminalLaunchContext.test.ts` (52)

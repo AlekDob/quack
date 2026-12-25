@@ -6,25 +6,25 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/connection/
-- `CloudEnvironmentRows.tsx` (476)
-  CloudEnvironmentRowsProps L37-46 · CloudEnvironmentRows L48-58 · SignedInCloudEnvironmentRows L60-64 · ConnectedOnlyCloudEnvironmentRows L66-69 · CloudEnvironmentRowsContent L71-181 · ConnectedCloudEnvironmentRow L183-240 · CloudEnvironmentRow L242-282 · CloudEnvironmentRowShell L284-461 · CopyTraceIdButton L463-475
-- `ConnectDeviceApprovalCoordinator.tsx` (335)
-  ConnectDeviceApprovalCoordinator L33-65 · NewDeviceNotice L67-73 · NewConnectDeviceWatcher L179-227 · ApprovalAnswer L228 · QueuedApprovalPrompt L230-234 · EnvironmentApprovalWatcher L282-334
+- `CloudEnvironmentRows.tsx` (475)
+  CloudEnvironmentRowsProps L37-46 · CloudEnvironmentRows L48-58 · SignedInCloudEnvironmentRows L60-64 · ConnectedOnlyCloudEnvironmentRows L66-69 · CloudEnvironmentRowsContent L71-181 · ConnectedCloudEnvironmentRow L183-240 · CloudEnvironmentRow L242-282 · CloudEnvironmentRowShell L284-460 · CopyTraceIdButton L462-474
+- `ConnectDeviceApprovalCoordinator.tsx` (344)
+  ConnectDeviceApprovalCoordinator L32-64 · NewDeviceNotice L66-72 · NewConnectDeviceWatcher L181-229 · ApprovalAnswer L230 · QueuedApprovalPrompt L232-237 · EnvironmentApprovalWatcher L286-343
 - `ConnectionDiagnosisDetails.tsx` (113)
   useConnectionDiagnosis L27-52 · ConnectionDiagnosisDetails L54-112
-- `ConnectionEnvironmentRow.tsx` (361)
-  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-360
+- `ConnectionEnvironmentRow.tsx` (356)
+  connectionStatusLabel L30-48 · ConnectionEnvironmentRow L50-355
 - `ConnectionFormField.tsx` (29)
   ConnectionFormFieldProps L6-9 · ConnectionFormField L11-28
 - `ConnectionStatusDot.tsx` (88)
   ConnectionStatusDotState L7 · statusDotTone L9-42 · ConnectionStatusDot L44-87
 - `ConnectionTraceId.tsx` (54)
   ConnectionTraceId L6-53
-- `ConnectionsNewRouteScreen.test.tsx` (170) — The app-wide error slot other features (composer sends, branch refreshes) write to.
-- `ConnectionsNewRouteScreen.tsx` (493)
-  ConnectionsNewRouteParams L44-51 · ConnectionsNewRouteScreen L53-71 · PairingFormProps L73-77 · CloudPairingForm L79-87 · PairingForm L89-334 · PairingScanCard L341-441 · T3ConnectSection L443-464 · PairingInputRow L466-492
-- `ConnectionsRouteScreen.tsx` (141)
-  ConnectionsRouteScreen L18-140
+- `ConnectionsNewRouteScreen.test.tsx` (171) — The app-wide error slot other features (composer sends, branch refreshes) write to.
+- `ConnectionsNewRouteScreen.tsx` (494)
+  ConnectionsNewRouteParams L44-51 · ConnectionsNewRouteScreen L53-71 · PairingFormProps L73-77 · CloudPairingForm L79-87 · PairingForm L89-335 · PairingScanCard L342-442 · T3ConnectSection L444-465 · PairingInputRow L467-493
+- `ConnectionsRouteScreen.tsx` (143)
+  ConnectionsRouteScreen L18-142
 - `EnvironmentConnectionNotice.tsx` (151)
   noticeTitle L16-40 · ConnectionNoticeResource L42 · noticeDetail L66-94 · EnvironmentConnectionNotice L96-150
 - `LinkSeveralEnvironments.tsx` (345)
@@ -35,11 +35,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   EnvironmentRowProps L10 · LocalEnvironmentList L12-73
 - `PullRequestRoutingSettings.tsx` (120)
   PullRequestRoutingSettings L44-119
-- `WelcomeRouteScreen.tsx` (110)
-  WelcomeRouteScreen L16-109
+- `WelcomeRouteScreen.tsx` (241)
+  WelcomeRouteScreen L41-166 · WelcomeAfterSignOut L181-240
 - `connectDeviceApproval.test.ts` (59)
-- `connectDeviceApproval.ts` (97)
-  ConnectDeviceApprovalPrompt L6-10 · describeConnectDevice L12-19 · connectDeviceApprovalPrompts L20-48 · createApprovalPromptQueue L49-96
+- `connectDeviceApproval.ts` (98)
+  ConnectDeviceApprovalPrompt L4-8 · describeConnectDevice L10-17 · connectDeviceApprovalPrompts L18-49 · createApprovalPromptQueue L50-97
 - `connectionTone.ts` (64)
   connectionTone L7-63
 - `devAutoConnect.test.ts` (71) — The root stack the form sits on when pairing succeeds.
@@ -50,15 +50,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   connectedEnvironment L7-24 · cloudEnvironment L26-64
 - `environmentSections.ts` (44)
   EnvironmentSectionsInput L5-8 · EnvironmentSections L10-14 · relayManagedEnvironmentIds L16-27 · splitEnvironmentSections L29-43
-- `environmentStatusText.ts` (33) — Connection error text from runtime state, in the current language when the error is marked.
-  runtimeConnectionErrorText L11-22 · environmentStatusText L24-32
+- `environmentStatusText.ts` (34) — Connection error text from runtime state, in the current language when the error is marked.
+  runtimeConnectionErrorText L12-23 · environmentStatusText L25-33
 - `linkedEnvironmentPrefill.ts` (13) — A linked machine the add-environment screen opens for, with what the environment that links to
   linkedEnvironmentPrefillAtom L8-12
-- `pairing.test.ts` (56)
-- `pairing.ts` (96)
-  isIpLiteral L9-22 · PairingQrPayloadEmptyError L24-31 · buildPairingUrl L33-48 · parsePairingUrl L50-76 · extractPairingUrlFromQrPayload L78-95
-- `permissionUpdateNotice.ts` (93)
-  loadDismissedEnvironmentIds L29-45 · installPermissionUpdateNotice L46-92
+- `pairing.test.ts` (59)
+- `pairing.ts` (107)
+  isIpLiteral L16-29 · PairingQrPayloadEmptyError L31-42 · buildPairingUrl L44-59 · parsePairingUrl L61-87 · extractPairingUrlFromQrPayload L89-106
+- `permissionUpdateNotice.ts` (94)
+  loadDismissedEnvironmentIds L28-44 · installPermissionUpdateNotice L45-93
 - `useConnectionController.ts` (125)
   RelayEnvironmentView L26-32 · useConnectionController L34-124
 - `useRetryEnvironment.ts` (18) — A retry does nothing while the environment is switched off.

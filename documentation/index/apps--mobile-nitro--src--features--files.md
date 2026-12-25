@@ -6,43 +6,45 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/files/
-- `AttachmentScreen.tsx` (273)
-  AttachmentTextError L39-42 · readAttachmentText L44-52 · ThreadAttachmentScreen L71-152 · AttachmentText L154-272
-- `AudioFilePreview.tsx` (151)
-  formatTimestamp L11-14 · AudioFilePreview L26-41 · AudioFilePreviewSession L43-150
+- `AttachmentScreen.tsx` (415)
+  AttachmentTextError L56-59 · readText L61-78 · ThreadAttachmentScreen L101-109 · AttachmentParams L111-113 · PendingRecording L114-185 · AttachmentContent L187-285 · AttachmentText L287-414
+- `AudioFilePreview.tsx` (159)
+  formatTimestamp L12-15 · AudioFilePreview L27-44 · AudioFilePreviewSession L46-158
 - `DelimitedFilePreview.tsx` (75) — apps/mobile's DelimitedFilePreview: horizontally and vertically scrollable CSV/TSV table.
   DelimitedFilePreview L9-74
-- `EpubFilePreview.tsx` (82) — apps/mobile's EpubFilePreview: renders the server's EPUB reader page inside WebView.
-  EpubFilePreview L13-81
+- `EpubFilePreview.tsx` (100) — apps/mobile's EpubFilePreview: renders the server's EPUB reader page inside WebView.
+  EpubFilePreview L14-19 · EpubPage L21-99
 - `FilePasswordPrompt.tsx` (57) — apps/mobile's FilePasswordPrompt: unlocks an encrypted PDF or ZIP archive using the native
   FilePasswordPrompt L13-56
-- `FilePreviews.tsx` (526)
-  ImageGalleryItem L33-37 · FittedImage L38-55 · ExternalFilePreview L56-94 · UrlMediaInfo L96-99 · inferMediaMimeType L121-133 · fileNameWithExtension L135-141 · shareFileNameForPlatform L143-150 · saveMediaUrlToLibrary L152-192 · confirmShareLinkForLargeVideo L194-212 · readBoundedResponseBytes L214-252 · shareMediaUrl L254-297 · urlMenuItems L298-345 · ImagePreviewScreen L346-365 · AssetImagePreview L367-375 · inferredImageMimeType L377-386 · MediaMenu L387-412 · ImagePreview L414-433 · ResolvedGalleryItemUrl L435-447 · GalleryPreview L449-525
-- `FileScreen.tsx` (643)
-  AssetViewKind L71 · TextView L72 · FileView L73 · fileView L77-89 · isAssetView L91-95 · workspaceAssetResource L96-115 · ThreadFileScreen L116-221 · FileProps L223-232 · AssetFile L233-286 · TextFile L287-642
-- `FilesScreen.tsx` (511)
-  Rows L43-53 · FileTreeHandlers L55-58 · EntryRow L65-124 · Note L126-138 · ThreadFilesScreen L150-172 · ThreadFilesInspectorPane L173-196 · initialExpandedSet L198-208 · ThreadFilesBrowser L210-510
-- `HtmlFilePreview.tsx` (79) — apps/mobile's WorkspaceFileWebPreview: an HTML file rendered from its signed URL.
-  HtmlFilePreview L13-78
-- `PdfFilePreview.tsx` (141)
-  pdfInitialPage L13-21 · PdfFilePreview L22-140
+- `FilePreviews.tsx` (643)
+  ImageGalleryItem L35-39 · FittedImage L40-58 · ExternalFilePreview L59-112 · openElsewhereHint L113-117 · SystemFilePreview L125-210 · UrlMediaInfo L212-215 · inferMediaMimeType L237-249 · fileNameWithExtension L251-257 · shareFileNameForPlatform L259-266 · saveMediaUrlToLibrary L268-308 · confirmShareLinkForLargeVideo L310-328 · readBoundedResponseBytes L330-368 · shareMediaUrl L370-413 · urlMenuItems L414-461 · ImagePreviewScreen L462-481 · AssetImagePreview L483-491 · inferredImageMimeType L493-502 · MediaMenu L503-528 · ImagePreview L530-549 · ResolvedGalleryItemUrl L551-563 · GalleryPreview L565-642
+- `FileScreen.tsx` (655)
+  AssetViewKind L79 · TextView L80 · FileView L81 · fileView L85-97 · isAssetView L99-103 · workspaceAssetResource L104-123 · ThreadFileScreen L124-228 · FileProps L230-239 · AssetFile L240-293 · TextFile L294-654
+- `FilesScreen.tsx` (580)
+  Rows L52-62 · FileTreeHandlers L64-67 · EntryRow L74-133 · Note L135-147 · ThreadFilesScreen L159-181 · ThreadFilesInspectorPane L182-205 · initialExpandedSet L207-217 · ThreadFilesBrowser L219-579
+- `HtmlFilePreview.tsx` (107) — apps/mobile's WorkspaceFileWebPreview: an HTML file rendered from its signed URL.
+  HtmlFilePreview L14-17 · HtmlPage L19-106
+- `PdfFilePreview.tsx` (157)
+  pdfInitialPage L14-22 · PdfFilePreview L23-26 · PdfDocument L28-156
 - `SourceView.tsx` (123)
   sourceLineRowId L11-13 · splitSourceFileLines L15-17 · buildSourceCommentLines L19-40 · SourceView L41-122
 - `SvgFilePreview.tsx` (60) — Crisp, pinch-zoomable sandboxed SVG viewer (JavaScript disabled).
   svgDocument L10-14 · SvgFilePreview L15-59
-- `VideoFilePreview.tsx` (429)
-  posterLoader L31-43 · VideoPoster L44-104 · VideoActionBar L106-261 · MaybeMediaMenu L263-277 · VideoFilePreview L278-428
-- `ZipArchiveView.tsx` (655)
-  isZipFile L44-51 · bytesToBase64 L53-67 · ZipArchive L69-72 · ArchiveState L74-85 · openArchive L87-141 · ZipArchiveView L142-160 · ZipArchiveSession L162-523 · ZipEntryPreview L525-654
-- `fileTree.logic.ts` (132)
-  FileTreeNode L3-9 · VisibleFileTreeNode L11-14 · MutableFileTreeNode L16-22 · compareNodes L26-34 · freezeNode L36-46 · buildFileTree L47-75 · flattenNode L77-107 · flattenFileTree L108-120 · ancestorDirectories L121-131
-- `fileTree.test.ts` (68)
+- `VideoFilePreview.tsx` (461)
+  posterLoader L37-49 · VideoPoster L50-110 · VideoActionBar L112-267 · MaybeMediaMenu L269-281 · VideoPreviewScreen L283-293 · VideoFilePreviewProps L295-304 · VideoFilePreview L305-307 · OpenVideoFile L309-312 · VideoFile L314-460
+- `ZipArchiveView.tsx` (664)
+  bytesToBase64 L51-65 · ZipArchive L67-70 · ArchiveState L72-83 · openArchive L85-139 · ZipArchiveView L140-160 · ZipArchiveSession L162-525 · ZipEntryPreview L527-663
+- `attachmentViewer.test.ts` (31) — Formats only the web client draws open as source when they are text.
+- `attachmentViewer.ts` (35)
+  AttachmentViewer L5-21 · attachmentViewer L22-34
+- `fileTree.logic.ts` (153)
+  FileTreeNode L3-9 · VisibleFileTreeNode L11-14 · MutableFileTreeNode L16-22 · compareNodes L26-34 · freezeNode L36-46 · buildFileTree L47-75 · flattenNode L77-107 · flattenFileTree L108-120 · ancestorDirectories L121-136 · removedDirectoryBranches L137-152
+- `fileTree.test.ts` (96)
 - `openAttachment.ts` (70)
   isRasterImage L10-24 · openAttachment L25-69
 - `openImagePreview.ts` (66) — Opens images full screen. iOS presents apps/mobile's native gallery, which grows out of
   ImagePreviewParams L9 · openImagePreview L17-65
 - `threadWorkspace.ts` (36) — The folder a thread works in, its worktree or its project's, and the project's name. A
   useThreadWorkspace L19-35
-- `zipTree.test.ts` (44)
-- `zipTree.ts` (169)
-  ZipEntry L6-13 · ZipTreeNode L15-21 · ZipTreeRow L23-26 · MutableNode L28-33 · freeze L37-63 · buildZipTree L65-87 · flatten L89-111 · flattenZipTree L113-122 · zipFolderLabel L124-129 · zipDownloadTimeLeft L131-168
+- `zipFile.ts` (52)
+  zipDownloadTimeLeft L5-42 · isZipFile L44-51

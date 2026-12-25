@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/sharing/
-- `IncomingShareProvider.tsx` (440)
-  receiveSharingEnabled L56-64 · resolvedPayloadsForFiles L71-79 · incomingShareIdForPayloads L81-91 · readBase64 L93-96 · readFileSize L98-103 · removeOwnedFile L104-131 · removeReplayedPayloadFiles L133-156 · IncomingShareSnapshot L219-222 · handedShareIdAtom L235-239 · noHandedShareIdAtom L241-243 · isPendingShare L245-249 · handPendingShareToOpenDraft L250-262 · publish L264-268 · subscribeIncomingShares L270-275 · getIncomingShareSnapshot L277-279 · reportRefreshFailure L281-296 · presentPendingIncomingShare L312-332 · startIncomingShareInbox L333-338 · consumeShare L340-342 · reserveShare L344-346 · releaseShareReservation L348-355 · incomingShareImports L356-415 · pruneIncomingShareImports L416-426 · useIncomingShare L428-439
+- `IncomingShareProvider.tsx` (447)
+  receiveSharingEnabled L55-63 · resolvedPayloadsForFiles L70-78 · incomingShareIdForPayloads L80-90 · readBase64 L92-95 · readFileSize L97-102 · removeOwnedFile L103-130 · removeReplayedPayloadFiles L132-155 · IncomingShareSnapshot L218-221 · handedShareIdAtom L234-238 · noHandedShareIdAtom L240-242 · isPendingShare L244-248 · handPendingShareToOpenDraft L249-261 · publish L263-267 · subscribeIncomingShares L269-274 · getIncomingShareSnapshot L276-278 · reportRefreshFailure L280-297 · presentPendingIncomingShare L313-333 · startIncomingShareInbox L334-339 · consumeShare L341-343 · reserveShare L345-347 · releaseShareReservation L349-356 · incomingShareImports L357-422 · pruneIncomingShareImports L423-433 · useIncomingShare L435-446
 - `incoming-share-inbox.test.ts` (179)
   draft L13-22 · deferred L24-30 · createHarness L32-178
-- `incoming-share-inbox.ts` (209)
-  IncomingShareInboxDependencies L13-33 · sortAndDedupeIncomingShares L35-50 · IncomingShareInbox L51-208
-- `incoming-share-model.test.ts` (442)
-- `incoming-share-model.ts` (519)
-  IncomingShareDraft L23-31 · IncomingShareDestination L33-36 · IncomingShareDraftSchema L43-51 · decodeIncomingShareDraft L55-59 · normalizedFileUriPath L60-77 · isShareFileUriUnderOwnedRoots L78-99 · isOwnedShareFileUri L100-122 · IncomingShareFileReader L124-129 · selectIncomingShareAttachments L131-163 · selectIncomingShareAttachmentsForServer L165-194 · sharedText L196-211 · resolvedImageFor L213-239 · releaseOwnedFiles L241-250 · nonBlankName L252-254 · fallbackName L256-269 · buildIncomingShareDraft L271-514 · hasIncomingShareContent L516-518
+- `incoming-share-inbox.ts` (211)
+  IncomingShareInboxDependencies L11-31 · sortAndDedupeIncomingShares L33-48 · IncomingShareInbox L49-210
+- `incoming-share-model.test.ts` (467)
+- `incoming-share-model.ts` (528)
+  IncomingShareDraft L21-29 · IncomingShareDestination L31-34 · IncomingShareDraftSchema L41-49 · decodeIncomingShareDraft L53-57 · normalizedFileUriPath L58-75 · isShareFileUriUnderOwnedRoots L76-97 · isOwnedShareFileUri L98-120 · IncomingShareFileReader L122-127 · selectIncomingShareAttachments L129-164 · selectIncomingShareAttachmentsForServer L166-201 · sharedText L203-218 · resolvedImageFor L220-246 · releaseOwnedFiles L248-257 · nonBlankName L259-261 · fallbackName L263-276 · buildIncomingShareDraft L278-523 · hasIncomingShareContent L525-527
 - `incoming-share-native.ts` (35) — Personal Teams cannot include expo-sharing's App Group.
   errorCode L5-12 · createIncomingSharePayloadReader L13-34
 - `incoming-share-presentation.test.ts` (36)

@@ -6,18 +6,25 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/widgets/
-- `WidgetSyncCoordinator.tsx` (166)
-  makeSnapshotAtom L40-49 · snapshotAtom L51-58 · installSubscriptionUsageRefresh L80-116 · WidgetSyncCoordinator L117-165
+- `WidgetSyncCoordinator.tsx` (197)
+  makeSnapshotAtom L50-59 · snapshotAtom L61-68 · installSubscriptionUsageRefresh L90-121 · widgetTheme L123-132 · WidgetSyncCoordinator L133-196
+- `addHomeWidget.ts` (33) — Places an agent-made widget on the Home Screen. Android asks the launcher to pin it already
+  addHomeWidgetToHomeScreen L14-32
 - `agentActivityWidget.test.ts` (74)
   makeAggregate L9-73
 - `agentActivityWidget.ts` (45)
   publishAgentActivityWidget L19-26 · republishAgentActivityWidget L28-31 · writeAgentActivityWidget L33-44
 - `agentActivityWidgetTimeline.ts` (172)
   AGENT_ACTIVITY_WIDGET_STALE_AFTER_MS L6 · AgentActivityPhase L8-15 · AgentActivityRowProps L17-27 · AgentActivityText L29-43 · AgentActivityProps L45-52 · AgentActivityWidgetSource L54-58 · countTable L60-66 · agentActivityText L67-126 · buildAgentActivityWidgetPayload L128-171
+- `homeWidgets.test.ts` (15)
+- `homeWidgets.ts` (154) — What the native Home Screen widget reads; see ios/ReactNitroWidgets/HomeWidget.swift.
+  HomeWidgetEntry L15-26 · HomeWidgetEntry L27-29 · HomeWidgetCache L30 · HomeWidgetCache L31 · EnvironmentHomeWidgets L33-38 · homeWidgetKey L40-42 · homeWidgetEntries L44-66 · mergeHomeWidgetCache L67-80 · homeWidgetText L82-89 · homeWidgetPayloadWidgets L91-97 · HomeWidgetEdits L98-110 · HomeWidgetEdits L111 · homeWidgetEditInput L113-130 · unsyncedHomeWidgetEdits L131-153
+- `homeWidgetsRuntime.ts` (205)
+  HomeWidgetSources L29-34 · isUnsupportedServer L35-42 · homeWidgetSourcesAtom L44-69 · loadCache L75-89 · publishHomeWidgets L92-120 · syncHomeWidgetEdits L136-150 · syncHomeWidgetEditsOnce L152-204
 - `subscriptionUsageSnapshot.test.ts` (152)
   presentation L12-151
-- `subscriptionUsageSnapshot.ts` (345)
-  SubscriptionUsageText L15-31 · WidgetLimitAccount L33-41 · SubscriptionUsageSnapshot L43-62 · WIDGET_REFRESH_INTERVAL L65 · createWidgetRefresher L72-97 · accountName L98-106 · clockLabel L108-117 · widgetAccounts L119-154 · subscriptionUsageText L167-209 · subscriptionUsageProps L211-299 · buildSubscriptionUsageSnapshot L301-336 · subscriptionUsageDeadlines L337-344
+- `subscriptionUsageSnapshot.ts` (365)
+  SubscriptionUsageText L15-31 · WidgetLimitAccount L33-41 · SubscriptionUsageSnapshot L43-62 · WIDGET_REFRESH_INTERVAL L65 · createWidgetRefresher L72-97 · accountName L98-108 · clockLabel L114-135 · widgetAccounts L137-172 · subscriptionUsageText L187-229 · subscriptionUsageProps L231-319 · buildSubscriptionUsageSnapshot L321-356 · subscriptionUsageDeadlines L357-364
 - `subscriptionUsageWidgetGate.ts` (131) — apps/mobile's subscriptionUsageWidgetGate, without its checks for older native binaries.
   WidgetPresenceTracker L5-10 · createWidgetPresenceTracker L12-43 · installGatedSubscriptionUsageRefresh L44-130
 - `widgetTheme.ts` (39)

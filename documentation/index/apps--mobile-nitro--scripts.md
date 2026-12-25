@@ -6,12 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/scripts/
-- `app-icons.ts` (303) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
-  SvgNode L31 · tablerIcon L33-46 · scriptObject L82-86 · spriteSymbol L88-95 · fileSvg L96-106
+- `app-icons.ts` (233) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
+  SvgNode L32 · tablerIcon L34-47 · scriptObject L83-87 · spriteSymbol L89-96 · fileSvg L97-107
 - `ios-release-identity.ts` (41) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
-- `native-fingerprint.test.ts` (63) — oxlint-disable effecttsgo/node-builtin-import -- builds a throwaway checkout on disk.
-- `native-fingerprint.ts` (112) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
-  NativePlatform L11 · hashFile L47-49 · walk L51-61 · hashTree L62-66 · nativeFingerprint L68-111
+- `native-fingerprint.test.ts` (114) — oxlint-disable effecttsgo/node-builtin-import -- builds a throwaway checkout on disk.
+- `native-fingerprint.ts` (141) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
+  NativePlatform L11 · hashFile L48-50 · walk L52-66 · hashTree L67-71 · listFiles L73-81 · nativeFingerprint L83-140
+- `pierre-symbols.ts` (561) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
+  Node L262-268 · parseSvg L269-289 · shapePath L293-320 · vectorBody L322-359 · vectorDrawable L361-388 · Flip L391-394 · parseRef L395-403 · iconSource L420-430 · paddedSvg L431-444
 - `preview-stream.ts` (65) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
 - `provider-icons.ts` (116) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
   Icon L11-26 · svg L58-82

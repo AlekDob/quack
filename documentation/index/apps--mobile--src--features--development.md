@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/development/
-- `ComponentCatalogScreen.tsx` (321)
-  ComponentCatalogScreen L37-320
+- `ComponentCatalogScreen.tsx` (326)
+  ComponentCatalogScreen L38-325
 - `NativeAppBarExample.android.tsx` (25)
   NativeAppBarExample L6-24
 - `NativeAppBarExample.tsx` (4)
   NativeAppBarExample L1-3
 - `behavior-probe-entry.ts` (20) — Production bundles inline the unset flag, so Metro folds this away before collecting dependencies.
-- `behavior-probe.ts` (459) — Read by evals/mobile-behavior through the Hermes inspector; product modules load lazily so import order is unc
-  Fiber L3-9 · DevToolsHook L10-17 · ListState L18-27 · Feed L28-33 · Atom L34-38 · installCommitHook L41-59 · PerfWindow L60-66 · walk L96-103 · scanTree L113-177 · feedState L179-203 · route L205-218 · snapshot L220-270 · jsFrame L274-278 · uiFramesStart L280-291 · uiFramesStop L293-298 · sampleFeed L304-309 · visibleFeed L311-458
+- `behavior-probe.ts` (458) — Read by evals/mobile-behavior through the Hermes inspector; product modules load lazily so import order is unc
+  Fiber L3-9 · DevToolsHook L10-17 · ListState L18-27 · Feed L28-33 · Atom L34-38 · installCommitHook L41-59 · PerfWindow L60-66 · walk L96-103 · scanTree L113-178 · feedState L180-204 · route L206-219 · snapshot L221-269 · jsFrame L273-277 · uiFramesStart L279-290 · uiFramesStop L292-297 · sampleFeed L303-308 · visibleFeed L310-457
 - `perf-probe-hooks.ts` (16) — Input points for mobile:metrics' perf windows; null unless the env-gated behavior probe loaded.
   PerfProbe L2-13 · perfProbe L14-15
 - `render-counter-entry.ts` (5) — Metro folds this condition before collecting dependencies, excluding the counter from release bundles.

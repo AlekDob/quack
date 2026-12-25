@@ -7,5 +7,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## scripts/npm-launcher/
 - `bin.mjs` (3) — Legacy background services still enter the npm package through this path.
-- `t3.mjs` (256) — Share the installer's runtime cache; pre-0.0.41 services re-enter here over IPC.
-  t3Home L17-23 · get L27-46 · download L48-76 · install L78-130 · publish L141-175 · main L177-218 · killTree L219-239 · executableError L241-248 · fail L250-255
+- `t3.mjs` (255) — Share the installer's runtime cache; pre-0.0.41 services re-enter here over IPC.
+  t3Home L17-23 · get L27-46 · download L48-76 · install L80-128 · publish L142-176 · main L178-217 · killTree L218-238 · executableError L240-247 · fail L249-254

@@ -10,9 +10,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BRAND_ASSET_PATHS L1-38 · WebAssetBrand L40 · WEB_ASSET_CHANNELS L42 · WebAssetChannel L44 · resolveWebAssetBrandForChannel L46-48 · IconOverride L50-53 · resolveWebIconOverrides L91-122 · DEVELOPMENT_ICON_OVERRIDES L124 · DEVELOPMENT_PUBLIC_ICON_OVERRIDES L126-129
 - `build-target-arch.ts` (58)
   BuildArch L6 · BuildPlatform L7 · PlatformConfig L9-11 · normalizeWindowsArch L18-24 · getDefaultBuildArch L47-57
-- `cached-tests.test.ts` (100) — oxlint-disable effecttsgo/node-builtin-import -- verifies native task caching in isolated subprocesses.
-- `cached-tests.ts` (181) — oxlint-disable effecttsgo/node-builtin-import -- Vite loads this before dependency installation and service in
-  CachedTestTask L6-17 · TaskRunSummary L19-29 · cachedTestInclude L33-50 · readRunSummary L54-69 · matchesTestPath L71-76 · cachedTestTasks L78-180
+- `cached-tests.test.ts` (106) — oxlint-disable effecttsgo/node-builtin-import -- verifies native task caching in isolated subprocesses.
+- `cached-tests.ts` (196) — oxlint-disable effecttsgo/node-builtin-import -- Vite loads this before dependency installation and service in
+  CachedTestTask L6-17 · TaskRunSummary L19-29 · cachedTestInclude L33-50 · readRunSummary L54-70 · matchesTestPath L72-79 · cachedTestTasks L84-195
 - `cli-assets.ts` (13) — oxlint-disable effecttsgo/node-builtin-import -- Build configs read this before any Effect runtime.
   cliAssets L6-12
 - `cli-executable-imports.ts` (37) — Node single-executable imports resolve only builtins; use createRequire for file-backed external packages.
@@ -21,16 +21,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PackageManifest L28
 - `cli-external-packages.ts` (99) — Keep bundler externals and staged runtime dependency roots aligned.
   isRuntimeExternalCliDependency L47-54 · isExternalCliDependency L55-57 · shouldBundleCliDependency L59-62 · selectCliRuntimeExternalDependencies L64-72 · findInlinedExternalPackages L73-98
-- `cli-test-files.ts` (30) — oxlint-disable effecttsgo/node-builtin-import -- Vite bundles this config helper before workspace dependencies
-  cliTestFiles L12-29
-- `desktop-external-packages.ts` (24) — Keep bundler externals aligned with the staged production dependency list.
-  isDesktopRuntimeExternalDependency L13-15 · selectDesktopRuntimeExternalDependencies L17-23
+- `cli-test-files.ts` (34) — oxlint-disable effecttsgo/node-builtin-import -- Vite bundles this config helper before workspace dependencies
+  cliTestFiles L12-33
+- `compile-cache.ts` (62) — oxlint-disable effecttsgo/node-builtin-import -- The desktop and CLI enable caching before importing Effect.
+  pruneEngines L9-28 · maintainCompileCache L30-43 · enableRuntimeCompileCache L45-61
+- `desktop-external-packages.ts` (26) — Keep bundler externals aligned with the staged production dependency list.
+  isDesktopRuntimeExternalDependency L15-17 · selectDesktopRuntimeExternalDependencies L19-25
 - `dev-memory-limit.ts` (96) — Stops a dev server whose process tree outgrows a memory limit, so a leak cannot fill RAM and swap.
   defaultDevMemoryLimitBytes L13-14 · DevRunnerMemoryLimitError L16-24 · ProcessSample L26-31 · parseProcStatParentPid L32-35 · parseProcStatusBytes L37-41 · processTreePids L43-55 · enforceDevMemoryLimit L84-95
 - `dev-runner-lock.test.ts` (30)
 - `dev-runner-lock.ts` (74)
   DevRunnerStateDirInUseError L8-15 · DevRunnerLockError L17-24 · acquireDevRunnerLock L36-73
-- `dev-share.test.ts` (116)
+- `dev-share.test.ts` (114)
   CallResult L13-16
 - `dev-share.ts` (215) — Vite proxies the backend, so only the web port needs a share mapping.
   TailscaleUnavailableError L36-47 · TailnetNameMissingError L49-60 · DevServeFailedError L62-85 · DevServePortTakenError L87-98 · DevShareError L100-106 · unshareDevServer L107-135 · DevShareResult L137-146 · shareDevServer L147-214
@@ -40,6 +42,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   elf L5-54
 - `linux-arm64-sea.ts` (45) — Kernels map LOAD segments in whole pages. Checking at 64 KiB covers 4, 16, and 64 KiB kernels.
   assertLinuxArm64PageCompatibility L2-44
+- `mac-update-assets.test.ts` (33)
+- `mac-update-assets.ts` (59) — Fonts and Office engines; the name check also keeps glob characters out of asarUnpack.
+  OfficePackageResolutionError L12-15 · macOfficeUnpackPatterns L17-58
 - `public-config.test.ts` (61) — oxlint-disable effecttsgo/node-builtin-import -- Tests exercise root env file precedence directly.
   makeTemporaryDirectory L56-60
 - `public-config.ts` (172) — oxlint-disable effecttsgo/node-builtin-import -- Build bootstrap reads optional root env files before an Effec
@@ -49,9 +54,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `resolve-catalog.test.ts` (31)
 - `resolve-catalog.ts` (48)
   CatalogDependencyResolutionError L3-15 · resolveCatalogDependencies L17-47
-- `server-compile-cache.test.ts` (230) — oxlint-disable effecttsgo/node-builtin-import -- builds temp bundle layouts and spawns node to exercise the re
-- `server-compile-cache.ts` (183) — oxlint-disable t3code/no-global-process-runtime -- Runs in the packaged engine before an Effect runtime exists
-  runtimeIdentity L10-20 · cacheKey L21-24 · seedPreparedCache L26-67 · enablePreparedServerCache L69-142 · generatePreparedServerCache L144-182
+- `server-compile-cache.test.ts` (266) — oxlint-disable effecttsgo/node-builtin-import -- builds temp bundle layouts and spawns node to exercise the re
+- `server-compile-cache.ts` (187) — oxlint-disable t3code/no-global-process-runtime -- Runs in the packaged engine before an Effect runtime exists
+  runtimeIdentity L11-21 · cacheKey L22-25 · seedPreparedCache L27-73 · enablePreparedServerCache L75-144 · generatePreparedServerCache L146-186
 - `sharded-tests.test.ts` (56) — oxlint-disable effecttsgo/node-builtin-import -- verifies Vitest discovery in a disposable project.
 - `sharded-tests.ts` (22) — oxlint-disable effecttsgo/node-builtin-import -- Vitest discovery runs outside the application runtime.
   shardedTestFiles L5-21
@@ -59,9 +64,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeRoot L10-54
 - `tagged-source-version.ts` (32) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Build configs resolve the tag before an Effect runt
   releasePackageFiles L4-15 · resolveTaggedSourceVersion L16-31
-- `third-party-licenses.test.ts` (115) — oxlint-disable effecttsgo/node-builtin-import -- Tests exercise the Node filesystem build boundary.
-  writeJson L13-16 · createFixture L18-114
-- `third-party-licenses.ts` (1079) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch -- Vite's build plugin runs before an E
+- `third-party-licenses.test.ts` (142) — oxlint-disable effecttsgo/node-builtin-import -- Tests exercise the Node filesystem build boundary.
+  writeJson L13-16 · createFixture L18-141
+- `third-party-licenses.ts` (1097) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch -- Vite's build plugin runs before an E
   ThirdPartyLicenseEntry L15-23 · ThirdPartyLicenseManifest L25-28 · ThirdPartyLicensePackageManifest L30-33 · ThirdPartyLicensesPluginOptions L35-39 · GeneratedNoticeConfigEntry L41-45 · PackageJson L47-66 · CustomNoticeConfigEntry L68-77 · PackageNoticeOverrideConfigEntry L79-87 · ThirdPartyLicensesConfig L89-92 · SpdxLicenseDetails L94-97 · CollectedPackage L99-103 · PackageCollection L105-107 · isNoticeTextFile L135-140 · asPath L142-144 · isRecord L146-148 · readRequiredString L150-156 · readOptionalString L158-169 · readOptionalStringArray L171-186 · decodeGeneratedNotice L188-197 · decodeGeneratedNotices L199-210 · decodeCustomNotices L212-248 · decodePackageOverrides L250-293 · readConfig L295-313 · spdxTemplatePath L315-322 · decodeSpdxLicenseDetails L324-334 · readSpdxLicense L336-348 · downloadSpdxLicense L350-362 · renderGeneratedNotice L364-381 · generatedNoticeText L383-399 · configuredGeneratedNotices L401-408 · +32 more
 - `update-manifest.ts` (278)
   UpdateManifestFile L1-5 · UpdateManifestScalar L7 · UpdateManifest L9-14 · MutableUpdateManifestFile L16-20 · stripSingleQuotes L22-27 · parseFileRecord L29-52 · parseScalarValue L54-65 · parseUpdateManifest L67-186 · mergeExtras L188-206 · mergeUpdateManifests L208-237 · quoteYamlString L239-241 · serializeScalarValue L243-248 · serializeUpdateManifest L250-277

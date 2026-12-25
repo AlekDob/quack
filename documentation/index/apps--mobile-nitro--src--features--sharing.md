@@ -9,5 +9,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `incomingShareModel.test.ts` (96)
 - `incomingShareModel.ts` (71) — Deduplicated text & URL payloads joined by blank lines, matching apps/mobile's sharedText.
   ParsedIncomingShare L4-11 · sharedTextFromPayloads L12-25 · incomingShareFingerprint L26-35 · parseIncomingSharePayloads L37-63 · mergeSharedText L64-70
-- `incomingShareRuntime.ts` (196)
-  resolveNewChatEnvironmentId L33-41 · applyShareToTarget L43-61 · cleanupShareFiles L63-66 · presentShare L68-97 · ingestOnce L99-143 · triggerIngest L145-163 · installIncomingShareRuntime L164-195
+- `incomingShareRuntime.ts` (201)
+  resolveNewChatEnvironmentId L35-43 · applyShareToTarget L45-65 · cleanupShareFiles L67-70 · presentShare L72-108 · ingestOnce L110-148 · triggerIngest L150-168 · installIncomingShareRuntime L169-200

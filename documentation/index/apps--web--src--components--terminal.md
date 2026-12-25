@@ -12,7 +12,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   closingTerminalIds L8-10 · holdTerminalIdWhileClosing L12-29
 - `terminalInputWriter.test.ts` (182) — A `send` whose calls stay pending until the test settles them.
   heldSend L11-181
-- `terminalInputWriter.ts` (146) — Sends one chunk of terminal input; resolves false when it failed and the rest should drop.
-  SendTerminalChunk L11-21 · createTerminalInputWriter L22-122 · isInterrupt L126-132 · terminalInputWriter L137-145
-- `useThreadTerminalActions.ts` (167)
-  TerminalLaunchLocation L24-29 · useThreadTerminalActions L30-166
+- `terminalInputWriter.ts` (154) — v0.1.12 ignores plainWrite, so it holds no paste. Its RPC decoder rejects empty
+  isLegacyPlainWriteAbort L10-22 · SendTerminalChunk L23-33 · createTerminalInputWriter L34-130 · isInterrupt L134-140 · terminalInputWriter L145-153
+- `useThreadTerminalActions.ts` (176)
+  TerminalLaunchLocation L24-29 · useThreadTerminalActions L30-175

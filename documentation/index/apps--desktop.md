@@ -6,4 +6,4 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/
-- `vite.config.ts` (236) — Install only bundle externals; the server bundle already carries its dependency tree.
+- `vite.config.ts` (257) — Install only bundle externals; the server bundle already carries its dependency tree.

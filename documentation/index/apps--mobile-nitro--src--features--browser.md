@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/browser/
-- `BrowserChrome.tsx` (201)
-  BrowserBarProps L18-35 · BrowserChrome L36-52 · BrowserBar L54-149 · RoundButton L150-185 · browserInk L186-192 · hostOf L194-200
-- `BrowserPreviewScreen.tsx` (209)
-  BrowserPreviewInspectorProps L30-38 · BrowserPreviewScreen L39-190 · useOpenBrowserPreview L192-200 · normalizedOrNull L202-208
+- `BrowserChrome.tsx` (203)
+  BrowserBarProps L19-36 · BrowserChrome L37-54 · BrowserBar L56-151 · RoundButton L152-187 · browserInk L188-194 · hostOf L196-202
+- `BrowserPreviewScreen.tsx` (210)
+  BrowserPreviewInspectorProps L30-38 · BrowserPreviewScreen L39-191 · useOpenBrowserPreview L193-201 · normalizedOrNull L203-209
 - `BrowserTabMenu.tsx` (194)
   BrowserTabMenu L57-193
-- `LocalPreviewScreen.tsx` (239)
-  LocalPreviewInspectorProps L24-34 · LocalPreviewScreen L35-208 · portOf L210-217 · hostOf L219-227 · forDevice L228-230 · normalizedOrNull L232-238
+- `LocalPreviewScreen.tsx` (240)
+  LocalPreviewInspectorProps L24-34 · LocalPreviewScreen L35-209 · portOf L211-218 · hostOf L220-228 · forDevice L229-231 · normalizedOrNull L233-239
 - `PreviewStream.tsx` (541)
   PreviewStreamRef L34-38 · PreviewPictureInPictureState L40-43 · StreamBridge L45-57 · StreamProps L59-66 · answerFileChooser L71-85 · offerDownload L87-93 · PreviewStream L95-132 · AuthorizedPreviewStream L134-192 · PreviewStreamDocumentView L194-540
 - `ThreadBrowserFloat.tsx` (144)

@@ -6,18 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/issue/
-- `IssueService.test.ts` (792)
-  fakeStandaloneTracker L34-72 · project L74-104 · issue L106-129 · fakeTracker L131-155 · makeService L157-791
-- `IssueService.ts` (1062) — A project bound to a standalone tracker (Linear) in settings lists it beside its git host's.
-  DetailRead L71-86 · detailCacheKey L87-91 · trackerDetail L104-108 · ProjectTrackerBinding L109-117 · SupportedProject L118-126 · resolveGitHostBindings L127-135 · findStandaloneIssueUrl L137-147 · listCursorKey L148-153 · viewerKey L155-157 · isTrackerUnusable L159-161 · toIssueError L163-180 · IssueService L196-240 · layer L1061
-- `IssueTrackerConnections.test.ts` (149)
-- `IssueTrackerConnections.ts` (366) — Standalone issue trackers as Settings manages them: one credential per tracker account in the
-  IssueTrackerConnections L41-58 · layer L365
+- `IssueService.test.ts` (919)
+  fakeStandaloneTracker L49-87 · project L89-119 · issue L121-144 · fakeTracker L146-170 · projectServiceLayer L172-246 · makeService L248-918
+- `IssueService.ts` (1096) — A project bound to a standalone tracker (Linear) in settings lists it beside its git host's.
+  DetailRead L73-88 · detailCacheKey L89-93 · trackerDetail L106-110 · ProjectTrackerBinding L111-119 · SupportedProject L120-128 · resolveGitHostBindings L129-137 · findStandaloneIssueUrl L139-149 · listCursorKey L150-155 · viewerKey L157-159 · isTrackerUnusable L161-163 · toIssueError L165-184 · IssueService L201-248 · layer L1095
+- `IssueTrackerConnections.test.ts` (199)
+- `IssueTrackerConnections.ts` (399) — Standalone issue trackers as Settings manages them: one credential per tracker account in the
+  IssueTrackerConnections L41-58 · layer L398
 - `IssueTrackerHostLive.test.ts` (17)
 - `IssueTrackerHostLive.ts` (79) — The server's `IssueTrackerHost`: standalone tracker credentials out of the secret store, one
   issueTrackerSecretName L21-29 · encodeIssueTrackerCredential L43-47 · decodeIssueTrackerCredential L49-52 · layer L78
 - `IssueTrackerRegistry.ts` (74)
   IssueTrackerRegistry L17-28 · fromTrackers L29-40 · layer L71-73
-- `linkedThreads.test.ts` (57)
-- `linkedThreads.ts` (69) — The threads an issue is linked to; the rows and filters `linkedThreads` uses for pull requests.
-  listLinkedIssueThreads L15-68
+- `linkedThreads.test.ts` (108)
+- `linkedThreads.ts` (78) — The threads an issue is linked to; the rows and filters `linkedThreads` uses for pull requests.
+  listLinkedIssueThreads L15-77

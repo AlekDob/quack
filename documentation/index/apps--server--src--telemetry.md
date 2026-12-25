@@ -6,21 +6,28 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/telemetry/
-- `AnalyticsService.test.ts` (430)
-  RecordedBatchRequest L29-47 · RecordedBatchBody L49-64 · SentEvent L85 · Respond L86-88
-- `AnalyticsService.ts` (421) — T3 ingest retains events and deduplicates retries by UUID.
-  BufferedAnalyticsEvent L28-35 · DeliveryState L37-45 · retryDelayMs L65-68 · AnalyticsService L110-132 · serverOsFromNodePlatform L134-150 · make L151-418 · layer L420
-- `DelegatedTaskAnalytics.ts` (86) — Record one anonymous `mcp.delegated_task.finished` event per app-owned task reaching final status.
-  SubagentEvent L18 · layer L85
+- `AnalyticsService.test.ts` (520)
+  SentBatch L45 · Harness L48-58
+- `AnalyticsService.ts` (660) — T3 ingest retains events and deduplicates retries by UUID.
+  SendingTier L44 · BufferedAnalyticsEvent L46-60 · AnalyticsErrorReport L61-68 · DeliveryState L70-78 · retryDelayMs L109-112 · AnalyticsService L150-200 · serverOsFromNodePlatform L202-217 · make L218-657 · layer L659
+- `DelegatedTaskAnalytics.ts` (90) — Record one `mcp.delegated_task.finished` event per app-owned task reaching final status.
+  SubagentEvent L19 · layer L89
 - `FeatureUsage.ts` (92)
   FeatureUsage L3-6 · Payload L8 · commandFeatureUsage L79-87 · featureUsage L88-91
-- `Identify.test.ts` (84)
-  CapturedLog L18-21
-- `Identify.ts` (165) — Who an install belongs to, from strongest to weakest. `connect` is the T3
-  TelemetryOwnerSource L18 · TelemetryOwnerSource L19 · TelemetryOwner L21-25 · TelemetryIdentityReadError L27-37 · TelemetryAnonymousIdGenerationError L39-49 · TelemetryAnonymousIdPersistenceError L51-61 · TelemetryIdentityError L63-66 · isNotFoundError L68-70 · getTelemetryIdentity L140-150 · getServerOwners L151-164
-- `ProviderDimensions.test.ts` (109)
-- `ProviderDimensions.ts` (293) — Anonymous provider and model for a model selection. Instance ids are
-  ProviderDimensions L9-17 · providerDimensions L18-29 · modelLabel L68-74 · catalogSlug L76-101 · AgentThread L102-105 · Fields L107 · crossProvider L123-124 · MAX_REPORTED_DEPTH L134-139 · callerOrigin L140-153 · handoffSettings L154-205 · toolOutcome L213-239 · agentToolProperties L240-292
-- `ProviderUsageAnalytics.test.ts` (223)
-- `ProviderUsageAnalytics.ts` (431) — Provider token reporting: one `provider.turn.completed` per provider turn and one
-  ProviderTurnOrigin L39-46 · ProviderTurnSegment L47-50 · ProviderTurnAnalyticsContext L52-60 · ProviderTurnReport L62-66 · RunSettledReport L68-74 · Properties L76-77 · ModelLabeler L78 · selectedEffort L104-112 · selectedServiceTier L121-131 · modelObservation L132-142 · selectionProperties L144-157 · childKind L159-162 · counters L164-172 · providerTurnProperties L174-208 · requestKind L209-216 · sumOf L218-234 · combinedStatus L235-244 · RequestTurn L246-250 · RequestEntry L252-257 · RequestUsageLedger L266-375 · evictOldest L377-381 · ProviderTurnAnalytics L383-397 · layer L399-430
+- `HealthTelemetry.test.ts` (216)
+  Recorded L22-27
+- `HealthTelemetry.ts` (292) — Full-only health events: a server update's result, a server or desktop window that died, and a
+  HealthState L41 · TimerReading L47-55 · summarizeTimer L81-107 · HealthTelemetry L109-115 · layer L291
+- `Identify.test.ts` (62)
+- `Identify.ts` (164) — Who an install belongs to, from strongest to weakest. `connect` is the T3
+  TelemetryOwnerSource L18 · TelemetryOwnerSource L19 · TelemetryOwner L21-25 · TelemetryIdentityReadError L27-37 · TelemetryAnonymousIdGenerationError L39-49 · TelemetryAnonymousIdPersistenceError L51-61 · TelemetryIdentityError L63-66 · isNotFoundError L68-70 · getTelemetryIdentity L139-149 · getServerOwners L150-163
+- `ProviderDimensions.test.ts` (223)
+- `ProviderDimensions.ts` (346)
+  ProviderDimensions L10-18 · providerDimensions L19-30 · claudePlan L77-87 · providerAuthKind L88-115 · modelLabel L116-122 · catalogSlug L124-150 · AgentThread L151-154 · Fields L156 · crossProvider L172-173 · MAX_REPORTED_DEPTH L183-188 · callerOrigin L189-202 · handoffSettings L203-254 · toolOutcome L262-288 · agentToolProperties L289-345
+- `ProviderUsageAnalytics.test.ts` (235)
+- `ProviderUsageAnalytics.ts` (489) — Provider token reporting: one `provider.turn.completed` per provider turn and one
+  ProviderTurnOrigin L42-49 · ProviderTurnSegment L50-53 · ProviderTurnAnalyticsContext L55-63 · ProviderTurnReport L65-75 · RunSettledReport L77-87 · Properties L89-90 · ModelLabeler L91 · selectedEffort L117-125 · selectedServiceTier L134-144 · modelObservation L145-160 · selectionProperties L162-177 · childKind L179-182 · counters L184-192 · providerTurnProperties L194-231 · requestKind L232-239 · sumOf L241-257 · combinedStatus L258-267 · RequestTurn L269-273 · RequestEntry L275-280 · RequestUsageLedger L289-404 · evictOldest L406-410 · ProviderTurnAnalytics L412-426 · layer L428-488
+- `eventProjection.ts` (390) — What each analytics event may carry at each tier. Every other property is dropped here, on the
+  TOOL_COUNT_FIELDS L11-18 · ToolCountField L19 · Check L23 · Fields L24 · EventSpec L26-37 · OPERATION_NAME L71 · ProjectedEvent L358-366 · projectEvent L367-389
+- `toolNames.ts` (67) — Provider tools that reach T3 Code as a generic tool call. A tool with its own kind, such as a
+  TOOL_NAME_KEYS L44-50 · toolNameKey L51-57 · countToolNames L58-66

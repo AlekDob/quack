@@ -16,6 +16,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `acp-session-list-keeps-full-pages.e2e.ts` (88) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
 - `acp-session-list-keeps-pagination-token.e2e.ts` (90) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
 - `acp-short-answer-stays-visible.e2e.ts` (108) — oxlint-disable effecttsgo/node-builtin-import -- Seed a local recording for the dev Replay agent.
+- `acp-side-chat-switch-keeps-parent-history.e2e.ts` (237) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages local ACP executables.
 - `acp-sign-in-error-keeps-whole-characters.e2e.ts` (89) — The key emoji straddles the 500-unit limit on the agent's diagnostic.
 - `acp-title-uses-replacement-after-clear.e2e.ts` (117) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
 - `acp-titled-empty-choice-label.e2e.ts` (109) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local Replay recording.
@@ -51,7 +52,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `caret-onto-trigger-leaves-keys-with-text.e2e.ts` (75)
 - `changes-breakdown-follows-file-kind.e2e.ts` (46)
 - `changes-follows-in-place-branch-checkout.e2e.ts` (66)
-- `changes-respects-scrolling-while-restoring.e2e.ts` (135) — <reference lib="dom" />
+- `changes-respects-scrolling-while-restoring.e2e.ts` (137) — <reference lib="dom" />
 - `changes-restores-the-end-of-the-diff.e2e.ts` (49) — <reference lib="dom" />
 - `chat-file-links-distinguish-normalized-names.e2e.ts` (34)
 - `chat-link-modifiers.e2e.ts` (64) — <reference lib="dom" />
@@ -155,6 +156,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `history-reveals-thread-after-unsent-draft.e2e.ts` (58)
 - `holding-stash-delete-keeps-other-prompts.e2e.ts` (48)
 - `holding-stash-shortcut-keeps-prompt-saved.e2e.ts` (27)
+- `home-link-keeps-open-draft-in-history.e2e.ts` (28) — <reference lib="dom" />
 - `home-path-tool-rows-show-as-written.e2e.ts` (117) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
 - `html-report-in-dot-folder.e2e.ts` (28)
 - `ident-diff-expands-unchanged-lines.e2e.ts` (67) — <reference lib="dom" />
@@ -322,6 +324,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `saved-font-allows-escape.e2e.ts` (19)
 - `scheduled-task-base-branch-finds-fetched-refs.e2e.ts` (86)
 - `scheduled-task-base-branch-keeps-search-pending.e2e.ts` (72) — <reference lib="dom" />
+- `scheduled-worktree-keeps-many-tracked-repositories.e2e.ts` (77)
 - `scratch-folder-follows-language.e2e.ts` (91) — <reference lib="dom" />
 - `scroll-to-end-stays-with-its-thread.e2e.ts` (100) — <reference lib="dom" />
 - `second-server.ts` (87) — A second T3 server for scenarios that need another machine: its own T3 home, the replay
@@ -355,8 +358,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `symlinked-themes-follow-grandparent-restore.e2e.ts` (89)
 - `t3-mobile.ts` (94) — `test` for iOS scenarios: e2e's mobile test plus `t3`, which seeds state like the web one and
   MobileT3 L17-20 · test L47-92 · IOS L93
-- `t3.ts` (367) — `test` for web scenarios: e2e's web test plus `t3`, which seeds state and opens the signed-in
-  T3State L39-56 · T3Thread L58-60 · T3 L62-72 · runPromise L73-74 · ServerApi L84-93 · makeState L102-255 · environmentId L308-318 · rpcClient L319-343 · test L345-365 · WEB L366
+- `t3.ts` (375) — <reference lib="dom" />
+  T3State L41-58 · T3Thread L60-62 · T3 L64-74 · runPromise L75-76 · ServerApi L86-95 · makeState L104-257 · environmentId L310-320 · rpcClient L321-345 · test L347-373 · WEB L374
 - `task-folder-adds-repository-with-trailing-space.e2e.ts` (75)
 - `terminal-answers-query-after-output-backlog.e2e.ts` (175) — <reference lib="dom" />
   flood L16-174
@@ -405,6 +408,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-title-keeps-old-hangul-syllable.e2e.ts` (23)
 - `title-failure-keeps-whole-characters.e2e.ts` (71) — The emoji's two UTF-16 units straddle unit 299, where the server cuts the failure message.
 - `unborn-commit-dialog-shows-net-counts.e2e.ts` (37)
+- `undo-snooze-restores-earlier-wake-time.e2e.ts` (78) — <reference lib="dom" />
 - `undo-unpin-keeps-legacy-pin-position.e2e.ts` (73) — <reference lib="dom" />
 - `usage-close-restores-focus-after-branch-picker.e2e.ts` (30)
 - `usage-close-restores-focus-on-issues.e2e.ts` (26)

@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/search/
-- `HighlightedSearchLine.tsx` (189)
-  Range L10-13 · CodeToken L15-20 · Segment L22-28 · normalizeRanges L30-49 · splitToken L51-92 · tokenStyle L94-102 · HighlightedTokens L104-126 · firstLineTokens L128-139 · SyntaxHighlightedTokens L141-160 · HighlightedSearchLine L162-188
+- `HighlightedSearchLine.tsx` (122)
+  Range L11-14 · CodeToken L16-21 · tokenStyle L23-31 · HighlightedTokens L33-59 · firstLineTokens L61-72 · SyntaxHighlightedTokens L74-93 · HighlightedSearchLine L95-121
 - `ProjectContentSearchDialog.composition.browser.test.tsx` (94)
-- `ProjectContentSearchDialog.tsx` (356)
-  ProjectContentSearchDialogProps L21-25 · MatchGroup L28-31 · splitPath L33-38 · groupMatches L40-52 · SearchOptionButton L54-79 · EmptyContentSearchDialog L81-99 · OpenContentSearchDialog L105-341 · ProjectContentSearchDialog L343-355
+- `ProjectContentSearchDialog.tsx` (343)
+  ProjectContentSearchDialogProps L26-30 · SearchOptionButton L33-58 · EmptyContentSearchDialog L60-78 · OpenContentSearchDialog L84-328 · ProjectContentSearchDialog L330-342

@@ -6,9 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/triage/
-- `triageTarget.ts` (12) — The machine triage runs on: the one on screen, else the first connected
-  pickTriageEnvironment L5-11
 - `usePrepareTriage.ts` (20) — Asks a machine to prepare a triage session. The result carries the prompt
   usePrepareTriage L12-19
 - `useStartTriage.ts` (118)
-  useStartTriage L30-117
+  useStartTriage L29-117

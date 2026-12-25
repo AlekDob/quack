@@ -8,10 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## scripts/metrics/core/
 - `fixture.ts` (59) — The weight client-metrics and mobile-metrics seed: a branch changing many files, and its pull
   DIFF_FILES L6 · sourceFile L8-17 · pullRequestDetail L19-58
-- `forge.ts` (741) — A fake GitHub Enterprise host for the server-metrics soak: the GitHub API the server polls for a
-  ForgeRequest L38-45 · Failure L65-67 · FakePullRequest L69-73 · FakePullRequestFile L75-83 · FakePullRequestDetail L84-91 · serveFakeGitHub L92-738 · FakeGitHub L740
-- `report.ts` (306) — The pure half the benchmarks share: summary statistics, how two series of runs compare, the
-  round L5 · percentile L10-16 · median L17-24 · slope L25-34 · bootstrapMedianDifference L42-56 · Count L58-60 · topCounts L61-70 · MachineState L72-78 · MachineState L79-81 · competingBetween L82-93 · HEAVY_LOAD_PER_CPU L94 · HEAVY_OTHER_CPU_SHARE L95-97 · loadWarnings L98-123 · describeFailure L124-142 · Floors L143-149 · Floors L150-152 · SOAK_LEAK L153-155 · floorFor L156-173 · cell L175-182 · compareSeries L183-238 · NOISY_SHARE L246-252 · noiseOfSeries L253-305
+- `forge.ts` (746) — A fake GitHub Enterprise host for the server-metrics soak: the GitHub API the server polls for a
+  ForgeRequest L38-45 · Failure L65-67 · FakePullRequest L69-73 · FakePullRequestFile L75-83 · FakePullRequestDetail L84-91 · serveFakeGitHub L92-743 · FakeGitHub L745
+- `report.ts` (312) — The pure half the benchmarks share: summary statistics, how two series of runs compare, the
+  round L5 · percentile L10-16 · median L17-24 · slope L25-34 · bootstrapMedianDifference L42-62 · Count L64-66 · topCounts L67-76 · MachineState L78-84 · MachineState L85-87 · competingBetween L88-99 · HEAVY_LOAD_PER_CPU L100 · HEAVY_OTHER_CPU_SHARE L101-103 · loadWarnings L104-129 · describeFailure L130-148 · Floors L149-155 · Floors L156-158 · SOAK_LEAK L159-161 · floorFor L162-179 · cell L181-188 · compareSeries L189-244 · NOISY_SHARE L252-258 · noiseOfSeries L259-311
 - `run.ts` (254) — The effectful half the benchmarks share: alternating A/B rounds, the machine watcher that
   MetricsError L23-28 · output L29-33 · powershell L34-37 · nowMs L38 · httpServerOn L40-43 · descendantsOf L44-78 · freePort L79-85 · machineLoad L87-106 · watchMachine L170-213 · runAbRounds L214-253
 
@@ -33,19 +33,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Profile L138-139 · ApiRequest L163-172 · Environment L558-566 · ServerOptions L568-575 · Server L1058 · RunOptions L1609-1626 · RunFlags L2220-2232
 
 ## scripts/metrics/web/
-- `client-metrics.test.ts` (218)
+- `client-metrics.test.ts` (235)
 - `client-metrics.ts` (2157) — Measures thread switching, right-panel cost and client memory/CPU in the real web app: a
   ThreadName L164 · Seeded L166-180 · measureLoads L669-688 · Harness L734-746 · Mode L747-750 · Driver L904-906 · MeasureOptions L1312-1330
-- `probes.ts` (192) — Scripts client-metrics.ts runs inside the page. They are strings because they run in
-  RENDER_PROBE L12-117 · ProbeReading L120-126 · ProbeReading L127-129 · rendersOf L130-140 · DOM_CENSUS L141-174 · Census L176-191
+- `probes.ts` (193) — Scripts client-metrics.ts runs inside the page. They are strings because they run in
+  RENDER_PROBE L12-118 · ProbeReading L121-127 · ProbeReading L128-130 · rendersOf L131-141 · DOM_CENSUS L142-175 · Census L177-192
 - `report.ts` (544) — The pure half of client-metrics.ts: the JSON it writes, its tables, how two files
   SWITCH_CASES L22-33 · INTERACTION_CASES L34-44 · CASES L45 · SwitchCase L46 · InteractionCase L47 · Case L48 · isSwitchCase L49-52 · Renders L61 · Switch L77 · Step L91-93 · Panel L99 · Load L110 · Memory L118 · Idle L131 · SoakSample L139 · Run L157 · ClientMetrics L159-167 · ClientMetrics L168-170 · parseCases L171-195 · soakSlopes L204-216 · soakLeaks L217-224 · PAINT_THRESHOLD_MS L225 · flatten L232-300 · WORKLOAD_KEYS L301-302 · PROBE_KEYS L303-305 · workloadDifferences L306-323 · summaryTable L331-514 · compareClientMetrics L515-534 · noiseReport L535-543
-- `trace.ts` (449) — What a Chromium trace of client-metrics.ts says about each measured step: the input's
-  TraceEvent L28-58 · TraceEvent L59 · Trace L60-65 · SourceMapper L66-72 · originalPosition L73-83 · MARK_PREFIX L84 · END_LABEL L85-86 · STEP_WINDOW_MS L87 · Weighted L94 · TraceStep L101-122 · TraceStep L123 · CallSite L124-128 · CallSite L129-131 · packageOf L132-141 · normalizeSource L142-150 · Thread L152-158 · mainThread L159-179 · Profile L181-188 · cpuProfile L189-223 · analyzeTrace L246-448
+- `trace.ts` (466) — What a Chromium trace of client-metrics.ts says about each measured step: the input's
+  TraceEvent L28-58 · TraceEvent L59 · Trace L60-65 · SourceMapper L66-72 · originalPosition L73-83 · MARK_PREFIX L84 · END_LABEL L85-86 · STEP_WINDOW_MS L87 · Weighted L94 · TraceStep L101-122 · TraceStep L123 · CallSite L124-128 · CallSite L129-131 · packageOf L132-141 · normalizeSource L142-150 · Thread L152-158 · mainThread L159-181 · Profile L183-190 · cpuProfile L191-227 · analyzeTrace L250-465
 
 ## scripts/metrics/wire/
-- `report.ts` (521)
-  WireByteTotalsSchema L5-12 · WireByteTotals L13 · WireMetricCeilingSchema L15-18 · WireScenarioSchema L20-34 · WireScenario L35 · WireBucketSchema L37-44 · WireModeSummarySchema L46-58 · WireTransferBenchmarkSchema L60-66 · WireTransferBenchmark L67 · ClientWireMetricSchema L69-75 · ClientWireMetric L76 · ClientWireBenchmarkSchema L78-81 · ClientWireBenchmark L82 · WireSnapshotSchema L84-88 · WireSnapshot L89 · hasConsistentServerAggregates L104-159 · normalizeWireSnapshot L161-186 · formatBytes L188-192 · formatValue L194-196 · formatDelta L198-209 · modeLabel L213-215 · isRemoteNoise L217-220 · formatWireSummary L222-305 · WireComparisonResult L307-311 · compareWireSnapshots L313-520
-- `wire-metrics.test.ts` (366)
-  makeServerBenchmark L12-110 · makeClientBenchmark L112-365
+- `report.ts` (528)
+  WireByteTotalsSchema L5-12 · WireByteTotals L13 · WireMetricCeilingSchema L15-18 · WireScenarioSchema L20-34 · WireScenario L35 · WireBucketSchema L37-44 · WireModeSummarySchema L46-58 · WireTransferBenchmarkSchema L60-66 · WireTransferBenchmark L67 · ClientWireMetricSchema L69-75 · ClientWireMetric L76 · ClientWireBenchmarkSchema L78-88 · ClientWireBenchmark L89 · WireSnapshotSchema L91-95 · WireSnapshot L96 · hasConsistentServerAggregates L111-166 · normalizeWireSnapshot L168-193 · formatBytes L195-199 · formatValue L201-203 · formatDelta L205-216 · modeLabel L220-222 · isRemoteNoise L224-227 · formatWireSummary L229-312 · WireComparisonResult L314-318 · compareWireSnapshots L320-527
+- `wire-metrics.test.ts` (373)
+  makeServerBenchmark L12-110 · makeClientBenchmark L112-372
 - `wire-metrics.ts` (283) — Runs and compares T3 Code's bidirectional server wire transfer benchmark and client wire

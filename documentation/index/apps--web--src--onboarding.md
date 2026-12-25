@@ -17,7 +17,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   partitionOnboardingProjects L11-27 · OnboardingProjectGroup L29-36 · latestActivity L38-42 · groupOnboardingProjects L44-90 · resolveOnboardingProjectId L91-110 · isNewOnboardingProject L111-131 · resolveOnboardingLandingProject L133-147 · splitOnboardingProjectPath L149-161 · onboardingProjectKey L163-165
 - `providerReadiness.logic.test.ts` (89)
 - `providerReadiness.logic.ts` (69)
-  quoteProviderBinary L15-34 · getOnboardingProviderState L36-47 · resolveOnboardingProviderLoginCommand L48-68
+  quoteProviderBinary L16-35 · getOnboardingProviderState L37-47 · resolveOnboardingProviderLoginCommand L48-68
 - `useProjectScans.ts` (29)
   useProjectScans L14-28
 - `welcomePage.logic.test.ts` (80)

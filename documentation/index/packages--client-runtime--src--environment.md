@@ -6,11 +6,11 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/environment/
-- `descriptor.ts` (22)
-  fetchRemoteEnvironmentDescriptor L12-21
+- `descriptor.ts` (27)
+  fetchRemoteEnvironmentDescriptor L12-26
 - `endpoint.test.ts` (13)
 - `endpoint.ts` (10)
   environmentEndpointUrl L3-9
 - `index.ts` (4)
-- `scoped.ts` (70)
-  scopeProjectRef L11-16 · scopeThreadRef L18-23 · scopedRefKey L25-28 · scopedProjectKey L30-32 · scopedThreadKey L34-36 · parseScopedKey L38-47 · parseScopedProjectKey L49-58 · parseScopedThreadKey L60-69
+- `scoped.ts` (78)
+  scopeProjectRef L11-16 · scopeThreadRef L18-23 · scopedRefKey L25-28 · scopedProjectKey L30-32 · scopedThreadKey L34-38 · lazyScopedThreadKeySet L39-44 · parseScopedKey L46-55 · parseScopedProjectKey L57-66 · parseScopedThreadKey L68-77

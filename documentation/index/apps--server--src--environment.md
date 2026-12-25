@@ -6,21 +6,24 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/environment/
-- `DirectEndpoints.test.ts` (412)
-- `DirectEndpoints.ts` (281)
-  NetworkInterfacesMap L36-38 · DirectEndpoints L41-50 · resolveBoundEndpoints L62-102 · make L174-256 · layer L258-264 · startDiscovery L265-280
-- `RemoteOpenTargets.test.ts` (194)
-  CommandResult L28-31
-- `RemoteOpenTargets.ts` (110) — Host addresses carry no zone, so dialing one leaves through an arbitrary interface.
-  RemoteOpenTargets L18-27 · make L28-107 · layer L109
+- `DirectEndpoints.test.ts` (543)
+- `DirectEndpoints.ts` (336)
+  NetworkInterfacesMap L42-44 · DirectEndpoints L47-56 · resolveBoundEndpoints L68-110 · probeCloudMetadata L163-187 · make L188-311 · layer L313-319 · startDiscovery L320-335
+- `PrivateNetworkListener.test.ts` (56) — oxlint-disable effecttsgo/node-builtin-import -- Drives the listener with real sockets.
+- `PrivateNetworkListener.ts` (96) — Serves a loopback server on private addresses of this machine too.
+  PrivateNetworkListener L11-17 · OpenListener L19-24 · make L25-89 · layer L91-95
+- `RemoteOpenTargets.test.ts` (278)
+  CommandResult L31-34
+- `RemoteOpenTargets.ts` (141)
+  RemoteOpenTargets L24-33 · make L34-138 · layer L140
 - `ServerEnvironment.test.ts` (372)
-- `ServerEnvironment.ts` (406)
-  ServerEnvironmentIdPersistenceError L35-49 · ServerEnvironment L51-57 · ServerEnvironmentIdentity L59-64 · platformOs L66-77 · platformArch L79-90 · make L188-398 · layerIdentity L400 · layer L402-405
+- `ServerEnvironment.ts` (419)
+  ServerEnvironmentIdPersistenceError L37-51 · ServerEnvironment L53-59 · ServerEnvironmentIdentity L61-66 · platformOs L68-79 · platformArch L81-92 · make L190-411 · layerIdentity L413 · layer L415-418
 - `ServerEnvironmentLabel.test.ts` (76)
 - `ServerEnvironmentLabel.ts` (228)
   ResolveServerEnvironmentLabelInput L10-12 · ServerEnvironmentLabelCommandProbe L18 · ServerEnvironmentLabelFileError L20-31 · ServerEnvironmentLabelCommandError L33-45 · normalizeLabel L47-50 · parseMachineInfoValue L52-69 · resolveServerEnvironmentLabel L203-227
-- `ServerEnvironmentMachine.ts` (172) — SMBIOS 3.x System Enclosure types (table 17).
-  normalize L63-66 · machineKindFromAppleProductName L68-75 · machineKindFromDmi L77-92 · detectServerEnvironmentMachineKind L153-171
+- `ServerEnvironmentMachine.ts` (197) — SMBIOS 3.x System Enclosure types (table 17).
+  normalize L63-66 · machineKindFromAppleProductName L68-75 · namesVirtualMachine L77-80 · machineKindFromDmi L82-96 · isLinuxVirtualMachine L155-172 · detectServerEnvironmentMachineKind L178-196
 - `staleWhileRevalidate.test.ts` (83)
 - `staleWhileRevalidate.ts` (117)
   Entry L11-23 · makeStaleWhileRevalidate L24-116

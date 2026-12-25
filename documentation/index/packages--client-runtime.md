@@ -8,4 +8,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/
 - `README.md` (38) — Client Runtime
   Public subpaths L6-20 · Dependency direction L22-37
-- `vite.config.ts` (15)
+- `vite.config.ts` (16)

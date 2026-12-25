@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/guest/
-- `GuestShareService.test.ts` (1378)
-  RecordedAnalytics L121-124
-- `GuestShareService.ts` (845)
-  GuestShareAccessError L99-122 · SessionClaims L140 · GuestShareService L145-210 · SentReply L211-216 · layer L844
-- `guestAttachments.test.ts` (22) — Shown as a link, in code, or not at all: the guest sees no image, so none loads.
-- `guestAttachments.ts` (145) — A file from a guest's message request, saved by the multipart parser to a temporary path.
-  GuestUpload L12-18 · InspectedGuestUpload L19-25 · GuestUploadRejection L27-29 · GuestAttachmentDraft L30-37 · GUEST_UPLOAD_HEADER_BYTES L38 · matchesImageSignature L53-54 · guestHostImageType L68-76 · repliesShowImage L77-94 · classifyGuestUploads L107-144
+- `GuestShareService.test.ts` (1529)
+- `GuestShareService.ts` (928)
+  GuestShareAccessError L111-134 · SessionClaims L152 · GuestShareService L157-226 · SentReply L227-232 · layer L927
+- `guestAttachments.test.ts` (40) — Shown as a link, in code, or not at all: the guest sees no image, so none loads.
+- `guestAttachments.ts` (141) — A file from a guest's message request, saved by the multipart parser to a temporary path.
+  GuestUpload L11-17 · InspectedGuestUpload L18-24 · GuestUploadRejection L26-28 · GuestAttachmentDraft L29-36 · GUEST_UPLOAD_HEADER_BYTES L37 · matchesImageSignature L52-53 · guestHostImageType L67-75 · repliesShowImage L76-92 · classifyGuestUploads L105-140
 - `guestView.ts` (39) — The thread's model as the owner's composer labels it, from the configured providers.
   guestThreadModel L9-23 · guestShareView L24-38
-- `http.test.ts` (204)
-- `http.ts` (376)
-  layer L364-375
+- `http.test.ts` (393)
+  readFirstThreadSseEventJson L146-392
+- `http.ts` (387)
+  layer L375-386

@@ -6,13 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/diagnostics/
+- `HistoryReads.test.ts` (134)
+- `HistoryReads.ts` (243)
+  Route L23-37 · Observe L39-52 · HistoryReads L54-56 · category L69-84 · Count L86-92 · layer L235-242
 - `ProcessDiagnostics.test.ts` (184)
   makeNativeSnapshot L22-36 · layerTelemetryFor L38-183
-- `ProcessDiagnostics.ts` (168)
-  ProcessSignalFailed L16-27 · ProcessDiagnostics L29-39 · formatElapsed L41-49 · canSignalCategory L51-57 · make L58-165 · layer L167
-- `ProcessResourceMonitor.ts` (90)
-  ProcessResourceMonitor L13-20 · isLegacyBackendCategory L22-31 · make L32-87 · layer L89
-- `TraceDiagnostics.test.ts` (215)
-  ns L11-13 · record L15-39 · aggregateLines L44-52 · readTraces L54-214
-- `TraceDiagnostics.ts` (486)
-  TraceEventLike L23-27 · TraceDiagnosticsOptions L29-34 · TraceFileReadError L36-47 · TraceDiagnostics L49-56 · TraceDiagnosticsErrorSummary L58-61 · toRotatedTracePaths L73-83 · isRecordObject L85-87 · toStringValue L89-91 · toNumberValue L93-95 · unixNanoToDateTime L97-106 · readExitTag L108-111 · readExitCause L113-116 · isTraceEvent L118-120 · readEventAttributes L122-126 · makeEmptyDiagnostics L128-157 · isNotFoundError L159-161 · insertBounded L163-178 · makeTraceDiagnosticsAggregator L195-389 · streamTraceFileLines L390-415 · make L416-476 · layer L478 · readTraceDiagnostics L480-485
+- `ProcessDiagnostics.ts` (169)
+  ProcessSignalFailed L16-27 · ProcessDiagnostics L29-39 · formatElapsed L41-49 · canSignalCategory L51-57 · make L58-166 · layer L168
+- `ProcessResourceMonitor.ts` (91)
+  ProcessResourceMonitor L13-20 · isLegacyBackendCategory L22-31 · make L32-88 · layer L90
+- `TraceDiagnostics.test.ts` (249)
+  ns L11-13 · record L15-39 · aggregateLines L44-52 · readTraces L54-248
+- `TraceDiagnostics.ts` (520)
+  TraceEventLike L23-27 · TraceDiagnosticsOptions L29-34 · TraceFileReadError L36-47 · TraceDiagnostics L49-56 · TraceDiagnosticsErrorSummary L58-61 · toRotatedTracePaths L67-77 · isRecordObject L79-81 · toStringValue L83-85 · toNumberValue L87-89 · unixNanoToEpochMillis L96-116 · readExitTag L118-121 · readExitCause L123-126 · isTraceEvent L128-130 · readEventAttributes L132-136 · makeEmptyDiagnostics L138-167 · isNotFoundError L169-171 · insertBounded L173-188 · makeTraceDiagnosticsAggregator L205-423 · streamTraceFileLines L424-449 · make L450-510 · layer L512 · readTraceDiagnostics L514-519

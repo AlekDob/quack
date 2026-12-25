@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MobileBehaviorCase L9-28 · CASES L34-351
 - `device.ts` (322) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-json-in-effect -- drives agent-device and the
   DeviceError L28-31 · APP_ID L33 · SCHEME L34 · ProbeState L36-63 · FeedSample L65-77 · Recording L79-83 · AxNode L85-98 · DeviceOptions L100-107 · makeDevice L109-319 · Device L321
-- `environment.ts` (511) — oxlint-disable effecttsgo/node-builtin-import -- the eval owns a server subprocess and a scratch workspace.
-  EVAL_INSTANCE L39 · EVAL_MODEL L40 · uuid L42 · EnvironmentError L44-52 · spawnLogged L53-64 · freePort L66-75 · writeScratch L105-146 · EnvironmentOptions L147-155 · startEnvironment L156-508 · EvalEnvironment L510
+- `environment.ts` (514) — oxlint-disable effecttsgo/node-builtin-import -- the eval owns a server subprocess and a scratch workspace.
+  EVAL_INSTANCE L39 · EVAL_MODEL L40 · uuid L42 · EnvironmentError L44-52 · spawnLogged L53-64 · freePort L66-77 · writeScratch L108-149 · EnvironmentOptions L150-158 · startEnvironment L159-511 · EvalEnvironment L513
 - `fake-fx.ts` (263) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, effecttsgo/global-console -- a tiny s
   Json L14 · Message L15-21 · request L53-59 · fillerText L60-76 · Script L78-85 · scriptOf L86-100 · waitForRelease L102-105 · streamText L107-118 · runPrompt L120-180 · handle L184-242 · main L244-262
 - `grade.ts` (234) — Pure grading for the mobile behavior eval: frame and scroll math, checks, and the summary.

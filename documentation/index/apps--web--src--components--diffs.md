@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/diffs/
 - `AnnotatableCodeView.browser.test.tsx` (180)
   ViewerProps L11-54 · file L61-81 · view L83-104 · click L106-112 · editor L114-118 · typeComment L120-128 · setup L130-179
-- `AnnotatableCodeView.tsx` (388)
-  DiffCommentAnnotationEntry L28-34 · DiffCommentAnnotationGroup L36-39 · DiffCommentLineAnnotation L41 · AnnotatableCodeViewHandle L42 · annotationSide L45-47 · draftAnnotation L49-59 · appendAnnotationEntry L61-88 · AnnotatableCodeViewProps L90-122 · DiffSelectionContext L124-126 · AnnotatableCodeView L128-387
+- `AnnotatableCodeView.tsx` (508)
+  DiffCommentAnnotationEntry L31-37 · DiffCommentAnnotationGroup L39-42 · DiffCommentLineAnnotation L44 · AnnotatableCodeViewHandle L45 · DraftTextStore L49-53 · createDraftTextStore L55-71 · DiffCommentDraftComposerProps L73-82 · DiffCommentDraftComposer L84-122 · annotationSide L124-126 · draftAnnotation L128-138 · pushAnnotationEntry L140-158 · AnnotatableCodeViewProps L160-192 · DiffSelectionContext L194-196 · AnnotatableCodeView L198-507
 - `DiffCommentAnnotation.browser.test.tsx` (78)
 - `DiffCommentAnnotation.tsx` (231)
   DiffCommentSecondaryAction L23-28 · DiffCommentAnnotationProps L30-49 · DiffCommentAnnotation L51-230
@@ -21,32 +21,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DiffFileStatus L6-30
 - `DiffFileTree.browser.test.tsx` (77)
   findTreeRow L6-12
-- `DiffFileTree.tsx` (301)
-  DiffFileTreeProps L38-48 · DiffFileTree L50-300
-- `StyledDiffCodeView.browser.test.tsx` (152)
-  captureWorkerPools L18-32 · RepeatedDiffs L33-151
-- `StyledDiffCodeView.tsx` (279) — oxlint-disable eslint/no-restricted-imports -- This is the single styled adapter around Pierre's raw viewer.
-  DIFF_VIEW_UNSAFE_CSS L16-216 · StyledDiffCodeViewOptions L218-221 · StyledDiffCodeViewProps L223-230 · StyledDiffCodeView L232-278
+- `DiffFileTree.tsx` (300)
+  DiffFileTreeProps L37-47 · DiffFileTree L49-299
+- `StyledDiffCodeView.browser.test.tsx` (168)
+  captureWorkerPools L18-32 · RepeatedDiffs L33-167
+- `StyledDiffCodeView.tsx` (118) — oxlint-disable eslint/no-restricted-imports -- This is the single styled adapter around Pierre's raw viewer.
+  DIFF_VIEW_UNSAFE_CSS L18 · useLongLineNotes L28-50 · StyledDiffCodeViewOptions L52-55 · StyledDiffCodeViewProps L57-64 · StyledDiffCodeView L66-117
 - `codeViewContextExpansion.browser.test.ts` (60) — - a/notes.txt
   parsePartialDiff L23-59
 - `commentSubmitShortcut.ts` (24)
   CommentSubmitShortcutEvent L1-7 · isCommentSubmitShortcut L9-23
-- `diffFileTree.logic.test.ts` (14)
-- `diffFileTree.logic.ts` (136)
-  DiffFileTreeEntry L12-15 · toGitStatus L17-29 · diffFileTreeEntries L31-45 · diffFileTreeModel L46-73 · collectDirectoryPaths L75-86 · compareDiffFileTreeEntries L88-100 · pathDepth L102-104 · buildDiffFileTreeUpdates L106-135
-- `diffHeaderClick.ts` (27) — Controls own their actions; handling the chevron here too would toggle twice.
-  getDiffHeaderClickAction L1-18 · getDiffHeaderFileKey L20-26
+- `diffFileTree.logic.test.ts` (62)
+- `diffFileTree.logic.ts` (158)
+  DiffFileTreeEntry L12-15 · toGitStatus L17-29 · diffFileTreeEntries L31-45 · diffFileTreeModel L46-76 · collectDirectoryPaths L78-93 · diffFileTreePositions L94-105 · compareDiffFileTreeEntries L107-119 · withDepth L121-123 · buildDiffFileTreeUpdates L125-157
+- `diffHeaderClick.ts` (29) — Controls own their actions; handling the chevron here too would toggle twice.
+  getDiffHeaderClickAction L3-20 · getDiffHeaderFileKey L22-28
 - `useCodeViewFileReveal.test.ts` (51)
   viewer L6-50
 - `useCodeViewFileReveal.ts` (187)
   FileRevealHandle L9-30 · expandPartialDiffToLine L31-53 · createCodeViewFileReveal L63-179 · useCodeViewFileReveal L181-186
-- `useCodeViewScrollRestore.test.ts` (101) — A file whose first readable row under the sticky header is `topLineNumber`.
-  renderedFile L9-23 · viewer L25-56 · mount L58-100
-- `useCodeViewScrollRestore.ts` (159) — StyledDiffCodeView's diffHeaderHeight.
-  Viewer L7-14 · ScrollRestoreHandle L16-19 · TopLine L21-25 · SavedPosition L27-34 · topLine L38-66 · createCodeViewScrollRestore L67-143 · useCodeViewScrollRestore L145-158
+- `useCodeViewScrollRestore.test.ts` (174) — A file whose first readable row under the sticky header is `topLineNumber`.
+  renderedFile L9-24 · splitRow L26-34 · splitViewer L36-70 · viewer L72-103 · mount L105-173
+- `useCodeViewScrollRestore.ts` (168) — StyledDiffCodeView's diffHeaderHeight.
+  Viewer L7-14 · ScrollRestoreHandle L16-19 · TopLine L21-25 · SavedPosition L27-34 · topLine L38-75 · createCodeViewScrollRestore L76-152 · useCodeViewScrollRestore L154-167
 - `useHideTestFiles.ts` (10)
   useHideTestFiles L7-9
-- `useReviewFilePatches.browser.test.tsx` (129)
-  PatchAtom L10 · source L32-45 · Probe L47-128
-- `useReviewFilePatches.ts` (279)
-  useReviewFilePatches L22-187 · reviewFileQueries L189-242 · sortedReviewFiles L244-246 · ReviewPatchTarget L248
+- `useReviewFilePatches.browser.test.tsx` (227)
+  PatchAtom L10 · source L38-51 · Probe L53-226
+- `useReviewFilePatches.ts` (373)
+  useReviewFilePatches L24-221 · ReviewPatchQuery L223 · ReviewPatchQueryAt L224 · ReviewPatchRequest L225-228 · ReviewFiles L229 · ReviewPatchRows L230-233 · createReviewPatchCache L242-335 · createParsedPatchAtom L337-353 · ParsedPatchAtom L354 · ReviewPatchResult L355-358 · parsedPatchAtom L364-372

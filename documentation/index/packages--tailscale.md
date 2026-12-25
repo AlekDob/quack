@@ -7,7 +7,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/tailscale/src/
 - `index.ts` (2)
-- `tailscale.test.ts` (492)
-  assertCarriesNoSecret L29-56 · mockHandle L59-80 · layerSpawner L81-86 · layerMockSpawner L88-491
-- `tailscale.ts` (924)
+- `tailscale.test.ts` (569)
+  assertCarriesNoSecret L29-56 · mockHandle L59-80 · layerSpawner L81-86 · layerMockSpawner L88-568
+- `tailscale.ts` (941)
   DEFAULT_TAILSCALE_SERVE_PORT L14-20 · TailscaleStderrDiagnostic L46-53 · TailscaleStderrDiagnostic L54 · TailscaleCommandSpawnError L79-89 · TailscaleCommandOutputError L91-101 · TailscaleCommandExitError L103-116 · TailscaleCommandTimeoutError L118-129 · TailscaleCommandError L131-135 · TailscaleStatusParseError L137-144 · TailscaleStatusJson L157 · TailscaleStatus L159-173 · normalizeMagicDnsName L188-196 · isTailscaleIpv4Address L198-214 · parseTailscaleStatus L216-243 · readTailscaleStatus L309-311 · TailscaleExitNode L331-339 · readTailscaleExitNode L360-362 · readTailscaleSshEnabled L383-385 · buildTailscaleHttpsBaseUrl L387-398 · TailscaleServeHttpsDisabledError L459-466 · ensureTailscaleServe L468-489 · TailscaleServeRoute L490-505 · tailscaleServeOffArgs L506-520 · disableTailscaleServe L521-536 · disableTailscaleServeTcp L537-538 · parseTailscaleServeRoutesTo L629-677 · readTailscaleServeRoutesTo L678-691 · TailscaleServeRootHolder L692-699 · parseTailscaleServeRootHolders L700-730 · readTailscaleServeRootHolder L749-762 · +2 more

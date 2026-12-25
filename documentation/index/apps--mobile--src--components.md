@@ -6,28 +6,28 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/components/
-- `AssistantCitationSheet.tsx` (133)
-  contextBefore L17-22 · contextAfter L24-29 · AssistantCitationSheet L31-132
+- `AssistantCitationSheet.tsx` (137)
+  contextBefore L17-24 · contextAfter L26-32 · AssistantCitationSheet L34-136
 - `BrandMark.tsx` (45)
   BrandMark L16-44
 - `CompactBrandTitle.tsx` (102)
   brandTitleOffset L15-18 · CompactBrandTitle L20-101
-- `ComposerAttachmentStrip.tsx` (378)
-  ComposerAttachmentStripProps L36-51 · ComposerAttachmentThumbnailProps L53-65 · ComposerAttachmentThumbnail L67-113 · useComposerImagePreviewUri L120-142 · ComposerImageAttachment L144-190 · ComposerAttachmentContent L192-215 · ComposerFileAttachment L217-262 · ComposerVideoAttachment L264-295 · ComposerAttachmentStrip L297-377
+- `ComposerAttachmentStrip.tsx` (402)
+  ComposerAttachmentStripProps L39-54 · ComposerAttachmentThumbnailProps L56-68 · ComposerAttachmentThumbnail L70-136 · useComposerImagePreviewUri L143-165 · ComposerImageAttachment L167-213 · ComposerAttachmentContent L215-238 · ComposerFileAttachment L240-285 · ComposerVideoAttachment L287-318 · ComposerAttachmentStrip L320-401
 - `ComposerContextAttachment.tsx` (154)
-  ComposerContextAttachment L27-153
+  ComposerContextAttachment L26-153
 - `ComposerContextSheet.tsx` (510)
   ContextField L39-73 · OpenedFilePreview L74-80 · ContextSource L82-96 · ComposerContextSheet L98-509
-- `ComposerEditor.ios.test.tsx` (275)
-  NativeEvent L14-19 · NativeProps L21-27 · NativeView L38-77 · pend L78-87 · emit L89-161 · ThreadComposer L165-242 · renderFlushableComposer L244-274
-- `ComposerEditor.tsx` (369)
-  ComposerEditorProps L54-62 · ComposerEditor L64-368
-- `ComposerModelControl.tsx` (122)
-  ComposerModelControl L13-121
-- `ComposerSurface.tsx` (291)
-  lowercaseMidline L34-36 · collapsedEditorInset L38-41 · useCompactComposerEditor L48-145 · COMPOSER_TRANSITION_DURATION_MS L147-148 · INLINE_EDITOR_MIN_WIDTH L172 · ComposerSurface L177-240 · COMPOSER_BOTTOM_GUTTER L241-243 · useComposerChrome L244-261 · useComposerBottomInset L262-287 · useComposerTextStyle L288-290
-- `ComposerToolbar.tsx` (458)
-  ComposerInlineControl L27-137 · ComposerToolbarRow L139-161 · ComposerToolbarScroller L163-284 · ComposerActionButton L286-346 · ComposerToolbarButton L348-457
+- `ComposerEditor.ios.test.tsx` (304)
+  NativeEvent L14-19 · NativeProps L21-27 · NativeView L38-77 · pend L78-87 · emit L89-161 · ThreadComposer L165-242 · renderFlushableComposer L244-303
+- `ComposerEditor.tsx` (405)
+  ComposerEditorProps L59-69 · ComposerEditor L71-404
+- `ComposerModelControl.tsx` (123)
+  ComposerModelControl L13-122
+- `ComposerSurface.tsx` (306)
+  lowercaseMidline L35-37 · collapsedEditorInset L39-42 · useCompactComposerEditor L49-160 · COMPOSER_TRANSITION_DURATION_MS L162-163 · INLINE_EDITOR_MIN_WIDTH L187 · ComposerSurface L192-255 · COMPOSER_BOTTOM_GUTTER L256-258 · useComposerChrome L259-276 · useComposerBottomInset L277-302 · useComposerTextStyle L303-305
+- `ComposerToolbar.tsx` (459)
+  ComposerInlineControl L27-138 · ComposerToolbarRow L140-162 · ComposerToolbarScroller L164-285 · ComposerActionButton L287-347 · ComposerToolbarButton L349-458
 - `EnvironmentMachineSymbol.tsx` (42)
   ENVIRONMENT_MACHINE_SYMBOLS L6-14 · EnvironmentMachineSymbol L26-41
 - `LoadingScreen.tsx` (37)
@@ -45,20 +45,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `NewThreadButton.shared.tsx` (44)
   NewThreadButton L8-43
 - `NewThreadButton.tsx` (2)
-- `PdfPreview.android.tsx` (157)
-  PdfPreview L53-67 · PdfPreviewSession L69-156
+- `PdfPreview.android.tsx` (155)
+  PdfPreview L49-63 · PdfPreviewSession L65-154
 - `PdfPreview.tsx` (40) — Mints a fresh URL for Retry, since a reconnect can move the environment to a new address.
   PdfPreviewProps L9-13 · PdfPreview L15-39
 - `PierreEntryIcon.tsx` (33)
   PierreEntryIcon L7-32
-- `ProjectFavicon.tsx` (272)
-  ProjectFavicon L38-106 · ProjectFaviconSource L108-111 · FallbackProjectFavicon L113-133 · ProjectIconGlyphView L135-183 · ProjectFaviconImage L185-271
-- `ProviderIcon.tsx` (226)
-  ProviderIconProps L23-27 · AcpRegistryFallbackIcon L29-38 · AcpRegistryProviderIcon L40-76 · ProviderIcon L78-167 · ProviderInstanceIcon L169-225
+- `ProjectFavicon.tsx` (275)
+  ProjectFavicon L38-106 · ProjectFaviconSource L108-111 · FallbackProjectFavicon L113-133 · ProjectIconGlyphView L135-186 · ProjectFaviconImage L188-274
+- `ProviderIcon.tsx` (246)
+  ProviderIconProps L23-27 · AcpRegistryFallbackIcon L29-38 · AcpRegistryProviderIcon L40-76 · ProviderIcon L78-167 · ProviderInstanceIcon L169-245
 - `QuackMark.tsx` (23) — Quack: the duck mark, dark strokes on light themes and light strokes on dark ones.
   QuackMark L12-22
-- `RelativeTime.tsx` (24) — The React Compiler caches inline relativeTime calls on the timestamp alone.
-  RelativeTime L6-23
+- `RelativeTime.tsx` (33) — `sentence` wraps the time in one translated message ("asked 5m ago"); otherwise a compact
+  RelativeTime L12-32
 - `RenderErrorBoundary.logic.ts` (12)
   errorDetailsPreview L5-11
 - `RenderErrorBoundary.tsx` (132)
@@ -83,22 +83,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AndroidActivityIndicator L7-44 · AppActivityIndicator L46
 - `AppActivityIndicator.tsx` (4)
   AppActivityIndicator L3
-- `AppBar.android.test.tsx` (91) — React Navigation throws this outside a navigator, as for the Arrange threads sheet.
-  render L54-90
-- `AppBar.android.tsx` (315)
-  selectMenuItem L22-25 · SearchState L27-32 · AppBar L34-50 · SearchableAppBar L51-78 · AppBarView L80-314
+- `AppBar.android.test.tsx` (92) — React Navigation throws this outside a navigator, as for the Arrange threads sheet.
+  render L55-91
+- `AppBar.android.tsx` (351)
+  listSearchMode L24 · selectMenuItem L26-29 · SearchState L31-36 · AppBar L38-54 · SearchableAppBar L55-82 · AppBarView L84-350
 - `AppBar.test.tsx` (82)
-- `AppBar.tsx` (329)
-  iosIcon L28-30 · MailMenu L32 · mailMenuItems L33-45 · AppBar L47-328
-- `AppBar.types.ts` (132) — Android overflow menu: the row's second line.
-  AppBarAction L5-22 · AppBarMenuItem L24-43 · AppBarMenu L45-51 · AppBarConfirm L53-58 · AppBarSearch L60-78 · AppBarProps L80-131
-- `AppSymbol.android.tsx` (423) — Package-root imports eagerly register the entire Tabler icon set in Metro.
-  AppSymbolName L382-387 · AppSymbolViewProps L389 · isAppSymbolName L391-393 · AppSymbolView L395-420 · SymbolView L422
+- `AppBar.tsx` (363)
+  listSearchMode L33 · iosIcon L35-37 · titleMenu L39-51 · MailMenu L53 · mailMenuItems L54-66 · AppBar L68-362
+- `AppBar.types.ts` (137) — Android overflow menu: the row's second line.
+  AppBarAction L5-22 · AppBarMenuItem L24-43 · AppBarMenu L45-51 · AppBarConfirm L53-58 · AppBarSearch L60-78 · AppBarProps L80-136
+- `AppSymbol.android.tsx` (444) — Package-root imports eagerly register the entire Tabler icon set in Metro.
+  AppSymbolName L403-408 · AppSymbolViewProps L410 · isAppSymbolName L412-414 · AppSymbolView L416-441 · SymbolView L443
 - `AppSymbol.tabler.d.ts` (8) — Tabler 3.44 exports per-icon runtime modules but points their declarations at missing files.
-- `AppSymbol.tsx` (51)
-  AppSymbolView L31-48 · SymbolView L50
-- `AppText.tsx` (54)
-  AppTextProps L14-17 · AppText L19-31 · AppTextInputProps L33-36 · AppTextInput L38-53
+- `AppSymbol.tsx` (53)
+  AppSymbolView L33-50 · SymbolView L52
+- `AppText.tsx` (63)
+  AppTextProps L14-17 · AppText L19-33 · PLAIN_INPUT_CLASS_NAME L34-39 · PLAIN_INPUT_LINE_STYLE L40 · AppTextInputProps L42-45 · AppTextInput L47-62
 - `BottomSheetContext.ts` (5) — True inside a draggable bottom sheet, which owns the downward drag at the top of its content.
   BottomSheetContext L4
 - `Button.android.tsx` (120)
@@ -119,10 +119,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ControlPill L10-120
 - `Dialog.android.test.tsx` (74) — Every click handler a button was rendered with, so a test can deliver a
   mountHost L47-73
-- `Dialog.android.tsx` (300)
-  AlertRequest L27-32 · DialogRequest L34-37 · PresentedDialog L39-43 · setPresented L48-51 · submitRequest L53-58 · closeUnanswered L60-65 · dismiss L66-70 · subscribe L72-77 · getPresented L79-81 · alert L83-92 · confirm L94-96 · prompt L98-100 · Host L102-153 · DialogPresentation L155-285 · DialogPresentationProps L287-299
-- `Dialog.tsx` (40)
-  alert L9-11 · confirm L13-22 · prompt L24-35 · Host L37-39
+- `Dialog.android.tsx` (320)
+  AlertRequest L26-32 · DialogRequest L34-37 · PresentedDialog L39-43 · setPresented L48-51 · submitRequest L53-58 · closeUnanswered L60-65 · dismiss L66-70 · subscribe L72-77 · getPresented L79-81 · alert L83-85 · choose L87-98 · confirm L100-102 · prompt L104-106 · Host L108-168 · DialogPresentation L170-304 · DialogPresentationProps L306-319
+- `Dialog.tsx` (46)
+  alert L8-10 · choose L12-15 · confirm L17-27 · prompt L29-41 · Host L43-45
 - `Dialog.types.ts` (21)
   ConfirmDialogRequest L1-9 · TextInputDialogRequest L11-20
 - `EmptyState.tsx` (56)
@@ -131,16 +131,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ErrorBanner L3-5
 - `FilePreviewGallery.tsx` (17)
   FilePreviewGallery L5 · useFilePreviewGallery L7-16
-- `FilePreviewModal.android.tsx` (271)
-  PdfDocumentPreview L32-105 · DocumentPreview L107-163 · ImagePreviewProps L165-168 · ImagePreviewHeader L175-177 · ImagePreviewPageHeader L179-200 · imageViewingProps L201-208 · ImagePreview L210-239 · AndroidFilePreview L241-267 · FilePreviewModal L268-270
-- `FilePreviewModal.tsx` (114)
-  NativeFilePreview L42-110 · FilePreviewModal L111-113
+- `FilePreviewModal.android.tsx` (254)
+  PdfDocumentPreview L32-105 · DocumentPreview L107-163 · ImagePreviewProps L165-168 · ImagePreviewHeader L173-175 · ImagePreviewPageHeader L177-198 · imageViewingProps L199-206 · ImagePreview L208-222 · AndroidFilePreview L224-250 · FilePreviewModal L251-253
+- `FilePreviewModal.tsx` (116)
+  NativeFilePreview L41-112 · FilePreviewModal L113-115
 - `FilePreviewModal.types.ts` (62)
   FilePreviewMetadata L6-13 · FilePreviewItem L15-20 · FilePreviewSource L22-24 · ResolvedFilePreviewDocument L26-31 · FilePreviewImage L32-37 · FilePreviewImages L38-42 · ResolvedFilePreviewSource L44 · FilePreviewModalProps L46-53 · FilePreviewViewerProps L54-61
 - `FilePreviewSession.test.tsx` (295)
   Viewer L131-138 · openGallery L147-294
-- `FilePreviewSession.tsx` (294)
-  FilePreviewSessionOptions L35-39 · PreviewResolutionError L41-48 · remotePreviewFailureMessage L54-62 · ResolvedPreviewUri L64-67 · resolvePreviewUri L69-102 · pdfActionsSource L103-112 · ResolvedFilePreview L114-244 · FilePreviewSession L245-293
+- `FilePreviewSession.tsx` (300)
+  FilePreviewSessionOptions L35-39 · PreviewResolutionError L41-48 · remotePreviewFailureMessage L54-62 · ResolvedPreviewUri L64-67 · resolvePreviewUri L69-103 · pdfActionsSource L104-113 · ResolvedFilePreview L115-250 · FilePreviewSession L251-299
 - `FitSheet.android.tsx` (75) — The route sizes the sheet to this content, so the column shrinks to fit and stops short of the top.
   FitSheet L11-51 · SheetContainer L53-74
 - `FitSheet.tsx` (69)
@@ -169,28 +169,34 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GlassBackdrop L7-33
 - `GlassSurface.tsx` (103)
   GlassSurfaceProps L24-34 · GlassSurface L36-102
-- `IconButton.android.tsx` (83)
-  IconButton L15-82
+- `IconButton.android.tsx` (96)
+  IconButton L15-95
 - `IconButton.tsx` (45)
   IconButton L14-44
 - `IconButton.types.ts` (14) — Android only.
   IconButtonProps L3-13
+- `KeyboardPaddedBody.android.tsx` (12) — Shrinks a list's body above the keyboard so its last rows can scroll into view.
+  KeyboardPaddedBody L5-11
+- `KeyboardPaddedBody.tsx` (7) — iOS scroll views inset for the keyboard themselves (`automaticallyAdjustKeyboardInsets`).
+  KeyboardPaddedBody L4-6
 - `KeyboardSheetBody.android.tsx` (42) — The toolbar sticks to the keyboard on its own, over the body's bottom edge.
   KeyboardSheetBody L11-41
-- `KeyboardSheetBody.tsx` (31) — A sheet's body that stays above the keyboard, with its toolbar between the two.
-  KeyboardSheetBody L10-30
+- `KeyboardSheetBody.tsx` (37) — A sheet's body that stays above the keyboard, with its toolbar between the two.
+  KeyboardSheetBody L10-36
 - `KeyboardSheetBody.types.ts` (8) — A row of actions that rides the keyboard, such as attach and send.
   KeyboardSheetBodyProps L3-7
 - `ListActionRow.tsx` (43)
   ListActionRow L8-42
 - `ListChoiceRow.tsx` (64)
   ListChoiceRow L11-63
-- `ListRow.tsx` (67) — Marks the row as the chosen option while it still navigates.
-  ListRow L9-66
+- `ListInputRow.tsx` (129)
+  ListInputRowProps L10-34 · ListInputRow L35-128
+- `ListRow.tsx` (68) — Marks the row as the chosen option while it still navigates.
+  ListRow L9-67
 - `ListRowLayout.tsx` (87) — Drawn in the icon column for marks a single symbol can't express.
   ListRowContentProps L8-18 · ListRowLayout L20-86
-- `ListSection.tsx` (50)
-  ListSection L7-49
+- `ListSection.tsx` (86) — Explains the section, or why its rows are locked.
+  LIST_SECTION_RADIUS L7-8 · ListSection L10-67 · SectionProblem L69-85
 - `ListToggleRow.tsx` (64) — A mixed row flips the value last picked on it, so a pick that some environments dropped can be
   ListToggleRow L13-63
 - `LoadingStrip.tsx` (16)
@@ -211,8 +217,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PresentationSource L5-7
 - `NativePresentation.tsx` (18)
   PresentationSourceProps L5-8 · PresentationSource L15-17
-- `NativeSwitch.android.tsx` (42) — RN Pressable must own touch: Compose-handled switch taps can activate the parent row instead.
-  NativeSwitch L9-41
+- `NativeSwitch.android.tsx` (57) — RN Pressable must own touch: Compose-handled switch taps can activate the parent row instead.
+  NativeSwitch L9-56
 - `NativeSwitch.tsx` (2)
 - `NativeSwitch.types.ts` (13)
   ThemedSwitchProps L3-12
@@ -222,8 +228,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeThemeHost L5-10
 - `NavigationRow.tsx` (68)
   NavigationRow L10-67
-- `Notice.tsx` (89)
-  Notice L10-88
+- `Notice.tsx` (98)
+  Notice L28-97
 - `NumberField.android.tsx` (47)
   NumberField L8-46
 - `NumberField.tsx` (116)
@@ -261,26 +267,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `RefreshControl.tsx` (3) — oxlint-disable-next-line eslint/no-restricted-imports -- The wrapper every screen must use.
 - `RoutedFormSheetContext.ts` (4)
   RoutedFormSheetContext L3
-- `RowPressable.tsx` (37)
-  RowPressable L8-36
-- `ScreenContent.tsx` (60) — The body below a screen's AppBar. On Android it is the rounded card every pane and sheet
-  ScreenContent L17-59
+- `RowPressable.tsx` (71) — iPhones do not emit pointer hover events; skipping Gesture.Hover() avoids mounting a native
+  HoverableRowPressable L12-40 · RowPressable L42-70
+- `ScreenContent.tsx` (67) — The body below a screen's AppBar. On Android it is the rounded card every pane and sheet
+  ScreenContent L18-66
 - `ScreenHeaderButton.android.tsx` (2)
 - `ScreenHeaderButton.tsx` (6)
   ScreenHeaderButton L3-5
-- `ScreenScrollView.tsx` (36) — The screen's surface class. UIKit's scroll-edge material under the header takes the scroll
-  ScreenScrollViewBottomInset L6-10 · ScreenScrollViewSurface L11 · ScreenScrollView L13-35
+- `ScreenScrollView.tsx` (41) — The screen's surface class. UIKit's scroll-edge material under the header takes the scroll
+  ScreenScrollViewBottomInset L6-10 · ScreenScrollViewSurface L11 · ScreenScrollView L13-40
 - `SearchField.test.tsx` (90) — Mirrors React Native's TextInput: a commit whose `value` differs from the last native text
 - `SearchField.tsx` (99)
   SearchFieldProps L7-17 · SearchField L19-98
 - `SecretRevealButton.tsx` (28) — Eye toggle that shows or hides a secret field's typed text.
   SecretRevealButton L7-27
-- `SecretTextInput.android.tsx` (88)
-  NativeSecretInputRef L11-13 · NativeSecretInputProps L15-29 · nativeColor L36-45 · SecretTextInput L46-87
-- `SecretTextInput.tsx` (41) — Masked field for a value that must stay out of password managers and suggestions.
-  SecretTextInput L9-40
-- `SecretTextInput.types.ts` (19) — Receives the field's current text, so a submit never uses a stale render of it.
-  SecretTextInputHandle L1-3 · SecretTextInputProps L5-18
+- `SecretTextInput.android.tsx` (94)
+  NativeSecretInputRef L11-13 · NativeSecretInputProps L15-29 · nativeColor L36-45 · SecretTextInput L46-93
+- `SecretTextInput.tsx` (48) — Masked field for a value that must stay out of password managers and suggestions.
+  SecretTextInput L10-47
+- `SecretTextInput.types.ts` (21) — Receives the field's current text, so a submit never uses a stale render of it.
+  SecretTextInputHandle L1-3 · SecretTextInputProps L5-20
 - `SegmentedControl.android.tsx` (2)
 - `SegmentedControl.shared.tsx` (191)
   computeSegmentWidths L18-41 · SegmentedControl L43-190
@@ -290,12 +296,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SegmentedControlProps L1-14
 - `SelectionRow.tsx` (105) — A picker row in a grouped list; the first and last rows round the group's corners.
   SelectionRow L10-104
-- `Sheet.android.tsx` (49)
-  Sheet L13-48
-- `Sheet.tsx` (78)
-  Sheet L18-77
-- `Sheet.types.ts` (10) — Blocks the close button and the swipe, such as while a submit is in flight.
-  SheetProps L3-9
+- `Sheet.android.tsx` (67)
+  Sheet L14-66
+- `Sheet.tsx` (131)
+  Sheet L30-130
+- `Sheet.types.ts` (24) — A page pushed over a sheet's content, with its own title and a back button.
+  SheetPage L6-10 · SheetProps L12-23
 - `SheetHeader.android.tsx` (67)
   SheetCloseButton L10-21 · SheetHeader L23-66
 - `SheetHeader.tsx` (202)
@@ -342,24 +348,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ToolbarProps L3-5
 - `TreeRow.android.tsx` (144)
   TreeRow L26-102 · AndroidCompactStopButton L104-143
-- `TreeRow.shared.tsx` (185) — The leading column, wide enough for a status dot's halo.
-  TREE_PAD_X L28 · TREE_PAD_Y L29 · TREE_DISCLOSURE_SIZE L30-32 · TREE_TEXT_INSET L33 · TreeRowLeading L47-101 · TreeRowControls L102-108 · TreeRowDisclosure L110-120 · TreeRowBody L122-170 · TreeBranch L171-184
+- `TreeRow.shared.tsx` (193) — The leading column, wide enough for a status dot's halo.
+  TREE_PAD_X L28 · TREE_PAD_Y L29 · TREE_DISCLOSURE_SIZE L30-32 · TREE_TEXT_INSET L33 · TreeRowLeading L47-101 · TreeRowControls L102-108 · TreeRowDisclosure L110-120 · TreeRowBody L122-178 · TreeBranch L179-192
 - `TreeRow.tsx` (83) — The whole row is one VoiceOver element, so Stop sits inside it and is offered as a custom
   TreeRow L16-57 · CompactStopButton L59-82
-- `TreeRow.types.ts` (44) — Depth in the tree. Each level indents one step; steps past the fourth are narrower.
-  TreeRowStop L5-9 · TreeRowProps L11-33 · TreeBranchProps L35-43
+- `TreeRow.types.ts` (46) — Depth in the tree. Each level indents one step; steps past the fourth are narrower.
+  TreeRowStop L5-9 · TreeRowProps L11-35 · TreeBranchProps L37-45
 - `VideoPreviewModal.android.tsx` (223)
   PlaybackState L27-34 · useMediaPlayback L36-60 · useLocalPlayback L62-78 · MediaPreviewModal L80-94 · LocalPreviewModal L96-108 · OpenVideoPreviewModal L110-195 · VideoPreviewModal L197-222
-- `VideoPreviewModal.tsx` (175)
-  NativeVideoPreview L40-160 · VideoPreviewModal L162-174
-- `WelcomeIntro.tsx` (123)
-  LayerImage L29-72 · WelcomeIntro L74-122
+- `VideoPreviewModal.tsx` (176)
+  NativeVideoPreview L39-161 · VideoPreviewModal L163-175
+- `WelcomeIntro.tsx` (222)
+  Scheme L32 · LayerName L33 · preloadWelcomeArt L59-67 · LayerImage L71-118 · Placement L120-126 · SplashLift L127-143 · WelcomeIntro L145-221
 - `WindowOverlay.android.tsx` (26) — CameraX's SurfaceView bleeds outside rounded corners in a translucent window.
   WindowOverlay L5-25
 - `WindowOverlay.tsx` (23)
   WindowOverlay L5-22
-- `WorkspaceAppBar.android.tsx` (246)
-  WorkspaceAppBarProps L30-47 · createWorkspaceAppBarStore L49-76 · WorkspaceAppBarScope L86-99 · WorkspaceAppBarHost L101-105 · useHasWorkspaceAppBar L107-111 · WorkspaceAppBar L112-133 · WorkspaceAppBarView L134-245
+- `WorkspaceAppBar.android.tsx` (253)
+  WorkspaceAppBarProps L30-47 · createWorkspaceAppBarStore L49-76 · WorkspaceAppBarScope L86-99 · WorkspaceAppBarHost L101-105 · useHasWorkspaceAppBar L107-111 · WorkspaceAppBar L112-133 · WorkspaceAppBarView L134-252
 - `headerMenu.android.ts` (13)
   splitAndroidHeaderActions L1-12
 - `listMetrics.android.ts` (11) — Material's 48dp touch target and 56dp one-line list item.
@@ -374,8 +380,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   segmentedControlColors L12-58
 - `useAndroidControlSizing.ts` (13)
   useAndroidControlSizing L7-12
-- `useBarInset.ts` (83)
-  useBarInset L20-34 · useBarOverlap L35-44 · useContentTopInset L45-51 · useContentBottomInset L52-58 · useSearchToolbarInset L59-69 · useSheetContentBottomInset L70-78 · useUnadjustedBottomInset L79-82
+- `useBarInset.ts` (99)
+  useBarInset L22-36 · useBarOverlap L37-40 · usePreventHeaderMinimization L42-57 · useContentTopInset L58-64 · useContentBottomInset L65-71 · useSearchToolbarInset L72-82 · SHEET_BAR_OVERLAP L83-85 · useSheetContentBottomInset L86-94 · useUnadjustedBottomInset L95-98
 - `useControlTheme.ts` (14)
   useControlTheme L3-13
 - `useToolbarLayout.ts` (22) — Shared Android header geometry; class-based spacing uses the app's 14dp rem.

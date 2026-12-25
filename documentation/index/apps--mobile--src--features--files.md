@@ -6,45 +6,45 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/files/
-- `AttachmentDocumentBody.tsx` (119)
-  nativeViewerKind L17-22 · AttachmentDocumentBody L24-118
-- `AttachmentFileScreen.tsx` (284)
-  AttachmentFileRouteParams L28-37 · AttachmentFileScreenProps L39 · AttachmentFileScreen L41-283
-- `AudioFilePreview.tsx` (103)
-  timestamp L11-14 · AudioFilePreview L16-102
+- `AttachmentDocumentBody.tsx` (140)
+  nativeViewerKind L17-22 · AttachmentDocumentBody L24-139
+- `AttachmentFileScreen.tsx` (290)
+  AttachmentFileRouteParams L29-38 · AttachmentFileScreenProps L40 · AttachmentFileScreen L42-289
+- `AudioFilePreview.tsx` (118)
+  timestamp L13-16 · AudioFilePreview L18-117
 - `DelimitedFilePreview.tsx` (45) — oxlint-disable react/no-array-index-key -- Captured table cells have stable positions and may contain identica
   DelimitedFilePreview L9-44
-- `EpubFilePreview.tsx` (66)
-  EpubFilePreview L10-65
-- `FileMarkdownPreview.tsx` (314)
-  MarkdownPreviewStyles L50-52 · useMarkdownPreviewStyles L54-90 · FileMarkdownPreview L92-309 · ChunkSeparator L311-313
+- `EpubFilePreview.tsx` (81)
+  EpubFilePreview L11-80
+- `FileMarkdownPreview.tsx` (321)
+  MarkdownPreviewStyles L52-54 · useMarkdownPreviewStyles L56-92 · FileMarkdownPreview L94-316 · ChunkSeparator L318-320
 - `FilePasswordPrompt.tsx` (46)
   FilePasswordPrompt L9-45
 - `FilePreviewFeedback.tsx` (36)
   FilePreviewLoading L7-22 · FilePreviewNotice L24-35
-- `FileTreeBrowser.tsx` (300)
-  cachedFileTree L26-34 · FileTreeBrowser L105-299
-- `SourceFileSurface.tsx` (489)
-  SourceFileSurfaceProps L49-62 · SourceHighlightStatus L64 · useSourceFileModel L164-186 · SourceHighlightStatusView L188-202 · useSourceFileRefresh L204-216 · NativeSourceFileSurface L218-277 · JavaScriptSourceFileSurface L279-476 · SourceFileSurface L478-488
-- `ThreadFilesRouteScreen.tsx` (1264)
-  FilesBrowserHeader L98-123 · FileHeader L125-197 · FileViewMode L201 · firstRouteParam L203-206 · normalizeRoutePath L208-214 · normalizeRouteLine L216-222 · defaultViewMode L224-234 · FileContent L236-378 · ThreadFilesRouteScreenProps L380-385 · ThreadFileRouteScreenProps L387-394 · useThreadFilesWorkspace L396-427 · FilesUnavailable L429-457 · FilesToolbarBottomFade L459-485 · ThreadFilesTreeScreen L487-650 · ThreadFileScreen L652-1263
+- `FileTreeBrowser.tsx` (304)
+  cachedFileTree L26-34 · FileTreeBrowser L105-303
+- `SourceFileSurface.tsx` (492)
+  SourceFileSurfaceProps L49-62 · SourceHighlightStatus L64 · useSourceFileModel L164-186 · SourceHighlightStatusView L188-203 · useSourceFileRefresh L205-217 · NativeSourceFileSurface L219-278 · JavaScriptSourceFileSurface L280-479 · SourceFileSurface L481-491
+- `ThreadFilesRouteScreen.tsx` (1299)
+  FilesBrowserHeader L101-126 · FileHeader L128-200 · FileViewMode L204 · firstRouteParam L206-209 · normalizeRoutePath L211-217 · normalizeRouteLine L219-225 · defaultViewMode L227-237 · FileContent L239-399 · ThreadFilesRouteScreenProps L401-406 · ThreadFileRouteScreenProps L408-415 · useThreadFilesWorkspace L417-448 · FilesUnavailable L450-478 · FilesToolbarBottomFade L480-506 · ThreadFilesTreeScreen L508-671 · ThreadFileScreen L673-1298
 - `WorkspaceFileImagePreview.tsx` (93)
   ResolvedWorkspaceFileImagePreview L14-73 · WorkspaceFileImagePreview L75-92
 - `WorkspaceFilePreviewError.tsx` (58)
   WorkspaceFilePreviewError L11-57
 - `WorkspaceFileVideoPreview.tsx` (36)
   WorkspaceFileVideoPreview L8-35
-- `WorkspaceFileWebPreview.test.tsx` (63)
-  ShouldStartLoad L5
-- `WorkspaceFileWebPreview.tsx` (129)
-  WorkspaceFileWebPreview L19-25 · isOtherSiteWebLink L27-34 · DocumentWebPreview L36-128
-- `ZipArchiveView.test.tsx` (267)
-  setup L160-266
-- `ZipArchiveView.tsx` (960)
-  isZipFile L63-70 · ZipArchive L72-77 · ZipFailure L85 · ZipFailureError L103-109 · errorMessage L113-115 · readArchiveBody L117-144 · openArchive L146-191 · ArchiveState L193-196 · useZipArchive L198-302 · ZipTreeRowView L304-363 · ZipArchiveHeader L365-396 · ZipArchiveProgress L398-435 · ZipArchiveFailure L437-475 · ZipArchiveList L477-576 · ZipArchiveView L578-681 · addZipEntryToDraft L683-713 · EntryContent L715-723 · ZipEntryView L725-959
-- `filePath.test.ts` (51)
-- `filePath.ts` (155)
-  isWindowsAbsolutePath L13-15 · isAbsolutePath L17-19 · fileRoutePathSegments L21-24 · isWindowsPathStyle L26-28 · basename L30-33 · resolveWorkspaceFilePath L35-42 · normalizeRelativePath L44-60 · resolveFileLinkPath L62-72 · resolveMarkdownFileLinkPath L74-83 · resolveWorkspaceRelativeFilePath L85-111 · isVideoPreviewFile L113-115 · isAudioPreviewFile L117-119 · isSvgImagePreviewFile L121-123 · isMarkdownPreviewFile L125-127 · needsWorkspaceFileContents L129-144 · fileHeaderSubtitle L146-154
+- `WorkspaceFileWebPreview.test.tsx` (112)
+  ShouldStartLoad L5 · LoadHandlers L7-11
+- `WorkspaceFileWebPreview.tsx` (150)
+  LoadHandlers L20-23 · WorkspaceFileWebPreview L25-31 · isOtherSiteWebLink L33-40 · DocumentWebPreview L42-149
+- `ZipArchiveView.test.tsx` (269)
+  setup L161-268
+- `ZipArchiveView.tsx` (1015)
+  isZipFile L84-91 · ZipArchive L93-98 · ZipFailure L106 · ZipFailureError L124-134 · errorMessage L138-140 · readArchiveBody L142-169 · openArchive L171-217 · ArchiveState L219-222 · useZipArchive L224-339 · ZipTreeRowView L341-400 · ZipArchiveHeader L402-433 · ZipArchiveProgress L435-472 · ZipArchiveFailure L474-512 · ZipArchiveList L514-613 · ZipArchiveView L615-722 · addZipEntryToDraft L724-756 · EntryContent L758-766 · ZipEntryView L768-1014
+- `filePath.test.ts` (58)
+- `filePath.ts` (164)
+  isWindowsAbsolutePath L13-15 · isAbsolutePath L17-19 · fileRoutePathSegments L21-24 · isWindowsPathStyle L26-28 · basename L30-33 · resolveWorkspaceFilePath L35-42 · normalizeRelativePath L44-60 · resolveFileLinkPath L62-80 · resolveMarkdownFileLinkPath L82-92 · resolveWorkspaceRelativeFilePath L94-120 · isVideoPreviewFile L122-124 · isAudioPreviewFile L126-128 · isSvgImagePreviewFile L130-132 · isMarkdownPreviewFile L134-136 · needsWorkspaceFileContents L138-153 · fileHeaderSubtitle L155-163
 - `fileTree.test.ts` (43)
 - `fileTree.ts` (135)
   FileTreeNode L3-9 · VisibleFileTreeNode L11-14 · MutableFileTreeNode L16-22 · createMutableNode L24-35 · freezeNode L37-45 · compareNodes L49-57 · buildFileTree L59-91 · flattenNode L93-121 · flattenFileTree L123-134
@@ -52,21 +52,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NATIVE_SOURCE_CONTENT_WIDTH L11 · createNativeSourceStyle L13-32 · expandTabs L36-38 · nativeSourceRowId L40-42 · buildNativeSourceRows L44-55 · buildNativeSourceTokens L57-74 · buildNativeSourceCommentData L76-107
 - `preload-workspace-file.ts` (86)
   preloadKey L20-26 · preloadWorkspaceFileContents L28-85
-- `source-file-document.test.ts` (21)
-- `source-file-document.ts` (94)
-  SourceFileDocument L7-11 · removeOldestCachedDocument L16-24 · prepareSourceFileDocument L26-57 · boundedSelectableSourceTokens L58-68 · SelectableSourceHtmlStyle L70-78 · selectableSourceHtml L79-93
+- `source-file-document.test.ts` (31)
+- `source-file-document.ts` (104)
+  SourceFileDocument L7-11 · removeOldestCachedDocument L16-24 · prepareSourceFileDocument L26-57 · boundedSelectableSourceTokens L58-71 · SelectableSourceHtmlStyle L74-82 · selectableSourceHtml L88-103
 - `sourceHighlightingState.ts` (45)
   SourceHighlightInput L11-15 · SourceHighlightCacheKey L17 · SourceHighlightError L19-25 · sourceHighlightAtom L43-44
 - `text-decoder-polyfill.ts` (18) — Hermes's TextDecoder rejects legacy labels such as GB18030, so GBK source files could not be previewed.
-- `thread-file-navigator-pane.tsx` (106)
-  ThreadFileNavigatorPane L17-105
+- `thread-file-navigator-pane.tsx` (109)
+  ThreadFileNavigatorPane L18-108
 - `useFileTreeEntries.test.tsx` (400)
   Query L14-21 · Result L22-28 · QueryState L29-36 · Hook L190 · Input L191 · setup L193-399
-- `useFileTreeEntries.ts` (579)
-  createDirectories L20-36 · boundDirectories L38-77 · contradictsListing L79-85 · createRequests L87-93 · getRequests L95-105 · useFileTreeEntries L108-578
-- `useFullFileText.ts` (67) — Whole-file reads past this stay on the 1 MB RPC preview; a phone lays out every source row.
-  MOBILE_FULL_FILE_MAX_BYTES L12-17 · useFullFileText L44-66
-- `workspaceFileAssetUrl.ts` (47)
-  useWorkspaceFileAssetUrlState L12-46
-- `zipTree.ts` (164)
-  ZipEntry L6-13 · ZipTreeNode L15-21 · ZipTreeRow L23-26 · MutableNode L28-33 · freeze L37-63 · buildZipTree L65-87 · flatten L89-111 · flattenZipTree L113-122 · zipFolderLabel L124-129 · zipDownloadTimeLeft L131-163
+- `useFileTreeEntries.ts` (580)
+  createDirectories L20-36 · boundDirectories L38-77 · contradictsListing L79-85 · createRequests L87-93 · getRequests L95-105 · useFileTreeEntries L108-579
+- `useFullFileText.ts` (71) — Whole-file reads past this stay on the 1 MB RPC preview; a phone lays out every source row.
+  MOBILE_FULL_FILE_MAX_BYTES L13-18 · useFullFileText L45-70
+- `workspaceFileAssetUrl.ts` (48)
+  useWorkspaceFileAssetUrlState L12-47
+- `zipFile.ts` (38)
+  zipDownloadTimeLeft L5-37

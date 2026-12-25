@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/cloud/
-- `CloudEnvironmentConnectList.tsx` (503)
-  discoveredCompatibilityError L52-57 · SavedCloudEnvironmentConnection L59-65 · RemoteEnvironmentRowsSkeleton L67-79 · CloudEnvironmentConnectRows L81-502
+- `CloudEnvironmentConnectList.tsx` (508)
+  discoveredCompatibilityError L53-58 · SavedCloudEnvironmentConnection L60-66 · RemoteEnvironmentRowsSkeleton L68-80 · CloudEnvironmentConnectRows L82-507
 - `ConnectCliAuthSurface.tsx` (106)
   ConnectCliAuthorizeSurface L24-105
 - `ConnectOnboardingDialog.tsx` (483)
   ConnectOnboardingDialog L55-59 · OnboardingStep L61 · canPublishOnEnvironment L65-72 · ConfiguredConnectOnboardingDialog L74-337 · PublishStep L344-404 · OnboardingTunnelLimitAlert L406-419 · OnboardingToggleRow L421-448 · DevicesStep L450-482
-- `HostRequests.tsx` (139)
-  T3ConnectHostRequests L29-138
+- `HostRequests.tsx` (279)
+  useHostRequestDecision L41-63 · HostRequestDetails L65-85 · DesktopHostRequestNotice L87-94 · HostRequestWatcher L96-198 · T3ConnectHostRequests L199-278
 - `RelayClientInstallDialog.tsx` (132)
   RelayClientInstallDialog L36-131
 - `TunnelUsage.tsx` (146) — Above this, one slot per tunnel is too thin to read, so the bar fills instead.

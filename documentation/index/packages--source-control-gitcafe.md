@@ -16,8 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Issue L43 · issueState L63-71 · toSummary L73-89 · make L91-301
 - `GitCafePullRequestProvider.test.ts` (998)
   SentRequest L20-27 · fakeGitCafe L29-75
-- `GitCafePullRequestProvider.ts` (1526)
-  GitCafeDiffSourceUnavailableError L141-148 · PullRef L187-189 · Paged L194 · stackHeadsCurrent L196-217 · make L238-1525
+- `GitCafePullRequestProvider.ts` (1528)
+  GitCafeDiffSourceUnavailableError L141-148 · PullRef L187-189 · Paged L194 · stackHeadsCurrent L196-217 · make L238-1527
 - `GitCafeSourceControlProvider.test.ts` (340)
 - `GitCafeSourceControlProvider.ts` (558)
   parseAuth L102 · makeDiscovery L104-144 · Target L179-182 · make L193-557
@@ -32,7 +32,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-gitcafe/src/shared/
 - `definition.test.ts` (82)
-- `definition.ts` (144)
-  parseChangeRequestUrl L32-36 · decodeGitCafePath L40-47 · settings L49-59 · GitCafeSettings L60 · definition L62-130 · parsePullRequestUrl L132-138 · canonicalizePullRequestUrl L140-143
+- `definition.ts` (146)
+  parseChangeRequestUrl L32-36 · decodeGitCafePath L40-47 · settings L49-59 · GitCafeSettings L60 · definition L62-132 · parsePullRequestUrl L134-140 · canonicalizePullRequestUrl L142-145
 - `icon.ts` (7)
   icon L3-6

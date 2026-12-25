@@ -6,11 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/test/
-- `browserSetup.ts` (44)
+- `browserSetup.ts` (42) — Files in one browser session share an origin, so storage a previous file persisted (a collapsed
 - `environmentHttpTest.ts` (142)
   BrowserSessionHandler L28-30 · EnvironmentHttpTestScenario L32-39 · EnvironmentHttpTestCalls L41-46 · installEnvironmentHttpTest L64-141
-- `fakeEnvironment.ts` (703) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
-  ENVIRONMENT_ID L53 · PROJECT_ID L54 · CODEX_PROVIDER L97-100 · CLAUDE_PROVIDER L101-106 · userItem L176-187 · assistantItem L189-205 · run L207-231 · FakeThread L233-260 · threadWithHistory L261-285 · shellOf L289-335 · projectionOf L337-392 · fakeDriver L564-585 · FakeDriver L586 · installFakeEnvironment L603-671 · rejectPendingCommand L672-687 · dispatchedCommands L688-692 · answerRpc L693-702
+- `fakeEnvironment.ts` (705) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
+  ENVIRONMENT_ID L53 · PROJECT_ID L54 · CODEX_PROVIDER L99-102 · CLAUDE_PROVIDER L103-108 · userItem L178-189 · assistantItem L191-207 · run L209-233 · FakeThread L235-262 · threadWithHistory L263-287 · shellOf L291-337 · projectionOf L339-394 · fakeDriver L566-587 · FakeDriver L588 · installFakeEnvironment L605-673 · rejectPendingCommand L674-689 · dispatchedCommands L690-694 · answerRpc L695-704
+- `i18n.ts` (6)
+- `openApp.tsx` (26) — Boots the whole app at `path`, with onboarding done. Install the fake environment first.
+  AppRouter L9-14 · openApp L15-25
 - `render.tsx` (152)
   act L23-31 · RenderOptions L33-48 · Screen L49-56 · RoutedUiOutlet L60-64 · createTestRouter L65-77 · render L78-130 · fakeTimers L131-136 · stubGlobal L137-151
 

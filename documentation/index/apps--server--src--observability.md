@@ -13,10 +13,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BrowserTraceCollector L10-17 · make L18-37 · layer L39-40
 - `DefectReporter.test.ts` (84)
   TestRpcs L16-19 · TestRpc L20
-- `DefectReporter.ts` (19) — RpcServer reports typed failures too; log only defects.
-  layer L18
-- `EventLoopMonitor.ts` (259)
-  EventLoopMonitor L30-40 · EventLoopReadings L41-62 · StallLogOptions L133-136 · layer L249-258
+- `DefectReporter.ts` (48) — At Full, a defect is reported as its class and app frames. Its message and stack stay local.
+  layer L47
+- `EventLoopMonitor.test.ts` (16) — A connecting client samples, then the loop blocks until the scheduled sample runs.
+- `EventLoopMonitor.ts` (286)
+  EventLoopMonitor L33-43 · EventLoopReadings L44-69 · makeLagTracker L70-86 · StallLogOptions L150-153 · layer L276-285
 - `HeapAttribution.ts` (108) — Smaller growth is noise from concurrent fibers; an attribute on every span would bloat exports.
   Growth L18-26 · make L27-107
 - `HeapSnapshot.ts` (50) — oxlint-disable effecttsgo/node-builtin-import -- v8.writeHeapSnapshot has no Effect equivalent.
@@ -31,5 +32,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   OtlpEndpointCheck L21-26 · layer L113
 - `OtlpExportFailures.ts` (55) — Re-provides the HttpClient and OtlpSerialization one OTLP exporter uses, counting its failed
   layer L17-54
-- `RpcInstrumentation.ts` (345)
-  WsRpcMethod L16-18 · RpcInstrumentation L310-312 · rpcInstrumentationLayer L314-344
+- `RpcInstrumentation.ts` (380)
+  WsRpcMethod L17-19 · RPC_METHOD_NAMES L308-310 · STREAMING_RPC_METHODS L311-315 · RpcInstrumentation L330-332 · makeRpcInstrumentationLayer L337-379

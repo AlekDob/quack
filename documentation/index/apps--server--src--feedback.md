@@ -8,17 +8,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/feedback/
 - `FeedbackList.ts` (63) — `t3 feedback list` reads the local table directly through a read-only connection, so the list
   readFeedbackReports L22-54 · listFeedbackReports L55-62
-- `FeedbackReport.test.ts` (39)
-- `FeedbackReport.ts` (247) — Code points, as the scrubber caps them, so a valid input stays a valid report after redaction.
-  FEEDBACK_TRACE_TURNS L11 · FeedbackInput L25-32 · FeedbackTrace L34 · FeedbackTrace L35 · FeedbackReport L45-51 · FeedbackSubmitResult L52-56 · FEEDBACK_AWAITING_APPROVAL_NOTE L58-61 · FeedbackAwaitingApproval L62-65 · FeedbackAwaitingApproval L66 · FEEDBACK_OFF_MESSAGE L68-69 · FeedbackOffError L71-78 · FeedbackSource L80-82 · MAX_REPORTS_PER_TURN L83-84 · MAX_REPORTS_OUTSIDE_TURNS_PER_HOUR L85-88 · REPEAT_REPORT_WINDOW_HOURS L89 · FeedbackLimitError L91-105 · FeedbackNotRequestedError L107-116 · FeedbackStorageError L118-127 · FEEDBACK_CLI_CLIENT_LABEL L128-130 · FeedbackInput L219 · FeedbackReport L220-223 · resolveT3ToolName L227-241 · resolveFeedbackSubject L242-246
-- `FeedbackService.test.ts` (856)
-  CardRecord L326-329
+- `FeedbackReport.test.ts` (42)
+- `FeedbackReport.ts` (261) — Code points, as the scrubber caps them, so a valid input stays a valid report after redaction.
+  FEEDBACK_TRACE_TURNS L11 · FeedbackInput L25-32 · FeedbackTrace L34 · FeedbackTrace L35 · FeedbackReport L45-49 · automaticFeedbackNote L51-56 · FeedbackSubmitResult L57-62 · FEEDBACK_AWAITING_APPROVAL_NOTE L64-67 · FeedbackAwaitingApproval L68-71 · FeedbackAwaitingApproval L72 · FEEDBACK_OFF_MESSAGE L74-75 · FeedbackOffError L77-84 · FeedbackSource L86-88 · MAX_REPORTS_PER_TURN L89-90 · MAX_REPORTS_OUTSIDE_TURNS_PER_HOUR L91-94 · REPEAT_REPORT_WINDOW_HOURS L95 · FeedbackLimitError L97-111 · FeedbackNotRequestedError L113-122 · FeedbackStorageError L124-133 · FEEDBACK_CLI_CLIENT_LABEL L134-136 · FeedbackInput L233 · FeedbackReport L234-237 · resolveT3ToolName L241-255 · resolveFeedbackSubject L256-260
+- `FeedbackService.test.ts` (1087)
+  CardRecord L225-228 · AnalyticsEvent L230
 - `FeedbackService.ts` (217)
   FeedbackApprovalError L39-46 · FeedbackCaller L48-51 · FeedbackService L53-72 · layer L215-216
-- `FeedbackStore.ts` (403) — Stores agent feedback reports and shows the cards of requested ones. A card is answered from
-  FeedbackCard L45-52 · UnpromptedReport L54-63 · FeedbackStore L65-84 · allowedBy L92-101 · layer L402
+- `FeedbackStore.ts` (399) — Stores agent feedback reports and shows the cards of requested ones. A card is answered from
+  FeedbackCard L45-52 · UnpromptedReport L54-63 · FeedbackStore L65-84 · allowedBy L92-101 · layer L398
 - `FeedbackTrace.ts` (158) — Keeps one `agent.feedback` event small next to the 20 a telemetry batch holds.
   FEEDBACK_TRACE_ITEM_TYPES L12-24 · Entry L30 · feedbackTraceWindow L62-68 · buildFeedbackTrace L69-157
-- `scrubFeedback.test.ts` (109)
-- `scrubFeedback.ts` (132) — Where an absolute path starts: `/a/`, `~/` or `~\`, `file://`, a drive, UNC, or a redacted known
-  scrubFeedbackText L80-125 · scrubFeedback L127-131

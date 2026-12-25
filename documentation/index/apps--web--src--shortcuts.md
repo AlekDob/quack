@@ -8,14 +8,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/shortcuts/
 - `chatRouteCommands.browser.test.ts` (184)
   Match L17-23 · routerAt L25-33 · pressEscape L40-44 · pressMod L46-57 · selectThread L59-183
-- `chatRouteCommands.test.ts` (114)
-  project L20-113
-- `chatRouteCommands.ts` (249)
-  installChatRouteCommands L53-248
+- `chatRouteCommands.test.ts` (129)
+  project L20-128
+- `chatRouteCommands.ts` (264)
+  installChatRouteCommands L57-263
 - `commandPaletteCommands.browser.test.tsx` (54)
   MountedPalette L16-19 · setup L21-53
 - `commandPaletteCommands.ts` (149)
-  consume L20-23 · isImeComposing L25-27 · isCommandPaletteShortcutEvent L29-31 · installCommandPaletteCommands L47-148
+  consume L19-22 · isImeComposing L24-26 · isCommandPaletteShortcutEvent L28-30 · installCommandPaletteCommands L46-148
 - `dispatcher.browser.test.ts` (191)
   bindings L12-24 · press L32-190
 - `dispatcher.ts` (209) — Return `false` to let the next scope handle the event.

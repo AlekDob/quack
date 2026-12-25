@@ -10,13 +10,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BrowserBarProps L27-47 · BrowserChrome L48-107 · BrowserBar L108-284 · useBrowserBarLayout L297-336 · Ink L338 · RoundButton L342-361 · Glass L362-389 · hostOf L391-397
 - `BrowserPreviewRouteScreen.tsx` (239)
   BrowserPreviewRouteScreenProps L33-37 · BrowserPreviewRouteScreen L39-54 · BrowserUnavailableScreen L56-72 · BrowserPreviewScreen L74-230 · normalizedOrNull L232-238
-- `BrowserTabMenu.tsx` (207)
-  BrowserTabMenu L55-206
+- `BrowserTabMenu.tsx` (210)
+  BrowserTabMenu L55-209
 - `LocalPreviewRouteScreen.test.tsx` (59)
-- `LocalPreviewRouteScreen.tsx` (231)
-  LocalPreviewRouteScreenProps L20-23 · LocalPreviewRouteScreen L25-39 · LocalPreviewScreen L40-200 · portOf L202-209 · hostOf L211-219 · forDevice L220-222 · normalizedOrNull L224-230
-- `PreviewStreamWebView.tsx` (667)
-  PreviewStreamRef L47-51 · PreviewPictureInPictureState L53-56 · NativeStreamBridge L58-73 · sendFilesToPage L75-106 · offerDownload L108-126 · PreviewStreamWebView L130-177 · AuthorizedPreviewStream L179-235 · PreviewStreamDocumentView L237-666
+- `LocalPreviewRouteScreen.tsx` (232)
+  LocalPreviewRouteScreenProps L20-23 · LocalPreviewRouteScreen L25-39 · LocalPreviewScreen L40-201 · portOf L203-210 · hostOf L212-220 · forDevice L221-223 · normalizedOrNull L225-231
+- `PreviewStreamWebView.tsx` (677)
+  PreviewStreamRef L46-50 · PreviewPictureInPictureState L52-55 · NativeStreamBridge L57-72 · sendFilesToPage L74-108 · offerDownload L110-128 · PreviewStreamWebView L132-179 · AuthorizedPreviewStream L181-237 · PreviewStreamDocumentView L239-676
 - `ThreadBrowserFloat.tsx` (145)
   ThreadBrowserFloat L22-79 · FloatingBrowserPlayer L81-144
 - `TunnelWebView.tsx` (134)

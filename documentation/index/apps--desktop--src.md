@@ -6,17 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/
+- `DesktopHtml.ts` (16) — Replace once so text from the user or a translation cannot introduce another slot.
+  escapeHtml L1-8 · renderHtml L9-15
 - `boot.ts` (3)
 - `compileCache.ts` (25) — oxlint-disable effecttsgo/node-builtin-import -- enables Node's module compile cache at process start, before 
-- `legacyLocalStorageMerge.test.ts` (68)
+- `legacyLocalStorageMerge.test.ts` (80)
 - `legacyLocalStorageMerge.ts` (102) — Identifies one running install to the server; two apps must not share it.
   MergeStorage L1-4 · JsonObject L21 · parseObject L26-33 · mergePromptStash L35-47 · mergeComposerDrafts L49-60 · mergeValue L64-77 · mergeLegacyLocalStorage L79-101
 - `linuxSecretStorage.test.ts` (22)
 - `linuxSecretStorage.ts` (70) — Chromium matches desktop names case-sensitively and stops at the first recognized value.
   LinuxPasswordStorePreference L1-6 · LinuxPasswordStoreSwitch L7 · DEFAULT_LINUX_PASSWORD_STORE L9-11 · normalizeLinuxPasswordStorePreference L26-35 · resolveLinuxPasswordStoreSwitch L37-48 · electronSelectsProtectedBackend L50-65 · splitDesktopNameList L67-69
 - `mac-permission-preload.ts` (17)
-- `main.ts` (264) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Version output must flush before Electron exits, wi
-- `preload.ts` (606)
+- `main.ts` (297) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Version output must flush before Electron exits, wi
+- `preload.ts` (624)
   isSnapShotEvent L26-48 · unwrapEnsureSshEnvironmentResult L92-108
 - `preview-pick-preload.ts` (15) — Electron hands webPreferences.additionalArguments to sandboxed preloads in process.argv.
 - `preview-pip-preload.ts` (17)

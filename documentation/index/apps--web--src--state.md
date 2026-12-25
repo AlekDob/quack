@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/state/
 - `agentSessions.ts` (20)
   agentSessionScan L9-14 · agentSessionImport L16-19
-- `assets.ts` (52)
-  assetEnvironment L28-31 · projectFaviconUrlAtom L33-43 · refreshProjectFaviconUrl L44-51
+- `assets.ts` (48)
+  assetEnvironment L28-31 · projectFaviconUrlAtom L33-42 · refreshProjectFaviconUrl L43-47
 - `attachments.ts` (6)
   attachmentEnvironment L5
 - `auth.ts` (6)
@@ -20,63 +20,63 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isClientHostEnvironment L9-23 · clientHostEnvironmentAtom L25-37 · useIsClientHostEnvironment L38-40
 - `connectMcpApproval.ts` (29) — One agent sign-in call to `environmentId`, sent with this account's T3 Connect session.
   runConnectMcpApproval L15-28
-- `desktopCliCommand.ts` (56)
-  DesktopCliCommandBridge L11 · DesktopCliCommandUnavailableError L13-20 · DesktopCliCommandLoadError L22-29 · getDesktopCliCommandBridge L31-33 · desktopCliCommandStateAtom L46-51 · refreshDesktopCliCommandState L53-55
-- `desktopNetworkAccess.ts` (103)
-  DesktopNetworkAccessBridge L17-20 · DesktopNetworkAccessSnapshot L22-25 · DesktopNetworkAccessUnavailableError L27-34 · DesktopServerExposureStateLoadError L36-43 · DesktopAdvertisedEndpointsLoadError L45-52 · getDesktopNetworkAccessBridge L54-56 · createDesktopNetworkAccessStateAtom L58-94 · desktopNetworkAccessStateAtom L96-98 · refreshDesktopNetworkAccessState L100-102
-- `desktopSnapShot.ts` (84)
-  SnapShotSetupError L10-13 · snapShotSetupError L15-17 · DesktopSnapShotLoad L19-23 · desktopSnapShotAtom L35-65 · refreshDesktopSnapShotState L66-83
-- `desktopSshHosts.ts` (79)
-  DesktopSshDiscoveryBridge L9 · filterDiscoveredSshHosts L11-33 · DesktopSshDiscoveryUnavailableError L35-42 · DesktopSshDiscoveryError L44-51 · getDesktopSshDiscoveryBridge L53-55 · createDesktopSshHostsStateAtom L57-74 · desktopSshHostsStateAtom L76-78
-- `desktopUpdate.ts` (92)
-  DesktopUpdateBridge L13 · DesktopUpdateStateReadError L17-29 · getDesktopUpdateBridge L31-33 · createDesktopUpdateStateAtom L35-85 · desktopUpdateStateAtom L87 · useDesktopUpdateState L89-91
-- `desktopWslState.ts` (66)
-  DesktopWslStateBridge L12 · DesktopWslStateUnavailableError L15-22 · DesktopWslStateLoadError L24-31 · getDesktopWslStateBridge L33-35 · createDesktopWslStateAtom L37-53 · desktopWslStateAtom L57-59 · desktopWslAccessStateAtom L61 · refreshDesktopWslState L63-65
+- `desktopCliCommand.ts` (64)
+  DesktopCliCommandBridge L11 · DesktopCliCommandUnavailableError L13-24 · DesktopCliCommandLoadError L26-37 · getDesktopCliCommandBridge L39-41 · desktopCliCommandStateAtom L54-59 · refreshDesktopCliCommandState L61-63
+- `desktopNetworkAccess.ts` (115)
+  DesktopNetworkAccessBridge L17-20 · DesktopNetworkAccessSnapshot L22-25 · DesktopNetworkAccessUnavailableError L27-38 · DesktopServerExposureStateLoadError L40-51 · DesktopAdvertisedEndpointsLoadError L53-64 · getDesktopNetworkAccessBridge L66-68 · createDesktopNetworkAccessStateAtom L70-106 · desktopNetworkAccessStateAtom L108-110 · refreshDesktopNetworkAccessState L112-114
+- `desktopSnapShot.ts` (83)
+  SnapShotSetupError L9-12 · snapShotSetupError L14-16 · DesktopSnapShotLoad L18-22 · desktopSnapShotAtom L34-64 · refreshDesktopSnapShotState L65-82
+- `desktopSshHosts.ts` (87)
+  DesktopSshDiscoveryBridge L9 · filterDiscoveredSshHosts L11-33 · DesktopSshDiscoveryUnavailableError L35-46 · DesktopSshDiscoveryError L48-59 · getDesktopSshDiscoveryBridge L61-63 · createDesktopSshHostsStateAtom L65-82 · desktopSshHostsStateAtom L84-86
+- `desktopUpdate.ts` (96)
+  DesktopUpdateBridge L13 · DesktopUpdateStateReadError L17-33 · getDesktopUpdateBridge L35-37 · createDesktopUpdateStateAtom L39-89 · desktopUpdateStateAtom L91 · useDesktopUpdateState L93-95
+- `desktopWslState.ts` (74)
+  DesktopWslStateBridge L12 · DesktopWslStateUnavailableError L15-26 · DesktopWslStateLoadError L28-39 · getDesktopWslStateBridge L41-43 · createDesktopWslStateAtom L45-61 · desktopWslStateAtom L65-67 · desktopWslAccessStateAtom L69 · refreshDesktopWslState L71-73
 - `device.browser.test.tsx` (146)
 - `device.test.ts` (52)
-- `device.ts` (189)
-  deviceEnvironment L24 · readLoadedDeviceState L38-42 · useDeviceState L44-61 · useDeviceHubAccess L75-85 · refreshDeviceHubAccess L91-95 · renewDeviceHubAccess L96-109 · DeviceDetailKey L111-115 · DeviceDetailView L117-121 · deviceDetailAtom L123-133 · deviceDetailReadAtom L134-157 · deviceHostProbeAtom L158-162 · NO_DEVICE_PROBE_ATOM L164-171 · deviceEasAccountCheck L172-179 · deviceSimlockIdentityCheck L180-188
+- `device.ts` (190)
+  deviceEnvironment L25 · readLoadedDeviceState L39-43 · useDeviceState L45-62 · useDeviceHubAccess L76-86 · refreshDeviceHubAccess L92-96 · renewDeviceHubAccess L97-110 · DeviceDetailKey L112-116 · DeviceDetailView L118-122 · deviceDetailAtom L124-134 · deviceDetailReadAtom L135-158 · deviceHostProbeAtom L159-163 · NO_DEVICE_PROBE_ATOM L165-172 · deviceEasAccountCheck L173-180 · deviceSimlockIdentityCheck L181-189
 - `entities.relationshipShells.test.ts` (57)
-- `entities.ts` (647)
-  useThreadRefs L90-92 · useEnvironmentThreadRefs L94-102 · useProjects L104-111 · useServerConfigs L112-114 · useThreadShells L116-122 · useAnyEnvironmentHiding L123-127 · useHiddenThreadKeys L128-132 · useVisibleThreadShells L133-137 · useAllEnvironmentShellsBootstrapped L139-141 · useAllEnvironmentProjectSnapshotsReady L143-147 · useDelegatedUnderParent L148-150 · useThreadShellsForProjectRefs L152-156 · useProject L158-160 · useThreadShell L162-168 · useQuietThreadShell L169-175 · useQuietThreadShells L176-182 · useChildThreadInputs L184-188 · useThreadProjection L190-196 · useQuietThreadProjection L197-205 · useThreadLastVisitedAt L206-212 · useThreadUpdatedAt L213-217 · useThreadStatus L219-223 · useThreadError L225-229 · useThreadHistory L231-235 · resolveThreadDetailRef L237-245 · useThreadVisibleTurnItems L247-257 · useTimelineVisibleTurnItems L258-268 · useAssistantMessageText L269-280 · useQuietThreadVisibleTurnItems L281-289 · useThreadCheckpointSummaries L291-299 · +26 more
+- `entities.ts` (878)
+  useThreadRefs L107-109 · useEnvironmentThreadRefs L111-119 · useProjects L121-128 · useServerConfigs L129-131 · sameEnvironmentIdSet L133-143 · useServerConfigEnvironmentIds L163-167 · useProjectOrganizationEnvironmentIds L168-172 · useAnyEnvironmentHiding L173-177 · useHiddenThreadKeys L178-182 · useVisibleThreadShells L183-189 · useDestinationThreadShells L195-202 · usePaletteThreadShells L209-211 · useAllEnvironmentShellsBootstrapped L213-215 · useAllEnvironmentProjectSnapshotsReady L217-221 · useDelegatedUnderParent L222-224 · useProject L226-228 · useThreadShell L230-236 · useQuietThreadShell L237-243 · useQuietThreadShellSelector L244-252 · useThreadModelSelection L260-274 · useThreadWorkspace L275-279 · useThreadIssueLinks L293-297 · useQuietThreadShells L298-304 · useChildThreadInputs L306-310 · useThreadProjection L312-318 · useQuietThreadProjection L319-327 · useThreadLastVisitedAt L328-334 · useThreadUpdatedAt L335-339 · useThreadStatus L341-345 · useThreadError L347-351 · +38 more
 - `environmentAtomList.ts` (18) — Key by environment ids so equal input lists reuse the atom and snapshot.
   environmentIdsKey L4-7 · environmentAtomList L8-17
-- `environments.ts` (142)
-  EnvironmentPresentation L23-29 · projectEnvironmentPresentation L31-43 · useEnvironments L45-62 · useEnvironmentProviders L63-65 · readEnvironmentProviders L67-71 · usePrimaryEnvironmentId L73-75 · readPrimaryEnvironmentId L77-81 · readEnvironment L82-87 · useEnvironment L89-96 · usePrimaryEnvironment L98-100 · useEnvironmentHttpBaseUrl L102-105 · useRelayEnvironmentDiscovery L107-114 · useRetainedRelayEnvironments L115-121 · useEnvironmentIdentities L123-125 · usePullRequestsSupported L127-129 · useIssuesSupported L131-133 · useEnvironmentMachines L135-137 · useConnectedEnvironmentIds L139-141
-- `filesystem.ts` (34)
-  filesystemEnvironment L13 · useFilesystemReadAccess L15-33
+- `environments.ts` (219)
+  EnvironmentPresentation L28-34 · projectEnvironmentPresentation L36-48 · useEnvironments L50-65 · useEnvironmentProviders L66-70 · useEnvironmentProvidersIgnoringCheckedAt L71-75 · useProviderUpdateCandidates L76-78 · readEnvironmentProviders L80-84 · usePrimaryEnvironmentId L86-88 · readPrimaryEnvironmentId L90-94 · readEnvironment L95-100 · useEnvironment L102-109 · useEnvironmentSaved L116-123 · useEnvironmentLabel L124-134 · useEnvironmentConnected L135-144 · useEnvironmentConnectedWithConfig L145-155 · useEnvironmentMachineKind L156-163 · usePrimaryEnvironment L165-167 · useEnvironmentHttpBaseUrl L169-172 · useRelayEnvironmentDiscovery L174-181 · useRetainedRelayEnvironments L182-188 · useEnvironmentCatalogReady L190-192 · useEnvironmentIdentities L194-196 · usePullRequestsSupported L198-200 · useIssuesSupported L202-204 · useEnvironmentMachines L206-208 · useEnvironmentMachine L210-214 · useConnectedEnvironmentIds L216-218
+- `filesystem.ts` (37)
+  filesystemEnvironment L14 · useFilesystemReadAccess L16-36
 - `git.ts` (6)
   gitEnvironment L5
 - `issueTrackers.ts` (6)
   issueTrackerEnvironment L5
-- `issues.ts` (121)
-  issueEnvironment L21 · useLinkedIssueDetail L31-46 · useSidebarLinkedIssueState L50-85 · useIssueList L90-107 · refreshIssueLists L108-110 · useIssueFilterCandidates L118-120
+- `issues.ts` (96)
+  issueEnvironment L21 · useLinkedIssueReadMode L23-30 · useLinkedIssueDetail L32-41 · useSidebarLinkedIssueState L45-55 · useIssueList L60-83 · refreshIssueLists L84-86 · useIssueFilterCandidates L91-95
 - `linkedThreadView.test.ts` (104)
-- `linkedThreadView.ts` (298)
-  useLinkedThreadOpener L33-87 · TabKey L89-97 · useLinkedThreadView L135-159 · AddEnvironmentPrefill L160-164 · addEnvironmentPrefillAtom L166-168 · LinkedEnvironmentConnectState L170-176 · useConnectLinkedEnvironment L190-288 · linkedThreadItemSource L289-297
+- `linkedThreadView.ts` (335)
+  useLinkedThreadOpen L34-56 · useLinkedThreadOpener L57-105 · readLinkedThreadOpen L106-124 · TabKey L126-134 · useLinkedThreadView L172-196 · AddEnvironmentPrefill L197-201 · addEnvironmentPrefillAtom L203-205 · LinkedEnvironmentConnectState L207-213 · useConnectLinkedEnvironment L227-325 · linkedThreadItemSource L326-334
 - `managedPolicy.test.ts` (28)
-- `managedPolicy.ts` (73) — The policy an environment's administrator applies, or undefined when it is unmanaged.
-  useManagedPolicy L10-15 · usePrimaryManagedPolicy L17-24 · firstManagedDenial L25-36 · managedTelemetryOffMessage L37-44 · ManagedInstanceLocks L46-56 · managedInstanceLocks L57-72
+- `managedPolicy.ts` (87)
+  useManagedPolicy L23-29 · usePrimaryManagedPolicy L31-38 · firstManagedDenial L39-50 · managedTelemetryOffMessage L51-58 · ManagedInstanceLocks L60-70 · managedInstanceLocks L71-86
 - `mcpApps.ts` (6)
   mcpAppEnvironment L5
 - `npmRelease.test.ts` (107)
   setup L62-106
 - `npmRelease.ts` (74)
   unsupportedLookup L17-30 · npmReleaseFailureMessage L32-44 · npmReleaseAtom L46-73
-- `olderSettledShelf.ts` (125)
-  useOlderSettledShelf L24-83 · useOlderSettledShelfGrowth L84-104 · readUnloadedThreadCount L105-124
+- `olderSettledShelf.ts` (129)
+  useOlderSettledShelf L24-86 · useOlderSettledShelfGrowth L87-108 · readUnloadedThreadCount L109-128
 - `orchestration.ts` (16)
   orchestrationEnvironment L8-10 · threadTitlesRead L12-15
 - `paginatedBranches.ts` (15)
   isPaginatedBranchesNextPagePending L5-14
-- `peerLinks.ts` (207)
-  peerLinkEnvironment L27-29 · peerLinkListsAtom L30-34 · offersLinkedEnvironmentsAtom L35-39 · useLinkedEnvironments L48-72 · usePeerLinkHosts L74-90 · useLinkableMachines L91-120 · useLinkThroughRoutes L121-144 · useLinkBackOffers L153-206
+- `peerLinks.ts` (239)
+  peerLinkEnvironment L28-30 · peerLinkListsAtom L31-35 · offersLinkedEnvironmentsAtom L36-40 · useLinkedEnvironments L49-78 · useLinkedEnvironmentLabel L79-104 · usePeerLinkHosts L106-122 · useLinkableMachines L123-152 · useLinkThroughRoutes L153-176 · useLinkBackOffers L185-238
 - `peerPairingCode.ts` (54)
   mintPairingCodeOn L24-39 · mintMcpApprovalCodeOn L40-53
-- `portForwards.ts` (174)
-  usePortForwards L54-58 · canForwardPorts L59-71 · ForwardLocality L72 · PortForwardLocalityError L74-83 · useForwardLocality L126-128 · forwardLocalitiesAtom L130-133 · findPortForward L135-142 · forwardPort L144-161 · stopPortForward L163-167 · forwardedUrl L168-173
-- `presentation.ts` (111)
-  environmentPresentations L27-31 · mcpFailuresByEnvironmentAtom L33-56 · hasMcpFailuresAtom L58-60 · environmentHostPressureAtom L61-68 · environmentSummaries L70-73 · environmentUnreachableAtom L80-97 · useEnvironmentPresentation L99-110
+- `portForwards.ts` (183)
+  usePortForwards L58-62 · canForwardPorts L63-75 · ForwardLocality L76 · PortForwardLocalityError L78-91 · useForwardLocality L134-136 · forwardLocalitiesAtom L138-141 · findPortForward L143-150 · forwardPort L152-170 · stopPortForward L172-176 · forwardedUrl L177-182
+- `presentation.ts` (112)
+  environmentPresentations L34-38 · mcpFailuresByEnvironmentAtom L40-43 · hasMcpFailuresAtom L45-47 · environmentHostPressureAtom L48-55 · environmentSummaries L57-60 · environmentUnreachableAtom L67-84 · useEnvironmentPresentation L90-101 · useEnvironmentConnection L103-111
 - `preview.ts` (6)
   previewEnvironment L5
 - `previewStream.ts` (73)
@@ -89,19 +89,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   primaryEnvironmentIdAtom L7-14 · hostEnvironmentIdAtom L16-21 · createLocalEnvironmentIdAtom L22-36 · localEnvironmentIdAtom L38-42 · readHostEnvironmentId L44-46 · startHostEnvironmentLookup L48-53
 - `projectClones.ts` (72)
   environmentProjectClonesAtom L15-21 · useProjectClone L32-34 · useEnvironmentProjectClones L36-40 · useProjectCloneToastHolds L43-45 · holdProjectCloneToasts L46-60 · silenceProjectCloneToasts L61-63 · unsilenceProjectCloneToasts L65-67 · isProjectCloneToastSilenced L69-71
-- `projects.ts` (56)
-  environmentProjects L14-18 · projectEnvironment L19-21 · projectContentSearch L22-27 · defaultProjectFallbackReadyAtom L29-55
-- `pullRequests.test.ts` (445)
-  summary L68-86
-- `pullRequests.ts` (1090)
-  ObservedPullRequestSummary L68-74 · newestDisplayedPullRequestSummary L75-90 · pullRequestListEntryToSummary L92-111 · projectRepositoryIdentity L113-120 · pullRequestObservationReference L122-144 · pullRequestSummaryKey L146-154 · checkoutObservationKey L156-168 · newestPullRequestObservation L170-202 · ObservedPullRequestChecks L204-216 · PullRequestObservations L217-220 · withObservedMergeability L237-250 · observePullRequestChecks L252-263 · observePullRequestMetadata L265-279 · observedPullRequestSummary L287-298 · recordObservation L300-309 · observePullRequestSummary L311-322 · snapshotStorage L323-330 · ListAnswerStorage L332 · readListScope L363-371 · sweepLegacySnapshots L372-388 · rememberPullRequestListAnswer L389-437 · restorePullRequestList L438-462 · restoredPullRequestList L464-468 · filesViewedAnswerKey L475-485 · subscribePullRequestFilesViewedAnswers L487-501 · pullRequestEnvironment L502-579 · linkedPullRequestDetailAtom L581-593 · threadPullRequestLinkToSummary L595-612 · savedPullRequestKey L614-621 · observedPullRequestTitle L643-653 · +21 more
-- `queries.filesystem.test.ts` (169)
-- `queries.ts` (630)
-  useDebouncedValue L95-115 · useThreadSearch L116-228 · vcsRefPageAtom L230-241 · usePaginatedBranches L255-344 · ProjectPathSearchTarget L346-349 · areProjectPathSearchTargetsEqual L351-362 · useProjectPathSearch L364-444 · useComposerPathSearch L446-456 · ProjectContentSearchTarget L458-465 · useProjectContentSearch L467-558 · useCheckpointDiff L560-602 · TurnItemDetailSource L603-607 · useTurnItemDetail L609-629
+- `projects.ts` (114)
+  environmentProjects L24-30 · projectIconFallbacksByKeyAtom L31-58 · useProjectIconFallbacks L65-75 · projectEnvironment L77-79 · projectContentSearch L80-85 · defaultProjectFallbackReadyAtom L87-113
+- `pullRequests.test.ts` (518)
+  summary L73-91
+- `pullRequests.ts` (1205)
+  ObservedPullRequestSummary L72-78 · newestDisplayedPullRequestSummary L79-94 · pullRequestListEntryToSummary L96-115 · projectRepositoryIdentity L117-124 · pullRequestObservationReference L126-148 · pullRequestSummaryKey L150-158 · checkoutObservationKey L160-172 · newestPullRequestObservation L174-206 · ObservedPullRequestChecks L208-220 · PullRequestObservations L221-224 · withObservedMergeability L246-271 · observePullRequestChecks L273-284 · observePullRequestMetadata L286-300 · observedPullRequestSummary L308-319 · recordObservation L321-330 · observePullRequestSummary L332-343 · snapshotStorage L344-351 · ListAnswerStorage L353 · readListScope L384-392 · sweepLegacySnapshots L393-409 · rememberPullRequestListAnswer L410-458 · restorePullRequestList L459-483 · restoredPullRequestList L485-489 · filesViewedAnswerKey L496-506 · subscribePullRequestFilesViewedAnswers L508-522 · pullRequestEnvironment L523-600 · linkedPullRequestDetailAtom L602-614 · threadPullRequestLinkToSummary L616-633 · savedPullRequestKey L635-642 · SavedPullRequestThreadSource L644-648 · +25 more
+- `queries.filesystem.test.ts` (173)
+- `queries.ts` (651)
+  useDebouncedValue L96-116 · useThreadSearch L117-229 · vcsRefPageAtom L231-244 · readInitialBranchRefs L245-254 · usePaginatedBranches L268-359 · ProjectPathSearchTarget L361-364 · areProjectPathSearchTargetsEqual L366-377 · useProjectPathSearch L379-461 · useComposerPathSearch L463-475 · ProjectContentSearchTarget L477-484 · useProjectContentSearch L486-579 · useCheckpointDiff L581-623 · TurnItemDetailSource L624-628 · useTurnItemDetail L630-650
 - `query.test.ts` (39)
   Metadata L6-38
-- `query.ts` (136)
-  EnvironmentQueryView L16-24 · formatEnvironmentQueryError L26-35 · queryUpdatedAt L37-43 · useEnvironmentQuery L45-64 · useEnvironmentQuerySelector L65-70 · environmentQueryDataAtom L79-92 · useEnvironmentQueryData L93-97 · QueryResultAtom L99 · queryIsNewerAtom L104-116 · useEnvironmentQueryIsNewer L118-127 · useEnvironmentQueryRefresh L128-135
+- `query.ts` (138)
+  EnvironmentQueryView L16-24 · formatEnvironmentQueryError L26-35 · queryUpdatedAt L37-43 · useEnvironmentQuery L45-66 · useEnvironmentQuerySelector L67-72 · environmentQueryDataAtom L81-94 · useEnvironmentQueryData L95-99 · QueryResultAtom L101 · queryIsNewerAtom L106-118 · useEnvironmentQueryIsNewer L120-129 · useEnvironmentQueryRefresh L130-137
 - `relay.ts` (7)
   relayEnvironmentDiscovery L5-6
 - `review.ts` (6)
@@ -110,10 +110,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L6-70
 - `runtimeModeLimits.ts` (52)
   RuntimeModeLimitsTarget L11-15 · RuntimeModeLimitsTargetContext L20 · runtimeModeLimitsTarget L22-34 · useProviderRuntimeModeLimits L35-51
-- `server.test.ts` (438)
+- `server.test.ts` (459)
   config L41-47 · environment L49-51 · Environment L53 · makeHarness L55-90
-- `server.ts` (266)
-  serverEnvironment L35-39 · environmentUpdateStatesAtom L40-43 · updateOutdatedServer L44 · environmentServerConfigsAtom L45-48 · PrimaryServerState L50-54 · EMPTY_SERVER_PROVIDERS L56 · primaryServerConfigAtom L84-88 · primaryRelayTracingAllowedAtom L89-94 · primaryServerConfigEventAtom L96-98 · primaryServerWelcomeAtom L100-102 · primaryServerLegacyThreadMigrationAtom L104-115 · primaryServerSettingsAtom L117-119 · primaryServerProvidersAtom L121-126 · createShortcutKeybindingsAtom L127-156 · primaryServerKeybindingsAtom L178-183 · themeServerEnvironmentThemesAtom L197-206 · themeServerSettingsAtom L208-210 · providersIgnoringCheckedAtAtom L212-219 · latestProviderCheckedAt L221-229 · providerManualRefreshStampAtom L231-239 · createProviderLastCheckedAtAtom L241-258 · providerLastCheckedAtAtom L260-265
+- `server.ts` (358)
+  serverEnvironment L36-39 · environmentUpdateStatesAtom L40-43 · updateOutdatedServer L44 · environmentServerConfigsAtom L45-48 · PrimaryServerState L50-54 · EMPTY_SERVER_PROVIDERS L56 · primaryServerConfigAtom L84-90 · primaryRelayTracingAllowedAtom L120-122 · primaryServerConfigEventAtom L124-126 · primaryServerWelcomeAtom L128-130 · primaryServerLegacyThreadMigrationAtom L132-143 · primaryServerSettingsAtom L145-147 · primaryServerProvidersAtom L149-154 · createShortcutKeybindingsAtom L155-184 · primaryServerKeybindingsAtom L206-211 · themeServerEnvironmentThemesAtom L225-234 · themeServerSettingsAtom L236-238 · sameProviderMaps L240-249 · environmentProvidersIgnoringCheckedAtAtom L251-261 · providersIgnoringCheckedAtAtom L263-268 · primaryServerProvidersIgnoringCheckedAtAtom L270-277 · providerUpdateCandidatesByEnvironmentAtom L288-297 · providersByEnvironmentIgnoringCheckedAtAtom L299-311 · latestProviderCheckedAt L313-321 · providerManualRefreshStampAtom L323-331 · createProviderLastCheckedAtAtom L333-350 · providerLastCheckedAtAtom L352-357
 - `serverProviders.logic.test.ts` (27)
 - `serverProviders.logic.ts` (44)
   sameIgnoringCheckedAt L5-27 · reuseProvidersIgnoringCheckedAt L28-43
@@ -125,35 +125,39 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   shellEnvironment L26 · environmentShell L27 · environmentSnapshotAtom L28 · useEnvironmentShellStatus L37-43 · useEnvironmentShellHasSnapshot L45-51 · liveShellEnvironmentIdsAtom L55-68 · allEnvironmentShellsBootstrappedAtom L70-97 · catalogIsComplete L98-104 · catalogHasExpectedPrimary L106-116 · createAllEnvironmentProjectSnapshotsReadyAtom L118-132 · allEnvironmentProjectSnapshotsReadyAtom L134-141 · expectsPrimaryEnvironment L142-144 · allReachableShellsLiveAtom L146-162
 - `sourceControl.ts` (6)
   sourceControlEnvironment L5
-- `sourceControlActions.test.ts` (180)
-- `sourceControlActions.ts` (382)
-  SourceControlActionKind L37-42 · SourceControlActionScope L44-47 · SourceControlActionState L49-65 · useAction L75-135 · resolveScope L137-145 · useSourceControlActionRunning L147-157 · useVcsInitAction L159-180 · useVcsPullAction L182-208 · useGitStackedAction L210-237 · useSourceControlPublishRepositoryAction L239-280 · usePreparePullRequestThreadAction L282-333 · PullRequestResolutionTarget L335-339 · readCachedPullRequestResolution L341-356 · usePullRequestResolutionState L358-381
+- `sourceControlActions.test.ts` (184)
+- `sourceControlActions.ts` (385)
+  SourceControlActionKind L37-42 · SourceControlActionScope L44-47 · SourceControlActionState L49-65 · useAction L75-136 · resolveScope L138-146 · useSourceControlActionRunning L148-158 · useVcsInitAction L160-181 · useVcsPullAction L183-209 · useGitStackedAction L211-238 · useSourceControlPublishRepositoryAction L240-282 · usePreparePullRequestThreadAction L284-336 · PullRequestResolutionTarget L338-342 · readCachedPullRequestResolution L344-359 · usePullRequestResolutionState L361-384
 - `terminal.ts` (6)
   terminalEnvironment L5
-- `terminalSessions.test.ts` (108)
-  summary L41-107
-- `terminalSessions.ts` (343)
-  TerminalMetadataIndex L37-41 · knownSession L57-78 · terminalMetadataIndex L80-95 · selectKnownTerminalSessions L97-135 · attachedTerminalSessionAtom L198-204 · knownTerminalSessionsAtom L223-228 · useKnownTerminalSessions L230-240 · TerminalDrawerSessions L242-245 · useTerminalDrawerSessions L267-274 · useThreadRunningTerminalIds L278-297 · useTerminalLabelsByThreadKey L314-342
+- `terminalSessions.test.ts` (156)
+  summary L44-155
+- `terminalSessions.ts` (341)
+  TerminalMetadataIndex L36-40 · knownSession L56-77 · terminalMetadataIndex L79-94 · selectKnownTerminalSessions L96-134 · attachedTerminalSessionAtom L196-202 · knownTerminalSessionsAtom L221-226 · useKnownTerminalSessions L228-238 · TerminalDrawerSessions L240-243 · useTerminalDrawerSessions L265-272 · useThreadRunningTerminalIds L276-295 · useTerminalLabelsByThreadKey L312-340
 - `threadHandoff.ts` (35) — Whether `environmentId` offers links and this client may move its threads over one.
   threadHandoffEnvironment L11-13 · canMoveThreadsAtom L14-21 · readCanMoveThreads L23-25 · threadHandoffDialog L27 · openThreadHandoffDialog L28-30 · dismissedThreadHandoffsAtom L31-34
-- `threadWorkspace.ts` (100)
-  canMoveThreadWorkspaceAtom L22-29 · ThreadWorkspaceDialogRequest L31-37 · threadWorkspaceDialogAtom L39-56 · openThreadWorkspaceDialog L60-79 · closeThreadWorkspaceDialog L80-84 · readCanMoveThreadWorkspace L86-90 · canMoveThreadWorkspace L91-99
-- `threads.test.ts` (423)
-  Status L48 · shell L49-54 · fullShell L56-95 · detail L97-132 · catalogState L134-141 · primaryEntry L143-161 · bearerEntry L163-190 · relayEntry L192-203 · sshEntry L205-218 · makeHarness L220-422
-- `threads.ts` (178)
-  threadFamilies L29-32 · olderSettledThreads L33-36 · threadEnvironment L37-42 · environmentThreadStateAtom L44 · environmentThreadDetails L45-47 · environmentThreadShells L48-56 · childThreadApprovalsAtom L57-60 · useEnvironmentThread L66-77 · KeptThreads L82 · isDetailDone L84-98 · localKeepAliveEnvironmentIds L99-114 · createLocalKeepAliveEnvironmentIdsAtom L116-128 · createRunningThreadKeepAliveAtom L129-171 · runningThreadKeepAliveAtom L173-177
-- `usage.ts` (286)
-  EnvironmentUsageStatus L29-40 · UsageView L105-117 · mergeAnsweredUsage L119-138 · sameSet L142-149 · withoutProviders L151-172 · deriveSelection L174-190 · useUsage L192-285
+- `threadOpens.ts` (5) — This client's own thread opens, shared by the palette, recents and the visit tracker.
+  threadOpens L4
+- `threadTitles.ts` (43)
+  useThreadTitle L22-42
+- `threadWorkspace.ts` (95)
+  canMoveThreadWorkspaceAtom L22-29 · ThreadWorkspaceDialogRequest L31-37 · threadWorkspaceDialogAtom L39-56 · openThreadWorkspaceDialog L60-79 · closeThreadWorkspaceDialog L80-86 · canMoveThreadWorkspace L87-94
+- `threads.test.ts` (427)
+  Status L49 · shell L50-55 · fullShell L57-96 · detail L98-133 · catalogState L135-142 · primaryEntry L144-162 · bearerEntry L164-191 · relayEntry L193-204 · sshEntry L206-219 · makeHarness L221-426
+- `threads.ts` (246)
+  threadFamilies L36-39 · olderSettledThreads L40-43 · threadEnvironment L44-48 · environmentThreadStateAtom L50 · environmentThreadDetails L51-56 · startComposerTurn L57-84 · environmentThreadShells L86-94 · childThreadApprovalsAtom L95-98 · useEnvironmentThread L104-117 · useBranchPullRequestLinkedElsewhere L118-131 · KeptThreads L136 · isDetailDone L138-152 · localKeepAliveEnvironmentIds L153-168 · createLocalKeepAliveEnvironmentIdsAtom L170-182 · createRunningThreadKeepAliveAtom L183-225 · runningThreadKeepAliveAtom L227-233 · installIdleThreadPages L234-245
+- `usage.ts` (221)
+  UsageView L90-102 · sameSet L106-113 · useUsage L115-220
 - `use-atom-command.ts` (22)
   useAtomCommand L10-21
 - `use-atom-query-runner.ts` (31)
   useAtomQueryRunner L10-30
-- `use-orchestration-command.test.ts` (56)
-  Target L25
-- `use-orchestration-command.ts` (58)
-  hasLiveOperateGrant L25-32 · threadTriagePermitted L33-37 · useOrchestrationCommand L38-57
-- `usePullRequestStack.ts` (51)
-  usePullRequestStack L31-50
+- `use-orchestration-command.test.ts` (60)
+  Target L29
+- `use-orchestration-command.ts` (57)
+  hasLiveOperateGrant L23-30 · threadTriagePermitted L31-35 · useOrchestrationCommand L36-56
+- `usePullRequestStack.ts` (49)
+  usePullRequestStack L29-48
 - `v2ItemSupport.ts` (63)
   supportKey L14-20 · parseSupportKey L22-32 · useV2ItemSupport L48-62
 - `vcs.test.ts` (69)

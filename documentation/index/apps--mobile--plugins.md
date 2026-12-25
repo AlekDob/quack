@@ -20,6 +20,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   assignStyleItem L61-69 · withPopupMenuStyles L71-168 · withPopupMenuColors L170-194 · withPopupMenuBackgroundDrawable L196-229
 - `withAndroidNetworkSecurityConfig.cjs` (57) — Environments behind a private CA installed in the user store must work like they do in Chrome.
   withNetworkSecurityConfigManifest L18-33 · withNetworkSecurityConfigResource L35-56
+- `withAndroidOptionalHardwareFeatures.cjs` (27) — Google Play treats hardware implied by a permission (CAMERA, RECORD_AUDIO, the Wi-Fi permissions
 - `withAndroidPredictiveBackCompat.cjs` (93) — RN 0.85 registers back dispatch only on Android 16 with targetSdk 36; Android 13-15 otherwise bypass JS.
   insertAfter L35-92
 - `withAndroidTabletOrientation.cjs` (78) — FULL_USER respects rotation lock. Foldables change smallestScreenWidthDp without recreating the activity.

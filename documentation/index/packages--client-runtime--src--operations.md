@@ -8,13 +8,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/src/operations/
 - `commands.performance.test.ts` (276)
   encodedBytes L60-62 · encodedRpcRequestBytes L64-78 · encodedRpcSuccessBytes L80-90 · makeLargeProjection L92-131
-- `commands.test.ts` (1283)
-  Refused L64
-- `commands.ts` (1425)
-  CommandMetadata L59-63 · CreateProjectInput L65-73 · UpdateProjectInput L75-92 · DeleteProjectInput L94-97 · CreateThreadInput L99-108 · ThreadCommandInput L110-112 · DeleteThreadInput L114-117 · ArchiveThreadInput L118 · UnarchiveThreadInput L119 · SettleThreadInput L120 · UnsettleThreadInput L122-125 · PinThreadInput L127-129 · UnpinThreadInput L130 · ReorderPinnedThreadInput L132-134 · ReorderActiveThreadInput L136-138 · SnoozeThreadInput L140-142 · UnsnoozeThreadInput L144-146 · VisitThreadInput L148-153 · MarkThreadUnreadInput L155 · UpdateThreadMetadataInput L157-166 · SetThreadRuntimeModeInput L168-170 · SetThreadInteractionModeInput L172-174 · SetThreadToolOverridesInput L176-178 · SetThreadGroupInput L180-184 · StartThreadBootstrap L186-217 · StartThreadTurnInput L219-245 · InterruptThreadTurnInput L247-251 · RespondToThreadApprovalInput L253-257 · RespondToThreadUserInputInput L259-263 · DismissThreadUserInputInput L265-267 · +67 more
+- `commands.test.ts` (1339)
+  Refused L67
+- `commands.ts` (1444)
+  CommandMetadata L59-63 · CreateProjectInput L65-73 · UpdateProjectInput L75-92 · DeleteProjectInput L94-99 · ThreadCommandInput L101-103 · DeleteThreadInput L105-108 · ArchiveThreadInput L109 · UnarchiveThreadInput L110 · SettleThreadInput L111 · UnsettleThreadInput L113-116 · PinThreadInput L118-120 · UnpinThreadInput L121 · ReorderPinnedThreadInput L123-125 · ReorderActiveThreadInput L127-129 · SnoozeThreadInput L131-133 · UnsnoozeThreadInput L135-137 · VisitThreadInput L139-144 · MarkThreadUnreadInput L146 · UpdateThreadMetadataInput L148-157 · SetThreadRuntimeModeInput L159-161 · SetThreadInteractionModeInput L163-165 · SetThreadToolOverridesInput L167-169 · SetThreadGroupInput L171-175 · StartThreadBootstrap L177-209 · StartThreadTurnInput L211-239 · InterruptThreadTurnInput L241-245 · RespondToThreadApprovalInput L247-251 · RespondToThreadUserInputInput L253-258 · DismissThreadUserInputInput L260-262 · RevertThreadCheckpointInput L264-269 · +66 more
 - `index.ts` (4)
-- `projects.test.ts` (190)
+- `projects.test.ts` (231)
 - `projects.ts` (493)
   AddProjectRemoteSource L48 · canCreateProjectInEnvironment L50-59 · resolveAddProjectEnvironment L60-73 · isMissingCloneParentBrowseFailure L78-88 · availableScratchWorkspaceRoot L90-97 · AddProjectRemoteSourceReadinessEntry L99-102 · AddProjectRemoteSourceReadiness L104-106 · AddProjectCloneFlow L108-121 · addProjectRemoteSourceLabel L126-131 · addProjectRemoteSourcePathHint L133-140 · addProjectRemoteSourceProvider L142-146 · parseAddProjectRemoteSource L148-152 · defaultHostCloneUrl L160-169 · githubIncompleteOwnerRepositoryMessage L177-185 · normalizePastedCloneUrl L187-191 · getDefaultCloneUrl L193-199 · OfferedSourceControlProviders L201-203 · isSourceControlProviderOffered L204-209 · sortAddProjectProviderSources L211-230 · buildAddProjectRemoteSourceReadiness L237-263 · getAddProjectInitialQuery L265-281 · projectSubdirectory L282-289 · getCloneDirectoryName L291-319 · getCloneDirectoryPath L320-330 · getCloneDirectoryLeafName L331-337 · getCloneDestinationPath L339-349 · getNewProjectPathPreview L351-353 · NewProjectPublishTarget L355-358 · getNewProjectPublishTargets L360-376 · getNewProjectPublishTarget L378-383 · +6 more
-- `threadTitle.ts` (78)
-  ThreadTitleSeedInput L12-16 · normalizeTitleSeed L18-21 · modelMentionsAsSlugs L23-31 · attachedImagesTitle L33-35 · threadTitleTextFromPrompt L37-51 · deriveThreadTitleSeed L53-77
+- `threadTitle.ts` (83)
+  ThreadTitleSeedInput L13-19 · normalizeTitleSeed L21-24 · modelMentionsAsSlugs L26-34 · attachedImagesTitle L36-38 · threadTitleTextFromPrompt L40-54 · deriveThreadTitleSeed L56-82

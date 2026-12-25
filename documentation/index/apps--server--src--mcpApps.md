@@ -6,15 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/mcpApps/
-- `McpAppModelContext.test.ts` (88)
-- `McpAppModelContext.ts` (179)
-  MCP_APP_MODEL_CONTEXT_MAX_BYTES L10 · McpAppModelContextError L12-15 · McpAppModelContextEntry L17-24 · McpAppModelContext L26-43 · forProvider L44-65 · layer L67-166 · layerEmpty L168-178
-- `McpAppRequests.test.ts` (263)
-  makeLayer L67-127
+- `McpAppModelContext.test.ts` (155)
+- `McpAppModelContext.ts` (185)
+  MCP_APP_MODEL_CONTEXT_MAX_BYTES L10 · McpAppModelContextError L12-15 · McpAppModelContextEntry L17-24 · McpAppModelContext L26-43 · forProvider L44-65 · layer L67-172 · layerEmpty L174-184
+- `McpAppRequests.test.ts` (341)
 - `McpAppRequests.ts` (226)
   McpAppRequests L30-46 · layer L225
 - `McpAppSnapshot.ts` (95)
   readMcpAppDocument L20-46 · snapshotMcpApp L48-94
-- `McpSignIn.test.ts` (636)
-- `McpSignIn.ts` (858)
-  McpSignIn L56-98 · layer L857
+- `McpSignIn.test.ts` (1133)
+- `McpSignIn.ts` (889)
+  McpSignIn L59-102 · layer L888

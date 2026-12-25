@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/settings/
-- `DesktopAppSettings.test.ts` (377)
-  layerEnvironment L43-63 · writeSettingsPatch L88-376
-- `DesktopAppSettings.ts` (690)
-  CustomFrontend L34 · DesktopSettings L36-51 · DesktopSettingsChange L53-56 · MIN_MAIN_WINDOW_SIZE L62-65 · DesktopWindowBoundsSchema L66-71 · DesktopWindowBounds L72 · DEFAULT_MAIN_WINDOW_SIZE L73-76 · DEFAULT_DESKTOP_SETTINGS L78-92 · DesktopSettingsDocument L123 · Mutable L124 · DesktopSettingsWriteOperation L145 · DesktopSettingsWriteError L147-158 · DesktopAppSettings L160-200 · resolveDefaultDesktopSettings L202-207 · normalizeTailscaleServePort L209-213 · normalizeWslDistro L215-217 · normalizeMainWindowBounds L219-221 · normalizeDesktopSettingsDocument L223-257 · toDesktopSettingsDocument L259-305 · setServerExposureMode L307-317 · setMainWindowBounds L319-333 · setTailscaleServe L335-350 · setUpdateChannel L352-363 · setWslBackendEnabled L365-372 · setWslDistro L374-382 · setWslOnly L384-391 · setLocalEnvironmentEnabled L393-397 · applyWslWindowsFallback L399-403 · readSettings L404-428 · make L499-626 · +2 more
+- `DesktopAppSettings.test.ts` (396)
+  layerEnvironment L43-63 · writeSettingsPatch L88-395
+- `DesktopAppSettings.ts` (692)
+  CustomFrontend L34 · DesktopSettings L36-51 · DesktopSettingsChange L53-56 · MIN_MAIN_WINDOW_SIZE L62-65 · DesktopWindowBoundsSchema L66-71 · DesktopWindowBounds L72 · DEFAULT_MAIN_WINDOW_SIZE L73-76 · DEFAULT_DESKTOP_SETTINGS L78-92 · DesktopSettingsDocument L123 · Mutable L124 · DesktopSettingsWriteOperation L145 · DesktopSettingsWriteError L147-158 · DesktopAppSettings L160-200 · resolveDefaultDesktopSettings L202-207 · normalizeTailscaleServePort L209-213 · normalizeWslDistro L215-217 · normalizeMainWindowBounds L219-221 · normalizeDesktopSettingsDocument L223-257 · toDesktopSettingsDocument L259-307 · setServerExposureMode L309-319 · setMainWindowBounds L321-335 · setTailscaleServe L337-352 · setUpdateChannel L354-365 · setWslBackendEnabled L367-374 · setWslDistro L376-384 · setWslOnly L386-393 · setLocalEnvironmentEnabled L395-399 · applyWslWindowsFallback L401-405 · readSettings L406-430 · make L501-628 · +2 more
 - `DesktopClientSettings.test.ts` (212)
   layer L74-99
-- `DesktopClientSettings.ts` (231)
-  DesktopClientSettingsReadError L30-41 · DesktopClientSettingsWriteError L52-63 · DesktopClientSettings L65-73 · make L189-214 · layer L216 · layerTest L218-230
+- `DesktopClientSettings.ts` (221)
+  DesktopClientSettingsReadError L20-31 · DesktopClientSettingsWriteError L42-53 · DesktopClientSettings L55-63 · make L179-204 · layer L206 · layerTest L208-220
 - `DesktopSavedEnvironments.test.ts` (221)
   layerSafeStorageFor L61-97 · layer L99-137
 - `DesktopSavedEnvironments.ts` (290)

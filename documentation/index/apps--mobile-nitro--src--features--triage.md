@@ -6,7 +6,5 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/triage/
-- `triageTarget.ts` (12) — The machine triage runs on: the one on screen, else the first connected
-  pickTriageEnvironment L5-11
 - `useStartTriage.ts` (116)
   nitroClientMetadata L23-41 · errorText L43-45 · showTriageFailure L47-66 · startTriage L67-111 · useStartTriage L113-115

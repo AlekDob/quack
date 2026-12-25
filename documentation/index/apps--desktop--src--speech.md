@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/speech/
-- `AppleSpeech.test.ts` (151)
-  HelperOutput L17-22 · makeProcess L24-42 · setup L44-150
-- `AppleSpeech.ts` (192)
-  encodeSpeechWav L26-61 · AppleSpeech L63-73 · layer L78-191
+- `AppleSpeech.test.ts` (170)
+  HelperOutput L17-22 · makeProcess L24-42 · setup L44-169
+- `AppleSpeech.ts` (210)
+  encodeSpeechWav L26-62 · AppleSpeech L64-74 · layer L79-209

@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/clerk/
-- `BrowserManagedAuthShell.tsx` (21) — Lazy-load Clerk so cloudless local mode never downloads it.
-  BrowserManagedAuthShell L8-20
+- `BrowserManagedAuthShell.tsx` (25) — Lazy-load Clerk so cloudless local mode never downloads it.
+  BrowserManagedAuthShell L10-24
 - `ClerkUserProfilePage.tsx` (89)
   ClerkUserProfilePage L9-39 · ClerkUserProfileRefreshButton L41-64 · ClerkUserProfileRow L66-88
-- `ElectronManagedAuthShell.tsx` (23) — Load only lazily inside desktop; clerk-js is statically bundled and would otherwise enter every
-  ElectronManagedAuthShell L10-22
+- `ElectronManagedAuthShell.tsx` (26) — Load only lazily inside desktop; clerk-js is statically bundled and would otherwise enter every
+  ElectronManagedAuthShell L12-25
 - `MobileClientsUserProfilePage.logic.ts` (63)
   mobileClientPlatformLabel L17-27 · mobileClientNotificationDetail L28-42 · mobileClientUpdatedAtLabel L44-62
 - `MobileClientsUserProfilePage.tsx` (177)
@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3_CONNECT_ACCOUNT_PAGES L11-30 · T3ConnectAccountPageUrl L32 · PortalTargets L34-36 · useT3ConnectAccountPage L37-72
 - `T3ConnectSidebarSignIn.tsx` (87)
   T3ConnectSidebarSignIn L11-15 · T3ConnectSidebarAvatar L17-21 · ConfiguredT3ConnectSidebarAvatar L23-51 · ConfiguredT3ConnectSidebarSignIn L53-86
-- `T3ConnectUserProfilePage.tsx` (352)
-  linkedAtLabel L37-48 · endpointLabel L50-57 · T3ConnectEnvironmentRow L59-136 · T3ConnectTunnelUsage L138-185 · T3ConnectUserProfilePage L187-351
+- `T3ConnectUserProfilePage.tsx` (353)
+  linkedAtLabel L37-48 · endpointLabel L50-57 · T3ConnectEnvironmentRow L59-136 · T3ConnectTunnelUsage L138-185 · T3ConnectUserProfilePage L187-352
 - `authRedirect.test.ts` (18)
 - `authRedirect.ts` (21) — Electron routes through the hash, so reset any Clerk virtual pathname without losing the T3 page.
   ClerkSignInProps L1-4 · resolveClerkSignInProps L6-20
@@ -33,7 +33,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   clerkAppearance L9-48
 - `clerkLoadFailure.ts` (12) — Clerk caches its failed script load for the life of the page and never
   useClerkLoadFailed L3-5 · retryClerkLoad L7-11
+- `preloadClerkScript.ts` (10) — Clerk loads its scripts with `async`, which Chromium holds back on a slow connection while a few
+  preloadClerkScript L7-9
 - `useT3ChatLink.ts` (79)
-  reportFailure L19-36 · useT3ChatLink L37-78
+  reportFailure L18-35 · useT3ChatLink L36-78
 - `useT3ConnectAuthPrompt.tsx` (18)
   useT3ConnectAuthPrompt L7-17

@@ -6,11 +6,11 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/voice/
-- `GlobalVoiceInputControl.tsx` (70) — Mirrors apps/mobile's GlobalVoiceInputControl: renders a floating edge-docked dictation pill
-  GlobalVoiceInputControl L15-69
+- `GlobalVoiceInputControl.tsx` (77) — Mirrors apps/mobile's GlobalVoiceInputControl: renders a floating edge-docked dictation pill
+  GlobalVoiceInputControl L15-76
 - `environmentTranscriber.test.ts` (69)
-- `environmentTranscriber.ts` (63)
-  createEnvironmentTranscriber L11-62
+- `environmentTranscriber.ts` (68)
+  createEnvironmentTranscriber L11-67
 - `microphonePriority.test.ts` (54)
 - `microphonePriority.ts` (116)
   MicrophoneKind L3 · MicrophoneDevice L5-9 · MicrophoneEntry L11 · MicrophoneInput L13-19 · isMicrophoneKind L35-37 · isMicrophoneDevice L39-41 · microphoneEntryKey L43-45 · microphoneOrder L47-74 · rememberMicrophones L76-100 · preferredMicrophoneInput L101-115
@@ -18,5 +18,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   VoiceGrant L14 · readVoiceGrant L17-28 · writeVoiceGrant L30-45
 - `voiceInputPresentation.ts` (94)
   VoiceComposerPresentation L6-13 · formatVoiceElapsed L15-18 · resolveVoiceComposerPresentation L20-77 · resolvePendingVoiceSend L78-93
-- `voiceSession.ts` (490)
-  deviceMicrophoneOrder L39-45 · normalizeDecibels L46-53 · prepareAppleLocale L54-75 · VoiceInputTarget L121-126 · VoiceInputSnapshot L128-139 · capturesAudio L152-159 · GlobalVoiceSession L160-405 · globalVoiceSession L407-410 · probeLocalSpeech L416-426 · subscribeLocalSpeech L430-445 · isLocalAppleSpeechAvailable L447-460 · useLocalSpeechAvailable L462-468 · useGlobalVoiceInput L470-489
+- `voiceSession.ts` (554)
+  deviceMicrophoneOrder L45-51 · normalizeDecibels L52-59 · prepareAppleLocale L60-81 · VoiceInputTarget L127-133 · VoiceInputSnapshot L135-145 · capturesAudio L158-160 · canStartVoice L167-174 · GlobalVoiceSession L175-450 · globalVoiceSession L452-455 · whenLaunchSettled L464-472 · probeLocalSpeech L474-487 · subscribeLocalSpeech L491-506 · isLocalAppleSpeechAvailable L508-521 · useLocalSpeechAvailable L523-529 · useGlobalVoiceInput L531-553

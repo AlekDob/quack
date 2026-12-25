@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/checkpointing/
-- `CheckpointDiffQuery.test.ts` (448)
-  makeProjection L27-48 · layerFor L50-107 · makeProjectionAfterStoppedRun L109-200
-- `CheckpointDiffQuery.ts` (502)
-  batchFilePaths L43-60 · CheckpointDiffQuery L62-73 · buildTurnDiffResult L77-93 · ContextCheckpoint L95-101 · repositoryDiffRange L102-119 · make L120-499 · layer L501
+- `CheckpointDiffQuery.test.ts` (906)
+  SeedCheckpointThreadInput L61-66 · layerProjectionRuntime L86-104 · queryLayer L106-129 · defaultSeed L131-183 · makeStoppedRunSeed L185-512
+- `CheckpointDiffQuery.ts` (581)
+  batchFilePaths L44-61 · CheckpointDiffQuery L63-74 · buildTurnDiffResult L78-94 · ContextCheckpoint L96-102 · repositoryDiffRange L103-120 · make L121-578 · layer L580
 - `CheckpointStore.test.ts` (666) — oxlint-disable effecttsgo/node-builtin-import -- joins fixture repo paths inline where yielding Path would onl
   checkpointRefForThreadTurn L23-25 · makeTmpDir L45-52 · writeTextFile L54-62 · git L64-86 · initRepoWithCommit L88-103 · buildLargeText L105-665
-- `CheckpointStore.ts` (224) — The checkpoint this one follows, so a turn that switched branches starts where it landed.
-  CaptureCheckpointInput L10-17 · CheckpointRange L19 · CaptureHeadCheckpointInput L21-31 · RestoreCheckpointInput L33-39 · DiffCheckpointsInput L41-56 · ListAuthoredPathsInput L58-64 · DeleteCheckpointRefsInput L66-69 · CheckpointStore L71-119 · make L120-221 · layer L223
+- `CheckpointStore.ts` (261)
+  CaptureCheckpointInput L18 · CheckpointRange L20 · CaptureHeadCheckpointInput L22-32 · RestoreCheckpointInput L34-40 · DiffCheckpointsInput L42-57 · ListAuthoredPathsInput L59-65 · DeleteCheckpointRefsInput L67-70 · CheckpointStore L72-126 · make L127-258 · layer L260
 - `Diffs.test.ts` (33)
 - `Diffs.ts` (50)
   TurnDiffFileSummary L3-8 · parseTurnDiffFilesFromNumstat L10-38 · isGitImport L40-49

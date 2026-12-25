@@ -8,7 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/src/errors/
 - `errorTrace.ts` (51)
   findErrorTraceId L5-50
-- `index.ts` (6)
+- `git.ts` (12) — Toasts clamp to a line or a few, so a Git failure shows its detail and reason
+  gitCommandErrorDetail L8-11
+- `index.ts` (7)
 - `network.ts` (9) — For a host that stopped answering on an open connection, so the network path was already working.
   NETWORK_BLOCKING_HINT L3-7 · UNRESPONSIVE_HOST_HINT L8
 - `orchestration.test.ts` (26)

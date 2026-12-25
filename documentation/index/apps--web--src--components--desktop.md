@@ -10,17 +10,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopAppActivationCoordinator L6-40
 - `DesktopWebLinkCoordinator.browser.test.tsx` (279)
   setup L144-158 · mount L159-202
-- `DesktopWebLinkCoordinator.tsx` (284)
-  routeThreadRef L59-71 · threadShowingBrowser L72-83 · DesktopWebLinkCoordinator L85-283
+- `DesktopWebLinkCoordinator.tsx` (285)
+  routeThreadRef L59-71 · threadShowingBrowser L72-83 · DesktopWebLinkCoordinator L85-284
 - `RunningThreadKeepAlive.tsx` (9)
   RunningThreadKeepAlive L5-8
-- `SnapShotCoordinator.browser.test.ts` (289)
-  setup L66-288
-- `SnapShotCoordinator.tsx` (550)
-  CaptureTarget L52 · CaptureFailure L53 · isSameCaptureTarget L55-58 · resolveExistingSnapShotTarget L60-81 · resolveSnapShotAttachmentTarget L82-91 · beginSnapShotAnimationWhenReady L95-109 · dismissFailedSnapShot L111-125 · resolveSnapShotTargetOnce L127-137 · resolveSnapShotDeliveryTarget L139-152 · afterNextPaint L154-164 · deliverSnapShot L166-239 · SnapShotCoordinator L241-549
+- `SnapShotCoordinator.browser.test.ts` (468)
+  setup L71-467
+- `SnapShotCoordinator.tsx` (609)
+  CaptureTarget L54 · CaptureFailure L55 · isSameCaptureTarget L57-60 · resolveExistingSnapShotTarget L62-83 · resolveSnapShotAttachmentTarget L84-93 · beginSnapShotAnimationWhenReady L97-111 · dismissFailedSnapShot L113-127 · resolveSnapShotTargetOnce L129-139 · resolveSnapShotDeliveryTarget L141-154 · afterNextPaint L156-166 · deliverSnapShot L168-245 · useSnapShotCaptureState L247-272 · Active L274-559 · useRememberLastUsedProject L561-590 · SnapShotCoordinator L591-608
 - `SnapShotShortcutKeys.tsx` (27)
   SnapShotShortcutKeys L5-26
 - `SshPasswordPromptDialog.browser.test.tsx` (60)
   stubPromptBridge L7-59
-- `SshPasswordPromptDialog.tsx` (243)
-  describeSshTarget L26-28 · formatRemainingSeconds L30-32 · getPromptErrorMessage L34-39 · setPromptQueue L44-52 · startSshPasswordPromptQueue L53-65 · subscribePromptQueue L67-72 · removeSshPasswordPrompt L76-79 · SshPasswordPromptDialog L81-90 · ActiveSshPasswordPrompt L92-242
+- `SshPasswordPromptDialog.tsx` (242)
+  describeSshTarget L24-26 · formatRemainingSeconds L28-30 · getPromptErrorMessage L32-37 · setPromptQueue L42-50 · startSshPasswordPromptQueue L51-63 · subscribePromptQueue L65-70 · removeSshPasswordPrompt L74-77 · SshPasswordPromptDialog L79-88 · ActiveSshPasswordPrompt L90-241

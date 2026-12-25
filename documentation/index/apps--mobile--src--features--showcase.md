@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/showcase/
-- `ShowcaseCaptureCoordinator.tsx` (417)
-  setReadyScene L68-72 · subscribeToReadyScene L74-77 · getReadyScene L79-81 · Run L83-86 · cancelRun L88-91 · showcaseNavigationAction L93-119 · installShowcaseCapture L120-405 · ShowcaseReadyMarker L406-416
+- `ShowcaseCaptureCoordinator.tsx` (420)
+  setReadyScene L69-73 · subscribeToReadyScene L75-78 · getReadyScene L80-82 · Run L84-87 · cancelRun L89-92 · showcaseNavigationAction L94-120 · installShowcaseCapture L121-408 · ShowcaseReadyMarker L409-419
 - `nativeShowcaseScene.ts` (114)
   ShowcaseScene L13 · ShowcaseOrientation L15 · NativeShowcaseControls L17-26 · nativeShowcaseControls L28-30 · getNativeShowcasePairingUrls L32-56 · getNativeShowcaseScene L58-65 · getNativeShowcaseTheme L67-74 · prepareNativeShowcaseCapture L76-80 · getNativeShowcaseOrientation L82-89 · applyNativeShowcaseOrientation L91-107 · markNativeShowcaseReady L109-113
 - `showcaseAgentActivity.ts` (131)
-  buildShowcaseAgentActivity L44-79 · showcaseAgentAlert L81-93 · showcaseAndroidActivityData L94-130
+  buildShowcaseAgentActivity L43-79 · showcaseAgentAlert L81-93 · showcaseAndroidActivityData L94-130
 - `showcaseCaptureModel.ts` (102)
   SHOWCASE_THREAD_ID L5 · sceneFromPathname L7-19 · showcaseSceneOnScreen L20-28 · ShowcaseNavigationTarget L30-41 · shouldNavigateToShowcaseScene L42-53 · isShowcaseThemeApplied L55-64 · ShowcaseReadinessInput L66-82 · showcaseReadinessKey L83-101
 - `showcaseEnvironmentRows.ts` (75)

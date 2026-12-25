@@ -6,19 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/devices/
-- `DevicePreviewRouteScreen.tsx` (447)
-  DevicePreviewRouteScreenProps L53-57 · DevicePreviewRouteScreen L59-77 · DevicePreviewScreen L79-371 · DeviceOptionsMenu L373-388 · OpenDevicePreview L390-446
-- `DeviceStreamWebView.tsx` (246)
-  streamDetailText L29-40 · DeviceStreamRef L42-47 · NativeStreamBridge L49-53 · DeviceStreamWebView L55-99 · DeviceStreamDocumentView L101-245
+- `DevicePreviewRouteScreen.tsx` (448)
+  DevicePreviewRouteScreenProps L53-57 · DevicePreviewRouteScreen L59-77 · DevicePreviewScreen L79-372 · DeviceOptionsMenu L374-389 · OpenDevicePreview L391-447
+- `DeviceStreamWebView.tsx` (247)
+  streamDetailText L29-40 · DeviceStreamRef L42-47 · NativeStreamBridge L49-53 · DeviceStreamWebView L55-99 · DeviceStreamDocumentView L101-246
 - `device-preview-button.tsx` (54)
   DevicePreviewButton L7-53
 - `device-stream-document.test.ts` (20)
 - `device-stream-document.ts` (83) — See `DeviceStreamTarget.serveSimOnly`.
   DeviceStreamConfiguration L6-25 · deviceStreamBaseUrl L27-38 · deviceStreamDocument L40-50 · deviceStreamMessage L52-82
-- `device-stream.browser.test.ts` (110)
-  viewerFixture L17-109
-- `device-stream.browser.ts` (196)
-  stop L21-24 · command L26-29 · start L31-195
+- `device-stream.browser.test.ts` (127)
+  viewerFixture L17-126
+- `device-stream.browser.ts` (197)
+  stop L21-24 · command L26-29 · start L31-196
 - `shakeDetector.ts` (26) — Acceleration per axis in g, gravity included.
   AccelerationSample L1-7 · createShakeDetector L9-25
 - `threadDevicePreviews.ts` (30) — Host identity is part of the selection because Android serials repeat across hosts.

@@ -6,34 +6,39 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/window/
-- `AltMenuTap.test.ts` (72)
-  press L15-71
-- `AltMenuTap.ts` (43) — A hidden title bar also hides the menu bar Alt would reveal off macOS, so a lone Alt tap
-  AltMenuKeyInput L1-12 · makeAltMenuTap L13-42
+- `AltMenuTap.test.ts` (88)
+  press L15-87
+- `AltMenuTap.ts` (48) — A hidden title bar also hides the menu bar Alt would reveal off macOS, so a lone Alt tap
+  AltMenuKeyInput L1-12 · makeAltMenuTap L13-47
 - `ContextMenuImage.test.ts` (127)
-- `ContextMenuImage.ts` (108) — The clipboard is shared, so only the most recent Copy Image may write to it.
-  copyContextMenuImage L8-107
-- `DesktopApplicationMenu.test.ts` (406)
-  MenuServices L67-70
-- `DesktopApplicationMenu.ts` (485)
-  DesktopApplicationMenuActionError L26-36 · DesktopApplicationMenu L38-43 · DesktopApplicationMenuRuntimeServices L45-55 · make L180-482 · layer L484
-- `DesktopFrontendPages.ts` (150)
-  PICKER_ORIGIN L6 · GUIDE L7 · TERMS L8 · pickerHtml L46-118 · unavailableHtml L119-149
+- `ContextMenuImage.ts` (94) — The clipboard is shared, so only the most recent Copy Image may write to it.
+  copyContextMenuImage L9-93
+- `DesktopApplicationMenu.test.ts` (434)
+  MenuServices L64-67
+- `DesktopApplicationMenu.ts` (515)
+  DesktopApplicationMenuActionError L27-37 · DesktopApplicationMenu L39-44 · DesktopApplicationMenuRuntimeServices L46-56 · make L203-512 · layer L514
+- `DesktopFrontendPages.ts` (65)
+  PICKER_ORIGIN L10 · GUIDE L11 · TERMS L12 · pickerHtml L14-47 · unavailableHtml L48-64
 - `DesktopFrontendPicker.ts` (171)
   pickCustomFrontend L19-170
-- `DesktopWindow.test.ts` (1051)
-  makeFakeBrowserWindow L69-173 · layerTest L233-389
-- `DesktopWindow.ts` (1471)
-  ContextMenuImageCopyError L60-68 · parseMailtoAddress L72-85 · syncMacosWindowButtons L87-96 · WindowTitleBarOptions L110-113 · DesktopWindowRuntimeServices L115-127 · DesktopWindowError L129-131 · MainWindowZoomDirection L133 · MainWindowContentsCommand L134 · DesktopWindow L136-169 · getIconOption L171-181 · getInitialWindowBackgroundColor L183-185 · DisplayBounds L187-189 · windowFitsWithinDisplay L192-203 · overlapArea L205-209 · displayMatching L211-227 · normalBoundsOnWindowDisplay L228-247 · readDisplayBoundsOrEmpty L249-255 · windowBoundsEqual L257-267 · resolveInitialMainWindowBounds L269-280 · buildConnectingSplashDataUrl L282-295 · isSameOriginRendererNavigation L297-313 · isRetryableDevelopmentRendererLoadFailure L315-329 · concealPendingQuitWindow L331-343 · getWindowTitleBarOptions L345-367 · syncWindowAppearance L369-386 · RevealSubscription L388 · bindFirstRevealTrigger L390-405 · make L406-1468 · layer L1470
-- `QuitHold.test.ts` (152)
-  makeInput L11-22 · makeHarness L24-151
-- `QuitHold.ts` (197) — oxlint-disable effecttsgo/global-date, effecttsgo/global-timers -- Synchronous before-input-event handler; key
-  QUIT_HOLD_DURATION_MS L5 · QUIT_DOUBLE_PRESS_MS L6-9 · QuitHoldKeyInput L15-23 · QuitShortcutOptions L25-31 · makeQuitShortcutHandler L33-196
+- `DesktopWindow.test.ts` (1270)
+  makeFakeBrowserWindow L72-184 · layerTest L244-402
+- `DesktopWindow.ts` (1586)
+  ContextMenuImageCopyError L69-77 · parseMailtoAddress L81-94 · syncMacosWindowButtons L96-105 · WindowTitleBarOptions L119-122 · DesktopWindowRuntimeServices L124-136 · DesktopWindowError L138-140 · MainWindowZoomDirection L142 · MainWindowContentsCommand L143 · DesktopWindow L145-178 · getIconOption L180-190 · getInitialWindowBackgroundColor L192-194 · DisplayBounds L196-198 · windowFitsWithinDisplay L201-212 · overlapArea L214-218 · displayMatching L220-236 · normalBoundsOnWindowDisplay L237-256 · readDisplayBoundsOrEmpty L258-264 · windowBoundsEqual L266-276 · WindowState L278-281 · resolveInitialMainWindowBounds L283-294 · restoredOnAnotherDisplay L296-309 · makeWindowStateReader L310-345 · returnToDisplayAfterRestore L346-374 · buildConnectingSplashDataUrl L376-389 · isSameOriginRendererNavigation L391-407 · isRetryableDevelopmentRendererLoadFailure L409-423 · concealPendingQuitWindow L425-437 · getWindowTitleBarOptions L439-461 · syncWindowAppearance L463-480 · RevealSubscription L482 · +3 more
+- `MacKeyHold.ts` (59) — CGEventTypes.h: kCGEventSourceStateCombinedSessionState and kCGEventKeyUp.
+  MacKeyboard L7-10 · watchMacKeyHold L42-58
+- `QuitHold.test.ts` (273)
+  makeInput L11-23 · makeHarness L25-272
+- `QuitHold.ts` (237) — oxlint-disable effecttsgo/global-timers -- Synchronous before-input-event handler; key events must be timed an
+  QUIT_HOLD_DURATION_MS L6 · QUIT_DOUBLE_PRESS_MS L7-10 · QuitHoldKeyInput L16-25 · QuitShortcutOptions L27-35 · makeQuitShortcutHandler L37-236
 - `RemoteRequestHeaders.test.ts` (134)
 - `RemoteRequestHeaders.ts` (130) — `*://` matches only http and https, so WebSocket schemes are listed separately.
   MainWindowRequestHeaderPolicy L8-14 · MainWindowRequestHeaderDetails L16-21 · normalizeHostname L23-28 · isLoopbackHostname L30-39 · toHttpOrigin L41-49 · isSubframe L51-57 · hasExactDesktopOriginHeader L59-70 · shouldPreserveOriginHeader L72-90 · stripDesktopOriginHeaders L91-113 · installMainWindowRemoteRequestHeaderPolicy L115-129
-- `SpellCheckerLanguages.test.ts` (16) — Chromium lists a bare "en" (the en-US dictionary) next to the regional ones.
-- `SpellCheckerLanguages.ts` (51) — The only Chromium locale packaged builds ship, so Electron seeds the spellchecker with it.
-  resolveSpellCheckerLanguages L20-50
+- `SpellCheckerLanguages.test.ts` (22) — Chromium lists a bare "en" (the en-US dictionary) next to the regional ones.
+- `SpellCheckerLanguages.ts` (55) — The only Chromium locale packaged builds ship, so Electron seeds the spellchecker with it.
+  resolveSpellCheckerLanguages L24-54
+- `WslImagePaste.ts` (55) — oxlint-disable-next-line effecttsgo/node-builtin-import -- execFile bounds binary stdout from the native Windo
+  trackWslImagePaste L20-37 · takeWslImagePaste L39-54
 - `backgroundThrottling.ts` (20) — Keeps a hidden page running while `reason` needs it. Chromium has one throttling switch per
   holdBackgroundThrottlingOff L9-19
+- `decodeContextMenuImage.js` (19)

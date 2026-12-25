@@ -6,6 +6,6 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/i18n/
-- `messages.test.ts` (50)
+- `messages.test.ts` (52)
 - `messages.ts` (140) — apps/mobile's committed catalogs: apps/mobile's gt.config.json scans this app too, so one
-  MessageResolver L7 · DEFAULT_LOCALE L9 · SUPPORTED_LOCALES L10-13 · ensureGTInitialized L32-46 · makeResolver L55-76 · m L84-85 · useMessages L95-99 · useLocale L100-105 · useFormattingLocale L106-111 · currentFormattingLocale L112-116 · applyLanguage L117-139
+  MessageResolver L7 · DEFAULT_LOCALE L9 · SUPPORTED_LOCALES L10-13 · ensureGTInitialized L32-46 · makeResolver L55-76 · m L84-85 · useMessages L95-99 · useLocale L100-104 · useFormattingLocale L105-109 · currentFormattingLocale L110-114 · applyLanguage L115-139

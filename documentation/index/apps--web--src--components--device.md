@@ -6,41 +6,41 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/device/
-- `DeviceAndroidFoldControls.tsx` (141)
-  DeviceAndroidFoldControls L16-140
+- `DeviceAndroidFoldControls.tsx` (142)
+  DeviceAndroidFoldControls L16-141
 - `DeviceControlsRail.tsx` (331)
   DeviceControlsRail L39-287 · RailDivider L289-291 · RailButton L293-330
 - `DeviceDuoControls.tsx` (131)
   DeviceDuoControls L24-130
 - `DeviceDuoGlyph.tsx` (43)
   DeviceDuoGlyph L10-42
-- `DeviceDuoViewport.tsx` (180)
-  DeviceDuoViewport L13-179
+- `DeviceDuoViewport.tsx` (187)
+  DeviceDuoViewport L14-186
 - `DeviceHostAvailability.tsx` (32)
   DeviceHostAvailability L6-31
 - `DeviceHostUpdates.tsx` (71)
   DeviceHostUpdates L8-70
 - `DeviceLoadingView.tsx` (55)
   DeviceLoadingView L7-54
-- `DevicePanel.browser.test.tsx` (250)
-  CommandResult L17-19 · setup L166-249
-- `DevicePanel.tsx` (625)
-  DevicePanel L51-511 · DeviceNotice L513-537 · DeviceDiscoveryWarning L539-613 · groupDevices L615-624
-- `DevicePhoneViewport.tsx` (127)
-  DevicePhoneViewport L15-126
+- `DevicePanel.browser.test.tsx` (252)
+  CommandResult L17-19 · setup L168-251
+- `DevicePanel.tsx` (634)
+  DevicePanel L51-520 · DeviceNotice L522-546 · DeviceDiscoveryWarning L548-622 · groupDevices L624-633
+- `DevicePhoneViewport.tsx` (134)
+  DevicePhoneViewport L16-133
 - `DeviceSetup.test.ts` (76)
 - `DeviceSetup.tsx` (453)
   incompleteListings L30-38 · isAndroidDiscoveryUncertain L40-48 · deviceHubReadiness L49-60 · deviceHostDiagnostics L61-71 · DeviceHostDiagnostics L73-93 · platformSetupStatus L94-177 · DeviceSetup L179-329 · DeviceHubSetupStatus L331-360 · DevicePlatformSetup L362-384 · AgentDeviceSetupStatus L386-425 · PlatformStatus L427-452
-- `DeviceStreamView.browser.test.tsx` (151)
-  setup L19-78 · view L80-98 · flatPointer L101-150
-- `DeviceStreamView.tsx` (522)
-  screenAspect L38-51 · screenRotation L52-64 · DeviceViewControls L66-76 · DeviceStreamHandle L78-82 · DeviceStreamView L84-513 · DeviceControlsSlot L515-521
-- `DeviceToolVersions.tsx` (109)
-  DeviceToolVersions L7-108
+- `DeviceStreamView.browser.test.tsx` (173)
+  setup L20-79 · view L81-99 · flatPointer L102-172
+- `DeviceStreamView.tsx` (537)
+  screenAspect L40-53 · screenRotation L54-66 · DeviceViewControls L68-78 · DeviceStreamHandle L80-84 · DeviceStreamView L86-528 · DeviceControlsSlot L530-536
+- `DeviceToolVersions.tsx` (79)
+  DeviceToolVersions L7-78
 - `DeviceToolsPanel.tsx` (681)
   DeviceToolsPanel L84-346 · Section L348-355 · Row L357-364 · SwitchRow L366-383 · ChoiceSelect L385-422 · SubmitRow L424-465 · LocationSection L467-560 · PermissionsSection L562-629 · EventLogSection L631-652 · EventLogEntries L653-680
-- `DeviceWorkspace.tsx` (134)
-  DeviceWorkspace L21-133
+- `DeviceWorkspace.tsx` (135)
+  DeviceWorkspace L21-134
 - `deviceFold.ts` (86)
   AndroidFoldPosture L8 · AndroidFoldState L10-14 · AndroidFoldError L16-19 · readAndroidFold L77-78 · setAndroidFold L80-85
 - `deviceFrameLayout.ts` (9)
@@ -53,13 +53,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   deviceModel L20-23 · deviceKeyboard L31-36
 - `deviceStreamScreen.ts` (16) — The screen one view's stream last reported, null while that view streams nothing.
   deviceScreenKey L5-12 · deviceStreamScreenAtom L13-15
-- `deviceStreamSession.ts` (138)
-  DeviceStreamState L17-28 · DeviceStreamSession L30-40 · DeviceStreamKey L42-52 · IDLE_DEVICE_STREAM_STATE L54-66 · deviceStreamSessionAtom L67-137
+- `deviceStreamSession.ts` (139)
+  DeviceStreamState L17-28 · DeviceStreamSession L30-40 · DeviceStreamKey L42-53 · IDLE_DEVICE_STREAM_STATE L55-67 · deviceStreamSessionAtom L68-138
 - `mountDeviceViewer.ts` (113)
   PhoneInteraction L5 · TrackpadPinch L6 · MountableViewer L8-19 · DeviceViewerReady L21-32 · mountDeviceViewer L33-112
 - `phoneTrackpad.ts` (136) — Safari reports cumulative pinch scale instead of Ctrl-wheel.
   bindPhoneTrackpad L7-135
 - `useDeviceControls.browser.test.tsx` (149)
   Result L13-63 · deferred L85-91 · Probe L94-100 · setup L101-148
-- `useDeviceControls.ts` (75)
-  ActionBody L10-16 · useDeviceControls L17-72 · DeviceControls L74
+- `useDeviceControls.ts` (77)
+  ActionBody L11-17 · useDeviceControls L18-74 · DeviceControls L76

@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/relay/
-- `AgentAwarenessRelay.test.ts` (917)
-  shell L48-91 · waitingChild L95-116
-- `AgentAwarenessRelay.ts` (1152)
-  AgentAwarenessRelay L60-68 · eventThreadId L70-72 · isTurnItemPayload L74-80 · shouldPublishAgentAwarenessEvent L82-154 · makeAgentAwarenessPublishWorker L156-171 · agentAwarenessPublishIdentity L173-186 · hasLivePublishedState L191-197 · resolveAgentActivityPublishingStartupState L199-210 · isHeartbeatPhase L214-216 · isWaitingPhase L218-222 · waitIdentity L223-228 · sanitizeRelayAgentActivityState L238-250 · relayEnvironmentClient L252-254 · deliveryStats L256-293 · describeThreadShellForAwareness L319-335 · SubagentRequest L337-340 · SubagentAlert L342-345 · resolveAgentAwarenessRelayPublishSnapshot L350-400 · snoozedCompletion L401-411 · terminalWorkSinceStart L413-418 · resolveAgentAwarenessRelayActiveThreadIds L420-450 · make L451-1149 · layer L1151
+- `AgentAwarenessRelay.test.ts` (1282)
+  shell L51-94 · waitingChild L98-119
+- `AgentAwarenessRelay.ts` (1255)
+  AgentAwarenessRelay L62-72 · eventThreadId L74-76 · shouldPublishAgentAwarenessEvent L78-145 · makeAgentAwarenessPublishWorker L147-162 · agentAwarenessPublishIdentity L164-177 · hasLivePublishedState L182-188 · resolveAgentActivityPublishingStartupState L190-201 · isHeartbeatPhase L205-207 · isWaitingPhase L209-213 · waitIdentity L214-216 · sanitizeRelayAgentActivityState L229-241 · relayEnvironmentClient L243-245 · deliveryStats L247-284 · describeThreadShellForAwareness L310-326 · WaitingChild L328-331 · SubagentWait L333-335 · resolveAgentAwarenessRelayPublishSnapshot L340-399 · snoozedCompletion L400-410 · terminalWorkSinceStart L412-417 · resolveAgentAwarenessRelayActiveThreadIds L419-447 · AgentAwarenessSource L449-457 · makeWithSource L458-1247 · make L1248-1252 · layer L1254
 - `HeldHooksWaker.ts` (43)
   layer L22-42
 - `relayEnvironmentClient.ts` (16)

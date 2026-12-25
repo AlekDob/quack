@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/triage/
-- `TriageService.test.ts` (118)
-- `TriageService.ts` (218)
-  TriageService L31-38 · pickSourceRef L52-66 · layer L217
+- `TriageService.test.ts` (280)
+- `TriageService.ts` (292)
+  TriageService L33-42 · pickSourceRef L56-70 · layer L291
 - `triagePrompt.test.ts` (17) — oxlint-disable effecttsgo/node-builtin-import -- reads the repository playbook synchronously to compare it wit
 - `triagePrompt.ts` (326) — Keep TRIAGE_PLAYBOOK byte-identical to .github/triage/PLAYBOOK.md after unescaping backticks and backslashes.
   TRIAGE_PLAYBOOK L5-169 · TriageEntry L170-174 · buildTriageLaunchPrompt L175-182 · buildTriageAppPrompt L183-184 · buildTriageSeedPrompt L186-206 · TriageSourceClone L207-215 · TriageContextInput L217-239 · buildTriageContext L297-325

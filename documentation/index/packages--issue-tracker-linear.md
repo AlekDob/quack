@@ -16,10 +16,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LinearUser L11-22 · LinearUser L23-29 · LinearBot L30-37 · LinearBot L38-44 · LinearWorkflowState L45-54 · LinearWorkflowState L55-61 · LinearLabel L62-69 · LinearLabel L70-76 · LinearTeamLabel L77-81 · LinearTeamLabel L82-88 · LinearReaction L89-96 · LinearReaction L97-103 · LinearComment L104-119 · LinearComment L120-122 · LinearIssueTeamTeam L123-126 · LinearIssueTeamTeam L127 · LinearIssueLabelsIssueLabelConnection L129-131 · LinearIssueLabelsIssueLabelConnection L132-138 · LinearIssue L139-173 · LinearIssue L174-176 · LinearPageInfo L177-182 · LinearPageInfo L183-185 · Organization L186-189 · Organization L190-192 · T3ViewerTeamsNodesTeam L193-200 · T3ViewerTeamsNodesTeam L201 · T3ViewerTeamsTeamConnection L203-205 · T3ViewerTeamsTeamConnection L206-208 · T3Viewer L209-233 · IssueConnection L235-238 · +63 more
 - `LinearApi.ts` (443) — Linear's GraphQL API, signed with the API key saved in Settings. The operations live in
   LinearAttachment L53 · LinearHistoryEntry L54 · KIND L56 · LinearTemplateData L70 · LinearTemplate L76-78 · LinearTeamDetail L80 · LinearIssueDetail L81-83 · LinearTeamScope L84-91 · LinearApi L93-162 · LinearToken L163-165 · LinearAuth L167-169 · resetAtFromHeader L192-197 · make L237-440 · layer L442
-- `LinearIssueTracker.test.ts` (520)
-  fakeLinear L76-139
-- `LinearIssueTracker.ts` (650) — Linear as an issue tracker. A scope is a team key (`ENG`) and an issue key its identifier
-  inWorkflowOrder L84-94 · parseIdentifier L125-127 · toState L129-138 · toActor L139-145 · LinearBot L147-152 · actorOf L153-160 · userName L161-165 · toSummary L166-181 · toReactions L183-207 · toComment L209-218 · toEvents L220-247 · toLinkedPullRequests L255-282 · toTemplate L283-309 · involvementFilter L311-322 · make L335-649
+- `LinearIssueTracker.test.ts` (588)
+  fakeLinear L78-141
+- `LinearIssueTracker.ts` (653) — Linear as an issue tracker. A scope is a team key (`ENG`) and an issue key its identifier
+  inWorkflowOrder L84-94 · parseIdentifier L125-127 · toState L129-138 · toActor L139-145 · LinearBot L147-152 · actorOf L153-160 · userName L161-165 · toSummary L166-181 · toReactions L183-207 · toComment L209-218 · toEvents L220-247 · toLinkedPullRequests L255-282 · toTemplate L283-309 · involvementFilter L311-322 · make L335-652
 - `driver.ts` (13) — The Linear tracker over its own API client. Needs the platform HttpClient, and the server's
   make L10-12
 

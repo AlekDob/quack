@@ -8,5 +8,3 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/rpc/
 - `atomRegistry.ts` (32) — Calls `listener` with each value after the current one. A bare `subscribe` never computes a
   appAtomRegistry L5 · AppAtomRegistryProvider L7-14 · subscribeAtomChanges L15-31
-- `requestLatencyState.ts` (145) — Updates wait for package installs; VCS refreshes may wait for background work and network calls.
-  SlowRpcAckRequest L15-21 · PendingRpcAckRequest L23-26 · setSlowRpcAckRequests L49-51 · getSlowRpcAckRequestsValue L53-55 · shouldTrackRpcAck L57-63 · rpcAckThresholdMs L65-69 · trackRpcRequestSent L71-97 · acknowledgeRpcRequest L99-107 · clearTrackedRpcRequest L109-117 · appendSlowRpcAckRequest L119-127 · evictOldestPendingRpcRequestIfNeeded L129-138 · subscribeSlowRpcAckRequests L140-144

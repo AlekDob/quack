@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/prompt-links/
-- `newTaskPromptLink.ts` (404)
-  LinkedDraftRequest L58-63 · NewTaskPromptLinkNavigation L65-75 · dropPendingLink L92-96 · takeNewTaskPromptLink L98-101 · resolvePendingNewTaskPromptLink L103-118 · runQuery L120-125 · writeDraft L127-141 · openExistingThread L143-156 · findServerPullRequestThread L158-192 · openProjectDraft L194-254 · openScratchDraft L256-296 · cloneRepository L298-332 · resolveLink L334-403
+- `newTaskPromptLink.ts` (405)
+  LinkedDraftRequest L59-64 · NewTaskPromptLinkNavigation L66-76 · dropPendingLink L93-97 · takeNewTaskPromptLink L99-102 · resolvePendingNewTaskPromptLink L104-119 · runQuery L121-126 · writeDraft L128-142 · openExistingThread L144-157 · findServerPullRequestThread L159-193 · openProjectDraft L195-255 · openScratchDraft L257-297 · cloneRepository L299-333 · resolveLink L335-404
 - `prompt-link-actions.ts` (61)
   showPromptLinkNotice L16-18 · replaceDraftWithPrompt L20-24 · applyLinkedPromptToThreadDraft L26-56 · copyPromptLink L58-60
 - `prompt-link-model.test.ts` (74)

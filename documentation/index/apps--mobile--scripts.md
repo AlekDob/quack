@@ -15,8 +15,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TailwindColorFamily L28 · TailwindColorShade L29 · customThemeNames L160-162 · renderUniwindThemesCSS L221-245 · renderDefaultThemeVariablesJSON L247-257 · getGeneratedUniwindThemeOutputs L259-269
 - `sourcemap-upload.mts` (166) — The `MOBILE_SOURCEMAPS_R2` secret: the relay stack's `mobileSourceMapsUploadCredentials`.
   SourceMapUpload L6-11 · UploadCredentials L12-17 · parseCredentials L27-51 · otaSourceMapUploads L52-76 · buildSourceMapUpload L77-104 · buildDsymUpload L105-118 · stripToMappings L119-124 · uploadSourceMap L126-136 · uploadDsym L138-141 · putObject L143-165
-- `sync-context-chip-icons.mjs` (184)
-  lucideSvg L51-64 · renderIcon L66-90 · bundledPath L95-101
+- `sync-context-chip-icons.mjs` (185)
+  lucideSvg L52-65 · renderIcon L67-91 · bundledPath L96-102
 - `sync-link-icons.ts` (80) — The native markdown renderer draws a link's icon from a raster image, so each source control
   attribute L25-29 · svgMarkup L30-58
 - `sync-pierre-file-icons.mjs` (152)

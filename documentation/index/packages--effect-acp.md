@@ -6,39 +6,39 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/effect-acp/scripts/
-- `generate.ts` (623)
-  GenerateCommandError L19-22 · GeneratedPaths L24-33 · collectSchemaEntries L117-150 · isJsonArray L152-156 · mapSubschemas L162-185 · normalizeSchemaKeywords L187-334 · jsonTypesOf L336-350 · narrowsJsonTypes L351-359 · flattenCompositions L367-439 · generateSchemaOutput L441-482 · generateSchemas L534-599
+- `generate.ts` (645)
+  GenerateCommandError L19-22 · GeneratedPaths L24-33 · collectSchemaEntries L128-161 · schemaEntryCode L163-172 · isJsonArray L174-178 · mapSubschemas L184-207 · normalizeSchemaKeywords L209-356 · jsonTypesOf L358-372 · narrowsJsonTypes L373-381 · flattenCompositions L389-461 · generateSchemaOutput L463-504 · generateSchemas L556-621
 
 ## packages/effect-acp/src/_generated/
 - `meta.gen.ts` (41)
   AGENT_METHODS L1-28 · CLIENT_METHODS L30-38 · PROTOCOL_VERSION L40
-- `schema-v1.gen.ts` (10592) — large file, probably generated
-- `schema.gen.ts` (10036) — large file, probably generated
+- `schema-v1.gen.ts` (11234) — large file, probably generated
+- `schema.gen.ts` (10785) — large file, probably generated
 
 ## packages/effect-acp/src/_internal/
-- `shared.ts` (129)
-  callRpc L11-31 · isolateNotificationHandler L33-40 · runHandler L42-59 · decodeExtRequestRegistration L61-77 · decodeExtNotificationRegistration L79-95 · jsonRpcRequest L102-109 · jsonRpcNotification L111-116 · jsonRpcResponse L118-123 · encodeJsonl L125-128
+- `shared.ts` (156)
+  callRpc L12-32 · isolateNotificationHandler L34-41 · runHandler L43-60 · decodeExtRequestRegistration L62-78 · decodeExtNotificationRegistration L80-96 · jsonRpcRequest L103-110 · jsonRpcNotification L112-117 · jsonRpcResponse L119-124 · encodeJsonl L126-131 · groupV2SessionUpdateVariants L145-155
 - `stdio.ts` (76)
   makeChildStdio L13-22 · makeInMemoryStdio L24-45 · ChildProcessTerminationHandle L47-50 · makeTerminationError L52-75
 
 ## packages/effect-acp/src/
 - `agent.ts` (566)
   AcpAgentOptions L26-30 · AcpRequestHandler L32 · AcpAgent L34-161 · AcpCoreAgentRequestHandlers L163-194 · make L199-557 · layerStdio L559-565
-- `client.test.ts` (1426)
-  concatBytes L97-1379
-- `client.ts` (1440)
-  AcpClientOptions L46-61 · AcpClientRaw L63-72 · AcpRequestHandler L74 · AcpClient L76-234 · AcpCoreRequestHandlers L236-276 · AcpNotificationHandlers L278-281 · BufferedNotificationHandler L283-286 · normalizeContentBlock L288-299 · normalizeToolCallContent L301-314 · normalizeToolCallUpdate L316-333 · normalizeConfigOption L335-364 · normalizeConfigOptions L366-373 · normalizeSessionUpdate L375-513 · normalizeV1SessionUpdate L515-557 · toV2McpServer L559-569 · toV2ResumeRequest L571-581 · toV2ForkRequest L583-589 · normalizeInitializeResponse L591-692 · toV2InitializeRequest L694-708 · toNegotiatingInitializeRequest L710-718 · isV2InitializeResponse L720-724 · normalizeV2SessionSetupResponse L726-738 · normalizePermissionRequest L740-767 · make L770-1427 · layerChildProcess L1429-1439
-- `compat.ts` (468)
+- `client.test.ts` (1485)
+  concatBytes L97-1438
+- `client.ts` (1472)
+  AcpClientOptions L46-61 · AcpClientRaw L63-72 · AcpRequestHandler L74 · AcpClient L76-234 · AcpCoreRequestHandlers L236-276 · AcpNotificationHandlers L278-281 · BufferedNotificationHandler L283-286 · normalizeContentBlock L290-301 · normalizeToolCallContent L303-316 · normalizeToolCallUpdate L318-335 · normalizeConfigOption L337-366 · normalizeConfigOptions L368-375 · normalizeSessionUpdate L377-541 · normalizeV1SessionUpdate L543-585 · toV2McpServer L587-597 · toV2ResumeRequest L599-609 · toV2ForkRequest L611-617 · normalizeInitializeResponse L619-720 · toV2InitializeRequest L722-740 · toNegotiatingInitializeRequest L742-750 · isV2InitializeResponse L752-756 · normalizeV2SessionSetupResponse L758-770 · normalizePermissionRequest L772-799 · make L802-1459 · layerChildProcess L1461-1471
+- `compat.ts` (475)
   Meta L4 · AcpMeta L5 · KnownContentBlock L6-9 · ContentBlock L11-21 · AbsolutePath L23 · AvailableCommand L24-26 · CloseSessionRequest L27 · CloseSessionResponse L28 · DeleteSessionRequest L29 · DeleteSessionResponse L30 · ListProvidersRequest L31 · ListProvidersResponse L32 · SetProviderRequest L33 · SetProviderResponse L34 · DisableProviderRequest L35 · DisableProviderResponse L36 · ConnectMcpRequest L37 · ConnectMcpResponse L38 · MessageMcpRequest L39 · MessageMcpNotification L40 · MessageMcpResponse L41 · DisconnectMcpRequest L42 · DisconnectMcpResponse L43 · CompleteElicitationNotification L44 · CreateElicitationRequest L45 · CreateElicitationResponse L46 · ElicitationContentValue L47 · ForkSessionRequest L48-50 · ListSessionsRequest L51 · ListSessionsResponse L52 · +69 more
 - `errors.test.ts` (52)
-- `errors.ts` (455)
-  AcpRequestOperation L15 · AcpRequestId L17 · AcpRequestId L18 · AcpSchemaIssueKind L33 · AcpSchemaIssueDiagnostics L35-39 · AcpRequestDiagnostics L137-145 · AcpSpawnError L147-156 · AcpProcessExitedError L158-178 · AcpProtocolParseOperation L180-184 · AcpProtocolParseOperation L185 · AcpProtocolParseError L187-232 · AcpTransportError L234-253 · AcpInputStreamEndedError L255-262 · AcpRequestError L264-443 · AcpError L445-452 · AcpError L454
+- `errors.ts` (462)
+  AcpRequestOperation L22 · AcpRequestId L24 · AcpRequestId L25 · AcpSchemaIssueKind L40 · AcpSchemaIssueDiagnostics L42-46 · AcpRequestDiagnostics L144-152 · AcpSpawnError L154-163 · AcpProcessExitedError L165-185 · AcpProtocolParseOperation L187-191 · AcpProtocolParseOperation L192 · AcpProtocolParseError L194-239 · AcpTransportError L241-260 · AcpInputStreamEndedError L262-269 · AcpRequestError L271-450 · AcpError L452-459 · AcpError L461
 - `protocol.test.ts` (811)
-- `protocol.ts` (1183)
-  AcpProtocolLogEvent L29-33 · AcpRequestContext L35-38 · acpRequestIdentity L40-44 · AcpRequestHandler L46-49 · AcpIncomingNotification L51-69 · AcpStdio L71-73 · AcpPatchedProtocolOptions L75-130 · AcpOutgoingQueued L131-134 · AcpPatchedProtocol L136-142 · AcpPendingRequest L144-149 · AcpDecodedWireMessage L150-153 · AcpBufferedRawNotification L155-158 · AcpOutgoingWrite L160-163 · AcpOutgoingWriterState L165-172 · normalizeOutgoingFrame L278-299 · RPC_REQUEST_ID_START L327 · normalizeAcpJsonRpcError L336-355 · makeAcpPatchedProtocol L357-1180
+- `protocol.ts` (1258)
+  AcpProtocolLogEvent L29-33 · AcpRequestContext L35-38 · acpRequestIdentity L40-44 · AcpRequestHandler L46-49 · AcpIncomingNotification L51-69 · AcpStdio L71-73 · AcpPatchedProtocolOptions L75-130 · AcpOutgoingQueued L131-134 · AcpPatchedProtocol L136-142 · AcpPendingRequest L144-149 · AcpDecodedWireMessage L150-153 · AcpBufferedRawNotification L155-158 · AcpOutgoingWrite L160-163 · AcpOutgoingWriterState L165-172 · DecodeSessionUpdate L230-232 · normalizeOutgoingFrame L342-363 · RPC_REQUEST_ID_START L391 · normalizeAcpJsonRpcError L400-419 · makeAcpPatchedProtocol L421-1255
 - `rpc.ts` (416)
   V1_AGENT_METHODS L10-16 · V1_CLIENT_METHODS L18-29 · AgentRpcs L127-142 · CompatAgentRpcs L281-301 · ClientRpcs L350-356 · CompatClientRpcs L400-415
-- `schema.test.ts` (48)
+- `schema.test.ts` (60)
 - `schema.ts` (14)
 
 ## packages/effect-acp/test/fixtures/

@@ -6,13 +6,13 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/auth/
-- `ApproveAgentSurface.tsx` (222)
-  readEnvironmentId L32-37 · connectTransport L38-78 · ApproveAgentSurface L79-203 · Message L205-221
+- `ApproveAgentSurface.tsx` (220)
+  readEnvironmentId L30-35 · connectTransport L36-76 · ApproveAgentSurface L77-201 · Message L203-219
 - `ConnectAgentSurface.logic.test.ts` (65)
 - `ConnectAgentSurface.logic.ts` (66) — The picker's access, lowered to a managed ceiling: the user's choice, else Auto for a typed
   resolveMcpAccess L14-30 · resolveApprovalDecision L31-53 · agentRedirectUrl L54-65
-- `ConnectAgentSurface.tsx` (497)
-  accessConfig L38-48 · followRedirect L53-57 · redirectsToThisComputer L59-61 · Loaded L63-66 · McpApprovalAnswer L71-76 · McpApprovalTransport L77-85 · runApproval L87-110 · readAuthorizationRequest L123-125 · ConnectAgentSurface L127-135 · McpConsent L136-423 · ConnectAgentHeading L425-438 · ceilingReason L439-452 · AccessOption L453-496
+- `ConnectAgentSurface.tsx` (500)
+  accessConfig L38-48 · followRedirect L53-57 · redirectsToThisComputer L59-61 · Loaded L63-66 · McpApprovalAnswer L71-76 · McpApprovalTransport L77-85 · runApproval L87-111 · readAuthorizationRequest L124-126 · ConnectAgentSurface L128-136 · McpConsent L137-426 · ConnectAgentHeading L428-441 · ceilingReason L442-455 · AccessOption L456-499
 - `PairingRouteSurface.browser.test.tsx` (37)
-- `PairingRouteSurface.tsx` (349)
-  PairingPendingSurface L21-31 · PairingRouteSurface L33-143 · HostedPairingRouteSurface L145-293 · errorMessageFromUnknown L295-305 · describeAuthGate L307-318 · describeSupportedMethods L320-348
+- `PairingRouteSurface.tsx` (351)
+  PairingPendingSurface L22-32 · PairingRouteSurface L34-145 · HostedPairingRouteSurface L147-296 · errorMessageFromUnknown L298-307 · describeAuthGate L309-320 · describeSupportedMethods L322-350

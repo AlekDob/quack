@@ -6,8 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## evals/
-- `README.md` (57) — Evals
-  Run an eval L16-24 · The shape of an eval L26-36 · Rules for cases L38-46 · Cost L48-50 · Add an eval L52-56
+- `README.md` (59) — Evals
+  Run an eval L18-26 · The shape of an eval L28-38 · Rules for cases L40-48 · Cost L50-52 · Add an eval L54-58
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
 
 ## evals/mcp-tool-use/
 - `README.md` (440) — MCP tool use
@@ -19,15 +20,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `device-grading.ts` (1167)
   DeviceExpect L3-24 · DeviceRun L26-40 · briefRoute L151-232 · ShellInvocation L265-279 · unwrap L306-332 · scriptInvocations L333-426 · shellInvocations L427-833 · gradeDevice L835-1166
 - `devices.test.ts` (212) — oxlint-disable effecttsgo/node-builtin-import -- reads and gunzips recorded fixtures synchronously at module l
-- `devices.ts` (952) — oxlint-disable effecttsgo/node-builtin-import -- reads the agent-device help text at module load and hashes se
-  DeviceWorld L51-75 · ShellCall L76-82 · AgentDeviceSession L83-88 · AgentDeviceOwner L89-95 · DeviceTools L96-121 · isDeviceTool L123 · launcherHelp L152-174 · AGENT_DEVICE_SHELL L175-184 · LauncherTarget L203-215 · LauncherCall L260-266 · agentDeviceSessions L360-372 · describeSessions L402-425 · agentDeviceSessionError L473-533 · deviceFailure L537 · BoundTarget L639 · Launchers L640-643 · MakeWithHosts L654 · makeDeviceTools L664-938
+- `devices.ts` (970) — oxlint-disable effecttsgo/node-builtin-import -- reads the agent-device help text at module load and hashes se
+  DeviceWorld L52-76 · ShellCall L77-83 · AgentDeviceSession L84-89 · AgentDeviceOwner L90-96 · DeviceTools L97-122 · isDeviceTool L124 · launcherHelp L153-175 · AGENT_DEVICE_SHELL L176-185 · LauncherTarget L204-216 · LauncherCall L261-267 · agentDeviceSessions L361-373 · describeSessions L403-426 · agentDeviceSessionError L474-534 · deviceFailure L538 · BoundTarget L640 · Launchers L641-644 · MakeWithHosts L655 · makeDeviceTools L665-956
 - `file-link-grading.test.ts` (49)
 - `file-link-grading.ts` (130)
   FileLinksExpect L21-26 · fileLinkPills L62-107 · gradeFileLinks L109-129
 - `regrade.ts` (62) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console
 - `run.test.ts` (918) — oxlint-disable effecttsgo/node-builtin-import -- reads the case ndjson files synchronously at module load
-- `run.ts` (3784) — oxlint-disable effecttsgo/node-builtin-import
-  Model L123-124 · PRICES L129-133 · PricedModel L134-135 · ShellModel L137 · EvalToolCallError L143-150 · Block L160 · ApiMessage L161 · ApiTool L162 · Usage L163 · Call L164-173 · SampleRun L174-186 · McpToolUseCall L218-220 · McpToolUseCase L369-437 · McpToolUseCase L438 · normalizeToolName L520-525 · normalizeToolInput L526-537 · savesPastedSecrets L598-605 · ARMS L618 · Arm L619 · t3SystemAppend L671-687 · t3SubagentContext L688-717 · buildBase L753-845 · Base L847-853 · ShellEntry L999-1000 · Sample L1044-1081 · makeSample L1085-1147 · withDevices L1165-1181 · withBackgroundWait L1182-1197 · buildMessages L1247-1335 · t3Default L1484-1936 · +17 more
+- `run.ts` (3874) — oxlint-disable effecttsgo/node-builtin-import
+  Model L136-137 · PRICES L142-146 · PricedModel L147-148 · ShellModel L150 · EvalToolCallError L156-163 · Block L173 · ApiMessage L174 · ApiTool L175 · Usage L176 · Call L177-186 · SampleRun L187-199 · McpToolUseCall L231-233 · McpToolUseCase L383-460 · McpToolUseCase L461 · normalizeToolName L543-548 · normalizeToolInput L549-560 · savesPastedSecrets L623-630 · ARMS L643 · Arm L644 · t3SystemAppend L699-715 · t3SubagentContext L716-745 · buildBase L781-873 · Base L875-881 · ShellEntry L1031-1032 · Sample L1076-1115 · makeSample L1119-1181 · withDevices L1199-1215 · withBackgroundWait L1216-1231 · buildMessages L1281-1375 · t3Default L1524-1976 · +17 more
 - `secret-grading.test.ts` (587)
   Run L88
 - `secret-grading.ts` (2288) — Secret handling checks. Values are fabricated fixtures, matched as exact bytes.
@@ -41,6 +42,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   gradePrContent L3-8 · hasConventionalCommitPrefix L10-11 · gradeEmptyBodyPrContent L13-14 · gradePrAttribution L16-43
 - `run.test.ts` (82)
 - `run.ts` (286)
+
+## evals/prompt-suggestions/
+- `README.md` (19) — Prompt suggestions
+  Add a case L14-18
+- `cases.ts` (72) — A PR watcher reports checks for the previous head after the agent has pushed a fix.
+  hasPassingMajority L29-31 · cases L33-71
+- `run.test.ts` (27)
+- `run.ts` (169)
 
 ## evals/shared/
 - `proxy.ts` (57) — Eval-only helper: it reads the local Codex config through python3 at startup.
@@ -57,11 +66,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `run.ts` (342) — An eval script, not server code: it shells out to git and reads files directly.
   Row L279
 
+## evals/thread-search/
+- `README.md` (22) — Thread search
+  Run L5-17 · Add a case L19-21
+- `cases.ts` (246) — About what the command palette shows before it scrolls.
+  VISIBLE_ROWS L2 · SearchThread L4-14 · SearchCase L16-31 · cases L45-245
+- `run.test.ts` (19) — Free and repeatable, so unlike the model evals every case runs in CI.
+- `run.ts` (94)
+  CasesFailed L30-36
+- `search.ts` (387) — Runs one case through the real search: messages into the server's index, its search, then each
+  PaletteItem L43-54 · PaletteSubmenu L56-90 · Surface L92-93 · SurfaceRows L94 · searchRows L198-363 · SurfaceResult L365-370 · grade L372-386
+
 ## evals/thread-titles/
 - `README.md` (21) — Thread titles
   Run L5-16 · Add a case L18-20
-- `cases.ts` (275)
-  threadTitleEvaluationCases L25-274
+- `cases.ts` (321)
+  threadTitleEvaluationCases L25-320
 - `run.ts` (174) — oxlint-disable effecttsgo/node-builtin-import
 
 ## evals/voice-cleanup/

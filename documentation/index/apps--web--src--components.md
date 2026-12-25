@@ -7,144 +7,143 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/
 - `AddProjectToMachineDialog.browser.test.tsx` (137)
-- `AddProjectToMachineDialog.tsx` (572)
-  AddProjectToMachineRequest L66-70 · openAddProjectToMachine L80-89 · close L91-95 · AddProjectToMachineDialogHost L97-101 · AddProjectToMachineDialog L103-531 · defaultSelection L533-543 · IgnoredFileRow L545-571
+- `AddProjectToMachineDialog.tsx` (584)
+  AddProjectToMachineRequest L67-71 · openAddProjectToMachine L81-90 · close L92-96 · AddProjectToMachineDialogHost L98-102 · AddProjectToMachineDialog L104-543 · defaultSelection L545-555 · IgnoredFileRow L557-583
 - `AnimatedHeight.tsx` (108)
   AnimatedHeight L6-107
 - `AnimatedWidth.tsx` (41)
   AnimatedWidth L6-40
-- `AppRouteModal.browser.test.tsx` (60)
-  CommitOnBlurField L13-59
-- `AppRouteModal.tsx` (197)
-  AppRouteModal L29-169 · blurFocusedWithin L171-174 · AppRouteModalClose L176-196
-- `AppSidebarLayout.browser.test.tsx` (102)
-- `AppSidebarLayout.tsx` (519)
-  subscribeToViewportWidth L73-76 · readViewportWidth L78-82 · macosDesktopBridge L85-88 · subscribeToWindowFullscreen L90-108 · readWindowFullscreen L110-117 · readInitialThreadSidebarWidth L119-128 · readUsagePageOpen L130-132 · isKeybindingCaptureTarget L134-136 · readRoutePanelsOpen L138-151 · registerNavigationHistoryCommands L153-178 · registerWorkspaceFocusCommands L179-206 · registerPullRequestsEscapeCommand L207-225 · registerThreadUndoCommands L236-298 · registerAppShellCommands L299-318 · SidebarControl L320-420 · AppSidebarLayout L422-518
-- `BackgroundThreadAnnouncer.tsx` (93)
-  readOpenThreadKey L23-33 · startBackgroundThreadAnnouncements L34-88 · BackgroundThreadAnnouncer L89-92
-- `BranchPicker.tsx` (254)
-  BranchPicker L23-205 · BranchPickerRefItem L207-253
+- `AppRouteModal.browser.test.tsx` (88)
+  CommitOnBlurField L13-87
+- `AppRouteModal.tsx` (205)
+  AppRouteModal L29-177 · blurFocusedWithin L179-182 · AppRouteModalClose L184-204
+- `AppSidebarLayout.browser.test.tsx` (126)
+- `AppSidebarLayout.tsx` (522)
+  subscribeToViewportWidth L74-77 · readViewportWidth L79-83 · macosDesktopBridge L86-89 · subscribeToWindowFullscreen L91-109 · readWindowFullscreen L111-118 · readInitialThreadSidebarWidth L120-129 · readUsagePageOpen L131-133 · isKeybindingCaptureTarget L135-137 · readRoutePanelsOpen L139-152 · registerNavigationHistoryCommands L154-179 · registerWorkspaceFocusCommands L180-207 · registerPullRequestsEscapeCommand L208-226 · registerThreadUndoCommands L237-299 · registerAppShellCommands L300-319 · SidebarControl L321-421 · AppSidebarLayout L423-521
+- `BackgroundThreadAnnouncer.tsx` (95)
+  readOpenThreadKey L24-34 · startBackgroundThreadAnnouncements L35-90 · BackgroundThreadAnnouncer L91-94
+- `BranchPicker.tsx` (258)
+  BranchPicker L23-209 · BranchPickerRefItem L211-257
 - `BranchToolbar.logic.test.ts` (323)
-- `BranchToolbar.logic.ts` (434)
-  toBranchActionErrorMessage L24-29 · EnvironmentOption L31-40 · ADD_TO_MACHINE_LABEL_CLASS L41-42 · EnvMode L44 · EnvMode L45 · normalizeDisplayLabel L49-52 · resolveEnvironmentOptionLabel L54-75 · shouldShowEnvironmentIndicator L77-85 · offersWorkspaceModes L86-93 · shouldShowComposerContextStrip L95-110 · resolveContextStripLabelsCompact L113-121 · resolveEnvModeLabel L123-125 · WORKTREE_SUBMODULES_LABELS L127-131 · resolveCurrentWorkspaceLabel L133-140 · resolveLockedWorkspaceLabel L142-152 · PreviousWorktreeSeed L154-159 · resolveProjectWorktreeSeeds L160-185 · resolveWorktreeSeedLabel L186-188 · resolveEffectiveEnvMode L190-204 · resolveDraftEnvModeAfterBranchChange L206-222 · resolveEnvironmentSelectionAfterBranchChange L223-230 · resolveBranchToolbarValue L232-244 · BranchHold L246-259 · isBranchHoldCurrent L260-279 · resolveDefaultWorktreeBaseBranch L280-284 · resolveBranchTriggerLabel L286-313 · resolveBranchToolbarPrBranch L315-320 · resolveLocalCheckoutBranchMismatch L322-341 · resolveConfirmedSelectedRef L342-350 · resolveBranchSelectionTarget L352-390 · +2 more
-- `BranchToolbar.tsx` (957)
-  BranchToolbarHandle L98-101 · BranchToolbarProps L103-133 · showWorkspaceContextMenu L135-168 · RunContextSelectorProps L170-192 · labelTextWidth L534-544 · animateLabelWidths L546-585 · useLabelsOverflow L586-688 · BranchToolbar L690-956
-- `BranchToolbarBranchSelector.tsx` (1025)
-  BranchToolbarBranchSelectorHandle L86-88 · BranchToolbarBranchSelectorProps L90-106 · BranchToolbarBranchSelector L119-1024
-- `BranchToolbarEnvModeSelector.tsx` (189)
-  BranchToolbarEnvModeSelectorProps L30-38 · BranchToolbarEnvModeSelector L40-188
+- `BranchToolbar.logic.ts` (441)
+  toBranchActionErrorMessage L19-23 · EnvironmentOption L25-34 · ADD_TO_MACHINE_LABEL_CLASS L35-36 · EnvMode L38 · EnvMode L39 · normalizeDisplayLabel L43-46 · resolveEnvironmentOptionLabel L48-69 · shouldShowEnvironmentIndicator L71-79 · offersWorkspaceModes L80-87 · shouldShowComposerContextStrip L89-104 · resolveContextStripLabelsCompact L107-115 · resolveEnvModeLabel L117-119 · WORKTREE_SUBMODULES_LABELS L121-125 · resolveCurrentWorkspaceLabel L127-134 · resolveLockedWorkspaceLabel L136-146 · PreviousWorktreeSeed L148-153 · resolveProjectWorktreeSeeds L154-179 · resolveWorktreeSeedLabel L180-182 · resolvePreviousWorktreeLabel L184-191 · resolveEffectiveEnvMode L193-207 · resolveDraftEnvModeAfterBranchChange L209-225 · resolveEnvironmentSelectionAfterBranchChange L226-233 · resolveBranchToolbarValue L235-247 · BranchHold L249-262 · isBranchHoldCurrent L263-282 · resolveDefaultWorktreeBaseBranch L283-287 · resolveBranchTriggerLabel L289-316 · resolveBranchToolbarPrBranch L318-323 · resolveLocalCheckoutBranchMismatch L325-344 · resolveConfirmedSelectedRef L345-357 · +3 more
+- `BranchToolbar.tsx` (1013)
+  BranchToolbarHandle L133-136 · BranchToolbarProps L138-174 · showWorkspaceContextMenu L176-208 · RunContextSelectorProps L210-233 · labelTextWidth L587-597 · animateLabelWidths L599-638 · useLabelsOverflow L639-741 · BranchToolbar L743-1012
+- `BranchToolbarBranchSelector.tsx` (1044)
+  BranchToolbarBranchSelectorHandle L91-93 · BranchToolbarBranchSelectorProps L95-112 · BranchToolbarBranchSelector L125-1043
+- `BranchToolbarEnvModeSelector.tsx` (194)
+  BranchToolbarEnvModeSelectorProps L30-38 · BranchToolbarEnvModeSelector L40-193
 - `BranchToolbarEnvironmentSelector.browser.test.tsx` (162)
   SelectorHarness L53-161
-- `BranchToolbarEnvironmentSelector.tsx` (221)
-  BranchToolbarEnvironmentSelectorProps L32-42 · BranchToolbarEnvironmentSelector L47-220
-- `ChatMarkdown.browser.test.tsx` (1461)
-  setup L464-473 · renderText L475-477 · buttonsLabelled L479-483
-- `ChatMarkdown.permissions.browser.test.tsx` (310)
-  setup L159-184 · renderMarkdown L186-203 · offeredActions L205-207 · setAllowed L209-309
-- `ChatMarkdown.tsx` (2434)
-  ChatMarkdownProps L263-297 · ChatMarkdownContextReference L299-306 · CodexArtifactTemplateCard L325-373 · orderedListGutterStyle L375-390 · MarkdownComponents L435-441 · safeUrl L443-458 · markdownUrlTransform L466-475 · MarkdownServerConfigFields L479 · markdownServerConfigFields L481-493 · markdownServerConfigFieldsEqual L495-510 · BlockFileLinkSources L524-527 · blockFileLinkSources L529-545 · fileLinkSourcesKey L550-583 · resolveFileLinkSources L585-606 · useChatMarkdownState L608-1248 · markdownHeadingRenderer L1266-1280 · MarkdownCode L1282-1310 · PreviewableMarkdownFence L2128-2192 · wordsOptions L2197-2207 · markdownRenderer L2214-2225 · ChatMarkdownComponentState L2227 · hastClassName L2229-2235 · hastTextHasChip L2236-2246 · markdownIslandOptions L2256-2333 · ChatMarkdown L2361-2433
-- `ChatView.bootstrapThreadModel.browser.test.tsx` (105)
-  openBootstrapThread L36-104
-- `ChatView.browser.test.tsx` (937) — The route loads ChatView lazily, and its first transform (React Compiler over ~4k lines)
-  acceptAttachmentUploads L43-67 · LaunchRefused L71 · holdRpc L73-96
-- `ChatView.handoffCompaction.browser.test.tsx` (126) — The route loads ChatView lazily, and its first transform (React Compiler over ~4k lines)
-  coldClaudeThread L50-125
+- `BranchToolbarEnvironmentSelector.tsx` (231)
+  BranchToolbarEnvironmentSelectorProps L33-43 · BranchToolbarEnvironmentSelector L48-230
+- `ChatMarkdown.browser.test.tsx` (2104)
+  setup L579-590 · renderText L592-594 · buttonsLabelled L596-600
+- `ChatMarkdown.permissions.browser.test.tsx` (337)
+  setup L169-194 · renderMarkdown L196-213 · offeredActions L215-217 · setAllowed L219-336
+- `ChatMarkdown.tsx` (2673)
+  ChatMarkdownProps L272-312 · ChatMarkdownContextReference L314-321 · CodexArtifactTemplateCard L340-388 · orderedListGutterStyle L390-405 · MarkdownComponents L450-456 · safeUrl L458-471 · markdownUrlTransform L476-485 · MarkdownServerConfigFields L489 · markdownServerConfigFields L491-505 · markdownServerConfigFieldsEqual L507-524 · BlockFileLinkSources L538-541 · PrefixFileLinkSources L543-547 · PrefixTextFlags L549-552 · blockFileLinkSources L566-595 · getPrefixTextFlags L608-623 · getPrefixFileLinkSources L625-671 · fileLinkSourcesKey L673-726 · resolveFileLinkSources L728-754 · useChatMarkdownState L756-1401 · selectInlineCode L1420-1423 · markdownHeadingRenderer L1425-1439 · MarkdownCode L1441-1479 · PreviewableMarkdownFence L2306-2370 · parseOptions L2375-2385 · markdownRenderer L2392-2403 · ChatMarkdownComponentState L2405-2408 · hastTextHasChip L2409-2419 · markdownIslandOptions L2429-2506 · getFinishedMarkdownElements L2542-2572 · ChatMarkdown L2574-2672
+- `ChatView.browser.test.tsx` (1516)
+  acceptAttachmentUploads L77-101 · LaunchRefused L105 · holdRpc L107-130 · coldClaudeThread L1368-1432 · openBootstrapThread L1434-1515
 - `ChatView.logic.browser.test.ts` (33)
-- `ChatView.logic.test.ts` (1232)
-  makeThread L74-98
-- `ChatView.logic.ts` (1839)
-  ThreadProjection L126 · ThreadStructureRow L127 · LAST_INVOKED_SCRIPT_BY_PROJECT_KEY L129 · MAX_HIDDEN_MOUNTED_TERMINAL_THREADS L130 · ENVIRONMENT_RECONNECT_WARNING_GRACE_MS L132 · agentControlledBrowserCloseConfirmation L134-172 · shouldRenderPreviewMiniPlayer L174-190 · shouldOpenProactivePullRequest L192-197 · shouldOpenProactiveSubagents L199-204 · resolveProactiveSubagentsOfferRevision L206-228 · ProactivePanelObservation L230-237 · observeProactivePanelUserChoice L239-255 · shouldRetargetThreadPullRequestPanel L257-272 · shouldOpenProactiveTurnDiff L274-287 · resolveProactiveTurnDiffAction L289-307 · codexArtifactTemplatePromptToAppend L309-316 · LastInvokedScriptByProjectSchema L318 · shouldDockDraftHeroForSubmission L320-330 · shouldReleaseTimelineAnchorForToolActivity L332-361 · resolveWorktreeSetupProgress L363-380 · resolveDraftHeroState L382-404 · HeldThreadTimeline L405-408 · rememberThreadTimelineEntries L415-430 · rememberReadyThreadTimeline L432-439 · peekRememberedThreadTimeline L441-448 · resetHeldThreadTimeline L450-453 · resolveThreadSwitchTimeline L455-472 · startNewThreadForProject L474-482 · resolveThreadMetadataUpdateForNextTurn L484-509 · buildLocalDraftThread L511-549 · +52 more
-- `ChatView.modelPick.browser.test.tsx` (91) — The route loads ChatView lazily, and its first transform (React Compiler over ~4k lines)
-- `ChatView.previewAttach.browser.test.tsx` (222) — The route loads ChatView lazily; importing it here keeps its first transform out of the timeout.
-  setup L137-144 · openThreadWithBrowser L146-167 · saveCapture L184-221
-- `ChatView.tsx` (4854)
-  ChatViewProps L499-520 · createPromptHistoryReader L526-585 · ChatView L587-4844 · preventMiddleClickPasteOutsideEditable L4845-4848 · PreviewSessionSync L4850-4853
+- `ChatView.logic.test.ts` (1227)
+  makeThread L80-104
+- `ChatView.logic.ts` (1833)
+  ThreadProjection L124 · ThreadStructureRow L125 · LAST_INVOKED_SCRIPT_BY_PROJECT_KEY L127 · MAX_HIDDEN_MOUNTED_TERMINAL_THREADS L128 · ENVIRONMENT_RECONNECT_WARNING_GRACE_MS L130 · agentControlledBrowserCloseConfirmation L132-170 · shouldRenderPreviewMiniPlayer L172-188 · shouldOpenProactivePullRequest L190-195 · shouldOpenProactiveSubagents L197-202 · resolveProactiveSubagentsOfferRevision L204-226 · ProactivePanelObservation L228-235 · observeProactivePanelUserChoice L237-253 · shouldRetargetThreadPullRequestPanel L255-270 · shouldOpenProactiveTurnDiff L272-285 · resolveProactiveTurnDiffAction L287-305 · ProactiveTurnDiffDeferral L307-316 · resolveProactiveTurnDiffRevision L317-332 · codexArtifactTemplatePromptToAppend L334-341 · LastInvokedScriptByProjectSchema L343 · shouldDockDraftHeroForSubmission L345-355 · shouldReleaseTimelineAnchorForToolActivity L357-386 · resolveWorktreeSetupProgress L388-405 · resolveDraftHeroState L407-429 · HeldThreadTimeline L430-433 · rememberThreadTimelineEntries L440-455 · rememberReadyThreadTimeline L457-464 · peekRememberedThreadTimeline L466-473 · resetHeldThreadTimeline L475-478 · resolveThreadSwitchTimeline L480-497 · startNewThreadForProject L499-507 · +53 more
+- `ChatView.previewAttach.browser.test.tsx` (209) — The route loads ChatView lazily; importing it here keeps its first transform out of the timeout.
+  setup L132-139 · openThreadWithBrowser L141-154 · saveCapture L171-208
+- `ChatView.tsx` (5068)
+  ChatViewProps L523-544 · createPromptHistoryReader L550-609 · ChatView L614-5031 · usePendingHandoffRow L5032-5058 · preventMiddleClickPasteOutsideEditable L5059-5062 · PreviewSessionSync L5064-5067
+- `CommandBlock.browser.test.tsx` (22)
 - `CommandBlock.tsx` (50)
   CommandBlock L9-49
-- `CommandPalette.browser.test.tsx` (210)
-  setup L51-60 · makeProject L62-209
-- `CommandPalette.composition.browser.test.tsx` (243)
-  submitProjectAdd L188-193
+- `CommandPalette.browser.test.tsx` (265)
+  setup L59-69 · setupThreadWithLinkedPullRequest L71-88 · makeProject L90-264
+- `CommandPalette.composition.browser.test.tsx` (358)
+  submitProjectAdd L213-218
 - `CommandPalette.drag.ts` (37)
   startPaletteThreadDrag L11-36
-- `CommandPalette.logic.test.ts` (375)
-  makeThread L54-374
-- `CommandPalette.logic.ts` (1008)
-  RECENT_THREAD_LIMIT L47 · ITEM_ICON_CLASS L48 · ADDON_ICON_CLASS L49 · buildLinkedThreadActionItems L51-70 · browseInputEndPaddingClass L72-83 · SearchOverlayMode L85 · WorkspaceFolderPickerTarget L87-90 · CommandPaletteOpenIntent L92-104 · CommandPaletteUiState L106-115 · CommandPaletteUiAction L117-134 · reduceCommandPaletteUiState L136-199 · AddProjectEntry L200-203 · resolveAddProjectEntry L205-212 · CommandPaletteThreadContentMatch L214-219 · CommandPaletteItem L221-244 · CommandPaletteActionItem L246-254 · CommandPaletteItemPin L256-260 · CommandPaletteSubmenuItem L262-267 · CommandPaletteGroup L269-273 · CommandPaletteView L275-281 · CommandPaletteReturnContext L282-285 · CommandPaletteSearchState L287-293 · createCommandPaletteSearchState L295-297 · reduceCommandPaletteSearchState L299-322 · CommandPaletteRow L324-336 · buildCommandPaletteRows L338-361 · findHighlightedCommandPaletteItem L363-374 · enumerateCommandPaletteItems L376-386 · CommandPaletteMode L388 · CommandPaletteProject L390 · +23 more
-- `CommandPalette.tsx` (3700)
-  openIntentView L320-345 · isRunningCustomFrontend L351-354 · CommandPalette L356-397 · CommandPalettePopupMountMarker L399-402 · CommandPaletteDialog L404-461 · OpenCommandPaletteDialog L463-3699
-- `CommandPaletteAddProject.tsx` (182)
-  remoteProjectSourceIcon L19-26 · sourceControlHostIcon L28-36 · CommandPaletteSubmitButton L37-76 · NewProjectPublishHostPicker L77-123 · NewProjectSummary L125-157 · RemoteRepositorySummary L159-181
-- `CommandPaletteContent.browser.test.tsx` (50)
-  SubmenuPalette L11-49
-- `CommandPaletteContent.tsx` (129) — A view replacing another inside an open dialog mounts with focus on the body,
-  claimFocusInOpenDialog L13-19 · PendingInputSelection L21-26 · restorePendingSelection L28-37 · CommandPaletteContentProps L39-50 · CommandPaletteContent L52-128
-- `CommandPaletteLookups.ts` (97)
-  useEnvironmentLookups L20-45 · useProjectLookups L47-53 · selectCommandPaletteClientSettings L55-60 · useSortedProjectGroups L62-96
-- `CommandPalettePortForwardItems.tsx` (210)
-  PORT_FORWARD_GROUP_PREFIX L36 · useCommandPalettePortForwardItem L46-209
-- `CommandPaletteProjectItems.tsx` (156)
-  CommandPaletteProjectLocation L19-23 · ProjectItemsInput L25-33 · projectFaviconIcon L34-48 · buildProjectSearchItems L49-89 · buildNewThreadInProjectItems L90-118 · ProjectLocationDescription L120-155
-- `CommandPaletteResults.tsx` (335)
-  CommandPaletteResultsProps L33-40 · CommandPaletteEmptyState L42-53 · CommandPaletteResults L55-84 · scrollCommandPaletteRowIntoView L86-103 · commandPaletteRowsAreEqual L104-114 · CommandPaletteVirtualizedResultsProps L116-122 · CommandPaletteVirtualizedResults L123-195 · ThreadRowContext L196-211 · CommandPaletteResultContent L213-262 · DisabledCommandPaletteResultRow L264-274 · CommandPaletteResultRow L276-334
-- `CommandPaletteSettingsItems.tsx` (53)
-  useCommandPaletteSettingsItems L20-52
+- `CommandPalette.logic.test.ts` (417)
+  makeThread L54-416
+- `CommandPalette.logic.ts` (1038)
+  RECENT_THREAD_LIMIT L50 · ITEM_ICON_CLASS L51 · ADDON_ICON_CLASS L52 · buildLinkedThreadActionItems L54-73 · browseInputEndPaddingClass L75-86 · SearchOverlayMode L88 · WorkspaceFolderPickerTarget L90-93 · CommandPaletteOpenIntent L95-107 · CommandPaletteUiState L109-118 · CommandPaletteUiAction L120-137 · reduceCommandPaletteUiState L139-202 · AddProjectEntry L203-206 · resolveAddProjectEntry L208-215 · CommandPaletteThreadContentMatch L217-222 · CommandPaletteItem L224-251 · CommandPaletteActionItem L253-261 · CommandPaletteItemPin L263-267 · CommandPaletteSubmenuItem L269-274 · CommandPaletteGroup L276-280 · CommandPaletteView L282-288 · CommandPaletteReturnContext L289-292 · CommandPaletteSearchState L294-300 · createCommandPaletteSearchState L302-304 · reduceCommandPaletteSearchState L306-329 · CommandPaletteRow L331-343 · buildCommandPaletteRows L345-368 · findHighlightedCommandPaletteItem L370-381 · enumerateCommandPaletteItems L383-393 · CommandPaletteMode L395 · CommandPaletteProject L397 · +23 more
+- `CommandPalette.tsx` (3838)
+  openIntentView L322-347 · isRunningCustomFrontend L353-356 · CommandPalette L358-410 · CommandPalettePopupMountMarker L412-415 · CommandPaletteDialog L417-476 · OpenCommandPaletteDialog L478-3837
+- `CommandPaletteAddProject.tsx` (189)
+  remoteProjectSourceIcon L20-27 · sourceControlHostIcon L29-37 · CommandPaletteSubmitButton L38-77 · NewProjectPublishHostPicker L78-124 · NewProjectSummary L126-160 · RemoteRepositorySummary L162-188
+- `CommandPaletteContent.browser.test.tsx` (97)
+  SubmenuPalette L11-39 · DisabledPalette L41-96
+- `CommandPaletteContent.tsx` (134) — Keeps typing out of the composer behind the modal: a view that replaces another
+  claimFocusInOpenDialog L13-20 · PendingInputSelection L22-27 · restorePendingSelection L29-38 · CommandPaletteContentProps L40-51 · CommandPaletteContent L53-133
+- `CommandPaletteLookups.ts` (151)
+  EnvironmentLocationSource L26-32 · sameLocationSources L34-55 · useEnvironmentLookups L77-101 · useProjectLookups L103-111 · selectCommandPaletteClientSettings L113-118 · useSortedProjectGroups L120-150
+- `CommandPalettePortForwardItems.tsx` (211)
+  PORT_FORWARD_GROUP_PREFIX L36 · useCommandPalettePortForwardItem L46-210
+- `CommandPaletteProjectItems.tsx` (172)
+  CommandPaletteProjectLocation L21-25 · ProjectItemsInput L27-35 · projectFaviconIcon L36-50 · buildProjectSearchItems L51-101 · buildNewThreadInProjectItems L102-130 · ProjectLocationDescription L132-171
+- `CommandPaletteResults.browser.test.tsx` (169)
+- `CommandPaletteResults.tsx` (390)
+  CommandPaletteResultsProps L34-42 · CommandPaletteEmptyState L44-55 · CommandPaletteResults L57-86 · scrollCommandPaletteRowIntoView L88-105 · commandPaletteRowsAreEqual L106-116 · CommandPaletteVirtualizedResultsProps L118-125 · CommandPaletteVirtualizedResults L126-202 · ThreadRowContext L203-230 · PrefixedTitle L232-241 · CommandPaletteResultContent L243-301 · DisabledCommandPaletteResultRow L303-313
+- `CommandPaletteSettingsItems.tsx` (70)
+  useCommandPaletteSettingsItems L25-69
 - `CommandPaletteThemeItems.tsx` (177)
   APPEARANCE_OPTIONS L24-28 · notifyThemeSaveFailure L30-41 · useThemeCards L42-56 · useCommandPaletteThemeItems L58-176
-- `CommandPaletteThreadActions.tsx` (122)
-  useCommandPaletteThreadActions L69-121
-- `CommandPaletteThreadItems.tsx` (296)
-  useProviderEntryByEnvironmentAndInstanceId L50-75 · CommandPaletteThreadQueryContext L76 · PaletteThreadPullRequestNumber L78-86 · useConnectedThreadSearch L88-109 · PaletteActiveThread L111-119 · useThreadActionItems L120-189 · useCommandPaletteThreadItems L190-295
+- `CommandPaletteThreadActions.tsx` (126)
+  useCommandPaletteThreadActions L73-125
+- `CommandPaletteThreadItems.tsx` (339)
+  PaletteProviderEntry L51-54 · sameProviderEntries L56-77 · CommandPaletteThreadQueryContext L106 · PaletteThreadPullRequestNumber L108-116 · useConnectedThreadSearch L118-139 · PaletteActiveThread L141-149 · useThreadActionItems L150-222 · useCommandPaletteThreadItems L223-338
 - `ComposerContextLabel.tsx` (37)
   ComposerContextLabel L6-36
 - `ComposerContextPermissions.tsx` (95)
   ComposerContextPermissions L28-94
-- `ComposerPromptEditorTiptap.citationDraft.browser.test.tsx` (137)
-  Composer L31-136
-- `ComposerPromptEditorTiptap.input.browser.test.tsx` (887)
-  Composer L57-104 · composer L106-122 · editorIn L124-128 · mountEditor L130-144 · replaceDomText L146-163 · typeText L165-174 · textWithMark L176-446 · focusAt L448-580
-- `ComposerPromptEditorTiptap.tsx` (2676)
-  ComposerPromptEditorHandle L183-198 · ComposerPromptEditorProps L200-254 · ComposerCitationCommentRequest L256-262 · ComposerCitationVoiceDraft L264-270 · CitationInsertedSpaces L272 · OpenCitationComment L274-279 · resolveCitationVoiceIdentityAtRun L301-310 · resolveAssistantCitationOccurrence L312-335 · resolvedThemeFromDocument L353-355 · ComposerMentionNodeView L383-428 · ComposerModelNodeView L454-468 · ComposerPaperoNodeView L493-505 · composerSkillMeta L531-544 · ComposerSkillNodeView L546-569 · ComposerCitationNodeView L610-772 · ComposerContextReferenceNodeView L799-829 · listMarkerInputRule L830-851 · taskInputRule L871-882 · hasAncestor L884-889 · isInCodeBlock L945-949 · isInCode L950-975 · chipSelectionDecorations L1008-1019 · TiptapEditor L1021-1023 · installSteadyIdleCaret L1024-1080 · replaceSkillChips L1089-1096 · ComposerPromptEditorTiptap L1098-1145 · createComposerExtensions L1161-1274 · ComposerPromptEditorTiptapInner L1279-2577 · insertMarkdownParagraphs L2578-2600 · selectMarkdownOffset L2601-2614 · +3 more
-- `ConfirmDialogHost.tsx` (103)
-  ConfirmationCopy L19-24 · resolveConfirmDialogCopy L27-53 · ConfirmDialogHost L55-102
-- `ConnectDeviceApprovalCoordinator.tsx` (344)
-  ManagedHost L36-45 · ConnectDeviceApprovalCoordinator L46-75 · NewConnectDeviceToast L84-206 · reportFailure L207-224 · ConnectDeviceRequestToasts L226-343
+- `ComposerPromptEditorTiptap.citationDraft.browser.test.tsx` (205)
+  Composer L31-204
+- `ComposerPromptEditorTiptap.input.browser.test.tsx` (1325)
+  Composer L70-117 · composer L119-135 · editorIn L137-141 · mountEditor L143-157 · replaceDomText L159-176 · typeText L178-187 · textWithMark L189-361 · RecordingComposer L363-637 · focusAt L639-771
+- `ComposerPromptEditorTiptap.ios.browser.test.tsx` (62) — ProseMirror picks its iOS Enter path when its module is first evaluated, so this file reports
+- `ComposerPromptEditorTiptap.tsx` (2960)
+  ComposerPromptEditorHandle L201-218 · ComposerPromptEditorProps L220-274 · ComposerCitationCommentRequest L276-282 · ComposerCitationVoiceDraft L284-290 · CitationInsertedSpaces L292 · OpenCitationComment L294-299 · resolveCitationVoiceIdentityAtRun L321-330 · resolveAssistantCitationOccurrence L332-355 · resolvedThemeFromDocument L373-375 · ComposerSecretNodeView L396-402 · ComposerMentionNodeView L427-472 · ComposerModelNodeView L498-512 · ComposerPaperoNodeView L537-549 · composerSkillMeta L575-588 · ComposerSkillNodeView L590-615 · ComposerCitationNodeView L656-818 · ComposerContextReferenceNodeView L845-876 · listMarkerInputRule L877-898 · taskInputRule L918-929 · hasAncestor L931-936 · isInCodeBlock L992-996 · isInCode L997-1022 · isComposingSelectAll L1024-1033 · chipSelectionDecorations L1127-1138 · TiptapEditor L1140-1142 · installSteadyIdleCaret L1143-1199 · replaceSkillChips L1208-1215 · ComposerPromptEditorTiptap L1217-1264 · createComposerExtensions L1280-1395 · ComposerPromptEditorTiptapInner L1400-2800 · +8 more
+- `ConfirmDialogHost.tsx` (108)
+  ConfirmationCopy L19-24 · resolveConfirmDialogCopy L29-58 · ConfirmDialogHost L60-107
+- `ConnectDeviceApprovalCoordinator.tsx` (365)
+  ManagedHost L37-41 · ConnectDeviceApprovalCoordinator L75-93 · NewConnectDeviceToast L102-225 · reportFailure L226-244 · ConnectDeviceRequestToasts L246-364
 - `ConnectionStatusDot.tsx` (78)
   connectionPhaseDotClassName L7-19 · connectionPhasePingClassName L21-23 · ConnectionStatusDotProps L25-30 · ConnectionStatusDot L32-77
 - `ContextChip.tsx` (105)
   ContextChipKind L54 · ContextChipProps L56-60 · ContextChip L62-73 · ContextChipLabel L75-86 · ContextChipAction L88-104
-- `CustomSnoozeDialog.tsx` (272)
-  startOfLocalDay L39-43 · CustomSnoozeDialog L45-271
+- `CustomSnoozeDialog.tsx` (274)
+  startOfLocalDay L39-43 · CustomSnoozeDialog L45-273
 - `DevReplayHost.tsx` (159)
-  DevReplayHost L29-158
+  DevReplayHost L28-158
 - `DialogWindow.tsx` (53) — A dialog hosted once at the root opens in the window the user is working in, and stays there
   DialogWindow L12-52
-- `DiffFilePathCopyButton.tsx` (47)
-  DiffFilePathCopyButton L10-46
-- `DiffPanel.browser.test.tsx` (876)
-  ResultAtom L30 · preview L178-197 · setup L199-875
-- `DiffPanel.tsx` (2157)
-  DiffThemeType L154 · useRetainedScopedValue L249-271 · DiffPanelProps L273-283 · DiffPanel L285-2156
+- `DiffFilePathCopyButton.browser.test.tsx` (22)
+- `DiffFilePathCopyButton.tsx` (48)
+  DiffFilePathCopyButton L10-47
+- `DiffPanel.browser.test.tsx` (935)
+  ResultAtom L30 · preview L182-201 · setup L203-934
+- `DiffPanel.tsx` (2228)
+  DiffThemeType L155 · useRetainedScopedValue L250-272 · DiffPanelProps L274-284 · DiffPanel L286-2227
 - `DiffPanelShell.tsx` (117)
   DiffPanelMode L8 · getDiffPanelHeaderRowClassName L10-19 · DiffPanelShell L21-47 · DiffFileHeaderSkeleton L49-76 · DiffCodeLineSkeleton L78-90 · DiffPanelLoadingState L92-116
 - `DiffWorkerPoolProvider.tsx` (169)
   DiffWorkerError L12-20 · resolveDiffWorkerPoolSize L23-27 · applyDiffWorkerTheme L37-53 · createDiffWorkerPool L54-86 · acquireDiffWorkerPool L88-96 · DiffWorkerReady L97-109 · useDiffWorkerPoolReady L111-135 · subscribeSharedWorkerPool L136-150 · useDiffWorkerPool L152-158 · DiffWorkerPoolProvider L160-168
-- `EnvironmentContextChip.tsx` (40) — Inline chip for a mentioned machine, in the composer and in sent messages. Prefers the
-  EnvironmentContextChip L14-39
+- `EnvironmentContextChip.tsx` (39) — Inline chip for a mentioned machine, in the composer and in sent messages. Prefers the
+  EnvironmentContextChip L14-38
 - `EnvironmentMachineIcon.tsx` (75)
   LucideLike L7-22 · MacMiniIcon L24-31 · MacStudioIcon L33-40 · ENVIRONMENT_MACHINE_KIND_LABELS L52-60 · environmentMachineIcon L62-66 · EnvironmentMachineIcon L68-74
 - `FindBar.tsx` (115) — The `active/total` count; empty while nothing has been searched.
   FindBarProps L8-20 · FindBar L22-114
-- `GitActionsControl.logic.test.ts` (228)
-  status L13-31 · pushDisabledReason L33-227
-- `GitActionsControl.logic.ts` (737)
-  GitActionMenuItem L29-36 · GitQuickAction L38-44 · GitActionProgressPresentation L46-50 · GitActionResultToastTiming L52-55 · GIT_ACTION_SUCCESS_VISIBLE_MS L57 · resolveGitActionResultToastTiming L59-66 · resolveGitActionProgressPresentation L68-103 · formatGitActionElapsed L105-122 · buildMenuItems L124-201 · getMenuActionDisabledReason L203-308 · hasUsableGitMenuContent L310-321 · resolveQuickAction L323-534 · resolveDefaultBranchActionDialogCopy L536-607 · resolveFeatureBranchUnavailableReason L608-627 · resolveThreadBranchUpdate L629-639 · resolveThreadBranchMetadataPatch L641-649 · resolveLiveThreadBranchUpdate L651-679 · ChangesLineTotals L681-693 · resolveChangesTotals L694-736
-- `GitActionsControl.tsx` (2276)
-  GitActionsTarget L145-152 · GitActionsBranchFollower L153-157 · GitActionsViewProps L159-165 · GitActionsControlProps L167-179 · ThreadGitActionsControlProps L181-186 · PendingDefaultBranchAction L188-195 · RunGitActionWithToastInput L197-206 · InlineGitActionSuccess L208-212 · RefreshVcsStatus L216-219 · requestVcsStatusRefresh L221-230 · publishProviderOption L242-247 · getPublishProviderReadiness L249-281 · GitActionItemIcon L288-298 · GitQuickActionIcon L300-327 · GitActionElapsedTime L329-339 · RunningGitActionElapsedTime L341-360 · GitActionProgressButtonContent L362-411 · GitActionSuccessButtonContent L413-447 · PublishRepositoryDialogProps L449-456 · PublishRepositoryDialog L458-993 · GitActionsControl L994-1001 · CheckoutGitActionsControl L1003-2132 · ThreadGitActionsControl L2133-2275
+- `GitActionsControl.logic.test.ts` (251)
+  status L13-31 · pushDisabledReason L33-250
+- `GitActionsControl.logic.ts` (734)
+  GitActionMenuItem L29-36 · GitQuickAction L38-44 · GitActionProgressPresentation L46-50 · GitActionResultToastTiming L52-55 · GIT_ACTION_SUCCESS_VISIBLE_MS L57 · resolveGitActionResultToastTiming L59-66 · resolveGitActionProgressPresentation L68-103 · formatGitActionElapsed L105-122 · buildMenuItems L124-190 · getMenuActionDisabledReason L192-297 · hasUsableGitMenuContent L299-310 · resolveQuickAction L312-531 · resolveDefaultBranchActionDialogCopy L533-604 · resolveFeatureBranchUnavailableReason L605-624 · resolveThreadBranchUpdate L626-636 · resolveThreadBranchMetadataPatch L638-646 · resolveLiveThreadBranchUpdate L648-676 · ChangesLineTotals L678-690 · resolveChangesTotals L691-733
+- `GitActionsControl.tsx` (2360)
+  GitActionsTarget L148-155 · GitActionsBranchFollower L156-160 · GitActionsViewProps L162-168 · GitActionsControlProps L170-182 · ThreadGitActionsControlProps L184-189 · PendingDefaultBranchAction L191-198 · RunGitActionWithToastInput L200-209 · InlineGitActionSuccess L211-215 · RefreshVcsStatus L219-222 · requestVcsStatusRefresh L224-233 · publishProviderOption L245-250 · getPublishProviderReadiness L252-284 · GitActionItemIcon L291-301 · GitQuickActionIcon L303-330 · GitActionElapsedTime L332-344 · GitActionProgressButtonContent L346-399 · GitActionSuccessButtonContent L401-438 · PublishRepositoryDialogProps L440-447 · PublishRepositoryDialog L449-1003 · GitActionsControl L1004-1011 · CheckoutGitActionsControl L1013-2208 · ThreadGitActionsControl L2209-2359
 - `GitHubStarPrompt.test.ts` (399)
   MockEnvState L18-90 · getConnectionAtom L92-101 · getSettingsAtom L103-110 · getSessionAtom L112-230 · setEnvironment L236-271 · setup L276-349 · startSession L350-398
-- `GitHubStarPrompt.tsx` (322)
-  StarPromptServer L45-52 · readLocalStorageDismissed L79-85 · isDismissedAnywhere L87-96 · isWaitingForServerSettings L97-103 · syncDismissal L104-143 · dismiss L145-150 · startGitHubStarPromptSync L151-164 · showStarPrompt L165-220 · celebrate L221-237 · waitForIdle L238-257 · alreadyStarred L267-275 · starRepository L277-291 · recordPromptSent L292-321
+- `GitHubStarPrompt.tsx` (310)
+  readLocalStorageDismissed L73-79 · isDismissedAnywhere L81-90 · syncDismissal L91-129 · dismiss L131-136 · startGitHubStarPromptSync L137-150 · showStarPrompt L151-209 · celebrate L210-226 · waitForIdle L227-246 · alreadyStarred L252-260 · starRepository L262-276 · recordPromptSent L277-309
 - `HistorySwipeNavigation.browser.test.tsx` (150)
   swipe L9-149
 - `HistorySwipeNavigation.test.ts` (13)
@@ -154,24 +153,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   startHostFreezeToasts L10-34
 - `HostedEmptyState.tsx` (173)
   HostedEmptyState L22-67 · T3ConnectSteps L69-123 · PairingSteps L125-138 · SetupStep L140-153 · RunOnComputer L155-172
-- `Icons.tsx` (587)
-  Icon L3 · UltrafastIcon L5-10 · FinderIcon L12-26 · FileExplorerIcon L28-40 · AppleIcon L41-45 · AndroidIcon L47-64 · LinuxIcon L66-70 · GitIcon L72-79 · JujutsuIcon L81-123 · LinearIcon L125-132 · JiraIcon L134-141 · CursorIcon L143-151 · TraeIcon L153-165 · KiroIcon L167-183 · DevinIcon L185-189 · VisualStudioCode L191-283 · VisualStudioCodeInsiders L285-377 · VSCodium L379-404 · Zed L406-427 · OpenAI L429-442 · ClaudeAI L444-455 · OpenRouterIcon L456-460 · OllamaIcon L462-466 · AnthropicIcon L468-472 · AntigravityIcon L477-481 · ACPRegistryIcon L483-492 · MacScreenRecordingIcon L494-517 · MacAccessibilityIcon L519-550 · OnePasswordIcon L552-559 · GitHubIcon L561-565 · +1 more
+- `Icons.tsx` (680)
+  Icon L3 · UltrafastIcon L5-10 · FinderIcon L12-26 · FileExplorerIcon L28-40 · AppleIcon L41-45 · AndroidIcon L47-64 · LinuxIcon L66-70 · GitIcon L72-79 · JujutsuIcon L81-123 · LinearIcon L125-132 · JiraIcon L134-141 · CursorIcon L143-151 · TraeIcon L153-165 · KiroIcon L167-183 · DevinIcon L185-189 · VisualStudioCode L191-283 · VisualStudioCodeInsiders L285-377 · VSCodium L379-404 · Zed L406-427 · OpenAI L429-442 · ClaudeAI L444-455 · OpenRouterIcon L456-460 · OllamaIcon L462-466 · AnthropicIcon L468-472 · AntigravityIcon L477-481 · ACPRegistryIcon L483-492 · MacScreenRecordingIcon L494-517 · MacAccessibilityIcon L519-550 · OnePasswordIcon L552-559 · GitHubIcon L561-565 · +9 more
 - `InstallT3Commands.tsx` (37) — Setup steps for another computer: install `t3`, then run `command`. Both installers are shown
   InstallT3Commands L10-36
 - `JetBrainsIcons.tsx` (611)
   AquaIcon L12-60 · CLionIcon L62-110 · DataGripIcon L112-160 · DataSpellIcon L162-210 · GoLandIcon L212-260 · IntelliJIdeaIcon L262-310 · PhpStormIcon L312-360 · PyCharmIcon L362-410 · RiderIcon L412-460 · RubyMineIcon L462-510 · RustRoverIcon L512-560 · WebStormIcon L562-610
 - `KeybindingsConfigWarning.tsx` (61)
-  KeybindingsConfigWarning L16-60
+  KeybindingsConfigWarning L15-60
 - `KeybindingsUpdateToast.logic.test.ts` (48)
   keybindingsUpdated L6-47
 - `KeybindingsUpdateToast.logic.ts` (62)
   KeybindingsUpdateToastDecision L5-7 · KeybindingsUpdateToastController L9-11 · createKeybindingsUpdateToastController L13-61
-- `KeybindingsUpdateToast.tsx` (36)
-  startKeybindingsUpdateToasts L11-35
+- `KeybindingsUpdateToast.tsx` (35)
+  startKeybindingsUpdateToasts L10-34
 - `LazyRootDialogs.tsx` (41)
   CustomSnoozeDialogHost L17-31 · UseInAnotherAppDialogHost L32-40
-- `LegacyThreadMigrationToast.ts` (49) — A loading toast for as long as the primary server reports a legacy thread migration running.
-  MigrationToastId L8-10 · startLegacyThreadMigrationToast L11-48
+- `LegacyThreadMigrationToast.ts` (50) — A loading toast for as long as the primary server reports a legacy thread migration running.
+  MigrationToastId L9-11 · startLegacyThreadMigrationToast L12-49
 - `ManagedPolicy.tsx` (72) — A control an administrator's policy turns off: shown inert, with the policy's reason on hover
   ManagedControl L11-39 · ManagedNotice L40-49 · ManagedByOrganization L50-71
 - `McpServerIcon.tsx` (21) — The icon an MCP server shows, as a data URL; a generic glyph when it shows none.
@@ -182,97 +181,95 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NoProjectsHero L15-65
 - `PageEmptyState.tsx` (89) — A page's empty state: icon, title and line, with hint tiles or actions under them.
   PageEmptyState L7-37 · PageEmptyTiles L38-57 · PageEmptyTile L58-88
-- `PermissionUpdateNotice.ts` (123)
-  LegacyPermissionEnvironment L14-19 · showPermissionNotice L43-90 · startPermissionUpdateNotices L91-122
-- `PersistentThreadTerminals.tsx` (414)
-  preloadThreadTerminalDrawer L35-39 · PersistentTerminalLaunchContext L40-43 · TerminalLaunchLocationWithEnv L45-49 · PersistentThreadTerminalDrawerProps L51-63 · PersistentThreadTerminalDrawer L65-256 · PersistentThreadTerminalPanelProps L258-274 · PersistentThreadTerminalPanel L276-398 · RightPanelTerminalReconciler L399-413
-- `ProjectCloneToastCoordinator.tsx` (263)
-  ProjectCloneToastCoordinator L36-44 · TrackedToast L46-52 · renderKey L54-56 · runCloneAction L58-73 · EnvironmentCloneToasts L75-262
+- `PermissionUpdateNotice.ts` (126)
+  LegacyPermissionEnvironment L14-19 · showPermissionNotice L43-91 · startPermissionUpdateNotices L92-125
+- `PersistentThreadTerminals.tsx` (416)
+  preloadThreadTerminalDrawer L32-34 · PersistentTerminalLaunchContext L35-38 · TerminalLaunchLocationWithEnv L40-44 · PersistentThreadTerminalDrawerProps L46-60 · PersistentThreadTerminalDrawer L62-258 · PersistentThreadTerminalPanelProps L260-276 · PersistentThreadTerminalPanel L278-400 · RightPanelTerminalReconciler L401-415
+- `ProjectCloneToastCoordinator.tsx` (264)
+  ProjectCloneToastCoordinator L35-40 · TrackedToast L42-48 · renderKey L50-52 · runCloneAction L54-70 · EnvironmentCloneToasts L72-263
 - `ProjectComboboxRow.tsx` (19) — Settings shows only on the highlighted row; the pin keeps the far-right column.
   ProjectRowActions L4-18
 - `ProjectEnvironmentBadge.tsx` (48)
   ProjectEnvironmentBadge L8-47
-- `ProjectFavicon.browser.test.tsx` (54)
+- `ProjectFavicon.browser.test.tsx` (58)
 - `ProjectFavicon.tsx` (329)
-  DynamicProjectIconFallback L29-31 · ProjectFaviconProject L35-38 · ProjectFaviconProps L40-50 · renderExplicitProjectIcon L52-93 · ProjectFavicon L95-100 · previewProjectIcon L102-131 · DeferredAutomaticProjectFavicon L133-179 · AutomaticProjectFavicon L181-231 · ProjectFaviconFallback L233-266 · ProjectFaviconImage L268-328
+  DynamicProjectIconFallback L30-32 · ProjectFaviconProject L36-39 · ProjectFaviconProps L41-51 · renderExplicitProjectIcon L53-81 · ProjectFavicon L83-88 · previewProjectIcon L90-119 · DeferredAutomaticProjectFavicon L121-167 · AutomaticProjectFavicon L169-219 · ProjectFaviconFallback L221-254 · ProjectFaviconImage L256-316 · ProjectIconGlyph L318-320 · ThreadGroupIcon L322-328
 - `ProjectMonogram.tsx` (51)
   ProjectMonogram L7-50
 - `ProjectPinButton.tsx` (80) — The thread pin shortcut, which pins the highlighted row in a project list.
   isProjectPinShortcut L12-28 · ProjectPinButton L29-79
-- `ProjectScriptsControl.tsx` (526)
-  ProjectScriptsControlProps L67-87 · ProjectScriptsControl L89-525
-- `ProviderUpdateLaunchNotification.logic.test.ts` (150)
-  provider L19-58 · updateCandidate L60-149
-- `ProviderUpdateLaunchNotification.logic.ts` (554)
-  ProviderUpdateCandidate L19-24 · ProviderSettingsUpdateCandidate L26-30 · ProviderUpdateSidebarPillTone L32 · ProviderUpdateSidebarPillView L34-42 · ProviderUpdateSidebarPillOptions L44-47 · formatVersion L51-53 · chooseRepresentativeProvider L55-70 · dedupeProvidersByDriver L72-83 · getProviderUpdatedTitle L85-96 · getProviderRestartNotice L97-106 · getProviderUpdatedDescription L108-112 · getProviderFailedUpdateTitle L114-125 · isProviderUpdateCandidate L127-137 · isProviderUpdateActive L139-141 · collectProviderUpdateCandidates L143-147 · isProviderSettingsUpdateCandidate L149-159 · hasOneClickUpdateProviderCandidate L161-188 · canOneClickUpdateProviderCandidate L190-197 · formatProviderList L199-213 · ProviderUpdateRun L215-224 · ProviderUpdateRunOutcome L226-233 · getProviderUpdateRunOutcome L235-263 · countUpdatedProviders L265-269 · getProviderUpdateRunToastView L271-332 · getUpdateFinishedAt L334-336 · isRecentTerminalProvider L338-351 · latestFinishedAtForProviders L353-361 · terminalUpdateKey L363-365 · terminalPillIdentity L367-372 · latestTerminalProvidersByDriver L373-384 · +2 more
-- `ProviderUpdatesAction.browser.test.tsx` (190)
-  session L88-101 · setup L103-189
-- `ProviderUpdatesAction.tsx` (167)
-  useCheckProviderUpdates L28-72 · useProviderUpdates L74-125 · ProviderUpdatesAction L127-166
+- `ProjectScriptsControl.tsx` (462)
+  ProjectScriptsControlProps L63-81 · ProjectScriptsControl L83-461
+- `ProviderUpdateLaunchNotification.logic.test.ts` (177)
+  provider L20-59 · updateCandidate L61-176
+- `ProviderUpdateLaunchNotification.logic.ts` (561)
+  ProviderUpdateCandidate L21-26 · ProviderSettingsUpdateCandidate L28-32 · ProviderUpdateSidebarPillTone L34 · ProviderUpdateSidebarPillView L36-44 · ProviderUpdateSidebarPillOptions L46-49 · formatVersion L53-55 · chooseRepresentativeProvider L57-72 · dedupeProvidersByDriver L74-85 · getProviderUpdatedTitle L87-98 · getProviderRestartNotice L99-108 · getProviderUpdatedDescription L110-114 · getProviderFailedUpdateTitle L116-127 · isProviderUpdateCandidate L129-139 · isProviderUpdateActive L141-143 · collectProviderUpdateCandidates L145-149 · isProviderSettingsUpdateCandidate L151-161 · hasOneClickUpdateProviderCandidate L163-190 · canOneClickUpdateProviderCandidate L192-201 · reuseProviderUpdateCandidates L202-210 · formatProviderList L212-220 · ProviderUpdateRun L222-231 · ProviderUpdateRunOutcome L233-240 · getProviderUpdateRunOutcome L242-270 · countUpdatedProviders L272-276 · getProviderUpdateRunToastView L278-339 · getUpdateFinishedAt L341-343 · isRecentTerminalProvider L345-358 · latestFinishedAtForProviders L360-368 · terminalUpdateKey L370-372 · terminalPillIdentity L374-379 · +3 more
+- `ProviderUpdatesAction.browser.test.tsx` (242)
+  session L100-113 · setup L115-241
+- `ProviderUpdatesAction.tsx` (189)
+  providerUpdateCheckFailedAtom L25-31 · useCheckProviderUpdates L32-82 · useProviderUpdates L84-147 · ProviderUpdatesAction L149-188
 - `PullRequestContextDetails.tsx` (47) — A context chip carries the change request's URL alone, so the URL names its host.
   PullRequestContextDetails L11-46
-- `PullRequestThreadDialog.tsx` (404)
-  PullRequestThreadDialogProps L48-60 · pullRequestStatusTone L62-73 · PullRequestThreadDialog L75-403
+- `PullRequestThreadDialog.tsx` (405)
+  PullRequestThreadDialogProps L48-60 · pullRequestStatusTone L62-73 · PullRequestThreadDialog L75-404
 - `QuitHoldOverlay.tsx` (73)
   QuitHintMode L8 · setVisibleMode L16-20 · subscribeQuitHint L22-48 · QuitHoldOverlay L52-72
 - `RelativeTime.tsx` (9) — Use a live clock because the compiler caches inline formatting on the timestamp.
   RelativeTime L4-8
-- `RenderErrorBoundary.tsx` (41)
-  RenderErrorBoundaryProps L3-7 · RenderErrorBoundaryState L9-12 · RenderErrorBoundary L14-40
+- `RenderErrorBoundary.tsx` (47)
+  RenderErrorBoundaryProps L5-9 · RenderErrorBoundaryState L11-14 · RenderErrorBoundary L16-46
 - `ReopenClosedViewShortcut.browser.test.tsx` (297)
   setWorkflowRuns L125-142 · setup L144-162 · renderShortcut L164-186 · press L188-296
 - `ReopenClosedViewShortcut.tsx` (451)
-  OwnerFamilies L117 · ReopenClosedViewShortcut L121-450
+  OwnerFamilies L116 · ReopenClosedViewShortcut L120-450
 - `RightPanelSheet.tsx` (41)
   RightPanelSheet L6-40
-- `RightPanelTabs.browser.test.tsx` (232)
-  panel L29-86 · releaseThumbButton L87-100 · pressModT L124-231
+- `RightPanelTabs.browser.test.tsx` (302)
+  panel L47-108 · releaseThumbButton L109-122 · pressModT L146-301
 - `RightPanelTabs.test.tsx` (51)
   shortcutEvent L5-50
-- `RightPanelTabs.tsx` (2076)
-  RightPanelTabsHandle L142-144 · RightPanelTabsProps L146-212 · PullRequestTabStatus L214-220 · PullRequestTabStatusSeed L222 · shouldOpenDefaultBrowserProfileFromMenuClick L224-226 · TabContextMenuAction L267-278 · tabScrollViewport L283-285 · previewTabIdOf L287-299 · tabMuteMenuItem L300-312 · TabAudioState L314 · tabAudioState L316-319 · SurfaceShortcutEvent L321-325 · surfaceShortcutActionForKey L327-338 · surfaceShortcutTargetsTypingContext L339-346 · DisabledReasonTooltip L348-350 · SurfaceMenuItem L352-375 · RightPanelEmptyState L377-677 · surfaceTitle L679-730 · PreviewFavicon L732-741 · sameOrigin L743-749 · previewFaviconOf L751-762 · SurfaceIcon L764-843 · sideChatTabState L852-863 · SideChatTabIcon L864-884 · resolvePullRequestTabLink L886-910 · IssueSurfaceIcon L911-943 · PullRequestSurfaceIcon L945-1007 · tabSortingStrategy L1009-1030 · SortableTabList L1032-1076 · RightPanelTabHandlers L1078-1088 · +4 more
-- `SavedViewsMenu.browser.test.tsx` (123)
-  setup L21-35 · openMenu L37-43 · choose L45-51 · nameView L53-59 · submit L61-67 · storedViews L69-122
-- `SavedViewsMenu.tsx` (304)
-  SavedView L29-38 · SavedViewsKind L39-52 · SavedViewsMenu L54-303
+- `RightPanelTabs.tsx` (2082)
+  RightPanelTabsHandle L137-139 · RightPanelTabsProps L141-207 · PullRequestTabStatus L209-215 · PullRequestTabStatusSeed L217 · shouldOpenDefaultBrowserProfileFromMenuClick L219-221 · TabContextMenuAction L262-273 · tabScrollViewport L278-280 · previewTabIdOf L282-294 · tabMuteMenuItem L295-307 · TabAudioState L309 · tabAudioState L311-314 · SurfaceShortcutEvent L316-320 · surfaceShortcutActionForKey L322-333 · surfaceShortcutTargetsTypingContext L334-341 · DisabledReasonTooltip L343-345 · SurfaceMenuItem L347-370 · RightPanelEmptyState L372-676 · surfaceTitle L678-729 · PreviewFavicon L731-740 · sameOrigin L742-748 · previewFaviconOf L750-761 · SurfaceIcon L763-842 · sideChatTabState L851-860 · SideChatTabIcon L873-899 · IssueSurfaceIcon L900-932 · PullRequestSurfaceIcon L934-997 · tabSortingStrategy L999-1020 · SortableTabList L1022-1066 · RightPanelTabHandlers L1068-1078 · preventTabMiddleButtonDefault L1079-1084 · +3 more
+- `SavedViewsMenu.browser.test.tsx` (149)
+  setup L22-36 · openMenu L38-44 · choose L46-52 · nameView L54-60 · submit L62-68 · storedViews L70-148
+- `SavedViewsMenu.tsx` (309)
+  SavedView L30-39 · SavedViewsKind L40-53 · SavedViewsMenu L55-308
 - `ServerUpdateAction.browser.test.tsx` (226)
   SessionResult L11 · setSession L90-92 · setup L94-103 · renderUpdate L105-109 · button L111-116 · click L118-120 · renderAction L122-225
-- `ServerUpdateAction.tsx` (482)
-  serverUpdateStageLabel L54-61 · readUpdatesDenial L62-70 · refusedCrossing L71-85 · CrossTrackNote L87-93 · updateFailureMessage L95-97 · ServerUpdateTarget L99-112 · UpdateButtonProps L114-117 · ServerUpdateOutcome L119-123 · useServerUpdate L124-183 · ServerUpdatesAction L185-241 · canUpdateServer L243-248 · ServerUpdateProgress L250-277 · ServerUpdateAction L278-429 · OutdatedServerUpdateAction L430-481
-- `Sidebar.browser.test.tsx` (1398)
-  project L100-223 · threadShell L225-778 · useDesktopViewport L780-786 · overflowingParts L787-1397
+- `ServerUpdateAction.tsx` (484)
+  serverUpdateStageLabel L54-61 · readUpdatesDenial L62-70 · refusedCrossing L71-85 · CrossTrackNote L87-93 · updateFailureMessage L95-97 · ServerUpdateTarget L99-112 · UpdateButtonProps L114-117 · ServerUpdateOutcome L119-123 · useServerUpdate L124-184 · ServerUpdatesAction L186-242 · canUpdateServer L244-249 · ServerUpdateProgress L251-278 · ServerUpdateAction L279-430 · OutdatedServerUpdateAction L431-483
+- `Sidebar.browser.test.tsx` (1769)
+  project L102-309 · threadShell L311-1080 · useDesktopViewport L1082-1088 · overflowingParts L1089-1768
 - `Sidebar.drag.test.ts` (557)
   layout L30-62 · preview L64-556
 - `Sidebar.drag.ts` (380) — A row re-renders when its transform is a new object. Most rows keep their offset when the drop
   offsetBy L17-24 · Row L25 · Layout L26 · groupDragOver L42-72 · restrictBelowSidebarLabel L74-86 · restrictCarriedRowsToScrollContent L87-103 · createSidebarCollisionDetection L105-178 · createSidebarSortingStrategy L180-379
 - `Sidebar.logic.browser.test.tsx` (34) — More distinct wakes than React's 25 render-phase re-render limit.
   WakeClock L8-33
-- `Sidebar.logic.test.ts` (1116)
-  makeLatestRun L90-250 · makeThread L252-1115
-- `Sidebar.logic.ts` (1600)
-  shouldNavigateAfterThreadPark L68-82 · THREAD_JUMP_HINT_SHOW_DELAY_MS L84 · resolveSidebarRowAccessibility L86-98 · useSidebarRowSubscriptionLease L101-121 · clearFileDrags L124-133 · setFileDragActive L134-150 · useSnoozeWakeClock L151-179 · withoutRemovedCheckout L180-190 · useRetainedValue L192-204 · animateSidebarLayoutChanges L205-208 · SidebarSection L210 · SidebarListMarker L214-221 · sidebarMarkerId L223-225 · SidebarListItem L227-245 · sidebarListItemId L247-249 · sectionAtSidebarSlot L251-262 · SidebarDropTarget L264-284 · resolveSidebarDropTarget L297-440 · SidebarThreadDropPlan L442-463 · SidebarDropVerb L465 · resolveSidebarDropVerb L467-477 · resolveSidebarSweepKeys L479-489 · sidebarThreadKeyAtY L491-500 · resolveSidebarReorderableThreadKeys L502-529 · orderKeysWithin L530-559 · planSidebarGroupMove L560-570 · planSidebarThreadDrop L572-760 · applySidebarThreadDrop L762-797 · SidebarProject L799-804 · ScopedSidebarProject L806-808 · +39 more
+- `Sidebar.logic.test.ts` (1141)
+  makeLatestRun L91-251 · makeThread L253-1140
+- `Sidebar.logic.ts` (1554)
+  shouldNavigateAfterThreadPark L68-82 · THREAD_JUMP_HINT_SHOW_DELAY_MS L84 · resolveSidebarRowAccessibility L86-98 · useSidebarRowSubscriptionLease L101-121 · clearFileDrags L124-133 · setFileDragActive L134-150 · useSnoozeWakeClock L151-179 · withoutRemovedCheckout L180-190 · useRetainedValue L192-204 · animateSidebarLayoutChanges L205-208 · SidebarSection L210 · SidebarListMarker L214-221 · sidebarMarkerId L223-225 · SidebarListItem L227-245 · sidebarListItemId L247-249 · sectionAtSidebarSlot L251-262 · SidebarDropTarget L264-284 · resolveSidebarDropTarget L297-440 · SidebarThreadDropPlan L442-463 · SidebarDropVerb L465 · resolveSidebarDropVerb L467-477 · resolveSidebarSweepKeys L479-489 · sidebarThreadKeyAtY L491-500 · resolveSidebarReorderableThreadKeys L502-529 · orderKeysWithin L530-559 · planSidebarGroupMove L560-570 · planSidebarThreadDrop L572-760 · applySidebarThreadDrop L762-797 · SidebarProject L799-804 · ScopedSidebarProject L806-808 · +37 more
 - `Sidebar.motion.browser.test.ts` (37) — regression: #52953 a short list absorbed the release padding and kept it, lifting the shelves
 - `Sidebar.motion.ts` (333) — Fades clone removed rows and animate clones and entries; intervening layout reads force reflows.
   RowPosition L6-15 · progress L19-25 · createSidebarListMotion L26-332
-- `Sidebar.pointer.browser.test.tsx` (90)
-  pointer L8-18 · gesture L20-41 · setup L43-89
-- `Sidebar.pointer.ts` (154) — Return true to claim the move and hide this position from sorting.
-  Options L6-15 · SidebarPointerSensor L17-153
-- `Sidebar.search.browser.test.tsx` (174)
-  openSearchApp L40-73
+- `Sidebar.pointer.browser.test.tsx` (115)
+  pointer L8-19 · gesture L21-42 · setup L44-114
+- `Sidebar.pointer.ts` (168) — The handle is `touch-none`: the browser never scrolls with a finger that starts there.
+  Options L7-21 · SidebarPointerSensor L25-167
+- `Sidebar.search.browser.test.tsx` (170)
+  openSearchApp L35-169
 - `Sidebar.shiftGuard.browser.test.ts` (88)
   mountList L6-35 · manualClock L36-87
 - `Sidebar.shiftGuard.ts` (140) — How long a row the list just moved ignores presses. A click that was already
   editsText L13-21 · readTops L23-38 · createSidebarShiftGuard L39-139
-- `Sidebar.shortcuts.browser.test.tsx` (95) — The thread route loads ChatView lazily; its first transform would eat the test's timeout.
+- `Sidebar.shortcuts.browser.test.tsx` (76) — The thread route loads ChatView lazily; its first transform would eat the test's timeout.
 - `Sidebar.snooze.ts` (66)
   resolveSnoozePresets L21-30 · pickSnoozePreset L31-53 · snoozeOptions L55-65
-- `Sidebar.tsx` (4264)
-  sameSidebarProviderEntries L317-340 · sidebarProviderEntriesAtom L341-366 · SidebarSortableContext L371-399 · SidebarOptimisticDrop L415-426 · SidebarThreadPartitionInput L428-443 · scrollSidebarToTop L445-447 · threadShellKey L449-451 · resolveDraggedSettledOrder L454-465 · routeThreadOnly L467-476 · useSidebarThreads L477-711 · partitionSidebarThreads L713-812 · isOptimisticDropReleased L814-893 · useSidebarLookups L894-943 · canOperateThreads L945-954 · checkThreadOperations L956-967 · readRouteThreadKey L979-987 · Sidebar L989-4263
-- `SidebarStageBackdrop.tsx` (396)
-  SidebarStageBackdropVariant L9 · EnvironmentIdentificationPillLabel L10 · resolveSidebarStageBackdropVariant L14-25 · resolveEnvironmentIdentificationPillLabel L27-36 · useEnvironmentStageLabel L38-46 · useSidebarStageBackdropVariant L48-52 · SidebarStageBackdrop L54-63 · StageBackdropArt L65-67 · StageBackdropButtonArt L69-71 · NightlySkyArt L104-214 · DevBlueprintArt L216-395
-- `SlowRpcRequestToastCoordinator.tsx` (91)
-  describeSlowRequests L9-24 · formatStartedAt L26-31 · SlowRequestDetails L33-54 · startSlowRpcRequestToasts L55-90
+- `Sidebar.tsx` (4559)
+  sameSidebarProviderEntries L330-353 · sidebarProviderEntriesAtom L354-379 · SidebarSortableContext L387-419 · SidebarOptimisticDrop L436-447 · SidebarThreadPartitionInput L449-464 · deriveSidebarReorderKeys L469-508 · scrollSidebarToTop L510-512 · threadShellKey L514-516 · resolveDraggedSettledOrder L519-530 · routeThreadOnly L532-541 · useSidebarThreads L542-770 · partitionSidebarThreads L772-871 · isOptimisticDropReleased L873-952 · useSidebarLookups L953-996 · canOperateThreads L998-1007 · checkThreadOperations L1009-1021 · readRouteThreadKey L1031-1039 · Sidebar L1041-4558
+- `SidebarStageBackdrop.tsx` (398)
+  SidebarStageBackdropVariant L9 · EnvironmentIdentificationPillLabel L10 · resolveSidebarStageBackdropVariant L14-25 · resolveEnvironmentIdentificationPillLabel L27-36 · useEnvironmentStageLabel L38-48 · useSidebarStageBackdropVariant L50-54 · SidebarStageBackdrop L56-65 · StageBackdropArt L67-69 · StageBackdropButtonArt L71-73 · NightlySkyArt L106-216 · DevBlueprintArt L218-397
 - `SourceControlAppAccessNotice.tsx` (77)
   SourceControlAppAccessNotice L20-76
 - `SourceControlIconArtwork.tsx` (60) — Draws a host's mark from its definition's artwork.
@@ -283,48 +280,49 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3AppIcon L4-6
 - `T3Wordmark.tsx` (13)
   T3Wordmark L3-12
-- `ThreadChipHoverCard.tsx` (99)
-  ChipProject L17 · ThreadChipHoverCard L19-98
-- `ThreadCommandSubtitle.tsx` (110)
-  ThreadCommandSubtitleVariant L10-13 · COMMAND_PALETTE_META_ICON_CLASS L17 · CommandPaletteMetaDot L19-21 · WorkspaceIcon L23-31 · ThreadCommandSubtitle L33-109
-- `ThreadContextChip.tsx` (93)
-  ThreadContextChip L20-92
-- `ThreadGroupDialog.tsx` (239)
-  Thread L36 · Request L37-39 · openThreadGroupDialog L44-46 · ThreadGroupDialogHost L48-59 · GroupChange L61-63 · ungrouped L64-72 · joinableGroups L73-84 · useSetThreadGroups L85-109 · ThreadGroupDialog L111-238
+- `ThreadChipHoverCard.tsx` (113)
+  ChipProject L19 · ThreadChipHoverCard L25-112
+- `ThreadCommandSubtitle.tsx` (122)
+  ThreadCommandSubtitleVariant L11-14 · COMMAND_PALETTE_META_ICON_CLASS L18 · CommandPaletteMetaDot L20-22 · WorkspaceIcon L24-32 · ThreadCommandSubtitle L34-121
+- `ThreadContextChip.tsx` (115)
+  ThreadContextChip L31-114
+- `ThreadGroupDialog.tsx` (306)
+  Thread L42 · Request L43-45 · openThreadGroupDialog L50-52 · ThreadGroupDialogHost L54-65 · GroupChange L67-69 · ungrouped L70-78 · joinableGroups L79-90 · useSetThreadGroups L91-116 · ThreadGroupDialog L136-305
+- `ThreadGroupIconEditor.tsx` (87)
+  ThreadGroupIconEditor L17-86
 - `ThreadHoverCard.browser.test.tsx` (16)
 - `ThreadHoverCard.tsx` (60) — A thread hover card on `render`, drawn by the shared tooltip so a list of rows mounts none.
   ThreadHoverCardPopup L9-15 · ThreadHoverCardTrigger L16-36 · ThreadHoverCard L38-59
-- `ThreadLinkPicker.logic.test.ts` (30)
-- `ThreadLinkPicker.logic.ts` (32) — The link is stored on `environmentId`, so a thread on another environment is never a candidate.
-  threadLinkMatcher L5-13 · threadLinkCandidates L14-31
-- `ThreadLinkPicker.tsx` (130)
-  ThreadShell L17-19 · ThreadLinkPicker L20-129
-- `ThreadNotificationCoordinator.badge.browser.test.ts` (509)
-  TestNotification L125-139 · toV2ThreadShell L156-208 · shell L210-221 · setup L222-508
+- `ThreadLinkPicker.tsx` (213)
+  sameThreadIssues L35-47 · sameThreadPullRequests L49-61 · ThreadLinkPicker L104-212
+- `ThreadNotificationCoordinator.badge.browser.test.ts` (597)
+  TestNotification L127-141 · toV2ThreadShell L158-210 · shell L212-223 · setup L224-596
 - `ThreadNotificationCoordinator.logic.test.ts` (169)
   fakeTimers L32-35 · harness L37-168
 - `ThreadNotificationCoordinator.logic.ts` (134) — Status and request key, or status and run without a request, while the thread needs attention.
   ThreadNotificationKind L6 · ThreadNotificationObservation L8-21 · RELEASED_COMPLETION_GRACE_MS L22-27 · isSnoozedForNotification L28-37 · createThreadNotificationGate L39-133
-- `ThreadNotificationCoordinator.tsx` (544)
-  NotificationState L58-63 · ToastId L65 · WatchedEnvironment L67-77 · startThreadNotifications L78-543
-- `ThreadPopoutHost.tsx` (203)
-  createPopoutRouter L47-63 · startPopoutWindow L78-111 · ThreadPopoutWindow L113-175 · ThreadPopoutHost L176-183 · PoppedOutThreadState L184-202
-- `ThreadRouteView.tsx` (314)
-  useOpenThreadFamily L37-54 · useThreadLoadFailure L55-79 · ThreadRouteView L80-279 · ThreadLoadFailedState L281-293 · UnreachableEnvironmentState L295-313
-- `ThreadSearchMatch.tsx` (58) — `text` with each range in semibold foreground.
-  HighlightedSearchText L11-24 · SearchMatchHintLine L25-36 · ThreadSearchMatchExcerpt L38-57
-- `ThreadStatusIndicators.linkedPr.browser.test.tsx` (67)
+- `ThreadNotificationCoordinator.tsx` (604)
+  NotificationState L59-64 · ToastId L66 · WatchedEnvironment L68-78 · startThreadNotifications L79-603
+- `ThreadPopoutHost.tsx` (212)
+  createPopoutRouter L52-68 · startPopoutWindow L83-117 · ThreadPopoutWindow L119-184 · ThreadPopoutHost L185-192 · PoppedOutThreadState L193-211
+- `ThreadRouteView.tsx` (325)
+  useOpenThreadFamily L43-60 · useThreadLoadFailure L61-85 · ThreadRouteView L86-290 · ThreadLoadFailedState L292-304 · UnreachableEnvironmentState L306-324
+- `ThreadSearchMatch.tsx` (72) — `text` with each range in semibold foreground.
+  HighlightedSearchText L13-33 · SearchMatchHintLine L34-49 · ThreadSearchMatchExcerpt L51-71
+- `ThreadStatusIndicators.linkedPr.browser.test.tsx` (64)
 - `ThreadStatusIndicators.test.ts` (125)
   status L10-31 · mergedFeaturePr L33-124
-- `ThreadStatusIndicators.tsx` (1453)
-  PrStatusIndicator L87-95 · TerminalStatusIndicator L97-101 · ThreadPr L103 · LinkedThreadPullRequestStatus L105-108 · useLinkedThreadPullRequestWithSupport L110-133 · useLinkedThreadPullRequest L135-153 · summaryStatus L155-164 · useLinkedPullRequestStatus L166-179 · useThreadDisplayedPullRequest L180-220 · linkedPullRequestReference L222-225 · changeRequestTerminologyForUrl L227-230 · linkedPullRequestSnapshotStatus L232-253 · ThreadPullRequestBadgePresentation L255-260 · PullRequestBadgeState L262 · stackBadgeLabel L264-368 · moreLinkedBadgeLabel L370-418 · prStatusLabels L420-464 · resolveThreadPullRequestBadgePresentation L466-524 · ThreadPullRequestBadgeControl L526-570 · PullRequestBadge L572-653 · ThreadLinkBadgeSide L655 · ThreadLinkBadge L657-700 · LinkedItemsOverflow L703-739 · ThreadLinkedIssueBadgeControl L741-816 · ThreadPullRequestsMiniList L818-852 · LinkedPullRequestMiniListItem L854-891 · ThreadPullRequestMiniListItem L893-944 · prStatusIndicator L946-969 · ChangeRequestStatusIcon L971-981 · PrStatusTooltipContent L983-993 · +11 more
-- `ThreadTerminalDrawer.browser.test.tsx` (858)
-  Drawer L338-371 · setup L373-857
+- `ThreadStatusIndicators.tsx` (1532)
+  PrStatusIndicator L102-110 · TerminalStatusIndicator L112-116 · ThreadPr L118 · LinkedThreadPullRequestStatus L120-123 · useLinkedThreadPullRequestWithSupport L125-148 · useLinkedThreadPullRequest L150-168 · summaryStatus L170-179 · useLinkedPullRequestStatus L181-194 · useThreadDisplayedPullRequest L195-235 · linkedPullRequestReference L237-240 · changeRequestTerminologyForUrl L242-245 · linkedPullRequestSnapshotStatus L247-268 · ThreadPullRequestBadgePresentation L270-277 · PullRequestBadgeState L279 · stackBadgeLabel L281-385 · moreLinkedBadgeLabel L387-435 · prStatusLabels L437-481 · resolveThreadPullRequestBadgePresentation L483-544 · ThreadPullRequestBadgeControl L546-590 · PullRequestBadge L592-673 · ThreadLinkBadgeSide L675 · ThreadLinkBadge L677-720 · LinkedItemsOverflow L723-759 · ThreadLinkedIssueBadgeControl L761-836 · ThreadPullRequestsMiniList L838-918 · previewChains L920-928 · LinkedPullRequestMiniListItem L930-956 · ThreadPullRequestMiniListItem L958-1004 · prStatusIndicator L1006-1029 · ChangeRequestStatusIcon L1031-1042 · +12 more
+- `ThreadTerminalDrawer.browser.test.tsx` (913)
+  Drawer L343-376 · setup L378-912
 - `ThreadTerminalDrawer.test.ts` (69)
-- `ThreadTerminalDrawer.tsx` (2200)
-  DrawerLayout L124-129 · resolveTerminalDrawerMaxHeight L131-143 · clampDrawerHeight L147-150 · chatColumnOf L152-154 · readDrawerLayout L156-166 · writeSystemMessage L168-173 · writeTerminalOutputUpdate L175-186 · terminalPromptNavigationData L187-195 · synchronizeTerminalOutput L198-219 · synchronizeTerminalSession L220-240 · parseTerminalColor L242-262 · hexToGhosttyColor L264-267 · withLiveVisibility L309-319 · runtimeEnvSignature L321-328 · normalizeComputedColor L330-341 · readThemeColor L343-345 · terminalFontOptions L347-350 · terminalThemeFromApp L352-416 · terminalSelectionLineRange L417-431 · TerminalContextMenuAction L433-438 · terminalSelectionMenuItems L440-451 · terminalContextMenuItems L453-468 · writableSessionGeneration L476-483 · shouldHandleTerminalExit L485-497 · TerminalViewportProps L499-515 · TerminalLaunchLocation L517-521 · TerminalViewport L523-533 · TerminalSessionViewport L535-1417 · ThreadTerminalDrawerProps L1419-1448 · TerminalActionButtonProps L1450-1456 · +4 more
-- `VirtualizedComboboxList.tsx` (276)
-  HighlightSnapshot L27-30 · VirtualizedComboboxHighlightStore L35-65 · identityKey L67-69 · resolvePinnedIndex L71-75 · scrollVirtualizedComboboxIndexIntoView L77-88 · VirtualizedComboboxController L90-106 · useVirtualizedCombobox L107-125 · VirtualizedComboboxListProps L127-146 · VirtualizedComboboxList L147-150 · VirtualizedComboboxListInner L152-275
+- `ThreadTerminalDrawer.tsx` (2300)
+  DrawerLayout L126-131 · resolveTerminalDrawerMaxHeight L133-145 · clampDrawerHeight L149-152 · chatColumnOf L154-156 · readDrawerLayout L158-168 · writeSystemMessage L170-175 · writeTerminalOutputUpdate L177-188 · terminalPromptNavigationData L189-197 · synchronizeTerminalOutput L200-221 · synchronizeTerminalSession L222-243 · parseTerminalColor L245-265 · hexToGhosttyColor L267-270 · withLiveVisibility L312-322 · runtimeEnvSignature L324-331 · normalizeComputedColor L333-344 · readThemeColor L346-348 · terminalFontOptions L350-353 · terminalThemeFromApp L355-419 · terminalSelectionLineRange L420-434 · TerminalContextMenuAction L436-441 · terminalSelectionMenuItems L443-457 · terminalContextMenuItems L459-477 · writableSessionGeneration L485-492 · shouldHandleTerminalExit L494-506 · TerminalViewportProps L508-524 · TerminalLaunchLocation L526-530 · TerminalViewport L532-542 · TerminalSessionViewport L544-1480 · ThreadTerminalDrawerProps L1482-1513 · FloatingTerminalToolbar L1515-1523 · +5 more
+- `UserExclamationIcon.tsx` (10) — Tabler's user-exclamation; Lucide has no person with an exclamation mark.
+  UserExclamationIcon L4-9
+- `VirtualizedComboboxList.tsx` (279)
+  HighlightSnapshot L27-30 · VirtualizedComboboxHighlightStore L35-65 · identityKey L67-69 · resolvePinnedIndex L71-75 · scrollVirtualizedComboboxIndexIntoView L77-88 · VirtualizedComboboxController L90-106 · useVirtualizedCombobox L107-125 · VirtualizedComboboxListProps L127-147 · VirtualizedComboboxList L148-151 · VirtualizedComboboxListInner L153-278
 - `WorkspaceBreadcrumb.tsx` (74)
   WorkspaceBreadcrumbProps L5-9 · WorkspaceBreadcrumb L11-19 · WorkspaceBreadcrumbItemProps L21-25 · WorkspaceBreadcrumbText L27-40 · WorkspaceBreadcrumbItem L42-59 · WorkspaceBreadcrumbSeparator L61-73
 - `WorkspacePageContainer.tsx` (29)
@@ -333,40 +331,36 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspacePageHeader L6-27
 - `WorktreeBaseBranchPicker.browser.test.tsx` (101)
   setup L66-100
-- `WorktreeBaseBranchPicker.tsx` (178)
-  WorktreeBaseBranchPicker L24-177
+- `WorktreeBaseBranchPicker.tsx` (174)
+  WorktreeBaseBranchPicker L24-173
 - `WorktreeItemContent.tsx` (21) — A worktree another thread of this project already uses: its branch, then its folder.
   WorktreeItemContent L8-20
 - `WorktreeLayoutApprovalDialogHost.browser.test.tsx` (97) — The popup sits above the dialog's backdrop only with the app's styles.
 - `WorktreeLayoutApprovalDialogHost.tsx` (93)
   WORKTREE_LAYOUT_COMMAND_LABELS L22-27 · WorktreeLayoutApprovalDialogHost L28-92
-- `WorktreeRepositoriesControl.tsx` (207)
-  matchesFilter L42-52 · WorktreeRepositoriesControl L53-206
+- `WorktreeRepositoriesControl.tsx` (210)
+  matchesFilter L43-53 · WorktreeRepositoriesControl L54-209
 - `backgroundThreadAnnouncement.test.ts` (103)
   thread L13-29 · speak L35-102
-- `backgroundThreadAnnouncement.ts` (122)
-  BackgroundThreadSnapshot L16-30 · resolveBackgroundThreadRequest L31-47 · resolveBackgroundThreadRunStatus L48-66 · BackgroundThreadMemoryEntry L68-73 · BackgroundThreadMemory L75-80 · nextBackgroundThreadAnnouncement L81-121
-- `composerAttachmentInsertion.test.ts` (111)
-  createEditor L12-110
-- `composerAttachmentInsertion.ts` (111)
-  captureComposerAttachmentInsertion L19-108 · ComposerAttachmentInsertion L110
+- `backgroundThreadAnnouncement.ts` (126)
+  BackgroundThreadSnapshot L16-30 · resolveBackgroundThreadRequest L31-47 · resolveBackgroundThreadRunStatus L48-70 · BackgroundThreadMemoryEntry L72-77 · BackgroundThreadMemory L79-84 · nextBackgroundThreadAnnouncement L85-125
+- `composerAttachmentInsertion.test.ts` (221)
+  createEditor L17-220
 - `composerCodeBlockHighlight.ts` (247)
   HighlightedBlock L12-15 · shouldHighlightCodeBlock L26-28 · blockSignature L29-33 · collectCodeBlocks L34-40 · composerCodeBlockHighlight L42-170 · Highlighter L172 · tokenizeBlock L174-201 · buildDecorations L203-243 · colorDecoration L244-246
 - `composerContextActions.ts` (24)
   ComposerContextActions L4-14 · ComposerContextActionsContext L16-23
 - `composerContextPresentation.test.ts` (99)
-- `composerContextPresentation.tsx` (685)
-  ComposerImageContextAttachment L73-76 · ComposerDraftContextRecord L78-104 · ComposerDraftContextRecords L106 · EMPTY_COMPOSER_CONTEXT_RECORDS L108 · uploadedContextRecordFromDraft L110-113 · ComposerContextRecordsContext L115-117 · composerContextRecordsFromDraft L119-200 · ContextChip L202-233 · useUploadStatusSuffix L235-243 · attachmentTooltip L245-254 · ImageContextChip L256-278 · FileContextChip L280-325 · PullRequestContextChip L327-343 · ReviewCommentContextChip L345-377 · previewAnnotationTooltip L379-441 · ComposerReviewCommentDetails L445-477 · PreviewAnnotationContextChip L479-500 · ComposerPreviewAnnotationDetails L502-531 · ComposerThreadContextChip L533-546 · UnresolvedContextChip L548-556 · ComposerContextRenderContext L558-560 · ComposerContextReferenceChip L675-684
+- `composerContextPresentation.tsx` (723)
+  ComposerImageContextAttachment L75-78 · ComposerDraftContextRecord L80-106 · ComposerDraftContextRecords L108 · EMPTY_COMPOSER_CONTEXT_RECORDS L110 · uploadedContextRecordFromDraft L112-115 · ComposerContextRecordsContext L117-119 · composerContextRecordsFromDraft L121-202 · ContextChip L204-235 · useUploadStatusSuffix L237-245 · attachmentTooltip L247-256 · ImageContextChip L258-280 · FileContextChip L282-354 · PullRequestContextChip L356-372 · ReviewCommentContextChip L374-406 · previewAnnotationTooltip L408-470 · ComposerReviewCommentDetails L474-508 · PreviewAnnotationContextChip L510-531 · ComposerPreviewAnnotationDetails L533-562 · ComposerThreadContextChip L564-577 · UnresolvedContextChip L579-587 · ComposerContextRenderContext L589-592 · ComposerContextReferenceChip L711-722
 - `composerFooterLayout.test.ts` (30)
 - `composerFooterLayout.ts` (135)
   getRestingComposerImagePreviewCounts L5-14 · shouldUseCompactComposerFooter L16-24 · shouldAnimateComposerRestingTransition L26-32 · shouldUseCompactComposerPrimaryActions L34-42 · RestingComposerControlsMeasurement L44-51 · restingComposerControlsWidth L53-76 · resolveRestingComposerControlsLayout L80-117 · resolveScrollToEndClearance L119-134
 - `composerInlineChip.ts` (14)
   SKILL_CHIP_ICON_SVG L1 · middleTruncateAttachmentName L3-13
-- `composerInlineTokenPaste.test.ts` (62)
-- `composerInlineTokenPaste.ts` (102)
-  readPastedPlainText L26-31 · readPastedComposerClipboard L33-70 · PastedComposerClipboard L72 · importPastedComposerText L74-101
-- `composerSelection.ts` (16)
-  ComposerSelectionRange L1-4 · didComposerSelectionChangeVisibly L6-15
+- `composerInlineTokenPaste.test.ts` (74)
+- `composerInlineTokenPaste.ts` (104)
+  readPastedPlainText L26-31 · readPastedComposerClipboard L33-72 · PastedComposerClipboard L74 · importPastedComposerText L76-103
 - `contextChipParts.browser.test.tsx` (61)
 - `contextChipParts.tsx` (260)
   PULL_REQUEST_CHIP_KINDS L17-23 · ContextChipShell L25-47 · ContextChipPopover L49-89 · PullRequestChip L91-148 · AttachmentReferenceLabel L149-156 · ImageChipButton L158-185 · FileChip L187-245 · UnresolvedChip L247-259
@@ -374,23 +368,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ContextPresentationCapability L3-7 · ContextPresentationDefinition L9-12 · buildDefinitionRegistry L61-77 · contextPresentationDefinition L81-85 · ContextPresentationHandler L87-95 · ContextPresentationRegistry L97-100 · createContextPresentationRegistry L102-133
 - `customSnoozeDialogStore.ts` (20)
   SnoozeChoice L3 · Request L4 · useCustomSnoozeRequest L6-8 · requestCustomSnooze L10-13 · finishCustomSnooze L15-19
-- `desktopUpdate.logic.test.ts` (93)
-- `desktopUpdate.logic.ts` (299)
-  DesktopUpdateButtonAction L13 · isValidRepositorySegment L18-22 · desktopReleaseRepositoryUrl L24-34 · getDesktopUpdateDownloadedVersion L35-37 · getDesktopUpdateReleaseUrl L39-46 · getDesktopUpdateReleaseHistoryUrl L48-52 · resolveDesktopUpdateButtonAction L54-74 · shouldShowArm64IntelBuildWarning L76-78 · isDesktopUpdateButtonDisabled L80-82 · getArm64IntelBuildWarningDescription L84-112 · getDesktopUpdateButtonTooltip L114-192 · getDesktopUpdateCardTitle L193-205 · getDesktopUpdateInstallConfirmationMessage L207-223 · getDesktopUpdateActionError L225-235 · installDesktopUpdate L236-258 · shouldToastDesktopUpdateActionResult L260-262 · canCheckForUpdate L264-271 · getDesktopUpdateDisabledReason L272-282 · getDesktopUpdateIdleTooltip L284-298
-- `desktopUpdate.toast.tsx` (65)
-  DesktopUpdateShell L12 · openDesktopUpdateReleaseNotes L14-22 · ReleaseNotesLink L24-47 · showDesktopUpdateDownloadedToast L49-64
+- `desktopUpdate.logic.test.ts` (104)
+- `desktopUpdate.logic.ts` (309)
+  DesktopUpdateButtonAction L13 · isValidRepositorySegment L18-22 · desktopReleaseRepositoryUrl L24-34 · getDesktopUpdateDownloadedVersion L35-37 · getDesktopUpdateReleaseUrl L39-46 · getDesktopUpdateReleaseHistoryUrl L48-52 · resolveDesktopUpdateButtonAction L54-74 · shouldShowArm64IntelBuildWarning L76-78 · isDesktopUpdateButtonDisabled L80-82 · getArm64IntelBuildWarningDescription L84-112 · manualUpdateGuidance L114-116 · getDesktopUpdateButtonTooltip L118-197 · getDesktopUpdateCardTitle L198-210 · getDesktopUpdateInstallConfirmationMessage L212-228 · getDesktopUpdateActionError L230-249 · installDesktopUpdate L250-272 · canCheckForUpdate L274-281 · getDesktopUpdateDisabledReason L282-292 · getDesktopUpdateIdleTooltip L294-308
+- `desktopUpdate.toast.tsx` (68)
+  DesktopUpdateShell L11 · openDesktopUpdateReleaseNotes L13-24 · ReleaseNotesLink L26-49 · showDesktopUpdateDownloadedToast L51-67
 - `editorIcons.ts` (159)
   EditorIconOption L34-40 · editorIconOptions L41-158
-- `projectScriptEditor.browser.test.tsx` (168)
-  setup L38-167
-- `projectScriptEditor.tsx` (652)
-  ScriptIcon L68-81 · NewProjectScriptInput L83-95 · ProjectScriptActionResult L97 · EMPTY_PROJECT_SCRIPT_INPUT L99-116 · ProjectScriptSubmit L117-122 · ProjectScriptEditorRequest L124-129 · editorRequestForScript L131-150 · ProjectScriptEditorDialog L152-269 · ProjectScriptEditorForm L271-651
+- `projectScriptEditor.browser.test.tsx` (194)
+  setup L38-193
+- `projectScriptEditor.tsx` (657)
+  ScriptIcon L68-81 · NewProjectScriptInput L83-95 · ProjectScriptActionResult L97 · EMPTY_PROJECT_SCRIPT_INPUT L99-116 · ProjectScriptSubmit L117-122 · ProjectScriptEditorRequest L124-129 · editorRequestForScript L131-150 · ProjectScriptEditorDialog L152-269 · ProjectScriptEditorForm L271-656
 - `sourceControlAppAccessToast.ts` (44) — After a clone, suggests installing the forge app on the repository's owner when the server is
-  suggestAppAccessForRemote L15-43
+  suggestAppAccessForRemote L14-43
 - `threadActionMenu.logic.test.ts` (118)
-- `threadActionMenu.logic.ts` (706)
-  ThreadActionMenuId L7-40 · GroupMenuId L41 · DraftActionMenuId L43-48 · buildDraftActionMenuItems L50-102 · ThreadActionMenuState L104-150 · SidebarThreadMenuState L151-163 · threadActionRequiresOperate L164-185 · canMarkLatestRunUnread L186-190 · isThreadTriageAction L192-202 · buildGroupMenuItems L203-248 · THREAD_ACTION_SHORTCUTS L249-256 · withShortcutDetails L258-268 · snoozeChildren L270-288 · copyChildren L289-319 · joinMenuGroups L320-332 · submenuOrSingle L333-341 · lockForReadOnly L342-370 · buildSidebarThreadMenuItems L371-532 · buildThreadActionMenuItems L534-705
+- `threadActionMenu.logic.ts` (713)
+  ThreadActionMenuId L7-40 · GroupMenuId L41 · DraftActionMenuId L43-48 · buildDraftActionMenuItems L50-102 · ThreadActionMenuState L104-150 · SidebarThreadMenuState L151-163 · threadActionRequiresOperate L164-185 · canMarkLatestRunUnread L186-196 · isThreadTriageAction L198-208 · buildGroupMenuItems L209-254 · THREAD_ACTION_SHORTCUTS L255-262 · withShortcutDetails L264-274 · snoozeChildren L276-294 · copyChildren L295-320 · joinMenuGroups L321-333 · submenuOrSingle L334-342 · lockForReadOnly L343-371 · buildSidebarThreadMenuItems L372-534 · buildThreadActionMenuItems L536-712
+- `threadPopoutChat.ts` (4) — What a thread pop-out loads with its first window, as one lazy module.
 - `threadSidebarWidth.ts` (39) — The sidebar's rows and footer are sized in rem, so a larger interface font needs a wider minimum.
   THREAD_SIDEBAR_WIDTH_STORAGE_KEY L1 · THREAD_MAIN_CONTENT_MIN_WIDTH L5-7 · resolveThreadSidebarMinimumWidth L8-17 · resolveThreadSidebarMaximumWidth L19-24 · clampThreadSidebarWidth L26-32 · resolveInitialThreadSidebarWidth L34-38
-- `threadTitleRegenerationToast.ts` (82)
-  TitleRegenerationResult L13 · failureMessage L15-24 · isKept L26-28 · titleRegenerationToast L30-81
+- `threadTitleRegenerationToast.ts` (81)
+  TitleRegenerationResult L12 · failureMessage L14-23 · isKept L25-27 · titleRegenerationToast L29-80

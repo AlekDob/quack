@@ -17,17 +17,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   connectPairing L13-24 · connectSshEnvironment L26-37 · reachesEnvironment L39-45 · pairRouteDirectly L47-58
 - `platform.test.ts` (417)
   pendingSetup L42-55 · makeBridge L57-416
-- `platform.ts` (932)
-  currentNetworkStatus L73-78 · NetworkInformationLike L100-104 · currentClientMetadata L177-188 · sshPreparationError L190-205 · provisionDesktopSshEnvironment L255-284 · prepareDesktopSshEnvironment L342-390 · secondaryBearerExpiresAtEpochMs L580-585 · secondaryBearerRefreshAtEpochMs L587-596 · CachedPlatformRegistration L598-604 · PrimaryEnvironmentTargetRead L606-614 · readPrimaryEnvironmentTargetResult L616-625 · primaryRegistrationToRetainAfterTopologyRead L627-632 · canReuseCachedPlatformRegistration L634-643 · canRetainCachedPlatformRegistrationAfterRefreshFailure L645-655 · RejectedSecondaryBootstrap L660-666 · isRejectedSecondaryBootstrap L667-677 · nextRejectedSecondaryBootstrap L679-689 · isRejectedBootstrapCredentialError L691-693 · secondaryRegistrationsToRetainAfterTopologyRead L695-708 · ConnectionPlatformLayerSource L910-917 · layer L919-931
+- `platform.ts` (938)
+  currentNetworkStatus L70-75 · NetworkInformationLike L97-101 · currentClientMetadata L190-201 · sshPreparationError L203-218 · provisionDesktopSshEnvironment L268-297 · prepareDesktopSshEnvironment L356-405 · secondaryBearerExpiresAtEpochMs L605-610 · secondaryBearerRefreshAtEpochMs L612-621 · CachedPlatformRegistration L623-629 · PrimaryEnvironmentTargetRead L631-639 · readPrimaryEnvironmentTargetResult L641-650 · primaryRegistrationToRetainAfterTopologyRead L652-657 · canReuseCachedPlatformRegistration L659-668 · canRetainCachedPlatformRegistrationAfterRefreshFailure L670-680 · RejectedSecondaryBootstrap L685-691 · isRejectedSecondaryBootstrap L692-702 · nextRejectedSecondaryBootstrap L704-714 · isRejectedBootstrapCredentialError L716-718 · secondaryRegistrationsToRetainAfterTopologyRead L720-733 · ConnectionPlatformLayerSource L918-924 · layer L926-937
 - `runtime.browser.test.ts` (30)
   visit L7-29
-- `runtime.ts` (92)
-  shouldSubscribeEnvironmentThemes L21-23 · WEB_SERVER_CONFIG_SUBSCRIPTION_OPTIONS L25-36 · ConnectionLayerSource L47-53 · connectionAtomRuntime L88-91
-- `storage.browser.test.ts` (23)
+- `runtime.ts` (99)
+  shouldSubscribeEnvironmentThemes L23-25 · WEB_SERVER_CONFIG_SUBSCRIPTION_OPTIONS L27-38 · ConnectionLayerSource L52-59 · connectionAtomRuntime L95-98
+- `storage.browser.test.ts` (47)
 - `storage.test.ts` (236)
-- `storage.ts` (1206)
-  catalogError L123-128 · persistenceError L163-168 · DatabaseHandle L218-221 · withDatabase L261-284 · readDatabaseValueOnConnection L286-304 · writeDatabaseValueOnConnection L306-331 · removeDatabaseValueOnConnection L333-356 · removeDatabaseValuesInRangeOnConnection L358-402 · saveQueryOnConnection L403-471 · readDatabaseValue L473-475 · writeDatabaseValue L477-486 · removeDatabaseValue L488-492 · removeDatabaseValuesInRange L494-502 · threadCacheKey L504-506 · queryCacheKey L508-510 · queryBatchKey L512-514 · vcsRefsCacheKey L516-518 · CatalogBackend L534-541 · makeCatalogBackend L543-578 · CatalogStore L580-588 · makeCatalogStore L590-656 · makeBrowserPullRequestRoutingPermissions L665-759 · layer L776-1205
-- `threadTriageOutboxStore.ts` (34) — In localStorage, so tabs share it and clearing the environment cache keeps unsynced changes.
-  browserThreadTriageOutboxStore L12-33
+- `storage.ts` (1308)
+  catalogError L131-136 · catalogFailure L138-148 · persistenceError L183-188 · DatabaseHandle L234-237 · withDatabase L277-300 · readDatabaseValueOnConnection L302-316 · writeDatabaseValueOnConnection L318-341 · replaceDatabaseValueOnConnection L342-370 · removeDatabaseValueOnConnection L372-391 · removeDatabaseValuesInRangeOnConnection L393-429 · saveQueryOnConnection L430-494 · readDatabaseValue L496-498 · writeDatabaseValue L500-509 · removeDatabaseValue L511-515 · removeDatabaseValuesInRange L517-525 · threadCacheKey L551-553 · queryCacheKey L555-557 · queryBatchKey L559-561 · vcsRefsCacheKey L563-565 · CatalogBackend L581-588 · makeCatalogBackend L590-624 · CatalogStore L626-634 · makeCatalogStore L636-702 · makeBrowserPullRequestRoutingPermissions L711-805 · layer L822-1307
+- `threadTriageOutboxStore.ts` (64) — Plain HTTP LAN tabs lack Web Locks. IndexedDB serializes readwrite transactions on one store.
+  withOutboxLock L11-40 · browserThreadTriageOutboxStore L41-63
 - `useDesktopLocalBootstraps.ts` (27) — The bridge exposes no change event, so this re-reads on an interval while
   useDesktopLocalBootstraps L24-26

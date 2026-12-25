@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-testing/src/
-- `TestSourceControlHost.ts` (209)
-  TestSourceControlHostOptions L20-24 · TestSourceControlHostSettings L26-29 · Git L31 · layer L52-75 · processOutput L77-89 · layerWithRealGit L177-208
+- `TestSourceControlHost.ts` (211)
+  TestSourceControlHostOptions L20-24 · TestSourceControlHostSettings L26-29 · Git L31 · layer L52-77 · processOutput L79-91 · layerWithRealGit L179-210
 - `fakeSourceControlDriver.ts` (134)
   fakePullRequestProvider L30-73 · SourceControlProviderService L75 · fakeSourceControlProvider L81-98 · fakeDiscovery L99-111 · FakeSourceControlDriverOptions L113-121 · fakeSourceControlDriverInstance L122-133

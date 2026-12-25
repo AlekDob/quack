@@ -10,7 +10,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ArchivedThreadsRouteScreen L20-104
 - `ArchivedThreadsScreen.tsx` (464)
   ArchivedThreadsHeaderEnvironment L38-41 · ArchivedThreadsHeader L43-122 · ArchivedThreadListItem L124-140 · ProjectGroupLabel L142-177 · ArchivedThreadRow L179-275 · ArchiveError L277-290 · ArchivedThreadsScreen L292-463
-- `archivedThreadList.ts` (119)
-  ArchivedThreadSortOrder L21 · ArchivedThreadGroup L23-27 · archiveTimestamp L29-32 · matchesQuery L34-36 · buildArchivedThreadGroups L38-118
+- `archivedThreadList.ts` (120)
+  ArchivedThreadSortOrder L22 · ArchivedThreadGroup L24-28 · archiveTimestamp L30-33 · matchesQuery L35-37 · buildArchivedThreadGroups L39-119
 - `useArchivedThreadSnapshots.ts` (54)
   archivedSnapshotAtom L15-20 · refreshArchivedThreadsForEnvironment L31-33 · useArchivedThreadSnapshots L35-53

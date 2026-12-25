@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/benchmarks/
 - `reactivityAndCache.test.ts` (636)
   ClientEfficiencyMetric L46-52 · renderMarkdownReport L82-97
-- `routingAndFailover.test.ts` (761)
-  RoutingBenchmarkMetric L10-16 · formatValue L37-39 · renderMarkdownReport L41-59
-- `wireEfficiency.test.ts` (1141) — oxlint-disable effecttsgo/node-builtin-import -- Writes optional benchmark reports and JSON artifacts in Node.
-  ClientWireEfficiencyMetric L73-79 · ClientWireEfficiencyResult L81-84 · utf8Bytes L144-146 · formatMetricValue L148-153 · formatClientWireReportMarkdown L155-170 · emitClientWireReport L172-187 · makeRichCommandProjection L419-604
+- `routingAndFailover.test.ts` (834)
+  RoutingBenchmarkMetric L10-16 · formatValue L38-40 · renderMarkdownReport L42-60
+- `wireEfficiency.test.ts` (1222) — oxlint-disable effecttsgo/node-builtin-import -- Writes optional benchmark reports and JSON artifacts in Node.
+  ClientWireEfficiencyMetric L75-81 · ClientWireEfficiencyResult L83-86 · utf8Bytes L148-150 · formatMetricValue L152-157 · formatClientWireReportMarkdown L159-174 · emitClientWireReport L176-191 · makeRichCommandProjection L423-608

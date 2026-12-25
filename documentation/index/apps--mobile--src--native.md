@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AndroidHingeObserver L3-7
 - `CodeBlockFrame.tsx` (99) — The native code block's border and header, for a fence drawn in React once it closes.
   CodeBlockFrame L12-53 · CodeBlockHeaderButton L54-80
-- `EnrichedMarkdownText.tsx` (560)
-  enrichedStyle L46-185 · codeBlockElement L186-233 · MobileEnrichedMarkdownText L235-552 · MarkdownMenuAnchor L554-559
+- `EnrichedMarkdownText.tsx` (547)
+  enrichedStyle L39-178 · codeBlockElement L179-226 · MobileEnrichedMarkdownText L228-539 · MarkdownMenuAnchor L541-546
 - `HighlightedCodeBlock.tsx` (145)
   HighlightedCodeBlock L45-144
 - `MermaidCodeBlock.tsx` (306)
@@ -36,23 +36,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NATIVE_WORKSPACE_COLUMNS_SUPPORTED L13-16 · nativeWorkspaceColumnsSupportedFor L17-22 · useNativeWorkspaceColumnsReady L24-34 · useNativeWorkspaceColumnsSupported L36-38
 - `NativeWorkspaceColumns.tsx` (18) — oxlint-disable-next-line t3code/no-hookless-use-function -- Non-iOS stub of a hook; the .ios.tsx file calls ho
   NATIVE_WORKSPACE_COLUMNS_SUPPORTED L2 · NATIVE_METRICS_TIMEOUT_MS L3 · nativeWorkspaceColumnsSupportedFor L5-9 · useNativeWorkspaceColumnsReady L10-14 · useNativeWorkspaceColumnsSupported L15-17
-- `ProjectChipIconImages.tsx` (163)
-  PendingTile L14-20 · projectGlyphKey L26-30 · decodeGlyphKey L32-35 · rasterize L37-51 · finish L53-61 · notify L63-65 · subscribe L67-70 · ProjectGlyphRasterizeError L72-79 · projectGlyphImageAtom L81-88 · ProjectChipIconRasterizer L90-93 · captureTile L95-104 · GlyphCapture L106-134 · MonogramTile L136-162
+- `ProjectChipIconImages.tsx` (223)
+  TileSource L27-29 · TileContent L30 · PendingTile L32-36 · rasterize L42-64 · notify L66-68 · subscribe L70-73 · ProjectIconRasterizeError L75-78 · svgTile L82-97 · readProjectChipImage L107-117 · ProjectChipIconRasterizer L119-129 · TileErrorBoundary L130-147 · captureTile L149-158 · GlyphCapture L160-184 · GlyphTile L186-194 · MonogramTile L196-222
 - `SelectableMarkdownText.tsx` (82)
   SelectableMarkdownText L25-81
-- `SelectableMarkdownText.types.ts` (120)
-  NativeMarkdownTextStyle L1-23 · SelectableMarkdownSkill L25-29 · SelectableMarkdownModel L31-37 · MarkdownImageRequest L39-45 · MarkdownImageRenderer L46 · MarkdownImageSourceResolver L48-53 · MarkdownFileContextMenuAction L55-59 · MarkdownFileContextMenu L61-64 · MarkdownLinkCustomization L66-72 · SelectableMarkdownTextProps L74-119
-- `StackHeader.tsx` (259)
-  AppNativeStackNavigationOptions L23-38 · useNativeStackNavigation L40-43 · normalizeScreenOptions L45-69 · isReactObject L70-72 · identitySignature L77-87 · optionsSignature L89-129 · stabilizeOptionFunctions L131-172 · useScreenOptionsWriter L173-184 · NativeStackScreenOptions L186-258
+- `SelectableMarkdownText.types.ts` (123)
+  NativeMarkdownTextStyle L1-23 · SelectableMarkdownSkill L25-29 · SelectableMarkdownModel L31-37 · MarkdownImageRequest L39-45 · MarkdownImageRenderer L46 · MarkdownImageSourceResolver L48-53 · MarkdownFileContextMenuAction L55-59 · MarkdownFileContextMenu L61-64 · MarkdownLinkCustomization L66-72 · SelectableMarkdownTextProps L74-122
+- `StackHeader.tsx` (263)
+  AppNativeStackNavigationOptions L24-40 · useNativeStackNavigation L42-45 · normalizeScreenOptions L47-71 · isReactObject L72-74 · identitySignature L79-89 · optionsSignature L91-131 · stabilizeOptionFunctions L133-169 · ScreenOptions L171-178 · useScreenOptionsWriter L179-188 · NativeStackScreenOptions L190-262
 - `T3ComposerEditor.android.tsx` (7)
-- `T3ComposerEditor.ios.tsx` (450)
-  NativeEditorEvent L52-57 · NativeSelectionEvent L59-64 · NativePasteImagesEvent L66-68 · NativePasteImagesPendingEvent L70 · NativePasteTextEvent L72-78 · NativeComposerEditorRef L80-91 · NativeComposerEditorProps L93-132 · settleViewCommand L139-141 · ComposerEditor L143-449
-- `T3ComposerEditor.native.tsx` (442)
-  NativeEditorEvent L53-57 · NativeSelectionEvent L59-63 · NativePasteImagesEvent L65-67 · NativePasteTextEvent L69-74 · NativeComposerEditorRef L76-80 · NativeComposerEditorProps L82-120 · settleViewCommand L127-129 · ComposerEditor L131-441
+- `T3ComposerEditor.ios.tsx` (457)
+  NativeEditorEvent L52-58 · NativePasteImagesEvent L60-63 · NativePasteImagesPendingEvent L65-68 · NativePasteTextEvent L70-72 · NativeComposerEditorRef L74-83 · NativeComposerEditorProps L85-124 · settleViewCommand L131-133 · ComposerEditor L135-456
+- `T3ComposerEditor.native.tsx` (416)
+  NativeEditorEvent L45-50 · NativePasteImagesEvent L52-54 · NativePasteTextEvent L56-58 · NativeComposerEditorRef L60-67 · NativeComposerEditorProps L69-107 · settleViewCommand L114-116 · ComposerEditor L118-415
 - `T3ComposerEditor.tsx` (78)
   ComposerEditor L10-77
-- `T3ComposerEditor.types.ts` (99)
-  ComposerEditorSelection L10-13 · ComposerTextPaste L15-20 · ComposerEditorHandle L22-28 · ComposerEditorProps L30-98
+- `T3ComposerEditor.types.ts` (107)
+  ComposerEditorSelection L10-13 · ComposerTextPaste L15-20 · ComposerEditorHandle L22-28 · ComposerEditorProps L30-106
 - `T3KeyboardCommands.native.tsx` (32)
   NativeKeyboardCommandsProps L7-12 · T3KeyboardCommands L16-31
 - `T3KeyboardCommands.tsx` (14)
@@ -60,8 +60,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ThemedScreenStack.tsx` (9)
   NativeScreen L4 · NativeHeader L5-8
 - `V5StackHeader.ios.test.tsx` (77)
-- `V5StackHeader.ios.tsx` (381)
-  HeaderItem L31 · ToolbarItem L32-35 · Options L36-44 · MenuElementInput L46-48 · MenuInput L49 · convertIcon L51-62 · convertMenu L64-101 · convertItems L103-151 · V5StackHeader L153-380
+- `V5StackHeader.ios.tsx` (384)
+  HeaderItem L31 · ToolbarItem L32-35 · Options L36-45 · MenuElementInput L47-49 · MenuInput L50 · convertIcon L52-63 · convertMenu L65-102 · convertItems L104-152 · V5StackHeader L154-383
 - `androidLaunchIntent.ts` (25) — Consumes the current Android activity's cold-start navigation intent once so an
   AndroidLaunchIntentControls L4-6 · consumeAndroidLaunchIntent L18-24
 - `codeBlockMarkdown.test.ts` (26)
@@ -70,10 +70,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `composerEditorRevision.test.ts` (109)
 - `composerEditorRevision.ts` (116)
   ComposerNativeEventSnapshot L1-5 · ComposerEditorSelection L7-10 · acknowledgeComposerNativeEvent L12-27 · resolveComposerControlledEventCount L29-54 · snapshotSelectionMatches L55-61 · isComposerNativeEcho L63-86 · assumeComposerControlledState L87-96 · pruneAcknowledgedComposerNativeEvents L98-115
-- `createV5StackNavigator.ios.test.tsx` (117)
-  ScreenProps L7 · fire L41-48 · renderThreadStack L50-116
-- `createV5StackNavigator.ios.tsx` (386)
-  V5StackViewProps L42 · modalEnvelopeOptions L44-58 · V5CardStackView L59-283 · V5StackView L285-325 · V5Navigator L327-368 · V5StackNavigator L370-372 · V5TypeBag L374-377 · createV5StackNavigator L378-385
+- `createV5StackNavigator.ios.test.tsx` (186)
+  ScreenProps L7 · fire L43-57 · renderThreadStack L59-185
+- `createV5StackNavigator.ios.tsx` (395)
+  V5StackViewProps L42 · modalEnvelopeOptions L44-58 · V5CardStackView L59-292 · V5StackView L294-334 · V5Navigator L336-377 · V5StackNavigator L379-381 · V5TypeBag L383-386 · createV5StackNavigator L387-394
 - `createV5StackNavigator.tsx` (2)
 - `glass-header-options.ts` (27) — A transparent bar that content scrolls under, with UIKit's scroll-edge blur where it has one.
   AppScreenOptions L7-12 · GLASS_HEADER_OPTIONS L13-26
@@ -98,33 +98,35 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   writeCopiedSelectionComposerContext L13-34
 - `sheet-surface.ts` (7) — Duo moves the status bar above the sheet only at the maximum native detent.
   formSheetDetents L3-6
+- `textCompression.ts` (17) — Imported lazily: loading `expo` at module scope breaks Node tests that import the cache.
+  NativeTextCompression L1-6 · compressText L10-12 · decompressText L13-16
 - `use-native-mail-search-toolbar.ts` (13)
   useNativeMailSearchToolbar L4-12
 - `useComposerModelTokens.ts` (27) — Render-phase state, like the editors' inline tokens, so an abandoned render leaves no chip behind.
   useComposerModelTokens L7-26
-- `useEnrichedLinkVariants.ts` (211)
-  chipCustomization L32-41 · enrichedContextLinkCustomization L43-50 · enrichedThreadLinkCustomization L52-54 · withChipIcon L56-67 · presentation L69-118 · useEnrichedLinkVariants L120-210
-- `useMarkdownImageSource.ts` (77)
-  useMarkdownImageSource L17-76
-- `useOpenPullRequest.ts` (147)
-  takeLatestPress L23-26 · PullRequestContext L28-30 · useNavigateToPullRequest L31-111 · useOpenPullRequest L113-146
+- `useEnrichedLinkVariants.ts` (214)
+  chipCustomization L32-41 · enrichedContextLinkCustomization L43-50 · enrichedThreadLinkCustomization L52-54 · withChipIcon L56-67 · presentation L69-118 · useEnrichedLinkVariants L120-213
+- `useMarkdownImageSource.ts` (79)
+  useMarkdownImageSource L18-78
+- `useOpenPullRequest.ts` (148)
+  takeLatestPress L23-26 · PullRequestContext L28-30 · useNavigateToPullRequest L31-112 · useOpenPullRequest L114-147
 - `useRetryingImageSource.test.tsx` (48)
   Probe L9-47
 - `useRetryingImageSource.ts` (45) — Enriched asks about each image once and reads `resolveImageSource` like an
   useRetryingImageSource L11-44
-- `v5-workspace-context.tsx` (56) — Each workspace tab slot renders the same routes, so header options a screen sets are kept per
-  NativeWorkspaceModeContext L6-11 · WorkspaceSlotOptions L12-15 · WorkspaceSlotOptionsContext L16-18 · slotScreenOptions L19-28 · NativeWorkspaceTabActivityContext L29-41 · WorkspaceColumnMetricsContext L42-45 · NativePrimaryColumnContext L46-51 · NativeWorkspaceInspectorContext L52-55
+- `v5-workspace-context.tsx` (57) — Each workspace tab slot renders the same routes, so header options a screen sets are kept per
+  NativeWorkspaceModeContext L6-11 · WorkspaceSlotOptions L12-15 · WorkspaceSlotOptionsContext L16-18 · slotScreenOptions L19-28 · NativeWorkspaceTabActivityContext L29-41 · WorkspaceColumnMetricsContext L42-45 · NativePrimaryColumnContext L46-51 · NativeWorkspaceInspectorContext L52-56
 - `voiceRecorder.android.ts` (9)
   createVoiceRecorder L4-8
 - `voiceRecorder.ts` (8)
   createVoiceRecorder L3-7
 - `voiceTranscription.android.test.ts` (96)
-- `voiceTranscription.android.ts` (116)
-  PreparedGoogleTranscription L14 · GoogleTranscriptionModule L16-23 · createLiveVoiceRecorder L45-49 · getLocalVoiceTranscriber L51-77 · runOperation L79-115
-- `voiceTranscription.ios.test.ts` (180) — iOS exposes the user's ordered Language & Region list through NSUserDefaults.
-  useLanguages L28-37 · transcribeOnce L38-49 · createDictation L50-179
-- `voiceTranscription.ios.ts` (162)
-  AppleSpeechModule L15-19 · getPreferredLocales L25-33 · wrapError L35-45 · getLocalVoiceTranscriber L47-52 · prepareVoiceTranscription L54-100 · prepareLocales L102-118 · prepareLocale L120-144 · transcribeVoiceRecording L146-161
+- `voiceTranscription.android.ts` (115)
+  PreparedGoogleTranscription L14 · GoogleTranscriptionModule L16-23 · createLiveVoiceRecorder L45-49 · getLocalVoiceTranscriber L51-77 · runOperation L79-114
+- `voiceTranscription.ios.test.ts` (186)
+  useLanguages L28-37 · transcribeOnce L38-49 · createDictation L50-185
+- `voiceTranscription.ios.ts` (152)
+  AppleSpeechModule L14-18 · wrapError L23-33 · getLocalVoiceTranscriber L35-42 · prepareVoiceTranscription L44-90 · prepareLocales L92-108 · prepareLocale L110-134 · transcribeVoiceRecording L136-151
 - `voiceTranscription.ts` (6)
   getLocalVoiceTranscriber L3-5
 - `window-hinge-context.ts` (6) — A creased vertical hinge in window coordinates, for overlays placed in window space.

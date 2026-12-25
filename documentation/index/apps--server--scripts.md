@@ -6,15 +6,13 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/scripts/
-- `acp-mock-agent.ts` (2190) — oxlint-disable effecttsgo/node-builtin-import
-  writeJsonRpcNotification L159-169 · configOptions L171-379 · modelConfigOptionsFor L381-391 · availableModels L393-408 · modeState L445-452 · modelState L472-483
+- `acp-mock-agent.test.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- spawns the standalone mock agent script to check how it exits
+- `acp-mock-agent.ts` (760) — oxlint-disable effecttsgo/node-builtin-import
+  writeJsonRpcNotification L63-73 · configOptions L75-154 · modeState L185-192 · modelState L212-223
 - `acp-replay-agent.ts` (330) — oxlint-disable effecttsgo/node-builtin-import
   ReplayEntry L6-12 · ReplayTranscript L14-17 · LogicalFrame L19-25 · JsonRpcMessage L27-35 · resumedCursor L58-72 · writeStatus L83-96 · stableStringify L98-110 · expandExpectedString L112-114 · matchesExpected L116-149 · stopWithFailure L151-165 · send L167-169 · pendingClientRequestId L171-176 · logicalIncoming L178-198 · materializeInbound L200-207 · inboundMessage L209-247 · flushInbound L248-280 · handleMessage L282-312
-- `acp-thread-spawn-helper.c` (38)
-- `acpMockCancellationState.ts` (4)
-  beginAcpMockPrompt L1-3
-- `claudeReplayRecordingConfig.ts` (30)
-  ClaudeRecordingQueryMode L1-10 · validateClaudeReplayRecordingSelection L12-29
+- `claudeReplayRecordingConfig.ts` (27)
+  ClaudeRecordingQueryMode L1-7 · validateClaudeReplayRecordingSelection L9-26
 - `cli.ts` (221)
 - `cliErrors.ts` (73)
   ServerCliCommandExitError L3-15 · ServerCliDevelopmentIconSourceMissingError L17-26 · ServerCliDevelopmentIconTargetMissingError L28-37 · ServerCliBuildAssetMissingError L39-48 · ServerCliExecutableImportError L50-60 · ServerCliBootstrapTooLargeError L62-72
@@ -22,34 +20,33 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CodexReplayRecordingMachine L10-14 · withWorkspacePlaceholder L16-29 · withoutMachineIdentity L31-56 · codexReplayRecordingOutputRecords L58-74
 - `cursorReplayRecordingWorkspace.ts` (30)
   cursorReplayPromptsForWorkspace L5-18 · shouldSeedCursorReplayWorkspace L20-25 · cursorReplayTranscriptCwd L27-29
-- `dev-replay-agent.ts` (393) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers
-  LogicalFrame L13-18 · ReplayEntry L20-24 · JsonRpcMessage L26-33 · ReplayTurn L35-39 · SCENARIOS L45-77 · isReplayedFrame L98-105 · parseReplayTurns L106-138 · streamChunks L139-148 · materialize L149-168 · permissionRejectedToolCallId L169-180 · runAgent L182-392
+- `dev-replay-agent.test.ts` (92)
+- `dev-replay-agent.ts` (522) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers
+  LogicalFrame L13-18 · ReplayEntry L20-24 · JsonRpcMessage L26-33 · ReplayFrame L35 · ReplayTurn L37-43 · SCENARIOS L49-82 · V2_SCENARIOS L83-90 · isReplayedFrame L119-128 · parseReplayTurns L129-169 · streamChunks L170-179 · materialize L185-209 · permissionRejectedToolCallId L210-221 · runAgent L223-521
 - `dev.ts` (132) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console, effecttsgo/global-date, effecttsgo/g
 - `fetch-expo-schema.ts` (55) — Refreshes `schema/expo.graphql` from Expo's API, which answers introspection
 - `migrate-dev-db.test.ts` (332)
 - `migrate-dev-db.ts` (845)
   MigrateDevDbNotInWorktreeError L26-33 · MigrateDevDbSharedHomeError L35-42 · MigrateDevDbSourceMissingError L44-53 · MigrateDevDbSourceIsDestinationError L55-64 · MigrateDevDbLegacySourceError L66-76 · MigrateDevDbServerRunningError L78-88 · MigrateDevDbDestinationBusyError L90-108 · MigrateDevDbPhaseError L110-121 · RunMigrateDevDbInput L123-128 · RunMigrateDevDbOptions L130-133 · KeptProject L135-138 · resumableThreadIds L350-367 · MigrateDevDbResumableWorkError L369-381 · dropResumableFamilies L382-470 · runMigrateDevDb L623-771 · migrateDevDbCommand L778-844
-- `probe-claude-fork-local-rollback-replay.ts` (359)
-  PromptQueue L41-78 · readArgValue L80-84 · dirname L86-93 · sanitizeValue L95-115 · stableOptions L117-134 · queryOptions L136-154 · recordTurn L156-194 · encodeTranscript L196-212
-- `record-claude-agent-sdk-replay-fixture.ts` (593)
-  readArgValue L328-332 · selectedQueryMode L334-355 · encodeTranscriptNdjson L381-390 · joinPath L392-394 · runFileSystem L396-398 · selectedPrompts L400-410 · runtimePolicyForRecording L422-441 · makeToolCallReadOnlyRecordingWorkspace L443-452 · assertWorkspacePathsAbsent L467-592
-- `record-codex-app-server-replay-fixture.ts` (1550)
-  ScenarioName L103 · TurnStartParams L104-106 · TurnStartInput L107 · TurnStartResponse L108 · SandboxPolicy L109 · ApprovalPolicy L110 · ReplayRun L112-121 · ReplayStep L123-156 · TurnReplayStep L157-160 · ReplayScenario L162-168 · Recorder L170-177 · readArgValue L179-183 · readArgValues L185-188 · defaultTranscriptUrl L190-195 · isRecord L197-199 · parseScenarios L201-236 · classifyJsonRpcPayload L238-255 · protocolMethod L257-259 · protocolId L261-266 · protocolResult L268-270 · inferCodexVersion L272-287 · turnInput L289-291 · getTurnId L293-295 · readOnlyFullAccessSandbox L297-302 · readOnlyRestrictedSandbox L304-309 · workspaceWriteSandbox L311-317 · granularApprovalPolicy L319-329 · scenarioModel L331-333 · planCollaborationMode L335-344 · scenarios L346-962 · +3 more
-- `record-cursor-agent-sdk-replay-fixture.ts` (225)
-  RecordingName L105 · encodeTranscriptNdjson L110-117
-- `record-fx-acp-replay-fixture.ts` (535) — Records an fx ACP replay transcript through the real orchestrator and FxAdapterV2.
-  JsonRpcMessage L49-55 · WireMessage L57-60 · readArgValues L62-65 · isRecord L67-69 · mapStrings L71-78 · makeWireTee L92-123 · frameLabel L125-129 · wireToEntries L131-182 · normalizeOutboundFrame L183-229 · normalizeInboundFrame L231-253 · collectSessionIds L255-271 · normalizeEntries L273-325
-- `record-kiro-acp-replay-fixture.ts` (618) — Records a Kiro ACP replay transcript through the real orchestrator and
-  JsonRpcMessage L60-66 · WireMessage L68-71 · readArgValues L73-76 · isRecord L78-80 · mapStrings L82-95 · makeWireTee L96-143 · frameLabel L145-151 · wireToEntries L152-215 · normalizeOutboundFrame L223-281 · normalizeInboundFrame L282-323 · collectSessionIds L328-342 · normalizeEntries L344-405
+- `record-claude-agent-sdk-replay-fixture.ts` (553)
+  readArgValue L296-300 · selectedQueryMode L302-320 · encodeTranscriptNdjson L341-350 · joinPath L352-354 · runFileSystem L356-358 · selectedPrompts L360-370 · runtimePolicyForRecording L382-401 · makeToolCallReadOnlyRecordingWorkspace L403-412 · assertWorkspacePathsAbsent L427-552
+- `record-codex-app-server-replay-fixture.ts` (1432)
+  ScenarioName L96 · TurnStartParams L97-99 · TurnStartInput L100 · TurnStartResponse L101 · SandboxPolicy L102 · ApprovalPolicy L103 · ReplayRun L105-114 · ReplayStep L116-142 · TurnReplayStep L143 · ReplayScenario L145-151 · Recorder L153-160 · readArgValue L162-166 · readArgValues L168-171 · defaultTranscriptUrl L173-175 · isRecord L177-179 · parseScenarios L181-216 · classifyJsonRpcPayload L218-235 · protocolMethod L237-239 · protocolId L241-246 · protocolResult L248-250 · inferCodexVersion L252-267 · turnInput L269-271 · getTurnId L273-275 · readOnlyFullAccessSandbox L277-282 · readOnlyRestrictedSandbox L284-289 · workspaceWriteSandbox L291-297 · granularApprovalPolicy L299-309 · scenarioModel L311-313 · planCollaborationMode L315-324 · scenarios L326-877 · +3 more
+- `record-cursor-agent-sdk-replay-fixture.ts` (223)
+  RecordingName L103 · encodeTranscriptNdjson L108-115
+- `record-fx-acp-replay-fixture.ts` (536) — Records an fx ACP replay transcript through the real orchestrator and FxAdapter.
+  JsonRpcMessage L48-54 · WireMessage L56-59 · readArgValues L61-64 · isRecord L66-68 · mapStrings L70-77 · makeWireTee L91-122 · frameLabel L124-128 · wireToEntries L130-181 · normalizeOutboundFrame L182-235 · normalizeInboundFrame L237-259 · collectSessionIds L261-277 · normalizeEntries L279-330
+- `record-kiro-acp-replay-fixture.ts` (619) — Records a Kiro ACP replay transcript through the real orchestrator and
+  JsonRpcMessage L59-65 · WireMessage L67-70 · readArgValues L72-75 · isRecord L77-79 · mapStrings L81-94 · makeWireTee L95-142 · frameLabel L144-150 · wireToEntries L151-214 · normalizeOutboundFrame L222-287 · normalizeInboundFrame L288-329 · collectSessionIds L334-348 · normalizeEntries L350-410
 - `record-muse-msp-replay-fixture.ts` (307) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers -- the Muse SDK host is Promise-based:
   readArgValue L49-52 · isRecord L69-71 · normalizeEntries L73-95 · encodeTranscriptNdjson L99-108 · makeRecordingCreateHost L116-195
 - `record-pi-rpc-replay-fixture.ts` (319)
   readArgValue L44-47 · escapeRegExp L68-70 · isRecord L72-76 · normalizeEntries L77-172 · encodeTranscriptNdjson L176-185
 - `replayRecorderDeferredRegistry.ts` (44)
   ReplayRecorderDeferredRegistry L5-8 · makeReplayRecorderDeferredRegistry L10-43
-- `speech-catalog.test.ts` (111) — oxlint-disable effecttsgo/node-builtin-import -- compares the generated bundle directly with its checked-in by
-- `speech-catalog.ts` (140) — ASR architectures registered in transcribe.cpp v0.6.0's src/transcribe-arch.cpp.
-  generateSpeechCatalog L46-126 · renderSpeechCatalog L128-139
+- `speech-catalog.test.ts` (114) — oxlint-disable effecttsgo/node-builtin-import -- compares the generated bundle directly with its checked-in by
+- `speech-catalog.ts` (141) — ASR architectures registered in transcribe.cpp v0.6.0's src/transcribe-arch.cpp.
+  generateSpeechCatalog L47-127 · renderSpeechCatalog L129-140
 - `sync-speech-catalog.ts` (51) — oxlint-disable effecttsgo/node-builtin-import -- standalone catalog generation uses synchronous Node I/O.
 - `t3-sqlite-state.test.ts` (75)
 - `t3-sqlite-state.ts` (290)

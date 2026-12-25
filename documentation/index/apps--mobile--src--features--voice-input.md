@@ -6,36 +6,38 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/voice-input/
-- `ComposerDictationControl.tsx` (342)
-  CompactVoiceWaveform L74-94 · VoiceWaveform L96-135 · ComposerDictationLevelPill L141-161 · VoiceActionButton L163-223 · ComposerDictationError L224-281 · ComposerDictationButton L282-341
-- `GlobalVoiceInputControl.tsx` (166)
-  GlobalVoiceInputControl L21-40 · EdgeDictationPill L41-165
-- `VoiceInputProvider.tsx` (230)
-  keepScreenAwake L56-61 · deviceMicrophoneOrder L63-66 · localVoiceTranscriberAtom L67-73 · voiceInputAvailableAtom L96-108 · voiceInputAtom L109-209 · useGlobalVoiceInput L211-229
-- `environmentTranscriber.test.ts` (51)
-- `environmentTranscriber.ts` (63)
-  createEnvironmentTranscriber L11-62
+- `ComposerDictationControl.tsx` (344)
+  CompactVoiceWaveform L74-94 · VoiceWaveform L96-135 · ComposerDictationLevelPill L140-160 · VoiceActionButton L162-222 · ComposerDictationError L223-280 · ComposerDictationButton L281-343
+- `GlobalVoiceInputControl.tsx` (174)
+  GlobalVoiceInputControl L21-40 · EdgeDictationPill L41-173
+- `VoiceInputProvider.tsx` (270)
+  keepScreenAwake L59-64 · deviceMicrophoneOrder L66-72 · localVoiceTranscriberAtom L73-82 · rawAudioChoiceAtom L84-89 · voiceInputAvailableAtom L112-124 · voiceInputAtom L125-246 · useGlobalVoiceInput L248-269
+- `environmentTranscriber.test.ts` (79)
+- `environmentTranscriber.ts` (65)
+  createEnvironmentTranscriber L11-64
 - `lazyVoiceRecorder.test.ts` (67) — Like expo-audio on Android, preparing again requires a stop in between.
   Status L5 · State L6 · createNativeRecorder L8-66
 - `lazyVoiceRecorder.ts` (138)
   Subscription L9 · RecordingDestination L10 · VoiceRecordingInput L12-16 · NativeVoiceRecorder L18-32 · LazyVoiceRecorder L34-39 · createLazyVoiceRecorder L40-137
+- `rawAudio.ts` (109)
+  attachVoiceRecording L25-82 · createWavAttachment L84-108
 - `usePlaybackAudioPlayer.ts` (15) — Keep the native ref alive until any pending activation and release finish.
   usePlaybackAudioPlayer L5-14
-- `useVoiceInputController.ts` (145)
-  useVoiceInputController L20-144
+- `useVoiceInputController.ts` (170)
+  useVoiceInputController L20-169
 - `voiceDestination.test.ts` (233)
-- `voiceDestination.ts` (287)
-  voiceGrantAtom L42-46 · CloudDestination L50-51 · cloudVoiceDestination L52-60 · chooseVoiceDestination L62-79 · pendingCloudVoiceChoice L81-90 · hasEnvironmentVoiceCapture L95 · voiceConnectionAtom L114 · cloudVoiceConnectionAtom L115-117 · runSpeech L118-143 · voicePrewarmConnectionAtom L144-151 · prewarmVoiceDestination L152-158 · environmentTranscriber L160-227 · voiceSpeechStatusAtom L248-250 · cloudVoiceKeysAtom L251-253 · cloudVoiceModelsAtom L254-258 · voiceSpeechModelsAtom L259-262 · voiceSpeechBenchmarksAtom L263-267 · voiceRouteAtom L268-286
+- `voiceDestination.ts` (293)
+  voiceGrantAtom L43-47 · CloudDestination L51-52 · cloudVoiceDestination L53-61 · chooseVoiceDestination L63-80 · pendingCloudVoiceChoice L82-91 · hasEnvironmentVoiceCapture L96 · decodeRecording L98-105 · voiceConnectionAtom L124 · cloudVoiceConnectionAtom L125-127 · runSpeech L128-153 · voicePrewarmConnectionAtom L154-161 · prewarmVoiceDestination L162-168 · environmentTranscriber L170-233 · voiceSpeechStatusAtom L254-256 · cloudVoiceKeysAtom L257-259 · cloudVoiceModelsAtom L260-264 · voiceSpeechModelsAtom L265-268 · voiceSpeechBenchmarksAtom L269-273 · voiceRouteAtom L274-292
 - `voiceGrantStorage.ts` (43) — Both stores must name the same grant; clearing either one revokes it on the next launch.
   VoiceGrant L15 · readVoiceGrant L18-27 · writeVoiceGrant L29-42
 - `voiceInputMetering.ts` (14)
   VOICE_WAVEFORM_SAMPLE_COUNT L1 · normalizeVoiceInputDecibels L6-13
-- `voiceInputPresentation.ts` (52)
-  VoiceComposerPresentation L6-8 · resolveVoiceComposerPresentation L10-42 · resolvePendingDictationSend L43-51
-- `voiceInputSession.test.ts` (359)
-  createSession L28-358
-- `voiceInputSession.ts` (288)
-  VoiceInputTarget L19-26 · VoiceInputSnapshot L28-38 · VoiceRecordingSample L40-43 · VoiceInputSessionDependencies L45-56 · createVoiceInputTarget L58-77 · VoiceInputSession L78-283 · capturesAudio L285-287
+- `voiceInputPresentation.ts` (55)
+  VoiceComposerPresentation L6-8 · resolveVoiceComposerPresentation L10-45 · resolvePendingDictationSend L46-54
+- `voiceInputSession.test.ts` (487)
+  createSession L29-486
+- `voiceInputSession.ts` (369)
+  VoiceInputTarget L19-30 · VoiceInputSnapshot L32-43 · VoiceRecordingSample L45-48 · VoiceInputSessionDependencies L50-67 · createVoiceInputTarget L69-93 · VoiceInputSession L94-364 · capturesAudio L366-368
 - `voiceRecordingPermission.test.ts` (53)
   changeAppState L25-52
 - `voiceRecordingPermission.ts` (37) — Android's permission activity backgrounds the app; resume before preparing Google's model.

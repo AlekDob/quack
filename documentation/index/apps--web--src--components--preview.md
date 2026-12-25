@@ -10,12 +10,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AgentBrowserCursor L12-31 · AgentBrowserCursorEvent L33-56 · AgentCursorMark L58-94
 - `BrowserMockup.tsx` (24)
   BrowserMockup L3-23
-- `PreviewAnnotationSpeech.tsx` (199)
-  PreviewAnnotationSpeech L27-198
-- `PreviewChromeRow.tsx` (308)
-  Props L26-53 · PreviewChromeRow L57-307
-- `PreviewEmptyState.tsx` (107)
-  Props L14-21 · PreviewEmptyState L23-106
+- `PreviewAnnotationSpeech.tsx` (202)
+  PreviewAnnotationSpeech L29-201
+- `PreviewChromeRow.tsx` (311)
+  Props L26-53 · PreviewChromeRow L57-310
+- `PreviewEmptyState.tsx` (111)
+  Props L14-21 · PreviewEmptyState L23-110
 - `PreviewFaviconIcon.tsx` (60)
   FaviconImage L9-23 · FaviconImageAttempt L25-43 · PreviewFaviconIcon L45-59
 - `PreviewFindBar.tsx` (71)
@@ -26,22 +26,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewMoreMenuActions L32-43 · Props L45-56 · PreviewMoreMenu L80-209
 - `PreviewPanel.tsx` (64)
   Props L15-25 · PreviewPanel L27-63
-- `PreviewPanelShell.browser.test.tsx` (103)
-  Workspace L9-25 · openPanelFromComposer L26-102
+- `PreviewPanelShell.browser.test.tsx` (138)
+  Workspace L9-25 · openPanelFromComposer L26-137
 - `PreviewPanelShell.tsx` (247)
   PreviewPanelMode L21 · PreviewPanelShellProps L23-39 · PreviewPanelShell L41-47 · ResizablePreviewPanelShell L49-58 · returnFocus L59-72 · holdsPanelFocus L73-79 · PreviewPanelShellFrame L81-246
-- `PreviewRecentUrlCard.tsx` (54)
-  Props L10-15 · PreviewRecentUrlCard L17-53
+- `PreviewRecentUrlCard.tsx` (58)
+  Props L11-16 · PreviewRecentUrlCard L18-57
 - `PreviewUnreachable.tsx` (158)
   Props L8-14 · PreviewFileNotShown L16-57 · PreviewUnreachable L59-133 · ErrorIcon L135-149 · safeHost L151-157
-- `PreviewView.browser.test.tsx` (307)
-  view L215-227 · setup L228-306
-- `PreviewView.tsx` (1189)
-  SavedCaptureArtifact L123-127 · Props L129-138 · previewProfileName L140-148 · ServerTabFileNotShown L152-174 · focusPreviewWebview L176-180 · focusPreviewPage L182-192 · PreviewView L194-1188
+- `PreviewView.browser.test.tsx` (337)
+  view L229-241 · setup L242-336
+- `PreviewView.tsx` (1199)
+  SavedCaptureArtifact L125-129 · Props L131-140 · previewProfileName L142-150 · ServerTabFileNotShown L154-176 · focusPreviewWebview L178-182 · focusPreviewPage L184-194 · PreviewView L196-1198
 - `RightPanelResizeHandle.tsx` (34)
   Props L5-12 · RightPanelResizeHandle L14-33
-- `ThreadPreviewMiniPlayer.tsx` (597)
-  Props L75-78 · ThreadPreviewMiniPlayer L96-113 · BrowserMiniPlayer L115-264 · DeviceMiniPlayer L266-325 · MiniPlayerShell L326-596
+- `ThreadPreviewMiniPlayer.tsx` (617)
+  Props L77-80 · ThreadPreviewMiniPlayer L98-115 · BrowserMiniPlayer L117-281 · DeviceMiniPlayer L283-342 · MiniPlayerShell L343-616
 - `ThreadPreviewMiniPlayerHost.tsx` (30)
   preloadThreadPreviewMiniPlayer L14-16 · Props L18-21 · ThreadPreviewMiniPlayerHost L23-29
 - `ZoomIndicator.tsx` (49)
@@ -50,17 +50,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   addBrowserSurface L12-50
 - `agentBrowserCursorLogic.ts` (7)
   BrowserController L1 · agentBrowserCursorOpacity L3-6
-- `agentOpenedPreviews.test.ts` (975)
+- `agentOpenedPreviews.test.ts` (1017)
   setup L84-89
-- `agentOpenedPreviews.ts` (515)
-  revealServerTabs L47-68 · panelBrowserTabId L74-92 · followPreviewSessions L93-144 · freshlyRevealedServerTabs L145-157 · followThread L159-183 · trackUserDeviceOpen L204-216 · hasLiveSession L218-236 · applyDeviceSnapshot L237-298 · floatDeviceSurface L299-308 · floatBrowserSurface L309-319 · panelSurfaceMiniPlayerSource L320-330 · dockFloatingPreviewInPanel L331-343 · floatPanelSurfaceOnClose L344-359 · resetDeviceSessionBaselinesForTests L361-364 · shouldWatchEnvironmentDevices L366-375 · watchEnvironmentDevices L377-390 · startEnvironmentDeviceWatches L392-492 · startAgentOpenedPreviews L493-514
+- `agentOpenedPreviews.ts` (532)
+  revealServerTabs L49-78 · panelBrowserTabId L84-102 · followPreviewSessions L103-161 · freshlyRevealedServerTabs L162-174 · followThread L176-200 · trackUserDeviceOpen L221-233 · hasLiveSession L235-253 · applyDeviceSnapshot L254-315 · floatDeviceSurface L316-325 · floatBrowserSurface L326-336 · panelSurfaceMiniPlayerSource L337-347 · dockFloatingPreviewInPanel L348-360 · floatPanelSurfaceOnClose L361-376 · resetDeviceSessionBaselinesForTests L378-381 · shouldWatchEnvironmentDevices L383-392 · watchEnvironmentDevices L394-407 · startEnvironmentDeviceWatches L409-509 · startAgentOpenedPreviews L510-531
 - `closePreviewSession.test.ts` (142)
-- `closePreviewSession.ts` (59)
-  ClosePreviewSessionInput L19-27 · closePreviewSession L29-58
-- `errorCodeMessages.ts` (13) — Components pass `useMessages()` so the message follows a language switch.
-  describePreviewError L7-12
-- `fileExplorerLabel.ts` (31) — Components pass `useMessages()` so labels follow a language switch.
-  revealInFileExplorerLabel L7-12 · revealInFileExplorerLabelForOs L14-21 · revealInFileExplorerLabelForKind L23-30
+- `closePreviewSession.ts` (60)
+  ClosePreviewSessionInput L19-27 · closePreviewSession L29-59
+- `errorCodeMessages.ts` (16) — Components pass `useMessages()` so the message follows a language switch.
+  describePreviewError L7-15
+- `fileExplorerLabel.ts` (34) — Components pass `useMessages()` so labels follow a language switch.
+  revealInFileExplorerLabel L7-15 · revealInFileExplorerLabelForOs L17-24 · revealInFileExplorerLabelForKind L26-33
 - `openDiscoveredPort.ts` (33)
   openDiscoveredPort L14-32
 - `openPreviewSession.test.ts` (215)
@@ -77,15 +77,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `previewEmptyStateLogic.ts` (8)
   getConfiguredPreviewUrls L3-7
 - `previewMiniPlayerGesture.test.ts` (35)
-- `previewMiniPlayerGesture.ts` (94)
-  PreviewMiniPlayerGesture L12-23 · GesturePointer L25-30 · PreviewMiniPlayerGestureStep L32-38 · stepPreviewMiniPlayerGesture L39-76 · settlePreviewMiniPlayerResize L77-93
+- `previewMiniPlayerGesture.ts` (97)
+  PreviewMiniPlayerGesture L13-24 · GesturePointer L26-33 · PreviewMiniPlayerGestureStep L35-41 · stepPreviewMiniPlayerGesture L42-79 · settlePreviewMiniPlayerResize L80-96
 - `previewMiniPlayerLayout.test.ts` (102)
 - `previewMiniPlayerLayout.ts` (337) — The mini-player shell straddles this webview at 47 and 49: above --z-sheet, under dialogs (50).
   PREVIEW_MINI_PLAYER_EDGE_GAP L12 · PREVIEW_MINI_PLAYER_CORNER_RADIUS L13-14 · PREVIEW_MINI_PLAYER_WEBVIEW_Z_INDEX L15 · PREVIEW_MINI_PLAYER_MIN_SIZE L17 · PreviewMiniPlayerFrame L19 · resolvePreviewMiniPlayerSourceSize L21-32 · resolveDeviceMiniPlayerSourceSize L34-50 · resolveDeviceMiniPlayerCornerRadius L51-60 · HorizontalSpan L62-65 · PreviewMiniPlayerObstacles L67-70 · floorFor L81-90 · ceilingFor L92-95 · fitPreviewMiniPlayerWidth L113-126 · defaultPreviewMiniPlayerWidth L128-133 · clampPreviewMiniPlayerPosition L170-224 · resolvePreviewMiniPlayerFrame L225-271 · resizePreviewMiniPlayer L273-336
 - `showPreviewPopup.ts` (20)
   showPreviewPopup L7-19
-- `threadPreviewMiniPlayerState.ts` (134)
-  useStreamedSourceSize L33-39 · useHeldSourceSize L40-43 · streamedSourceKey L49-54 · miniPlayerDeviceViewId L55-59 · useBrowserMiniPlayerSource L61-100 · useThreadPreviewCanvasSource L101-133
+- `threadPreviewMiniPlayerState.ts` (137)
+  useStreamedSourceSize L34-40 · useHeldSourceSize L41-44 · streamedSourceKey L50-55 · miniPlayerDeviceViewId L56-60 · useBrowserMiniPlayerSource L62-101 · useThreadPreviewCanvasSource L102-136
 - `thumbButtons.ts` (20) — A thumb press would otherwise focus the URL bar, which then stops tracking the page.
   preventThumbButtonFocus L6-11 · takeThumbButtonNavigation L12-19
 - `useDiscoveredLocalServers.test.ts` (49)

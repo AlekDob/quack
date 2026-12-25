@@ -6,18 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/forge/
-- `ForgeListRow.tsx` (397)
-  themeRowStyles L87-100 · labelStyles L111-125 · avatarFallbackLayout L137-146 · PullRequestAvatar L147-165 · ForgeListRow L204-295 · Bar L297-307 · ForgeListRowSkeleton L308-336 · FORGE_LIST_SKELETON_ROWS L338-344 · ForgeListNotice L345-369 · ForgeListMoreRow L370-396
-- `ForgeMarkdown.tsx` (374)
-  findMarkdownReferenceDefinitions L44-63 · ForgeMediaContext L65 · useForgeMediaLocation L67-89 · useForgeMediaUrl L91-101 · ForgeInlineImage L103-180 · ForgeMediaAttachment L182-229 · collectGalleryItems L231-266 · ForgeMarkdown L267-373
-- `ForgeUI.tsx` (303) — One row of mutually exclusive filter chips.
-  FilterChips L14-39 · Badge L41-56 · StatePill L57-85 · LabelPills L86-125 · labelColor L127-132 · ListMessage L133-156 · TextButton L157-183 · CommentComposer L192-302
-- `ReactionPills.tsx` (126)
-  ReactionPills L38-125
-- `SavedViews.tsx` (128)
-  Identity L14 · SavedViewList L15 · persistViews L25-34 · SavedViewsChip L35-127
+- `ForgeListRow.tsx` (398)
+  themeRowStyles L87-100 · labelStyles L111-125 · avatarFallbackLayout L137-146 · PullRequestAvatar L147-165 · ForgeListRow L204-296 · Bar L298-308 · ForgeListRowSkeleton L309-337 · FORGE_LIST_SKELETON_ROWS L339-345 · ForgeListNotice L346-370 · ForgeListMoreRow L371-397
+- `ForgeMarkdown.tsx` (425)
+  findMarkdownReferenceDefinitions L56-75 · ForgeMediaContext L77 · ForgeChangeRequest L85-100 · useForgeMediaLocation L102-124 · useForgeMediaUrl L126-136 · ForgeInlineImage L138-215 · ForgeMediaAttachment L217-264 · collectGalleryItems L266-303 · ForgeMarkdown L304-424
+- `ForgeUI.tsx` (243) — Label names on a tinted pill; colors are the host's six-digit hex when it sends one.
+  LabelPills L15-54 · labelColor L56-61 · ListMessage L62-90 · TextButton L91-116 · CommentComposer L125-242
+- `ReactionPills.tsx` (110)
+  ReactionPills L36-109
+- `SavedViews.tsx` (132)
+  Identity L18 · SavedViewList L19 · persistViews L29-38 · SavedViewsChip L39-131
 - `forgeList.tsx` (48)
   ForgeList L11 · forgeListAtom L13 · selectForgeList L15-17 · useForgeListTitle L26-42 · ForgeListScreen L43-47
-- `forgeMediaSource.test.ts` (51)
-- `forgeMediaSource.ts` (65)
-  ForgeMediaLocation L10-14 · ForgeMediaSource L16-20 · forgeMediaSource L21-42 · forgeMediaUri L43-58 · forgeGalleryIndex L59-64
+- `forgeMediaSource.test.ts` (65)
+- `forgeMediaSource.ts` (67)
+  ForgeMediaLocation L11-15 · ForgeMediaSource L17-21 · forgeMediaSource L22-44 · forgeMediaUri L45-60 · forgeGalleryIndex L61-66

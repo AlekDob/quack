@@ -12,47 +12,48 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MCP_APPROVAL_SUBJECT_PREFIX L23 · PEER_LINK_PAIRING_SUBJECT_PREFIX L24 · AuthPairingLinkRecord L28-44 · AuthPairingLinkRecord L45 · CreateAuthPairingLinkInput L47-58 · CreateAuthPairingLinkInput L59 · ConsumeAuthPairingLinkInput L61-70 · ConsumeAuthPairingLinkInput L71 · ListActiveAuthPairingLinksInput L73-75 · ListActiveAuthPairingLinksInput L76 · RevokeAuthPairingLinkInput L78-81 · RevokeAuthPairingLinkInput L82 · GetAuthPairingLinkByCredentialInput L84-86 · GetAuthPairingLinkByCredentialInput L87 · GetActiveAuthPairingLinkByIdInput L89-92 · GetActiveAuthPairingLinkByIdInput L93 · FindPendingConnectPairingLinkInput L95-98 · FindPendingConnectPairingLinkInput L99-104 · RevokeUnspentByProofKeyInput L105-110 · RevokeUnspentByProofKeyInput L111 · RecordConnectRequestClientInput L113-116 · RecordConnectRequestClientInput L117 · AuthPairingLinkRepository L138-171 · toPersistenceSqlOrDecodeError L173-188 · make L189-637 · layer L639
 - `AuthSessions.ts` (605)
   AuthSessionClientMetadataRecord L24-31 · AuthSessionClientMetadataRecord L32 · AuthSessionRecord L34-44 · AuthSessionRecord L45 · CreateAuthSessionInput L47-56 · CreateAuthSessionInput L57 · CreateReplacingActiveAuthSessionInput L59-63 · CreateReplacingActiveAuthSessionInput L64-65 · GetAuthSessionByIdInput L67-69 · GetAuthSessionByIdInput L70 · ListActiveAuthSessionsInput L72-75 · ListActiveAuthSessionsInput L76 · RevokeAuthSessionInput L78-81 · RevokeAuthSessionInput L82 · ExtendAuthSessionInput L84-90 · ExtendAuthSessionInput L91 · RevokeOtherAuthSessionsInput L93-96 · RevokeOtherAuthSessionsInput L97 · RevokeAuthSessionsByProofKeyInput L99-102 · RevokeAuthSessionsByProofKeyInput L103 · SetAuthSessionLastConnectedAtInput L105-108 · SetAuthSessionLastConnectedAtInput L109 · AuthSessionRepository L111-149 · toAuthSessionRecord L187-206 · toPersistenceSqlOrDecodeError L208-223 · make L224-602 · layer L604
-- `DatabaseMaintenance.test.ts` (366)
-- `DatabaseMaintenance.ts` (593) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect has no free-space query.
-  DatabaseMissingError L27-34 · DatabaseInUseError L36-51 · DatabaseInspectError L53-60 · DatabaseCompactError L62-69 · DatabaseRepairChangedError L71-78 · DatabaseRepairExpiredError L80-87 · LegacyDatabaseRemoveError L89-96 · LegacyDatabaseHasUnmigratedRecordsError L98-107 · formatDatabaseBytes L108-116 · DiskSpaceCheckError L118-125 · DatabaseInsufficientSpaceError L127-139 · LegacyOnlyRecords L141 · RepairTarget L143-146 · ReclaimRequest L148-154 · ReclaimOnExit L155-158 · DatabaseCompactStep L160 · DatabaseMaintenance L162-210 · readStorage L223-238 · sameDatabase L252-264 · layer L460 · reclaimFailurePath L462-463 · RepairPaths L465 · withReclaimOnExit L509-523 · checkReclaimSpace L560-592
+- `DatabaseMaintenance.test.ts` (371)
+- `DatabaseMaintenance.ts` (613) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect has no free-space query.
+  DatabaseMissingError L27-34 · DatabaseInUseError L36-51 · DatabaseInspectError L53-60 · DatabaseCompactError L62-69 · DatabaseRepairChangedError L71-78 · DatabaseRepairExpiredError L80-87 · LegacyDatabaseRemoveError L89-96 · LegacyDatabaseHasUnmigratedRecordsError L98-107 · formatDatabaseBytes L108-116 · DiskSpaceCheckError L118-125 · DatabaseInsufficientSpaceError L127-139 · LegacyOnlyRecords L141 · RepairTarget L143-146 · ReclaimRequest L148-154 · ReclaimOnExit L155-158 · DatabaseCompactStep L160 · DatabaseMaintenance L162-210 · readStorage L223-238 · sameDatabase L252-258 · layer L480 · reclaimFailurePath L482-483 · RepairPaths L485 · withReclaimOnExit L529-543 · checkReclaimSpace L580-612
 - `DatabaseMigrationProgress.ts` (16)
   DatabaseMigrationProgress L7-10 · layer L12-15
-- `DatabaseStorage.test.ts` (161)
-- `DatabaseStorage.ts` (275)
-  DatabaseStorage L28-40 · ServerRestart L41-44 · layer L274
+- `DatabaseStorage.test.ts` (164)
+- `DatabaseStorage.ts` (305)
+  DatabaseStorage L32-44 · ServerRestart L45-48 · layer L304
 - `Errors.test.ts` (57)
-- `Errors.ts` (122)
-  summarizeSchemaIssue L5-17 · PersistenceErrorCorrelation L19-24 · PersistenceErrorCorrelation L25 · PersistenceSqlError L27-41 · PersistenceDecodeError L43-68 · sqliteCondition L70-86 · describeSqlCause L87-90 · toPersistenceSqlError L92-101 · toPersistenceDecodeError L103-106 · OrchestrationEventStoreError L108 · OrchestrationCommandReceiptRepositoryError L110-112 · ProviderSessionRuntimeRepositoryError L114 · AuthPairingLinkRepositoryError L115 · AuthSessionRepositoryError L116 · PullRequestFilesViewedRepositoryError L117 · IssueTrackerBindingsRepositoryError L118 · PullRequestReviewGuideRepositoryError L119 · ProjectionRepositoryError L121
+- `Errors.ts` (123)
+  summarizeSchemaIssue L5-17 · PersistenceErrorCorrelation L19-24 · PersistenceErrorCorrelation L25 · PersistenceSqlError L27-41 · PersistenceDecodeError L43-68 · sqliteCondition L70-86 · describeSqlCause L87-90 · toPersistenceSqlError L92-101 · toPersistenceDecodeError L103-106 · OrchestrationEventStoreError L108 · OrchestrationCommandReceiptRepositoryError L110-112 · ProviderSessionRuntimeRepositoryError L114 · AuthPairingLinkRepositoryError L115 · AuthSessionRepositoryError L116 · PullRequestFilesViewedRepositoryError L117 · IssueTrackerBindingsRepositoryError L118 · PullRequestReviewGuideRepositoryError L119 · HomeWidgetRepositoryError L120 · ProjectionRepositoryError L122
 - `IssueTrackerBindings.ts` (191)
   IssueTrackerBindingsRepository L37-76 · toSqlOrDecodeError L80-85 · layer L190
-- `Migrations.test.ts` (223)
-- `Migrations.ts` (438)
-  migrationManifest L296 · BUILD_MIGRATION_HEAD L309 · MigrationRow L310-313 · checkMigrationHistory L314-348 · checkMigrations L350-373 · isDatabaseBusy L375-378 · checkDatabaseFile L379-386 · RunMigrationsOptions L390-392 · runMigrations L394-437
+- `Migrations.test.ts` (280)
+- `Migrations.ts` (742)
+  migrationManifest L516-518 · LATEST_DEADLINE_BREAKING_MIGRATION_ID L527-529 · migrationPrefetchBytes L530-533 · BUILD_MIGRATION_HEAD L594 · MigrationRow L595-598 · checkMigrationHistory L599-633 · checkMigrations L635-658 · isDatabaseBusy L660-663 · checkDatabaseFile L664-681 · RunMigrationsOptions L685-687 · runMigrations L689-741
 - `OrchestrationCommandReceipts.ts` (170)
   OrchestrationCommandReceipt L16-25 · OrchestrationCommandReceipt L26 · GetByCommandIdInput L28-30 · GetByCommandIdInput L31 · OrchestrationCommandReceiptRepository L33-51 · layer L166-169
 - `OrchestrationEventStore.sequence.test.ts` (208)
   eventRow L20-54
 - `OrchestrationEventStore.test.ts` (446)
-- `OrchestrationEventStore.ts` (814)
-  EVENT_LOG_PRUNED_THROUGH L39 · EVENT_LOG_PRUNE_MARK L40 · UnsequencedProjectEvent L42-46 · OrchestrationEventStore L48-132 · ApplicationEventRow L174-187 · metadataForV2Event L208-221 · rowToApplicationStoredEvent L265-269 · inferActorKind L286-304 · toPersistenceSqlOrDecodeError L306-311 · layer L813
-- `ProviderSessionRuntime.ts` (443)
-  ProviderSessionRuntime L30-40 · ProviderSessionRuntime L41 · GetProviderSessionRuntimeInput L43 · GetProviderSessionRuntimeInput L44 · DeleteProviderSessionRuntimeInput L46 · DeleteProviderSessionRuntimeInput L47 · RecordImportedTranscriptInput L49-52 · RecordImportedTranscriptInput L53 · ProviderSessionRuntimeUpsertOptions L55-57 · ProviderSessionRuntimeRepository L59-89 · toPersistenceSqlOrDecodeError L122-137 · make L138-440 · layer L442
+- `OrchestrationEventStore.ts` (982)
+  EVENT_LOG_PRUNED_THROUGH L43 · EVENT_LOG_PRUNE_MARK L44 · UnsequencedProjectEvent L46-50 · OrchestrationEventStore L52-152 · ApplicationEventRow L194-207 · DecodedPayloadCheck L255-256 · metadataForV2Event L310-323 · rowToApplicationStoredEvent L367-371 · inferActorKind L388-406 · toPersistenceSqlOrDecodeError L408-413 · layer L981
+- `ProviderSessionRuntime.ts` (278)
+  ProviderSessionRuntime L30-40 · ProviderSessionRuntime L41 · RecordImportedTranscriptInput L43-46 · RecordImportedTranscriptInput L47 · ProviderSessionRuntimeRepository L49-66 · toPersistenceSqlOrDecodeError L93-108 · make L109-275 · layer L277
 - `PullRequestFilesViewed.ts` (151)
   PullRequestFilesViewedScope L17-23 · PullRequestFilesViewedScope L24 · PullRequestFileViewedMark L26-30 · PullRequestFileViewedMark L31 · SetPullRequestFilesViewedInput L33-36 · PullRequestFilesViewedPage L40-43 · PullRequestFilesViewedRepository L45-55 · toSqlOrDecodeError L57-62 · layer L150
 - `PullRequestReviewGuides.ts` (88)
   PullRequestReviewGuideRepository L22-36 · layer L87
 - `RepositoryErrorCorrelation.test.ts` (180)
-- `Sqlite.test.ts` (199) — oxlint-disable effecttsgo/node-builtin-import -- makes temp database dirs synchronously; worker_threads is a t
-- `Sqlite.ts` (178)
-  ServerOwnsDatabaseError L25-34 · layerFromPath L154 · layerMemory L156-159 · layerConfig L172-174 · layerCliConfig L175-177
-- `databaseMigrationHead.ts` (78) — oxlint-disable effecttsgo/node-builtin-import -- read synchronously by the preflight subprocess and at startup
-  missingDatabaseError L11-32 · recordedMigrations L33-71 · databaseMigrationHead L72-77
+- `Sqlite.test.ts` (197)
+- `Sqlite.ts` (203)
+  SqliteClientLayer L27-30 · ServerOwnsDatabaseError L32-41 · lastSetup L83-84 · layerFromPath L179 · layerMemory L181-184 · layerConfig L197-199 · layerCliConfig L200-202
+- `databaseMigrationHead.ts` (97) — oxlint-disable effecttsgo/node-builtin-import -- read synchronously by the preflight subprocess and at startup
+  missingDatabaseError L11-32 · recordedMigrations L33-71 · databaseMigrationHead L72-79 · databaseLiveBytes L80-96
 - `initializeV2Database.test.ts` (215) — oxlint-disable effecttsgo/node-builtin-import -- seeds legacy databases through node:sqlite DatabaseSync in te
-- `initializeV2Database.ts` (116)
-  V2DatabaseImportError L11-18 · initializeV2Database L67-115
-- `reconcileV2PreviewMigration.test.ts` (171)
-- `reconcileV2PreviewMigration.ts` (84) — Previews used V2 ids 53/54; preserve their schema and import progress while reserving main's ids.
-  MigrationRow L8-10 · v2PreviewId L11-27 · reconciledV2PreviewHistory L28-43 · reconcileV2PreviewMigration L45-83
+- `initializeV2Database.ts` (105)
+  V2DatabaseImportError L12-19 · initializeV2Database L56-104
+- `reconcileV2PreviewMigration.test.ts` (91)
+- `reconcileV2PreviewMigration.ts` (87) — Previews used V2 ids 53/54; preserve their schema and import progress while reserving main's ids.
+  MigrationRow L5-7 · v2PreviewId L8-24 · reconciledV2PreviewHistory L25-40 · reconcileV2PreviewMigration L42-86
+- `snapshot.raw.cjs` (12)
 
 ## apps/server/src/persistence/Migrations/
 - `001_OrchestrationEvents.ts` (45)
@@ -125,7 +126,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `064_CanonicalizeThreadPullRequestLinks.test.ts` (205)
 - `064_CanonicalizeThreadPullRequestLinks.ts` (87)
 - `065_CodexUsageNativeTurnIndex.ts` (15)
-- `066_RepairClientSettlementTimestamps.test.ts` (374)
+- `066_RepairClientSettlementTimestamps.test.ts` (376)
 - `066_RepairClientSettlementTimestamps.ts` (285) — Manual settles have the same shape; only the affected builds' dense sweeps qualify.
 - `067_WebhookDedupe.ts` (30)
 - `068_ShellStopRequestIndex.ts` (13)
@@ -206,10 +207,54 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   toolPayload L12-63
 - `133_StripStoredToolOutputImageBytes.ts` (80) — Ingest strips these bytes now; slim rows stored earlier, events too so a projection rebuild cannot restore the
   strippedPayloadJson L9-79
-- `134_RefreshLinkLabelSearchText.test.ts` (56)
-- `134_RefreshLinkLabelSearchText.ts` (43) — Link labels now read with every escape decoded, so messages stored before keep
+- `134_RefreshLinkLabelSearchText.test.ts` (87)
+- `134_RefreshLinkLabelSearchText.ts` (47) — Link labels now read with every escape decoded, so messages stored before keep
 - `135_ScheduledTaskGateScript.ts` (8)
 - `136_DropUnusedNodeAndTurnItemIndexes.ts` (12) — Ancestor walks use node_id. Native questions use the (thread_id, type) index prefix.
+- `137_EffectClaimIndex.ts` (13)
+- `138_ActiveShellIndexDelegatedFrom.ts` (33) — Rebuild 098's active shell index so ProjectionStore.listActiveShellIndex reads
+- `139_TurnItemFoldPlanningIndexes.ts` (36) — A thread open scans its window by ordinal and plans folds from every item of its runs. Read
+- `140_LimitRecoveryWakeIndex.ts` (18) — Serves ProjectionStore.getLimitRecoveryWakeAt without scanning every thread payload.
+- `141_PendingHandoffIndex.ts` (16) — Match getPendingHandoffSnapshot so startup only visits moves that need recovery.
+- `142_ThreadWorktreeLookupIndex.ts` (21) — Serves KnownWorkspaces.contains and ProjectionStore.getThreadWorktreePaths from the index
+- `143_IssueThreadIndex.ts` (16) — listLinkedIssueThreads walks this instead of parsing every thread's payload.
+- `144_ScheduledTaskSendMode.ts` (9)
+- `145_SubagentResultTransferIndex.ts` (13)
+- `146_EffectOutboxPruneIndex.ts` (16) — EffectOutbox.pruneSettled uses this; keep the WHERE identical to that query's. status leads
+- `147_WorkflowStepThreadIndex.ts` (14) — latestThreads otherwise reads every step row of each run, and those rows carry results.
+- `148_HomeWidgets.ts` (17)
+- `149_HomeWidgetInlineWorkOutput.ts` (20) — Clients now draw t3_widget_set calls as a card, so their output ships with thread history.
+- `150_ActiveThreadGroupIndex.ts` (17)
+- `151_WebhookTaskDueIndex.ts` (12)
+- `152_GuestShareLookupIndex.ts` (16) — Lets ProjectionStore.findGuestShareThreadId seek one share id instead of parsing every thread.
+- `153_RunUpdatedEventIndex.ts` (17) — Codex usage looks up each attempt's first running run.updated event. Without this index
+- `154_WorkflowRunsByWorkflowIndex.ts` (13) — A page of one workflow's runs, newest first, otherwise sorts every run that workflow ever had.
+- `155_WorkflowExpiryIndexes.ts` (18) — The workflow expiry sweep runs every 15 seconds; without these it reads every buffered signal
+- `156_WorkflowRunningStepIndex.ts` (15) — Resuming a run looks up its earliest running step, which otherwise reads and sorts every step
+- `157_FreshContextRunIndex.ts` (17) — Every send and steer with an MCP app note looks up the thread's newest /clear run
+- `158_WorkflowRunsParentWaitIndex.ts` (15) — The sweep for finished children looks each open wait's child up by parent and wait; on the
+- `159_LiveRunForkIndex.ts` (17) — Lets thread purges and checkpoint cleanup visit live run forks instead of every live thread.
+- `160_ProjectSettledThreadsIndex.ts` (26) — ProjectionStore.listOlderSettledThreads with a project filter reads these fields from the index
+- `161_TimelineHistoryReadIndexes.test.ts` (153) — Bucket sizes must match the `>> 10` / `>> 26` trigger shifts in 161_TimelineHistoryReadIndexes.ts.
+- `161_TimelineHistoryReadIndexes.ts` (104) — Two-level ordinal bucket counts (`>> 10` fine, `>> 26` coarse, matching `ProjectionStore.ts`)
+- `162_LegacyCommandReceiptsIndex.ts` (15) — Lets ProjectionMaintenance skip non-legacy command receipts during online and offline pruning.
+- `163_ThreadMessageCjkSearch.test.ts` (46)
+- `163_ThreadMessageCjkSearch.ts` (79) — Trigrams cannot find a two-character word, so those searches scanned only the newest
+- `164_ProviderThreadNativeIdIndex.ts` (26) — Covering partial index for `EventSink`'s `unlessNativeThreadOwned` check during session import.
+- `165_ProviderTurnUsageIndex.ts` (23) — Idle compaction's latest-usage read for one provider thread is a single seek, not a sort of
+- `166_PendingMergeBackTransferIndex.ts` (16) — Purging reads pending merge-backs inside a UNION that merges in source_thread_id order; leading
+- `167_RemoteDelegatedTaskIndex.ts` (21) — The active shell index reads remote delegated tasks' threads from this index alone, and startup
+- `168_TurnPlanningIndexes.ts` (71) — A sequence of notifications can be thousands of turns long. Index the last visible
+- `169_LiveWindowReadIndexes.ts` (48) — Opening a thread reads its few live attempts, provider turns and checkpoints plus those of the
+- `170_TaskFolderBaseBranch.ts` (8)
+- `171_DeletedThreadWorktreeIndex.ts` (16) — Lets StorageCleanup's worktree sweep read only deleted threads that still name a worktree,
+- `172_PullRequestWatchCandidateIndex.ts` (18) — The shell index, live thread lists and keep-awake find pull request watches here instead of
+- `173_RemoteResultIndex.ts` (16)
+- `174_DeletedThreadIndex.ts` (15) — StorageCleanup's checkpoint and provider log sweeps find the few deleted threads here instead of
+- `175_RunProviderInstanceIndex.ts` (14) — Lets ProjectionStore.completedCommandRunFloor see whether a thread ever ran on another
+- `176_WorkflowStepThreadIndexes.ts` (52) — Rebuilds 138's active shell index and 160's project settled index with $.lineage.workflowStep,
+- `177_ProviderAutoUpdateReleases.ts` (15)
+- `178_ScheduledTaskCreatedFrom.ts` (9) — The thread whose agent scheduled a task.
 - `legacyThreadPullRequestKey.ts` (110) — Frozen for migrations 050 and 064: the change request URL parsing and key normalization they
   FrozenLink L8-13 · canonicalRepositoryKey L15-25 · isHostOf L27-29 · claim L31-37 · parseChangeRequestUrl L39-72 · normalizeThreadPullRequestKey L74-86 · legacyThreadPullRequestKey L88-109
 

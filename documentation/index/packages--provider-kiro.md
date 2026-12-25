@@ -14,12 +14,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `testing.ts` (9)
 
 ## packages/provider-kiro/src/server/
-- `acpSupport.ts` (229)
-  KIRO_AUTOPILOT_CONFIG_ID L36-38 · KIRO_MODEL_CONFIG_ID L39-44 · KIRO_EFFORT_CONFIG_ID L45-51 · KIRO_AGENT_CONFIG_ID L52-57 · KIRO_SUPPORTED_RUNTIME_MODES L58-68 · kiroAutopilotValue L69-79 · KiroAcpRuntimeSettings L81 · buildKiroAcpSpawnInput L83-100 · kiroApprovalOptions L101-122 · kiroPermissionDisposition L123-137 · kiroApprovalPresentation L138-203 · KiroAcpRuntimeInput L205-211 · makeKiroAcpRuntime L213-228
-- `adapter.ts` (653)
-  KIRO_PROVIDER L55-56 · KiroAdapterV2Options L197-220 · selectValues L341-347 · isKiroPromptActivity L356-378 · makeKiroCloudConfigFilter L389-411 · steeringNotePrefixLength L419-430 · makeKiroSteeringNoteFilter L431-480 · normalizeKiroSessionUpdate L496-506 · extractKiroSubagentUpdate L507-529 · kiroPromptFailure L530-536 · makeKiroAcpAdapterFlavor L538-591 · makeKiroAdapterV2 L593-603 · KiroAdapterV2DriverEnv L605-615 · makeKiroAdapterV2Driver L616-652
+- `acpSupport.ts` (214)
+  KIRO_AUTOPILOT_CONFIG_ID L35-37 · KIRO_MODEL_CONFIG_ID L38-43 · KIRO_EFFORT_CONFIG_ID L44-53 · kiroAutopilotValue L54-64 · KiroAcpRuntimeSettings L66 · buildKiroAcpSpawnInput L68-85 · kiroApprovalOptions L86-107 · kiroPermissionDisposition L108-122 · kiroApprovalPresentation L123-188 · KiroAcpRuntimeInput L190-196 · makeKiroAcpRuntime L198-213
+- `adapter.ts` (618)
+  KIRO_PROVIDER L50-51 · KiroAdapterOptions L162-185 · selectValues L306-312 · isKiroPromptActivity L321-343 · makeKiroCloudConfigFilter L354-376 · steeringNotePrefixLength L384-395 · makeKiroSteeringNoteFilter L396-445 · normalizeKiroSessionUpdate L461-471 · extractKiroSubagentUpdate L472-494 · kiroPromptFailure L495-501 · makeKiroAcpAdapterFlavor L503-556 · makeKiroAdapter L558-568 · KiroAdapterDriverEnv L570-580 · makeKiroAdapterDriver L581-617
+- `constants.ts` (50) — Kiro's agent session option. Kiro V3 offers its agents (the bundled ones,
+  KIRO_AGENT_CONFIG_ID L9-14 · KIRO_SUPPORTED_RUNTIME_MODES L15-18 · KiroProviderCapabilities L20-49
 - `driver.test.ts` (201) — Outputs recorded from `kiro-cli whoami --format json` on Kiro CLI 2.27.0.
-- `driver.ts` (168)
-  KiroDriverEnv L61-65 · KiroDriver L67-167
-- `status.ts` (475)
-  buildInitialKiroProviderSnapshot L98-111 · kiroAuthFromWhoami L142-162 · kiroModelCapabilities L200-216 · kiroModelsFromList L237-273 · kiroDefaultModelId L274-279 · kiroAgentDescriptor L306-344 · checkKiroProviderStatus L359-474
+- `driver.ts` (163)
+  KiroDriverEnv L63-66 · KiroDriver L68-162
+- `status.ts` (469)
+  buildInitialKiroProviderSnapshot L94-107 · kiroAuthFromWhoami L138-158 · kiroModelCapabilities L196-212 · kiroModelsFromList L233-269 · kiroDefaultModelId L270-275 · kiroAgentDescriptor L302-340 · checkKiroProviderStatus L356-468

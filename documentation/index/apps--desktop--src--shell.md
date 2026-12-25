@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/shell/
-- `DesktopShellEnvironment.test.ts` (959)
-  envOutput L39-47 · makeProcess L49-65 · makeSlowProcess L67-89 · withProcessEnv L91-107 · runShellEnvironment L109-958
-- `DesktopShellEnvironment.ts` (940)
-  EnvironmentPatch L32 · ProbeBudget L34-39 · ShellEnvironmentConfig L41-45 · WindowsProbeOptions L47-49 · DesktopShellEnvironmentProbe L57 · DesktopShellEnvironmentCommandError L65-75 · DesktopShellEnvironmentCommandTimeoutError L77-87 · DesktopShellEnvironment L89-101 · ShellDiscovery L671-674 · make L727-937 · layer L939
+- `DesktopShellEnvironment.test.ts` (985)
+  envOutput L40-48 · makeProcess L50-66 · makeSlowProcess L68-90 · withProcessEnv L92-108 · runShellEnvironment L110-984
+- `DesktopShellEnvironment.ts` (980)
+  EnvironmentPatch L34 · ProbeBudget L36-41 · ShellEnvironmentConfig L43-47 · WindowsProbeOptions L49-51 · DesktopShellEnvironmentProbe L59 · DesktopShellEnvironmentCommandError L67-77 · DesktopShellEnvironmentCommandTimeoutError L79-89 · DesktopShellEnvironment L91-106 · ShellDiscovery L699-707 · make L761-977 · layer L979

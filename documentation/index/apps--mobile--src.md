@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/
-- `App.tsx` (394)
-  getAppStateFromPath L132-143 · appLinkAction L182-186 · linkToAppPath L188-190 · handleNavigationStateChange L194-207 · handleNavigationReady L209-216 · installForegroundReturns L217-226 · ConnectLaunch L257-280 · SplashScreenCoordinator L282-316 · QuickActionsLanguage L318-329 · App L331-343 · AppContent L345-393
-- `Stack.tsx` (1020)
-  workspaceLocationFromState L472-485 · rootPathnameFromState L487-490 · RootStackLayout L492-541 · NotFoundScreen L543-582 · GuardedScreenLayout L930-944 · ScreenRenderFallback L946-970 · RootStack L972-1009 · RootStackType L1011
-- `dependency-graph.test.ts` (210) — Dynamic imports cannot create Metro initialization cycles: they resolve after both modules initialize.
-  Platform L14 · isRelevantForPlatform L24-30 · collectSourceFiles L32-42 · resolveRelative L44-64 · ParsedImport L66-69 · parseImports L71-86 · Layer L88 · layerOf L90-96 · PlatformGraph L98-103 · buildPlatformGraph L105-139 · findCycles L141-199
+- `App.tsx` (466)
+  getAppStateFromPath L159-170 · appLinkAction L218-222 · linkToAppPath L224-226 · handleNavigationStateChange L230-243 · handleNavigationReady L245-257 · installForegroundReturns L258-267 · ConnectLaunch L310-343 · SplashScreenCoordinator L345-387 · QuickActionsLanguage L389-399 · App L401-413 · AppContent L415-465
+- `Stack.tsx` (1045)
+  modelPickerDetent L242-247 · workspaceLocationFromState L485-498 · rootPathnameFromState L500-503 · RootStackLayout L505-554 · NotFoundScreen L556-595 · GuardedScreenLayout L946-961 · ScreenRenderFallback L963-989 · RootStack L997-1034 · RootStackType L1036
+- `dependency-graph.test.ts` (213) — Dynamic imports cannot create Metro initialization cycles: they resolve after both modules initialize.
+  Platform L14 · isRelevantForPlatform L24-30 · collectSourceFiles L32-45 · resolveRelative L47-67 · ParsedImport L69-72 · parseImports L74-89 · Layer L91 · layerOf L93-99 · PlatformGraph L101-106 · buildPlatformGraph L108-142 · findCycles L144-202
 - `reactCompilerCoverage.test.ts` (207) — Remove bailout entries and manual memoization when compilation starts; this check rejects stale entries.
   CompilerLoc L43 · CompilerEvent L45-58 · compileLikeMetro L59-84 · compilerBailouts L86-95 · AstNode L97-100 · walkAst L105-118 · compilerCachedCalls L119-206
-- `startup.ts` (151)
-  startRememberedThreadPreopen L33-77 · waitForEarlyStartup L98-150
+- `startup.ts` (154)
+  startRememberedThreadPreopen L36-80 · waitForEarlyStartup L101-153
 - `test-fixtures.ts` (73)
   makeRawThreadShell L16-54 · makeThreadShellFixture L56-72

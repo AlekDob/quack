@@ -8,16 +8,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/read-aloud/
 - `ReadAloudBar.tsx` (253)
   ReadAloudBar L42-65 · ReadAloudBarControls L67-187 · BarButton L189-209
-- `ReadAloudButton.tsx` (78) — The block and word being read in message `id` (the button's id), as markdown ranges of the
-  useReadAloudHighlight L14-21 · alertReadAloudError L22-25 · ReadAloudButton L27-77
+- `ReadAloudButton.tsx` (87) — The block and word being read in message `id` (the button's id), as markdown ranges of the
+  useReadAloudHighlight L15-22 · alertReadAloudError L23-26 · ReadAloudButtonProps L28-35 · ReadAloudButton L37-41 · EnabledReadAloudButton L43-86
 - `ReadAloudMarkdownText.tsx` (137)
   locator L35-47 · ReadAloudMarkdownText L48-136
-- `playback.test.ts` (302)
-- `playback.ts` (265)
-  pauseInBackground L24-28 · watchForeground L30-35 · systemPlayback L37-115 · warmReadAloud L123-129 · prepareReadAloudMath L130-146 · readAloudController L148-264
+- `playback.test.ts` (383)
+- `playback.ts` (297)
+  pauseInBackground L26-30 · watchForeground L32-37 · systemPlayback L39-119 · downloadSpeech L120-128 · deleteSpeech L130-134 · warmReadAloud L142-148 · prepareReadAloudMath L149-165 · readAloudController L167-296
 - `readAloudFollow.ts` (151) — After the user scrolls, following waits this long and for the word to be back in view.
   ReadAloudSpan L7-12 · ReadAloudFeed L13-19 · ReadAloudAway L20-25 · readAloudFollowDelta L26-51 · readAloudAway L52-62 · updateAway L77-88 · registerReadAloudFeed L89-99 · readAloudFeedScrolled L100-104 · getReadAloudAway L105-107 · subscribeReadAloudAway L109-116 · scrollToReadAloud L117-125 · markReadAloudUserScroll L126-133 · followReadAloud L134-150
-- `readAloudTap.test.ts` (44)
+- `readAloudTap.test.ts` (79)
 - `readAloudTap.ts` (50) — Where `text`, at `index` of one of the view's blocks, sits in the whole text the view shows.
   shownOffset L12-21 · readAloudTapSource L22-33 · readAloudSelectionSource L34-49
 - `useReadAloudSettings.ts` (13) — The saved read-aloud settings, or the defaults until preferences load.

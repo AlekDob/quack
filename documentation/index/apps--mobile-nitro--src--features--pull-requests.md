@@ -8,71 +8,73 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/pull-requests/
 - `PullRequestAgentCard.tsx` (70) — apps/mobile's PullRequestControls agent tools, as an overview card: work on the pull request in
   PullRequestAgentCard L14-69
-- `PullRequestCompletions.tsx` (240)
-  useDebounced L26-34 · Caret L36-41 · usePullRequestCompletions L42-115 · PullRequestCompletionSuggestions L133-180 · CompletionRow L182-239
-- `PullRequestDiffScreen.tsx` (315)
-  FoldChoices L43-45 · PullRequestDiffScreen L46-314
-- `PullRequestDiscussionScreen.tsx` (300)
-  DiscussionRows L26-28 · PullRequestDiscussionScreen L35-299
-- `PullRequestEditScreen.tsx` (189)
-  PullRequestEditScreen L27-188
-- `PullRequestFilesScreen.tsx` (301)
-  Rows L32-38 · Actions L40-44 · fileDirectory L52-55 · FileRow L57-93 · DirectoryRow L95-123 · LoadMore L125-131 · Summary L141-155 · PullRequestFilesScreen L156-300
+- `PullRequestBody.tsx` (94)
+  PullRequestBody L10-46 · PullRequestBodyToggle L48-93
+- `PullRequestCompletions.tsx` (255)
+  useDebounced L28-36 · Caret L38-43 · usePullRequestCompletions L44-124 · PullRequestCompletionSuggestions L146-194 · CompletionRow L196-254
+- `PullRequestDiffScreen.tsx` (345)
+  FoldChoices L44-46 · PullRequestDiffScreen L47-344
+- `PullRequestDiscussionScreen.tsx` (305)
+  DiscussionRows L27-29 · PullRequestDiscussionScreen L36-304
+- `PullRequestEditScreen.tsx` (190)
+  PullRequestEditScreen L27-189
+- `PullRequestFilesScreen.tsx` (345)
+  Rows L32-42 · Actions L44-48 · fileDirectory L56-59 · FileRow L61-104 · DirectoryRow L106-134 · LoadMore L136-142 · Summary L152-169 · PullRequestFilesInspector L170-180 · PullRequestFilesScreen L181-344
 - `PullRequestFilterSearchScreen.tsx` (199)
   ChoiceRow L43-89 · PullRequestFilterSearchScreen L90-198
-- `PullRequestInlineCommentScreen.tsx` (171)
-  PullRequestInlineCommentScreen L28-170
-- `PullRequestLabelsScreen.tsx` (244)
-  SelectionRow L35-94 · PullRequestLabelsScreen L95-243
+- `PullRequestInlineCommentScreen.tsx` (172)
+  PullRequestInlineCommentScreen L28-171
+- `PullRequestLabelsScreen.tsx` (247)
+  SelectionRow L36-95 · PullRequestLabelsScreen L96-246
 - `PullRequestListFilters.tsx` (388)
   choices L54-68 · usePullRequestListFilters L69-308 · PullRequestListFilters L309-387
 - `PullRequestListRow.tsx` (153)
   formatCount L41-45 · PullRequestListRow L71-152
-- `PullRequestOverview.tsx` (1332)
-  Section L73-75 · OverviewContextValue L76-89 · OverviewContext L91 · useOverview L93-97 · StatusMenu L107-154 · BranchName L156-165 · PullRequestHeaderIdentity L167-170 · StatusBadge L172-190 · PullRequestHeader L191-275 · ChecksRow L277-354 · ReviewersRow L356-479 · BranchRow L481-528 · MergeControls L530-901 · PullRequestStackCard L902-980 · PullRequestStatusCard L981-995 · PullRequestLabels L997-1067 · hasMoreLines L1071-1081 · PullRequestDescription L1082-1162 · PullRequestOverviewLoading L1163-1331
-- `PullRequestReviewScreen.tsx` (283)
-  PullRequestReviewScreen L40-282
+- `PullRequestOverview.tsx` (1306)
+  Section L75-77 · OverviewContextValue L78-92 · OverviewContext L94 · useOverview L96-100 · StatusMenu L110-157 · BranchName L159-168 · PullRequestHeaderIdentity L170-173 · StatusBadge L175-193 · PullRequestHeader L194-284 · ChecksRow L286-363 · ReviewersRow L365-490 · BranchRow L492-539 · MergeControls L541-912 · PullRequestStackCard L913-991 · PullRequestStatusCard L992-1006 · PullRequestLabels L1008-1078 · hasMoreLines L1080-1090 · PullRequestDescription L1091-1136 · PullRequestOverviewLoading L1137-1305
+- `PullRequestReviewScreen.tsx` (284)
+  PullRequestReviewScreen L40-283
 - `PullRequestReviewersScreen.tsx` (350)
   PullRequestReviewersScreen L66-284 · ReviewerById L285-349
-- `PullRequestScreen.tsx` (1246)
-  Rows L141-198 · ScreenActions L200-207 · useScreenActions L212-216 · separatorStyle L231-238 · FilesHeading L276-288 · Note L290-302 · EventCommentRow L304-321 · EventDiscussionRow L323-329 · EventCommitRow L331-333 · FiltersRow L335-340 · FilesMore L342-346 · AgentRow L348-354 · WorkflowRunsRow L355-378 · GuideNoticeRow L380-387 · GuideStop L389-392 · GuideStart L394-403 · sameListItem L456-467 · guideListItems L494-545 · useMaintainerEdits L556-604 · PullRequestScreen L606-1245
-- `PullRequestTimeline.tsx` (608)
-  hasMoreLines L35-43 · TimelineThemeStyles L107-115 · timelineStyles L118-135 · PullRequestReactionPills L136-166 · CommentFooter L167-221 · TimelineEvent L222-250 · EventHeader L252-283 · commentPreviewMarkdown L287-294 · TimelineDiscussionRow L359-419 · TimelineCommitRow L421-445 · TimelineCommentRow L447-474 · ActivityEventRow L475-505 · ActivityFilters L514-607
-- `PullRequestUI.tsx` (234) — A full-width capsule button, like apps/mobile's Button; `tone` defaults to its contrast tone.
-  PrimaryButton L11-51 · CardGroup L52-69 · CardRow L70-150 · SectionHeading L152-161 · Avatar L162-182 · SkeletonBar L183-199 · formatCount L203-205 · DiffStats L207-224 · ErrorText L225-233
-- `PullRequestsScreen.tsx` (495)
-  Rows L76-87 · FiltersRow L91-93 · sameListItem L137-148 · MoreRow L155-165 · PullRequestsScreen L180-494
-- `pullRequestActions.ts` (167)
-  changeRequestTerm L22-24 · pullRequestActionLabel L29-67 · PR_ACTION_ICONS L69-81 · titleCase L83 · refreshPullRequest L85-91 · usePullRequestAction L92-164 · PullRequestActionState L166
+- `PullRequestScreen.tsx` (1486)
+  Rows L161-228 · ScreenActions L230-238 · useScreenActions L243-247 · separatorStyle L262-269 · FilesHeading L307-319 · HtmlArtifact L321-374 · Artifacts L376-469 · Note L471-483 · EventCommentRow L485-502 · EventDiscussionRow L504-510 · EventCommitRow L512-514 · FiltersRow L516-521 · FilesMore L523-527 · AgentRow L529-535 · WorkflowRunsRow L536-548 · GuideNoticeRow L550-557 · GuideStop L559-562 · GuideStart L564-573 · PullRequestMessage L575-593 · sameListItem L649-660 · guideListItems L688-739 · useMaintainerEdits L750-798 · PullRequestScreen L800-1485
+- `PullRequestTimeline.tsx` (563)
+  hasMoreLines L37-45 · TimelineThemeStyles L99-107 · timelineStyles L110-127 · PullRequestReactionPills L128-158 · CommentFooter L159-217 · TimelineEvent L218-246 · EventHeader L248-279 · commentPreviewMarkdown L283-290 · TimelineCommentRow L292-372 · TimelineDiscussionRow L374-434 · TimelineCommitRow L436-460 · ActivityFilters L469-562
+- `PullRequestUI.tsx` (233) — A full-width capsule button, like apps/mobile's Button; `tone` defaults to its contrast tone.
+  PrimaryButton L11-50 · CardGroup L51-68 · CardRow L69-149 · SectionHeading L151-160 · Avatar L161-181 · SkeletonBar L182-198 · formatCount L202-204 · DiffStats L206-223 · ErrorText L224-232
+- `PullRequestsScreen.tsx` (503)
+  Rows L78-89 · FiltersRow L93-95 · sameListItem L139-150 · MoreRow L157-167 · PullRequestsScreen L182-502
+- `pullRequestActions.ts` (168)
+  changeRequestTerm L23-25 · pullRequestActionLabel L30-68 · PR_ACTION_ICONS L70-82 · titleCase L84 · refreshPullRequest L86-92 · usePullRequestAction L93-165 · PullRequestActionState L167
 - `pullRequestAgent.ts` (237)
   LinkedThread L36 · pullRequestAgentActions L41-89 · usePullRequestAgent L90-236
-- `pullRequestDiff.ts` (147)
-  PullRequestParams L19 · pullRequestTarget L21-31 · usePullRequestDiff L40-90 · usePullRequestFilesViewed L91-133 · withoutTestFiles L135-146
-- `pullRequestDiffComments.ts` (119) — apps/mobile's pullRequestDiffComments.ts.
-  reviewPosition L11-25 · oldSide L27-29 · reviewLine L31-35 · reviewPositionLabel L37-42 · annotatePullRequestDiff L43-118
-- `pullRequestList.ts` (286)
-  PR_LIST_PAGE_SIZE L22 · EnvironmentPullRequestListEntry L25-27 · scopedPullRequestListKey L29-30 · pullRequestStatKey L32-37 · readPullRequestStat L38-49 · PullRequestStatsCache L50-54 · EMPTY_PULL_REQUEST_STATS_CACHE L56-65 · withListedPullRequests L66-95 · withAnsweredPullRequestStats L97-116 · withShownPullRequestStats L117-139 · compareUpdatedAtDesc L141-145 · mergePullRequestListEntries L147-158 · PullRequestListPages L160-167 · pullRequestListHead L169-186 · shownPullRequestListPages L187-197 · pullRequestListInput L198-211 · nextPullRequestListInput L213-223 · appendPullRequestListPage L225-240 · pullRequestListNotices L241-253 · mergeEnvironmentPullRequestPages L254-285
-- `pullRequestListActions.ts` (211)
-  entryParams L25-37 · pullRequestRowsWritableAtom L38-48 · pullRequestRowMenu L49-101 · act L106-166 · selectPullRequestRowAction L168-210
+- `pullRequestDiff.ts` (182)
+  PullRequestParams L26 · pullRequestTarget L28-38 · usePullRequestDiff L47-99 · ViewedPress L101-105 · ViewedState L107-113 · usePullRequestFilesViewed L114-168 · withoutTestFiles L170-181
+- `pullRequestDiffComments.ts` (149) — apps/mobile's pullRequestDiffComments.ts.
+  reviewPosition L15-29 · oldSide L31-33 · draftSide L35-37 · reviewLine L39-43 · reviewPositionLabel L45-50 · annotatePullRequestDiff L51-148
+- `pullRequestList.ts` (284)
+  PR_LIST_PAGE_SIZE L23 · EnvironmentPullRequestListEntry L26-28 · scopedPullRequestListKey L30-31 · pullRequestStatKey L33-38 · readPullRequestStat L39-50 · PullRequestStatsCache L51-55 · EMPTY_PULL_REQUEST_STATS_CACHE L57-66 · withListedPullRequests L67-96 · withAnsweredPullRequestStats L98-117 · withShownPullRequestStats L118-140 · mergePullRequestListEntries L142-156 · PullRequestListPages L158-165 · pullRequestListHead L167-184 · shownPullRequestListPages L185-195 · pullRequestListInput L196-209 · nextPullRequestListInput L211-221 · appendPullRequestListPage L223-238 · pullRequestListNotices L239-251 · mergeEnvironmentPullRequestPages L252-283
+- `pullRequestListActions.ts` (251)
+  entryParams L28-43 · openPullRequestReference L44-77 · pullRequestRowsWritableAtom L78-88 · pullRequestRowMenu L89-141 · act L146-206 · selectPullRequestRowAction L208-250
 - `pullRequestPermissions.ts` (127)
   usePullRequestConnected L20-29 · usePullRequestPermissions L30-124 · PullRequestPermissions L126
-- `pullRequestPresentation.ts` (444) — Select key for `{term, select, mr {…} cr {…} other {…}}` messages; takes the host's noun.
-  changeRequestTermKind L16-22 · mergeMethodKind L23-25 · Tone L27 · toneColor L29-44 · pullRequestStatus L45-69 · checkStatus L71-118 · CHECK_PRIORITY L119-127 · isFailingCheck L129-132 · pullRequestChecksSummary L133-186 · normalizedReviewState L187-188 · ReviewEntry L190-195 · pullRequestReviewSummary L196-276 · pullRequestBranchSummary L277-292 · ActionDetail L294-309 · MERGE_METHOD_LABELS L310-315 · allowedMergeMethods L317-321 · resolveMergeMethod L322-334 · allowedUpdateMethods L336-341 · canPerformPullRequestAction L342-370 · mergeUnavailableReason L371-401 · pullRequestListChecks L402-409 · pullRequestListReview L410-440 · pullRequestHasConflict L441-443
+- `pullRequestPresentation.ts` (361)
+  changeRequestTermKind L19-25 · mergeMethodKind L26-28 · Tone L30 · toneColor L32-47 · pullRequestStatus L48-72 · checkStatus L74-121 · CHECK_PRIORITY L122-130 · isFailingCheck L132-135 · pullRequestChecksSummary L136-187 · pullRequestReviewSummary L189-246 · pullRequestBranchSummary L247-264 · MERGE_METHOD_LABELS L265-272 · resolveMergeMethod L273-287 · mergeUnavailableReason L288-318 · pullRequestListChecks L319-326 · pullRequestListReview L327-357 · pullRequestHasConflict L358-360
 - `pullRequestStack.ts` (120)
   usePullRequestStack L28-89 · PullRequestStackState L91-93 · pullRequestStackMerge L94-119
-- `pullRequestTimeline.ts` (60)
-  ActivityEvent L9-16 · eventDate L18-32 · pullRequestActivityEvents L33-59
-- `pullRequests.test.ts` (347)
-  entry L39-62 · listResult L64-251 · comment L253-269 · activity L271-280 · ActionDetail L308 · actionDetail L310-346
-- `usePullRequestList.ts` (410)
-  Read L46-48 · currentHead L49-51 · currentPages L53-58 · continuations L84-93 · loadNextPages L95-140 · refreshHeads L142-174 · usePullRequestList L211-364 · requestErrors L366-380 · StatsAnswer L382-387 · answeredStats L388-409
+- `pullRequestTimeline.ts` (56)
+  ActivityEvent L10-17 · eventDate L19-30 · pullRequestActivityEvents L31-55
+- `pullRequests.test.ts` (332)
+  entry L36-59 · listResult L61-248 · comment L250-266 · activity L268-277 · ActionDetail L305 · actionDetail L307-331
+- `usePullRequestList.ts` (413)
+  Read L47-49 · currentHead L50-52 · currentPages L54-59 · continuations L85-94 · loadNextPages L96-141 · refreshHeads L143-175 · usePullRequestList L212-367 · requestErrors L369-383 · StatsAnswer L385-390 · answeredStats L391-412
 - `usePullRequestListControls.ts` (46) — apps/mobile's usePullRequestListControls: the list's environment and per-scope filters.
   usePullRequestListControls L11-45
 
 ## apps/mobile-nitro/src/features/pull-requests/guide/
 - `PullRequestGuide.tsx` (319)
   GuideNotice L15-17 · GuideNoticeCard L18-94 · GuideOutlineHeader L95-121 · GuideStopRow L122-182 · GuideStartRow L184-212 · CodeExcerpt L220-318
-- `PullRequestGuideStopScreen.tsx` (302)
-  diffFilesByPath L42-58 · PullRequestGuideStopScreen L59-301
-- `useReviewGuide.ts` (142)
-  useReviewGuidesEnabled L19-29 · useReviewGuide L30-79 · GuideNoticeInput L81-86 · guideNoticeState L87-141
+- `PullRequestGuideStopScreen.tsx` (304)
+  diffFilesByPath L42-58 · PullRequestGuideStopScreen L59-303
+- `useReviewGuide.ts` (146)
+  useReviewGuidesEnabled L19-29 · useReviewGuide L30-83 · GuideNoticeInput L85-90 · guideNoticeState L91-145

@@ -7,24 +7,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/electron/
 - `ElectronApp.test.ts` (33)
-- `ElectronApp.ts` (262)
-  ElectronAppMetadata L10-16 · ElectronAppMetadataReadError L18-28 · ElectronAppWhenReadyError L30-40 · ElectronApp L42-84 · toSystemLocaleTag L100-115 · make L116-259 · layer L261
+- `ElectronApp.ts` (236)
+  ElectronAppMetadata L10-16 · ElectronAppMetadataReadError L18-28 · ElectronAppWhenReadyError L30-40 · ElectronApp L42-77 · toSystemLocaleTag L93-108 · make L109-233 · layer L235
 - `ElectronAudio.test.ts` (59)
 - `ElectronAudio.ts` (62) — oxlint-disable effecttsgo/global-timers -- The shared native restart deadline must outlive individual IPC call
   AudioServiceRestartError L8-11 · restart L15-61
-- `ElectronDialog.ts` (216)
-  ElectronDialogPickFolderError L9-22 · ElectronDialogPickFilesError L24-37 · ElectronDialogShowMessageBoxError L39-54 · ElectronDialogShowErrorBoxError L56-67 · ElectronDialogError L69-74 · ElectronDialogError L75 · ElectronDialogPickFolderInput L77-80 · ElectronDialogPickFilesInput L82-87 · ElectronDialog L89-110 · make L123-213 · layer L215
+- `ElectronDialog.ts` (208)
+  ElectronDialogPickFolderError L9-22 · ElectronDialogPickFilesError L24-37 · ElectronDialogShowMessageBoxError L39-54 · ElectronDialogShowErrorBoxError L56-67 · ElectronDialogPickFolderInput L69-72 · ElectronDialogPickFilesInput L74-79 · ElectronDialog L81-102 · make L115-205 · layer L207
 - `ElectronHttpExecutor.test.ts` (217) — oxlint-disable effecttsgo/node-builtin-import -- Fake Electron net request and response emitters.
   DownloadOptions L12 · FakeRequest L13-15 · startRequest L31-42 · startDownload L43-116 · startResponse L118-126 · respond L128-216
-- `ElectronMenu.ts` (321)
-  ElectronMenuPosition L11-14 · ElectronMenuContextInput L16-21 · ElectronMenuTemplateInput L23-28 · ElectronMenuOperationError L36-50 · ElectronMenu L52-64 · normalizeContextMenuItems L66-106 · menuIconImage L120-130 · make L131-318 · layer L320
+- `ElectronMenu.ts` (324)
+  ElectronMenuPosition L11-14 · ElectronMenuContextInput L16-21 · ElectronMenuTemplateInput L23-28 · ElectronMenuOperationError L36-50 · ElectronMenu L52-64 · normalizeContextMenuItems L66-106 · menuIconImage L120-130 · make L131-321 · layer L323
 - `ElectronPowerMonitor.ts` (94)
   ElectronThermalState L8 · ElectronIdleState L9 · ElectronPowerMonitor L11-29 · make L79-91 · layer L93
-- `ElectronProtocol.test.ts` (326) — oxlint-disable effecttsgo/node-builtin-import -- Act as the Vite plugin with a real ML-DSA key.
+- `ElectronProtocol.test.ts` (340) — oxlint-disable effecttsgo/node-builtin-import -- Act as the Vite plugin with a real ML-DSA key.
 - `ElectronProtocol.ts` (275)
   DESKTOP_HOST L18 · getDesktopScheme L22-24 · getDesktopOrigin L26-28 · getDesktopUrl L30-32 · ElectronProtocolRegistrationError L34-44 · ElectronProtocolUnregistrationError L46-56 · DesktopProtocolRegistrationInput L58-62 · ElectronProtocol L64-71 · makeDesktopContentSecurityPolicy L73-102 · withContentSecurityPolicy L104-114 · registerDesktopSchemePrivilegesSync L115-140 · layerSchemePrivileges L146 · isDocumentRequest L196-203 · make L204-272 · layer L274
-- `ElectronSafeStorage.ts` (103)
-  ElectronSafeStorageAvailabilityError L14-23 · ElectronSafeStorageEncryptError L25-34 · ElectronSafeStorageDecryptError L36-45 · ElectronSafeStorageError L47-51 · ElectronSafeStorageError L52 · ElectronSafeStorage L54-68 · make L69-100 · layer L102
+- `ElectronSafeStorage.ts` (96)
+  ElectronSafeStorageAvailabilityError L14-23 · ElectronSafeStorageEncryptError L25-34 · ElectronSafeStorageDecryptError L36-45 · ElectronSafeStorage L47-61 · make L62-93 · layer L95
 - `ElectronShell.test.ts` (120)
 - `ElectronShell.ts` (117) — Remote editor deep links and local editor file links must reach the OS handler.
   parseSafeExternalUrl L52-70 · parseWebExternalUrl L71-74 · ElectronShell L76-86 · make L87-114 · layer L116
@@ -32,19 +32,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L15-73
 - `ElectronTheme.ts` (99)
   ElectronThemeSetSourceError L13-23 · ElectronTheme L25-32 · WatchSystemColorScheme L34-36 · makeWith L38-92 · make L93-96 · layer L98
-- `ElectronUpdater.test.ts` (119) — oxlint-disable effecttsgo/node-builtin-import -- Intercepts the spawn electron-updater requires natively.
-- `ElectronUpdater.ts` (326) — oxlint-disable effecttsgo/node-builtin-import -- Runs the same shell command electron-updater would, without b
-  AutoUpdater L12 · SpawnLog L13-18 · DebUpdaterInternals L34-54 · ElectronUpdaterFeedUrl L136 · ElectronUpdaterCheckForUpdatesError L138-148 · ElectronUpdaterDownloadUpdateError L150-160 · ElectronUpdaterQuitAndInstallError L162-174 · ElectronUpdaterError L176-180 · ElectronUpdaterError L181 · ElectronUpdater L183-208 · make L209-323 · layer L325
+- `ElectronUpdater.test.ts` (185) — oxlint-disable effecttsgo/node-builtin-import -- Intercepts the spawn electron-updater requires natively.
+- `ElectronUpdater.ts` (413) — oxlint-disable effecttsgo/node-builtin-import -- Runs the same shell command electron-updater would, without b
+  AutoUpdater L20 · SpawnLog L21-26 · DebUpdaterInternals L42-62 · ElectronUpdaterFeedUrl L144 · ElectronUpdaterCheckForUpdatesError L146-156 · ElectronUpdaterDownloadUpdateError L158-168 · ElectronUpdaterQuitAndInstallError L170-182 · ElectronUpdater L184-210 · make L277-410 · layer L412
 - `ElectronUpdaterDeb.test.ts` (128) — oxlint-disable effecttsgo/node-builtin-import -- A synchronous fs watcher proves the main thread stays free.
 - `ElectronWindow.test.ts` (110)
 - `ElectronWindow.ts` (410) — oxlint-disable effecttsgo/node-builtin-import -- This desktop-only service resolves its bundled helper beside 
   windowsForegroundFocusTarget L24-33 · isWindowsBrowserWindowForeground L35-43 · ElectronWindowCreateError L76-91 · ElectronWindowOperationError L93-108 · ElectronWindow L110-136 · make L137-407 · layer L409
-- `FrontendServer.ts` (269) — oxlint-disable effecttsgo/node-builtin-import -- Electron verifies signed Vite responses with Node's ML-DSA im
-  ServerIdentity L24 · ProxySource L26 · ElectronProtocolFetchError L28-31 · frontendOrigin L81-88 · verifyServer L90-115 · serverFingerprint L117-118 · openDevFrontend L120-159 · proxyRequest L213-268
+- `FrontendServer.ts` (277) — oxlint-disable effecttsgo/node-builtin-import -- Electron verifies signed Vite responses with Node's ML-DSA im
+  ServerIdentity L26 · ProxySource L28 · ElectronProtocolFetchError L30-36 · frontendOrigin L85-92 · verifyServer L94-119 · serverFingerprint L121-122 · openDevFrontend L124-167 · proxyRequest L221-276
 - `LinuxColorScheme.test.ts` (78)
   FakeBus L10-48 · watch L50-77
 - `LinuxColorScheme.ts` (92) — The portal reports 1 for prefer-dark, 2 for prefer-light and 0 for no preference. GNOME's
   LinuxColorScheme L10-14 · decodeColorScheme L15-19 · watchLinuxColorScheme L35-91
+- `MacJxa.ts` (10) — SentinelOne SIGKILLs osascript when an argument (plus the working directory) reaches about
+  JXA_STDIN_ARGS L3 · sendJxaScript L5-9
 - `WindowsForeground.test.ts` (57)
   nativeHandle L9-14 · makeApi L16-56
 - `WindowsForeground.ts` (224)

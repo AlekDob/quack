@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/routes/
-- `__root.tsx` (447)
-  Route L76-132 · RootRouteNotFoundView L134-153 · RootRouteView L155-169 · RootRouteBranch L171-266 · RootRouteErrorView L268-313 · CopyErrorButton L315-331 · errorMessage L333-343 · errorDetails L345-360 · errorReport L365-379 · EventRouter L381-446
+- `__root.tsx` (455)
+  Route L81-138 · RootRouteNotFoundView L140-159 · RootRouteView L161-176 · RootRouteBranch L178-274 · RootRouteErrorView L276-322 · CopyErrorButton L324-340 · errorMessage L342-351 · errorDetails L353-368 · errorReport L373-387 · EventRouter L389-454
 - `_chat.$environmentId.$threadId.tsx` (5) — _chat owns ChatView; omitting component avoids fetching an empty code-split chunk on entry.
   Route L4
 - `_chat.draft.$draftId.tsx` (5) — _chat owns ChatView; omitting component avoids fetching an empty code-split chunk on entry.
   Route L4
-- `_chat.index.tsx` (127)
-  ChatIndexRouteView L25-35 · IndexDraftLanding L37-92 · DraftStartError L94-122 · Route L124-126
+- `_chat.index.tsx` (153)
+  ChatIndexRouteView L35-45 · IndexDraftLanding L47-118 · DraftStartError L120-148 · Route L150-152
 - `_chat.issues.tsx` (10)
   Route L6-9
 - `_chat.linked.$viaEnvironmentId.$linkedEnvironmentId.$linkedThreadId.tsx` (41) — A thread on a linked environment this client is not connected to, read through `viaEnvironmentId`.
@@ -64,8 +64,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SettingsPaperoRoute L5-7 · Route L9-11
 - `_chat.settings.projects.tsx` (7)
   Route L4-6
-- `_chat.settings.providers.tsx` (55)
-  SettingsProvidersRoute L13-40 · Route L42-54
+- `_chat.settings.providers.tsx` (66)
+  SettingsProvidersRoute L17-51 · Route L53-65
 - `_chat.settings.scheduled-tasks.tsx` (15)
   SettingsScheduledTasksRoute L6-9 · Route L11-14
 - `_chat.settings.secrets.tsx` (20) — Only redirect once every environment reported flags; one may enable them after another loads.
@@ -80,8 +80,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L4-6
 - `_chat.settings.tools.tsx` (5)
   Route L4
-- `_chat.settings.tsx` (226)
-  RestoreDeviceDefaultsButton L32-47 · SettingsScopeBoundary L49-142 · SettingsContentLayout L144-183 · SettingsRouteLayout L185-218 · Route L220-225
+- `_chat.settings.tsx` (237)
+  RestoreDeviceDefaultsButton L35-50 · SettingsScopeBoundary L52-153 · SettingsContentLayout L155-194 · SettingsRouteLayout L196-229 · Route L231-236
 - `_chat.settings.voice.tsx` (8)
   Route L5-7
 - `_chat.settings.worktrees.tsx` (7)
@@ -92,8 +92,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ChatRouteLayout L12-31 · Route L33-48 · retainThreadFindForRouteMatch L50-59
 - `_chat.usage.tsx` (8)
   Route L5-7
-- `_chat.workflows.tsx` (43) — Cut between grapheme clusters so a flag or joined emoji is never left half drawn.
-  Route L29-42
+- `_chat.workflows.tsx` (42) — A blank whole-cluster prefix falls back to the code-point cut, so a nonblank explicit env stays explicit.
+  Route L24-41
 - `approve-agent.tsx` (15)
   Route L7-14
 - `connect-agent.tsx` (8)
@@ -108,5 +108,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L3-17
 - `threads.$environmentId.$threadId.tsx` (10) — A copied thread link. On the hosted app its chooser shows first; this opens the thread after it.
   Route L4-9
-- `welcome.tsx` (83)
-  Route L16-28 · WelcomeRouteView L30-82
+- `welcome.tsx` (105)
+  Route L27-39 · WelcomeRouteView L41-104

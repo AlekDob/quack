@@ -13,35 +13,35 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   answer L54-131 · cli L132-138 · tracker L140-592
 - `AzureDevOpsIssueTracker.ts` (1126) — Azure DevOps work items as an issue tracker, over `az`. Work items belong to a project, so the
   parseScope L140-155 · parseNumber L157-161 · quoted L162-164 · involvementClause L166-178 · stateClause L180-192 · parseCursor L193-196 · reasonFor L198-211 · make L213-1125
-- `AzureDevOpsPullRequestCli.test.ts` (569) — oxlint-disable effecttsgo/node-builtin-import -- Builds the zip Azure returns and stands in for az writing it.
-  output L28-36 · outputWithin L40-45 · pullRequestRows L70-84 · pullRequests L86-90 · streamedZip L91-134 · argsOfCall L136-568
-- `AzureDevOpsPullRequestCli.ts` (930)
-  AzureDevOpsPullRequestReadError L39-55 · AzureDevOpsViewerUnavailableError L57-71 · AzureDevOpsPullRequestIncompleteError L73-88 · AzureDevOpsReviewerNameError L90-104 · AzureDevOpsPullRequestCliError L106-111 · AzureDevOpsIterationChanges L138-141 · AzureDevOpsPullRequestCli L143-253 · statusArgs L255-266 · involvementFilters L268-282 · actionArgs L284-316 · isReviewerName L318-323 · make L324-927 · layer L929
-- `AzureDevOpsPullRequestProvider.test.ts` (415)
-  change L36-43 · side L46-49 · patchedPaths L117-414
-- `AzureDevOpsPullRequestProvider.ts` (774)
-  MAX_DIFF_SPAWNS L45 · remember L59-67 · recall L69-75 · blobIdsOf L76-83 · azureDevOpsProviderFailure L123-131 · toChangeRequest L133-154 · toSummary L156-171 · make L173-773
-- `AzureDevOpsSourceControlProvider.git.test.ts` (93) — oxlint-disable effecttsgo/node-builtin-import -- writes template files into a real temp git checkout synchrono
+- `AzureDevOpsPullRequestCli.test.ts` (655) — oxlint-disable effecttsgo/node-builtin-import -- Builds the zip Azure returns and stands in for az writing it.
+  output L28-36 · outputWithin L40-45 · pullRequestRows L70-84 · pullRequests L86-90 · streamedZip L91-134 · argsOfCall L136-654
+- `AzureDevOpsPullRequestCli.ts` (1035)
+  AzureDevOpsPullRequestReadError L41-57 · AzureDevOpsViewerUnavailableError L59-73 · AzureDevOpsPullRequestIncompleteError L75-90 · AzureDevOpsReviewerNameError L92-106 · AzureDevOpsPullRequestCliError L108-113 · AzureDevOpsIterationChanges L140-143 · AzureDevOpsPolicies L145-149 · AzureDevOpsPullRequestCli L153-263 · statusArgs L265-276 · involvementFilters L278-292 · actionArgs L294-326 · isReviewerName L328-333 · make L334-1032 · layer L1034
+- `AzureDevOpsPullRequestProvider.test.ts` (570)
+  change L39-44 · side L54-57 · patchedPaths L125-569
+- `AzureDevOpsPullRequestProvider.ts` (798)
+  MAX_DIFF_SPAWNS L45 · remember L59-67 · recall L69-75 · isIdenticalRename L76-85 · blobIdsOf L86-94 · azureDevOpsProviderFailure L133-141 · toChangeRequest L143-164 · toSummary L166-181 · make L183-797
+- `AzureDevOpsSourceControlProvider.git.test.ts` (124) — oxlint-disable effecttsgo/node-builtin-import -- writes template files into a real temp git checkout synchrono
 - `AzureDevOpsSourceControlProvider.test.ts` (159)
-- `AzureDevOpsSourceControlProvider.ts` (330)
-  parseAzureAuth L19-43 · discovery L45-61 · repositoryNameFromRemote L62-74 · toChangeRequest L78-94 · make L96-329
+- `AzureDevOpsSourceControlProvider.ts` (332)
+  parseAzureAuth L19-43 · discovery L45-63 · repositoryNameFromRemote L64-76 · toChangeRequest L80-96 · make L98-331
 - `azureCliLauncher.test.ts` (23)
 - `azureCliLauncher.ts` (46) — oxlint-disable effecttsgo/node-builtin-import -- The interpreter sits beside the launcher it belongs to.
   AzureCliInstaller L7 · AzureCliInstall L9-13 · azureCliInstall L21-40 · AzureCliInstallLocation L41-45
 - `azureDevOpsBlobZip.ts` (96) — Effect has no inflate, and Azure's blob batch only comes as a deflate zip.
   readBlobZip L21-77 · blobContent L84-95
-- `azureDevOpsChangeRequestTemplate.ts` (82) — Inspect only the root and template directories; never recurse through the repository.
-  ExecuteGit L11 · detect L13-81
+- `azureDevOpsChangeRequestTemplate.ts` (79) — Inspect only the root and template directories; never recurse through the repository.
+  ExecuteGit L11 · detect L13-78
 - `azureDevOpsDiff.test.ts` (128)
   change L6-15 · texts L17-127
 - `azureDevOpsDiff.ts` (203) — Pin the iteration to prevent pushes from renumbering files during pagination.
   AzureDevOpsDiffCursor L7-10 · formatAzureDevOpsDiffCursor L16-18 · parseAzureDevOpsDiffCursor L20-33 · AzureDevOpsFileTexts L35-39 · AzureDevOpsFilePatch L41-48 · MAX_FILE_DIFF_EDITS L54 · MAX_DIFF_SLICE_EDITS L58 · MAX_DIFF_SLICE_BYTES L60-62 · MAX_DIFF_SLICE_FILES L63 · contentLines L67-72 · isBinary L74-76 · byteLength L78-80 · hunkRange L81-86 · patchHeader L87-106 · replacementSection L108-122 · azureDevOpsFilePatch L124-196 · azureDevOpsUnreadableFilePatch L198-202
 - `azureDevOpsIssueJson.ts` (444) — Decoders for Azure DevOps work items as `az boards` and the `wit` REST area answer them. Azure
   ClosedStates L24-26 · WorkItemTypes L49-57 · closedStateNames L58-65 · DecodeFailure L107-108 · trimmed L110-118 · browserUrl L119-137 · toActor L139-149 · toIssueState L151-156 · toLabels L157-164 · BodyField L165 · AzureDevOpsWorkItem L167-175 · bodyFieldOf L176-184 · toWorkItem L185-222 · workItemStates L223-238 · decodeWorkItemsJson L239-252 · decodeWorkItemJson L253-260 · azureDevOpsReactionType L270-272 · toReactions L301-316 · decodeCommentsJson L318-341 · identityLogin L361-370 · decodeUpdatesJson L371-436 · pullRequestNumberOf L437-443
-- `azureDevOpsPullRequestJson.test.ts` (364)
+- `azureDevOpsPullRequestJson.test.ts` (387)
   pullRequest L17-33 · expectSuccess L35-39
-- `azureDevOpsPullRequestJson.ts` (649)
-  AzureDevOpsRepositoryLocation L145-148 · AzureDevOpsPullRequest L150-172 · toActor L173-178 · toLabels L180-187 · toState L189-198 · toMergeability L200-211 · toLocation L213-218 · toAutoMergeMethod L220-235 · toPullRequest L237-278 · DecodeFailure L290 · AzureDevOpsPullRequestBatch L292-297 · decodePullRequestListJson L299-320 · decodePullRequestJson L321-328 · decodeViewerJson L330-335 · decodeLabelsJson L337-350 · decodeThreadsJson L352-391 · RawPolicyEvaluation L393 · toPolicyCheckProgress L401-430 · toPolicyCheckUrl L431-437 · toPolicyCheck L439-464 · AzureDevOpsPolicyCheckPage L466-472 · decodePolicyChecksJson L473-486 · AzureDevOpsIteration L529-533 · AzureDevOpsChangeEntry L535-541 · AzureDevOpsChangePage L543-546 · AzureDevOpsItemContent L548-551 · toRepositoryPath L560-564 · toChangeKind L566-581 · decodeIterationsJson L583-599 · decodeIterationChangesJson L601-637 · +1 more
+- `azureDevOpsPullRequestJson.ts` (715)
+  AzureDevOpsRepositoryLocation L157-160 · AzureDevOpsPullRequest L162-184 · toActor L185-190 · toLabels L192-199 · toState L201-210 · toMergeability L212-223 · toLocation L225-232 · toAutoMergeMethod L234-249 · toPullRequest L251-292 · DecodeFailure L305 · AzureDevOpsPullRequestBatch L307-312 · decodePullRequestListJson L314-335 · decodePullRequestJson L336-343 · AzureDevOpsPullRequestCompletion L345-350 · decodePullRequestCompletionJson L352-362 · decodeViewerJson L364-369 · decodeLabelsJson L371-384 · decodeThreadsJson L386-425 · RawPolicyEvaluation L427 · AzureDevOpsMergeStrategy L435-437 · toPolicyCheckProgress L438-467 · toPolicyCheckUrl L468-474 · toPolicyCheck L476-503 · toForbiddenMergeStrategies L504-526 · AzureDevOpsPolicyCheckPage L528-535 · decodePolicyChecksJson L536-552 · AzureDevOpsIteration L595-599 · AzureDevOpsChangeEntry L601-607 · AzureDevOpsChangePage L609-612 · AzureDevOpsItemContent L614-617 · +5 more
 - `azureDevOpsPullRequests.ts` (216)
   NormalizedAzureDevOpsPullRequestRecord L14-27 · normalizeAzureDevOpsPullRequestState L67-76 · encodeAzureDevOpsPathSegment L78-80 · azureDevOpsOrganizationBaseFromRestApiUrl L82-112 · azureDevOpsPullRequestWebUrl L114-142 · normalizeAzureDevOpsPullRequestUrl L144-153 · normalizeAzureDevOpsPullRequestRecord L155-180 · decodeAzureDevOpsPullRequestListJson L186-205 · decodeAzureDevOpsPullRequestJson L207-215
 - `driver.ts` (30)

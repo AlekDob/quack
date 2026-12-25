@@ -10,9 +10,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeReport L34-46 · layerFor L48-221
 - `BackgroundPolicy.ts` (306)
   BackgroundPolicy L24-42 · scopeKey L48-61 · isLeaseActive L63-65 · leaseKey L67-69 · upsertClientActivityLease L71-112 · isForegroundLease L114-116 · leaseHasScope L118-121 · hasThermalPressure L123-125 · isHostConstrained L127-141 · isClientConstrained L143-148 · leaseMayRunScopedWork L150-164 · computeSnapshot L166-196 · make L197-303 · layer L305
-- `HostPowerMonitor.test.ts` (44)
-- `HostPowerMonitor.ts` (102)
-  HostPowerMonitor L13-20 · samePowerState L38-49 · make L51-82 · layer L84-101
-- `KeepAwake.test.ts` (92)
-- `KeepAwake.ts` (298)
-  inhibitorCommand L47-117 · holdWhileWanted L118-134 · KeepAwakeInhibitorExited L149-161 · hasActiveWork L162-190 · layer L192-297
+- `HostPowerMonitor.test.ts` (124)
+- `HostPowerMonitor.ts` (114)
+  HostPowerMonitor L13-20 · samePowerState L38-49 · make L51-95 · layer L97-113
+- `KeepAwake.test.ts` (358)
+- `KeepAwake.ts` (362)
+  inhibitorCommand L50-120 · holdWhileWanted L121-137 · KeepAwakeInhibitorExited L152-161 · hasActiveWork L190-227 · hasProviderWork L228-242 · activeWork L243-274 · layer L276-361
+- `windowsKeepAwake.ts` (75) — A single-executable server resolves packages on disk only through `require`.
+  ES_CONTINUOUS L9 · ES_CONTINUOUS_SYSTEM_REQUIRED L11-13 · NativeBinding L17-30 · holdWindowsSleepInhibitorNative L52-74

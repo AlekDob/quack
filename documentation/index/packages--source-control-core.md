@@ -6,40 +6,40 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-core/src/server/
-- `IssueTracker.ts` (248) — The port every issue tracker implements. A tracker hands back the neutral contract types and
-  IssueTrackerError L37-63 · IssueScopeTarget L64-68 · IssueTarget L70-75 · TrackerIssueSummary L76 · TrackerIssueLink L77 · TrackerIssuePage L79-83 · TrackerIssueDetail L85-105 · IssueInvolvementFilter L106-108 · IssueTrackerApi L110-214 · IssueTrackerCredential L215-225 · StandaloneIssueTrackerApi L226-243 · isStandaloneIssueTracker L245-247
-- `IssueTrackerHost.ts` (73) — What a standalone tracker package may ask of the server it runs in: the credential the user
-  IssueTrackerHost L12-27 · IssueTrackerAccount L28-33 · asIssueTrackerAccount L34-72
-- `PullRequestProvider.ts` (724)
-  PullRequestProviderError L49-75 · ProviderChangeRequestWatchFingerprint L77-82 · PullRequestProviderFailure L84-88 · ProviderChangeRequest L90-115 · ProviderChangeRequestSummary L117-143 · ProviderChangeRequestStackLayer L145-152 · ProviderChangeRequestStack L154-160 · ProviderChangeRequestPage L162-174 · ProviderListCursor L176-188 · ProviderAcrossListCursor L189-191 · ProviderRepositoryNumber L193-196 · ProviderBatchedChangeRequest L198-200 · ProviderBatchedChangeRequestPage L202-212 · ProviderCheckReference L213-218 · ProviderCheck L220 · ProviderCheckLog L222-229 · ProviderCheckRerun L231-237 · gitHubActionsJobId L238-247 · tailLogLines L251-261 · ProviderChangeRequestStat L263-268 · ProviderChangeRequestDetail L270-290 · ProviderChangeRequestActivity L292-303 · ProviderDiffSlice L305-312 · ProviderDiffFileContents L314-317 · ProviderDiffFilePaths L319-322 · ProviderFilesViewed L324-328 · ProviderFileStats L330-344 · ProviderFileRevisions L345-349 · ProviderFilterOptionPage L351-354 · ProviderRepositoryRef L356-360 · +1 more
-- `SourceControlHost.ts` (144)
-  SourceControlProcessInput L16-42 · SourceControlProcessOutput L44-52 · SourceControlGitOutput L54-57 · SourceControlGitRemoteBranch L59-63 · SourceControlHost L65-143
+- `IssueTracker.ts` (253) — The port every issue tracker implements. A tracker hands back the neutral contract types and
+  IssueTrackerError L37-63 · IssueScopeTarget L64-68 · IssueTarget L70-75 · TrackerIssueSummary L76 · TrackerIssueLink L77 · TrackerIssuePage L79-83 · TrackerIssueDetail L85-105 · IssueInvolvementFilter L106-108 · IssueTrackerApi L110-219 · IssueTrackerCredential L220-230 · StandaloneIssueTrackerApi L231-248 · isStandaloneIssueTracker L250-252
+- `IssueTrackerHost.ts` (75) — What a standalone tracker package may ask of the server it runs in: the credential the user
+  IssueTrackerHost L12-27 · IssueTrackerAccount L28-33 · asIssueTrackerAccount L34-74
+- `PullRequestProvider.ts` (790)
+  PullRequestProviderError L47-75 · ProviderChangeRequestWatchFingerprint L77-82 · PullRequestProviderFailure L84-89 · ProviderChangeRequest L91-116 · ProviderChangeRequestSummary L118-144 · ProviderChangeRequestStackLayer L146-153 · ProviderChangeRequestStack L155-161 · ProviderChangeRequestPage L163-175 · ProviderListCursor L177-189 · ProviderAcrossListCursor L190-192 · ProviderRepositoryNumber L194-197 · ProviderBatchedChangeRequest L199-201 · ProviderBatchedChangeRequestPage L203-213 · ProviderCheckReference L214-219 · ProviderCheck L221 · ProviderCheckLog L223-230 · ProviderCheckRerun L232-238 · gitHubActionsJobId L239-248 · tailLogLines L252-266 · ProviderChangeRequestStat L268-273 · ProviderChangeRequestDetail L275-295 · ProviderRemarkCursor L297-300 · ProviderChangeRequestActivity L302-307 · ProviderDiffSlice L309-316 · ProviderDiffFileContents L318-321 · ProviderDiffFilePaths L323-326 · ProviderFilesViewed L328-332 · ProviderFileStats L334-348 · ProviderFileRevisions L349-353 · ProviderFilterOptionPage L355-358 · +4 more
+- `SourceControlHost.ts` (145)
+  SourceControlProcessInput L16-42 · SourceControlProcessOutput L44-52 · SourceControlGitOutput L54-57 · SourceControlGitRemoteBranch L59-63 · SourceControlHost L65-144
 - `SourceControlProvider.test.ts` (31)
-- `SourceControlProvider.ts` (258)
-  SourceControlLinkSubject L15-20 · ResolveSourceControlLink L21-24 · SourceControlProviderContext L26-31 · SourceControlRefSelector L33-37 · userFacingSourceControlDetail L45-52 · repositoryNotFoundDetail L54-56 · transportSafeSourceControlErrorValue L58-87 · parseSourceControlOwnerRef L89-96 · normalizeSourceBranch L98-100 · sourceBranch L102-107 · sourceControlRefFromInput L109-114 · repositoryPathFromRemoteUrl L116-129 · SourceControlProvider L131-257
-- `SourceControlRateLimit.test.ts` (49)
-- `SourceControlRateLimit.ts` (178)
-  CredentialScope L16-23 · Interactive L24-27 · RateLimitKey L29-32 · RateLimitLease L34-36 · RateLimitEntry L38-42 · SourceControlRateLimitPausedError L44-59 · SourceControlRateLimit L61-73 · normalizedKey L75-77 · fallbackCooldownMs L79-84 · retryAtFromHeader L86-98 · make L99-175 · layer L177
-- `diffFileRevisions.test.ts` (160)
-  patchOf L10-159
-- `diffFileRevisions.ts` (173) — After the first hunk, content can resemble file headers.
-  Entry L7-14 · quotedEnd L16-28 · sidePath L29-35 · headerSide L37-42 · headerPaths L43-61 · headRevision L63-70 · parseEntries L72-117 · parseDiffFileRevisions L118-127 · parseDiffFilePaths L129-135 · nextEntry L137-142 · diffFileSection L143-157 · truncateLongDiffLines L158-172
+- `SourceControlProvider.ts` (267)
+  SourceControlLinkSubject L15-20 · ResolveSourceControlLink L21-24 · SourceControlProviderContext L26-31 · SourceControlRefSelector L33-37 · userFacingSourceControlDetail L45-52 · repositoryNotFoundDetail L54-56 · transportSafeSourceControlErrorValue L58-87 · parseSourceControlOwnerRef L89-96 · normalizeSourceBranch L98-100 · sourceBranch L102-107 · sourceControlRefFromInput L109-114 · repositoryPathFromRemoteUrl L116-129 · SourceControlProvider L131-266
+- `SourceControlRateLimit.test.ts` (55)
+- `SourceControlRateLimit.ts` (186)
+  CredentialScope L18-25 · Interactive L26-29 · RateLimitKey L31-34 · RateLimitLease L36-38 · RateLimitEntry L40-44 · retryHint L46-49 · SourceControlRateLimitPausedError L51-67 · SourceControlRateLimit L69-81 · normalizedKey L83-85 · fallbackCooldownMs L87-92 · retryAtFromHeader L94-106 · make L107-183 · layer L185
+- `diffFileRevisions.test.ts` (168)
+  patchOf L10-167
+- `diffFileRevisions.ts` (183) — After the first hunk, content can resemble file headers.
+  Entry L7-14 · quotedEnd L16-28 · sidePath L29-35 · headerSide L37-42 · headerPaths L43-61 · headRevision L63-70 · parseEntries L72-117 · parseDiffFileRevisions L118-127 · parseDiffFilePaths L129-135 · nextEntry L137-142 · diffFileSection L143-157 · truncateLongDiffLines L158-182
 - `discovery.ts` (497)
   SourceControlAuthProbeInput L23-27 · SourceControlUnknownRemoteRefinementInput L29-33 · SourceControlDiscoverySpecBase L35-39 · SourceControlCliDiscoverySpec L41-64 · SourceControlApiDiscoverySpec L66-69 · SourceControlManagedCliDiscoverySpec L71-79 · SourceControlProviderDiscoverySpec L81-84 · SourceControlCliRemoteRefinementSpec L86-88 · probeTimeoutMs L94-96 · DiscoveryProbeResult L98-106 · firstNonEmptyLine L108-114 · detailFromCause L116-121 · authAccount L123-126 · authHost L128-131 · authDetail L133-136 · providerAuth L138-150 · unknownAuth L152-154 · combinedAuthOutput L156-164 · sanitizedAuthLines L166-175 · firstSafeAuthLine L177-179 · parseCliHost L181-185 · matchFirst L187-194 · isCliRemoteRefinementSpec L196-200 · isExecutableOnPath L206-212 · probeCli L214-258 · probeSourceControlProvider L260-357 · isMissingExecutable L362-372 · probeFailureHint L398-409 · failedProbeHint L411-427 · UnknownRemoteUnanswered L429-432 · +3 more
-- `driver.ts` (114)
-  SourceControlMediaRequest L25-34 · SourceControlSignIn L35-51 · SourceControlDriverInstance L53-78 · SourceControlDriverServices L79-85 · SourceControlDriver L87-100 · defineSourceControlDriver L102-108 · withOwnServices L109-113
+- `driver.ts` (123)
+  SourceControlMediaRequest L26-35 · SourceControlSignIn L36-52 · SourceControlDriverInstance L54-87 · SourceControlDriverServices L88-94 · SourceControlDriver L96-109 · defineSourceControlDriver L111-117 · withOwnServices L118-122
 - `mergeMessage.test.ts` (82)
 - `mergeMessage.ts` (73) — GitHub writes Copilot's trailer with its bot account's numbered noreply address.
   isAgentAuthor L19-32 · removeAgentCredits L34-72
 - `pullRequestChecks.test.ts` (88)
   entry L6-87
-- `pullRequestChecks.ts` (105) — Parse whole seconds separately so sub-millisecond fractions keep their precision.
-  timestampParts L13-28 · isAtLeastAsNew L30-41 · rollupCheckStatuses L43-50 · sortChecks L52-65 · dedupeChecks L66-104
+- `pullRequestChecks.ts` (121) — Parse whole seconds separately so sub-millisecond fractions keep their precision.
+  timestampParts L13-28 · TimestampParts L30 · cachedTimestampParts L32-39 · isAtLeastAsNew L41-56 · rollupCheckStatuses L58-65 · sortChecks L67-80 · dedupeChecks L81-120
 - `pullRequestUtils.ts` (25) — Normalize host timestamps to UTC for cross-host string sorting.
   trimOptionalString L4-7 · isCommitSha L9-13 · toIsoUtc L14-16 · normalizeRefName L18-20 · normalizeHost L22-24
 
 ## packages/source-control-core/src/shared/
-- `definition.ts` (996)
-  ChangeRequestLink L28-39 · IssueLink L40-46 · ParsedChangeRequestUrl L48-51 · CommitLink L53-58 · CommitUrlInput L60-62 · ChangeRequestTerminology L64-70 · ChangeRequestUrlInput L72-79 · ChangeRequestProjectIdentity L81-84 · ChangeRequestHostIdentity L86-93 · RepositorySelectorIdentity L95-98 · IssueScopeIdentity L100-103 · IssueBinding L104-110 · GitRemoteHost L111-118 · ChangeRequestCheckoutInput L120-127 · SourceControlMediaUrl L128-137 · ReferenceAutolink L139-152 · SourceControlIcon L153-158 · SourceControlIconGradient L160-175 · SourceControlIconPaint L176 · SourceControlIconPath L178-188 · isMonochromeSourceControlIcon L189-201 · SourceControlHostCredentials L202-221 · SourceControlAppSignIn L222-230 · SourceControlHostName L232-234 · HostAccountChoice L236-239 · HostAccountChoice L240-242 · hostCredentialSettingsFields L243-259 · HostCredentialSettings L261 · HostCredentialSettings L262-267 · SourceControlDefinition L268-410 · +29 more
-- `threadPullRequests.ts` (513)
-  ThreadPullRequestKeySource L12-15 · isOpen L17-19 · latestUpdatedAt L21-27 · landedBeforeLinked L28-34 · linkedAtMs L36-39 · maxTimestamp L41-51 · ThreadCurrentPullRequest L53-59 · layersFromTop L61-69 · ThreadPullRequestChain L71-76 · ThreadPullRequestBadge L78-91 · makeThreadPullRequests L92-467 · PullRequestListLine L469-474 · chainKeyOf L476-479 · pullRequestListLines L486-512
+- `definition.ts` (1048)
+  ChangeRequestLink L28-39 · IssueLink L40-46 · ParsedChangeRequestUrl L48-51 · CommitLink L53-58 · CommitUrlInput L60-62 · ChangeRequestTerminology L64-70 · ChangeRequestUrlInput L72-79 · ChangeRequestProjectIdentity L81-84 · ChangeRequestHostIdentity L86-93 · RepositorySelectorIdentity L95-98 · IssueScopeIdentity L100-103 · IssueBinding L104-110 · GitRemoteHost L111-118 · ChangeRequestCheckoutInput L120-127 · SourceControlMediaUrl L128-137 · ReferenceAutolink L139-152 · SourceControlIcon L153-158 · SourceControlIconGradient L160-175 · SourceControlIconPaint L176 · SourceControlIconPath L178-188 · isMonochromeSourceControlIcon L189-201 · SourceControlHostCredentials L202-226 · SourceControlAppSignIn L227-235 · SourceControlHostName L237-241 · HostAccountChoice L246-259 · hostAccountsFor L260-276 · HostAccountChoice L277-279 · hostCredentialSettingsFields L280-296 · HostCredentialSettings L298 · HostCredentialSettings L299-304 · +30 more
+- `threadPullRequests.ts` (523)
+  ThreadPullRequestKeySource L12-15 · isOpen L17-19 · latestUpdatedAt L21-27 · landedBeforeLinked L28-34 · linkedAtMs L36-39 · maxTimestamp L41-51 · ThreadCurrentPullRequest L53-59 · layersFromTop L61-69 · ThreadPullRequestChain L71-76 · ThreadPullRequestBadge L78-91 · makeThreadPullRequests L92-477 · PullRequestListLine L479-484 · chainKeyOf L486-489 · pullRequestListLines L496-522

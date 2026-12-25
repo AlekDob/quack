@@ -8,9 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/shortcuts/
 - `appShortcuts.test.ts` (28)
   thread L6-27
-- `appShortcuts.ts` (112)
-  threadShortcutHref L18-20 · firstRouteParam L22-30 · activeThreadRef L31-57 · threadShortcutLabel L59-66 · shortcutHref L67-74 · withRecentThreadShortcut L76-93 · buildShortcutActions L95-111
+- `appShortcuts.ts` (111)
+  threadShortcutHref L17-19 · firstRouteParam L21-29 · activeThreadRef L30-56 · threadShortcutLabel L58-65 · shortcutHref L66-73 · withRecentThreadShortcut L75-92 · buildShortcutActions L94-110
 - `appShortcutsRuntime.test.ts` (301)
   MockQuickAction L3 · setup L70-300
-- `appShortcutsRuntime.ts` (213)
-  RecentThreadShortcutsDependencies L24-35 · createRecentThreadShortcuts L36-106 · republishAppShortcuts L110-112 · recordAppShortcutNavigationState L137-152 · installAppShortcuts L153-212
+- `appShortcutsRuntime.ts` (214)
+  RecentThreadShortcutsDependencies L25-36 · createRecentThreadShortcuts L37-107 · republishAppShortcuts L111-113 · recordAppShortcutNavigationState L138-153 · installAppShortcuts L154-213

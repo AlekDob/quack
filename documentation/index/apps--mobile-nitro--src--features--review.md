@@ -6,33 +6,31 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/review/
-- `ChangedFilesInspectorPane.tsx` (149)
-  ChangedInspectorFile L20-25 · Rows L27-33 · ChangedFileRow L37-85 · ChangedFilesInspectorPane L95-148
+- `ChangedFilesInspectorPane.tsx` (179)
+  ChangedInspectorFile L29-34 · Rows L36-42 · ChangedFileRow L46-94 · ChangedFilesInspectorPane L104-178
 - `PendingReviewComments.tsx` (60) — apps/mobile's review comment chips in the draft: each opens review, or comes out of the draft.
   PendingReviewComments L14-59
-- `ReviewCommentScreen.tsx` (206)
-  ReviewCommentScreen L36-205
-- `ReviewDiffView.tsx` (263)
-  NativeProps L18-40 · ReviewDiffHandle L91-93 · ReviewDiffEvents L95-108 · ReviewDiffView L109-262
-- `ThreadReviewScreen.tsx` (599)
-  useGitPreview L68-78 · ThreadReviewInspectorProps L80-90 · ThreadReviewScreen L91-592 · toggled L594-598
-- `nativeReviewDiffAdapter.ts` (698)
-  ReviewInlineComment L29-40 · NATIVE_REVIEW_DIFF_CONTENT_WIDTH L56 · buildNativeReviewSnippetRows L58-85 · reviewCommentDiffText L87-89 · buildReviewCommentPatch L91-111 · opaqueNativeHexColor L113-132 · NativeReviewDiffTypography L134-141 · createNativeReviewDiffStyle L142-187 · NATIVE_REVIEW_DIFF_ROW_HEIGHT L189 · NativeReviewDiffData L191-198 · NativeReviewDiffCommentTarget L200-204 · BuildNativeReviewDiffDataInput L206-209 · CachedNativeReviewDiffData L211-215 · PreparedNativeReviewFileRows L217-230 · PreparedNativeReviewDiffData L232-234 · buildReviewCommentsCacheKey L239-259 · createNativeReviewDiffTheme L260-281 · mapChangeType L283-295 · createNoticeRow L297-304 · noticeRowsForFile L306-338 · trimWordDiffRanges L340-360 · nonWhitespaceLength L362-364 · shouldUseWordDiffRanges L366-384 · addNativeWordDiffRanges L386-432 · mapLineRow L434-450 · prepareFileRows L452-523 · insertFileComments L525-572 · prepareNativeReviewDiffData L574-620 · pickCommentedFile L621-632 · buildCommentedNativeReviewDiffData L634-669 · +4 more
+- `ReviewCommentScreen.tsx` (207)
+  ReviewCommentScreen L36-206
+- `ReviewDiffView.tsx` (276)
+  NativeProps L19-41 · ReviewDiffHandle L92-94 · ReviewDiffEvents L96-109 · ReviewDiffView L110-275
+- `ThreadReviewScreen.tsx` (638)
+  useGitPreview L78-97 · ThreadReviewInspectorProps L99-109 · ThreadReviewScreen L110-631 · toggled L633-637
+- `nativeReviewDiffAdapter.ts` (668)
+  ReviewInlineComment L29-39 · NATIVE_REVIEW_DIFF_CONTENT_WIDTH L51 · opaqueNativeHexColor L53-72 · NativeReviewDiffTypography L74-81 · createNativeReviewDiffStyle L82-127 · NATIVE_REVIEW_DIFF_ROW_HEIGHT L129 · NativeReviewDiffData L131-138 · NativeReviewDiffCommentTarget L140-144 · NoticeText L146 · BuildNativeReviewDiffDataInput L148-153 · CachedNativeReviewDiffData L155-160 · PreparedNativeReviewFileRows L162-178 · PreparedNativeReviewDiffData L180-182 · buildReviewCommentsCacheKey L187-207 · createNativeReviewDiffTheme L208-229 · mapChangeType L231-243 · createNoticeRow L245-252 · noticeRowsForFile L254-289 · trimWordDiffRanges L291-311 · nonWhitespaceLength L313-315 · shouldUseWordDiffRanges L317-335 · addNativeWordDiffRanges L337-392 · mapLineRow L394-410 · prepareFileRows L412-489 · insertFileComments L491-544 · prepareNativeReviewDiffData L546-596 · pickCommentedFile L597-608 · buildCommentedNativeReviewDiffData L610-645 · getCachedNativeReviewDiffData L647-667
 - `nativeReviewDiffHighlighter.ts` (464) — Copied from apps/mobile's features/diffs/nativeReviewDiffHighlighter.ts, without its tracing.
   NativeReviewDiffLineRow L10-14 · HighlightNativeReviewDiffVisibleRowsInput L16-28 · NativeReviewDiffHighlightChunk L30-35 · isHighlightableLineRow L39-41 · hasConsecutiveLineNumbers L43-51 · getTokenCacheKey L59-66 · getCachedTokens L68-94 · FullSourceContext L101-105 · getSourceRowsByFile L112-125 · matchesSourceSide L127-145 · createFullSourceContext L147-154 · getFullSourceContexts L156-166 · DiffSide L168 · SourceSegment L170-176 · getSourceSegments L182-220 · displaySide L222-226 · createFileMap L228-230 · clampRowIndex L232-238 · makePlainTokenFallback L240-244 · settlesWithinTask L246-254 · highlightNativeReviewDiffVisibleRows L256-463
-- `nativeReviewDiffTypes.ts` (116) — Copied from apps/mobile's features/diffs (nativeReviewDiffSurface.ts and nativeReviewDiffTypes.ts).
-  NativeReviewDiffSource L3-6 · NativeReviewDiffFile L8-16 · NativeReviewDiffRow L18-48 · NativeReviewDiffWordDiffRange L50-53 · NativeReviewDiffToken L55-59 · NativeReviewDiffTheme L61-77 · NativeReviewDiffStyle L79-115
+- `nativeReviewDiffTypes.ts` (78) — Copied from apps/mobile's features/diffs (nativeReviewDiffSurface.ts and nativeReviewDiffTypes.ts).
+  NativeReviewDiffSource L3-6 · NativeReviewDiffFile L8-16 · NativeReviewDiffRow L18-48 · NativeReviewDiffWordDiffRange L50-53 · NativeReviewDiffToken L55-59 · NativeReviewDiffTheme L61-77
 - `pullRequestDiffPages.ts` (218) — Copied from apps/mobile's features/pull-requests, with the host's term fixed to "pull request".
   PullRequestDiffPage L15-18 · CachedPullRequestDiffPages L20-26 · getCachedPullRequestDiffPages L32-61 · retainPullRequestDiffPage L62-81 · combinePullRequestDiffPages L83-142 · WithheldFileLoad L144-146 · parseWithheldFile L153-166 · withheldFileNotice L168-186 · withWithheldFiles L187-217
-- `reviewCommentSelection.ts` (69) — The first line of a range picked with a long press, waiting for its other end.
-  ThreadReviewCommentTarget L8-10 · PendingReviewCommentRange L11-19 · ReviewCommentSelectionScope L20-24 · isSameReviewCommentSelectionScope L26-36 · ReviewCommentSelection L37-41 · EMPTY_REVIEW_COMMENT_SELECTION L43-47 · reviewCommentSelectionAtom L49-54 · inlineReviewComment L55-68
+- `reviewCommentSelection.ts` (68) — The first line of a range picked with a long press, waiting for its other end.
+  ThreadReviewCommentTarget L8-10 · PendingReviewCommentRange L11-19 · ReviewCommentSelectionScope L20-24 · isSameReviewCommentSelectionScope L26-36 · ReviewCommentSelection L37-41 · EMPTY_REVIEW_COMMENT_SELECTION L43-47 · reviewCommentSelectionAtom L49-54 · inlineReviewComment L55-67
 - `reviewDiffHighlightScheduler.ts` (59) — Nitro's clearTimeout throws on undefined, unlike the web and React Native.
   NativeReviewVisibleRange L1-4 · createReviewDiffHighlightScheduler L6-58
-- `reviewHighlightedToken.types.ts` (7)
-  ReviewHighlightedToken L1-6
-- `reviewModel.ts` (839)
-  ReviewSectionKind L14 · ReviewGitSectionKind L15 · ReviewGitSource L16 · ReviewRepositoryGroup L27-31 · ReviewSectionItem L33-47 · ReviewRenderableHunkRow L49-54 · ReviewRenderableLineRow L56-72 · ReviewRenderableRow L74 · ReviewRenderableFile L76-101 · ReviewFilePreviewState L103-113 · ReviewParsedDiff L115-132 · checkpointTitle L134-136 · checkpointSubtitle L138-149 · checkpointRepositoryGroups L151-171 · compareCheckpointTurnCountDescending L173-182 · gitSubtitle L188-196 · stripTrailingNewline L198-200 · splitTruncationMarker L202-215 · runDiffParserSilently L217-225 · fnv1a32 L276-283 · buildPatchCacheKey L285-292 · getReviewPatchId L295-302 · getFileExtension L304-307 · countReviewRenderableLineRows L309-311 · countReviewRenderableCharacters L313-318 · getReviewFilePreviewState L320-348 · fallbackHunkHeader L350-352 · buildRenderableRows L354-458 · completePatchSource L460-521 · mapRenderableFile L523-550 · +11 more
-- `reviewWordDiffs.ts` (267)
-  ReviewDiffOperation L5-9 · ReviewDiffHighlightRange L11-14 · cleanLineEnding L18-20 · pushOrJoinSpan L22-47 · spansToRanges L49-64 · mergeNearbyRanges L66-85 · appendTokenSegment L87-114 · computeWordAltDiffRanges L116-187 · applyDiffRangesToTokens L189-266
+- `reviewModel.ts` (894)
+  ReviewSectionKind L19 · ReviewGitSectionKind L20 · ReviewGitSource L21 · ReviewRepositoryGroup L32-36 · ReviewSectionItem L38-52 · ReviewRenderableHunkRow L54-59 · ReviewRenderableLineRow L61-77 · ReviewRenderableRow L79 · ReviewRenderableFile L81-107 · ReviewFilePreviewState L109-119 · ReviewParsedDiff L121-138 · checkpointTitle L140-142 · checkpointSubtitle L144-155 · checkpointRepositoryGroups L157-177 · compareCheckpointTurnCountDescending L179-188 · gitSubtitle L194-202 · stripTrailingNewline L204-206 · splitTruncationMarker L208-221 · runDiffParserSilently L223-231 · fnv1a32 L282-289 · buildPatchCacheKey L291-298 · getReviewPatchId L301-308 · getFileExtension L310-313 · countReviewRenderableLineRows L315-317 · countReviewRenderableCharacters L319-324 · getReviewFilePreviewState L326-354 · fallbackHunkHeader L356-358 · buildRenderableRows L360-464 · completePatchSource L466-534 · mapRenderableFile L536-564 · +13 more
+- `reviewWordDiffs.ts` (157)
+  ReviewDiffOperation L3-7 · ReviewDiffHighlightRange L9-12 · cleanLineEnding L16-18 · pushOrJoinSpan L20-45 · spansToRanges L47-62 · mergeNearbyRanges L64-83 · computeWordAltDiffRanges L85-156
 - `useNativeReviewDiffHighlighting.ts` (193) — apps/mobile's features/review/useNativeReviewDiffHighlighting.ts, without its tracing. The
   NativeReviewTokenPatch L21-25 · PendingTokenPatch L27-29 · createEmptyTokenPatch L31-33 · useNativeReviewDiffHighlighting L35-192

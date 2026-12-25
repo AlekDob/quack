@@ -6,17 +6,17 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/devices/
-- `DevicePreviewScreen.tsx` (461)
-  DevicePreviewInspectorProps L41-49 · DevicePreviewScreen L50-396 · OpenDevicePreview L398-460
+- `DevicePreviewScreen.tsx` (463)
+  DevicePreviewInspectorProps L41-49 · DevicePreviewScreen L50-398 · OpenDevicePreview L400-462
 - `DeviceStreamWebView.tsx` (260)
   streamDetailText L22-33 · DeviceStreamRef L35-40 · NativeStreamBridge L42-46 · DeviceStreamWebView L48-102 · DeviceStreamDocumentView L104-259
 - `deviceStream.generated.d.ts` (4) — `vp run preview-stream` writes deviceStream.generated.ts (git-ignored) beside this file.
 - `deviceStreamDocument.test.ts` (41)
 - `deviceStreamDocument.ts` (82) — See `DeviceStreamTarget.serveSimOnly`.
   DeviceStreamConfiguration L5-24 · deviceStreamBaseUrl L26-37 · deviceStreamDocument L39-49 · deviceStreamMessage L51-81
-- `shakeDetector.test.ts` (25) — Cooldown suppresses immediate subsequent jolts
-- `shakeDetector.ts` (26) — Acceleration per axis in g, gravity included.
-  AccelerationSample L1-7 · createShakeDetector L9-25
+- `shakeDetector.test.ts` (47) — Cooldown suppresses immediate subsequent jolts
+- `shakeDetector.ts` (45) — Acceleration per axis in g, gravity included.
+  AccelerationSample L1-7 · createShakeDetector L9-44
 - `threadDevicePreviews.test.ts` (35)
 - `threadDevicePreviews.ts` (30) — Host identity is part of the selection because Android serials repeat across hosts.
   threadDevicePreviews L4-20 · ThreadDevicePreview L22 · selectedThreadDevicePreview L24-29

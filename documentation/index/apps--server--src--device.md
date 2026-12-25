@@ -6,61 +6,68 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/device/
-- `AgentDeviceShim.ts` (326) — agent-device 0.22.0's flags that take a value, so the launcher can find the command past them.
-  ensureAgentDeviceShim L267-280 · bindAgentDeviceLauncher L281-295 · pruneAgentDeviceLaunchers L296-309 · AgentDeviceCloseOutcome L311-313 · agentDeviceCloseOutcome L314-325
-- `AgentDeviceTarget.test.ts` (313) — oxlint-disable effecttsgo/node-builtin-import -- exercises concurrent real CLI subprocesses.
-- `AgentDeviceTarget.ts` (101)
-  agentDeviceConfigPath L35-43 · agentDeviceSession L45-46 · writeAgentDeviceConfig L48-67 · releaseAgentDeviceSession L79-100
+- `AgentDeviceShim.ts` (289)
+  ensureAgentDeviceShim L224-242 · bindAgentDeviceLauncher L243-258 · pruneAgentDeviceLaunchers L259-272 · AgentDeviceCloseOutcome L274-276 · agentDeviceCloseOutcome L277-288
+- `AgentDeviceTarget.test.ts` (398) — oxlint-disable effecttsgo/node-builtin-import -- exercises concurrent real CLI subprocesses.
+- `AgentDeviceTarget.ts` (107)
+  agentDeviceConfigPath L36-44 · agentDeviceSession L46-47 · writeAgentDeviceConfig L49-73 · releaseAgentDeviceSession L85-106
 - `DeviceActions.test.ts` (164)
   Call L11
 - `DeviceActions.ts` (575) — serve-sim's preview socket accepts shell commands; use typed actions to avoid arbitrary host execution.
   Runner L19 · runDeviceAction L181-195 · readDeviceDetail L470-478
+- `DeviceDirectory.ts` (35) — The daemon checks every ancestor. mkdir mode leaves existing directories unchanged.
+  ensureDeviceDirectory L8-34
 - `DeviceHost.ts` (216)
   DeviceHostError L16-24 · DeviceHostTimeoutError L26-33 · AgentDeviceStartError L35-66 · DeviceHubEndpoint L68-72 · AgentDeviceEndpoint L74-78 · HostDevice L80-82 · DeviceOpenContext L83-85 · AgentDaemonEndpoint L87 · AgentDeviceBinding L89-100 · HubUpstream L101-107 · DeviceOperations L108-148 · DeviceHostReady L150-183 · DeviceHostAgentReady L185-188 · DeviceHost L190-215
-- `DeviceHubOperations.ts` (684)
-  makeDeviceHubOperations L103-683
-- `DeviceHubProxy.stream.test.ts` (143)
-- `DeviceHubProxy.test.ts` (316)
+- `DeviceHubOperations.ts` (691)
+  makeDeviceHubOperations L106-690
+- `DeviceHubProxy.stream.test.ts` (185)
+- `DeviceHubProxy.test.ts` (488)
 - `DeviceHubProxy.ts` (274) — Loopback-only hubs expose shell execution or unauthenticated actions.
   upstreamWebSocketConstructor L89-99 · layer L273
-- `DeviceMultiHost.test.ts` (159)
-- `DeviceService.test.ts` (2208)
-- `DeviceService.ts` (2006)
-  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L142-145 · DeviceReadiness L147-149 · DeviceAgentReadiness L151-154 · DeviceHostAmbiguousError L159-166 · DeviceOnOtherHostError L168-175 · DeviceListFailedError L177-187 · isDeviceListFailedError L189 · DeviceService L191-303 · ServiceState L315-317 · AgentDeviceLaunchers L319-328 · makeWithHosts L330-1561 · make L1562-1990 · layer L1992-1995 · stateStream L1997-2005
+- `DeviceMultiHost.test.ts` (162)
+- `DeviceService.test.ts` (2272)
+- `DeviceService.ts` (2065)
+  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L142-145 · DeviceReadiness L147-149 · DeviceAgentReadiness L151-154 · DeviceHostAmbiguousError L159-166 · DeviceOnOtherHostError L168-175 · DeviceListFailedError L177-187 · isDeviceListFailedError L189 · DeviceService L191-304 · ServiceState L316-318 · AgentDeviceLaunchers L320-329 · makeWithHosts L331-1618 · make L1619-2049 · layer L2051-2054 · stateStream L2056-2064
 - `DeviceToolchain.test.ts` (76)
-- `DeviceToolchain.ts` (282) — npm exposes entry files before extraction completes; their presence does not prove a usable tree.
-  DEVICE_HUB_VERSION L16 · AGENT_DEVICE_VERSION L18 · DeviceToolPaths L23-27 · DeviceToolchainPaths L29-32 · DeviceToolchainInstallError L34-50 · ToolSpec L52-56 · agentDeviceStateDir L84-85 · ensureDeviceHub L205-206 · ensureAgentDevice L208-209 · isDeviceHubInstalled L222-223 · isAgentDeviceInstalled L225-228 · installedAgentDeviceEntry L229-239 · deviceToolVersions L241-281
-- `EasDeviceHost.test.ts` (536)
-  Gate L35-40
-- `EasDeviceHost.ts` (943) — Cloud simulators from Expo Simulators. A device exists only while a session
-  RunningSession L97-112 · LedgerEntry L120 · resolveSavedExpoCredential L150-153 · make L155-942
+- `DeviceToolchain.ts` (284) — npm exposes entry files before extraction completes; their presence does not prove a usable tree.
+  DEVICE_HUB_VERSION L17 · AGENT_DEVICE_VERSION L19 · DeviceToolPaths L24-28 · DeviceToolchainPaths L30-33 · DeviceToolchainInstallError L35-51 · ToolSpec L53-57 · agentDeviceStateDir L85-86 · ensureDeviceHub L206-207 · ensureAgentDevice L209-210 · isDeviceHubInstalled L223-224 · isAgentDeviceInstalled L226-229 · installedAgentDeviceEntry L230-240 · deviceToolVersions L242-283
+- `EasDeviceHost.test.ts` (454)
+- `EasDeviceHost.ts` (947) — Cloud simulators from Expo Simulators. A device exists only while a session
+  RunningSession L98-113 · LedgerEntry L121 · resolveSavedExpoCredential L151-154 · make L156-946
 - `ExpoApi.graphql.ts` (283) — Generated by @effect/graphql-generator from ExpoApi.graphql. Do not edit.
   NodeApp L7-10 · NodeApp L11 · AccountAppsEdge L13-15 · AccountAppsEdge L16 · AccountAppsConnection L18-20 · AccountAppsConnection L21-26 · Account L27-31 · Account L32-34 · SSOUser L35-39 · SSOUser L40-42 · User L43-47 · User L48-50 · Robot L51-56 · Robot L57-59 · ActorOther L60-64 · ActorOther L65-67 · T3ExpoViewer L68-92 · CreateDeviceRunSessionDeviceRunSession L94-96 · CreateDeviceRunSessionDeviceRunSession L97 · T3CreateEasSimulatorSessionDeviceRunSessionDeviceRunSessionMutation L99-102 · T3CreateEasSimulatorSessionDeviceRunSessionDeviceRunSessionMutation L103-105 · T3CreateEasSimulatorSession L106-127 · AgentDeviceRunSessionRemoteConfig L129-137 · AgentDeviceRunSessionRemoteConfig L138 · DeviceRunSessionRemoteConfigOther L140-142 · DeviceRunSessionRemoteConfigOther L143 · ByIdDeviceRunSession L145-152 · ByIdDeviceRunSession L153 · DeviceRunSessionQuery L155-157 · DeviceRunSessionQuery L158-160 · +18 more
 - `ExpoApi.test.ts` (289)
 - `ExpoApi.ts` (352) — Expo's GraphQL API for Expo Simulators sessions. The operations in
   ExpoCredentialSource L30 · ExpoCredential L32-38 · ExpoNotSignedInError L40-47 · ExpoInvalidCredentialError L55-68 · ExpoApiError L84-100 · resolveExpoCredential L113-129 · EasSessionStatus L131 · EasSession L133-141 · EasApp L143-146 · CreateEasSessionInput L148-156 · ExpoAuth L157 · makeExpoApi L250-349 · ExpoApi L351
-- `LocalDeviceHost.test.ts` (531)
-- `LocalDeviceHost.ts` (1036) — The hub runs at origin root; T3 strips its prefix and the Device panel derives stream URLs from it.
-  HubProcess L95-104 · RunningHost L106-110 · make L269-1025 · layer L1027 · __testing L1029-1035
-- `SimlockDeviceHost.test.ts` (566)
+- `LocalDeviceHost.test.ts` (500)
+- `LocalDeviceHost.ts` (1053) — The hub runs at origin root; T3 strips its prefix and the Device panel derives stream URLs from it.
+  HubProcess L96-105 · RunningHost L107-111 · make L270-1042 · layer L1044 · __testing L1046-1052
+- `SimlockDeviceHost.test.ts` (548)
 - `SimlockDeviceHost.ts` (810) — Alpha: devices leased from a Simlock gateway the user runs. Opening a device
   Lease L122-136 · machineSimlockToken L165-177 · resolveSimlockToken L178-195 · describeGatewayFailure L196-209 · simlockIdentity L216-236 · AgentDeviceCli L237-240 · make L242-809
-- `SshDeviceHost.test.ts` (638)
-- `SshDeviceHost.ts` (706)
-  SshWindowsHostError L36-43 · isSshWindowsHostError L44-46 · SshConnectError L47-70 · isSshConnectError L71 · probe L217-244 · make L246-705
-- `deviceHubNodeArgs.ts` (26) — expo-device-hub detaches emulators without hiding their Windows console. Closing that
-  deviceHubNodeArgs L18-25
+- `SshDeviceHost.test.ts` (645)
+- `SshDeviceHost.ts` (723)
+  SshWindowsHostError L47-54 · isSshWindowsHostError L55-57 · SshConnectError L58-81 · isSshConnectError L82 · probe L228-255 · make L257-722
+- `agentDeviceLauncher.raw.mjs` (156)
+- `deviceHubNodeArgs.ts` (15) — expo-device-hub detaches emulators without hiding their Windows console. Closing that
+  deviceHubNodeArgs L7-14
+- `deviceToolMaintenance.raw.cjs` (157) — oxlint-disable t3code/no-global-process-runtime -- This script runs on the device host without T3 dependencies
+  withToolMaintenance L12-82 · pruneTools L83-156
 - `deviceToolMaintenance.test.ts` (51) — oxlint-disable effecttsgo/node-builtin-import -- tests the same standalone script used by local and SSH hosts.
-- `deviceToolMaintenance.ts` (151) — oxlint-disable effecttsgo/global-json-in-effect -- JSON string literals safely embed paths and arguments in ge
-  deviceToolMaintenanceScript L8 · withToolMaintenance L15-63 · pruneTools L64-96 · DeviceToolMaintenanceError L98-110 · pruneLocalDeviceTools L138-150
+- `deviceToolMaintenance.ts` (64) — oxlint-disable effecttsgo/global-json-in-effect -- JSON string literals safely embed paths and arguments in ge
+  deviceToolMaintenanceScript L9 · DeviceToolMaintenanceError L11-23 · pruneLocalDeviceTools L51-63
 - `easProjectId.test.ts` (135)
-- `easProjectId.ts` (255)
-  findEasProjectId L222-254
-- `localSshDeviceHost.test.ts` (85)
-- `localSshDeviceHost.ts` (95) — Canonicalizes IPv6 addresses to RFC 5952 form and unwraps IPv4-mapped IPv6 to plain IPv4.
-  LocalDeviceHostAddresses L25-35 · isLocalSshDeviceHost L37-83 · remoteSshDeviceHosts L84-94
+- `easProjectId.ts` (253)
+  findEasProjectId L223-252
+- `localSshDeviceHost.test.ts` (92)
+- `localSshDeviceHost.ts` (85) — Canonicalizes IPv6 addresses to RFC 5952 form and unwraps IPv4-mapped IPv6 to plain IPv4.
+  isLocalSshDeviceHost L23-73 · remoteSshDeviceHosts L74-84
 - `mjpegStillFrame.ts` (122) — Browsers paint a multipart/x-mixed-replace part only once the next part begins, and the hub
   Part L21 · repeatStillFrame L98-121
-- `sshDeviceScript.test.ts` (182) — oxlint-disable effecttsgo/node-builtin-import -- verifies generated remote scripts using real shell and Node p
-- `sshDeviceScript.ts` (274)
-  quoteRemoteArg L4 · remoteDeviceEnvironment L6-21 · remoteDeviceScript L22-26 · acquireLock L83-109 · install L110-273
+- `sshDevice.raw.cjs` (485) — oxlint-disable t3code/no-global-process-runtime -- The SSH host runs this script without T3 dependencies.
+  acquireLock L122-170 · install L171-484
+- `sshDeviceScript.test.ts` (306) — oxlint-disable effecttsgo/node-builtin-import -- verifies generated remote scripts using real shell and Node p
+- `sshDeviceScript.ts` (37)
+  quoteRemoteArg L5 · remoteDeviceEnvironment L7-20 · remoteDeviceScript L25-29
+- `windowsEmulator.raw.mjs` (13)

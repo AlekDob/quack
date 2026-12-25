@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/terminal/
-- `TerminalOutputScreen.tsx` (146)
-  TerminalOutputScreen L30-145
+- `TerminalOutputScreen.tsx` (153)
+  TerminalOutputScreen L32-152
 - `TerminalSurface.tsx` (193)
   NativeProps L9-29 · TerminalAccessoryItem L75-82 · TerminalSurfaceHandle L84-88 · TerminalEvents L90-102 · TerminalSurface L103-192
 - `ThreadTerminalScreen.tsx` (847)

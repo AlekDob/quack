@@ -6,18 +6,20 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/cloud/
+- `AccountView.tsx` (51)
+  AccountView L22-50
 - `CloudAuthProvider.test.ts` (112)
   ClerkListener L59 · fakeClerk L61-111
 - `CloudAuthProvider.tsx` (42) — Build-time constant: null when this build has no cloud config.
   CloudAuthProvider L27-41
 - `ConnectOnboardingRouteScreen.tsx` (124)
   ConnectOnboardingRouteScreen L28-30 · ConfiguredConnectOnboardingRouteScreen L32-123
-- `HostRequestsSection.tsx` (147)
-  HostRequestsSection L27-146
-- `T3ConnectProfilePage.tsx` (298)
-  linkedAtLabel L31-38 · endpointLabel L40-47 · confirmDeregister L49-61 · T3ConnectProfilePage L63-254 · ClerkSectionHeader L256-262 · ClerkRow L264-285 · ClerkButtonRow L287-297
-- `cloud-drafts.ts` (59)
-  CloudDraftArchiveError L12-30 · removeCloudEnvironments L32-58
+- `HostRequestsSection.tsx` (148)
+  HostRequestsSection L27-147
+- `T3ConnectProfilePage.tsx` (302)
+  linkedAtLabel L31-38 · endpointLabel L40-47 · confirmDeregister L49-65 · T3ConnectProfilePage L67-258 · ClerkSectionHeader L260-266 · ClerkRow L268-289 · ClerkButtonRow L291-301
+- `cloud-drafts.ts` (63)
+  CloudDraftArchiveError L12-34 · removeCloudEnvironments L36-62
 - `cloudAccountService.ts` (109)
   ClerkInstance L30 · deactivateCloudRelayAccount L32-35 · activateCloudRelayAccount L37-46 · clerkTokenReader L48-51 · cloudAccountService L84-108
 - `cloudEnvironmentPresentation.ts` (81)
@@ -30,12 +32,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `dpop.test.ts` (101) — <reference types="node" />
 - `dpop.testing.ts` (49) — oxlint-disable effecttsgo/node-builtin-import -- the test stand-in signs DPoP proofs with Node's P-256 in plac
   publicKeyFor L6-15 · createNodeDpopKeysModule L16-48
-- `dpop.ts` (223)
-  CloudDpopError L18-21 · cloudDpopError L23-25 · toExpoDigestAlgorithm L36-51 · layer L59-70 · DpopPrivateJwk L72 · DpopProofKeyPair L74-77 · NativeDpopKeys L81-90 · base64UrlToBytes L94-96 · coordinateBytes L98-104 · uncompressedPublicKeyFromJwk L106-112 · publicJwkFromUncompressedPublicKey L114-124 · privateJwkFromPrivateKey L126-131 · generateDpopProofKeyPair L133-145 · prewarmDpopProofKeyPair L178-180 · loadOrCreateDpopProofKeyPair L182-206 · loadOrCreateProofKey L207-222
+- `dpop.ts` (229)
+  CloudDpopError L18-22 · cloudDpopError L24-26 · toExpoDigestAlgorithm L37-52 · layer L60-71 · DpopPrivateJwk L73 · DpopProofKeyPair L75-78 · NativeDpopKeys L82-91 · base64UrlToBytes L95-97 · coordinateBytes L99-105 · uncompressedPublicKeyFromJwk L107-113 · publicJwkFromUncompressedPublicKey L115-125 · privateJwkFromPrivateKey L127-132 · generateDpopProofKeyPair L134-146 · prewarmDpopProofKeyPair L181-183 · loadOrCreateDpopProofKeyPair L185-209 · loadOrCreateProofKey L210-228
 - `linkEnvironment.test.ts` (314)
   layerCloudClient L82-104 · validLinkProof L154-156 · validLinkResponse L158-173 · linkStateResponse L175-183 · validLinkChallengeResponse L185-190 · requestBodyText L192-313
-- `linkEnvironment.ts` (342)
-  readRelayUrl L30-32 · CloudEnvironmentLinkError L34-42 · cloudEnvironmentLinkError L58-76 · isDevRuntime L78-80 · causeMessage L82-94 · withDevCause L96-102 · decodedRelayClientError L104-115 · findEnvironmentCloudApiError L117-125 · requireRelayUrl L127-134 · endpointOrigin L136-142 · ensureLinkedEnvironmentMatches L144-160 · updateLinkedEnvironmentLiveActivityPreference L164-214 · linkEnvironmentToCloudWithPreference L218-341
+- `linkEnvironment.ts` (350)
+  readRelayUrl L29-31 · CloudEnvironmentLinkError L33-41 · cloudEnvironmentLinkError L57-75 · isDevRuntime L77-79 · causeMessage L81-93 · withDevCause L95-101 · decodedRelayClientError L103-114 · findEnvironmentCloudApiError L116-124 · requireRelayUrl L126-133 · endpointOrigin L135-141 · ensureLinkedEnvironmentMatches L143-162 · updateLinkedEnvironmentLiveActivityPreference L166-218 · linkEnvironmentToCloudWithPreference L222-349
 - `managedRelayLayer.test.ts` (69) — <reference types="node" />
 - `managedRelayLayer.ts` (19)
   layer L13-18

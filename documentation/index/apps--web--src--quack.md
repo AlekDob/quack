@@ -106,8 +106,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PaperiSidebar L48-108 · useIsPaperoActive L109-121 · PaperiRows L122-183 · PaperiSkeleton L184-195
 - `PaperoAppearanceSection.tsx` (86) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Appearance section, Tile)
   randomDuck L13-15 · PaperoAppearanceSection L16-85
-- `PaperoMemorySection.tsx` (255) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (MemorySections, MemoryEntry)
-  usePaperoMemory L27-33 · PaperoMemorySection L35-100 · InfoTip L102-116 · MemoryAddField L118-143 · handleMemoryKey L144-159 · MemoryEntry L160-254
+- `PaperoMemorySection.tsx` (256) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (MemorySections, MemoryEntry)
+  usePaperoMemory L27-33 · PaperoMemorySection L35-100 · InfoTip L102-116 · MemoryAddField L118-143 · handleMemoryKey L144-159 · MemoryEntry L160-255
 - `PaperoMentionChip.tsx` (38) — A `[Duck: name](duck:<id>)` mention: the Duck's face and name, its role on click.
   PaperoMentionChip L9-37
 - `PaperoModelSection.tsx` (201) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Model, Permissions and Project sectio

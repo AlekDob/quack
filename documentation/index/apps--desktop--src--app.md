@@ -11,35 +11,35 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CodexAuthCallback.ts` (6)
 - `DesktopApp.test.ts` (405)
   StubbedDesktop L84-96
-- `DesktopApp.ts` (498)
-  DesktopBackendPortUnavailableError L66-77 · DesktopDevelopmentBackendPortRequiredError L79-92 · program L497
-- `DesktopAppActivation.test.ts` (104) — oxlint-disable effecttsgo/node-builtin-import -- This adapter test binds a real local socket or Windows named 
-  makeTarget L26-34 · request L36-44 · startOkServer L46-63 · exchange L65-103
-- `DesktopAppActivation.ts` (398) — oxlint-disable effecttsgo/node-builtin-import -- Local socket ownership checks need lstat, an atomic rename, a
-  DesktopAppActivationStartError L38-48 · RunningControlServer L50-53 · invalidResponse L55-63 · requestIdFromUnknown L65-76 · prepareUnixDirectory L78-92 · inodeAt L94-102 · closeServer L104-106 · startDesktopAppControlServer L108-284 · DesktopAppActivation L286-297 · make L298-395 · layer L397
+- `DesktopApp.ts` (491)
+  DesktopBackendPortUnavailableError L66-77 · DesktopDevelopmentBackendPortRequiredError L79-92 · program L490
+- `DesktopAppActivation.test.ts` (109) — oxlint-disable effecttsgo/node-builtin-import -- This adapter test binds a real local socket or Windows named 
+  makeTarget L26-34 · request L36-44 · startOkServer L46-68 · exchange L70-108
+- `DesktopAppActivation.ts` (420) — oxlint-disable effecttsgo/node-builtin-import -- Local socket ownership checks need lstat, an atomic rename, a
+  DesktopAppActivationStartError L42-52 · RunningControlServer L54-57 · invalidResponse L59-67 · requestIdFromUnknown L69-80 · prepareUnixDirectory L82-96 · inodeAt L98-106 · closeServer L108-110 · startDesktopAppControlServer L112-305 · DesktopAppActivation L307-318 · make L319-417 · layer L419
 - `DesktopAppActivationBroker.test.ts` (38)
 - `DesktopAppActivationBroker.ts` (146) — oxlint-disable effecttsgo/global-timers -- This protocol broker owns cancellable request deadlines outside the
   PendingActivation L9-14 · RendererSender L16 · failure L18-30 · DesktopAppActivationBroker L32-145
-- `DesktopAppIdentity.test.ts` (188)
+- `DesktopAppIdentity.test.ts` (185)
   TestEnvironmentInput L30-32 · ElectronAppCalls L34-38
 - `DesktopAppIdentity.ts` (126)
   DesktopAppIdentity L23-32 · make L42-123 · layer L125
 - `DesktopAssets.ts` (144)
   DesktopIconPaths L10-14 · DesktopAssetProbeError L16-27 · DesktopAssets L29-37 · resolveSourceTreeIconPath L77-91 · make L123-141 · layer L143
-- `DesktopClerk.test.ts` (596) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch-in-effect -- Hosted handoff test uses a
-- `DesktopClerk.ts` (372)
-  DesktopClerkBridgeInitializationError L33-44 · DesktopClerkBridgeCleanupError L46-57 · DesktopClerk L59-79 · resolveDesktopClerkFrontendApiHostname L81-92 · desktopClerkFrontendApiHostname L94-98 · createDesktopClerkBridge L107-119 · make L123-369 · layer L371
-- `DesktopCliCommand.test.ts` (261)
-- `DesktopCliCommand.ts` (498) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.access has no execute check.
-  DesktopCliCommandError L26-29 · DesktopCliCommand L67-78 · make L80-495 · layer L497
+- `DesktopClerk.test.ts` (658) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch-in-effect -- Hosted handoff test uses a
+- `DesktopClerk.ts` (403)
+  DesktopClerkBridgeInitializationError L35-46 · DesktopClerkBridgeCleanupError L48-59 · DesktopClerk L61-82 · resolveDesktopClerkFrontendApiHostname L84-95 · desktopClerkFrontendApiHostname L97-101 · createDesktopClerkBridge L110-122 · make L126-400 · layer L402
+- `DesktopCliCommand.test.ts` (455) — oxlint-disable-next-line effecttsgo/node-builtin-import -- runs the installed launcher like a terminal would.
+- `DesktopCliCommand.ts` (772) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.access has no execute check.
+  DesktopCliCommandError L34-37 · WindowsUserPathStoreService L63-66 · makeWindowsUserPathStore L77-224 · WindowsUserPathStore L225-231 · DesktopCliCommand L251-262 · make L264-769 · layer L771
 - `DesktopCliShim.test.ts` (193) — oxlint-disable effecttsgo/node-builtin-import -- Runs the rendered launcher in a real shell.
 - `DesktopCliShim.ts` (214) — AppImage mounts change each run; the launcher must mount the image itself.
   MARKER L13 · CliShimTarget L24-29 · renderCliShim L30-161 · launcherPath L163-168 · install L170-213
-- `DesktopClockFormat.test.ts` (52)
+- `DesktopClockFormat.test.ts` (54)
 - `DesktopClockFormat.ts` (42) — GNOME keeps the 12h/24h choice apart from LC_TIME. Its schema default ('24h') is what GNOME's
   DesktopClockFormat L8-16 · readGnomeHourCycle L23-32 · layer L41
-- `DesktopConfig.ts` (69)
-  trimmedString L11-12 · DesktopConfig L36-65 · layerTest L67-68
+- `DesktopConfig.ts` (71)
+  trimmedString L11-12 · DesktopConfig L36-67 · layerTest L69-70
 - `DesktopConnectionCatalogStore.test.ts` (327)
   layerSafeStorageFor L32-54 · layerFor L56-93
 - `DesktopConnectionCatalogStore.ts` (584) — oxlint-disable effecttsgo/node-builtin-import -- `node:crypto` names the backup of an undecryptable catalog by
@@ -51,52 +51,54 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopEarlyElectronStartup.ts` (205)
   EarlyDesktopSettingsInput L18-23 · EarlyLinuxElectronOptionsInput L25 · EarlyLinuxElectronOptions L27-31 · resolveLinuxDesktopEntryName L33-34 · resolveEarlyDesktopSettingsPath L51-69 · resolveEarlyLinuxPasswordStorePreference L71-81 · resolveLinuxDisableFeaturesSwitch L128-149 · resolveEarlyLinuxElectronOptions L151-166 · restoreEarlyLinuxDeviceScaleFactor L167-204
 - `DesktopEnvironment.test.ts` (76)
-- `DesktopEnvironment.ts` (281)
-  MakeDesktopEnvironmentInput L21-31 · DesktopEnvironment L33-87 · resolveDesktopAppStageLabel L91-100 · resolveDesktopAppBranding L102-112 · normalizeDesktopArch L114-118 · resolveDesktopRuntimeInfo L120-142 · layer L279-280
+- `DesktopEnvironment.ts` (288)
+  MakeDesktopEnvironmentInput L22-32 · DesktopEnvironment L34-90 · resolveDesktopAppStageLabel L94-103 · resolveDesktopAppBranding L105-115 · normalizeDesktopArch L117-121 · resolveDesktopRuntimeInfo L123-145 · layer L286-287
 - `DesktopExitChildren.test.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- Spawns a real process tree for /proc.
 - `DesktopExitChildren.ts` (88) — oxlint-disable effecttsgo/node-builtin-import -- Runs synchronously in the process "exit" event, where nothing
   stopChildProcessesBeforeExit L70-82 · stopZygotesBeforeExit L83-87
 - `DesktopLegacyLocalStorage.ts` (107) — Reads the V1 profile without opening it in Chromium, even while V1 runs.
   DesktopLegacyLocalStorage L14-21 · layer L106
-- `DesktopLifecycle.test.ts` (333)
-  layerElectronApp L22-63 · layerElectronWindow L71-85 · layerDesktopWindow L87-332
-- `DesktopLifecycle.ts` (369)
-  DesktopLifecycleRelaunchError L26-36 · DesktopLifecycleRuntimeServices L38-44 · DesktopLifecycleRegistrationServices L46-52 · DesktopLifecycle L53-73 · addScopedListener L75-97 · QuitState L112-119 · handleBeforeQuit L148-195 · quitFromSignal L197-224 · make L225-366 · layer L368
-- `DesktopLinuxUrlHandler.test.ts` (309)
-  RecordedRegistration L17-24
-- `DesktopLinuxUrlHandler.ts` (441) — AppImage integrators choose the .desktop filename, so setDesktopName cannot identify it for protocol registrat
-  DesktopLinuxUrlHandlerRegistrationError L18-32 · DesktopLinuxUrlHandlerCacheRefreshError L36-49 · escapeDesktopEntryExecArgument L61-71 · renderUrlHandlerDesktopEntry L79-97 · parseUrlHandlerExecTarget L99-109 · appImageUrlHandlerPath L111-115 · renderAppImageUrlHandler L123-151 · replacedVersionedAppImagePath L157-173 · linuxThemeIconNames L176-179 · DesktopLinuxUrlHandler L184-191 · make L192-438 · layer L440
-- `DesktopManagedPolicy.ts` (65) — DesktopManagedPolicy - the administrator's managed policy as the desktop app reads it, at most
-  FoundPolicy L23 · DesktopManagedPolicy L26-32 · layer L34-52 · layerTest L53-64
+- `DesktopLifecycle.test.ts` (338)
+  layerElectronApp L22-60 · layerElectronWindow L68-82 · layerDesktopWindow L84-337
+- `DesktopLifecycle.ts` (384)
+  DesktopLifecycleRelaunchError L26-36 · DesktopLifecycleRuntimeServices L38-44 · DesktopLifecycleRegistrationServices L46-52 · DesktopLifecycle L53-71 · addScopedListener L73-95 · QuitState L110-117 · handleBeforeQuit L146-203 · quitFromSignal L205-230 · layer L381-383
+- `DesktopLinuxUrlHandler.test.ts` (353)
+  RecordedRegistration L17-25
+- `DesktopLinuxUrlHandler.ts` (479) — AppImage integrators choose the .desktop filename, so setDesktopName cannot identify it for protocol registrat
+  DesktopLinuxUrlHandlerRegistrationError L18-32 · DesktopLinuxUrlHandlerCacheRefreshError L36-49 · escapeDesktopEntryExecArgument L61-71 · needsExecQuoting L72 · renderUrlHandlerDesktopEntry L81-99 · parseUrlHandlerExecTarget L101-111 · appImageUrlHandlerPath L113-120 · executableLinkPath L121-125 · renderAppImageUrlHandler L133-165 · replacedVersionedAppImagePath L171-187 · linuxThemeIconNames L190-193 · DesktopLinuxUrlHandler L198-205 · make L206-476 · layer L478
+- `DesktopManagedPolicy.ts` (72) — DesktopManagedPolicy - the administrator's managed policy as the desktop app reads it, at most
+  FoundPolicy L22 · DesktopManagedPolicy L25-34 · layer L44-59 · layerTest L60-71
+- `DesktopNetworkCost.ts` (77) — False when the OS cannot say, so background work runs as it did before.
+  DesktopNetworkCost L9-15 · layer L76
 - `DesktopObservability.test.ts` (299)
   ExportedRequest L73-77
 - `DesktopObservability.ts` (750)
   RotatingLogFileWriter L46-49 · DesktopBackendOutputLogShape L51-60 · DesktopBackendOutputLogFactory L62-67 · DesktopLogAnnotations L71 · DesktopComponentLogger L73-85 · makeComponentLogger L87-103 · DesktopLogFileWriterConfigurationError L105-115 · DesktopLogFileWriterError L117-119 · BufferedBackendOutputChunk L144-148 · BackendOutputSession L150-157 · appendBoundedOutputChunk L159-236 · makeRotatingLogFileWriter L253-365 · layer L743-749
 - `DesktopPreReadyFileSystem.ts` (66) — oxlint-disable effecttsgo/node-builtin-import -- Effect's Node FileSystem is async, and pre-ready startup must
   make L36-63 · layer L65
-- `DesktopPreReadyPlatform.test.ts` (187)
-- `DesktopPreReadyPlatform.ts` (214) — oxlint-disable effecttsgo/node-builtin-import -- pre-ready Electron setup reads settings, prepares the Linux d
-  DesktopPreReadyCommandLineReader L25-28 · readCommandLineSwitchValue L30-40 · resolveEarlyLinuxElectronOptionsFromProcess L42-50 · DesktopPreReadyElectronOptions L52-58 · make L69-209 · layer L210-213
-- `DesktopPrimaryPaste.test.ts` (71)
+- `DesktopPreReadyPlatform.test.ts` (222)
+- `DesktopPreReadyPlatform.ts` (244) — oxlint-disable effecttsgo/node-builtin-import -- pre-ready Electron setup reads settings, prepares the Linux d
+  DesktopPreReadyCommandLineReader L27-30 · readCommandLineSwitchValue L32-45 · keepAliveAfterLastGpuFallback L46-54 · resolveEarlyLinuxElectronOptionsFromProcess L56-64 · DesktopPreReadyElectronOptions L66-72 · make L84-239 · layer L240-243
+- `DesktopPrimaryPaste.test.ts` (76)
 - `DesktopPrimaryPaste.ts` (51) — Chrome applies gtk-enable-primary-paste from chrome/, which Electron does not include.
   DesktopPrimaryPaste L8-18 · readGtkPrimaryPasteEnabled L30-40 · layer L50
 - `DesktopShutdown.ts` (36)
   DesktopShutdown L7-16 · layer L35
 - `DesktopStartupRecovery.test.ts` (187)
-- `DesktopStartupRecovery.ts` (379)
-  StartupRecoveryOffer L31-36 · StartupRecoveryAction L39-41 · isRecoveryUpdate L42-47 · resolveStartupRecoveryOffer L49-75 · describeOffer L87-123 · buildStartupRecoveryHtml L125-160 · listen L161-378
-- `DesktopState.ts` (37) — Startup health of the primary local backend, read by the startup recovery window.
-  PrimaryBackendStartup L11-14 · DesktopState L16-26 · layer L36
+- `DesktopStartupRecovery.ts` (364)
+  StartupRecoveryOffer L33-38 · StartupRecoveryAction L41-43 · isRecoveryUpdate L44-49 · resolveStartupRecoveryOffer L51-77 · describeOffer L82-116 · buildStartupRecoveryHtml L118-145 · listen L146-363
+- `DesktopState.ts` (40) — Startup health of the primary local backend, read by the startup recovery window.
+  PrimaryBackendStartup L11-14 · DesktopState L16-28 · layer L39
 - `DesktopStatePaths.ts` (35)
   JoinPath L3 · normalizeConfiguredBaseDir L5-11 · resolveDesktopBaseDir L13-23 · resolveDesktopStateDir L25-34
 - `DesktopUserData.test.ts` (93)
-- `DesktopUserData.ts` (139)
-  DesktopUserDataInitializationError L7-32 · resolveUserDataPath L34-98 · clearStaleGpuCaches L110-138
+- `DesktopUserData.ts` (143)
+  DesktopUserDataInitializationError L7-32 · resolveUserDataPath L34-102 · clearStaleGpuCaches L114-142
 - `DesktopWebLinks.test.ts` (111)
 - `DesktopWebLinks.ts` (90)
   isWebLink L10-14 · isWebPageFile L16 · DesktopWebLinks L18-24 · layer L89
-- `chromiumLocalStorage.ts` (436) — Read without LevelDB's lock so another app can keep the profile open.
-  LevelDbFormatError L14-16 · decodeLatin1 L29-35 · Reader L37-71 · crc32c L87-91 · decompressSnappy L98-143 · readLogRecords L144-194 · LiveFiles L196-200 · readManifest L202-250 · VersionedEntry L252-255 · EntryMap L257 · record L261-265 · readWriteBatch L267-283 · readBlock L285-296 · blockEntries L298-316 · readTable L318-340 · decodeChromiumString L341-347 · ChromiumLocalStorageReadError L349-359 · readChromiumLocalStorage L361-435
+- `chromiumLocalStorage.ts` (432) — Read without LevelDB's lock so another app can keep the profile open.
+  LevelDbFormatError L14-16 · decodeLatin1 L29-31 · Reader L33-67 · crc32c L83-87 · decompressSnappy L94-139 · readLogRecords L140-190 · LiveFiles L192-196 · readManifest L198-246 · VersionedEntry L248-251 · EntryMap L253 · record L257-261 · readWriteBatch L263-279 · readBlock L281-292 · blockEntries L294-312 · readTable L314-336 · decodeChromiumString L337-343 · ChromiumLocalStorageReadError L345-355 · readChromiumLocalStorage L357-431
 - `stdioErrors.test.ts` (11)
 - `stdioErrors.ts` (14) — libuv has no name for EDQUOT, so Node reports it as code "UNKNOWN" with the raw errno.
   handleStdioError L7-13

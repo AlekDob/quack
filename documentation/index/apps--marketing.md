@@ -15,38 +15,48 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `copy-docs.mjs` (15) — apps/docs builds the user docs for t3.codes/docs; this deployment serves them.
 - `stage-install-scripts.mjs` (12)
 
+## apps/marketing/src/components/home/
+- `harnesses.ts` (31) — Shown everywhere in this order. `login` is a command, and `signIn` is the key of a translated hint.
+  HARNESSES L2-30
+
 ## apps/marketing/src/
 - `env.d.ts` (2) — <reference types="astro/client" />
 
 ## apps/marketing/src/i18n/
-- `de.ts` (105)
-  de L3-104
-- `en.ts` (109) — Source strings. Every other locale must provide the same shape (see `Messages`).
-  en L3-100 · Widen L102-106 · Messages L108
-- `es.ts` (102)
-  es L3-101
-- `fr.ts` (105)
-  fr L3-104
-- `index.ts` (27)
-  messagesFor L26
-- `ja.ts` (105)
-  ja L3-104
-- `ko.ts` (101)
-  ko L3-100
-- `locales.ts` (53) — `code` is Astro's locale code and the BCP 47 tag for `<html lang>` and hreflang. `path` is the URL
-  LOCALES L4-15 · Locale L17 · DEFAULT_LOCALE L19-21 · LOCALIZED_PATHS L22 · LocalizedPath L24 · isLocalizedPath L26-27 · localeInfo L29 · localizedHref L31-37 · localeStaticPaths L38-44 · templateParts L45-49 · fillTemplate L51-52
-- `pl.ts` (105) — Polish. Same shape as `en` (see `Messages`). `{name}` placeholders survive translation.
-  pl L4-104
-- `pt-BR.ts` (105)
-  ptBR L3-104
-- `ru.ts` (101)
-  ru L3-100
-- `zh.ts` (99)
-  zh L3-98
+- `de.ts` (100)
+  de L3-99
+- `en.ts` (103) — Source strings. Every other locale must provide the same shape (see `Messages`).
+  en L3-94 · Widen L96-100 · Messages L102
+- `es.ts` (99)
+  es L3-98
+- `fr.ts` (101)
+  fr L3-100
+- `index.ts` (29)
+  messagesFor L28
+- `ja.ts` (99)
+  ja L3-98
+- `ko.ts` (96)
+  ko L3-95
+- `locales.ts` (54) — `code` is Astro's locale code and the BCP 47 tag for `<html lang>` and hreflang. `path` is the URL
+  LOCALES L4-16 · Locale L18 · DEFAULT_LOCALE L20-22 · LOCALIZED_PATHS L23 · LocalizedPath L25 · isLocalizedPath L27-28 · localeInfo L30 · localizedHref L32-38 · localeStaticPaths L39-45 · templateParts L46-50 · fillTemplate L52-53
+- `pl.ts` (101) — Polish. Same shape as `en` (see `Messages`). `{name}` placeholders survive translation.
+  pl L4-100
+- `pt-BR.ts` (99)
+  ptBR L3-98
+- `ru.ts` (95)
+  ru L3-94
+- `sv.ts` (98)
+  sv L3-97
+- `zh.ts` (95)
+  zh L3-94
 
 ## apps/marketing/src/lib/
-- `homeMotion.ts` (95)
-  startHomeMotion L1-94
+- `fitLines.ts` (31) — Rough letter widths in ems for the site's semibold sans, checked in this order.
+  fitLines L22-30
+- `logoPhysics.ts` (469) — The headline the logos land on. A logo still inside something above it must not sink into it.
+  Logo L15-25 · Hung L26-38 · letterBoxes L45-78 · startLogoPhysics L79-468
+- `macstories.ts` (7) — An exact cut from Federico Viticci's write-up. A longer one is in Praise.astro.
+  MACSTORIES_AWARD L1-6
 - `platform.test.ts` (51) — Android user agents also contain "Linux".
 - `platform.ts` (25) — Mobile checks come first: Android user agents contain "Linux" and iOS
   Platform L3 · detectPlatform L5-18 · getMobileStoreUrl L20-24
@@ -57,10 +67,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SITE_ORIGIN L3 · SITE_NAME L4 · SITE_TAGLINE L5-8 · OFFICIAL_PROFILES L9-14 · JsonLd L16 · absoluteUrl L22 · organizationJsonLd L24-31 · websiteJsonLd L33-39 · softwareJsonLd L41-55 · breadcrumbJsonLd L57-65 · jsonLdGraph L67-71 · STATIC_PAGES L72-79
 - `site.ts` (8)
   GITHUB_REPOSITORY_URL L1 · IOS_APP_STORE_URL L3-4 · ANDROID_PLAY_STORE_URL L6-7
-- `stats.ts` (29) — Runs at build time, so each deploy picks up the current count.
-  fetchGithubStars L6-23 · MARKETING_STATS L25-28
-- `tweets.ts` (143)
-  Tweet L1-6 · tweets L8-142
+- `stats.ts` (6) — Hard-coded for now, because looking it up on every build runs into GitHub's rate limit.
+  MARKETING_STATS L1-5
+- `tweets.ts` (381) — Who the quoted people are, from their own bios and sites. Someone without an entry shows as their handle.
+  Tweet L1-8 · people L9-32 · tweets L34-375 · tweetBy L376-380
 
 ## apps/marketing/src/pages/
 - `llms.txt.ts` (33) — https://llmstxt.org: a plain index that tells AI agents which domain and links are official.

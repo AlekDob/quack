@@ -21,14 +21,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Row L13 · row L15-27 · aggregate L29-62
 - `agentActivityWidgetTimeline.ts` (139) — The widget only refreshes while the app is open, so after this long it stops
   AGENT_ACTIVITY_WIDGET_STALE_AFTER_MS L10 · AgentActivityWidgetSource L12-16 · countTable L18-24 · agentActivityText L25-84 · agentActivityWidgetTimeline L86-138
-- `publishAgentActivityWidget.ios.ts` (35)
-  publishAgentActivityWidget L12-21 · republishAgentActivityWidget L22-24 · updateTimeline L26-34
+- `publishAgentActivityWidget.ios.ts` (38)
+  publishAgentActivityWidget L13-22 · republishAgentActivityWidget L23-25 · updateTimeline L27-37
 - `publishAgentActivityWidget.ts` (10)
   publishAgentActivityWidget L4-7 · republishAgentActivityWidget L9
 - `publishSubscriptionUsage.android.ts` (31)
   publishSubscriptionUsage L8-30
-- `publishSubscriptionUsage.ios.ts` (12)
-  publishSubscriptionUsage L7-11
+- `publishSubscriptionUsage.ios.ts` (14)
+  publishSubscriptionUsage L8-13
 - `publishSubscriptionUsage.ts` (4)
   publishSubscriptionUsage L3
 - `subscriptionUsageSnapshot.test.ts` (183)

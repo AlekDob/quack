@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `androidFoldScene.test.ts` (26)
 - `androidFoldScene.ts` (403)
   DEFAULT_FOLD_INNER_ASPECT L29 · isFoldInnerAspect L30-31 · panelPath L33-63 · roundedRectPath L65-78 · coverPath L80-82 · createAndroidFoldScene L84-402
-- `deviceFraming.ts` (81)
-  createDeviceFraming L3-80
+- `deviceFraming.ts` (91)
+  createDeviceFraming L3-90
 - `deviceMotion.ts` (268) — q and -q represent the same orientation.
   rotationVector L4-11 · fromVector L12-17 · createDeviceMotion L30-267
 - `deviceViewSnap.ts` (26)

@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/markdown/
-- `markdownText.ts` (86)
-  replaceDirectives L17-47 · inlineDirectiveMarkdown L48-59 · renderCodexInlineDirectivesAsMarkdown L61-65 · renderCodexDirectivesForCopy L66-76 · decodeMarkdownLinkEscapes L77-85
-- `wordsHast.test.ts` (506)
-- `wordsHast.ts` (1744)
-  MarkdownExtensions L29-62 · WordsHastOptions L64-74 · RenderOptions L123 · renderToHtml L133-141 · properties L145-166 · Tokenized L168-177 · tokenize L178-379 · hasRawHeading L388-406 · parse L407-439 · openParagraph L440-449 · normalizeRawTables L450-457 · normalizeRawTable L459-481 · sanitizeMath L532-554 · Walk L556-573 · utf16Offsets L574-585 · directiveAttributes L598-613 · codexDirective L614-653 · stripPositions L657-666 · recoverIndentedCode L667-724 · isLooseList L725-740 · keepListNumbers L744-757 · linkText L766-797 · transform L799-944 · imageOwnsLine L945-955 · trailingImagesStart L961-969 · breakLines L971-1057 · mathWrapper L1068-1097 · restoreMath L1099-1109 · InsightSource L1120-1133 · insightSource L1134-1240 · +17 more
+- `markdownText.ts` (88)
+  replaceDirectives L17-49 · inlineDirectiveMarkdown L50-61 · renderCodexInlineDirectivesAsMarkdown L63-67 · renderCodexDirectivesForCopy L68-78 · decodeMarkdownLinkEscapes L79-87
+- `wordsHast.test.ts` (727)
+- `wordsHast.ts` (2005)
+  MarkdownExtensions L37-73 · WordsHastOptions L75-87 · RenderOptions L139 · renderToHtml L146-162 · properties L166-188 · Tokenized L190-196 · isMarkdownHardBreak L201-203 · isEscapedAlertQuote L208-210 · blockquotes L215-226 · opensWithAlertMarker L228-237 · tokenize L238-466 · hasRawHeading L475-493 · parse L494-563 · verifyPositions L565-582 · openParagraph L583-592 · normalizeRawTables L593-600 · normalizeRawTable L602-624 · sanitizeMath L701-723 · Walk L725-742 · utf16Offsets L743-754 · directiveAttributes L767-782 · codexDirective L783-822 · stripPositions L826-835 · recoverIndentedCode L836-893 · isLooseList L894-909 · keepListNumbers L913-926 · linkText L935-976 · expandChildren L977-994 · transform L996-1191 · imageOwnsLine L1192-1202 · +23 more
 - `wordsWasm.d.ts` (5)

@@ -11,10 +11,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `layer.ts` (19)
   layer L18
 - `mobile-database.test.ts` (188)
-- `mobile-database.ts` (377)
-  ClientCacheKind L13-20 · ClientCacheKind L21 · ClientCacheSummaryRow L23-28 · StoredPreferencesJson L30-33 · MobileDatabaseError L61-71 · databaseError L73-75 · MobileDatabase L77-124 · openSqliteDatabase L125-132 · DatabaseReady L134-136 · make L367-371 · layer L373-376
-- `mobile-preferences.ts` (775)
-  IssueSavedView L48-60 · IssueSavedView L61 · ThreadListFilters L69 · PullRequestListPreferences L75-80 · WorkspaceSelections L115 · PullRequestActivityVisibility L121 · Preferences L133-214 · MobilePreferencesLoadError L216-223 · MobilePreferencesSaveError L225-232 · PreferencesFallback L236-240 · MobilePreferencesStore L242-253 · sanitizePreferences L259-572 · layer L774
+- `mobile-database.ts` (381)
+  ClientCacheKind L15-22 · ClientCacheKind L23 · ClientCacheSummaryRow L25-30 · StoredPreferencesJson L32-35 · MobileDatabaseError L63-73 · databaseError L75-77 · MobileDatabase L79-126 · openSqliteDatabase L127-134 · DatabaseReady L136-138 · make L371-375 · layer L377-380
+- `mobile-preferences.ts` (835)
+  IssueSavedView L50-62 · IssueSavedView L63 · ThreadListFilters L71 · PullRequestListPreferences L77-82 · WorkspaceSelections L117 · PullRequestActivityVisibility L123 · Preferences L135-225 · MobilePreferencesLoadError L227-234 · MobilePreferencesSaveError L236-243 · PreferencesFallback L247-251 · MobilePreferencesStore L253-264 · sanitizePreferences L270-607 · layer L834
 - `mobile-secure-storage.ts` (53)
   MobileSecureStorageError L9-20 · MobileSecureStorage L22-29 · layer L52
 - `mobile-storage.test.ts` (70)

@@ -6,20 +6,24 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/layout/
-- `AdaptiveWorkspaceLayout.tsx` (1227)
-  Inspector L150-224 · useStableActions L225-247 · AdaptiveWorkspaceLayout L249-272 · AdaptiveWorkspaceLayoutContent L274-1226
+- `AdaptiveWorkspaceLayout.tsx` (1225)
+  Inspector L151-225 · useStableActions L226-248 · AdaptiveWorkspaceLayout L250-273 · AdaptiveWorkspaceLayoutContent L275-1224
 - `WorkspaceEmptyDetail.tsx` (98)
   WorkspaceEmptyDetail L12-97
-- `adaptive-workspace-context.ts` (109) — The workspace's actions; their identities never change.
-  AdaptiveWorkspaceActions L15-41 · AdaptiveWorkspaceLayoutValue L42-49 · WorkspacePaneStateValue L50-64 · AdaptiveWorkspaceContext L77-91 · WorkspacePaneStateContext L92-100 · useAdaptiveWorkspaceLayout L101-105 · useWorkspacePaneState L106-108
+- `account-presentation.android.tsx` (23) — Opens sign-in, or the account profile when signed in. Android shows it as a route.
+  openAccount L9-11 · accountSheetPresentedAtom L13 · AccountSheetHost L15-17 · AccountRouteScreen L19-22
+- `account-presentation.tsx` (78) — iOS shows the account in a sheet of its own: the iPhone Duo's side rail never takes the bars
+  accountSheetPresentedAtom L17-19 · openAccount L20-22 · closeAccount L24-26 · AccountSheetHost L35-68 · AccountRouteScreen L69-77
+- `adaptive-workspace-context.ts` (112) — The workspace's actions; their identities never change.
+  AdaptiveWorkspaceActions L15-44 · AdaptiveWorkspaceLayoutValue L45-52 · WorkspacePaneStateValue L53-67 · AdaptiveWorkspaceContext L80-94 · WorkspacePaneStateContext L95-103 · useAdaptiveWorkspaceLayout L104-108 · useWorkspacePaneState L109-111
 - `createWorkspaceStackNavigator.android.tsx` (172)
   ViewProps L35 · Descriptor L36 · Route L37 · WorkspaceStackView L39-90 · WorkspaceStackNavigator L92-155 · WorkspaceTypeBag L157-162 · createWorkspaceStackNavigator L164-171
-- `createWorkspaceStackNavigator.ios.tsx` (683)
-  ViewProps L84 · Descriptor L85 · Route L86 · ColumnScreen L98-187 · EmptyDetailHeader L189-202 · WorkspaceColumns L204-474 · WorkspaceStackView L476-606 · WorkspaceStackNavigator L608-661 · WorkspaceTypeBag L663-668 · createWorkspaceStackNavigator L670-677 · sidebarDisplayMode L679-682
+- `createWorkspaceStackNavigator.ios.tsx` (717)
+  ViewProps L85 · Descriptor L86 · Route L87 · ColumnScreen L99-188 · EmptyDetailHeader L190-203 · WorkspaceColumns L205-504 · followNativeCardPop L505-508 · WorkspaceStackView L510-640 · WorkspaceStackNavigator L642-695 · WorkspaceTypeBag L697-702 · createWorkspaceStackNavigator L704-711 · sidebarDisplayMode L713-716
 - `createWorkspaceStackNavigator.tsx` (2)
 - `deferred-navigation.test.ts` (37)
-- `deferred-navigation.ts` (29) — Hold in-place route changes while a workspace mutation is still running.
-  createDeferredNavigation L2-27 · threadSelectionDeferral L28
+- `deferred-navigation.ts` (47) — Hold in-place route changes while a workspace mutation or a native pop is still running.
+  createDeferredNavigation L2-45 · threadSelectionDeferral L46
 - `inspector-bar-store.tsx` (41) — Closes the inspector from its bar: hides the column, or dismisses the sheet.
   InspectorCloseContext L4 · createInspectorBarStore L9-25 · InspectorBarStore L27-29 · useInspectorBarSlot L30-40
 - `inspector-host.android.tsx` (71) — AppBar draws the bar inline on Android; the slot keeps a pane's options off the thread's route.
@@ -34,8 +38,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NATIVE_MAIL_SEARCH_TOOLBAR_SUPPORTED L8 · NATIVE_MAIL_SEARCH_TOOLBAR_CONTENT_INSET L10 · NativeMailSearchToolbarInput L12-15 · createNativeMailSearchToolbarItem L17-27
 - `nested-stacks.tsx` (60) — Screen options for a stack nested in a sheet, so its pages push inside the sheet with the
   useSheetStackOptions L16-28 · StandaloneStack L37-59
-- `route-options.ts` (171) — Route presets for the root stack. A route says what it is (a page, a sheet, a modal); the
-  HeaderStyle L14 · headerOptions L26-39 · PageRouteOptions L41-56 · pageRoute L57-66 · SheetRouteOptions L68-89 · sheetDetents L91-97 · sheetRoute L98-125 · ModalRouteOptions L127-135 · modalRoute L136-148 · immersiveRoute L149-170
+- `route-options.ts` (174) — Route presets for the root stack. A route says what it is (a page, a sheet, a modal); the
+  HeaderStyle L14 · headerOptions L26-39 · PageRouteOptions L41-56 · pageRoute L57-66 · SheetRouteOptions L68-89 · sheetDetents L91-97 · sheetRoute L98-125 · ModalRouteOptions L127-135 · modalRoute L136-148 · immersiveRoute L149-173
 - `useCollapsedSplitColumn.ts` (63) — Keeps the column a collapsed split shows in step with the router's active detail.
   Appearance L10-12 · useCollapsedSplitColumn L13-62
 - `useOpenWorkspaceDetail.ts` (21) — Opens a thread or pull request from another page. Android shows one detail page at a time, so
@@ -50,8 +54,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceInspectorPane L23-123
 - `workspace-inspector-sheet.tsx` (76) — Closes the inspector sheet around the inspector, then runs `then` once it is gone: a route
   InspectorSheetContext L15-17 · WorkspaceInspectorSheet L18-75
-- `workspace-overlay-routes.ts` (66) — Root routes listed as presented over the workspace, including ones that are plain cards on
-  registerPresentedRoutes L47-51 · isWorkspaceOverlayRoute L52-56 · workspaceRoutesOf L57-65
+- `workspace-overlay-routes.test.ts` (46)
+  openTab L15-45
+- `workspace-overlay-routes.ts` (81) — Root routes listed as presented over the workspace, including ones that are plain cards on
+  registerPresentedRoutes L47-51 · isWorkspaceOverlayRoute L52-56 · workspaceRoutesOf L57-71 · workspaceTabRoutesOf L72-80
 - `workspace-pane-animation.ts` (9) — Panes can open and close together; matching duration and easing prevents the center pane from wobbling.
   WORKSPACE_PANE_TIMING L4-8
 - `workspace-pane-divider.tsx` (97)
@@ -72,8 +78,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ListFilterMenu L8-41
 - `ListSearchToolbar.android.tsx` (100)
   ListSearchToolbar L17-99
-- `SavedViewsMenu.tsx` (197)
-  SavedViewIdentity L19 · SavedViewsMenu L22-196
+- `SavedViewsMenu.tsx` (196)
+  SavedViewIdentity L18 · SavedViewsMenu L21-195
 - `SharedSlotTitle.tsx` (73)
   SharedSlotTitle L20-72
 - `WorkspaceBrandTitle.tsx` (23) — The title of a workspace list tab: the brand and the connection status.
@@ -82,38 +88,38 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceExtraTab L8-24
 - `WorkspaceListEmptyDetail.tsx` (54) — The thread list's route in split view, where the list is the sidebar beside it: an empty
   WorkspaceListEmptyDetail L14-53
-- `WorkspaceListHeader.android.tsx` (117)
-  WorkspaceListHeader L17-116
-- `WorkspaceListHeader.tsx` (103)
-  WorkspaceListHeader L15-17 · SidebarColumnHeader L19-102
-- `WorkspaceListHeader.types.ts` (37) — The header of the workspace thread list, on Home and in the sidebar column.
-  WorkspaceListHeaderProps L4-30 · workspaceListFilterIcon L32-36
+- `WorkspaceListHeader.android.tsx` (112)
+  WorkspaceListHeader L17-111
+- `WorkspaceListHeader.tsx` (98)
+  WorkspaceListHeader L15-17 · SidebarColumnHeader L19-97
+- `WorkspaceListHeader.types.ts` (38) — The header of the workspace thread list, on Home and in the sidebar column.
+  WorkspaceListHeaderProps L4-31 · workspaceListFilterIcon L33-37
 - `WorkspaceNativeTabs.ios.tsx` (307)
   RetainedWorkspaceTab L46-152 · SlotWorkspace L154 · WorkspaceNativeTabs L156-306
 - `WorkspaceNoTabs.tsx` (22)
   WorkspaceNoTabs L7-21
 - `WorkspaceRootScreen.android.tsx` (177)
   WorkspaceRootScreen L43-45 · WorkspaceRoot L47-165 · WorkspacePageFrame L166-176
-- `WorkspaceRootScreen.tsx` (251)
-  WorkspaceRootTitle L58-90 · WorkspaceRootContent L92-239 · WorkspaceRootScreen L241-250
+- `WorkspaceRootScreen.tsx` (257)
+  WorkspaceRootTitle L61-93 · WorkspaceRootContent L95-245 · WorkspaceRootScreen L247-256
 - `WorkspaceSectionToolbar.tsx` (101)
   WorkspaceTabToolbarButtons L20-61 · useSectionHeaderCompose L63-71 · WorkspaceSectionToolbar L73-100
 - `WorkspaceSidebarColumn.android.tsx` (10) — Android draws the sidebar's bar in-tree, so the column needs no stack of its own.
   WorkspaceSidebarColumn L4-9
 - `WorkspaceSidebarColumn.tsx` (31) — The iOS sidebar column hosts its own stack so it gets a native bar with the brand title.
   WorkspaceSidebarColumn L10-30
-- `WorkspaceTabDock.ios.tsx` (102)
-  WorkspaceTabDock L32-101
+- `WorkspaceTabDock.ios.tsx` (112)
+  WorkspaceTabDock L38-111
 - `WorkspaceTabDock.tsx` (4)
   WorkspaceTabDock L1-3
 - `WorkspaceTabPanes.tsx` (65) — A tab mounts on first visit, then stays a live native view under the shown one, like iOS's
   WorkspaceTabPanes L11-37 · WorkspaceTabPane L38-62
 - `WorkspaceTabsContext.tsx` (134)
   WorkspaceTabsContext L24-34 · useWorkspaceTabControls L38-42 · useWorkspaceTabsSelector L43-52 · useWorkspaceTabs L53-57 · MobilePreferencesResult L59-61 · resolveWorkspaceTabsSelection L62-80 · createWorkspaceTabsModel L81-102 · WorkspaceTabsProvider L104-133
-- `WorkspaceThreadSidebar.tsx` (101)
-  Route L19 · selectedThreadKey L21-44 · WorkspaceThreadSidebar L45-100
-- `WorkspaceToolbar.tsx` (268)
-  WorkspaceToolbar L35-267
+- `WorkspaceThreadSidebar.tsx` (103)
+  Route L20 · selectedThreadKey L22-45 · WorkspaceThreadSidebar L46-102
+- `WorkspaceToolbar.tsx` (267)
+  WorkspaceToolbar L35-266
 - `android-workspace-navigation-colors.ts` (57) — A dark page swallows the native shadow, so the fill alone has to lift the pill off the page
   floatingContainerColor L11-20 · androidWorkspaceNavigationColors L22-56
 - `android-workspace-tabs.ts` (39) — Settings joins the two list tabs as a top-level Android destination.
@@ -139,20 +145,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useWorkspacePage L9-15 · useSidebarWorkspaceTabs L17-28 · useCompactWorkspaceTabs L30-43 · useFloatingWorkspaceTabs L44-52 · useSystemWorkspaceTabBar L54-66
 - `useWorkspaceCompose.ts` (13)
   useWorkspaceCompose L6-12
-- `workspace-detail-selection.test.ts` (127)
-  State L38 · RouterAction L39 · apply L48-53 · select L55-61 · push L63-65
-- `workspace-detail-selection.ts` (118) — A page the workspace's detail column shows on its own: what a list row selects.
-  RootParams L11-13 · WorkspaceDetail L14-19 · WorkspaceDetailSheet L20-23 · SelectWorkspaceDetailAction L27-35 · selectWorkspaceDetail L36-41 · RouteLike L49 · showsDetail L51-59 · setNativelyPoppingWorkspaceRoute L62-70 · workspaceDetailState L71-90 · workspaceDetailRouter L91-107 · workspaceDetailLinkAction L108-117
+- `workspace-detail-selection.test.ts` (162)
+  State L39 · RouterAction L40 · apply L49-54 · select L56-62 · push L64-66
+- `workspace-detail-selection.ts` (142) — A page the workspace's detail column shows on its own: what a list row selects.
+  RootParams L11-13 · WorkspaceDetail L14-19 · WorkspaceDetailSheet L20-23 · SelectWorkspaceDetailAction L27-35 · selectWorkspaceDetail L36-41 · RouteLike L49 · showsDetail L51-59 · setNativelyPoppingWorkspaceRoute L62-70 · workspaceDetailState L71-95 · pushOntoShownDetail L96-112 · workspaceDetailRouter L113-131 · workspaceDetailLinkAction L132-141
 - `workspace-list-header-items.ts` (75)
   NativeHeaderMenuItems L11 · NativeHeaderIcon L12 · sfSymbolIcon L14-16 · toNativeHeaderMenuItems L18-37 · createWorkspaceListHeaderItems L38-74
 - `workspace-list-insets.ts` (10) — How far an empty workspace list keeps its message below a glass bar and its search.
   useWorkspaceListEmptyTopInset L6-9
 - `workspace-selection-store.test.ts` (84)
-- `workspace-selection-store.ts` (255)
-  save L45-57 · withoutRouteKeys L58-77 · hydrateWorkspaceSelections L78-90 · currentWorkspaceSelections L92-99 · recordWorkspaceSelections L100-111 · sameThread L113-120 · markWorkspaceThreadReopened L121-131 · workspaceThreadReopening L132-136 · environmentRemoved L138-148 · workspaceSelectionCheck L149-168 · workspaceThreadKeepsPosition L174-183 · leaveWorkspaceThreadPosition L184-192 · workspaceThreadReturnPosition L193-201 · forgetWorkspaceThread L202-208 · workspaceHasColumns L209-220 · settingsLinkPage L221-229 · launchWorkspaceURL L230-247 · firstWorkspaceDetailOpen L248-254
-- `workspace-tab-navigation.test.ts` (169)
-- `workspace-tab-navigation.ts` (357)
-  RouteLike L9-13 · ThreadSelection L14 · PullRequestSelection L15 · IssueSelection L16-18 · DEFAULT_SETTINGS_PAGE L19 · workspaceTabColumns L21-30 · rememberedSettingsPage L35-46 · rememberedThreadReopens L47-52 · showsThread L54-65 · threadReopenedByTab L66-79 · threadHasPageOpened L80-86 · WorkspaceSelectionCheck L87-91 · stringParam L93-96 · pullRequestSelection L98-117 · samePullRequest L119-130 · issueSelection L134-146 · sameIssue L148-159 · workspaceSelectionsIn L160-209 · identityOf L211-216 · keyed L221-227 · keyedPage L228-232 · detailRoute L234-292 · workspaceTabNavigationState L293-341 · workspaceTabPage L342-356
+- `workspace-selection-store.ts` (220)
+  save L44-56 · withoutRouteKeys L57-76 · hydrateWorkspaceSelections L77-89 · currentWorkspaceSelections L91-98 · recordWorkspaceSelections L99-110 · sameThread L112-119 · markWorkspaceThreadReopened L120-130 · workspaceThreadReopening L131-135 · environmentRemoved L137-147 · workspaceSelectionCheck L148-166 · forgetWorkspaceThread L167-173 · workspaceHasColumns L174-185 · settingsLinkPage L186-194 · launchWorkspaceURL L195-212 · firstWorkspaceDetailOpen L213-219
+- `workspace-tab-navigation.test.ts` (176)
+- `workspace-tab-navigation.ts` (348)
+  RouteLike L9-13 · ThreadSelection L14 · PullRequestSelection L15 · IssueSelection L16-18 · DEFAULT_SETTINGS_PAGE L19 · workspaceTabColumns L21-30 · rememberedSettingsPage L35-46 · rememberedThreadReopens L47-52 · showsThread L54-65 · threadReopenedByTab L66-79 · threadHasPageOpened L80-86 · WorkspaceSelectionCheck L87-91 · stringParam L93-96 · pullRequestSelection L98-117 · samePullRequest L119-130 · issueSelection L134-146 · sameIssue L148-159 · workspaceSelectionsIn L160-209 · identityOf L211-216 · keyed L221-227 · keyedPage L228-232 · detailRoute L234-292 · workspaceTabNavigationState L293-332 · workspaceTabPage L333-347
 - `workspace-tabs-state.test.ts` (375)
   flattenStyle L72-219 · setup L221-246 · selected L248-252 · pressBack L253-374
 - `workspace-tabs-state.ts` (190)

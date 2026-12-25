@@ -6,25 +6,27 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/sourceControl/
+- `AgentSourceControlEnvironment.ts` (56) — What the forge of a checkout adds to the environment of the agents working in it.
+  AgentSourceControlEnvironment L11-18 · layer L29-54 · layerNone L55
 - `ServerSourceControlHost.ts` (58)
   layer L13-57
-- `SourceControlDiscovery.test.ts` (179)
+- `SourceControlDiscovery.test.ts` (141)
 - `SourceControlDiscovery.ts` (172)
   DiscoveryProbe L24-30 · VcsProbe L32-36 · DiscoveryProbeResult L38-47 · SourceControlDiscovery L68-75 · make L76-169 · layer L171
-- `SourceControlProviderRegistry.test.ts` (472)
-  makeRegistry L82-159
+- `SourceControlProviderRegistry.test.ts` (473)
+  makeRegistry L81-161
 - `SourceControlProviderRegistry.ts` (446)
   SourceControlProviderRegistration L37-41 · SourceControlProviderHandle L43-46 · SourceControlProviderRegistry L48-72 · unsupportedProvider L74-133 · selectProviderContext L135-161 · claimingKind L162-167 · UnknownRemoteLookup L168-191 · discoveryFingerprint L193-203 · bindProviderContext L205-264 · makeWithProviders L416-431 · layer L445
-- `SourceControlRepositoryService.test.ts` (755)
-  makeProvider L31-51 · processOutput L53-61 · layer L63-104 · rejectingSsh L249-276 · rejectingHttps L342-627 · failingPush L629-754
-- `SourceControlRepositoryService.ts` (718)
-  SourceControlRepositoryService L45-65 · SourceControlPreparedClone L67-72 · SourceControlCloneOptions L74-80 · mapRepositoryError L98-112 · toRepositoryInfo L114-126 · redactRemoteUrl L127-143 · redactUrlCredentials L149-157 · publishPushFailureDetail L158-177 · CloneFallback L179-187 · fallbackClone L188-212 · isRetryableFallbackError L221-226 · fallbackFailureDetail L228-243 · selectRemoteUrl L245-258 · make L259-715 · layer L717
+- `SourceControlRepositoryService.test.ts` (729)
+  makeProvider L32-49 · processOutput L51-59 · layer L61-119 · rejectingSsh L264-284 · rejectingHttps L347-728
+- `SourceControlRepositoryService.ts` (734)
+  SourceControlRepositoryService L47-70 · SourceControlPreparedClone L72-77 · SourceControlCloneOptions L79-85 · mapRepositoryError L103-117 · toRepositoryInfo L119-131 · redactRemoteUrl L132-148 · redactUrlCredentials L154-162 · publishPushFailureDetail L163-182 · CloneFallback L184-192 · fallbackClone L193-217 · isRetryableFallbackError L226-231 · fallbackFailureDetail L233-248 · selectRemoteUrl L250-263 · make L264-731 · layer L733
 - `SourceControlSignIn.ts` (83)
   SourceControlSignIn L17-33 · layer L82
-- `builtInDrivers.test.ts` (105)
-  setup L50-104
-- `builtInDrivers.ts` (120)
-  SourceControlDrivers L20-34 · fromInstances L35-44 · DriverImport L46-48 · make L66-114 · layer L116-119
+- `builtInDrivers.test.ts` (90)
+  setup L28-89
+- `builtInDrivers.ts` (117)
+  SourceControlDrivers L19-33 · fromInstances L34-43 · DriverImport L45-47 · DriverLoaders L60-65 · make L66-111 · layer L113-116
 - `sourceControlDefinitions.test.ts` (47)
 - `sourceControlDefinitions.ts` (66) — A host CLI command that merges or closes a change request, such as `gh pr merge`.
   sourceControlDefinitions L2-4 · isChangeRequestCloseCommand L5-13 · changeRequestsClosedBy L28-65

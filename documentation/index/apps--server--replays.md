@@ -6,11 +6,11 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/replays/
-- `AcpRegistry.replay.test.ts` (358)
+- `AcpRegistry.replay.test.ts` (318)
 - `Claude.replay.test.ts` (279)
   readClaudeTranscriptFixture L39-43 · runClaudeReplayFixture L45-278
 - `Codex.replay.test.ts` (123)
-- `Cursor.replay.test.ts` (40)
+- `Cursor.replay.test.ts` (42)
 - `Fx.replay.test.ts` (30) — Recorded where fx's snapshot offers no Full access (0.0.13), so a thread
 - `Kiro.replay.test.ts` (15)
 - `Muse.replay.test.ts` (20)
@@ -19,4 +19,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Pi.replay.test.ts` (15)
 - `Recovery.replay.test.ts` (624)
   splitAfterFirstIdle L166-180
-- `RestartBackgroundNote.replay.test.ts` (301)
+- `RestartBackgroundNote.replay.test.ts` (294)

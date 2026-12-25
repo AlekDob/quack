@@ -12,15 +12,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `command.test.ts` (173)
 - `command.ts` (479)
   resolveSshCommand L28 · SshCommandResult L32-35 · RunSshCommandOptions L37-44 · parseSshConfigOutput L46-60 · parseSshResolveOutput L62-76 · targetConnectionKey L78-80 · remoteStateKey L82-91 · buildSshHostSpec L93-99 · buildSshHostSpecEffect L101-110 · baseSshArgs L112-132 · controlMasterArgs L133-135 · getLastNonEmptyOutputLine L137-145 · SshCommandOutput L147-152 · redactSshErrorOutput L167-176 · shellSingleQuote L178-180 · terminalArg L185-191 · hostKeyVerificationMessage L192-212 · normalizeSshErrorMessage L214-226 · sshTargetLogFields L228-235 · stdinStream L237-239 · runSshCommand L376-416 · resolveSshTarget L418-457 · findLiveControlPath L458-478
-- `config.test.ts` (156)
-  makeTempHomeDir L9-155
-- `config.ts` (443) — Mirrors OpenSSH readconf: the keyword may be followed by one optional "=",
-  parseSshConfigLine L18-67 · expandHomePath L69-71 · hasSshPattern L85-87 · escapeRegex L89-91 · globBytes L95-99 · globMatcher L100-106 · hasGlobWildcard L108-110 · HostCondition L158 · HostRule L160-165 · matchesHostPatterns L167-180 · resolveConfiguredValue L182-201 · resolveConfiguredHostname L203-209 · resolveConfiguredPort L210-213 · KnownHost L299-302 · parseKnownHostsHost L304-321 · parseKnownHosts L323-353 · discoverSshHosts L363-442
+- `config.test.ts` (186)
+  makeTempHomeDir L9-185
+- `config.ts` (459) — Mirrors OpenSSH readconf: the keyword may be followed by one optional "=",
+  parseSshConfigLine L18-67 · expandHomePath L69-71 · hasSshPattern L85-87 · escapeRegex L89-91 · globBytes L95-99 · globMatcher L100-106 · hasGlobWildcard L108-110 · IncludePath L112-117 · isMissingOrUnreadable L118-125 · HostCondition L172 · HostRule L174-179 · matchesHostPatterns L181-194 · resolveConfiguredValue L196-215 · resolveConfiguredHostname L217-223 · resolveConfiguredPort L224-227 · KnownHost L315-318 · parseKnownHostsHost L320-337 · parseKnownHosts L339-369 · discoverSshHosts L379-458
 - `errors.ts` (63)
   SshHostDiscoveryError L3-9 · SshInvalidTargetError L11-16 · SshCommandError L18-25 · SshLaunchError L27-31 · SshPairingError L33-37 · SshHttpBridgeError L39-46 · SshReadinessError L48-54 · SshPasswordPromptError L56-62
-- `launcherTestHarness.ts` (314) — oxlint-disable effecttsgo/node-builtin-import -- Executes the generated remote launcher in an isolated shell w
-  captureLauncherFor L17-59 · captureLauncher L61 · holdLock L63-67 · runLauncher L69-123
-- `tunnel.test.ts` (1634) — oxlint-disable effecttsgo/node-builtin-import -- Runs the generated runner in a real shell.
-  commandArgs L100-102
-- `tunnel.ts` (2505)
-  RemoteT3RunnerOptions L113-118 · SshEnvironmentManagerOptions L120-124 · SshTunnelEntry L126-136 · SshEnvironmentEffectContext L138-146 · SshEnvironmentEffectError L148-155 · isNodeScriptRunner L157-159 · sshRunnerLogFields L161-169 · SshAuthOperationInput L171-177 · SshAuthAttemptInput L179-182 · SshEnvironmentManagerShape L184-204 · buildRemoteNodeEngineCheckScript L258-261 · normalizeSshErrorMessage L263-266 · stripTrailingNewlines L268-270 · applyScriptPlaceholders L272-282 · canBind L294-306 · answersOnLoopback L307-333 · sleep L345-347 · probe L349-385 · SshInvalidArchiveVersionError L1232-1243 · SshMissingRunnerError L1247-1254 · buildRemoteT3RunnerScript L1256-1283 · buildRemoteNodeEnvScript L1285-1292 · buildRemoteLaunchScript L1294-1316 · buildRemotePairingScript L1318-1326 · buildRemoteStopScript L1330-1336 · buildRemoteLogTailScript L1338-1345 · launchOrReuseRemoteServer L1354-1421 · issueRemotePairingToken L1423-1476 · isLoopbackHostname L1565-1571 · resolveLoopbackSshHttpBaseUrl L1573-1593 · +1 more
+- `launcherTestHarness.ts` (325) — oxlint-disable effecttsgo/node-builtin-import -- Executes the generated remote launcher in an isolated shell w
+  captureLauncherFor L17-59 · captureLauncher L61 · holdLock L63-67 · runLauncher L69-125
+- `tunnel.test.ts` (1852) — oxlint-disable effecttsgo/node-builtin-import -- Runs the generated runner in a real shell.
+  commandArgs L102-104
+- `tunnel.ts` (2662)
+  RemoteT3RunnerOptions L121-126 · SshEnvironmentManagerOptions L128-132 · SshTunnelEntry L134-144 · SshEnvironmentEffectContext L146-154 · SshEnvironmentEffectError L156-163 · isNodeScriptRunner L165-167 · sshRunnerLogFields L169-177 · SshAuthOperationInput L179-185 · SshAuthAttemptInput L187-190 · SshEnvironmentManagerShape L192-212 · buildRemoteNodeEngineCheckScript L266-269 · normalizeSshErrorMessage L271-274 · stripTrailingNewlines L276-278 · applyScriptPlaceholders L280-290 · canBind L302-314 · answersOnLoopback L315-341 · sleep L353-355 · probe L357-394 · SshInvalidArchiveVersionError L1387-1398 · SshMissingRunnerError L1402-1409 · buildRemoteT3RunnerScript L1411-1438 · buildRemoteNodeEnvScript L1440-1447 · buildRemoteLaunchScript L1449-1472 · buildRemotePairingScript L1474-1482 · buildRemoteStopScript L1486-1492 · buildRemoteLogTailScript L1494-1501 · launchOrReuseRemoteServer L1510-1578 · issueRemotePairingToken L1580-1633 · isLoopbackHostname L1722-1728 · resolveLoopbackSshHttpBaseUrl L1730-1750 · +1 more

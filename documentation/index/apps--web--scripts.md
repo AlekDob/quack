@@ -8,4 +8,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/scripts/
 - `build-libghostty-wasm.sh` (129)
 - `verify-built-boot.ts` (58) — oxlint-disable effecttsgo/node-builtin-import -- plain Node script CI runs against the built client.
+- `verify-eager-chunks.ts` (102) — Fails when the app's startup chunk graph grows past a budget. Every page downloads these chunks
+  Manifest L23 · ManifestReadError L26-33 · MissingManifestEntryError L35-42 · EagerChunkBudgetError L44-58 · eagerChunkFiles L60-75 · verifyEagerChunks L77-92
 - `warm-dep-cache.ts` (24) — oxlint-disable effecttsgo/node-builtin-import -- plain Node script that dev-runner spawns on a cold cache.

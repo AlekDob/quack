@@ -92,6 +92,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   main L1-8
 
 ## native/resource-monitor/src/
-- `main.rs` (1940)
-  ExternalProcess L31-35 · ExternalProcess L37-48 · Command L49-92 · Command L94-108 · Input L110-116 · Capabilities L117-129 · MemoryPressureEvent L130-140 · HelloEvent L141-153 · IoSemantics L154-160 · ElectronRole L161-167 · ProcessSample L168-188 · ProcessTableEntry L189-196 · ProcessTableEvent L197-287 · ProcessSample L289-299 · SnapshotEvent L300-314 · SnapshotEvent L316-341 · HistoryChunkEvent L342-352 · ErrorEvent L353-362 · CollectorConfig L363-369 · HistoryRecorder L370-374 · HistoryRecorder L376-468 · Discovery L470-474 · Collector L476-480 · Collector L482-869 · process_discovery_refresh_kind L870-876 · process_refresh_kind L878-885 · script_provider L887-913 · electron_role L915-931 · parse_proc_stat L932-945 · inaccessible_process_count L947-949 · +16 more
-- `process_identities.c` (35) — Read all four identity fields from the same Darwin kernel snapshot.
+- `main.rs` (1986)
+  ExternalProcess L31-35 · ExternalProcess L37-48 · Command L49-95 · Command L97-111 · Input L113-119 · Capabilities L120-133 · MemoryPressureEvent L134-144 · HelloEvent L145-157 · IoSemantics L158-164 · ElectronRole L165-171 · ProcessSample L172-192 · ProcessTableEntry L193-200 · ProcessTableEvent L201-325 · ProcessSample L327-337 · SnapshotEvent L338-352 · SnapshotEvent L354-379 · HistoryChunkEvent L380-390 · ErrorEvent L391-400 · CollectorConfig L401-407 · HistoryRecorder L408-412 · HistoryRecorder L414-506 · Discovery L508-512 · Collector L514-518 · Collector L520-907 · process_discovery_refresh_kind L908-914 · process_refresh_kind L916-923 · script_provider L925-951 · electron_role L953-969 · parse_proc_stat L970-983 · inaccessible_process_count L985-987 · +16 more
+- `process_identities.c` (43) — Read all four identity fields from the same Darwin kernel snapshot.

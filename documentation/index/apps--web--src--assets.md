@@ -6,11 +6,13 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/assets/
-- `assetUrls.ts` (117)
-  AssetUrlState L22 · useAssetUrlState L30-55 · useAssetUrlRefresh L57-73 · useAssetUrls L75-107 · isFileResource L109-116
+- `assetUrls.ts` (151)
+  AssetUrlState L28 · useAssetUrlState L36-61 · useShownImageAssetUrlState L69-89 · useAssetUrlRefresh L91-107 · useAssetUrls L109-141 · isFileResource L143-150
 - `longLivedAssetUrls.test.ts` (82)
   MintResult L16 · setup L21-81
 - `longLivedAssetUrls.ts` (93)
   AssetUrlTarget L16-21 · makeLongLivedAssetUrlFamily L30-66 · useLongLivedAssetUrl L73-92
+- `openAssetUrl.ts` (26) — {@link useAssetUrlState} for a file that is open: a dropped connection does not close it.
+  useOpenAssetUrlState L11-25
 - `projectFaviconCache.ts` (120)
   forget L14-18 · openDatabase L20-51 · completed L53-59 · withStore L61-81 · downscaleProjectFavicon L83-106 · projectFaviconCache L108-119

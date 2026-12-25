@@ -6,14 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/zip/
-- `boundedZip.test.ts` (58)
-- `boundedZip.ts` (154) — oxlint-disable effecttsgo/global-timers, effecttsgo/global-date -- Plain promise code driving JSZip, outside a
-  decodeFileName L22-31 · ARCHIVE_MAX_BYTES L33 · ARCHIVE_ENTRY_MAX_BYTES L34 · ARCHIVE_MAX_ENTRIES L35 · ARCHIVE_MAX_RATIO L36 · boundedZip L39-153
+- `boundedZip.test.ts` (323)
+  SyntheticZipEntry L11-20 · buildZip L22-117 · readWithJsZip L119-130 · summarize L132-322
+- `boundedZip.ts` (410) — oxlint-disable effecttsgo/global-timers, effecttsgo/global-date -- Plain promise code driving JSZip, outside a
+  decodeFileName L22-31 · ARCHIVE_MAX_BYTES L33 · ARCHIVE_ENTRY_MAX_BYTES L34 · ARCHIVE_MAX_ENTRIES L35 · ARCHIVE_MAX_RATIO L36 · ZipFilesMap L43 · BoundedZipLimits L45-54 · ZipBudget L56-64 · ResolvedLocalEntry L66-71 · createZipBudget L73-87 · chargeChunk L89-115 · dosDateInUtc L117-128 · isSafeLocalName L130-142 · resolveLocalEntries L144-192 · concatChunks L194-208 · inflateRawBounded L212-266 · tryNativeBoundedZip L268-313 · boundedZip L315-409
 - `encryptedZip.ts` (138)
   readEncryptedZip L17-88 · dosDateInUtc L90-101 · readEntry L103-137
-- `zipDirectory.ts` (81) — Reject oversized directories before JSZip allocates objects for their entries.
-  checkZipDirectory L3-80
+- `zipDirectory.ts` (187)
+  ZipDirectoryEntry L3-11 · ZipDirectoryInfo L13-16 · hasUnsupportedExtraField L25-35 · checkZipDirectory L37-186
 - `zipError.ts` (46) — No GT import: preview workers load this, and their errors cross `postMessage` as a code.
   ZipErrorCode L19 · ZipError L37-43 · isZipError L45
 - `zipErrorMessages.ts` (26) — Translatable text for each `ZipError` code. Keep it out of worker imports.
   ZIP_ERROR_MESSAGES L7-21 · zipErrorText L23-25
+- `zipTree.test.ts` (58)
+- `zipTree.ts` (143)
+  ZipEntry L3-10 · ZipTreeNode L12-18 · ZipTreeRow L20-23 · MutableNode L25-30 · freeze L37-63 · buildZipTree L65-91 · foldedPath L93-100 · flatten L102-124 · flattenZipTree L126-135 · zipFolderLabel L137-142

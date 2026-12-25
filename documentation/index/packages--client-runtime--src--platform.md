@@ -6,28 +6,34 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/platform/
-- `capabilities.ts` (98)
-  PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-25 · CloudSessionIdentity L26-28 · CloudSession L30-36 · RelayDeviceIdentity L38-49 · AnalyticsDevice L50-54 · ClientPresentation L56-61 · PrimaryEnvironmentAuth L63-68 · SshEnvironmentGateway L70-97
+- `capabilities.ts` (111)
+  PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-25 · CloudSessionIdentity L26-28 · CloudSession L30-36 · RelayDeviceIdentity L38-49 · AnalyticsDevice L50-63 · TimelineHistoryGaps L64-67 · ClientPresentation L69-74 · PrimaryEnvironmentAuth L76-81 · SshEnvironmentGateway L83-110
 - `hostYield.ts` (12) — Effect's own yield resumes through `setImmediate` where the host defines it and a
   yieldToHostTimer L7-11
-- `index.ts` (12) — Flat so consumers' inferred types can name it.
-- `orchestrationCache.test.ts` (51)
-  TestCacheDecodeError L18-50
-- `orchestrationCache.ts` (55) — Older caches may contain human turns that bypassed server history budgets.
-  ORCHESTRATION_CACHE_SCHEMA_VERSION L12-14 · ORCHESTRATION_THREAD_CACHE_SCHEMA_VERSION L15-20 · ShellCacheOrigin L21-28 · ShellCacheOrigin L29 · StoredOrchestrationShellSnapshot L31-36 · StoredOrchestrationThreadSnapshot L38-47 · decodeOrDiscardOrchestrationCache L49-54
-- `persistence.ts` (170)
-  CachedShellSnapshot L21-23 · ConnectionPersistenceError L25-52 · ConnectionTargetStore L54-63 · ConnectionRegistrationStore L65-97 · EnvironmentCacheStore L99-161 · EnvironmentOwnedDataCleanup L163-169
-- `shellCacheEncoding.test.ts` (178)
+- `index.ts` (14) — Flat so consumers' inferred types can name it.
+- `jsonRowReader.ts` (192) — Returns the decoded JSON value, or undefined when only the codec can tell.
+  Read L15 · structReader L68-102 · arrayReader L104-120 · unionReader L121-148 · readerFor L150-153 · buildReader L155-182 · makeJsonRowReader L183-191
+- `orchestrationCache.test.ts` (93)
+  TestCacheDecodeError L18-92
+- `orchestrationCache.ts` (56) — 3 can hold rows whose thread `group` an older decoder dropped; replay never resends it.
+  ORCHESTRATION_CACHE_SCHEMA_VERSION L13-15 · ORCHESTRATION_THREAD_CACHE_SCHEMA_VERSION L16-21 · ShellCacheOrigin L22-29 · ShellCacheOrigin L30 · StoredOrchestrationShellSnapshot L32-37 · StoredOrchestrationThreadSnapshot L39-48 · decodeOrDiscardOrchestrationCache L50-55
+- `persistence.ts` (190)
+  CachedShellSnapshot L22-24 · ConnectionPersistenceError L26-54 · ConnectionTargetStore L56-69 · ConnectionRegistrationStore L71-107 · EnvironmentCacheStore L109-181 · EnvironmentOwnedDataCleanup L183-189
+- `serverConfigReuse.ts` (41) — App start and every connect load the same stored config, so its last decode is reused while the
+  makeServerConfigReuse L11-40
+- `shellCacheDecoding.ts` (62)
+  memoize L34-46 · decodeStoredShellRows L47-61
+- `shellCacheEncoding.test.ts` (313)
 - `shellCacheEncoding.ts` (82)
   makeStoredShellSnapshotEncoder L32-81
 - `source.ts` (15) — Each emission is the full current set of platform-managed environments
   PlatformConnectionSource L6-14
-- `storageDocument.test.ts` (374)
-- `storageDocument.ts` (268)
-  StoredConnectionCredential L14-17 · StoredConnectionCredential L18 · ConnectionCatalogDocument L20-37 · ConnectionCatalogDocument L38 · EMPTY_CONNECTION_CATALOG_DOCUMENT L40-48 · replaceCatalogValue L50-57 · removeCatalogValue L59-65 · connectionIdOf L67-76 · routeKey L78-80 · removeRouteMetadata L82-97 · catalogRoutes L99-110 · setRoutesInCatalog L111-131 · registerConnectionInCatalog L133-168 · removeConnectionFromCatalog L169-202 · setConnectionEnabledInCatalog L204-219 · forgetRemovedConnectionsInCatalog L221-226 · setConnectionPinnedInCatalog L228-246 · putRemoteDpopTokenInCatalog L248-267
-- `threadCacheEncoding.test.ts` (204)
-  projectionWith L58-87
-- `threadCacheEncoding.ts` (341)
-  COMPACT_THREAD_CACHE_SCHEMA_VERSION L23-28 · InvalidThreadCache L47-50 · StoredThread L104-107 · Projection L108 · EncodedRow L110-119 · makeThreadCacheWriteOrder L120-146 · makeStoredThreadSnapshotEncoder L147-291 · decodeStoredThreadSnapshot L293-340
-- `threadTriageOutboxStore.ts` (103)
-  PendingThreadTriage L9-20 · PendingThreadTriage L21 · PendingThreadTriages L22 · ThreadTriageOutboxStorageError L28-40 · ThreadTriageOutboxStoreShape L41-56 · makeThreadTriageOutboxStore L57-88 · ThreadTriageOutboxStore L90-102
+- `storageDocument.test.ts` (422)
+- `storageDocument.ts` (323)
+  StoredConnectionCredential L15-18 · StoredConnectionCredential L19 · StoredLastConnectedRoute L21-24 · StoredLastConnectedRoute L25 · ConnectionCatalogDocument L27-45 · ConnectionCatalogDocument L46 · EMPTY_CONNECTION_CATALOG_DOCUMENT L48-56 · replaceCatalogValue L58-65 · removeCatalogValue L67-73 · connectionIdOf L75-84 · routeKey L86-88 · removeRouteMetadata L90-105 · catalogRoutes L107-118 · setRoutesInCatalog L119-147 · registerConnectionInCatalog L149-184 · removeConnectionFromCatalog L185-218 · setConnectionEnabledInCatalog L220-235 · forgetRemovedConnectionsInCatalog L237-242 · setConnectionPinnedInCatalog L244-262 · lastConnectedRoutesFromCatalog L264-270 · setLastConnectedRouteInCatalog L272-301 · putRemoteDpopTokenInCatalog L303-322
+- `threadCacheEncoding.test.ts` (439)
+  projectionWith L124-155
+- `threadCacheEncoding.ts` (472)
+  COMPACT_THREAD_CACHE_SCHEMA_VERSION L24-29 · InvalidThreadCache L48-51 · decodeRows L99-119 · StoredThread L203-206 · Projection L207 · EncodedRow L209-219 · storedThreadIsOlderThan L220-231 · makeThreadCacheWriteOrder L232-277 · makeStoredThreadSnapshotEncoder L278-422 · decodeStoredThreadSnapshot L424-471
+- `threadTriageOutboxStore.ts` (105)
+  PendingThreadTriage L9-22 · PendingThreadTriage L23 · PendingThreadTriages L24 · ThreadTriageOutboxStorageError L30-42 · ThreadTriageOutboxStoreShape L43-58 · makeThreadTriageOutboxStore L59-90 · ThreadTriageOutboxStore L92-104

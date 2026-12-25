@@ -6,13 +6,13 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/browser/
-- `BrowserDeviceToolbar.browser.test.tsx` (72)
-  Viewport L9-71
-- `BrowserDeviceToolbar.tsx` (330)
-  Props L39-45 · BrowserDeviceToolbar L47-329
-- `BrowserProfileReporter.test.ts` (90)
-- `BrowserProfileReporter.ts` (146)
-  ProfileReport L18-24 · startBrowserProfileReporting L43-74 · ReportedProfileEntry L76-79 · ReportedProfiles L81 · DueProfileReport L83-92 · takeDueProfileReports L93-113 · dispatchDueProfileReports L114-137 · sameReportInput L139-145
+- `BrowserDeviceToolbar.browser.test.tsx` (83)
+  Viewport L9-82
+- `BrowserDeviceToolbar.tsx` (341)
+  Props L39-45 · BrowserDeviceToolbar L47-340
+- `BrowserProfileReporter.test.ts` (111)
+- `BrowserProfileReporter.ts` (163)
+  ProfileReport L18-24 · startBrowserProfileReporting L43-74 · ReportedProfileEntry L76-79 · ReportedProfiles L81 · DueProfileReport L83-92 · takeDueProfileReports L93-113 · dispatchDueProfileReports L114-137 · sameReportInput L139-145 · sameBrowserProfiles L147-162
 - `BrowserSurfaceSlot.browser.test.tsx` (43)
 - `BrowserSurfaceSlot.tsx` (190)
   BrowserSurfaceSlotProps L17-33 · BrowserSurfaceSlot L34-40 · BrowserInMainWindow L42-58 · MainWindowBrowserSurfaceSlot L60-189
@@ -22,14 +22,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L77-95 · renderHost L97-164
 - `ElectronBrowserHost.tsx` (191)
   hostedBrowserSessions L37-65 · startAnnotationThemeSync L67-96 · openLinkInPreview L98-113 · startElectronBrowserHost L114-132 · ElectronBrowserHost L134-170 · AuthorizedBrowserWebview L172-181 · useTabProfileId L182-190
-- `HostedBrowserWebview.tsx` (482)
-  ElectronWebview L48-61 · HostedBrowserWebview L63-481
+- `HostedBrowserWebview.tsx` (500)
+  ElectronWebview L48-61 · HostedBrowserWebview L63-499
 - `ScreenRotationIcon.tsx` (20)
   ScreenRotationIcon L1-19
 - `ServerBrowserSurface.browser.test.tsx` (545)
   setup L40-52 · renderSurface L54-81 · growPanel L495-544
-- `ServerBrowserSurface.tsx` (1298)
-  ServerBrowserHandle L53-60 · MouseInput L91 · WheelInput L92 · PagePoint L94-98 · TouchGesture L100-107 · TouchProbe L109-115 · DialogIdentity L117-122 · sameDialogIdentity L124-132 · sameUnidentifiedDialog L134-148 · copyPageText L161-177 · offerDownload L179-194 · ServerBrowserSurface L196-1250 · selectMenuAnchor L1252-1272 · AgentCursorPlacement L1274-1279 · placeAgentCursor L1281-1297
+- `ServerBrowserSurface.tsx` (1301)
+  ServerBrowserHandle L52-59 · MouseInput L90 · WheelInput L91 · PagePoint L93-97 · TouchGesture L99-106 · TouchProbe L108-114 · DialogIdentity L116-121 · sameDialogIdentity L123-131 · sameUnidentifiedDialog L133-147 · copyPageText L160-177 · offerDownload L179-194 · ServerBrowserSurface L196-1253 · selectMenuAnchor L1255-1275 · AgentCursorPlacement L1277-1282 · placeAgentCursor L1284-1300
 - `annotationTheme.ts` (29)
   readPreviewAnnotationTheme L6-28
 - `browserDefaults.ts` (83)
@@ -51,8 +51,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `browserTargetResolver.ts` (126)
   tunnelsEnvironmentLoopback L73-74 · resolveDiscoveredServerUrl L114-117 · resolveExternalServerUrl L118-121 · resolveReachableExternalServerUrl L122-125
 - `browserViewportActions.test.ts` (58)
-- `browserViewportActions.ts` (116) — One browser tab as both the server (thread + tab id) and this window's runtime know it.
-  BrowserViewportTarget L14-18 · BrowserViewportCommitTimeoutError L22-29 · resizeBrowserViewport L70-99 · queueBrowserViewportCommit L100-106 · commitBrowserViewportChange L108-115
+- `browserViewportActions.ts` (117) — One browser tab as both the server (thread + tab id) and this window's runtime know it.
+  BrowserViewportTarget L14-18 · BrowserViewportCommitTimeoutError L22-29 · resizeBrowserViewport L70-100 · queueBrowserViewportCommit L101-107 · commitBrowserViewportChange L109-116
 - `browserViewportLayout.test.ts` (50)
 - `browserViewportLayout.ts` (367)
   BrowserViewportLayout L9-18 · BROWSER_DEVICE_TOOLBAR_HEIGHT L20 · BROWSER_VIEWPORT_RESIZE_RAIL_SIZE L21 · BrowserViewportResizeDirection L23-31 · browserViewportSettingKey L33-36 · resolveBrowserLayoutZoomFactor L42-45 · resolveFittedBrowserViewport L47-72 · resolveHiddenBrowserViewportSize L74-96 · resolveHiddenBrowserViewportFitScale L98-105 · resolveBrowserDeviceViewportArea L107-118 · resolveBrowserViewportLayout L120-165 · resolveBrowserViewportTransform L166-175 · resolveBrowserDeviceViewportLayout L177-194 · resizeAtAspectRatio L202-244 · resizeFreeformViewport L246-299 · resizeBrowserViewportFromRail L318-351 · resolveResponsiveBrowserViewportSize L353-366
@@ -62,8 +62,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `hostedBrowserWebviewStyle.test.ts` (20)
 - `hostedBrowserWebviewStyle.ts` (69)
   HostedBrowserWebviewSize L3-6 · HostedBrowserWebviewWrapperStyle L8-18 · resolveHostedBrowserWebviewWrapperStyle L24-68
-- `openFileInPreview.ts` (166)
-  isBrowserPreviewFile L37 · BrowserPreviewUnavailableError L39-42 · BrowserSettingsReadError L44-51 · isBrowserSettingsReadError L53 · OpenPreviewMutation L55-58 · openUrlInPreview L60-111 · openFileInPreview L113-165
+- `openFileInPreview.ts` (172)
+  isBrowserPreviewFile L37 · BrowserPreviewUnavailableError L39-42 · BrowserSettingsReadError L44-55 · isBrowserSettingsReadError L57 · OpenPreviewMutation L59-62 · openUrlInPreview L64-115 · openFileInPreview L117-171
 - `previewRuntime.ts` (92)
   previewRuntimeFor L33-44 · alternatePreviewRuntime L46-57 · useDesktopLoadsLoopback L59-61 · isPreviewAvailableFor L63-65 · usePreviewAvailable L67-70 · rendersServerTabNatively L72-84 · useRendersServerTabNatively L86-91
 - `previewRuntimeTabId.ts` (11) — Desktop ids must distinguish environments and server restarts; server tab ids are process-local.
@@ -77,13 +77,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WebKitVideo L16-19 · ActivePictureInPicture L21-26 · serverPictureInPictureKey L39-40 · supportsServerPictureInPicture L42-50 · useServerPictureInPictureKey L52-58 · closeServerPictureInPicture L60-67 · openServerPictureInPicture L68-205
 - `useBrowserLayoutZoomFactor.ts` (16) — App zoom changes the CSS viewport, so resize also signals zoom changes.
   useBrowserLayoutZoomFactor L12-15
-- `useBrowserViewportResize.ts` (278)
-  ViewportDrag L22-27 · useBrowserViewportResize L34-277
-- `useOpenInSystemBrowser.ts` (84)
-  loopbackWebPort L24-39 · useOpenInSystemBrowser L40-83
+- `useBrowserViewportResize.ts` (294)
+  ViewportDrag L24-29 · useBrowserViewportResize L36-293
+- `useOpenInSystemBrowser.ts` (93)
+  loopbackWebPort L25-40 · useOpenInSystemBrowser L41-92
 - `useOpenLink.ts` (53)
   useOpenLink L22-52
-- `webUrl.ts` (9)
-  isWebUrl L1-8
 - `webviewCrashRecovery.ts` (39)
   WebviewCrashRecoveryState L5-8 · WebviewCrashRecoveryPlan L10-13 · INITIAL_WEBVIEW_CRASH_RECOVERY_STATE L15-18 · planWebviewCrashRecovery L20-38

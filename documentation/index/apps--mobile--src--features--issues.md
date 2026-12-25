@@ -6,28 +6,28 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/issues/
-- `IssueAssigneesScreen.tsx` (124)
-  IssueAssigneesScreen L29-123
+- `IssueAssigneesScreen.tsx` (125)
+  IssueAssigneesScreen L28-124
 - `IssueCandidatesSheet.tsx` (132)
   Candidate L14-22 · IssueCandidatesSheet L23-131
-- `IssueCommentComposer.tsx` (357)
-  IssueCommentComposer L48-356
-- `IssueEditScreen.tsx` (103)
-  IssueEditParams L14 · IssueEditScreen L16-102
-- `IssueFilterSearchScreen.tsx` (98)
-  IssueFilterSearchScreen L21-97
-- `IssueLabelsScreen.tsx` (108)
-  IssueLabelsScreen L28-107
-- `IssueListRow.tsx` (122)
-  IssueListRow L19-121
-- `IssueRouteScreen.tsx` (843)
-  IssueAccess L73 · IssueReactions L75-106 · IssueStateControl L108-148 · IssueIdentity L150-247 · LinkedPullRequests L249-304 · LinkedThreads L305-366 · IssueCommentCard L368-409 · IssueEventRow L411-481 · IssueLoadingBody L483-512 · IssueRouteScreen L513-515 · IssueRoute L517-842
+- `IssueCommentComposer.tsx` (358)
+  IssueCommentComposer L48-357
+- `IssueEditScreen.tsx` (105)
+  IssueEditParams L14 · IssueEditScreen L16-104
+- `IssueFilterSearchScreen.tsx` (99)
+  IssueFilterSearchScreen L22-98
+- `IssueLabelsScreen.tsx` (110)
+  IssueLabelsScreen L28-109
+- `IssueListRow.tsx` (120)
+  IssueListRow L20-119
+- `IssueRouteScreen.tsx` (834)
+  IssueAccess L78 · IssueReactions L80-111 · IssueStateControl L113-153 · IssueIdentity L155-240 · LinkedPullRequests L242-298 · LinkedThreads L299-360 · IssueCommentCard L362-403 · IssueEventRow L405-475 · IssueLoadingBody L477-506 · IssueRouteScreen L507-509 · IssueRoute L511-833
 - `IssuesScreen.tsx` (652)
   choices L88-100 · IssuesScreen L111-651
 - `issueListFilters.ts` (17) — Shared by the list and the sheets that search a tracker for a label or person.
   issueListFiltersAtom L7-12 · issueProjectFilterAtom L13-16
-- `issueParams.ts` (89) — Route params that name one issue. Plain strings, so a link can carry them.
-  IssueParams L11-20 · issueTarget L22-33 · issueIdentity L34-38 · issueParamsKey L39-51 · isSelectedIssueRow L52-61 · selectedIssueKeyOf L62-78 · selectedIssueKey L79-88
+- `issueParams.ts` (91) — Route params that name one issue. Plain strings, so a link can carry them.
+  IssueParams L11-22 · issueTarget L24-35 · issueIdentity L36-40 · issueParamsKey L41-53 · isSelectedIssueRow L54-63 · selectedIssueKeyOf L64-80 · selectedIssueKey L81-90
 - `issuePicks.ts` (16) — Outside the sheets: a sheet is gone before its write lands, and one reopened in between must
   issueLabelPicksFamily L9-11 · issueAssigneePicksFamily L13-15
 - `issuePresentation.tsx` (97)

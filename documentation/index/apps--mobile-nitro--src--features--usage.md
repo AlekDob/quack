@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/usage/
-- `UsageAccountScreen.tsx` (308)
-  Card L49-59 · PillButton L61-87 · ResetCredits L88-171 · UsageAccountScreen L173-307
+- `UsageAccountScreen.tsx` (307)
+  Card L49-59 · PillButton L61-86 · ResetCredits L87-170 · UsageAccountScreen L172-306
 - `UsageDailyChart.tsx` (49)
   UsageDailyChartProps L9-20 · UsageDailyChart L21-48
-- `UsageLimits.tsx` (589)
-  useNowMinuteMs L64-67 · selectPresentations L69-78 · useRefreshLimits L79-112 · accountName L114-120 · AccountChip L122-134 · PaceTick L139-158 · CreditCount L160-172 · PoolWindowRow L174-386 · UsageLimitsSection L387-582 · ManageUsage L584-588
-- `UsageScreen.tsx` (838)
-  UsageView L45 · Blocks L63 · useIsFocused L66-79 · UsageScreen L81-345 · SectionCard L347-364 · Hairline L366-369 · ColorKey L371-375 · ChatGptUsageSummary L377-404 · sessionLabel L406-411 · UsageSummary L413-433 · ChartCard L435-540 · UsageRows L542-609 · MetricCell L611-630 · TotalsSection L632-710 · UsageShareBar L712-760 · BreakdownSection L762-837
+- `UsageLimits.tsx` (696)
+  useNowMinuteMs L65-68 · selectPresentations L70-79 · useRefreshLimits L80-113 · accountName L115-121 · AccountChip L123-135 · PaceTick L140-159 · CreditCount L161-173 · PoolWindowRow L175-392 · useUsageLimitBlocks L595-689 · ManageUsage L691-695
+- `UsageScreen.tsx` (958)
+  UsageView L59 · BlockItem L77 · Blocks L78 · useIsFocused L85-98 · UsageScreen L100-452 · SectionCard L454-471 · Hairline L473-476 · ColorKey L478-482 · ChatGptUsageSummary L484-511 · sessionLabel L513-518 · UsageSummary L520-540 · ChartCard L542-647 · UsageRows L649-716 · MetricCell L718-739 · TotalsSection L741-821 · UsageShareBar L823-871 · BreakdownSection L873-957
 - `limitLabels.test.ts` (40)
 - `limitLabels.ts` (67)
   resetLabels L8-25 · refillLabel L27-48 · paceTickFraction L49-52 · emailInitials L54-59 · accountHue L60-66

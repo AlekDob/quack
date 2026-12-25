@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-cursor-origin/src/server/
-- `OriginCli.ts` (545) — Requests borrow the `origin` CLI's session token and go straight to `api.cursor.com/v1/origin`
-  ORIGIN_COMMAND L33 · OriginCliError L35-58 · OriginAuthStatus L66 · parseOriginAuthStatus L68-73 · originAccount L74-77 · originRepositoryPath L90-92 · normalizeOriginRepositoryPath L98-118 · parseOriginRepository L119-141 · errorBodyMessage L142-154 · classifyOriginFailure L160-196 · classifyOriginResponse L197-233 · OriginApiInput L235-242 · OriginCli L244-268 · layer L544
+- `OriginCli.ts` (551) — Requests borrow the `origin` CLI's session token and go straight to `api.cursor.com/v1/origin`
+  ORIGIN_COMMAND L36 · OriginCliError L38-61 · OriginAuthStatus L69 · parseOriginAuthStatus L71-76 · originAccount L77-80 · originRepositoryPath L93-95 · normalizeOriginRepositoryPath L99-119 · parseOriginRepository L120-142 · errorBodyMessage L143-155 · classifyOriginFailure L161-197 · classifyOriginResponse L198-234 · OriginApiInput L236-243 · OriginCli L245-269 · layer L550
 - `OriginPullRequestProvider.ts` (1016)
   toProviderChangeRequest L99-124 · toThreads L130-166 · make L168-1015
 - `OriginSourceControlProvider.ts` (380)
@@ -17,11 +17,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `originPullRequests.test.ts` (39)
 - `originPullRequests.ts` (412) — Origin's REST shapes, read leniently: the API is in beta and int64 fields arrive as strings.
   OriginActor L43-45 · OriginAvatars L46-48 · originActorId L49-55 · originAvatars L56-71 · OriginPullRequestSchema L75-118 · OriginPullRequest L119 · OriginPullRequestListSchema L121-124 · OriginRepositorySchema L126-134 · OriginRepository L135 · OriginComment L155 · OriginCommentListSchema L157-160 · OriginReviewListSchema L162-178 · OriginCommitListSchema L182-206 · OriginFileListSchema L208-223 · OriginCheckRunListSchema L225-240 · originActor L242-261 · preparedMergeability L262-272 · OriginMergeabilitySchema L274-278 · OriginGitRefSchema L280-282 · originState L284-289 · UNKNOWN_TIME L290 · originUpdatedAt L294-296 · toOriginChangeRequest L298-315 · originCheck L317-342 · checksState L344-361 · originFilesPatch L362-397 · originPullNumber L398-404 · pullReference L405-411
-- `originRepositoryLookup.test.ts` (75)
+- `originRepositoryLookup.test.ts` (111)
   HostService L11
 
 ## packages/source-control-cursor-origin/src/shared/
 - `definition.ts` (95) — Origin's git host; its browser pages live under `cursor.com/codebase` instead.
-  CURSOR_ORIGIN_GIT_HOST L12 · CURSOR_ORIGIN_WEB_BASE_URL L13 · parseChangeRequestUrl L23-38 · definition L40-94
+  CURSOR_ORIGIN_GIT_HOST L12 · CURSOR_ORIGIN_WEB_BASE_URL L13 · CURSOR_ORIGIN_REPOSITORY_PAGE_PATH L17-18 · parseChangeRequestUrl L23-38 · definition L40-94
 - `icon.ts` (13) — The Cursor mark, drawn in the text colour like GitHub's.
   icon L4-12

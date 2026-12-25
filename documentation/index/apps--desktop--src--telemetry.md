@@ -6,9 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/telemetry/
-- `DesktopRendererHistory.ts` (293)
-  RendererIdentity L14-17 · DesktopRendererHistory L19-29 · RendererMemory L31-37 · RendererRecord L39-60 · TrackedRenderer L62-70 · layer L292
-- `DesktopTelemetryPublisher.test.ts` (209)
-  layerElectronApp L31-208
-- `DesktopTelemetryPublisher.ts` (436)
-  PowerEvent L39-44 · PowerState L46-56 · HostPowerIntervals L58-61 · DesktopTelemetryPublisher L63-79 · booleanState L81-83 · idleState L85-95 · updatePowerState L97-122 · sampleInterval L124-146 · make L147-433 · layer L435
+- `DesktopLowPowerMode.test.ts` (88)
+- `DesktopLowPowerMode.ts` (98)
+  LowPowerMode L10 · DesktopLowPowerMode L16-21 · PowerBus L22-24 · openBus L26-34 · closeBus L36-39 · readActiveProfile L41-58 · make L60-95 · layer L97
+- `DesktopRendererHistory.ts` (310)
+  RendererIdentity L17-20 · DesktopRendererHistory L22-34 · RendererMemory L36-42 · RendererRecord L44-65 · TrackedRenderer L67-75 · layer L309
+- `DesktopTelemetryPublisher.test.ts` (275)
+  layerElectronApp L35-274
+- `DesktopTelemetryPublisher.ts` (469)
+  PowerEvent L40-46 · PowerState L48-59 · HostPowerIntervals L61-64 · DesktopTelemetryPublisher L66-82 · booleanState L84-86 · idleState L88-98 · updatePowerState L100-127 · sampleInterval L129-152 · make L153-466 · layer L468

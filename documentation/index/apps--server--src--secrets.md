@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/secrets/
-- `SecretCheck.test.ts` (255)
+- `SecretCheck.test.ts` (239)
 - `SecretCheck.ts` (40) — Reads one secret fresh for the Settings "check" button and never returns the value. A
   SecretCheck L9-18 · layer L39
-- `SecretRequests.test.ts` (569)
-- `SecretRequests.ts` (451) — Answers stay in the secret store behind one-use refs; orchestration records only request status.
-  SecretRequestItem L47-48 · FieldName L49 · answerValues L54-70 · SecretRequests L72-101 · layer L450
+- `SecretRequests.test.ts` (843)
+- `SecretRequests.ts` (477) — Answers stay in the secret store behind one-use refs; orchestration records only request status.
+  SecretRequestItem L47-48 · FieldName L49 · answerValues L57-72 · SecretRequests L74-104 · layer L476
 - `SecretResolver.ts` (21)
   layer L9-20
 - `secretProviderDefinitions.ts` (8) — In the shared registry's order.

@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/environments/primary/
-- `auth.ts` (414)
-  PrimaryEnvironmentRequestOperation L38 · PrimaryEnvironmentRequestError L40-71 · PrimaryEnvironmentPairingCredentialRejectedError L75-85 · PrimaryEnvironmentAuthSessionTimeoutError L87-97 · PrimaryEnvironmentPairingCredentialRequiredError L99-108 · ServerPairingLinkRecord L112-120 · ServerClientSessionRecord L122-133 · ServerAuthGateState L135-141 · peekPairingTokenFromUrl L149-151 · stripPairingTokenFromUrl L153-160 · takePairingTokenFromUrl L162-169 · getDesktopBootstrapCredential L171-178 · fetchSessionState L180-195 · readHttpApiStatus L197-204 · readEnvironmentHttpErrorStatus L206-221 · exchangeBootstrapCredential L223-248 · waitForAuthenticatedSessionAfterBootstrap L250-269 · retryTransientBootstrap L275-292 · waitForBootstrapRetry L294-298 · isTransientBootstrapError L300-310 · isTransportError L312-314 · bootstrapServerAuth L316-341 · submitServerAuthCredential L343-358 · resolveInitialServerAuthGateState L360-407 · __resetServerAuthBootstrapForTests L409-413
+- `auth.ts` (434)
+  PrimaryEnvironmentRequestOperation L41 · PrimaryEnvironmentRequestError L43-78 · PrimaryEnvironmentPairingCredentialRejectedError L82-96 · PrimaryEnvironmentAuthSessionTimeoutError L98-112 · PrimaryEnvironmentPairingCredentialRequiredError L114-127 · ServerPairingLinkRecord L131-139 · ServerClientSessionRecord L141-152 · ServerAuthGateState L154-160 · peekPairingTokenFromUrl L168-170 · stripPairingTokenFromUrl L172-179 · takePairingTokenFromUrl L181-188 · getDesktopBootstrapCredential L190-197 · fetchSessionState L199-214 · readHttpApiStatus L216-223 · readEnvironmentHttpErrorStatus L225-240 · exchangeBootstrapCredential L242-267 · waitForAuthenticatedSessionAfterBootstrap L269-288 · retryTransientBootstrap L294-311 · waitForBootstrapRetry L313-317 · isTransientBootstrapError L319-329 · isTransportError L331-333 · bootstrapServerAuth L335-361 · submitServerAuthCredential L363-378 · resolveInitialServerAuthGateState L380-427 · __resetServerAuthBootstrapForTests L429-433
 - `bootstrap.test.ts` (37)
   installTestBrowser L5-36
 - `desktopAuth.ts` (22)
@@ -18,6 +18,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   createSignal L10-85
 - `httpLayer.ts` (64)
   isSameOriginBrowserPrimary L9-19 · withPrimaryBearerToken L21-37 · layerForCurrentOrigin L39-61 · layer L63
-- `index.ts` (22)
-- `target.ts` (308)
-  PrimaryEnvironmentTargetSource L13 · PrimaryEnvironmentUrlKind L21 · PrimaryEnvironmentUrlInvalidError L23-34 · PrimaryEnvironmentProtocolUnsupportedError L36-46 · DesktopEnvironmentBootstrapIncompleteError L48-62 · PrimaryEnvironmentDisabledError L64-71 · PrimaryEnvironmentTarget L73-79 · getDesktopLocalEnvironmentBootstrap L83-86 · parseTargetUrl L88-105 · normalizeBaseUrl L107-118 · swapBaseUrlProtocol L120-133 · normalizeHostname L135-140 · isLoopbackHostname L142-144 · resolveHttpRequestBaseUrl L146-184 · resolveConfiguredPrimaryTarget L186-213 · resolveWindowOriginPrimaryTarget L215-239 · resolveDesktopPrimaryTarget L241-272 · resolvePrimaryEnvironmentHttpUrl L274-295 · readPrimaryEnvironmentTarget L296-307
+- `index.ts` (21)
+- `target.ts` (312)
+  PrimaryEnvironmentTargetSource L13 · PrimaryEnvironmentUrlKind L21 · PrimaryEnvironmentUrlInvalidError L23-34 · PrimaryEnvironmentProtocolUnsupportedError L36-46 · DesktopEnvironmentBootstrapIncompleteError L48-62 · PrimaryEnvironmentDisabledError L64-75 · PrimaryEnvironmentTarget L77-83 · getDesktopLocalEnvironmentBootstrap L87-90 · parseTargetUrl L92-109 · normalizeBaseUrl L111-122 · swapBaseUrlProtocol L124-137 · normalizeHostname L139-144 · isLoopbackHostname L146-148 · resolveHttpRequestBaseUrl L150-188 · resolveConfiguredPrimaryTarget L190-217 · resolveWindowOriginPrimaryTarget L219-243 · resolveDesktopPrimaryTarget L245-276 · resolvePrimaryEnvironmentHttpUrl L278-299 · readPrimaryEnvironmentTarget L300-311

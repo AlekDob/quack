@@ -13,12 +13,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AndroidHomeFab.tsx` (2)
 - `FabScrollContext.ts` (25) — The New thread FAB's top edge, so the undo toast can sit above it instead of covering it.
   FabScrollContext L4-6 · useFabScroll L8-12 · FabTopContext L13 · FabSuppressionContext L15 · useSuppressAndroidHomeFab L17-24
-- `HomeRouteScreen.tsx` (295)
-  HomeRouteScreen L60-294
-- `HomeScreen.tsx` (1136)
-  HomeScreenProps L137-194 · HomeListItem L197-200 · ListScrollTarget L203-206 · createListScrollAnchor L211-228 · HomeTopContentSpacer L230-232 · HomeScrollView L234-249 · renderHomeScrollView L251-254 · HomeScreen L256-1135
-- `HostPressurePill.tsx` (405)
-  GT L36 · OpenThread L37-40 · Strained L41-54 · HostPressurePill L55-134 · Details L136-174 · HideOption L175-190 · machinesTitle L195-207 · kindTitle L209-223 · kindExplanation L224-237 · SingleMachineDetails L239-265 · MachinesDetails L266-305 · AgentRows L307-319 · HostPressureAgentRow L321-404
+- `HomeRouteScreen.tsx` (302)
+  HomeRouteScreen L61-301
+- `HomeScreen.tsx` (1216)
+  HomeScreenProps L143-201 · HomeListItem L204-207 · ListScrollTarget L210-213 · createListScrollAnchor L218-235 · HomeTopContentSpacer L237-239 · HomeScrollView L241-256 · renderHomeScrollView L258-261 · HomeScreen L263-1215
+- `HostPressurePill.tsx` (397)
+  OpenThread L43-46 · Strained L47-57 · HostPressurePill L64-147 · Details L149-187 · HideOption L188-201 · SingleMachineDetails L203-229 · MachinesDetails L230-274 · AgentRows L276-289 · HostPressureAgentRow L291-396
+- `RecentSearchList.tsx` (118)
+  RecentSearchList L18-117
 - `ThreadListFilters.tsx` (124)
   ThreadListFilters L13-123
 - `ThreadSelectionToolbar.tsx` (152)
@@ -46,12 +48,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setHomeVisible L19-23 · subscribeHomeVisibility L25-34 · runWhenHomeCovered L39-41 · recordHomeTransitionStart L43-52 · recordHomeTransitionEnd L53-61 · recordHomeFocus L62-64 · useHomeRouteVisible L66-79 · useAtomValueWhileVisible L81-90
 - `homeThreadList.test.ts` (148)
   makeProject L12-24 · makeThread L26-147
-- `homeThreadList.ts` (26)
-  buildHomeProjectScopes L16-25
+- `homeThreadList.ts` (10)
 - `hostPressureAgentUsage.ts` (21) — Memory or cores, whichever the server ranked agents by.
   hostPressureAgentUsage L6-20
-- `projects-in-sidebar-order.ts` (60)
-  ProjectOrder L11-15 · useProjectsInSidebarOrder L53-59
+- `projects-in-sidebar-order.ts` (33) — Thread shells change on every agent tick, but the sidebar order they decide rarely does. The
+  useProjectsInSidebarOrder L26-32
 - `swipe-row-activation.test.ts` (22)
 - `swipe-row-activation.ts` (53) — Only rows around the viewport enable swipe gestures and render actions.
   createSwipeRowActivation L7-38 · SwipeRowActivation L40 · SwipeRowActivationContext L42 · useSwipeRowDormant L46-52
@@ -63,19 +64,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-selection.test.ts` (89)
 - `thread-selection.ts` (76) — Quack: the thread list's Mail-style Edit mode. `visible` is the list's rows, for Select All.
   ThreadSelection L7-10 · ThreadBulkAction L12 · threadSelectionKey L14-16 · toggleThreadSelection L18-22 · allThreadsSelected L24-31 · toggleAllThreads L32-41 · syncThreadSelection L42-49 · selectedThreads L51-55 · threadAllowsBulkAction L56-67 · planThreadBulkAction L69-75
-- `thread-swipe-actions.tsx` (1047)
-  ThreadSwipeAction L72-85 · ThreadSwipeSecondaryAction L87-89 · swipeActionsWidth L91-93 · fullActionStackHeight L95-101 · closingMenu L103-116 · resolveSecondaryAction L118-150 · SwipeableScrollGateProvider L156-170 · useSwipeableScrollGate L171-270 · ThreadSwipeableProps L272-297 · ThreadSwipeable L301-663 · SwipeActionSlot L665-689 · SwipeActionButton L691-923 · ThreadSwipeActions L925-1002 · ThreadLeadingSwipeAction L1004-1046
+- `thread-swipe-actions.tsx` (1050)
+  ThreadSwipeAction L72-85 · ThreadSwipeSecondaryAction L87-89 · swipeActionsWidth L91-93 · fullActionStackHeight L95-101 · closingMenu L103-116 · resolveSecondaryAction L118-150 · SwipeableScrollGateProvider L156-170 · useSwipeableScrollGate L171-270 · ThreadSwipeableProps L272-297 · ThreadSwipeable L301-664 · SwipeActionSlot L666-690 · SwipeActionButton L692-924 · ThreadSwipeActions L926-1005 · ThreadLeadingSwipeAction L1007-1049
 - `thread-undo-notice.ts` (71)
   ThreadUndoClaim L4-7 · UndoNotice L9-15 · notify L22-24 · readThreadUndoNotice L26-28 · dismissThreadUndoNotice L30-40 · showThreadUndoNotice L42-61 · useThreadUndoNotice L63-70
 - `threadArchive.ts` (9)
   threadCanArchive L6-8
-- `usePendingTaskListActions.ts` (121)
-  usePendingTaskListActions L22-120
-- `useThreadListActions.test.ts` (856)
-  makeThread L214-223
-- `useThreadListActions.ts` (1803)
-  environmentConfigLoaded L48-50 · environmentSupportsAutoSettleOptOut L52-59 · ThreadListAction L61 · actionFailureMessage L71-77 · selectionHaptic L79-81 · actionFailureTitle L83-94 · hasThreadOperationPermission L95-99 · checkThreadOperationPermission L101-111 · causeErrorText L113-118 · deduplicateLiveThreads L120-139 · liveThread L140-146 · useThreadActionExecutor L148-250 · confirmThreadDeletion L251-269 · useThreadListActions L271-1783 · useArchivedThreadListActions L1785-1802
-- `useThreadSearchHistory.ts` (48)
-  useThreadSearchHistory L9-47
+- `usePendingTaskListActions.ts` (123)
+  usePendingTaskListActions L20-122
+- `useThreadListActions.test.ts` (860)
+  makeThread L218-227
+- `useThreadListActions.ts` (1815)
+  environmentConfigLoaded L47-49 · environmentSupportsAutoSettleOptOut L51-58 · ThreadListAction L60 · actionFailureMessage L70-76 · selectionHaptic L78-80 · actionFailureTitle L82-93 · hasThreadOperationPermission L94-98 · checkThreadOperationPermission L100-111 · causeErrorText L113-118 · deduplicateLiveThreads L120-139 · liveThread L140-146 · useThreadActionExecutor L148-252 · confirmThreadDeletion L253-272 · useThreadListActions L274-1794 · useArchivedThreadListActions L1796-1814
+- `useThreadSearchHistory.ts` (31)
+  useRememberThreadSearch L8-18 · useThreadSearchHistory L20-30
 - `workspace-connection-status.ts` (15)
   workspaceConnectionStatusPresentation L8-14

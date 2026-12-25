@@ -14,5 +14,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HighlightScheme L7 · HighlightedToken L9-13 · highlighter L22-31 · TokenizedCode L33-43 · tokenizeCode L44-88
 - `screenState.ts` (46) — Whether the screen is focused or visibly active as a sidebar beside a detail column in an
   useIsFocused L11-42 · useAppForeground L43-45
-- `useSecondClock.ts` (17)
-  useSecondClock L7-16
+- `useAtomValueWhileVisible.ts` (41) — apps/mobile's useAtomValueWhileVisible: a screen that stays mounted under another holds the
+  useAtomValueWhileVisible L12-25 · useSyncExternalStoreWhileVisible L26-40
+- `useSecondClock.ts` (36)
+  useSecondClock L9-11 · useElapsedClock L13-19 · useClock L21-35

@@ -8,6 +8,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/provider-testing/src/
 - `TestProviderHost.ts` (88)
   TestProviderHostOptions L16-21 · TestProviderHostSettings L23-26 · layer L28-87
+- `adapterContract.ts` (764)
+  ContractContext L29-33 · ContractFixture L35-44 · InterruptibleFixture L46-51 · RuntimeRequestFixture L53-62 · CrashFixture L64-69 · HungOpenFixture L71-80 · SteerFixture L82-88 · ContractScenario L90-94 · AdapterContractDriver L101-143 · suite L170-763
+- `adapterHarness.ts` (1162)
+  AdapterHarnessWaitError L40-52 · AdapterHarnessInvariantError L54-69 · testLayer L70-75 · TestServices L77 · TurnTerminalEvent L79-82 · turnMessage L93-109 · appThread L111-147 · summarizeAdapterEvents L149-179 · OpenHarnessOptions L181-196 · StartTurnOptions L198-217 · TurnHandle L219-254 · ThreadHandle L256-304 · AdapterHarness L306-366 · PendingWaiter L368-381 · open L382-1161
 - `fakeCli.ts` (53) — oxlint-disable effecttsgo/node-builtin-import -- synchronous fixture writer used from plain and Effect tests a
   FakeCliOptions L7-15 · writeFakeCli L16-52
 - `replayGate.ts` (115) — Replay scenarios must advance TestClock by the recorded debounce after finish is armed.

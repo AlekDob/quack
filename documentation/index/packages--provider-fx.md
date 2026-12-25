@@ -14,21 +14,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `testing.ts` (12) — fx internals the server's replay tests and fixture recorder drive directly.
 
 ## packages/provider-fx/src/server/
-- `acpSupport.test.ts` (271)
-- `acpSupport.ts` (374)
-  FX_DRIVER_KIND L27-28 · FX_DEFAULT_MODEL_SLUG L29 · FX_MODE_CONFIG_ID L32 · FX_EFFORT_OPTION_DESCRIPTOR L45-56 · FX_SUPPORTED_RUNTIME_MODES L57-61 · FX_FULL_ACCESS_MODE_ID L62-63 · FX_ACP_CANCEL_BEHAVIOR L64-65 · FX_SESSION_META L66 · fxToolCallWasCancelled L99-124 · fxSessionModeForPolicy L125-142 · fxPermissionDisposition L143-162 · fxModeId L163-178 · withFxSessionMode L179-233 · FxModelChoice L234-239 · fxModelSlug L240-242 · parseFxModelSlug L243-249 · applyFxModelSelection L260-327 · applyFxEffortDefault L328-342 · FxAcpRuntimeInput L344-350 · makeFxAcpRuntime L352-373
-- `adapter.test.ts` (24)
-- `adapter.ts` (308)
-  fxSubagentOutcome L131-149 · extractFxSubagentUpdate L150-186 · FxAdapterV2Options L188-206 · makeFxAcpAdapterFlavor L208-247 · makeFxAdapterV2 L249-259 · FxAdapterV2DriverEnv L261-269 · makeFxAdapterV2Driver L271-307
-- `driver.ts` (220)
-  FxDriverEnv L66-74 · FxDriver L76-219
+- `acpSupport.test.ts` (319)
+- `acpSupport.ts` (351)
+  FX_ACP_CANCEL_BEHAVIOR L43-44 · FX_SESSION_META L45 · fxToolCallWasCancelled L78-103 · fxSessionModeForPolicy L104-121 · fxPermissionDisposition L122-141 · fxModeId L142-157 · withFxSessionMode L158-212 · parseFxModelSlug L213-219 · applyFxModelSelection L230-297 · applyFxEffortDefault L298-319 · FxAcpRuntimeInput L321-327 · makeFxAcpRuntime L329-350
+- `adapter.test.ts` (73)
+- `adapter.ts` (322)
+  fxSubagentOutcome L113-131 · extractFxSubagentUpdate L132-189 · FxAdapterOptions L191-209 · makeFxAcpAdapterFlavor L211-263 · makeFxAdapter L265-273 · FxAdapterDriverEnv L275-283 · makeFxAdapterDriver L285-321
+- `constants.ts` (97) — T3's slug for "Default": the model `fx status` reports, never an fx model id.
+  FX_DRIVER_KIND L9-10 · FX_DEFAULT_MODEL_SLUG L11 · FX_MODE_CONFIG_ID L12 · FX_EFFORT_CONFIG_ID L13 · FX_DEFAULT_EFFORT L14 · FX_DEFAULT_EFFORT_LEVELS L16 · fxEffortOptionDescriptor L34-50 · FX_SUPPORTED_RUNTIME_MODES L52-56 · FX_FULL_ACCESS_MODE_ID L57-59 · FxModelChoice L60-65 · fxModelSlug L66 · FxProviderCapabilities L68-96
+- `driver.ts` (218)
+  FxDriverEnv L68-76 · FxDriver L78-217
 - `maintenance.test.ts` (265)
 - `maintenance.ts` (84)
   fetchLatestFxVersion L21-33 · makeFxMaintenance L34-83
 - `skills.test.ts` (58) — fx 0.0.13 scans workspace roots from the workspace up to HOME, then
-- `skills.ts` (374) — Discovers fx skills for the `$` picker by scanning the SKILL.md folders fx
-  SkillRoot L22-26 · decodeSkillFile L58-71 · concatBytes L73-82 · compareUtf8 L83-92 · recognizedValue L99-111 · parseSkillMetadata L112-196 · decodeBlockDescription L197-210 · validSkillName L211-226 · skillRoots L227-256 · discoverFxSkills L344-373
-- `status.test.ts` (402)
+- `skills.ts` (378) — Discovers fx skills for the `$` picker by scanning the SKILL.md folders fx
+  SkillRoot L23-27 · decodeSkillFile L59-72 · concatBytes L74-83 · compareUtf8 L84-93 · recognizedValue L100-112 · parseSkillMetadata L113-197 · decodeBlockDescription L198-211 · validSkillName L212-227 · skillRoots L228-257 · discoverFxSkills L348-377
+- `status.test.ts` (496)
   processHandle L24-57 · MockOutput L70-72 · Invocation L74-85
-- `status.ts` (436)
-  FxBackendProbe L63-76 · buildInitialFxProviderSnapshot L139-152 · fxAuth L228-234 · checkFxProviderStatus L310-419 · readFxDefaultChoice L420-435
+- `status.ts` (487)
+  FxListedModel L67-74 · FxBackendProbe L75-88 · buildInitialFxProviderSnapshot L151-164 · fxAuth L272-278 · checkFxProviderStatus L357-470 · readFxDefaultChoice L471-486

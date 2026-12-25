@@ -6,19 +6,21 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/keyboard/
-- `CommandPalette.tsx` (831)
-  itemIcon L112-115 · PaletteRow L117-234 · CommandPalette L235-830
-- `HardwareKeyboardCommandProvider.tsx` (215)
-  HardwareKeyboardCommandOverlay L49-51 · HardwareKeyboardCommandProvider L53-214
+- `CommandPalette.tsx` (884)
+  itemIcon L121-124 · PaletteRow L126-245 · CommandPalette L246-883
+- `HardwareKeyboardCommandProvider.tsx` (219)
+  HardwareKeyboardCommandOverlay L49-51 · HardwareKeyboardCommandProvider L53-218
+- `ThreadJumpHintBadge.tsx` (20) — Covers the row's top trailing corner, where the time sits, without moving the row's contents.
+  ThreadJumpHintBadge L6-19
 - `commandPaletteItems.test.ts` (48)
   item L7-21
-- `commandPaletteItems.ts` (121)
-  CommandPaletteItem L17-29 · CommandPaletteResult L31-42 · filterCommandPaletteItems L43-116 · nextPaletteIndex L118-120
-- `hardwareKeyboardCommands.ts` (108)
-  HardwareKeyboardCommand L6-21 · CommandHandler L23 · useHardwareKeyboardCommand L29-57 · getRegisteredHardwareKeyboardCommands L59-61 · getHardwareKeyboardCommandRegistrationVersion L63-65 · subscribeToHardwareKeyboardCommandRegistrations L67-70 · dispatchHardwareKeyboardCommand L72-82 · parseActiveThreadPath L84-98 · nextEnvironmentId L100-107
+- `commandPaletteItems.ts` (147)
+  CommandPaletteItem L18-30 · CommandPaletteResult L32-47 · filterCommandPaletteItems L48-142 · nextPaletteIndex L144-146
+- `hardwareKeyboardCommands.ts` (116)
+  HardwareKeyboardCommand L6-24 · CommandHandler L26 · notifyRegistrationChange L33-40 · useHardwareKeyboardCommand L42-70 · getRegisteredHardwareKeyboardCommands L71-73 · subscribeToHardwareKeyboardCommandRegistrations L75-78 · dispatchHardwareKeyboardCommand L80-90 · parseActiveThreadPath L92-106 · nextEnvironmentId L108-115
 - `keyboardControllerState.test.tsx` (70) — Exercises the patched library source with only its native bindings replaced.
   emit L24-36 · KeyboardState L38-43 · setup L44-47 · renderKeyboardState L49-69
-- `threadKeyboardShortcuts.ts` (43)
-  ThreadShortcutListItem L11 · threadJumpIndex L13-15 · threadJumpTarget L17-28 · useThreadJumpShortcuts L30-42
+- `threadKeyboardShortcuts.ts` (73)
+  ThreadShortcutListItem L16 · ThreadJumpListItem L17 · threadJumpHints L19 · threadJumpIndex L21-23 · threadJumpItems L25-30 · threadJumpTarget L32-46 · useThreadJumpShortcuts L47-72
 - `useSoftKeyboardShowing.ts` (27) — `useKeyboardState` only flips on willShow and didHide. This follows the will-events, so a
   subscribeKeyboardShowing L7-21 · useSoftKeyboardShowing L24-26

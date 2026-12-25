@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/prompt-links/
-- `newTaskPromptLink.ts` (442)
-  LinkedDraftRequest L67-75 · takeNewTaskPromptLink L98-113 · resolvePendingNewTaskPromptLink L114-130 · dropPendingLink L132-138 · dispatchFromNewTask L139-148 · runQuery L150-155 · writeDraft L157-170 · openThread L172-192 · findServerPullRequestThread L193-228 · openProjectDraft L230-295 · openScratchDraft L297-338 · cloneRepository L340-376 · resolveLink L378-441
+- `newTaskPromptLink.ts` (454)
+  LinkedDraftRequest L67-75 · takeNewTaskPromptLink L98-113 · resolvePendingNewTaskPromptLink L114-130 · dropPendingLink L132-138 · dispatchFromNewTask L139-148 · runQuery L150-155 · writeDraft L157-170 · openThread L172-188 · findServerPullRequestThread L189-224 · openProjectDraft L226-296 · openScratchDraft L298-340 · cloneRepository L342-382 · resolveLink L384-453
 - `prompt-link-actions.ts` (60)
-  showPromptLinkNotice L16-18 · replaceDraftWithPrompt L20-23 · applyLinkedPromptToThreadDraft L25-53 · copyPromptLink L55-59
+  showPromptLinkNotice L14-16 · replaceDraftWithPrompt L18-21 · applyLinkedPromptToThreadDraft L23-52 · copyPromptLink L54-59
 - `prompt-link-model.test.ts` (59)
 - `prompt-link-model.ts` (107)
   RouteParams L7 · promptLinkSearchFromParams L9-20 · withoutPromptLinkParams L22-28 · promptLinkNotice L30-57 · linkedThreadDraftAction L59-67 · promptLinkScratchEnvironmentId L69-78 · latestThreadEnvironmentIds L80-98 · stepPendingPromptLink L99-106
 - `threadPromptLink.test.ts` (94)
   setup L52-59 · linkedState L63-65 · stack L67-76
-- `threadPromptLink.ts` (132)
-  PendingThreadLink L25 · firstString L27-30 · takeThreadPromptLink L42-75 · resolvePendingThreadPromptLink L76-117 · detailLoaded L119-123 · dropPendingLink L125-131
+- `threadPromptLink.ts` (125)
+  PendingThreadLink L20 · firstString L22-25 · takeThreadPromptLink L37-72 · resolvePendingThreadPromptLink L73-110 · detailLoaded L112-116 · dropPendingLink L118-124

@@ -6,25 +6,28 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/assets/
-- `AssetAccess.test.ts` (2048) — oxlint-disable effecttsgo/node-builtin-import -- tests inject swaps at the native open boundary.
-- `AssetAccess.ts` (1220)
-  ASSET_ROUTE_PREFIX L77 · AssetClaims L214 · ResolvedAsset L220-242 · decodeClaims L244-250 · decodeRelativePath L252-258 · readMcpAppHtml L260-274 · issueAssetUrl L646-1028 · resolveAsset L1030-1219
+- `AssetAccess.test.ts` (2114)
+- `AssetAccess.ts` (1203)
+  ASSET_ROUTE_PREFIX L75 · AssetClaims L212 · ResolvedAsset L218-240 · decodeClaims L242-248 · decodeRelativePath L250-256 · readMcpAppHtml L258-272 · issueAssetUrl L626-1008 · resolveAsset L1010-1202
 - `AssetSigner.ts` (14) — Signs asset and attachment-upload URLs; both share one key.
   AssetSigner L8-11 · layer L13
-- `AttachmentUpload.test.ts` (296) — oxlint-disable effecttsgo/node-builtin-import -- mocks node:fs/promises statfs and inspects the files an uploa
-- `AttachmentUpload.ts` (349) — oxlint-disable effecttsgo/node-builtin-import -- exclusive copy and streaming hashes are filesystem boundaries
-  ATTACHMENT_UPLOAD_ROUTE_PREFIX L37 · AttachmentUploadClaims L54 · decodeClaims L60-66 · issueAttachmentUploadUrl L68-119 · validateAttachmentUploadToken L121-145 · StoreAttachmentUploadResult L189-191 · storeAttachmentUpload L193-324 · deletePendingAttachment L326-348
-- `MediaFile.ts` (145) — oxlint-disable effecttsgo/node-builtin-import -- FileSystem does not expose no-follow
-  MediaFileOpenError L10-17 · MediaFileReadError L19-26 · MediaFileStatError L28-35 · OpenMediaFile L37-40 · realPathWithoutNativeResolver L48-49 · openMediaFile L51-100 · mediaFileRevision L101-104 · readFileRevision L105-108 · readMediaFileHeader L110-118 · statMediaFile L120-128 · streamMediaFile L130-144
-- `NativeAppIconResolver.ts` (280)
-  NativeAppIconResolver L29-34 · appCacheKey L36-38 · appFromCacheKey L40-42 · escapeSpotlightString L83-85 · containsControlCharacter L87-92 · make L220-277 · layer L279
+- `AttachmentUpload.test.ts` (316)
+- `AttachmentUpload.ts` (360) — oxlint-disable effecttsgo/node-builtin-import -- exclusive copy and streaming hashes are filesystem boundaries
+  ATTACHMENT_UPLOAD_ROUTE_PREFIX L38 · AttachmentUploadClaims L55 · decodeClaims L61-67 · issueAttachmentUploadUrl L69-120 · validateAttachmentUploadToken L122-146 · FreeDiskBytes L150-164 · StoreAttachmentUploadResult L200-202 · storeAttachmentUpload L204-335 · deletePendingAttachment L337-359
+- `MediaFile.ts` (168) — oxlint-disable effecttsgo/node-builtin-import -- FileSystem does not expose no-follow
+  MediaFileOpenError L15-22 · MediaFileReadError L24-31 · MediaFileStatError L33-40 · OpenMediaFile L42-45 · realPathWithoutNativeResolver L53-54 · openMediaFile L56-105 · mediaFileRevision L106-109 · readFileRevision L110-113 · HEADER_IMAGE_EXTENSIONS L125 · readImageDimensionsFromOpenFile L127-133 · readImageDimensionsFromHeader L134-141 · statMediaFile L143-151 · streamMediaFile L153-167
+- `MessageMediaSizes.test.ts` (48)
+- `MessageMediaSizes.ts` (78) — Later images in a reply that embeds more size themselves as their asset URLs arrive.
+  readViewedImageSize L31-43 · readMessageMediaSizes L44-77
+- `NativeAppIconResolver.ts` (278)
+  NativeAppIconResolver L29-34 · appCacheKey L36-38 · appFromCacheKey L40-42 · escapeSpotlightString L83-85 · containsControlCharacter L87-92 · make L218-275 · layer L277
 - `PendingUploadOwners.ts` (31) — The 24-hour sweep starts at upload completion, possibly one upload-URL lifetime after issue.
   PendingUploadOwners L25-28 · layer L30
-- `WorkspacePreviewRevisions.ts` (119) — One opened HTML page: the canonical workspace root and the page's path below it.
-  MAX_TRACKED_FILES_PER_DOCUMENT L11 · PreviewDocument L15-18 · DocumentState L20-33 · WorkspacePreviewRevisions L34-42 · layer L118
+- `WorkspacePreviewRevisions.ts` (130) — One opened HTML page: the canonical workspace root and the page's path below it.
+  MAX_TRACKED_FILES_PER_DOCUMENT L11 · PreviewDocument L15-18 · DocumentState L20-33 · WorkspacePreviewRevisions L34-42 · layer L129
 - `icns.test.ts` (45)
   pngHeader L5-11 · icns L13-27
 - `icns.ts` (28) — Returns a copy to avoid retaining the whole .icns buffer.
   extractIcnsPng L8-27
-- `sourceControlMediaResponse.ts` (156)
-  upstreamFreshSeconds L40-58 · sourceControlMediaResponse L60-155
+- `sourceControlMediaResponse.ts` (157)
+  upstreamFreshSeconds L40-58 · sourceControlMediaResponse L60-156

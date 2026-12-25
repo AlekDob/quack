@@ -6,19 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-tanstack-source/src/server/
-- `TanStackSourceApi.ts` (257)
-  TanStackSourceApiFailure L20-27 · TanStackSourceApiError L29-44 · TanStackSourceApiRequest L46-54 · TanStackSourceApiResponse L56-60 · TanStackSourceApi L62-73 · make L141-254 · layer L256
+- `TanStackSourceApi.ts` (264)
+  TanStackSourceApiFailure L20-27 · TanStackSourceApiError L29-44 · TanStackSourceApiRequest L46-55 · TanStackSourceApiResponse L57-61 · TanStackSourceApi L63-74 · credentialFailure L103-111 · make L142-261 · layer L263
 - `TanStackSourceCredentials.test.ts` (133)
   harness L15-35
 - `TanStackSourceCredentials.ts` (250)
-  TanStackSourceCredentialSource L27 · TanStackSourceCredentialSource L28 · TanStackSourceCredential L30-34 · TanStackSourceCliMissingError L36-43 · TanStackSourceNotSignedInError L45-54 · TanStackSourceHostDisabledError L56-63 · TanStackSourceCliFailedError L65-72 · TanStackSourceCliTimeoutError L74-81 · TanStackSourceCredentialUnavailableError L83-91 · TanStackSourceCredentials L92-102 · environmentToken L103-112 · make L113-247 · layer L249
+  TanStackSourceCredentialSource L27 · TanStackSourceCredentialSource L28 · TanStackSourceCredential L30-35 · TanStackSourceCliMissingError L37-44 · TanStackSourceNotSignedInError L46-55 · TanStackSourceHostDisabledError L57-64 · TanStackSourceCliFailedError L66-73 · TanStackSourceCliTimeoutError L75-82 · TanStackSourceCredentialUnavailableError L84-92 · TanStackSourceCredentials L93-103 · environmentToken L104-113 · make L114-247 · layer L249
 - `TanStackSourceIssueTracker.test.ts` (194)
   withApi L9-35
 - `TanStackSourceIssueTracker.ts` (433)
   IssueRow L68 · IssueDetail L94 · make L109-432
-- `TanStackSourcePullRequestProvider.test.ts` (139) — Shaped like `GET /pulls/{n}` of a private pull request: its head is `owner:branch` in the
-- `TanStackSourcePullRequestProvider.ts` (969)
-  PullRef L68 · make L70-968
+- `TanStackSourcePullRequestProvider.test.ts` (176) — Shaped like `GET /pulls/{n}` of a private pull request: its head is `owner:branch` in the
+- `TanStackSourcePullRequestProvider.ts` (1031)
+  PullRef L75 · ViewerLookup L77-92 · make L94-1030
 - `TanStackSourceSourceControlProvider.test.ts` (313)
   checkout L39-312
 - `TanStackSourceSourceControlProvider.ts` (670)
@@ -46,7 +46,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   make L21-64
 
 ## packages/source-control-tanstack-source/src/shared/
-- `definition.test.ts` (111)
+- `definition.test.ts` (128)
 - `definition.ts` (217)
   TANSTACK_SOURCE_HOST L19-21 · pullRequestRepository L39 · parseChangeRequestUrl L41-57 · withoutOwnerMark L58-63 · canonicalRepositoryKey L64-69 · sameRepository L71-79 · repositoryKeyFromRemote L80-91 · tanStackSourceMediaUrl L92-113 · settings L115 · TanStackSourceSettings L116 · definition L118-208 · parsePullRequestUrl L210-216
 - `icon.ts` (13) — The TanStack Source favicon, drawn in the text colour as the site draws it per theme.

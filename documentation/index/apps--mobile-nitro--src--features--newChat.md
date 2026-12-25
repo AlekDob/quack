@@ -8,17 +8,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/newChat/
 - `NewChatBranchScreen.tsx` (342)
   branchBadge L39-59 · useBranchPages L60-107 · MoreRow L108-116 · BranchRow L118-189 · BranchPicker L191-337 · NewChatBranchScreen L338-341
-- `NewChatEnvironmentScreen.tsx` (245)
-  EnvironmentRow L35-151 · EnvironmentPicker L153-240 · NewChatEnvironmentScreen L241-244
-- `NewChatProjectScreen.tsx` (340)
-  selectionTarget L50-70 · middleEllipsis L72-76 · PickerRow L78-126 · ProjectPicker L128-335 · NewChatProjectScreen L336-339
+- `NewChatEnvironmentScreen.tsx` (240)
+  EnvironmentRow L35-146 · EnvironmentPicker L148-235 · NewChatEnvironmentScreen L236-239
+- `NewChatProjectScreen.tsx` (360)
+  selectionTarget L52-72 · middleEllipsis L74-81 · PickerRow L83-131 · ProjectPicker L133-355 · NewChatProjectScreen L356-359
 - `NewChatRepositoriesScreen.tsx` (99)
   RepositoriesChecklist L16-94 · NewChatRepositoriesScreen L95-98
-- `NewChatScreen.tsx` (575)
-  InlineControl L59-104 · WorkspaceIcon L105-117 · NewChatContent L119-570 · NewChatScreen L571-574
-- `ProjectCloneBanner.tsx` (134)
-  runCloneAction L22-40 · ProjectCloneBanner L41-133
-- `newChatContext.ts` (214)
-  newChatTargetsAtom L30-45 · useDefaultProject L46-62 · useWorktreeRepositoryChoices L63-97 · useNewChatContext L98-213
+- `NewChatScreen.tsx` (657)
+  InlineControl L76-121 · WorkspaceIcon L122-134 · NewChatContent L136-652 · NewChatScreen L653-656
+- `ProjectCloneBanner.tsx` (133)
+  runCloneAction L23-41 · ProjectCloneBanner L42-132
+- `newChatContext.ts` (209)
+  newChatTargetsAtom L32-51 · useWorktreeRepositoryChoices L52-86 · useNewChatContext L87-208
 - `useDraftGitMenu.ts` (193)
   useDraftGitMenu L40-192

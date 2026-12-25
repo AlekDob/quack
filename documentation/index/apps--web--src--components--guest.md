@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/guest/
-- `GuestHtmlRender.tsx` (99)
-  GuestHtmlRender L23-98
-- `GuestPage.browser.test.tsx` (358)
-  fakeEventSource L161-182 · visit L184-357
-- `GuestPage.tsx` (795)
-  GuestEntry L73-77 · readAwaitingRowIds L85-96 · writeAwaitingRowIds L98-108 · takeGuestEntry L109-131 · fetchGuestHistoryPage L139-161 · postGuest L162-186 · GuestAccess L197 · GuestPage L199-258 · GuestSession L260-375 · Notice L377-384 · NameForm L386-439 · GuestThread L440-503 · ExpiryLabel L505-514 · UnplacedGuestMessage L527-562 · GuestModelLabel L563-586 · StagedFile L588-593 · StagedImage L594-607 · GuestComposer L609-794
-- `guestStream.logic.test.ts` (262)
-- `guestStream.logic.ts` (262)
-  GuestStreamState L29-37 · initialGuestStreamState L39-44 · withPendingFrom L49-58 · withQueuedFrom L59-76 · withoutPlaced L78-90 · parseGuestStreamEvent L97-100 · GuestHistoryPageLoaded L101-110 · applyGuestStreamEvent L111-167 · unplacedGuestMessages L168-182 · formatGuestExpiry L183-199 · inviteShareId L200-205 · guestAttachmentUrl L206-209 · guestMediaUrl L210-216 · guestFilesProblem L217-243 · createGuestAttachmentUrls L244-261
-- `guestTurnItemSource.ts` (107)
-  GuestItemReadError L26-28 · fetchGuestItemDetail L39-49 · guestTurnItemSource L102-106
+- `GuestHtmlRender.tsx` (101)
+  GuestHtmlRender L24-100
+- `GuestPage.browser.test.tsx` (377)
+  fakeEventSource L172-193 · visit L195-376
+- `GuestPage.tsx` (807)
+  GuestEntry L74-78 · readAwaitingRowIds L86-97 · writeAwaitingRowIds L99-109 · takeGuestEntry L110-132 · fetchGuestHistoryPage L140-163 · postGuest L164-189 · GuestAccess L200 · GuestPage L202-261 · GuestSession L263-381 · Notice L383-390 · NameForm L392-444 · GuestThread L445-513 · ExpiryLabel L515-524 · UnplacedGuestMessage L537-572 · GuestModelLabel L573-596 · StagedFile L598-603 · StagedImage L604-617 · GuestComposer L619-806
+- `guestStream.logic.test.ts` (313)
+- `guestStream.logic.ts` (279)
+  GuestStreamState L29-37 · initialGuestStreamState L39-44 · withPendingFrom L49-58 · withQueuedFrom L59-76 · withoutPlaced L78-90 · parseGuestStreamEvent L97-100 · GuestHistoryPageLoaded L101-110 · applyGuestStreamEvent L111-160 · unplacedGuestMessages L170-190 · formatGuestExpiry L191-207 · inviteShareId L208-213 · guestAttachmentUrl L214-217 · guestMediaUrl L218-224 · guestFilesProblem L225-251 · createGuestAttachmentUrls L252-278
+- `guestTurnItemSource.ts` (108)
+  GuestItemReadError L26-29 · fetchGuestItemDetail L40-50 · guestTurnItemSource L103-107

@@ -6,32 +6,32 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-bitbucket/src/server/
-- `BitbucketApi.test.ts` (901)
-  HostGit L21 · makeLayer L69-900
-- `BitbucketApi.ts` (1278)
-  BitbucketServesHost L62-68 · BitbucketApiOperation L82 · BitbucketRepositoryLocatorError L84-103 · BitbucketRequestError L105-119 · BitbucketResponseError L121-138 · BitbucketResponseBodyReadError L140-156 · BitbucketResponseDecodeError L158-173 · BitbucketRepositoryVcsResolveError L175-189 · BitbucketRepositoryRemotesListError L191-205 · BitbucketRepositoryRemoteNotFoundError L207-220 · BitbucketPullRequestBodyReadError L222-237 · BitbucketCheckoutError L239-256 · BitbucketUntrustedUrlError L257-271 · BitbucketApiError L273-287 · BitbucketApiError L288 · BitbucketRepositoryLocator L340-343 · BitbucketApi L345-400 · nonEmpty L402-405 · normalizeChangeRequestId L407-413 · sourceWorkspace L415-421 · toBitbucketStates L423-434 · bitbucketQueryString L436-438 · bitbucketStateFilter L440-444 · parseBitbucketRepositorySlug L446-453 · requireRepositoryLocator L455-466 · parseBitbucketRemoteUrl L468-480 · normalizeRepositoryCloneUrls L482-495 · defaultChangeRequestTargetBranch L497-513 · shouldPreferSshRemote L515-518 · selectCloneUrl L520-527 · +9 more
-- `BitbucketPullRequestApi.test.ts` (415)
-  response L20-22 · page L24-40 · valuePage L42-44 · pullRequestJson L50-63 · callAt L65-69 · filterOfCall L71-414
-- `BitbucketPullRequestApi.ts` (933)
-  BitbucketPullRequestReadError L49-63 · BitbucketViewerUnavailableError L65-76 · BitbucketRepositoryUnsupportedError L78-91 · BitbucketDiffCommitError L93-104 · BitbucketPullRequestApiError L106-111 · isRepositoryPermissionUnavailableError L113-122 · BitbucketPullRequestBatch L140-143 · BitbucketPullRequestApi L145-283 · repositorySegments L285-300 · repositoryPathOf L302-306 · stateParams L308-319 · searchFilter L321-324 · authorFilter L326-334 · filterLiteral L335-339 · updatedBeforeFilter L340-346 · mergeStrategy L348-357 · bitbucketReviewPosition L359-372 · make L373-930 · layer L932
+- `BitbucketApi.test.ts` (1108)
+  HostGit L21 · makeLayer L69-1107
+- `BitbucketApi.ts` (1334)
+  BitbucketServesHost L63-69 · BitbucketApiOperation L83 · BitbucketRepositoryLocatorError L85-104 · BitbucketRequestError L106-120 · BitbucketAuthenticationError L122-144 · responseDetail L146-150 · BitbucketResponseError L152-170 · BitbucketResponseBodyReadError L172-188 · BitbucketResponseDecodeError L190-205 · BitbucketRepositoryVcsResolveError L207-221 · BitbucketRepositoryRemotesListError L223-237 · BitbucketRepositoryRemoteNotFoundError L239-252 · BitbucketPullRequestBodyReadError L254-269 · BitbucketCheckoutError L271-288 · BitbucketUntrustedUrlError L289-303 · BitbucketApiError L305-320 · BitbucketApiError L321 · BitbucketRepositoryLocator L373-376 · BitbucketApi L378-433 · nonEmpty L435-438 · normalizeChangeRequestId L440-446 · sourceWorkspace L448-454 · toBitbucketStates L456-467 · bitbucketQueryString L469-471 · bitbucketStateFilter L473-477 · parseBitbucketRepositorySlug L479-486 · requireRepositoryLocator L488-499 · parseBitbucketRemoteUrl L501-513 · normalizeRepositoryCloneUrls L515-528 · defaultChangeRequestTargetBranch L530-545 · +11 more
+- `BitbucketPullRequestApi.test.ts` (544)
+  response L20-22 · page L24-40 · valuePage L42-44 · pullRequestJson L50-63 · callAt L65-69 · filterOfCall L71-543
+- `BitbucketPullRequestApi.ts` (1187)
+  BitbucketPullRequestReadError L58-72 · BitbucketViewerUnavailableError L74-85 · BitbucketRepositoryUnsupportedError L87-100 · BitbucketDiffCommitError L102-113 · BitbucketPullRequestApiError L115-120 · isRepositoryPermissionUnavailableError L122-129 · BitbucketPullRequestBatch L162-165 · BitbucketPullRequestApi L167-318 · repositorySegments L320-335 · repositoryPathOf L337-341 · stateParams L343-354 · searchFilter L356-359 · authorFilter L361-369 · filterLiteral L370-374 · updatedBeforeFilter L375-381 · mergeStrategy L383-392 · bitbucketReviewPosition L394-405 · PipelineRun L407-415 · pipelineRunOf L416-432 · noLog L434-438 · logNeedsCredential L439-451 · make L452-1184 · layer L1186
 - `BitbucketPullRequestProvider.listing.test.ts` (105) — Bitbucket stamps to the microsecond; 3 shares 1 and 2's millisecond but sorts after them.
-- `BitbucketPullRequestProvider.test.ts` (248)
-- `BitbucketPullRequestProvider.ts` (422)
-  bitbucketViewerPermissions L53-63 · bitbucketProviderFailure L65-93 · toChangeRequest L95-119 · toActionSummary L120-133 · make L135-421
+- `BitbucketPullRequestProvider.test.ts` (341)
+- `BitbucketPullRequestProvider.ts` (500)
+  PullRequestTarget L53-58 · CommitPair L59-68 · bitbucketViewerPermissions L69-79 · bitbucketProviderFailure L81-109 · toChangeRequest L111-135 · toActionSummary L136-149 · make L151-499
 - `BitbucketSourceControlProvider.ts` (227) — A repository named some other way than `workspace/repository` is the user's to fix.
   toChangeRequest L18-40 · make L42-214 · makeDiscovery L216-226
-- `bitbucketPullRequestJson.test.ts` (228)
-  pullRequest L12-31 · page L33-35 · expectSuccess L37-227
-- `bitbucketPullRequestJson.ts` (572)
-  BitbucketPullRequest L160-182 · toActor L184-193 · toState L195-205 · toBuildStatus L207-220 · toReviews L222-242 · toPullRequest L244-270 · DecodeFailure L284 · BitbucketPage L286-289 · decodePullRequestPageJson L291-306 · decodePullRequestJson L308-315 · decodeViewerJson L317-324 · decodeViewerAccountJson L325-330 · decodeRepositoryPermissionJson L332-341 · BitbucketWorkspaceMember L342-346 · decodeWorkspaceMembersJson L347-370 · BitbucketRawComment L372 · BitbucketComments L374-379 · buildReviewThreads L381-432 · decodeCommentsJson L434-462 · decodeCommitsJson L464-494 · decodeStatusesJson L496-527 · BitbucketDiffStat L529-533 · BitbucketDiffStatPage L535-537 · decodeDiffstatJson L539-562 · decodeConflictsJson L564-571
+- `bitbucketPullRequestJson.test.ts` (264)
+  pullRequest L13-32 · page L34-36 · expectSuccess L38-263
+- `bitbucketPullRequestJson.ts` (749)
+  BitbucketPullRequest L213-236 · toActor L238-247 · toState L249-259 · toBuildStatus L261-274 · toReviews L276-296 · toPullRequest L298-325 · DecodeFailure L341 · BitbucketPage L343-346 · decodePullRequestPageJson L348-363 · decodePullRequestJson L365-372 · decodeViewerJson L374-381 · decodeViewerAccountJson L382-387 · decodeRepositoryPermissionJson L389-398 · BitbucketWorkspaceMember L399-403 · decodeWorkspaceMembersJson L404-427 · BitbucketRawComment L429 · BitbucketComments L431-436 · buildReviewThreads L438-489 · decodeCommentsJson L491-519 · decodeCommitsJson L521-551 · decodeStatusesJson L553-587 · BitbucketPipeline L589-601 · rerunTarget L602-654 · decodePipelineJson L656-670 · BitbucketPipelineStep L672-678 · decodePipelineStepsJson L680-704 · BitbucketDiffStat L706-710 · BitbucketDiffStatPage L712-714 · decodeDiffstatJson L716-739 · decodeConflictsJson L741-748
 - `bitbucketPullRequests.ts` (112)
   NormalizedBitbucketPullRequestRecord L7-20 · BitbucketRepositoryRefSchema L22-31 · BitbucketPullRequestBranchSchema L33-41 · BitbucketPullRequestSchema L43-56 · BitbucketPullRequestListSchema L58-61 · repositoryOwner L63-68 · normalizeBitbucketPullRequestState L70-81 · normalizeBitbucketPullRequestRecord L83-111
 - `driver.ts` (32) — Every setting the API reads from the environment is optional, so reading them cannot fail.
   driver L27-31
 
 ## packages/source-control-bitbucket/src/shared/
-- `definition.test.ts` (80)
-- `definition.ts` (170)
-  canonicalRepositoryKey L35-38 · repositoryKeyFromRemote L40-44 · withCanonicalKey L45-50 · isBitbucketHost L52-59 · settings L73-92 · BitbucketSettings L93 · definition L95-169
+- `definition.test.ts` (102)
+- `definition.ts` (196)
+  canonicalRepositoryKey L35-38 · repositoryKeyFromRemote L40-44 · withCanonicalKey L45-50 · isBitbucketHost L52-59 · settings L97-118 · BitbucketSettings L119 · definition L121-195
 - `icon.ts` (30)
   icon L3-29

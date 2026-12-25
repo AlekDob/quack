@@ -6,14 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/i18n/
-- `I18nProvider.tsx` (81) — Committed catalogs, so forks and offline installs never reach GT's CDN. English is the source.
-  useLanguagePreference L38-45 · I18nProvider L46-66 · DisplayedLocale L67-80
+- `I18nProvider.tsx` (68) — Quack: Italian when the user never picked a language, like the web default in contracts.
+  useLanguagePreference L15-22 · I18nProvider L23-67
 - `formattingLocale.ts` (10)
   FormattingLocaleContext L5 · useFormattingLocale L7-9
+- `initializeI18n.ts` (27) — Committed catalogs, so forks and offline installs never reach GT's CDN. English is the source.
 - `intl-polyfills.test.ts` (86)
   restoreIntlProperty L16-85
 - `intl-polyfills.ts` (137) — GT validates every locale with Intl.Locale and English Intl.DisplayNames, and selects every plural
 - `locales.ts` (5)
   DEFAULT_LOCALE L3 · SUPPORTED_LOCALES L4
-- `messages.ts` (11) — Resolves a `msg()` message in the language on screen, at call time. For code outside React
-  MessageResolver L3-9 · m L10
+- `messages.ts` (4)
+  MessageResolver L3
+- `testing.ts` (6)

@@ -6,23 +6,39 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/ios/ReactNitro/
-- `AppDelegate.swift` (77)
-  AppDelegate L10-76
+- `AppDelegate.swift` (78)
+  AppDelegate L10-77
 - `SceneDelegate.swift` (49) — Matches the launch screen, so nothing flashes white before the first screen draws.
   SceneDelegate L5-48
+- `T3IntentsBridge.swift` (42) — Connects the shared intents to the JS runtime and keeps Siri and Spotlight in step with the catalog.
+  T3IntentsBridge L7-41
 
 ## apps/mobile-nitro/ios/ReactNitroShare/
 - `ShareViewController.swift` (409)
   SharePayloadRecord L5-11 · ShareViewController L13-408
 
 ## apps/mobile-nitro/ios/ReactNitroWidgets/
-- `AgentActivityLiveActivity.swift` (380)
-  AgentActivityLiveActivity L5-76 · WidgetConfiguration L78-86 · AgentActivityLiveModel L88-196 · AgentActivityBannerContainer L198-225 · AgentActivityAdaptiveBanner L226-250 · AgentActivityMediumBanner L252-300 · AgentActivitySmallBanner L302-347 · AgentActivityCompactRow L349-379
+- `AgentActivityLiveActivity.swift` (388)
+  AgentActivityLiveActivity L5-76 · WidgetConfiguration L78-86 · AgentActivityLiveModel L88-196 · AgentActivityBannerContainer L198-225 · AgentActivityAdaptiveBanner L226-250 · AgentActivityMediumBanner L252-308 · AgentActivitySmallBanner L310-355 · AgentActivityCompactRow L357-387
 - `AgentActivityWidget.swift` (219)
   AgentActivityEntry L6-9 · AgentActivityTimelineProvider L11-74 · AgentActivityWidget L76-87 · AgentActivityWidgetView L89-218
-- `ReactNitroWidgetsBundle.swift` (12)
-  ReactNitroWidgetsBundle L5-11
+- `HomeWidget.swift` (658) — MARK: - Payload
+  LossyArray L8-30 · HomeWidgetTextElement L32-36 · HomeWidgetGaugeElement L38-43 · HomeWidgetListItem L45-49 · HomeWidgetRowItem L51-70 · HomeWidgetElement L72-109 · HomeWidgetItem L111-126 · HomeWidgetText L128-133 · HomeWidgetPayload L135-139 · HomeWidgetDates L141-148 · HomeWidgetStore L150-162 · HomeWidgetEntity L164-181 · HomeWidgetQuery L183-195 · HomeWidgetConfigurationIntent L197-205 · HomeWidgetEntry L207-217 · HomeWidgetTimelineProvider L219-252 · HomeWidget L254-269 · HomeWidgetColors L271-294 · HomeWidgetView L296-365 · HomeWidgetBody L367-628 · TopFittingStack L629-657
+- `HomeWidgetInteractions.swift` (162) — MARK: - Interactive elements
+  HomeWidgetAction L7-31 · HomeWidgetButtonElement L33-37 · HomeWidgetCounterElement L39-49 · HomeWidgetEdits L50-73 · HomeWidgetEditStore L75-97 · ToggleHomeWidgetItemIntent L98-129 · StepHomeWidgetCounterIntent L130-161
+- `ReactNitroWidgetsBundle.swift` (13)
+  ReactNitroWidgetsBundle L5-12
 - `SubscriptionUsageWidget.swift` (424)
   UsagePeriodOption L5-21 · SubscriptionUsageConfigurationIntent L23-32 · SubscriptionUsageEntry L34-38 · SubscriptionUsageTimelineProvider L40-100 · SubscriptionUsageWidget L102-123 · SubscriptionUsageWidgetView L125-423
 - `WidgetModels.swift` (252) — Matches the relay APNs `content-state: { name, props }` schema used by T3 Connect.
   LiveActivityAttributes L6-22 · WidgetAppGroup L24-50 · String L52-56 · AgentActivityRow L58-70 · AgentActivityText L72-86 · AgentActivityPayload L88-95 · AgentPhaseStyle L97-152 · WidgetPalette L154-160 · WidgetTheme L162-166 · SubscriptionUsageText L168-184 · SubscriptionUsageWindow L186-193 · SubscriptionUsageProvider L195-203 · SubscriptionUsagePayload L205-213 · Color L215-237 · T3MarkLogo L239-251
+
+## apps/mobile-nitro/ios/T3Intents/
+- `T3AppShortcuts.swift` (42) — Shared with the widget extension: the system resolves these intents there too, and looks for
+  T3AppShortcuts L5-41
+- `T3Entities.swift` (142)
+  ThreadEntity L53-141
+- `T3IntentCatalog.swift` (84) — What JS publishes for intent pickers (`setIntentCatalog`). Read by the app and its extensions.
+- `T3IntentDispatch.swift` (41) — Hands an intent to the app's JS runtime and waits for its answer.
+- `T3Intents.swift` (146) — Intents that act on an environment open the app: only its JS runtime holds the connection.
+  OpenThreadIntent L6-20 · SendMessageIntent L22-52 · NewChatIntent L54-77 · RunScheduledTaskIntent L79-107 · CheckAgentsIntent L108-137 · ISO8601DateFormatter L139-145

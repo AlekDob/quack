@@ -6,14 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/authorization/
-- `index.ts` (7)
-- `layer.test.ts` (1343)
-  RecordedResponse L59 · recordedFetch L61-75
-- `remote.test.ts` (336)
-  FetchCall L24
-- `remote.ts` (388)
-  RemoteEnvironmentAuthError L28 · ClientOwnerParams L47-55 · readClientOwnerParams L56-64 · appendClientConnectionParams L66-115 · exchangeRemoteDpopAccessToken L117-146 · bootstrapRemoteBearerSession L148-173 · fetchRemoteSessionState L175-192 · issueWebSocketTicketWithFallback L202-216 · issueRemoteWebSocketTicket L218-241 · issueRemoteDpopWebSocketTicket L243-274 · rpcSocketUrl L276-282 · resolveDirectBearerWebSocketConnection L284-303 · resolveRemoteWebSocketConnectionUrl L305-337 · resolveRemoteDpopWebSocketConnectionUrl L338-387
-- `service.ts` (872)
-  AuthorizedRemoteEnvironment L57-65 · RemoteEnvironmentAuthorizationOptions L67-73 · AuthorizedRemoteHttpEnvironment L75-80 · RemoteEnvironmentAuthorization L82-138 · IssuedDpopToken L147-150 · mapDpopSocketError L152-159 · approvalPendingError L161-174 · make L866 · layerWithOptions L868-869 · layer L871
+- `index.ts` (8)
+- `remote.test.ts` (372)
+  FetchCall L25
+- `remote.ts` (400)
+  RemoteEnvironmentAuthError L28 · appendClientAnalyticsParams L62-129 · currentClientAnalyticsParams L130-142 · exchangeRemoteDpopAccessToken L144-173 · bootstrapRemoteBearerSession L175-200 · fetchRemoteSessionState L202-219 · issueWebSocketTicketWithFallback L229-243 · issueRemoteWebSocketTicket L245-268 · issueRemoteDpopWebSocketTicket L270-301 · rpcSocketUrl L303-309 · resolveDirectBearerWebSocketConnection L311-325 · resolveRemoteWebSocketConnectionUrl L327-354 · resolveRemoteDpopWebSocketConnectionUrl L355-399
+- `service.ts` (908)
+  AuthorizedRemoteEnvironment L58-66 · RemoteEnvironmentAuthorizationOptions L68-74 · AuthorizedRemoteHttpEnvironment L76-81 · RemoteEnvironmentAuthorization L83-142 · IssuedDpopToken L151-154 · mapDpopSocketError L159-166 · approvalPendingError L168-186 · layerWithOptions L906-907
 - `tokenStore.ts` (35)
   RemoteDpopAccessToken L10-20 · RemoteDpopAccessTokenStore L22-31 · make L33-34
