@@ -1,24 +1,28 @@
-import {
-  QUACK_WS_METHODS as M,
-  type NoteCreateInput,
-  type NoteMoveInput,
-  type NoteRef,
-  type NoteSearchInput,
-  type NoteUpdateInput,
-  type PaperoCreateInput,
-  type PaperoId,
-  type PaperoMemoryForgetInput,
-  type PaperoMemoryWriteInput,
-  type PaperoUpdateInput,
-  type QuackScheduleAddInput,
-  type QuackScheduleMoveInput,
-  type QuackScheduleRangeInput,
-  type QuackScheduleRemoveInput,
-  type QuackScheduleUpdateInput,
-  type QuackTaskCreateInput,
-  type QuackTaskListInput,
-  type QuackTaskEditInput,
-} from "@t3tools/contracts";
+import type {
+  NoteCreateInput,
+  NoteMoveInput,
+  NoteRef,
+  NoteSearchInput,
+  NoteUpdateInput,
+} from "@t3tools/contracts/quack/notes";
+import type {
+  PaperoCreateInput,
+  PaperoId,
+  PaperoMemoryForgetInput,
+  PaperoMemoryWriteInput,
+  PaperoUpdateInput,
+} from "@t3tools/contracts/quack/paperi";
+import type {
+  QuackScheduleAddInput,
+  QuackScheduleMoveInput,
+  QuackScheduleRangeInput,
+  QuackScheduleRemoveInput,
+  QuackScheduleUpdateInput,
+  QuackTaskCreateInput,
+  QuackTaskListInput,
+  QuackTaskEditInput,
+} from "@t3tools/contracts/quack/planner";
+import { QUACK_WS_METHODS as M } from "@t3tools/contracts/quack/rpc";
 import * as Effect from "effect/Effect";
 
 import * as Notes from "./NotesService.ts";

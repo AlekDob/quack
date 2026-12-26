@@ -79,3 +79,12 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - Telemetria: T3 ha sostituito `enabledByDefault` con i livelli (`off`/`minimal`/`full`, `resolveTelemetryStatus`). Il nostro "spento di default" ora e' `DEFAULT_TELEMETRY_TIER = "off"` in `packages/contracts/src/settings.ts`. Alcuni test T3 contavano sul default `minimal`: in `AnalyticsService.test.ts` (harness con `telemetryTier: "minimal"`), `otelEnvironment.test.ts` (helper `relayTracingOn`) e `serverSettings.test.ts` (prima riga) li abbiamo adattati. Se un test di telemetria cade dopo un sync, controlla prima questo.
 - `formatRelativeTimeLabel` non sta piu' in `~/timestampFormat` ma in `@t3tools/client-runtime/relative-time` e vuole `(iso, messages)`: serve `useMessages()` nei nostri `PaperoMemorySection.tsx` e `ProjectStatusCard.tsx`.
 - Tolta una vecchia cartella worktree di sync gia' in origin/main per fare spazio (disco a 7,5 GB).
+
+**2026-12-26**: 851 commit; T3 ha tolto il barrel `@t3tools/contracts` (#64051).
+
+- Non esiste più `packages/contracts/src/index.ts`: ogni import va al sottopercorso (`@t3tools/contracts/quack/paperi`). Le nostre quattro voci `./quack/*` stanno in `exports` di `packages/contracts/package.json`. I nostri file si riscrivono con un piccolo codemod (mappa nome -> modulo dalle `exports`, con l'API di TypeScript).
+- `markdownUrlTransform` sta in `apps/web/src/components/chat/markdownUrlTransform.ts`: lì va `parsePaperoMentionHref`.
+- Lista thread mobile: l'accessibilità dello scorrimento ora la fa `ThreadSwipeable`; la nostra azione "letto/non letto" è `toggleRead` in `thread-swipe-actions.tsx`.
+- Il typecheck di `apps/web` con `tsrs` dà errori falsi su `shared/wrappedReport.ts` (`Map.groupBy`): usa `vp run check apps/web/src` come per desktop (dura circa 35 minuti a freddo).
+- Non usare `sed` con sostituzioni `c`/`s` su import che contengono `/`: ha cancellato le prime righe di `rpc/client.ts`. `git checkout -m -- file` rimette il conflitto.
+- Disco: per fare spazio basta togliere i `node_modules` di un vecchio worktree di sync già in origin/main.

@@ -1,6 +1,6 @@
 // Ported from Alek Notes (src/lib/spatial.ts). Every block has a stable address in the URL (?b=0.2):
 // the real hierarchy is the nesting of blocks inside a note. [[links]] and backlinks are not parents.
-import { noteLinks } from "@t3tools/contracts";
+import { noteLinks } from "@t3tools/contracts/quack/notes";
 import { withoutTaskMarker } from "@t3tools/shared/quackTaskBlocks";
 
 import { parseBlocks, subtreeEnd, type Block } from "./blocks";

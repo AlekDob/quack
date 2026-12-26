@@ -1,4 +1,4 @@
-import type { EnvironmentId } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import { setPairingTokenOnUrl } from "@t3tools/shared/remote";
 import * as Option from "effect/Option";
 import * as Result from "effect/Result";

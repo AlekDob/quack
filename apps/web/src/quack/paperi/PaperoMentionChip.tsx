@@ -1,4 +1,4 @@
-import { defaultPaperoDuck } from "@t3tools/contracts";
+import { defaultPaperoDuck } from "@t3tools/contracts/quack/paperi";
 import { useGT } from "gt-react";
 
 import { ContextChipPopover } from "~/components/contextChipParts";

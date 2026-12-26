@@ -4,7 +4,7 @@ import {
   QUACK_SCHEDULE_RANGE_MAX_DAYS,
   type QuackScheduleEntryId,
   type QuackTaskId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
 import { addDays } from "@t3tools/shared/planner/dates";
 import { useMessages } from "gt-react";
 

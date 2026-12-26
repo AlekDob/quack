@@ -9,7 +9,8 @@ import {
 } from "@dnd-kit/core";
 import { restrictToParentElement, restrictToVerticalAxis } from "@dnd-kit/modifiers";
 import { SortableContext, verticalListSortingStrategy } from "@dnd-kit/sortable";
-import type { EnvironmentId, Papero } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { useLocation, useNavigate, useParams } from "@tanstack/react-router";
 import { movePaperoInOrder, orderPaperi } from "@t3tools/shared/paperoOrder";
 import * as Schema from "effect/Schema";

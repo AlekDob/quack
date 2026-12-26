@@ -1,4 +1,4 @@
-import type { Papero } from "@t3tools/contracts";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { describe, expect, it } from "vite-plus/test";
 
 import { matchComposerPaperoItems } from "./composerPaperoMentions";

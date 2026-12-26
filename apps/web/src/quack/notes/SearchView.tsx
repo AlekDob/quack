@@ -1,7 +1,7 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // Ported from Alek Notes (pages/SearchPage.tsx, NoteList.tsx). The server searches: every word must
 // match a word start, accents ignored; the supertag filters narrow to one tag.
-import type { NoteSearchHit } from "@t3tools/contracts";
+import type { NoteSearchHit } from "@t3tools/contracts/quack/notes";
 import { useNavigate } from "@tanstack/react-router";
 import { part, plural, useGT, useLocale } from "gt-react";
 import { useEffect, useState, type MouseEvent } from "react";

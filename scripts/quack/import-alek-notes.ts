@@ -6,7 +6,12 @@
 import * as NodeCrypto from "node:crypto";
 import * as NodeSqlite from "node:sqlite";
 
-import { noteLinks, noteTags, noteTitleFromPath, isValidNotePath } from "@t3tools/contracts";
+import {
+  noteLinks,
+  noteTags,
+  noteTitleFromPath,
+  isValidNotePath,
+} from "@t3tools/contracts/quack/notes";
 
 interface NeonNote {
   readonly path: string;

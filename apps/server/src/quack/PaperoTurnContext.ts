@@ -1,10 +1,10 @@
+import type { ThreadId } from "@t3tools/contracts/baseSchemas";
 import {
   paperoMemoryContext,
   paperoMemoryJson,
   type Papero,
   type PaperoMemory,
-  type ThreadId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/paperi";
 import * as Context from "effect/Context";
 import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";

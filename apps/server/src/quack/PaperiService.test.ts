@@ -1,11 +1,7 @@
 import { assert, it } from "@effect/vitest";
-import {
-  ProjectId,
-  ProviderInstanceId,
-  ThreadId,
-  defaultPaperoDuck,
-  PAPERO_DUCK_IDS,
-} from "@t3tools/contracts";
+import { ProjectId, ThreadId } from "@t3tools/contracts/baseSchemas";
+import { ProviderInstanceId } from "@t3tools/contracts/providerInstance";
+import { defaultPaperoDuck, PAPERO_DUCK_IDS } from "@t3tools/contracts/quack/paperi";
 import { formatPaperoMention } from "@t3tools/shared/paperoMentions";
 import * as NodeSqliteClient from "@t3tools/shared/nodeSqliteClient";
 import * as Effect from "effect/Effect";

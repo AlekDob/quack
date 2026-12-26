@@ -146,12 +146,12 @@ export function SidebarSectionHeader(props: {
       )}
     >
       <CollapsibleSectionHeader
-        data-sidebar-row={`shelf:${shelf}`}
-        onClick={props.toggle.onToggle}
-        expanded={props.toggle.expanded}
+        data-sidebar-row={props.count > 0 ? `shelf:${shelf}` : undefined}
+        onClick={props.count > 0 ? props.toggle.onToggle : undefined}
+        expanded={props.count > 0 ? props.toggle.expanded : undefined}
         tone={props.isDropTarget ? "accent" : props.dragging ? "emphasized" : look.tone}
         icon={<look.Icon aria-hidden className="size-3.5 shrink-0" />}
-        data-testid={`sidebar-${shelf}-shelf-toggle`}
+        data-testid={props.count > 0 ? `sidebar-${shelf}-shelf-toggle` : undefined}
         accessory={<span className="font-normal tabular-nums">{props.count}</span>}
       >
         {props.label}

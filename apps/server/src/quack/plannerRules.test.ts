@@ -1,4 +1,8 @@
-import { QuackScheduleEntryId, QuackTaskId, type QuackScheduleEntry } from "@t3tools/contracts";
+import {
+  QuackScheduleEntryId,
+  QuackTaskId,
+  type QuackScheduleEntry,
+} from "@t3tools/contracts/quack/planner";
 import { describe, expect, it } from "@effect/vitest";
 
 import {

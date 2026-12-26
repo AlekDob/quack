@@ -1,6 +1,7 @@
 // The vault Alek Notes kept behind useVault() and remote.ts, now Quack's live note atoms: the
 // server re-sends the list after every write (an agent's too), so nothing refreshes by hand.
-import type { EnvironmentId, NoteSearchInput, NoteSummary } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { NoteSearchInput, NoteSummary } from "@t3tools/contracts/quack/notes";
 import { useMessages } from "gt-react";
 
 import { useEnvironmentQuery } from "~/state/query";

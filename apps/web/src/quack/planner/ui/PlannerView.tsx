@@ -1,7 +1,7 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerView.tsx
 import { availableScratchWorkspaceRoot } from "@t3tools/client-runtime/operations/projects";
 import { isScratchProject } from "@t3tools/client-runtime/state/projects";
-import type { EnvironmentId } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import { useGT } from "gt-react";
 import { useLayoutEffect, useState } from "react";
 

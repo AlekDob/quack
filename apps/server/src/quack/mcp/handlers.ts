@@ -1,16 +1,15 @@
+import { TurnItemId } from "@t3tools/contracts/baseSchemas";
+import type { OrchestrationV2ProjectedTurnItem } from "@t3tools/contracts/orchestrationV2";
+import { OrchestratorMcpFailure } from "@t3tools/contracts/orchestratorMcp";
+import type { Papero, PaperoId } from "@t3tools/contracts/quack/paperi";
 import {
-  OrchestratorMcpFailure,
   QuackScheduleAddInput,
   QuackScheduleMoveInput,
   QuackScheduleRangeInput,
   QuackScheduleRemoveInput,
   QuackScheduleUpdateInput,
-  TurnItemId,
-  type OrchestrationV2ProjectedTurnItem,
-  QuackError,
-  type Papero,
-  type PaperoId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
+import { QuackError } from "@t3tools/contracts/quack/rpc";
 import * as Effect from "effect/Effect";
 import * as Option from "effect/Option";
 import * as Schema from "effect/Schema";

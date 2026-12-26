@@ -1,14 +1,14 @@
+import { CommandId, ThreadId } from "@t3tools/contracts/baseSchemas";
+import type {
+  OrchestrationV2Actor,
+  OrchestrationV2CreationSource,
+} from "@t3tools/contracts/orchestrationV2";
 import {
-  CommandId,
   PAPERO_MEMORY_LIMIT,
   PaperoId,
   type Papero,
   type PaperoMemory,
-  QuackError,
-  ThreadId,
   paperoMemoryContext,
-  type OrchestrationV2Actor,
-  type OrchestrationV2CreationSource,
   type PaperoCreateInput,
   type PaperoListResult,
   type PaperoMemoryForgetInput,
@@ -16,7 +16,8 @@ import {
   type PaperoMemoryResult,
   type PaperoMemoryWriteInput,
   type PaperoUpdateInput,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/paperi";
+import { QuackError } from "@t3tools/contracts/quack/rpc";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
 import * as Context from "effect/Context";
 import * as DateTime from "effect/DateTime";

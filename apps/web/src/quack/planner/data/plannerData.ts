@@ -5,16 +5,15 @@
  * entries around today for progress chips and detail windows. The server
  * re-sends every list after a write, so there is no optimistic layer.
  */
+import type { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
 import type {
-  EnvironmentId,
-  ProjectId,
   QuackScheduleEntry,
   QuackScheduleEntryId,
   QuackSchedulePlacement,
   QuackTask,
   QuackTaskId,
   QuackTaskPlacement,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
 import { useMessages } from "gt-react";
 
 import { useEnvironmentQuery } from "~/state/query";

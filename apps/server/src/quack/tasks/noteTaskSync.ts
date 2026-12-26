@@ -1,6 +1,6 @@
 // Note → task: what NotesService calls inside each write transaction so tasks stay notes. A task
 // note (`tipo: task`) drives its quack_tasks row; any other note links its #task blocks.
-import { QuackTaskId } from "@t3tools/contracts";
+import { QuackTaskId } from "@t3tools/contracts/quack/planner";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
 import * as Effect from "effect/Effect";
 import type * as SqlClient from "effect/sql/SqlClient";

@@ -1,13 +1,9 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (BotRoute, BotForm)
 import { scopeThreadRef } from "@t3tools/client-runtime/environment";
-import {
-  DEFAULT_RUNTIME_MODE,
-  type EnvironmentId,
-  type ModelSelection,
-  type Papero,
-  type ProjectId,
-  type RuntimeMode,
-} from "@t3tools/contracts";
+import type { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
+import type { ModelSelection } from "@t3tools/contracts/modelSelection";
+import { DEFAULT_RUNTIME_MODE, type RuntimeMode } from "@t3tools/contracts/providerPolicy";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { useCanGoBack, useNavigate, useSearch } from "@tanstack/react-router";
 import { useGT } from "gt-react";
 import { ArrowLeftIcon } from "lucide-react";

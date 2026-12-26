@@ -1,6 +1,6 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/PlannerView.tsx (PlannerBody)
 import { DndContext } from "@dnd-kit/core";
-import type { EnvironmentId } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import { useState } from "react";
 
 import {

@@ -1,7 +1,7 @@
 // Block → task: a list block tagged #task in any note is a planner task. Saving the note creates
 // the task (and marks the block `^t-<id>`), ticks or renames it, or archives it when #task or the
 // block goes away. Runs inside NotesService's write transaction.
-import { QuackTaskId } from "@t3tools/contracts";
+import { QuackTaskId } from "@t3tools/contracts/quack/planner";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
 import { markTaskBlock, plainBlockText, type TaskBlock } from "@t3tools/shared/quackTaskBlocks";
 import * as Effect from "effect/Effect";

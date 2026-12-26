@@ -1,5 +1,7 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Model, Permissions and Project sections)
-import type { EnvironmentId, ModelSelection, ProjectId, RuntimeMode } from "@t3tools/contracts";
+import type { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
+import type { ModelSelection } from "@t3tools/contracts/modelSelection";
+import type { RuntimeMode } from "@t3tools/contracts/providerPolicy";
 import { createModelSelection, pickModelSelection } from "@t3tools/shared/model";
 import { useGT, useMessages } from "gt-react";
 

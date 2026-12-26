@@ -6,7 +6,7 @@ import type {
   QuackTaskKind,
   QuackTaskPlacement,
   QuackTaskStatus,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
 
 const RANK_WIDTH = 16;
 const RANK_STEP = 0x1_0000_0000n;

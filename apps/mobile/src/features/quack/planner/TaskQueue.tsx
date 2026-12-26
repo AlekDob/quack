@@ -1,5 +1,6 @@
 import type { MenuAction } from "@react-native-menu/menu";
-import type { EnvironmentId, QuackTask, QuackTaskKind } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { QuackTask, QuackTaskKind } from "@t3tools/contracts/quack/planner";
 import { dateRange, todayKey } from "@t3tools/shared/planner/dates";
 import { titleEditResult } from "@t3tools/shared/planner/titleEdit";
 import { msg, useGT, useMessages, type Msg } from "gt-react-native";

@@ -1,11 +1,11 @@
 import type { MenuAction } from "@react-native-menu/menu";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import type {
-  EnvironmentId,
   QuackScheduleEntry,
   QuackScheduleRangeResult,
   QuackScheduleStatus,
   QuackTask,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
 import {
   addDays,
   dateRange,

@@ -1,4 +1,4 @@
-import type { ScopedThreadRef } from "@t3tools/contracts";
+import type { ScopedThreadRef } from "@t3tools/contracts/environment";
 import { part, plural, T, useGT } from "gt-react";
 import { FileTextIcon, GitCompareIcon } from "lucide-react";
 

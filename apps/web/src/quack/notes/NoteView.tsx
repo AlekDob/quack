@@ -1,7 +1,7 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // Ported from Alek Notes (pages/NotePage.tsx): one sheet with the title, the blocks and the notes
 // that cite it. ?b= zooms into a block: it becomes the title and its children the page.
-import type { Note, NoteSummary } from "@t3tools/contracts";
+import type { Note, NoteSummary } from "@t3tools/contracts/quack/notes";
 import { useNavigate } from "@tanstack/react-router";
 import { useGT, useLocale } from "gt-react";
 import { useState } from "react";

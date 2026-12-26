@@ -27,7 +27,7 @@ export function withContent(body: string, content: string): string {
   return lines ? joinFrontmatter(lines, content) : content;
 }
 
-export { noteProps as readProps } from "@t3tools/contracts";
+export { noteProps as readProps } from "@t3tools/contracts/quack/notes";
 
 const PROP_RE = /^([A-Za-zÀ-ÿ0-9_-]+):\s?(.*)$/;
 

@@ -1,21 +1,29 @@
 // Quack: MCP tools for Paperi, tasks and the calendar. Text adapted from Up.computer (MIT)
 // BotToolDefinitions.ts, without background runs or delegation.
 import {
-  ModelSelection,
-  NOTE_BODY_MAX,
   NonNegativeInt,
+  ProjectId,
+  ThreadId,
+  TrimmedNonEmptyString,
+} from "@t3tools/contracts/baseSchemas";
+import { ModelSelection } from "@t3tools/contracts/modelSelection";
+import { OrchestratorMcpFailure } from "@t3tools/contracts/orchestratorMcp";
+import { ProviderInteractionMode, RuntimeMode } from "@t3tools/contracts/providerPolicy";
+import {
+  NOTE_BODY_MAX,
   Note,
   NotePath,
   NoteRememberInput,
   NoteSearchResult,
-  OrchestratorMcpFailure,
-  ProjectId,
+} from "@t3tools/contracts/quack/notes";
+import {
   Papero,
   PaperoCreateInput,
   PaperoId,
   PaperoMemory,
   PaperoUpdateInput,
-  ProviderInteractionMode,
+} from "@t3tools/contracts/quack/paperi";
+import {
   QuackDate,
   QuackDuration,
   QuackScheduleEntryId,
@@ -30,10 +38,7 @@ import {
   QuackTaskListResult,
   QuackTaskUpdateInput,
   QuackTime,
-  RuntimeMode,
-  ThreadId,
-  TrimmedNonEmptyString,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
 import * as Schema from "effect/Schema";
 import { McpSchema, Tool, Toolkit } from "effect/ai";
 

@@ -1,6 +1,7 @@
 import { useAtomValue } from "@effect/atom-react";
 import { StackActions, useNavigation } from "@react-navigation/native";
-import type { EnvironmentId, Papero } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { movePaperoInOrder, orderPaperi } from "@t3tools/shared/paperoOrder";
 import { AsyncResult } from "effect/reactivity";
 import { useGT } from "gt-react-native";

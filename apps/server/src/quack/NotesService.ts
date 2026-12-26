@@ -1,5 +1,4 @@
 import {
-  QuackError,
   noteLinkLines,
   noteTitleFromPath,
   renameNoteLinks,
@@ -14,8 +13,9 @@ import {
   type NoteSearchResult,
   type NoteUpdateInput,
   type NoteVisibility,
-  type PaperoId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/notes";
+import type { PaperoId } from "@t3tools/contracts/quack/paperi";
+import { QuackError } from "@t3tools/contracts/quack/rpc";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
 import * as Context from "effect/Context";
 import * as DateTime from "effect/DateTime";

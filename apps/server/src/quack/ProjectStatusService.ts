@@ -1,4 +1,4 @@
-import type { ProjectId, RunId, ThreadId } from "@t3tools/contracts";
+import type { ProjectId, RunId, ThreadId } from "@t3tools/contracts/baseSchemas";
 import {
   acceptProjectStatusReply,
   isProjectStatusNote,

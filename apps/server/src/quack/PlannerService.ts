@@ -1,6 +1,6 @@
+import type { ThreadId } from "@t3tools/contracts/baseSchemas";
 import {
   QUACK_SCHEDULE_RANGE_MAX_DAYS,
-  QuackError,
   QuackScheduleEntry,
   QuackScheduleEntryId,
   QuackTask,
@@ -17,8 +17,8 @@ import {
   type QuackTaskEditInput,
   type QuackTaskListResult,
   type QuackTaskPlacement,
-  type ThreadId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
+import { QuackError } from "@t3tools/contracts/quack/rpc";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
 import * as Context from "effect/Context";
 import * as DateTime from "effect/DateTime";

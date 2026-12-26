@@ -1,5 +1,6 @@
 import { scopeThreadRef } from "@t3tools/client-runtime/environment";
-import type { EnvironmentId, Papero } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { useGT } from "gt-react-native";
 import { Pressable, View } from "react-native";
 

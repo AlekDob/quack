@@ -1,7 +1,7 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // Ported from Alek Notes (pages/GraphPage.tsx): Obsidian's graph. Force layout, more links = bigger
 // node, hovering lights the neighbours and dims the rest, names show when zoomed in.
-import type { NoteSummary } from "@t3tools/contracts";
+import type { NoteSummary } from "@t3tools/contracts/quack/notes";
 import { useGT } from "gt-react";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 

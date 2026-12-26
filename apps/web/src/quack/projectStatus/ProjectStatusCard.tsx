@@ -1,4 +1,5 @@
-import type { EnvironmentId, NoteSummary } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { NoteSummary } from "@t3tools/contracts/quack/notes";
 import {
   isProjectStatusNote,
   projectStatusTemplate,

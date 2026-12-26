@@ -1,4 +1,5 @@
-import { PaperoId, noteTitleFromPath } from "@t3tools/contracts";
+import { noteTitleFromPath } from "@t3tools/contracts/quack/notes";
+import { PaperoId } from "@t3tools/contracts/quack/paperi";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
 import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";

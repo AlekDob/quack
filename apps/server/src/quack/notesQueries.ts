@@ -6,8 +6,8 @@ import {
   noteProps,
   noteTags,
   noteTitleFromPath,
-  type PaperoId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/notes";
+import type { PaperoId } from "@t3tools/contracts/quack/paperi";
 import { randomUuidV4 } from "@t3tools/provider-core/server/randomUuid";
 import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";

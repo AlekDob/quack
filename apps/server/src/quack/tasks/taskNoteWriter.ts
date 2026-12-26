@@ -1,6 +1,7 @@
 // Task → note: after a task row changes, its note in Task/ (or Routine/) is written to match, and
 // the #task block it came from follows its checkbox and title. Runs inside the caller's transaction.
-import { PaperoId, noteTitleFromPath } from "@t3tools/contracts";
+import { noteTitleFromPath } from "@t3tools/contracts/quack/notes";
+import { PaperoId } from "@t3tools/contracts/quack/paperi";
 import { parseTaskBlock, taskBlockText, type TaskBlock } from "@t3tools/shared/quackTaskBlocks";
 import * as Effect from "effect/Effect";
 import type * as SqlClient from "effect/sql/SqlClient";

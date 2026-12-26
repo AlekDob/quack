@@ -1,4 +1,4 @@
-import { defaultPaperoDuck, type Papero } from "@t3tools/contracts";
+import { defaultPaperoDuck, type Papero } from "@t3tools/contracts/quack/paperi";
 
 import { duckImageUrl } from "~/duck/duckPrefs";
 import { cn } from "~/lib/utils";

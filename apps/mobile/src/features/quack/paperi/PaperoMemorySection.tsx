@@ -1,10 +1,10 @@
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import {
   PAPERO_MEMORY_LIMIT,
   paperoMemoryContext,
-  type EnvironmentId,
   type Papero,
   type PaperoMemory,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/paperi";
 import { useGT } from "gt-react-native";
 import { useState } from "react";
 import { Pressable, View } from "react-native";

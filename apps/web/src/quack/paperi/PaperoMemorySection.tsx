@@ -1,11 +1,11 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (MemorySections, MemoryEntry)
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import {
   PAPERO_MEMORY_LIMIT,
   paperoMemoryContext,
-  type EnvironmentId,
   type Papero,
   type PaperoMemory,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/paperi";
 import { part, plural, useGT, useMessages } from "gt-react";
 import { InfoIcon, XIcon } from "lucide-react";
 import { useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";

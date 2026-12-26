@@ -1,6 +1,6 @@
 // Ported from Alek Notes (src/lib/nodeType.ts, records.ts). Every node (note, block, link) has a dot:
 // colour and shape come from its supertag, the one map the components and notes.css read.
-import type { NoteSummary } from "@t3tools/contracts";
+import type { NoteSummary } from "@t3tools/contracts/quack/notes";
 import type { CSSProperties } from "react";
 
 export const SUPERTAGS = ["Project", "Human", "Info", "Tool", "Bookmark"] as const;

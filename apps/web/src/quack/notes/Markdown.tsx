@@ -2,7 +2,7 @@
 /* oxlint-disable react/no-array-index-key -- tokens of one parsed text keep a fixed order. */
 // Rendered markdown of blocks, previews and backlinks. [[links]] are nodes: a dot with the target's
 // supertag; a click zooms into the linked note as a cross link, so it records where it came from.
-import type { NoteSummary } from "@t3tools/contracts";
+import type { NoteSummary } from "@t3tools/contracts/quack/notes";
 import { useGT } from "gt-react";
 import type { CSSProperties, MouseEvent, ReactNode } from "react";
 

@@ -1,15 +1,14 @@
 // A task is a note: `tipo: task` (or `routine`) in `Task/` (or `Routine/`), its title the note's
 // title, its description the text under the frontmatter. These pure helpers turn one into the
 // other; the frontmatter keys are the ones older builds already wrote, so their notes still read.
+import { ProjectId, ThreadId } from "@t3tools/contracts/baseSchemas";
+import { noteTitleFromPath } from "@t3tools/contracts/quack/notes";
 import {
-  ProjectId,
   QuackDate,
   QuackTaskId,
-  ThreadId,
-  noteTitleFromPath,
   type QuackTask,
   type QuackTaskKind,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/quack/planner";
 import * as DateTime from "effect/DateTime";
 import * as Option from "effect/Option";
 import * as Schema from "effect/Schema";

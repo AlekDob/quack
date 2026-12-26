@@ -1,4 +1,4 @@
-import { defaultPaperoDuck, PAPERO_DUCK_IDS, type Papero } from "@t3tools/contracts";
+import { defaultPaperoDuck, PAPERO_DUCK_IDS, type Papero } from "@t3tools/contracts/quack/paperi";
 import { Image } from "expo-image";
 
 // Copies of apps/web/src/duck/ducks: Metro bundles only literal requires, so each duck is listed.

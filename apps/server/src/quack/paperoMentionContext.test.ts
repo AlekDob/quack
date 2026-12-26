@@ -1,4 +1,4 @@
-import type { Papero } from "@t3tools/contracts";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { formatPaperoMention } from "@t3tools/shared/paperoMentions";
 import { describe, expect, it } from "@effect/vitest";
 

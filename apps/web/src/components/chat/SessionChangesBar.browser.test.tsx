@@ -1,5 +1,5 @@
 import { scopeThreadRef } from "@t3tools/client-runtime/environment";
-import type { CheckpointRef, EnvironmentId, RunId, ThreadId } from "@t3tools/contracts";
+import type { CheckpointRef, EnvironmentId, RunId, ThreadId } from "@t3tools/contracts/baseSchemas";
 import { afterEach, expect, it, vi } from "vite-plus/test";
 import { page } from "vite-plus/test/browser";
 

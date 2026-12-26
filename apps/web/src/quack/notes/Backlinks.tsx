@@ -1,7 +1,7 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // Ported from Alek Notes (Backlinks.tsx): the notes that cite this one, each with the lines that
 // cite it, so the "why" of the link shows. The server finds them; no list when there are none.
-import type { NoteBacklinksResult, NoteSummary } from "@t3tools/contracts";
+import type { NoteBacklinksResult, NoteSummary } from "@t3tools/contracts/quack/notes";
 import { part, plural, useGT } from "gt-react";
 import { useEffect, useState, type MouseEvent } from "react";
 

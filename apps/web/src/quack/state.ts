@@ -3,7 +3,7 @@ import {
   isQuackServerUnreachable,
   resolveQuackEnvironmentId,
 } from "@t3tools/client-runtime/state/quack";
-import type { EnvironmentId } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import { useMessages } from "gt-react";
 
 import { connectionAtomRuntime } from "../connection/runtime";

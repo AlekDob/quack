@@ -4,7 +4,7 @@ import {
   isQuackServerUnreachable,
   resolveQuackEnvironmentId,
 } from "@t3tools/client-runtime/state/quack";
-import type { EnvironmentId } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import { paperoThreadKey } from "@t3tools/shared/paperoThreads";
 import { AsyncResult } from "effect/reactivity";
 

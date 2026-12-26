@@ -3,7 +3,8 @@ import { ContextMenu } from "@base-ui/react/context-menu";
 import { useSortable } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
 import { scopeThreadRef, scopedThreadKey } from "@t3tools/client-runtime/environment";
-import type { EnvironmentId, Papero } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { useGT, useMessages } from "gt-react";
 import { PencilIcon, SettingsIcon } from "lucide-react";
 import {

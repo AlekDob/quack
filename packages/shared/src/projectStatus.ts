@@ -1,4 +1,4 @@
-import { noteProps } from "@t3tools/contracts";
+import { noteProps } from "@t3tools/contracts/quack/notes";
 
 /**
  * A project's status lives in a Brain note (`tipo: progetto`, `progetto: <projectId>`), like a

@@ -1,6 +1,6 @@
 // Ported from Alek Notes (useNoteBody.ts, useAutosave.ts): the text of a note being edited, saved
 // 500 ms after the last keystroke. The note page and every journal day share it.
-import type { Note } from "@t3tools/contracts";
+import type { Note } from "@t3tools/contracts/quack/notes";
 import { useGT } from "gt-react";
 import { useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 

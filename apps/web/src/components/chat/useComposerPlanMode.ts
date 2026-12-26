@@ -1,4 +1,5 @@
-import type { ProviderInteractionMode, ServerProvider } from "@t3tools/contracts";
+import type { ProviderInteractionMode } from "@t3tools/contracts/providerPolicy";
+import type { ServerProvider } from "@t3tools/contracts/server";
 
 import { type ComposerThreadTarget, useComposerDraftStore } from "../../composerDraftStore";
 

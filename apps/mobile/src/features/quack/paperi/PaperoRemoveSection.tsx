@@ -1,4 +1,5 @@
-import type { EnvironmentId, Papero } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { Papero } from "@t3tools/contracts/quack/paperi";
 import { part, plural, useGT } from "gt-react-native";
 import { useState } from "react";
 import { View } from "react-native";

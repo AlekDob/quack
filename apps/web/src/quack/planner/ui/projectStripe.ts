@@ -1,5 +1,5 @@
 // Adapted from Up.computer (MIT), packages/tasks-web/src/planner/ui/projectStripe.ts
-import type { ProjectIconColor } from "@t3tools/contracts";
+import type { ProjectIconColor } from "@t3tools/contracts/project";
 
 import { projectIconColorClassName } from "~/projectIconColors";
 import { deriveProjectIdentity } from "~/projectIdentity";

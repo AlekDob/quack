@@ -1,6 +1,7 @@
 // quack_tasks rows written by the task ↔ note sync. The planner keeps its own queries for ranks and
 // the calendar; these write a whole task and make its calendar entries follow, as plannerRules says.
-import { QuackError, QuackScheduleEntry, QuackTask, type QuackTaskId } from "@t3tools/contracts";
+import { QuackScheduleEntry, QuackTask, type QuackTaskId } from "@t3tools/contracts/quack/planner";
+import { QuackError } from "@t3tools/contracts/quack/rpc";
 import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";
 import * as Schema from "effect/Schema";

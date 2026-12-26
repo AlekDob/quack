@@ -1,7 +1,7 @@
 /* oxlint-disable shadcn/no-unknown-classes -- Alek Notes look lives in notes*.css: outliner surfaces, rendered markdown and pseudo-element dots Tailwind cannot express. */
 // Ported from Alek Notes (pages/JournalsPage.tsx): the journal is home and inbox together, Logseq
 // style. Today on top, then the days before, all editable in place; the date sticks while you scroll.
-import type { Note, NoteSummary } from "@t3tools/contracts";
+import type { Note, NoteSummary } from "@t3tools/contracts/quack/notes";
 import { useLocale } from "gt-react";
 import { useEffect, useRef, useState } from "react";
 

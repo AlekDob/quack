@@ -1,7 +1,7 @@
 // Ported from Alek Notes (src/lib/forceLayout.ts), Obsidian's graph view: nodes push apart, links
 // pull like springs, light gravity keeps all in the centre, so linked notes cluster on their own.
 // ponytail: O(n²) repulsion, smooth up to ~1500 notes; past that use Barnes-Hut (d3-force).
-import { noteLinks } from "@t3tools/contracts";
+import { noteLinks } from "@t3tools/contracts/quack/notes";
 
 export interface SimNode {
   readonly id: string;

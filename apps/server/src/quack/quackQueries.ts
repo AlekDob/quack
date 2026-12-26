@@ -1,4 +1,5 @@
-import { Papero, PaperoMemory, type PaperoId, type QuackError } from "@t3tools/contracts";
+import { Papero, PaperoMemory, type PaperoId } from "@t3tools/contracts/quack/paperi";
+import type { QuackError } from "@t3tools/contracts/quack/rpc";
 import * as Effect from "effect/Effect";
 import * as PubSub from "effect/PubSub";
 import * as Schema from "effect/Schema";

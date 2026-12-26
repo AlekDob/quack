@@ -1,6 +1,7 @@
 // Ported from Alek Notes (src/lib/typeColors.ts): the colour of each supertag lives in the vault
 // note Tipi.md (`tool: "#0284c7"`), so it travels with the notes. Brain only reads it.
-import type { EnvironmentId, NoteSummary } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { NoteSummary } from "@t3tools/contracts/quack/notes";
 import type { CSSProperties } from "react";
 
 import { readProps } from "./lib/frontmatter";

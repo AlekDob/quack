@@ -1,4 +1,4 @@
-import { QUACK_WS_METHODS } from "@t3tools/contracts";
+import { QUACK_WS_METHODS } from "@t3tools/contracts/quack/rpc";
 import type { Atom } from "effect/reactivity";
 
 import type { EnvironmentConnectionPresentation } from "../connection/presentation.ts";
