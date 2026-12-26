@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recap sync T3 2026-12-26</title>
+<style>
+:root{--bg:#fff;--fg:#111;--muted:#666;--card:#f4f4f6;--border:#e2e2e6;--accent:#2433ff}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0d;--fg:#f2f2f4;--muted:#9a9aa3;--card:#16161a;--border:#26262c;--accent:#7b86ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:18px 16px 32px}
+h1{font-size:20px;margin:0 0 4px}h2{font-size:15px;color:var(--accent);margin:20px 0 6px}
+p{margin:0 0 8px}ul{margin:0;padding-left:18px}li{margin:3px 0}
+.sub{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px}
+.card b{display:block;font-size:22px}.card span{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>Sync T3 del 26 dicembre: riuscito</h1>
+<p class="sub">Quack è allineato a T3 Code.</p>
+<div class="grid">
+<div class="card"><b>851</b><span>commit entrati</span></div>
+<div class="card"><b>1438</b><span>chiavi italiane: web 661, mobile 772, desktop 5</span></div>
+<div class="card"><b>40</b><span>file in conflitto, tutti risolti</span></div>
+<div class="card"><b>Ok</b><span>traduzioni, tipi, test mirati</span></div>
+</div>
+<h2>Novità da T3</h2>
+<p><b>Nuove funzioni</b></p>
+<ul>
+<li>GitHub Copilot è un nuovo agente, con accesso e costi nel pannello utilizzo.</li>
+<li>Dal telefono ora si gestiscono provider, server MCP, accessi e dispositivi collegati.</li>
+<li>Su desktop gli agenti possono continuare a lavorare con l'app chiusa nella barra di sistema.</li>
+<li>Una chat si sposta in un altro progetto dal selettore.</li>
+<li>C'è il riepilogo annuale "Wrapped 2026".</li>
+</ul>
+<p style="margin-top:8px"><b>Velocità</b></p>
+<ul>
+<li>Le chat lunghe scorrono e si ridimensionano con meno lavoro.</li>
+<li>Il server legge meno dal database e lancia meno processi Git.</li>
+<li>Il worktree di una nuova chat è pronto quando premi Invia.</li>
+</ul>
+<p style="margin-top:8px"><b>Correzioni</b></p>
+<ul>
+<li>Le chat importate da Codex e dagli agenti ACP si aprono senza doppioni.</li>
+<li>I temi importati colorano bene anche le differenze nel codice.</li>
+</ul>
+<h2>Cosa abbiamo toccato noi</h2>
+<ul>
+<li>22 cataloghi uniti chiave per chiave, 17 file di codice risolti tenendo sia T3 sia le modifiche Quack (Brain, Paperi, scorrimento stile Mail, colori delle sezioni).</li>
+<li>T3 ha tolto l'import unico dei "contracts": ho riscritto gli import dei nostri file.</li>
+</ul>
+<h2>Da fare</h2>
+<ul>
+<li>I file Quack non passano alcune nuove regole di stile (lint). Non bloccano l'app.</li>
+<li>Un test dice che una card della barra laterale è alta 78 px invece di 76: da guardare a occhio.</li>
+<li>Non ho provato l'app a mano, né su telefono.</li>
+<li>Il repository ha un avviso Git ("bad tree object"): la pulizia automatica è ferma, va sistemato.</li>
+</ul>
+</main>
+</body>
+</html>
