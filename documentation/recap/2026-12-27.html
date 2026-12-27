@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recap sync T3 2026-12-27</title>
+<style>
+:root{--bg:#fff;--fg:#111;--muted:#666;--card:#f4f4f6;--border:#e2e2e6;--accent:#2433ff}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0d;--fg:#f2f2f4;--muted:#9a9aa3;--card:#16161a;--border:#26262c;--accent:#7b86ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:18px 16px 32px}
+h1{font-size:20px;margin:0 0 4px}h2{font-size:15px;color:var(--accent);margin:20px 0 6px}
+p{margin:0 0 8px}ul{margin:0;padding-left:18px}li{margin:3px 0}
+.sub{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px}
+.card b{display:block;font-size:22px}.card span{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>Sync T3 del 27 dicembre: riuscito</h1>
+<p class="sub">Quack è allineato a T3 Code.</p>
+<div class="grid">
+<div class="card"><b>249</b><span>commit entrati</span></div>
+<div class="card"><b>40</b><span>chiavi italiane: web 20, mobile 20, desktop 0</span></div>
+<div class="card"><b>1</b><span>file in conflitto, risolto</span></div>
+<div class="card"><b>Ok</b><span>traduzioni e tipi</span></div>
+</div>
+<h2>Novità da T3</h2>
+<p><b>Nuove funzioni</b></p>
+<ul>
+<li>Dalle Impostazioni trovi le chat condivise con un ospite e puoi smettere di condividerle.</li>
+<li>Un interruttore in Labs richiude gli aggiornamenti di sottofondo superati da una risposta più nuova.</li>
+<li>Se lo permetti, gli agenti vedono i limiti di utilizzo.</li>
+<li>Nella scelta dell'editor, Grok Build prende il posto di Cursor.</li>
+</ul>
+<p style="margin-top:8px"><b>Velocità</b></p>
+<ul>
+<li>Le risposte che arrivano in diretta e le liste di chat ridisegnano meno cose, anche sul telefono.</li>
+<li>Tabelle lunghe, diff grandi e blocchi di codice pesano meno.</li>
+<li>Il server legge meno dal database e avvia Git meno spesso.</li>
+</ul>
+<p style="margin-top:8px"><b>Correzioni</b></p>
+<ul>
+<li>Nella ricerca comandi, Invio esegue quello che hai scritto.</li>
+<li>Un risultato delegato non si perde più se il server si riavvia.</li>
+<li>Archiviare una chat ferma il lavoro in corso.</li>
+<li>Una chat bloccata su un'azione non permessa ora ti chiede cosa fare.</li>
+<li>Su desktop i download interrotti riprendono e su Mac l'app si riapre dopo l'aggiornamento.</li>
+</ul>
+<h2>Cosa abbiamo toccato noi</h2>
+<ul>
+<li>Un solo conflitto, nel titolo automatico delle chat: tenute sia la modifica di T3 sia le menzioni ai Paperi.</li>
+</ul>
+<h2>Da fare / attenzione</h2>
+<ul>
+<li>Restano 5 avvisi di stile su file Quack. Non bloccano l'app.</li>
+<li>Non ho provato l'app a mano. Sul titolo delle chat non c'è un test.</li>
+<li>La cartella principale ha modifiche non salvate: non è stata toccata né aggiornata.</li>
+</ul>
+</main>
+</body>
+</html>
