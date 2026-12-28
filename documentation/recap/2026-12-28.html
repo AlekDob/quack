@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-28</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.45 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 18px 16px 32px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        color: var(--accent);
+        margin: 20px 0 6px;
+      }
+      p {
+        margin: 0 0 8px;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+      .sub {
+        color: var(--muted);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px;
+      }
+      .card b {
+        display: block;
+        font-size: 22px;
+      }
+      .card span {
+        color: var(--muted);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 28 dicembre: riuscito</h1>
+      <p class="sub">Quack è allineato a T3 Code.</p>
+      <div class="grid">
+        <div class="card"><b>244</b><span>commit entrati</span></div>
+        <div class="card"><b>5</b><span>chiavi italiane: web 3, mobile 2, desktop 0</span></div>
+        <div class="card"><b>2</b><span>file in conflitto, risolti</span></div>
+        <div class="card"><b>Ok</b><span>traduzioni, tipi, 325 test di Claude</span></div>
+      </div>
+      <h2>Novità da T3</h2>
+      <p><b>Nuove funzioni</b></p>
+      <ul>
+        <li>
+          Una pagina pubblica (status.t3.codes) dice quando T3 Connect è giù. Vale per il servizio
+          di T3.
+        </li>
+      </ul>
+      <p style="margin-top: 8px"><b>Velocità</b></p>
+      <ul>
+        <li>
+          Diff grandi, anteprime dei file e bozze con formule si aprono e si scrivono più in fretta.
+        </li>
+        <li>Le liste lunghe di chat si muovono con meno lavoro.</li>
+        <li>Il server legge meno per chat archiviate e lavori delegati.</li>
+      </ul>
+      <p style="margin-top: 8px"><b>Correzioni</b></p>
+      <ul>
+        <li>Un messaggio inviato in una chat lunga non salta più in cima.</li>
+        <li>I menu / e $ non rallentano con centinaia di skill.</li>
+        <li>
+          Su telefono le connessioni con segnale debole restano su e una macchina lenta non blocca
+          le altre.
+        </li>
+        <li>Avvisi di lavoro finito e attese degli agenti sopravvivono al riavvio del server.</li>
+        <li>
+          Su Windows un disco lento non blocca il server, e annullare modifiche non cancella file
+          fuori posto.
+        </li>
+        <li>Se un aggiornamento desktop fallisce, ora dice perché.</li>
+      </ul>
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>
+          Menu dei comandi nel campo messaggio: tenuti i Paperi e il nuovo campo di ricerca modelli
+          di T3.
+        </li>
+        <li>
+          Test di Claude: tenuti sia il nostro (dettaglio del contesto) sia quello nuovo di T3.
+        </li>
+        <li>
+          Le 5 frasi nuove erano rimaste in inglese dopo la generazione: ritradotte e annotato il
+          problema.
+        </li>
+      </ul>
+      <h2>Da fare / attenzione</h2>
+      <ul>
+        <li>
+          T3 ha regole di stile nuove: almeno 21 segnalazioni su file Quack (server 17, shared 3,
+          client-runtime 1). L'app funziona, conviene sistemarle di giorno.
+        </li>
+        <li>
+          Il controllo di stile su web non è finito nei tempi: per web ho verificato solo i tipi.
+        </li>
+        <li>
+          Lo script di sync può fermarsi sul controllo tipi di desktop per un errore in un file di
+          T3.
+        </li>
+        <li>
+          App non provata a mano. La cartella principale ha modifiche non salvate: non toccata né
+          aggiornata.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

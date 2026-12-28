@@ -88,3 +88,9 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 - Il typecheck di `apps/web` con `tsrs` dà errori falsi su `shared/wrappedReport.ts` (`Map.groupBy`): usa `vp run check apps/web/src` come per desktop (dura circa 35 minuti a freddo).
 - Non usare `sed` con sostituzioni `c`/`s` su import che contengono `/`: ha cancellato le prime righe di `rpc/client.ts`. `git checkout -m -- file` rimette il conflitto.
 - Disco: per fare spazio basta togliere i `node_modules` di un vecchio worktree di sync già in origin/main.
+
+**Attenzione (2026-12-28)**: `vp run i18n:generate` può scrivere le chiavi nuove in `it.json` col testo inglese; `translate-it.mjs` allora le crede tradotte ("0 keys to translate"). Dopo il generate: `git checkout HEAD -- apps/{web,mobile}/src/i18n/translations/it.json`, poi traduci.
+
+Per i tipi: `pnpm exec effect-tsgo tsrs --noEmit -p tsconfig.json` dentro il pacchetto (gli script `typecheck` non ci sono più). `vp run check apps/web` supera i 9 minuti sul VPS. Su desktop il comando diretto dà TS2367 in `shared/src/markdownLinks.ts` (file di T3), mentre `vp run check apps/desktop` passa.
+
+Il pre-commit (lint sulle centinaia di file del merge) dura circa 15 minuti: lancia il commit in background con almeno 1 ora di limite.
