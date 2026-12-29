@@ -10,23 +10,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   environmentCatalog L5
 - `clientMetadata.ts` (100)
   BrowserIdentity L8-12 · clientOsFromElectronPlatform L14-25 · isIpadosDesktopUserAgent L27-33 · browserClientOs L35-45 · browserFamily L47-56 · browserDeviceType L58-70 · clientPresentationMetadata L72-99
-- `desktopLocal.test.ts` (106)
+- `desktopLocal.test.ts` (109)
 - `desktopLocal.ts` (88)
   desktopLocalConnectionId L10-12 · isDesktopLocalConnectionTarget L14-21 · desktopLocalBackendId L23-27 · DesktopBootstrapsRead L29-40 · createDesktopBootstrapsReader L41-87
-- `onboarding.ts` (59)
-  connectPairing L13-24 · connectSshEnvironment L26-37 · reachesEnvironment L39-45 · pairRouteDirectly L47-58
-- `platform.test.ts` (417)
-  pendingSetup L42-55 · makeBridge L57-416
-- `platform.ts` (938)
-  currentNetworkStatus L70-75 · NetworkInformationLike L97-101 · currentClientMetadata L190-201 · sshPreparationError L203-218 · provisionDesktopSshEnvironment L268-297 · prepareDesktopSshEnvironment L356-405 · secondaryBearerExpiresAtEpochMs L605-610 · secondaryBearerRefreshAtEpochMs L612-621 · CachedPlatformRegistration L623-629 · PrimaryEnvironmentTargetRead L631-639 · readPrimaryEnvironmentTargetResult L641-650 · primaryRegistrationToRetainAfterTopologyRead L652-657 · canReuseCachedPlatformRegistration L659-668 · canRetainCachedPlatformRegistrationAfterRefreshFailure L670-680 · RejectedSecondaryBootstrap L685-691 · isRejectedSecondaryBootstrap L692-702 · nextRejectedSecondaryBootstrap L704-714 · isRejectedBootstrapCredentialError L716-718 · secondaryRegistrationsToRetainAfterTopologyRead L720-733 · ConnectionPlatformLayerSource L918-924 · layer L926-937
-- `runtime.browser.test.ts` (30)
-  visit L7-29
+- `onboarding.ts` (60)
+  connectPairing L14-25 · connectSshEnvironment L27-38 · reachesEnvironment L40-46 · pairRouteDirectly L48-59
+- `platform.test.ts` (564)
+  pendingSetup L48-61 · makeBridge L63-563
+- `platform.ts` (955)
+  currentNetworkStatus L75-80 · NetworkInformationLike L102-106 · currentClientMetadata L188-199 · sshPreparationError L201-216 · provisionDesktopSshEnvironment L266-295 · prepareDesktopSshEnvironment L355-404 · resolveDesktopPrimaryBearerToken L428-451 · secondaryBearerExpiresAtEpochMs L622-627 · secondaryBearerRefreshAtEpochMs L629-638 · CachedPlatformRegistration L640-646 · PrimaryEnvironmentTargetRead L648-656 · readPrimaryEnvironmentTargetResult L658-667 · primaryRegistrationToRetainAfterTopologyRead L669-674 · canReuseCachedPlatformRegistration L676-685 · canRetainCachedPlatformRegistrationAfterRefreshFailure L687-697 · RejectedSecondaryBootstrap L702-708 · isRejectedSecondaryBootstrap L709-719 · nextRejectedSecondaryBootstrap L721-731 · isRejectedBootstrapCredentialError L733-735 · secondaryRegistrationsToRetainAfterTopologyRead L737-750 · ConnectionPlatformLayerSource L935-941 · layer L943-954
+- `runtime.browser.test.ts` (31)
+  visit L8-30
 - `runtime.ts` (99)
   shouldSubscribeEnvironmentThemes L23-25 · WEB_SERVER_CONFIG_SUBSCRIPTION_OPTIONS L27-38 · ConnectionLayerSource L52-59 · connectionAtomRuntime L95-98
-- `storage.browser.test.ts` (47)
+- `storage.browser.test.ts` (65)
 - `storage.test.ts` (236)
-- `storage.ts` (1308)
-  catalogError L131-136 · catalogFailure L138-148 · persistenceError L183-188 · DatabaseHandle L234-237 · withDatabase L277-300 · readDatabaseValueOnConnection L302-316 · writeDatabaseValueOnConnection L318-341 · replaceDatabaseValueOnConnection L342-370 · removeDatabaseValueOnConnection L372-391 · removeDatabaseValuesInRangeOnConnection L393-429 · saveQueryOnConnection L430-494 · readDatabaseValue L496-498 · writeDatabaseValue L500-509 · removeDatabaseValue L511-515 · removeDatabaseValuesInRange L517-525 · threadCacheKey L551-553 · queryCacheKey L555-557 · queryBatchKey L559-561 · vcsRefsCacheKey L563-565 · CatalogBackend L581-588 · makeCatalogBackend L590-624 · CatalogStore L626-634 · makeCatalogStore L636-702 · makeBrowserPullRequestRoutingPermissions L711-805 · layer L822-1307
+- `storage.ts` (1307)
+  catalogError L133-138 · catalogFailure L140-150 · persistenceError L185-190 · DatabaseHandle L236-239 · withDatabase L279-302 · readDatabaseValueOnConnection L304-318 · writeDatabaseValueOnConnection L320-343 · replaceDatabaseValueOnConnection L344-372 · removeDatabaseValueOnConnection L374-393 · removeDatabaseValuesInRangeOnConnection L395-431 · saveQueryOnConnection L432-496 · readDatabaseValue L498-500 · writeDatabaseValue L502-511 · removeDatabaseValue L513-517 · removeDatabaseValuesInRange L519-527 · threadCacheKey L553-555 · queryCacheKey L557-559 · queryBatchKey L561-563 · vcsRefsCacheKey L565-567 · CatalogBackend L583-590 · makeCatalogBackend L592-626 · CatalogStore L628-636 · makeCatalogStore L638-704 · makeBrowserPullRequestRoutingPermissions L713-807 · layer L824-1306
 - `threadTriageOutboxStore.ts` (64) — Plain HTTP LAN tabs lack Web Locks. IndexedDB serializes readwrite transactions on one store.
   withOutboxLock L11-40 · browserThreadTriageOutboxStore L41-63
 - `useDesktopLocalBootstraps.ts` (27) — The bridge exposes no change event, so this re-reads on an interval while

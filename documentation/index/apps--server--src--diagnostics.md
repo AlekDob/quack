@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/diagnostics/
-- `HistoryReads.test.ts` (134)
-- `HistoryReads.ts` (243)
-  Route L23-37 · Observe L39-52 · HistoryReads L54-56 · category L69-84 · Count L86-92 · layer L235-242
+- `HistoryReads.test.ts` (135)
+- `HistoryReads.ts` (242)
+  Route L22-36 · Observe L38-51 · HistoryReads L53-55 · category L68-83 · Count L85-91 · layer L234-241
 - `ProcessDiagnostics.test.ts` (184)
   makeNativeSnapshot L22-36 · layerTelemetryFor L38-183
 - `ProcessDiagnostics.ts` (169)

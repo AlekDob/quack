@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/issue-tracker-jira/src/server/
-- `JiraApi.ts` (569) — Jira Cloud's REST API (v3), signed with the account email and API token saved in Settings and
-  KIND L22 · JiraUser L35 · JiraStatus L41 · JiraTransition L44 · JiraHistory L58 · JiraIssue L83 · JiraComment L93 · JiraSite L116-120 · fail L122-140 · siteOrigin L141-148 · retryAt L164-167 · Query L169 · JiraApi L171-246 · make L248-566 · layer L568
-- `JiraIssueTracker.test.ts` (449)
-  Seen L52-61 · fakeJira L62-115
+- `JiraApi.ts` (571) — Jira Cloud's REST API (v3), signed with the account email and API token saved in Settings and
+  KIND L24 · JiraUser L37 · JiraStatus L43 · JiraTransition L46 · JiraHistory L60 · JiraIssue L85 · JiraComment L95 · JiraSite L118-122 · fail L124-142 · siteOrigin L143-150 · retryAt L166-169 · Query L171 · JiraApi L173-248 · make L250-568 · layer L570
+- `JiraIssueTracker.test.ts` (450)
+  Seen L53-62 · fakeJira L63-116
 - `JiraIssueTracker.ts` (574) — Jira Cloud as an issue tracker. A scope is a project key (`ENG`) and an issue key its own
   parseJiraIssueUrl L45-54 · iso L81-87 · toActor L100-107 · toSummary L112-135 · toStates L136-150 · toComment L152-161 · toEvents L167-216 · involvementClause L219-231 · make L241-573
 - `adf.test.ts` (118)
@@ -17,3 +17,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AdfNode L12-21 · isNode L23-25 · codeSpan L47-52 · linked L57-62 · inline L64-105 · list L115-135 · table L137-153 · block L155-202 · adfToMarkdown L211-216 · hasUnwritableContent L244-268 · Mdast L270-283 · Mark L285-287 · text L288-297 · toInline L299-326 · isChecklist L337-351 · toBlocks L352-428 · inlineReferences L429-448 · markdownToAdf L452-459
 - `driver.ts` (13) — The Jira Cloud tracker over its own REST client. Needs the platform HttpClient, and the
   make L10-12
+
+## packages/issue-tracker-jira/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

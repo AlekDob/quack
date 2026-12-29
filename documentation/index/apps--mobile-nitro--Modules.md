@@ -54,16 +54,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   grammarDefine L38-41 · exists L202-206 · excludes L208-228
 
 ## apps/mobile-nitro/Modules/T3Markdown/android/src/main/java/com/margelo/nitro/app/t3markdown/
-- `HybridT3MarkdownView.kt` (2608)
-  HybridT3MarkdownView L73-1926 · LinkPill L1928 · LinkMenuItem L1930-1932 · LinkVariant L1933-1940 · DocumentLinks L1941-1945 · SyntaxColors L1947-1953 · MarkdownStyle L1955-1997 · MarkdownLinkSpan L1999-2013 · drawLinkIcon L2028-2042 · mediumTypeface L2048-2060 · MarkdownPillLinkSpan L2061-2118 · MarkdownLinkIconSpan L2119-2160 · TaskCheckboxSpan L2161-2232 · MarkdownImageSpan L2233-2325 · QuoteBarSpan L2327-2354 · DividerSpan L2356-2382 · BlockGapSpan L2383-2397 · SimpleLineHeightSpan L2399-2420 · MarkdownTextView L2421-2607
-- `MarkdownBlocks.kt` (1086)
-  MarkdownSegment L50-61 · TextSegment L62-153 · CodeSegment L154-180 · TableGrid L181-209 · ListMarkerSpan L211-213 · CharSequence L214-235 · CharSequence L237-239 · TableSegment L241-303 · RenderedDocument L314-316 · MarkdownCallbacks L317-330 · linkAt L331-341 · withAlpha L343-345 · BlockScrollView L346-352 · RoundedOutline L354-360 · CodeTextView L361-378 · CopyButtonView L379-435 · CodeBlockView L436-580 · TableGridView L581-730 · TableView L731-782 · MarkdownContainerView L783-1085
+- `HybridT3MarkdownView.kt` (2750)
+  HybridT3MarkdownView L74-2024 · LinkPill L2026 · LinkMenuItem L2028-2030 · LinkVariant L2031-2038 · DocumentLinks L2039-2043 · SyntaxColors L2045-2051 · MarkdownStyle L2053-2099 · MarkdownLinkSpan L2101-2115 · drawLinkIcon L2130-2144 · mediumTypeface L2150-2162 · MarkdownPillLinkSpan L2163-2220 · MarkdownLinkIconSpan L2221-2262 · TaskCheckboxSpan L2263-2334 · MarkdownImageSpan L2335-2427 · QuoteBarSpan L2429-2456 · DividerSpan L2458-2484 · BlockGapSpan L2485-2499 · SimpleLineHeightSpan L2501-2522 · MarkdownTextView L2523-2749
+- `MarkdownBlocks.kt` (1193)
+  MarkdownSegment L53-64 · TextSegment L65-159 · CodeSegment L160-186 · TableGrid L187-215 · ListMarkerSpan L217-219 · CharSequence L220-241 · CharSequence L243-245 · TableSegment L247-315 · RenderedDocument L326-333 · MarkdownCallbacks L334-348 · linkAt L349-359 · withAlpha L361-363 · BlockScrollView L364-409 · RoundedOutline L411-417 · CodeTextView L418-435 · CopyButtonView L436-492 · CodeBlockView L493-637 · TableGridView L638-787 · TableView L788-840 · MarkdownContainerView L841-1192
 - `MarkdownLineBreaks.kt` (18) — A paragraph or list item line as it is drawn: without its hard-break marker.
   MarkdownLine L4-10 · markdownLine L11-17
+- `MarkdownMath.kt` (301)
+  FormulaKey L27-29 · FormulaLayout L30-37 · DisplayList L39 · FormulaSpan L41-89 · fitFormulas L90-116 · Formula L118-124 · MarkdownMath L125-212 · MathSegment L214-218 · FormulaPosition L219-220 · MathBlockView L222-300
 
 ## apps/mobile-nitro/Modules/T3Markdown/ios/
-- `HybridT3MarkdownView.swift` (190) — LayoutNode's measuring initializer is internal to the renderer, so the node gets its callback here.
-  HybridT3MarkdownView L7-189
+- `HybridT3MarkdownView.swift` (193) — LayoutNode's measuring initializer is internal to the renderer, so the node gets its callback here.
+  HybridT3MarkdownView L7-192
 
 ## apps/mobile-nitro/Modules/T3Markdown/native/include/
 - `T3NitroMarkdownView.h` (79) — import <UIKit/UIKit.h>
@@ -81,7 +83,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `vendor.sh` (38) — Extracts the enriched-markdown fork's iOS and C++ sources into vendor/enrm for Package.swift, then
 
 ## apps/mobile-nitro/Modules/T3Markdown/src/
-- `T3MarkdownView.nitro.ts` (51) — Markdown rendered by the enriched-markdown fork's native renderer, sized to its content.
+- `T3MarkdownView.nitro.ts` (61) — Markdown rendered by the enriched-markdown fork's native renderer, sized to its content.
 - `index.ts` (2)
 
 ## apps/mobile-nitro/Modules/T3Platform/
@@ -89,8 +91,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   userHeaderSearchPaths L21-38 · exists L100-104 · excludes L106-126
 
 ## apps/mobile-nitro/Modules/T3Platform/android/src/main/java/com/margelo/nitro/app/t3platform/
-- `HybridT3Platform.kt` (1173)
-  HybridT3Platform L87-745 · AndroidStartupPrefetch L747-876 · AndroidSecureStore L878-949 · AndroidAppEvents L951-1011 · AndroidDeviceSignals L1013-1132 · AndroidAccelerometerSignal L1134-1172
+- `HybridT3Platform.kt` (1218)
+  HybridT3Platform L91-790 · AndroidStartupPrefetch L792-921 · AndroidSecureStore L923-994 · AndroidAppEvents L996-1056 · AndroidDeviceSignals L1058-1177 · AndroidAccelerometerSignal L1179-1217
 - `HybridT3WebSocket.kt` (236)
   HybridT3WebSocket L17-235
 - `T3AgentActivityPresentation.kt` (161)
@@ -103,8 +105,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3FirebaseMessagingService L14-109
 
 ## apps/mobile-nitro/Modules/T3Platform/ios/
-- `HybridT3Platform.swift` (678)
-  HybridT3Platform L12-498 · Uploads L499-515 · UploadProgress L517-531 · DeviceSignals L532-641 · AccelerometerSignal L642-677
+- `HybridT3Platform.swift` (716)
+  HybridT3Platform L13-536 · Uploads L537-553 · UploadProgress L555-569 · DeviceSignals L570-679 · AccelerometerSignal L680-715
 - `HybridT3WebSocket.swift` (265) — Accessed only on `queue`.
   HybridT3WebSocket L4-235 · T3WebSocketDelegate L237-264
 - `T3AppEvents.swift` (235) — App and scene delegate events for JavaScript: opened URLs, APNs registration and notification
@@ -115,8 +117,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3StartupNetwork L7-18 · T3PreconnectedWebSocket L19-87 · T3PreconnectDelegate L89-116 · T3StartupPrefetch L117-427
 
 ## apps/mobile-nitro/Modules/T3Platform/src/
-- `T3Platform.nitro.ts` (325) — The device's network path: `status` is online, offline or unknown; `kind` the interface in use.
-  NetworkPath L6-11 · AppBuild L12-21 · PrefetchedHttpResponse L22-28 · AppShortcutItem L29-38 · IncomingSharePayload L39-324
+- `T3Platform.nitro.ts` (340) — The device's network path: `status` is online, offline or unknown; `kind` the interface in use.
+  NetworkPath L6-11 · AppBuild L12-21 · PrefetchedHttpResponse L22-28 · AppShortcutItem L29-38 · IncomingSharePayload L39-339
 - `T3WebSocket.nitro.ts` (18) — Native WebSocket supporting custom HTTP handshake headers (e.g. Authorization: Bearer).
 - `index.ts` (10)
 
@@ -197,30 +199,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   userHeaderSearchPaths L22-39 · exists L103-107 · excludes L109-129
 
 ## apps/mobile-nitro/Modules/T3UIKit/android/src/main/java/com/margelo/nitro/app/t3uikit/
-- `AndroidUIKitHelpers.kt` (761)
-  AttachmentImporter L46-427 · SvgRasterizer L429-455 · CacheFilePreviewer L457-612 · AndroidHitchMonitor L614-738 · loadFontAsset L739-754 · themeColor L756-760
+- `AndroidUIKitHelpers.kt` (771)
+  AttachmentImporter L46-437 · SvgRasterizer L439-465 · CacheFilePreviewer L467-622 · AndroidHitchMonitor L624-748 · loadFontAsset L749-764 · themeColor L766-770
 - `ComposerCamera.kt` (395)
   ComposerCamera L50-394
 - `HybridActivityIndicatorView.kt` (37) — The platform's indeterminate circular ProgressBar.
   HybridActivityIndicatorView L12-36
-- `HybridAudioPlayer.kt` (144)
-  HybridAudioPlayer L11-143
+- `HybridAudioPlayer.kt` (157) — Before first playback, NuPlayer can skip a seek to zero on audio-only files and keep
+  HybridAudioPlayer L11-156
 - `HybridComposerEditorView.kt` (783)
   HybridComposerEditorView L45-390 · ComposerChipSpan L392-471 · ComposerEditText L473-734 · HintPillSpan L735-782
-- `HybridContextMenuView.kt` (118)
-  HybridContextMenuView L19-68 · ContextMenuHostView L70-117
+- `HybridContextMenuView.kt` (131)
+  HybridContextMenuView L19-68 · ContextMenuHostView L70-130
 - `HybridImageGalleryView.kt` (327)
   HybridImageGalleryView L31-67 · PagingGalleryScrollView L69-146 · ZoomableImageView L148-326
-- `HybridKeyboardInsetView.kt` (330)
-  HybridKeyboardInsetView L25-52 · KeyboardInsetHostView L54-329
-- `HybridMenuButton.kt` (77)
-  HybridMenuButton L11-76
+- `HybridKeyboardInsetView.kt` (315)
+  HybridKeyboardInsetView L25-52 · KeyboardInsetHostView L54-314
+- `HybridMenuButton.kt` (100)
+  HybridMenuButton L13-99
 - `HybridModalScreen.kt` (297)
   HybridModalScreen L40-139 · SheetModalFragment L141-249 · FullScreenModalFragment L251-296
-- `HybridNavigationBarItems.kt` (782)
-  HybridNavigationBarItems L38-781
-- `HybridPdfView.kt` (233)
-  HybridPdfView L31-232
+- `HybridNavigationBarItems.kt` (778)
+  HybridNavigationBarItems L38-777
+- `HybridPdfView.kt` (242)
+  HybridPdfView L31-241
 - `HybridQrScannerView.kt` (297)
   HybridQrScannerView L40-66 · QrScannerHostView L68-296
 - `HybridSecureTextFieldView.kt` (167)
@@ -229,14 +231,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HybridSegmentedControlView L21-231
 - `HybridShimmerView.kt` (164)
   HybridShimmerView L22-49 · ShimmerHostView L50-163
-- `HybridSwipeActionsView.kt` (623)
-  HybridSwipeActionsView L44-117 · SwipeActionsHostView L118-594 · parseSwipeCssColor L596-622
+- `HybridSwipeActionsView.kt` (666)
+  HybridSwipeActionsView L49-122 · SwipeActionsHostView L123-637 · parseCssColor L639-665
+- `HybridSwitchView.kt` (156)
+  HybridSwitchView L16-155
 - `HybridSymbolIconView.kt` (28)
   HybridSymbolIconView L9-27
 - `HybridT3UIKit.kt` (1724)
   HybridT3UIKit L98-1723
-- `HybridTunnelWebView.kt` (354)
-  HybridTunnelWebView L28-102 · TunnelWebViewHost L103-353
+- `HybridTunnelWebView.kt` (360)
+  HybridTunnelWebView L28-102 · TunnelWebViewHost L103-359
 - `HybridUsageChartView.kt` (191)
   HybridUsageChartView L23-57 · ChartSegment L59 · ChartBucket L60 · UsageBarChartCanvasView L62-190
 - `HybridVideoPlayerView.kt` (138)
@@ -252,8 +256,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   class L28-40 · TunnelAccessBroker L42-70 · isLoopbackName L72-79 · TunnelSocksListener L81-317
 
 ## apps/mobile-nitro/Modules/T3UIKit/ios/
-- `AttachmentPicker.swift` (416)
-  HybridT3UIKit L9-59 · PendingPick L60-63 · AttachmentPicker L65-371 · presenterViewController L372-381 · PhotoPickerDelegate L382-396 · DocumentPickerDelegate L398-415
+- `AttachmentPicker.swift` (424)
+  HybridT3UIKit L9-66 · PendingPick L67-71 · AttachmentPicker L73-379 · presenterViewController L380-389 · PhotoPickerDelegate L390-404 · DocumentPickerDelegate L406-423
 - `BottomChrome.swift` (62) — Where bottom chrome rests on iOS. A screen's safe area includes T3's floating tab bar only on
   BottomChrome L8-61
 - `CacheFilePreview.swift` (82)
@@ -268,8 +272,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HybridActivityIndicatorView L5-16 · ActivityIndicatorHostView L17-52
 - `HybridAudioPlayer.swift` (152)
   HybridAudioPlayer L6-151
-- `HybridComposerEditorView.swift` (1157) — apps/mobile's T3ComposerEditorView (modules/t3-composer-editor) on Nitro. The view owns its text:
-  HybridComposerEditorView L10-111 · ChipToken L112-125 · ComposerTextAttachment L127-140 · ChipAccessibilityElement L142-151 · ComposerBackGestureBlocker L152-189 · ComposerTextView L191-490 · ComposerEditorHostView L492-1138 · composerHintPill L1139-1156
+- `HybridComposerEditorView.swift` (1286) — apps/mobile's T3ComposerEditorView (modules/t3-composer-editor) on Nitro. The view owns its text:
+  HybridComposerEditorView L10-111 · ChipToken L112-125 · ComposerTextAttachment L127-140 · ChipAccessibilityElement L142-151 · ComposerBackGestureBlocker L152-192 · ComposerPasteStaging L193-201 · ComposerTextView L203-616 · ComposerEditorHostView L618-1267 · composerHintPill L1268-1285
 - `HybridContextMenuView.swift` (116)
   HybridContextMenuView L5-31 · ContextMenuHostView L32-89 · menuElements L90-115
 - `HybridImageGalleryView.swift` (295)
@@ -280,8 +284,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HybridMenuButton L5-32 · MenuButtonView L34-77
 - `HybridModalScreen.swift` (278) — A route nitro-ui-navigation would push, presented instead as a sheet or full-screen modal.
   HybridModalScreen L8-92 · ModalScreenController L93-277
-- `HybridNavigationBarItems.swift` (1262)
-  HybridNavigationBarItems L5-118 · NavigationBarItemsView L119-1043 · BrandTitleView L1044-1155 · StatusTitleView L1156-1261
+- `HybridNavigationBarItems.swift` (1276)
+  HybridNavigationBarItems L5-118 · NavigationBarItemsView L119-1057 · BrandTitleView L1058-1169 · StatusTitleView L1170-1275
 - `HybridPdfView.swift` (183)
   HybridPdfView L7-48 · PdfHostView L50-182
 - `HybridQrScannerView.swift` (99)
@@ -294,10 +298,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HybridShimmerView L5-20 · ShimmerHostView L21-113
 - `HybridSwipeActionsView.swift` (709)
   HybridSwipeActionsView L5-48 · Metrics L50-61 · SwipeActionsHostView L62-520 · SwipeActionButton L521-559 · cssColor L560-590 · SwipeGapClose L591-707
+- `HybridSwitchView.swift` (91)
+  HybridSwitchView L5-47 · SwitchHostView L49-90
 - `HybridSymbolIconView.swift` (137)
   SymbolKey L5-8 · HybridSymbolIconView L10-136
-- `HybridT3UIKit.swift` (1539) — Every sheet that is up, bottom first. Only this keeps a controller alive: UIKit holds its
-  HybridT3UIKit L9-569 · SearchFieldTint L570-584 · focusedTextInput L586-600 · parseIsoDate L608-613 · DatePickerController L614-672 · topViewController L673-685 · SheetNavigationController L686-697 · SheetController L698-860 · WorkspaceTabBar L861-893 · ComposeTab L894-1533 · WorkspaceComposeAction L1534-1538
+- `HybridT3UIKit.swift` (1553) — Every sheet that is up, bottom first. Only this keeps a controller alive: UIKit holds its
+  HybridT3UIKit L9-569 · SearchFieldTint L570-584 · focusedTextInput L586-600 · parseIsoDate L608-613 · DatePickerController L614-672 · topViewController L673-685 · SheetNavigationController L686-697 · SheetController L698-874 · WorkspaceTabBar L875-907 · ComposeTab L908-1547 · WorkspaceComposeAction L1548-1552
 - `HybridTunnelWebView.swift` (478) — apps/mobile/modules/t3-preview-tunnel/ios/T3TunnelWebView.swift behind a HybridView: the same
   HybridTunnelWebView L12-53 · T3TunnelAccess L54-81 · TunnelHostView L82-338 · T3EnvironmentProxy L339-439 · WeakTunnelView L441-448 · T3Loopback L449-477
 - `HybridUsageChartView.swift` (217)
@@ -327,8 +333,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ActivityIndicatorView.nitro.ts` (12) — The platform's indeterminate spinner in a muted tint, animating while on screen.
 - `AudioPlayer.nitro.ts` (26) — Lazy native audio player (AVPlayer on iOS, MediaPlayer on Android) for AudioFilePreview.
   AudioPlayerStatus L5-25
-- `ComposerEditorView.nitro.ts` (110) — A span of the draft drawn as one atomic chip: `source` (UTF-16 `start`..`end` of the text) is
-  ComposerChip L11-25 · ComposerContentSize L26-31 · ComposerEditorState L32-109
+- `ComposerEditorView.nitro.ts` (113) — A span of the draft drawn as one atomic chip: `source` (UTF-16 `start`..`end` of the text) is
+  ComposerChip L11-25 · ComposerContentSize L26-31 · ComposerEditorState L32-112
 - `ContextMenuView.nitro.ts` (36) — One entry of a native menu. An item that other items name as `parent` is a submenu; selecting a
   MenuItem L10-35
 - `ImageGalleryView.nitro.ts` (20) — Native horizontal swipe gallery with per-image pinch-to-zoom and double-tap zoom.
@@ -344,16 +350,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ShimmerView.nitro.ts` (17) — apps/mobile's working shimmer. The last child is masked to a soft band that steps across the
 - `SwipeActionsView.nitro.ts` (47) — A trailing swipe action: a colored circle with an SF Symbol and a label under it. A non-empty
   SwipeAction L13-46
+- `SwitchView.nitro.ts` (30) — UISwitch on iOS and Material 3's switch on Android. A new `value` animates once the switch is on
 - `SymbolIconView.nitro.ts` (15) — Hardware-tinted SF Symbol rendered in one UIImageView without an offscreen MaskedView pass.
-- `T3UIKit.nitro.ts` (381) — A row in {@linkcode T3UIKit.chooseOption}.
-  ChoiceOption L7-12 · AlertButton L13-18 · AttachmentPickerOptions L19-37 · PickedAttachment L38-53 · SecretPromptField L54-62 · SymbolPreload L63-69 · AttachmentPickResult L70-75 · ImageViewerItem L76-84 · ImageViewerLabels L85-380
+- `T3UIKit.nitro.ts` (382) — A row in {@linkcode T3UIKit.chooseOption}.
+  ChoiceOption L7-12 · AlertButton L13-18 · AttachmentPickerOptions L19-37 · PickedAttachment L38-53 · SecretPromptField L54-62 · SymbolPreload L63-69 · AttachmentPickResult L70-75 · ImageViewerItem L76-84 · ImageViewerLabels L85-381
 - `TunnelWebView.nitro.ts` (57) — Where the page is, as the bar shows it.
   TunnelNavigation L7-17 · TunnelLoadError L18-56
 - `UsageChartView.nitro.ts` (23) — Native interactive stacked-bar usage chart (Swift Charts on iOS, Canvas on Android)
 - `VideoPlayerView.nitro.ts` (24) — Native video player (AVPlayerViewController on iOS, VideoView on Android).
 - `WebView.nitro.ts` (51) — A page to load, or markup with `baseURL` as its origin (none: an opaque about:blank document).
   WebViewSource L7-50
-- `index.ts` (37)
+- `index.ts` (38)
 
 ## apps/mobile-nitro/Modules/T3Voice/
 - `Package.swift` (128) — swift-tools-version: 6.4

@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/archive/
 - `ArchivedThreadsRouteScreen.tsx` (105)
   ArchivedThreadsRouteScreen L20-104
-- `ArchivedThreadsScreen.tsx` (464)
-  ArchivedThreadsHeaderEnvironment L38-41 · ArchivedThreadsHeader L43-122 · ArchivedThreadListItem L124-140 · ProjectGroupLabel L142-177 · ArchivedThreadRow L179-275 · ArchiveError L277-290 · ArchivedThreadsScreen L292-463
+- `ArchivedThreadsScreen.tsx` (467)
+  ArchivedThreadsHeaderEnvironment L37-40 · ArchivedThreadsHeader L42-123 · ArchivedThreadListItem L125-141 · ProjectGroupLabel L143-178 · ArchivedThreadRow L180-278 · ArchiveError L280-293 · ArchivedThreadsScreen L295-466
 - `archivedThreadList.ts` (120)
   ArchivedThreadSortOrder L22 · ArchivedThreadGroup L24-28 · archiveTimestamp L30-33 · matchesQuery L35-37 · buildArchivedThreadGroups L39-119
 - `useArchivedThreadSnapshots.ts` (54)

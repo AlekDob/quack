@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/notifications/
-- `liveActivityPreferences.ts` (428)
-  CloudEnvironmentLinkError L39-47 · LiveActivityEnvironmentUpdateError L49-55 · isLiveActivityEnvironmentUpdateError L69 · findEnvironmentCloudApiError L75-79 · cloudEnvironmentLinkError L81-96 · decodedRelayClientError L98-109 · toCloudEnvironmentLinkError L111-115 · endpointOrigin L117-123 · canManageConnect L309-325 · applyLiveActivityUpdatesPreference L326-427
+- `liveActivityPreferences.ts` (427)
+  CloudEnvironmentLinkError L38-46 · LiveActivityEnvironmentUpdateError L48-54 · isLiveActivityEnvironmentUpdateError L68 · findEnvironmentCloudApiError L74-78 · cloudEnvironmentLinkError L80-95 · decodedRelayClientError L97-108 · toCloudEnvironmentLinkError L110-114 · endpointOrigin L116-122 · canManageConnect L308-324 · applyLiveActivityUpdatesPreference L325-426
 - `pushRegistration.ts` (579)
   PushRegistrationState L30-34 · pushRegistrationAtom L36-39 · PushRegistrationSession L41-44 · setState L106-110 · readPushToken L112-127 · isLiveActivitiesEnabled L129-131 · appUrlScheme L133-137 · registerOnce L138-237 · registerInOrder L238-242 · registerLiveActivityTokenWithRelay L244-273 · ensureLiveActivityTokenListener L275-285 · fetchAgentActivitySnapshot L287-296 · scheduleLiveActivityRetry L298-309 · reconcileAgentActivityAndLiveActivities L310-398 · armLiveActivityForLocalWork L399-453 · refreshPushRegistration L454-479 · updateLiveActivityRegistrationPreference L480-495 · readPushSessionClerkToken L496-501 · setPushRegistrationSession L502-554 · unregisterPushDevice L555-561 · NotificationPermission L563 · toPermission L565-567 · readNotificationPermission L569-573 · requestNotificationPermission L574-578

@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueAssigneesScreen L28-124
 - `IssueCandidatesSheet.tsx` (132)
   Candidate L14-22 · IssueCandidatesSheet L23-131
-- `IssueCommentComposer.tsx` (358)
-  IssueCommentComposer L48-357
+- `IssueCommentComposer.tsx` (359)
+  IssueCommentComposer L49-358
 - `IssueEditScreen.tsx` (105)
   IssueEditParams L14 · IssueEditScreen L16-104
 - `IssueFilterSearchScreen.tsx` (99)
@@ -20,14 +20,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueLabelsScreen L28-109
 - `IssueListRow.tsx` (120)
   IssueListRow L20-119
-- `IssueRouteScreen.tsx` (834)
-  IssueAccess L78 · IssueReactions L80-111 · IssueStateControl L113-153 · IssueIdentity L155-240 · LinkedPullRequests L242-298 · LinkedThreads L299-360 · IssueCommentCard L362-403 · IssueEventRow L405-475 · IssueLoadingBody L477-506 · IssueRouteScreen L507-509 · IssueRoute L511-833
-- `IssuesScreen.tsx` (652)
-  choices L88-100 · IssuesScreen L111-651
+- `IssueRouteScreen.tsx` (829)
+  IssueAccess L74 · IssueReactions L76-107 · IssueStateControl L109-149 · IssueIdentity L151-236 · LinkedPullRequests L238-294 · LinkedThreads L295-356 · IssueCommentCard L358-398 · IssueEventRow L400-470 · IssueLoadingBody L472-501 · IssueRouteScreen L502-504 · IssueRoute L506-828
+- `IssuesScreen.tsx` (656)
+  choices L90-102 · IssuesScreen L113-655
 - `issueListFilters.ts` (17) — Shared by the list and the sheets that search a tracker for a label or person.
   issueListFiltersAtom L7-12 · issueProjectFilterAtom L13-16
-- `issueParams.ts` (91) — Route params that name one issue. Plain strings, so a link can carry them.
-  IssueParams L11-22 · issueTarget L24-35 · issueIdentity L36-40 · issueParamsKey L41-53 · isSelectedIssueRow L54-63 · selectedIssueKeyOf L64-80 · selectedIssueKey L81-90
+- `issueParams.ts` (86) — Route params that name one issue. Plain strings, so a link can carry them.
+  IssueParams L6-17 · issueTarget L19-30 · issueIdentity L31-35 · issueParamsKey L36-48 · isSelectedIssueRow L49-58 · selectedIssueKeyOf L59-75 · selectedIssueKey L76-85
 - `issuePicks.ts` (16) — Outside the sheets: a sheet is gone before its write lands, and one reopened in between must
   issueLabelPicksFamily L9-11 · issueAssigneePicksFamily L13-15
 - `issuePresentation.tsx` (97)

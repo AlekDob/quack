@@ -8,16 +8,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/scheduledTasks/
 - `RelayDeliveryProof.ts` (100) — Trust relay headers only with a mint-key-signed proof; otherwise handle the webhook as a direct request.
   RelayDelivery L32-35 · RelayDeliveryProof L40-48 · layer L97-99
-- `Schedule.test.ts` (125)
-- `Schedule.ts` (115)
-  parseTimeOfDay L7-11 · effectiveIntervalMs L13-15 · nextScheduledRunAt L17-59 · weekdayKey L61-65 · isSameSchedule L67-86 · isMissedFixedTimeRun L90-102 · currentFixedTimeSlot L103-114
-- `ScheduledTaskService.interval.test.ts` (464)
-- `ScheduledTaskService.schedule.test.ts` (666)
-- `ScheduledTaskService.test.ts` (1848)
-- `ScheduledTaskService.ts` (3470)
-  WEBHOOK_ROUTE_PREFIX L101-103 · scheduledTaskIdForCommand L104-105 · WebhookOrigin L144-146 · relayHookBaseUrl L150-160 · ScheduledTaskWebhookOrigin L162-167 · WebhookDeliverySkipped L169-172 · RateWindow L174-177 · WebhookTriggerRequest L179-185 · WebhookDeliveryOutcome L187-200 · WebhookTriggerResult L202-216 · resolveThreadMode L246-253 · ScheduledTaskRow L255-284 · WebhookDeliverySummaryRow L286-298 · WebhookDeliveryRow L300-305 · ScheduledTaskService L307-354 · taskError L356-362 · iso L364-366 · nextRunAt L379-404 · nextRunAfterRun L405-421 · requireFutureOnce L422-430 · errorMessage L432-435 · dispatchErrorMessage L437-451 · threadMovedAway L452-455 · webhookPath L457-459 · webhookEndpoint L461-474 · listDueTasks L525-558 · layer L560-3469
-- `ScheduledTaskService.webhook.test.ts` (854) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no createHmac.
-  LaunchInput L49
+- `Schedule.test.ts` (174)
+- `Schedule.ts` (244)
+  parseTimeOfDay L10-14 · effectiveIntervalMs L16-18 · nextScheduledRunAt L20-62 · rezonedFixedTimeSlot L74-92 · weekdayKey L94-98 · isSameSchedule L100-119 · isMissedFixedTimeRun L123-136 · slotSavedAhead L137-163 · makeSlotCorrections L171-231 · currentFixedTimeSlot L232-243
+- `ScheduledTaskService.interval.test.ts` (511)
+- `ScheduledTaskService.schedule.test.ts` (790)
+- `ScheduledTaskService.test.ts` (1935)
+- `ScheduledTaskService.ts` (3692)
+  WEBHOOK_ROUTE_PREFIX L117-119 · scheduledTaskIdForCommand L120-121 · WebhookOrigin L160-162 · relayHookBaseUrl L166-176 · ScheduledTaskWebhookOrigin L178-183 · WebhookDeliverySkipped L185-188 · RateWindow L190-193 · WebhookTriggerRequest L195-201 · WebhookDeliveryOutcome L203-216 · WebhookTriggerResult L218-232 · resolveThreadMode L262-269 · ScheduledTaskRow L271-300 · WebhookDeliverySummaryRow L302-314 · WebhookDeliveryRow L316-321 · ScheduledTaskService L323-373 · taskError L375-381 · iso L383-385 · nextRunAt L398-423 · nextRunAfterRun L424-440 · requireFutureOnce L441-449 · errorMessage L451-454 · dispatchErrorMessage L456-470 · threadMovedAway L471-474 · webhookPath L476-478 · webhookEndpoint L480-493 · listDueTasks L546-579 · layer L581-3691
+- `ScheduledTaskService.webhook.test.ts` (852) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no createHmac.
+  LaunchInput L47
 - `webhookDedupe.ts` (129) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Keys need a deterministic digest, not random bytes.
   key L9-15 · releaseWebhookReplay L17-22 · acceptWebhookDedupe L45-92 · acceptImmediateWebhookDedupe L94-111 · encodePendingTask L114 · decodePendingTask L115 · decodePendingRequest L126 · dedupeError L127-128
 - `webhookFilter.test.ts` (56)

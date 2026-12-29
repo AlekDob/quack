@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## scripts/quack/
-- `import-alek-notes.ts` (70) — @effect-diagnostics nodeBuiltinImport:off globalFetch:off globalDate:off globalConsole:off - a one-off CLI run
-  NeonNote L11-15 · readNeonNotes L23-32 · insertNote L34-50 · main L52-69
+- `import-alek-notes.ts` (75) — @effect-diagnostics nodeBuiltinImport:off globalFetch:off globalDate:off globalConsole:off - a one-off CLI run
+  NeonNote L16-20 · readNeonNotes L28-37 · insertNote L39-55 · main L57-74
 - `sync-upstream.sh` (45) — Nightly sync: merge pingdotgg/t3code into Quack, refill Italian strings, check, push.
 - `translate-it.mjs` (293) — Fills apps/{web,desktop,mobile} it.json from en.json with the local Claude Code CLI (no GT API key).

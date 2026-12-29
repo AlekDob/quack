@@ -10,28 +10,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AgentSourceControlEnvironment L11-18 · layer L29-54 · layerNone L55
 - `ServerSourceControlHost.ts` (58)
   layer L13-57
-- `SourceControlDiscovery.test.ts` (141)
+- `SourceControlDiscovery.test.ts` (142)
 - `SourceControlDiscovery.ts` (172)
   DiscoveryProbe L24-30 · VcsProbe L32-36 · DiscoveryProbeResult L38-47 · SourceControlDiscovery L68-75 · make L76-169 · layer L171
-- `SourceControlProviderRegistry.test.ts` (473)
-  makeRegistry L81-161
+- `SourceControlProviderRegistry.test.ts` (474)
+  makeRegistry L82-162
 - `SourceControlProviderRegistry.ts` (446)
   SourceControlProviderRegistration L37-41 · SourceControlProviderHandle L43-46 · SourceControlProviderRegistry L48-72 · unsupportedProvider L74-133 · selectProviderContext L135-161 · claimingKind L162-167 · UnknownRemoteLookup L168-191 · discoveryFingerprint L193-203 · bindProviderContext L205-264 · makeWithProviders L416-431 · layer L445
-- `SourceControlRepositoryService.test.ts` (729)
-  makeProvider L32-49 · processOutput L51-59 · layer L61-119 · rejectingSsh L264-284 · rejectingHttps L347-728
-- `SourceControlRepositoryService.ts` (734)
-  SourceControlRepositoryService L47-70 · SourceControlPreparedClone L72-77 · SourceControlCloneOptions L79-85 · mapRepositoryError L103-117 · toRepositoryInfo L119-131 · redactRemoteUrl L132-148 · redactUrlCredentials L154-162 · publishPushFailureDetail L163-182 · CloneFallback L184-192 · fallbackClone L193-217 · isRetryableFallbackError L226-231 · fallbackFailureDetail L233-248 · selectRemoteUrl L250-263 · make L264-731 · layer L733
+- `SourceControlRepositoryService.test.ts` (728)
+  makeProvider L31-48 · processOutput L50-58 · layer L60-118 · rejectingSsh L263-283 · rejectingHttps L346-727
+- `SourceControlRepositoryService.ts` (733)
+  SourceControlRepositoryService L46-69 · SourceControlPreparedClone L71-76 · SourceControlCloneOptions L78-84 · mapRepositoryError L102-116 · toRepositoryInfo L118-130 · redactRemoteUrl L131-147 · redactUrlCredentials L153-161 · publishPushFailureDetail L162-181 · CloneFallback L183-191 · fallbackClone L192-216 · isRetryableFallbackError L225-230 · fallbackFailureDetail L232-247 · selectRemoteUrl L249-262 · make L263-730 · layer L732
 - `SourceControlSignIn.ts` (83)
   SourceControlSignIn L17-33 · layer L82
 - `builtInDrivers.test.ts` (90)
   setup L28-89
-- `builtInDrivers.ts` (117)
-  SourceControlDrivers L19-33 · fromInstances L34-43 · DriverImport L45-47 · DriverLoaders L60-65 · make L66-111 · layer L113-116
-- `sourceControlDefinitions.test.ts` (47)
+- `builtInDrivers.ts` (119)
+  SourceControlDrivers L19-33 · fromInstances L34-43 · DriverImport L45-47 · DriverLoaders L62-67 · make L68-113 · layer L115-118
+- `mergedListPage.ts` (105) — The longest cursor the list contracts accept.
+  ResumePoint L14 · parseResumePoint L21-24 · ListSlice L26-36 · mergeListSlices L37-84 · endedNote L85-104
+- `sourceControlDefinitions.test.ts` (55)
 - `sourceControlDefinitions.ts` (66) — A host CLI command that merges or closes a change request, such as `gh pr merge`.
   sourceControlDefinitions L2-4 · isChangeRequestCloseCommand L5-13 · changeRequestsClosedBy L28-65
-- `sourceControlHostSecrets.test.ts` (180)
-  countingResolver L31-179
-- `sourceControlHostSecrets.ts` (145)
-  SOURCE_CONTROL_HOST_SECRET_FIELDS L15-23 · SourceControlHostSecretSlot L25-31 · sourceControlHostSecretName L32-37 · readSecretFieldValues L39-48 · writeSecretFieldValues L50-66 · SourceControlHostsSettings L68 · collectSourceControlHostSecretReferences L77-85 · resolveSourceControlHostSecrets L86-98 · invalidateSettingsSecrets L116-144
+- `sourceControlHostSecrets.test.ts` (182)
+  countingResolver L33-181
+- `sourceControlHostSecrets.ts` (144)
+  SOURCE_CONTROL_HOST_SECRET_FIELDS L14-22 · SourceControlHostSecretSlot L24-30 · sourceControlHostSecretName L31-36 · readSecretFieldValues L38-47 · writeSecretFieldValues L49-65 · SourceControlHostsSettings L67 · collectSourceControlHostSecretReferences L76-84 · resolveSourceControlHostSecrets L85-97 · invalidateSettingsSecrets L115-143
 - `threadPullRequests.ts` (16)

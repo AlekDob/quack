@@ -12,9 +12,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreparedUpdate L34-42 · CommitClaim L44-48 · listen L50-578
 - `DesktopUpdatePolicy.ts` (90) — DesktopUpdatePolicy - what the administrator's managed policy allows the desktop updater to do.
   UpdatePolicy L20-26 · DesktopUpdatePolicy L28-30 · unmanagedUpdatePolicy L32-37 · resolveUpdatePolicy L39-50 · layer L86 · layerTest L88-89
-- `DesktopUpdates.test.ts` (1134)
-- `DesktopUpdates.ts` (1799)
-  UpdateAction L82 · DesktopPreparedUpdateInstallResult L84-86 · AppUpdateYmlConfig L89 · DESKTOP_UPDATE_INSTALL_RECORD_FILE L103 · DesktopUpdateActionInProgressError L127-137 · DesktopUpdateChannelPersistenceError L139-149 · DesktopUpdatePollerError L151-161 · DesktopUpdateEventHandlingError L163-173 · DesktopUpdaterReportedError L175-185 · DesktopUpdateUnexpectedActionError L187-197 · DesktopUpdateChannelManagedError L199-209 · DesktopUpdateSetChannelError L211-215 · DesktopUpdateSetChannelError L216 · DesktopUpdates L218-257 · redactMessage L259-273 · summarizeCause L275-305 · describeUpdateErrorCause L307-315 · parseAppUpdateYml L317-330 · createBaseUpdateState L332-345 · getCanRetryFromState L347-349 · isOffered L351-353 · shouldBroadcastDownloadProgress L355-374 · getAutoUpdateDisabledReason L376-408 · isArm64HostRunningIntelBuild L417-421 · make L422-1796 · layer L1798
+- `DesktopUpdates.test.ts` (1215)
+- `DesktopUpdates.ts` (1887)
+  UpdateAction L86 · DesktopPreparedUpdateInstallResult L88-90 · AppUpdateYmlConfig L93 · DESKTOP_UPDATE_INSTALL_RECORD_FILE L107 · DesktopUpdateActionInProgressError L136-146 · DesktopUpdateChannelPersistenceError L148-158 · DesktopUpdatePollerError L160-170 · DesktopUpdateEventHandlingError L172-182 · DesktopUpdaterReportedError L184-194 · DesktopUpdateUnexpectedActionError L196-206 · DesktopUpdateChannelManagedError L208-218 · DesktopUpdateSetChannelError L220-224 · DesktopUpdateSetChannelError L225 · DesktopUpdates L227-266 · redactMessage L268-282 · summarizeCause L284-314 · describeUpdateErrorCause L316-324 · parseAppUpdateYml L326-339 · createBaseUpdateState L341-354 · getCanRetryFromState L356-358 · isOffered L360-362 · shouldBroadcastDownloadProgress L364-386 · getAutoUpdateDisabledReason L420-451 · isArm64HostRunningIntelBuild L460-464 · make L465-1884 · layer L1886
 - `githubUpdateFeed.test.ts` (108) — electron-updater's own dependency, which apps/desktop does not declare.
   ProviderArgs L6-8
 - `releaseNotes.test.ts` (110)
@@ -22,12 +22,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ElectronReleaseNoteInfo L5-8 · isElectronReleaseNoteInfo L10-17 · decodeCodePoint L32-37 · decodeHtmlEntity L39-49 · decodeHtmlEntities L51-55 · stripMarkup L57-69 · truncateReleaseNoteItem L71-77 · normalizeReleaseNoteLine L79-84 · isIgnoredReleaseNoteLine L86-97 · ExtractedReleaseNoteItems L99-101 · extractReleaseNoteSummary L102-136 · extractReleaseNoteItems L138-163 · resolveReleasedAt L166-170 · NormalizedDesktopUpdateReleaseNotes L172-175 · releaseNotesOfOfferedVersion L183-193 · normalizeDesktopUpdateReleaseNotes L194-225
 - `remoteUpdateFlow.test.ts` (215)
   makeState L17-214
-- `remoteUpdateFlow.ts` (113) — Bound retries with counts: background poller races can repeat an already-handled status once.
-  RemoteDesktopUpdateStep L3-14 · RemoteDesktopUpdateAttempts L15-18 · MAX_REMOTE_UPDATE_DOWNLOADS L21 · isInstallableDesktopUpdateState L23-30 · offersNotAppliedVersion L32-37 · nextRemoteDesktopUpdateStep L39-108 · normalizeRemoteUpdateReason L109-112
+- `remoteUpdateFlow.ts` (114) — Bound retries with counts: background poller races can repeat an already-handled status once.
+  RemoteDesktopUpdateStep L4-15 · RemoteDesktopUpdateAttempts L16-19 · MAX_REMOTE_UPDATE_DOWNLOADS L22 · isInstallableDesktopUpdateState L24-31 · offersNotAppliedVersion L33-38 · nextRemoteDesktopUpdateStep L40-109 · normalizeRemoteUpdateReason L110-113
 - `updateChannels.ts` (7) — Preview builds share nightly branding but ship without an update feed.
   isNightlyDesktopVersion L4-6
 - `updateMachine.test.ts` (117)
 - `updateMachine.ts` (254) — A mismatch describes only the check that found it.
   nextStatusAfterDownloadFailure L8-14 · withoutTrackMismatch L15-20 · getCanRetryAfterDownloadFailure L22-24 · createInitialDesktopUpdateState L26-49 · reduceDesktopUpdateStateOnCheckStart L51-67 · reduceDesktopUpdateStateOnCheckFailure L69-97 · reduceDesktopUpdateStateOnUpdateAvailable L99-121 · reduceDesktopUpdateStateOnNoUpdate L123-153 · reduceDesktopUpdateStateOnDownloadStart L155-166 · reduceDesktopUpdateStateOnDownloadFailure L168-180 · reduceDesktopUpdateStateOnDownloadProgress L182-194 · reduceDesktopUpdateStateOnDownloadComplete L196-210 · reduceDesktopUpdateStateOnDownloadLost L212-226 · reduceDesktopUpdateStateOnInstallFailure L228-239 · DesktopUpdateInstallRecord L241-244 · resolveNotAppliedInstallVersion L246-253
-- `updatesTestHarness.ts` (398)
-  flushCallbacks L25 · UpdatesHarnessOptions L27-55 · makeHarness L57-397
+- `updatesTestHarness.ts` (419)
+  flushCallbacks L26 · UpdatesHarnessOptions L28-60 · makeHarness L62-418

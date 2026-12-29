@@ -20,44 +20,50 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectionNoticeResource L16 · noticeTitle L18-41 · noticeDetail L65-98 · EnvironmentConnectionNotice L99-173
 - `GlassSurface.tsx` (45) — apps/mobile's floating glass: Liquid Glass on iOS 26+, else the theme's glass fallback with a rim.
   GlassSurface L14-44
-- `Grouped.tsx` (319)
-  SidebarList L39-43 · GroupedSection L44-140 · GroupedRow L142-226 · LargeTitle L227-247 · SidebarRow L248-318
+- `Grouped.tsx` (326)
+  SidebarList L39-43 · GroupedSection L44-141 · GroupedRow L143-233 · LargeTitle L234-254 · SidebarRow L255-325
 - `Icon.tsx` (231)
   NativeSymbolIconProps L20-30 · iconLayout L52-63 · PierreLayout L65-72 · pierreLayout L78-94 · opacityStyle L96-104 · tintedImageStyle L106-116 · toCssColor L118-121 · fileIconName L130-137 · IconView L138-206 · Icon L208-213 · preloadIcons L214-230
 - `ImageGalleryView.tsx` (54)
   NativeImageGalleryProps L5-14 · ImageGalleryViewProps L26-30 · ImageGalleryView L32-53
 - `KeyboardInset.tsx` (26) — Keeps a screen clear of the keyboard natively: its last child rides the keyboard and the first
   KeyboardInset L17-25
+- `McpServerIcon.tsx` (58)
+  McpServerIcon L20-57
 - `MenuButton.tsx` (67)
   NativeProps L7-17 · MenuItem L32-37 · MenuOverlay L38-66
 - `MenuChips.tsx` (282)
   buildChipStyles L41-54 · chipStyle L56-68 · FilterMenuChip L69-105 · MenuChip L106-123 · ChipButton L124-134 · ButtonChip L136-170 · ChipRows L178-180 · ChipCell L184-189 · flattenChipChildren L195-208 · ChipRow L209-257 · MenuChips L258-281
-- `NavigationBar.tsx` (518)
-  NativeProps L16-40 · sameArray L42-52 · sameFilter L54-62 · sameAction L64-66 · sameMenuItem L68-78 · MenuItem L158-169 · HeaderMenu L170-180 · NavigationBar L181-450 · SearchField L452-457 · useSearchField L459-475 · FilterGroup L476-479 · filterGroup L481-509 · filterMenu L510-517
+- `NavigationBar.tsx` (526)
+  NativeProps L16-40 · sameArray L42-52 · sameFilter L54-62 · sameAction L64-66 · sameMenuItem L68-78 · MenuItem L158-169 · HeaderMenu L170-180 · NavigationBar L181-458 · SearchField L460-465 · useSearchField L467-483 · FilterGroup L484-487 · filterGroup L489-517 · filterMenu L518-525
 - `OpenLink.tsx` (30) — A tappable link that opens `url` in Safari; the label defaults to "Open on <host>".
   host L11-15 · OpenLink L16-29
 - `PdfView.tsx` (69)
   NativePdfProps L5-15 · PdfViewProps L30-38 · PdfView L40-68
-- `Pressable.tsx` (94) — Long enough that a scroll moves past `allowableMovement` first, so flicks never count as a press.
-  PressHandlers L20-26 · Pressable L28-93
-- `ProjectFavicon.tsx` (346)
-  ProjectIcon L27-29 · FaviconLoadError L32-36 · loadFavicon L37-47 · FaviconTarget L57-64 · FaviconImage L67 · FaviconStore L83-86 · faviconStoreFor L97-120 · sizeMetrics L138-159 · leafOpacityStyle L161-169 · scaleHexAlpha L171-179 · ProjectFaviconSource L181-190 · ProjectFaviconView L191-242 · ProjectFavicon L244 · restOf L253-261 · monogramStyle L268-277 · ThreadGroupGlyph L279-287 · ProjectGlyph L289-345
+- `Pressable.tsx` (123) — Long enough that a scroll moves past `allowableMovement` first, so flicks never count as a press.
+  PressHandlers L22-28 · Pressable L30-122
+- `ProjectFavicon.tsx` (337)
+  ProjectIcon L28-30 · FaviconLoadError L33-37 · loadFavicon L38-48 · FaviconTarget L58-65 · FaviconImage L68 · FaviconStore L84-87 · faviconStoreFor L98-121 · sizeMetrics L139-160 · leafOpacityStyle L162-170 · ProjectFaviconSource L172-181 · ProjectFaviconView L182-233 · ProjectFavicon L235 · restOf L244-252 · monogramStyle L259-267 · ThreadGroupGlyph L269-277 · ProjectGlyph L279-336
 - `QrScanner.tsx` (58)
   NativeProps L4-12 · QrScanner L22-40 · CameraPermission L42 · cameraPermission L47-54 · requestCameraPermission L55-57
-- `RemoteImage.tsx` (108) — Nitro's Image takes no URL, only bytes or bundled images, so remote and data URLs are loaded here.
-  imageLayout L23-30 · imageStyle L32-39 · downloadImage L41-45 · imageLoaderFor L47-68 · svgImageLoaderFor L69-93 · RemoteImage L94-107
-- `ScrollPage.tsx` (164)
-  Blocks L23 · flattenFragments L40-48 · createScrollPageDataSource L50-61 · ScrollPage L62-163
-- `SecureTextField.tsx` (98)
-  NativeProps L9-22 · SecureTextField L52-97
+- `RelativeTimeText.tsx` (31) — apps/mobile's RelativeTime: `sentence` wraps the time in one translated message, otherwise a
+  RelativeTimeText L16-30
+- `RemoteImage.tsx` (111) — Nitro's Image takes no URL, only bytes or bundled images, so remote and data URLs are loaded here.
+  imageLayout L25-32 · imageStyle L34-41 · downloadImage L43-47 · imageLoaderFor L49-71 · svgImageLoaderFor L72-96 · RemoteImage L97-110
+- `ScrollPage.tsx` (166)
+  Blocks L23 · flattenFragments L42-50 · createScrollPageDataSource L52-63 · ScrollPage L64-165
+- `SecureTextField.tsx` (102)
+  NativeProps L11-24 · SecureTextField L54-101
 - `SegmentedControl.tsx` (129)
   NativeSegmentedControlProps L8-24 · segmentedColors L61-79 · SegmentedControl L80-128
 - `Shimmer.tsx` (42)
   NativeProps L5-13 · Shimmer L29-41
 - `SwipeActions.tsx` (164)
   NativeProps L9-22 · SwipeActionSpec L47-55 · flattenedSwipeMenu L60-67 · toneColors L69-82 · toNativeActions L84-102 · SwipeActions L103-163
-- `TreeRow.tsx` (287) — The leading column, wide enough for a status dot's halo.
-  TREE_TEXT_INSET L28 · TreeRowStop L30-33 · TreeRowProps L35-53 · TreeRow L105-227 · TreeCard L228-258 · TreeBranch L259-286
+- `Switch.tsx` (133)
+  NativeProps L8-24 · Switch L65-132
+- `TreeRow.tsx` (316) — The leading column, wide enough for a status dot's halo.
+  TREE_TEXT_INSET L31 · TreeRowStop L33-37 · TreeRowProps L39-59 · TreeRow L111-256 · TreeCard L257-287 · TreeBranch L288-315
 - `TunnelWebView.tsx` (139)
   NativeProps L12-22 · TunnelFailureCause L40 · TunnelWebViewRef L42-47 · TunnelLoadFailure L49-68 · TunnelWebView L69-138
 - `UsageChartView.tsx` (54)
@@ -66,10 +72,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeVideoProps L5-17 · VideoPlayerViewProps L38-46 · VideoPlayerView L48-75
 - `WebView.tsx` (132)
   NativeProps L5-21 · PostToPage L55-57 · RunScript L58 · WebViewProps L60-86 · WebView L87-131
-- `assetImages.ts` (139) — Below this, images stay after their last view, so that they come back at once.
-  AssetImage L21-31 · freeUnseenImages L37-56 · scheduleFree L58-67 · assetImage L72-104 · holdImage L106-118 · useAssetImageLoader L119-138
-- `bottomInsets.ts` (50) — How much of the screen's bottom is covered: system bars plus the app's own chrome over this
-  useBottomInset L13-15 · useListBottomPadding L24-33 · useFloatingBottom L34-39 · useBarLineBeside L40-49
+- `assetImages.ts` (140)
+  AssetImage L22-32 · freeUnseenImages L38-57 · scheduleFree L59-68 · assetImage L73-105 · holdImage L107-119 · useAssetImageLoader L120-139
+- `bottomInsets.ts` (70) — How much of the screen's bottom is covered: system bars plus the app's own chrome over this
+  useBottomInset L13-15 · useSidebarToolbarTop L25-38 · useListBottomPadding L39-50 · useFloatingBottom L51-59 · useBarLineBeside L60-69
 - `chromePosture.logic.ts` (38)
   IOSChromePosture L1-6 · parseIOSChromePosture L8-18 · isDuoUnfoldedPosture L20-28 · usesLargeIOSComposerControls L29-37
 - `chromePosture.ts` (60)
@@ -80,20 +86,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UiFontAssets L21-25 · NativeFontNames L27-31 · UI_FONT_ASSETS L36-39 · MONO_FONT_ASSETS L41-44 · NATIVE_UI_FONT_NAMES L46-53 · NATIVE_MONO_FONT_NAMES L55-58 · registerAssetOnce L62-72 · ensureFontsRegistered L73-82 · AppearanceTypography L84-99 · appearanceTypographyAtom L100-130 · useAppearanceTypography L132-134
 - `materialYou.ts` (163)
   MaterialYouPalette L10-34 · MaterialYouPalettes L36-39 · isSystemColorsAvailable L41-48 · readSystemColorPalettes L50-61 · materialYouPaletteToMobileThemeVariables L63-162
+- `middleEllipsis.ts` (15) — Cuts the middle out of a text longer than `maxChars`. Nitro's label only truncates at the tail,
+  middleEllipsis L7-14
 - `safeArea.ts` (103) — Newly pushed iOS screens report all-zero insets before UIKit attaches them; on folded Duo
   Edge L5 · ViewController L6 · readInsets L19-46 · createSafeAreaStore L48-88 · useSafeArea L89-93 · useSafeAreaEdges L94-102
 - `sideSafe.tsx` (27) — Keeps a screen whose native content cannot pad itself (the review diff) clear of the side safe
   sideSafe L12-26
-- `theme.ts` (409)
-  applyAndroidThemeVariables L89-124 · applyIosThemeVariables L125-139 · withVisibleSelection L140-160 · buildTheme L161-255 · Theme L257 · themeFor L261-269 · subscribeAppearance L277-295 · getAppearance L297-301 · useTheme L302-311 · projectMonogramColor L312-320 · projectChipColors L322-330 · androidDockedNavColors L331-350 · androidMenuColors L351-366 · buildAndroidChromeConfigJson L367-408
+- `theme.ts` (436)
+  applyAndroidThemeVariables L89-124 · applyIosThemeVariables L125-139 · withVisibleSelection L140-160 · buildTheme L161-258 · Theme L260 · themeFor L264-272 · subscribeAppearance L280-298 · getAppearance L300-304 · useTheme L305-314 · projectMonogramColor L315-325 · projectChipColors L326-333 · colorWithAlpha L341-357 · androidDockedNavColors L358-377 · androidMenuColors L378-393 · buildAndroidChromeConfigJson L394-435
 - `typography.ts` (38) — apps/mobile's MOBILE_TYPOGRAPHY: the text roles at the default 16 pt base size.
   TextRole L17-19 · textRoleSize L20-25 · useTextRoles L26-34 · rem L35-37
-- `uikit.ts` (438)
-  dismissKeyboard L11-16 · bottomBarLine L17-20 · isListScrolling L22-25 · waitForScrollIdle L27-32 · chooseOption L33-41 · setAlertButtonTitles L42-47 · installComposeTab L48-58 · rasterizeSvg L59-64 · presentImageViewer L65-91 · updateImageViewer L92-97 · videoPoster L98-101 · AlertAction L103-108 · showAlert L109-122 · confirmAlert L123-134 · showCameraError L136-153 · alert L154-158 · confirm L159-169 · prompt L170-190 · promptSecrets L191-208 · promptSecret L209-224 · pickDate L225-238 · showToast L243-268 · hideToast L270-276 · preloadSymbols L277-284 · hitchRecorder L285-290 · impactHaptic L292-297 · setFocusedTextSelection L298-306 · setComposeTabHidden L307-313 · setAndroidNavigationStyle L314-319 · getChromePosture L320-325 · +12 more
+- `uikit.ts` (443)
+  dismissKeyboard L11-16 · bottomBarLine L17-20 · isListScrolling L22-25 · waitForScrollIdle L27-32 · chooseOption L33-41 · setAlertButtonTitles L42-47 · installComposeTab L48-58 · rasterizeSvg L59-64 · presentImageViewer L65-91 · updateImageViewer L92-97 · videoPoster L98-101 · AlertAction L103-108 · showAlert L109-122 · confirmAlert L123-134 · showCameraError L136-153 · alert L154-158 · confirm L159-169 · prompt L170-190 · promptSecrets L191-208 · promptSecret L209-224 · pickDate L225-238 · showToast L243-268 · hideToast L270-276 · preloadSymbols L277-284 · hitchRecorder L285-290 · impactHaptic L292-297 · setFocusedTextSelection L298-306 · setComposeTabHidden L307-313 · setAndroidNavigationStyle L314-319 · getChromePosture L320-325 · +13 more
 
 ## apps/mobile-nitro/src/ui/icons/
-- `chipIcons.ts` (191) — Generated by scripts/app-icons.ts.
-  chipIcons L29-124 · fileIconAssets L125-190
+- `chipIcons.ts` (196) — Generated by scripts/app-icons.ts.
+  chipIcons L30-129 · fileIconAssets L130-195
 - `index.ts` (163) — Generated by scripts/app-icons.ts.
   glyphIcons L81-96 · fileIcons L97-162
 - `pierreSymbols.ts` (420) — Generated by scripts/pierre-symbols.ts.

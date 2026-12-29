@@ -21,5 +21,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   stop L21-24 · command L26-29 · start L31-196
 - `shakeDetector.ts` (26) — Acceleration per axis in g, gravity included.
   AccelerationSample L1-7 · createShakeDetector L9-25
-- `threadDevicePreviews.ts` (30) — Host identity is part of the selection because Android serials repeat across hosts.
-  threadDevicePreviews L4-20 · ThreadDevicePreview L22 · selectedThreadDevicePreview L24-29
+- `threadDevicePreviews.ts` (31) — Host identity is part of the selection because Android serials repeat across hosts.
+  threadDevicePreviews L5-21 · ThreadDevicePreview L23 · selectedThreadDevicePreview L25-30

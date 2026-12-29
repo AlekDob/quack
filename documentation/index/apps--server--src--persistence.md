@@ -10,41 +10,41 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AuthConnectDeviceRecord L13-17 · AuthConnectDeviceRecord L18 · AuthConnectDeviceRepository L38-63 · make L69-195 · layer L197
 - `AuthPairingLinks.ts` (640)
   MCP_APPROVAL_SUBJECT_PREFIX L23 · PEER_LINK_PAIRING_SUBJECT_PREFIX L24 · AuthPairingLinkRecord L28-44 · AuthPairingLinkRecord L45 · CreateAuthPairingLinkInput L47-58 · CreateAuthPairingLinkInput L59 · ConsumeAuthPairingLinkInput L61-70 · ConsumeAuthPairingLinkInput L71 · ListActiveAuthPairingLinksInput L73-75 · ListActiveAuthPairingLinksInput L76 · RevokeAuthPairingLinkInput L78-81 · RevokeAuthPairingLinkInput L82 · GetAuthPairingLinkByCredentialInput L84-86 · GetAuthPairingLinkByCredentialInput L87 · GetActiveAuthPairingLinkByIdInput L89-92 · GetActiveAuthPairingLinkByIdInput L93 · FindPendingConnectPairingLinkInput L95-98 · FindPendingConnectPairingLinkInput L99-104 · RevokeUnspentByProofKeyInput L105-110 · RevokeUnspentByProofKeyInput L111 · RecordConnectRequestClientInput L113-116 · RecordConnectRequestClientInput L117 · AuthPairingLinkRepository L138-171 · toPersistenceSqlOrDecodeError L173-188 · make L189-637 · layer L639
-- `AuthSessions.ts` (605)
-  AuthSessionClientMetadataRecord L24-31 · AuthSessionClientMetadataRecord L32 · AuthSessionRecord L34-44 · AuthSessionRecord L45 · CreateAuthSessionInput L47-56 · CreateAuthSessionInput L57 · CreateReplacingActiveAuthSessionInput L59-63 · CreateReplacingActiveAuthSessionInput L64-65 · GetAuthSessionByIdInput L67-69 · GetAuthSessionByIdInput L70 · ListActiveAuthSessionsInput L72-75 · ListActiveAuthSessionsInput L76 · RevokeAuthSessionInput L78-81 · RevokeAuthSessionInput L82 · ExtendAuthSessionInput L84-90 · ExtendAuthSessionInput L91 · RevokeOtherAuthSessionsInput L93-96 · RevokeOtherAuthSessionsInput L97 · RevokeAuthSessionsByProofKeyInput L99-102 · RevokeAuthSessionsByProofKeyInput L103 · SetAuthSessionLastConnectedAtInput L105-108 · SetAuthSessionLastConnectedAtInput L109 · AuthSessionRepository L111-149 · toAuthSessionRecord L187-206 · toPersistenceSqlOrDecodeError L208-223 · make L224-602 · layer L604
-- `DatabaseMaintenance.test.ts` (371)
-- `DatabaseMaintenance.ts` (613) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect has no free-space query.
-  DatabaseMissingError L27-34 · DatabaseInUseError L36-51 · DatabaseInspectError L53-60 · DatabaseCompactError L62-69 · DatabaseRepairChangedError L71-78 · DatabaseRepairExpiredError L80-87 · LegacyDatabaseRemoveError L89-96 · LegacyDatabaseHasUnmigratedRecordsError L98-107 · formatDatabaseBytes L108-116 · DiskSpaceCheckError L118-125 · DatabaseInsufficientSpaceError L127-139 · LegacyOnlyRecords L141 · RepairTarget L143-146 · ReclaimRequest L148-154 · ReclaimOnExit L155-158 · DatabaseCompactStep L160 · DatabaseMaintenance L162-210 · readStorage L223-238 · sameDatabase L252-258 · layer L480 · reclaimFailurePath L482-483 · RepairPaths L485 · withReclaimOnExit L529-543 · checkReclaimSpace L580-612
+- `AuthSessions.ts` (611)
+  AuthSessionClientMetadataRecord L24-31 · AuthSessionClientMetadataRecord L32 · AuthSessionRecord L34-45 · AuthSessionRecord L46 · CreateAuthSessionInput L48-57 · CreateAuthSessionInput L58 · CreateReplacingActiveAuthSessionInput L60-64 · CreateReplacingActiveAuthSessionInput L65-66 · GetAuthSessionByIdInput L68-70 · GetAuthSessionByIdInput L71 · ListActiveAuthSessionsInput L73-76 · ListActiveAuthSessionsInput L77 · RevokeAuthSessionInput L79-82 · RevokeAuthSessionInput L83 · ExtendAuthSessionInput L85-91 · ExtendAuthSessionInput L92 · RevokeOtherAuthSessionsInput L94-97 · RevokeOtherAuthSessionsInput L98 · RevokeAuthSessionsByProofKeyInput L100-103 · RevokeAuthSessionsByProofKeyInput L104 · SetAuthSessionLastConnectedAtInput L106-109 · SetAuthSessionLastConnectedAtInput L110 · AuthSessionRepository L112-150 · toAuthSessionRecord L190-210 · toPersistenceSqlOrDecodeError L212-227 · make L228-608 · layer L610
+- `DatabaseMaintenance.test.ts` (385)
+- `DatabaseMaintenance.ts` (623)
+  DatabaseMissingError L28-39 · DatabaseInUseError L41-60 · DatabaseInspectError L62-69 · DatabaseCompactError L71-78 · DatabaseRepairChangedError L80-87 · DatabaseRepairExpiredError L89-96 · LegacyDatabaseRemoveError L98-105 · LegacyDatabaseHasUnmigratedRecordsError L107-116 · formatDatabaseBytes L117-125 · DiskSpaceCheckError L127-134 · DatabaseInsufficientSpaceError L136-152 · LegacyOnlyRecords L154 · RepairTarget L156-159 · ReclaimRequest L161-166 · ReclaimOnExit L167-170 · DatabaseCompactStep L172 · DatabaseMaintenance L174-222 · readStorage L235-250 · sameDatabase L264-270 · layer L490 · reclaimFailurePath L492-493 · RepairPaths L495 · withReclaimOnExit L539-553 · checkReclaimSpace L590-622
 - `DatabaseMigrationProgress.ts` (16)
   DatabaseMigrationProgress L7-10 · layer L12-15
-- `DatabaseStorage.test.ts` (164)
-- `DatabaseStorage.ts` (305)
-  DatabaseStorage L32-44 · ServerRestart L45-48 · layer L304
+- `DatabaseStorage.test.ts` (286)
+- `DatabaseStorage.ts` (381)
+  DatabaseStorage L47-59 · ServerRestart L60-63 · layer L380
 - `Errors.test.ts` (57)
 - `Errors.ts` (123)
   summarizeSchemaIssue L5-17 · PersistenceErrorCorrelation L19-24 · PersistenceErrorCorrelation L25 · PersistenceSqlError L27-41 · PersistenceDecodeError L43-68 · sqliteCondition L70-86 · describeSqlCause L87-90 · toPersistenceSqlError L92-101 · toPersistenceDecodeError L103-106 · OrchestrationEventStoreError L108 · OrchestrationCommandReceiptRepositoryError L110-112 · ProviderSessionRuntimeRepositoryError L114 · AuthPairingLinkRepositoryError L115 · AuthSessionRepositoryError L116 · PullRequestFilesViewedRepositoryError L117 · IssueTrackerBindingsRepositoryError L118 · PullRequestReviewGuideRepositoryError L119 · HomeWidgetRepositoryError L120 · ProjectionRepositoryError L122
-- `IssueTrackerBindings.ts` (191)
-  IssueTrackerBindingsRepository L37-76 · toSqlOrDecodeError L80-85 · layer L190
-- `Migrations.test.ts` (280)
-- `Migrations.ts` (742)
-  migrationManifest L516-518 · LATEST_DEADLINE_BREAKING_MIGRATION_ID L527-529 · migrationPrefetchBytes L530-533 · BUILD_MIGRATION_HEAD L594 · MigrationRow L595-598 · checkMigrationHistory L599-633 · checkMigrations L635-658 · isDatabaseBusy L660-663 · checkDatabaseFile L664-681 · RunMigrationsOptions L685-687 · runMigrations L689-741
-- `OrchestrationCommandReceipts.ts` (170)
-  OrchestrationCommandReceipt L16-25 · OrchestrationCommandReceipt L26 · GetByCommandIdInput L28-30 · GetByCommandIdInput L31 · OrchestrationCommandReceiptRepository L33-51 · layer L166-169
-- `OrchestrationEventStore.sequence.test.ts` (208)
-  eventRow L20-54
-- `OrchestrationEventStore.test.ts` (446)
-- `OrchestrationEventStore.ts` (982)
-  EVENT_LOG_PRUNED_THROUGH L43 · EVENT_LOG_PRUNE_MARK L44 · UnsequencedProjectEvent L46-50 · OrchestrationEventStore L52-152 · ApplicationEventRow L194-207 · DecodedPayloadCheck L255-256 · metadataForV2Event L310-323 · rowToApplicationStoredEvent L367-371 · inferActorKind L388-406 · toPersistenceSqlOrDecodeError L408-413 · layer L981
-- `ProviderSessionRuntime.ts` (278)
-  ProviderSessionRuntime L30-40 · ProviderSessionRuntime L41 · RecordImportedTranscriptInput L43-46 · RecordImportedTranscriptInput L47 · ProviderSessionRuntimeRepository L49-66 · toPersistenceSqlOrDecodeError L93-108 · make L109-275 · layer L277
+- `IssueTrackerBindings.ts` (195)
+  IssueTrackerBindingsRepository L37-78 · toSqlOrDecodeError L82-87 · layer L194
+- `Migrations.test.ts` (353)
+- `Migrations.ts` (779)
+  migrationManifest L552-554 · LATEST_DEADLINE_BREAKING_MIGRATION_ID L563-565 · migrationPrefetchBytes L566-569 · BUILD_MIGRATION_HEAD L630 · MigrationRow L631-634 · checkMigrationHistory L635-669 · checkMigrations L671-694 · isDatabaseBusy L696-699 · checkDatabaseFile L700-717 · RunMigrationsOptions L721-723 · runMigrations L725-778
+- `OrchestrationCommandReceipts.ts` (176)
+  OrchestrationCommandReceipt L22-31 · OrchestrationCommandReceipt L32 · GetByCommandIdInput L34-36 · GetByCommandIdInput L37 · OrchestrationCommandReceiptRepository L39-57 · layer L172-175
+- `OrchestrationEventStore.sequence.test.ts` (244)
+  eventRow L21-55
+- `OrchestrationEventStore.test.ts` (440)
+- `OrchestrationEventStore.ts` (1039)
+  EVENT_LOG_PRUNED_THROUGH L47 · EVENT_LOG_PRUNE_MARK L48-49 · UnsequencedProjectEvent L53-57 · OrchestrationEventStore L59-171 · ApplicationEventRow L213-226 · DecodedPayloadCheck L274-275 · metadataForV2Event L329-342 · rowToApplicationStoredEvent L386-390 · inferActorKind L407-425 · toPersistenceSqlOrDecodeError L427-432 · layer L1038
+- `ProviderSessionRuntime.ts` (275)
+  ProviderSessionRuntime L27-37 · ProviderSessionRuntime L38 · RecordImportedTranscriptInput L40-43 · RecordImportedTranscriptInput L44 · ProviderSessionRuntimeRepository L46-63 · toPersistenceSqlOrDecodeError L90-105 · make L106-272 · layer L274
 - `PullRequestFilesViewed.ts` (151)
   PullRequestFilesViewedScope L17-23 · PullRequestFilesViewedScope L24 · PullRequestFileViewedMark L26-30 · PullRequestFileViewedMark L31 · SetPullRequestFilesViewedInput L33-36 · PullRequestFilesViewedPage L40-43 · PullRequestFilesViewedRepository L45-55 · toSqlOrDecodeError L57-62 · layer L150
-- `PullRequestReviewGuides.ts` (88)
-  PullRequestReviewGuideRepository L22-36 · layer L87
-- `RepositoryErrorCorrelation.test.ts` (180)
+- `PullRequestReviewGuides.ts` (89)
+  PullRequestReviewGuideRepository L23-37 · layer L88
+- `RepositoryErrorCorrelation.test.ts` (181)
 - `Sqlite.test.ts` (197)
-- `Sqlite.ts` (203)
-  SqliteClientLayer L27-30 · ServerOwnsDatabaseError L32-41 · lastSetup L83-84 · layerFromPath L179 · layerMemory L181-184 · layerConfig L197-199 · layerCliConfig L200-202
+- `Sqlite.ts` (235)
+  WAL_SIZE_LIMIT_BYTES L25 · SqliteClientLayer L27-30 · ServerOwnsDatabaseError L32-41 · lastSetup L90-91 · layerFromPath L209 · layerMemory L211-214 · layerConfig L227-229 · layerCliConfig L230-234
 - `databaseMigrationHead.ts` (97) — oxlint-disable effecttsgo/node-builtin-import -- read synchronously by the preflight subprocess and at startup
   missingDatabaseError L11-32 · recordedMigrations L33-71 · databaseMigrationHead L72-79 · databaseLiveBytes L80-96
 - `initializeV2Database.test.ts` (215) — oxlint-disable effecttsgo/node-builtin-import -- seeds legacy databases through node:sqlite DatabaseSync in te
@@ -123,10 +123,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `062_ThreadFailureLookupIndex.ts` (15)
 - `063_DropUnusedV1Projections.test.ts` (50)
 - `063_DropUnusedV1Projections.ts` (15) — V2 never reads these copied V1 projections; pre-0.1.0 builds use state.sqlite, preserving rollback.
-- `064_CanonicalizeThreadPullRequestLinks.test.ts` (205)
-- `064_CanonicalizeThreadPullRequestLinks.ts` (87)
+- `064_CanonicalizeThreadPullRequestLinks.test.ts` (210)
+- `064_CanonicalizeThreadPullRequestLinks.ts` (90)
 - `065_CodexUsageNativeTurnIndex.ts` (15)
-- `066_RepairClientSettlementTimestamps.test.ts` (376)
+- `066_RepairClientSettlementTimestamps.test.ts` (380)
 - `066_RepairClientSettlementTimestamps.ts` (285) — Manual settles have the same shape; only the affected builds' dense sweeps qualify.
 - `067_WebhookDedupe.ts` (30)
 - `068_ShellStopRequestIndex.ts` (13)
@@ -172,7 +172,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `101_DelegatedTaskReadIndexes.ts` (23) — Finalizing a delegated task finds its tasks' runs and the child's wakes without reading the
 - `102_ThreadItemCounts.test.ts` (90)
 - `102_ThreadItemCounts.ts` (113) — One total per thread beside 085's per-run counts, so a shell read does not sum every run the
-- `103_IssueTrackerAdditionalScopes.test.ts` (41)
+- `103_IssueTrackerAdditionalScopes.test.ts` (42)
 - `103_IssueTrackerAdditionalScopes.ts` (10)
 - `104_ProjectionProjectsTrackedFolders.ts` (16) — Earlier builds of this change shipped the column under another migration id.
 - `105_TaskFolders.ts` (22) — Keyed by folder: subagents, forks and reused worktrees share one path across threads.
@@ -255,8 +255,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `176_WorkflowStepThreadIndexes.ts` (52) — Rebuilds 138's active shell index and 160's project settled index with $.lineage.workflowStep,
 - `177_ProviderAutoUpdateReleases.ts` (15)
 - `178_ScheduledTaskCreatedFrom.ts` (9) — The thread whose agent scheduled a task.
-- `legacyThreadPullRequestKey.ts` (110) — Frozen for migrations 050 and 064: the change request URL parsing and key normalization they
-  FrozenLink L8-13 · canonicalRepositoryKey L15-25 · isHostOf L27-29 · claim L31-37 · parseChangeRequestUrl L39-72 · normalizeThreadPullRequestKey L74-86 · legacyThreadPullRequestKey L88-109
+- `179_ContextHandoffWindowIndex.ts` (23) — Stored handoffs reach megabytes each. This holds the small record a thread window sends, so an
+- `180_ScopedMessageSearchThreadTriggers.ts` (10)
+- `181_RefreshEscapeSearchText.ts` (42) — Index rebuilds reuse search_text. Also revisit stored quotes: they can sit beside
+- `182_WorkflowStepMessage.ts` (9) — The message an agent step is about to send, known before the turn it starts.
+- `183_DeletedThreadCleanupClaims.ts` (33) — EffectOutbox.enqueue marks the cleanup of deleted threads, so a claim can find other work
+- `184_LatestAuthoredMessageIndex.ts` (17) — Keep the predicate aligned with latestUserMessage(true) in ProjectionStore.
+- `185_FewerEventIndexWrites.ts` (18) — Thread reads use idx_orchestration_events_agent_stream_sequence, and pruning finds each
+- `186_ResumingMessageIndex.ts` (17) — Every settlement check reads when a person or an agent last wrote to the thread. Without this
+- `187_RunningNativeSubagentIndex.ts` (12)
+- `188_RefreshMultilineInlineCodeSearchText.ts` (40) — Read in table order. A text cursor preserves all 64 bits of SQLite's rowid.
+- `189_SharedSessionSubagentIndexes.ts` (20) — Commands look for a thread's subagents among all provider threads of a session it shares. With
+- `190_LaunchNotices.ts` (20) — Callers still owed a `notifyOnCompletion` message, so a restart keeps waiting for the launch.
+- `legacyThreadPullRequestKey.ts` (113) — Frozen for migrations 050 and 064: the change request URL parsing and key normalization they
+  FrozenLink L11-16 · canonicalRepositoryKey L18-28 · isHostOf L30-32 · claim L34-40 · parseChangeRequestUrl L42-75 · normalizeThreadPullRequestKey L77-89 · legacyThreadPullRequestKey L91-112
 
 ## apps/server/src/persistence/Migrations/OrchestrationV2/
 - `ApplicationEventSequenceIndexes.ts` (19)

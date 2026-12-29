@@ -6,23 +6,21 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/usage/
-- `UsageAccessDialog.browser.test.tsx` (64)
-- `UsageAccessDialog.tsx` (291)
-  UsageAccessPrompt L37-43 · useUsageAccessChoices L48-119 · UsageAccessChoices L121 · usePromptLabels L123-138 · UsageAccessRows L140-193 · UsageAccessTitle L195-197 · UsageAccessIntro L199-201 · UsageAccessActions L203-223 · UsageAccessQuestion L224-256 · UsageAccessDialog L257-290
-- `UsageAccessReads.tsx` (24) — What turning on usage access lets T3 Code read for this agent. Keep in step with its usage reader.
-  UsageAccessReads L5-23
-- `UsageLimits.tsx` (438)
-  barColor L60-65 · PaceIcon L67-88 · paceMarkStyles L89-110 · usePaceMark L111-122 · WindowBar L124-222 · LimitWindows L224-272 · useResetCredit L281-315 · ResetCreditDialog L316-349 · ResetCredits L351-396 · UsageLimitsSection L397-437
-- `UsageLimitsPooled.browser.test.tsx` (94)
-  claude L22-93
-- `UsageLimitsPooled.tsx` (951)
-  accountInitials L57-60 · accountHue L62-68 · AccountChip L70-83 · LimitPresentations L85-87 · pickerInitials L88-96 · AccountAvatar L98-126 · AccountName L128-148 · Row L150-157 · SegmentPopover L159-284 · SegmentPayload L285 · ActiveSegmentPopover L290-343 · PoolSegment L344-362 · RedeemableSegment L364-391 · SegmentTriggers L393-548 · LegendRow L550-616 · PoolBar L618-665 · PoolWindowCard L667-721 · ExternalUsageLink L723 · ExternalUsageMessage L725-734 · ManageUsageButton L736-750 · ExternalUsageInfo L751-779 · PoolSection L781-827 · UsageLimitsPooled L829-936 · LimitNotices L938-950
+- `UsageAccessDialog.browser.test.tsx` (67)
+- `UsageAccessDialog.tsx` (247)
+  useUsageAccessChoices L32-75 · UsageAccessChoices L77 · usePromptLabels L79-94 · UsageAccessRows L96-149 · UsageAccessTitle L151-153 · UsageAccessIntro L155-157 · UsageAccessActions L159-179 · UsageAccessQuestion L180-212 · UsageAccessDialog L213-246
+- `UsageLimits.tsx` (455)
+  barColor L60-65 · PaceIcon L67-88 · paceMarkStyles L89-110 · usePaceMark L111-122 · WindowBar L124-222 · LimitWindows L224-272 · useResetCredit L281-324 · ResetCreditDialog L325-358 · ResetCredits L360-413 · UsageLimitsSection L414-454
+- `UsageLimitsPooled.browser.test.tsx` (91)
+  claude L19-90
+- `UsageLimitsPooled.tsx` (973)
+  accountInitials L57-60 · accountHue L62-68 · AccountChip L70-83 · LimitPresentations L85-87 · pickerInitials L88-96 · AccountAvatar L98-126 · AccountName L128-148 · Row L150-157 · SegmentPopover L159-284 · SegmentPayload L285 · ActiveSegmentPopover L290-343 · PoolSegment L344-362 · RedeemableSegment L364-391 · SegmentTriggers L393-570 · LegendRow L572-638 · PoolBar L640-687 · PoolWindowCard L689-743 · ExternalUsageLink L745 · ExternalUsageMessage L747-756 · ManageUsageButton L758-772 · ExternalUsageInfo L773-801 · PoolSection L803-849 · UsageLimitsPooled L851-958 · LimitNotices L960-972
 - `UsageModelDialog.tsx` (182)
   UsageChartWindow L31-38 · UsageModelDialog L40-167 · SpeedPremium L169-181
-- `UsagePage.tsx` (1543)
-  isUsageMetric L124-126 · isUsageWindowDays L128-130 · usageLoading L134-152 · selectUsageModel L158-160 · UsageModelDialogHost L162-189 · UsagePage L191-627 · UsageOverview L629-1123 · ProviderMark L1125-1140 · figureClass L1142-1144 · Metric L1146-1165 · UsageCoverageNotice L1167-1209 · UsageEnvironmentFilter L1211-1393 · UsageProviderFilter L1395-1459 · UsageSkeleton L1461-1529 · MetricSkeletons L1531-1542
-- `UsagePriceOverrides.tsx` (704)
-  SaveAttempt L95-105 · UsagePriceOverrides L107-703
+- `UsagePage.tsx` (1544)
+  isUsageMetric L125-127 · isUsageWindowDays L129-131 · usageLoading L135-153 · selectUsageModel L159-161 · UsageModelDialogHost L163-190 · UsagePage L192-628 · UsageOverview L630-1124 · ProviderMark L1126-1141 · figureClass L1143-1145 · Metric L1147-1166 · UsageCoverageNotice L1168-1210 · UsageEnvironmentFilter L1212-1394 · UsageProviderFilter L1396-1460 · UsageSkeleton L1462-1530 · MetricSkeletons L1532-1543
+- `UsagePriceOverrides.tsx` (706)
+  SaveAttempt L97-107 · UsagePriceOverrides L109-705
 - `UsageProviderChart.tsx` (595)
   UsageChartMetric L24 · UsageProviderChartProps L26-38 · DayColumn L40-46 · Point L48-51 · valueFor L53-61 · buildPeriodColumns L63-76 · monotoneTangents L78-116 · CurveSegment L118-123 · smoothCurve L125-143 · curvePath L145-153 · areaPath L155-157 · niceScale L159-178 · chartScale L182-195 · valueToY L197-199 · buildChart L201-232 · UsageChartTooltip L234-293 · UsageChartPlot L295-418 · UsageProviderChart L420-594
 - `UsageShareBar.tsx` (78)
@@ -38,9 +36,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `usagePriceTable.ts` (254)
   UsagePriceField L14 · UsagePriceDraft L16-26 · UsagePriceIssue L27-29 · isEmptyUsagePriceDraft L31-38 · modelPrice L40-42 · modelAlias L44-48 · usageAliasCell L49-60 · usagePriceCell L62-85 · usagePriceTableChanges L87-172 · usagePriceIssueMessage L173-208 · UsagePriceRowError L210-216 · usagePriceTableErrors L217-253
 - `usagePriceTargets.test.ts` (41)
-- `usagePriceTargets.ts` (80)
-  UsagePriceTarget L8-16 · UsagePriceChange L17-19 · UsagePriceWriteResult L21-25 · writeUsagePrices L26-79
-- `usageProviders.ts` (87)
-  UsageProviderPresentation L7-11 · PROVIDER_PRESENTATION L13-54 · PROVIDER_ORDER L56 · providersWithUsage L58-71 · rankProvidersByMetric L73-86
+- `usagePriceTargets.ts` (77) — `null` removes the model's custom price or mapping.
+  UsagePriceTarget L5-13 · UsagePriceChange L14-16 · UsagePriceWriteResult L18-22 · writeUsagePrices L23-76
+- `usageProviders.ts` (92)
+  UsageProviderPresentation L7-11 · PROVIDER_PRESENTATION L13-59 · PROVIDER_ORDER L61 · providersWithUsage L63-76 · rankProvidersByMetric L78-91
 - `usageShortcuts.ts` (42)
   UsageMetric L6 · METRIC_OPTIONS L7-11 · WINDOW_OPTIONS L13-18 · resolveUsageShortcut L20-41

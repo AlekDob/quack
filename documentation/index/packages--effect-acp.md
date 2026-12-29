@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/effect-acp/scripts/
-- `generate.ts` (645)
-  GenerateCommandError L19-22 · GeneratedPaths L24-33 · collectSchemaEntries L128-161 · schemaEntryCode L163-172 · isJsonArray L174-178 · mapSubschemas L184-207 · normalizeSchemaKeywords L209-356 · jsonTypesOf L358-372 · narrowsJsonTypes L373-381 · flattenCompositions L389-461 · generateSchemaOutput L463-504 · generateSchemas L556-621
+- `generate.ts` (649)
+  GenerateCommandError L23-26 · GeneratedPaths L28-37 · collectSchemaEntries L132-165 · schemaEntryCode L167-176 · isJsonArray L178-182 · mapSubschemas L188-211 · normalizeSchemaKeywords L213-360 · jsonTypesOf L362-376 · narrowsJsonTypes L377-385 · flattenCompositions L393-465 · generateSchemaOutput L467-508 · generateSchemas L560-625
 
 ## packages/effect-acp/src/_generated/
 - `meta.gen.ts` (41)
@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/effect-acp/src/
 - `agent.ts` (566)
   AcpAgentOptions L26-30 · AcpRequestHandler L32 · AcpAgent L34-161 · AcpCoreAgentRequestHandlers L163-194 · make L199-557 · layerStdio L559-565
-- `client.test.ts` (1485)
-  concatBytes L97-1438
+- `client.test.ts` (1486)
+  concatBytes L98-1439
 - `client.ts` (1472)
   AcpClientOptions L46-61 · AcpClientRaw L63-72 · AcpRequestHandler L74 · AcpClient L76-234 · AcpCoreRequestHandlers L236-276 · AcpNotificationHandlers L278-281 · BufferedNotificationHandler L283-286 · normalizeContentBlock L290-301 · normalizeToolCallContent L303-316 · normalizeToolCallUpdate L318-335 · normalizeConfigOption L337-366 · normalizeConfigOptions L368-375 · normalizeSessionUpdate L377-541 · normalizeV1SessionUpdate L543-585 · toV2McpServer L587-597 · toV2ResumeRequest L599-609 · toV2ForkRequest L611-617 · normalizeInitializeResponse L619-720 · toV2InitializeRequest L722-740 · toNegotiatingInitializeRequest L742-750 · isV2InitializeResponse L752-756 · normalizeV2SessionSetupResponse L758-770 · normalizePermissionRequest L772-799 · make L802-1459 · layerChildProcess L1461-1471
 - `compat.ts` (475)
@@ -43,3 +43,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/effect-acp/test/fixtures/
 - `acp-mock-peer.ts` (245)
+
+## packages/effect-acp/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

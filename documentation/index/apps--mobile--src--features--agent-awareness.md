@@ -19,12 +19,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `liveActivityPreferences.test.ts` (159)
 - `liveActivityPreferences.ts` (110)
   LiveActivityEnvironmentUpdateError L10-16 · setLiveActivityUpdatesEnabled L18-109
-- `notificationNavigation.test.ts` (221)
-  responseWithData L32-220
+- `notificationNavigation.test.ts` (256)
+  responseWithData L36-255
 - `notificationNavigation.ts` (57) — Called with the workspace pathname on every root navigation state change.
   setAgentNotificationPathname L13-22 · installAgentNotificationNavigation L23-56
 - `notificationPayload.ts` (119)
-  dataFromNotificationResponse L1-19 · identifierFromNotificationResponse L21-35 · encodeThreadDeepLink L37-49 · normalizeThreadDeepLink L51-74 · threadDeepLinkOnScreen L76-82 · extractAgentNotificationDeepLink L84-100 · routeAgentNotificationResponseOnce L102-118
+  dataFromNotificationResponse L3-21 · identifierFromNotificationResponse L23-37 · encodeThreadDeepLink L39-51 · normalizeThreadDeepLink L53-78 · threadDeepLinkOnScreen L79-82 · extractAgentNotificationDeepLink L84-100 · routeAgentNotificationResponseOnce L102-118
 - `notificationPermissions.ts` (91)
   NotificationPermissionResult L9-12 · NotificationPermissionReadError L14-27 · NotificationPermissionRequestError L29-42 · requestAgentNotificationPermission L44-90
 - `notificationResponseConsumer.ts` (59)

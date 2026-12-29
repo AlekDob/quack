@@ -15,11 +15,17 @@ export function resolveDesktopBaseDir(input: {
   readonly joinPath: JoinPath;
   readonly t3Home: Option.Option<string>;
 }): string {
-  return Option.getOrElse(normalizeConfiguredBaseDir(input.t3Home), () =>
-    // Own data dir, so it never shares ~/.t3 with an installed T3 Code.
-    // Quack: keeps the old ~/.astronave name so existing Astronave users keep their data.
-    input.joinPath(input.homeDirectory, ".astronave"),
-  );
+  const configured = normalizeConfiguredBaseDir(input.t3Home);
+  // Own data dir, so it never shares ~/.t3 with an installed T3 Code.
+  // Quack: keeps the old ~/.astronave name so existing Astronave users keep their data.
+  if (Option.isNone(configured)) return input.joinPath(input.homeDirectory, ".astronave");
+  const baseDir = configured.value;
+  // Same rule as the server's resolveBaseDir, or the two would keep their state in different folders.
+  if (baseDir === "~") return input.homeDirectory;
+  if (baseDir.startsWith("~/") || baseDir.startsWith("~\\")) {
+    return input.joinPath(input.homeDirectory, baseDir.slice(2));
+  }
+  return baseDir;
 }
 
 export function resolveDesktopStateDir(input: {

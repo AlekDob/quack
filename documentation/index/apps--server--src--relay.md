@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/relay/
-- `AgentAwarenessRelay.test.ts` (1282)
-  shell L51-94 · waitingChild L98-119
-- `AgentAwarenessRelay.ts` (1255)
-  AgentAwarenessRelay L62-72 · eventThreadId L74-76 · shouldPublishAgentAwarenessEvent L78-145 · makeAgentAwarenessPublishWorker L147-162 · agentAwarenessPublishIdentity L164-177 · hasLivePublishedState L182-188 · resolveAgentActivityPublishingStartupState L190-201 · isHeartbeatPhase L205-207 · isWaitingPhase L209-213 · waitIdentity L214-216 · sanitizeRelayAgentActivityState L229-241 · relayEnvironmentClient L243-245 · deliveryStats L247-284 · describeThreadShellForAwareness L310-326 · WaitingChild L328-331 · SubagentWait L333-335 · resolveAgentAwarenessRelayPublishSnapshot L340-399 · snoozedCompletion L400-410 · terminalWorkSinceStart L412-417 · resolveAgentAwarenessRelayActiveThreadIds L419-447 · AgentAwarenessSource L449-457 · makeWithSource L458-1247 · make L1248-1252 · layer L1254
+- `AgentAwarenessRelay.test.ts` (1328)
+  shell L53-96 · waitingChild L100-121
+- `AgentAwarenessRelay.ts` (1278)
+  AgentAwarenessRelay L61-71 · eventThreadId L73-75 · shouldPublishAgentAwarenessEvent L77-144 · makeAgentAwarenessPublishWorker L146-161 · agentAwarenessPublishIdentity L163-176 · hasLivePublishedState L181-187 · resolveAgentActivityPublishingStartupState L189-200 · isHeartbeatPhase L204-206 · isWaitingPhase L208-212 · waitIdentity L213-215 · sanitizeRelayAgentActivityState L228-240 · relayEnvironmentClient L242-244 · deliveryStats L246-283 · describeThreadShellForAwareness L309-325 · WaitingChild L327-330 · SubagentWait L332-334 · resolveAgentAwarenessRelayPublishSnapshot L344-403 · snoozedCompletion L404-414 · terminalWorkSinceStart L416-421 · resolveAgentAwarenessRelayActiveThreadIds L423-451 · AgentAwarenessSource L453-461 · makeWithSource L462-1270 · make L1271-1275 · layer L1277
 - `HeldHooksWaker.ts` (43)
   layer L22-42
 - `relayEnvironmentClient.ts` (16)

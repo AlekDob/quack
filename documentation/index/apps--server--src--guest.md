@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/guest/
-- `GuestShareService.test.ts` (1529)
-- `GuestShareService.ts` (928)
-  GuestShareAccessError L111-134 · SessionClaims L152 · GuestShareService L157-226 · SentReply L227-232 · layer L927
+- `GuestShareService.test.ts` (1542)
+- `GuestShareService.ts` (935)
+  GuestShareAccessError L114-137 · SessionClaims L155 · GuestShareService L160-229 · SentReply L230-235 · layer L934
 - `guestAttachments.test.ts` (40) — Shown as a link, in code, or not at all: the guest sees no image, so none loads.
 - `guestAttachments.ts` (141) — A file from a guest's message request, saved by the multipart parser to a temporary path.
   GuestUpload L11-17 · InspectedGuestUpload L18-24 · GuestUploadRejection L26-28 · GuestAttachmentDraft L29-36 · GUEST_UPLOAD_HEADER_BYTES L37 · matchesImageSignature L52-53 · guestHostImageType L67-75 · repliesShowImage L76-92 · classifyGuestUploads L105-140
-- `guestView.ts` (39) — The thread's model as the owner's composer labels it, from the configured providers.
-  guestThreadModel L9-23 · guestShareView L24-38
-- `http.test.ts` (393)
-  readFirstThreadSseEventJson L146-392
-- `http.ts` (387)
-  layer L375-386
+- `guestView.ts` (36) — The thread's model as the owner's composer labels it, from the configured providers.
+  guestThreadModel L6-20 · guestShareView L21-35
+- `http.test.ts` (397)
+  readFirstThreadSseEventJson L150-396
+- `http.ts` (392)
+  layer L380-391

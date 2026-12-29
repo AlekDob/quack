@@ -10,36 +10,36 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   instanceDirectory L13-25 · CodexSampleUsageWriteError L36-46 · Sample L48-55 · CodexSampleUsage L57-60 · layer L128
 - `CodexUsageHistory.ts` (162)
   CodexUsageHistoryReadError L13-20 · CodexUsageHistoryRequest L25-29 · CodexUsageHistory L31-41 · layer L161
-- `UsageLimitSources.test.ts` (883)
-- `UsageLimitSources.ts` (481)
-  UsageLimitSources L64-74 · sourceLabel L76-89 · keepLastGoodReadings L90-121 · samePlainValue L123-150 · watchedUsageLimitSettings L152-162 · missingManagementKey L164-170 · make L174-417 · layer L419-423 · hubPoolResetAt L424-446 · UsageLimitResetFallback L448-456 · layerResetFallback L458-480
-- `UsageService.test.ts` (3964) — oxlint-disable effecttsgo/node-builtin-import -- the suite seeds and grows real
-  claudeLine L66-85 · claudeCopy L86-96 · seedOldTranscript L140-143 · checkScanDelta L145-150 · totalOutputTokens L320-322 · makeFakeCursor L327-365 · cursorSource L367-369
-- `UsageService.ts` (2700) — oxlint-disable-next-line effecttsgo/node-builtin-import -- A synchronous digest inside the pure usage summary 
-  TranscriptSource L130-138 · decodeSnapshot L168-184 · grokInstanceEnabled L195-204 · usageInstanceEnabled L206-212 · isLaterRead L214-216 · FileMeta L224-236 · getFileMeta L240-296 · sharedSessions L297-326 · UsageService L334-340 · make L342-2677 · computeUsageSummaryRevision L2681-2697 · layer L2699
-- `cliproxyApi.test.ts` (411)
-  RequestBody L46 · fixture L50-410
-- `cliproxyApi.ts` (645)
-  CliproxyHub L36-39 · parsePeriodBoundary L147-166 · grokUsageResponseToLimits L168-193 · AuthFile L246-247 · HubCall L248-251 · HubReading L252 · HubProvider L253-261 · makeCliproxyApi L426-644
+- `UsageLimitSources.test.ts` (885)
+- `UsageLimitSources.ts` (486)
+  UsageLimitSources L69-79 · sourceLabel L81-94 · keepLastGoodReadings L95-126 · samePlainValue L128-155 · watchedUsageLimitSettings L157-167 · missingManagementKey L169-175 · make L179-422 · layer L424-428 · hubPoolResetAt L429-451 · UsageLimitResetFallback L453-461 · layerResetFallback L463-485
+- `UsageService.test.ts` (4333) — oxlint-disable effecttsgo/node-builtin-import -- the suite seeds and grows real
+  claudeLine L72-91 · claudeCopy L92-102 · seedOldTranscript L146-149 · checkScanDelta L151-156 · totalOutputTokens L372-374 · makeFakeCursor L379-417 · cursorSource L419-421
+- `UsageService.ts` (2785) — oxlint-disable-next-line effecttsgo/node-builtin-import -- A synchronous digest inside the pure usage summary 
+  TranscriptSource L144-152 · decodeSnapshot L182-198 · grokInstanceEnabled L209-218 · usageInstanceEnabled L220-226 · isLaterRead L228-230 · FileMeta L238-250 · getFileMeta L254-311 · sharedSessions L312-341 · UsageService L349-356 · make L358-2762 · computeUsageSummaryRevision L2766-2782 · layer L2784
+- `cliproxyApi.test.ts` (413)
+  RequestBody L48 · fixture L52-412
+- `cliproxyApi.ts` (656)
+  CliproxyHub L34-37 · parsePeriodBoundary L145-164 · grokUsageResponseToLimits L166-191 · AuthFile L244-245 · HubCall L246-249 · HubReading L250 · HubProvider L251-259 · makeCliproxyApi L424-655
 - `grokTranscriptUsage.test.ts` (156)
 - `grokTranscriptUsage.ts` (200) — One check decides whether a cost was reported, so a turn's split cannot count a model both ways.
   GROK_COST_USD_TICKS_PER_DOLLAR L10-12 · validCostTicks L13-15 · grokCostTicksToUsd L17-19 · GrokUsageTotals L21-29 · readGrokUsageTotals L31-43 · grokTotalsToUsage L45-61 · parseGrokLine L63-71 · parseGrokRecord L73-185 · grokUsageFormat L187-199
-- `usageAggregation.test.ts` (252)
-  record L34-52 · aggregate L54-251
-- `usageAggregation.ts` (727) — oxlint-disable effecttsgo/global-date -- pure aggregation that formats record timestamps with Date and Intl; i
-  makeDayFormatter L16-95 · MutableBucket L101-115 · AggregateOptions L117-129 · usageTimestampFilter L131-145 · resolveModelAliases L147-174 · keepsUsageRecord L175-182 · canonicalModelFilter L194-204 · PreAggregatedDayBucket L206-223 · PreAggregatedFileRollup L225-229 · PreAggregateOptions L231-239 · preAggregateFileRecords L240-333 · makeUsageDayFormatter L335-337 · accumulateRecord L339-384 · AggregateResult L386-393 · mergeUsageCopies L394-438 · smallestGrokCopy L439-462 · Contribution L464-470 · UsageAggregator L471-716 · roundUsd L718-720 · resolveCostSource L722-726
+- `usageAggregation.test.ts` (268)
+  record L34-52 · aggregate L54-267
+- `usageAggregation.ts` (768) — oxlint-disable effecttsgo/global-date -- pure aggregation that formats record timestamps with Date and Intl; i
+  makeDayFormatter L16-95 · MutableBucket L101-116 · AggregateOptions L118-134 · usageTimestampFilter L136-150 · resolveModelAliases L152-179 · keepsUsageRecord L180-187 · canonicalModelFilter L199-209 · PreAggregatedDayBucket L211-228 · PreAggregatedFileRollup L230-234 · PreAggregateOptions L236-244 · preAggregateFileRecords L245-341 · makeUsageDayFormatter L343-345 · accumulateRecord L347-392 · AggregateResult L394-401 · mergeUsageCopies L402-446 · smallestGrokCopy L447-470 · Contribution L472-480 · UsageAggregator L481-757 · roundUsd L759-761 · resolveCostSource L763-767
 - `usagePricing.test.ts` (461)
 - `usagePricing.ts` (607) — Null when unpublished; cost estimation falls back to input pricing while savings stay unknown.
   TokenRates L10-18 · SpeedRates L20-25 · ContextTier L26-31 · ModelRate L32-35 · RateTable L37 · createOverrideRateTable L39-62 · LiteLlmEntry L64 · finiteNumber L66-70 · readTokenRates L71-111 · scaleTokenRates L113-122 · fastMultiplier L124-129 · readSpeedRates L131-141 · readContextTiers L147-165 · parseRateTable L180-216 · isFirstParty L218-221 · aliasChainEnd L223-241 · correctResellerNames L242-289 · addBareNames L290-311 · sameTokenRates L313-322 · sameSpeedRates L324-330 · sameModelRate L332-345 · sameRateTable L346-356 · mergeTokenRates L357-380 · mergeSpeedRates L381-395 · mergeContextTiers L397-412 · mergeAliasRate L414-418 · promptTokens L420-424 · ratesAt L425-436 · normalizeRateKey L438-440 · bareModelName L442-447 · +12 more
-- `usageScanCache.test.ts` (422)
-  record L17-35 · position L37-45 · cacheWith L47-421
-- `usageScanCache.ts` (521)
-  SCAN_CACHE_FILE_NAME L21-22 · LEGACY_SCAN_CACHE_FILE_NAMES_WITH_CHANGES L23-26 · LEGACY_SCAN_CACHE_FILE_NAMES L27-45 · CachedFile L49-59 · ScanCache L61 · SerializedRecord L63-79 · SerializedFile L81-94 · SerializedCache L96-103 · InternTables L105-110 · makeInternTables L112-114 · intern L116-123 · serializeFile L125-169 · makeScanCacheWriter L170-193 · PathRange L195 · rowCount L198-205 · scanCacheBase L206-259 · isRecordArray L261-263 · decodeScanCache L265-488 · makeStateValidators L490-504 · dedupeWithinFile L505-520
+- `usageScanCache.test.ts` (478)
+  record L19-37 · position L39-47 · cacheWith L49-477
+- `usageScanCache.ts` (648)
+  SCAN_CACHE_FILE_NAME L22-23 · LEGACY_SCAN_CACHE_FILE_NAMES_WITH_CHANGES L24-28 · LEGACY_SCAN_CACHE_FILE_NAMES L29-47 · CachedFile L51-63 · ScanCache L65 · singleSession L67-75 · shareClaudeRecords L76-113 · ownRecords L115-118 · CopyRange L120 · SerializedRecord L122-138 · SerializedFile L140-154 · SerializedCache L156-163 · InternTables L165-170 · makeInternTables L172-174 · intern L176-183 · serializeFile L185-263 · makeScanCacheWriter L264-290 · PathRange L292 · rowCount L295-302 · scanCacheBase L303-356 · isRecordArray L358-360 · decodeScanCache L362-615 · makeStateValidators L617-631 · dedupeWithinFile L632-647
 - `usageTestFormats.ts` (24)
   TEST_FORMATS L10-19 · TEST_FORMAT_MAP L21-23
 - `usageTranscriptReader.test.ts` (441) — oxlint-disable effecttsgo/node-builtin-import -- resume coverage writes, appends
   claudeLine L30-42 · codexMetaLine L44-50 · codexModelLine L52-58 · codexTierLine L60-66 · codexUsageLine L68-440
-- `usageTranscriptReader.ts` (645) — oxlint-disable effecttsgo/node-builtin-import -- node:fs buffer streaming over ~1.4 GB of transcripts is ~10x 
-  hashCacheDiscriminator L23-25 · TranscriptFile L27-33 · TranscriptParsePosition L34-41 · TranscriptParseResult L43-51 · GUARD_LENGTH L53 · selectUsageFields L63-73 · fnv1a L75-87 · listTranscriptFiles L88-190 · readDirectoryVolumeId L192-205 · DESKTOP_HOST_SCOPE_ENV L206-212 · onDiskNames L213-235 · physicalSourceIdOf L237-248 · readPhysicalSourceId L249-274 · guardMatches L276-293 · ZstdFrame L299-309 · readZstdFrames L310-354 · readZstdFrame L355-373 · decodeZstdChunks L374-390 · readChunks L391-399 · underscoreWords L412-422 · exactLineGate L424-437 · transcriptLineGate L438-462 · CompiledFormatHelpers L464-469 · formatHelpersFor L473-490 · readTranscriptRecords L491-644
+- `usageTranscriptReader.ts` (654) — oxlint-disable effecttsgo/node-builtin-import -- node:fs buffer streaming over ~1.4 GB of transcripts is ~10x 
+  hashCacheDiscriminator L23-25 · TranscriptFile L27-33 · TranscriptParsePosition L34-41 · TranscriptParseResult L43-51 · GUARD_LENGTH L53 · selectUsageFields L63-73 · fnv1a L75-87 · listTranscriptFiles L88-190 · readDirectoryVolumeId L192-205 · DESKTOP_HOST_SCOPE_ENV L206-212 · onDiskNames L213-235 · physicalSourceIdOf L237-248 · readPhysicalSourceId L249-274 · guardMatches L276-293 · ZstdFrame L299-309 · readZstdFrames L310-359 · readZstdFrame L360-378 · decodeZstdChunks L379-396 · readChunks L397-405 · underscoreWords L418-428 · exactLineGate L430-443 · transcriptLineGate L444-468 · CompiledFormatHelpers L470-475 · formatHelpersFor L479-496 · readTranscriptRecords L497-653
 - `usageTranscriptStreaming.test.ts` (212) — oxlint-disable effecttsgo/node-builtin-import -- exercise the real byte reader.
   scan L99-211

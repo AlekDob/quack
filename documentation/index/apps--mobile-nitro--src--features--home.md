@@ -6,24 +6,24 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/home/
-- `HomeScreen.tsx` (1908)
-  ShelfKind L206 · Rows L216-261 · measureChatRows L318-382 · threadRowCellType L387-392 · sameListItem L442-453 · useThreadListSearchMatches L465-542 · observeInbox L543-548 · HiddenInboxObserver L557-563 · HiddenInboxThreads L565-580 · useConnectionStatus L588-606 · HomeScreen L608-615 · ChatsStartupTrace L617-629 · ChatsContent L631-1907
-- `HostPressurePill.tsx` (477)
-  OpenThread L54-58 · Strained L60-67 · useNowMinuteMs L71-80 · HostPressurePill L90-260 · HideOption L262-271 · SingleMachineDetails L273-298 · MachinesDetails L300-346 · AgentRows L348-365 · HostPressureAgentRow L367-476
-- `PendingTaskRow.tsx` (310)
-  confirmDelete L31-71 · openPendingTask L73-108 · UnsentDivider L109-142 · PendingTaskRow L143-309
-- `ThreadArrangementSheet.tsx` (704)
-  Section L69 · Destination L70 · Row L72-79 · Drag L81-87 · ArrangementRow L96-135 · DragHandle L137-205 · ThreadArrangementSheet L206-703
+- `HomeScreen.tsx` (1971)
+  ShelfKind L211 · Rows L221-266 · measureChatRows L325-389 · threadRowCellType L394-399 · sameListItem L450-461 · useThreadListSearchMatches L473-550 · observeInbox L551-556 · HiddenInboxObserver L565-571 · HiddenInboxThreads L573-588 · useConnectionStatus L596-615 · HomeScreen L617-624 · ChatsStartupTrace L626-638 · ChatsContent L640-1970
+- `HostPressurePill.tsx` (480)
+  OpenThread L54-58 · Strained L60-67 · useNowMinuteMs L71-80 · HostPressurePill L90-263 · HideOption L265-274 · SingleMachineDetails L276-301 · MachinesDetails L303-349 · AgentRows L351-368 · HostPressureAgentRow L370-479
+- `PendingTaskRow.tsx` (307)
+  confirmDelete L32-72 · openPendingTask L74-109 · UnsentDivider L110-143 · PendingTaskRow L144-306
+- `ThreadArrangementSheet.tsx` (747)
+  Section L72 · Destination L73 · Row L75-82 · Drag L84-91 · ArrangementRow L100-139 · DragHandle L141-209 · ThreadArrangementSheet L210-746
 - `ThreadGroupEditSheet.tsx` (188)
   ThreadGroupTint L27-50 · ThreadGroupIcon L52-56 · ThreadGroupEditSheet L61-187
-- `ThreadListParts.tsx` (631)
-  SHELF_MIN_HEIGHT L43-45 · ShelfHeader L46-85 · ThreadGroupHeader L128-371 · ProjectFolderHeader L373-459 · ProjectFolderMoreRow L461-495 · ShowMoreRow L496-535 · ListEmptyCard L536-561 · HomeEmptyState L562-630
-- `ThreadListRow.tsx` (2254)
-  ThreadRowTone L305-313 · buildThemeRowStyles L315-353 · themeRowStyles L357-366 · ThreadRowContext L367-400 · threadRowContextsEqual L402-409 · ENVIRONMENT_MACHINE_SYMBOLS L411-419 · rowSnoozeMenu L434-458 · RowSnoozePresets L460 · StatusEntry L463-467 · preloadRowIcons L540-566 · StatusThread L568-571 · threadCardStatus L572-615 · Duration L617-637 · SearchMatchExcerpt L638-685 · RowMenuAction L687-693 · toMenuEntry L695-707 · filterMenu L709-711 · CardContext L713-727 · ThreadPrBadge L729-731 · ThreadCardLive L732-737 · ThreadCardProps L739-754 · threadCardProvider L756-775 · slimIssuesContent L780-800 · threadCardError L802-827 · threadCardLines L828-957 · renderStatusControl L959-1018 · defaultThreadCard L1019-1214 · ThreadGroupRail L1219-1247 · ThreadRowData L1249-1254 · threadRowsEqual L1256-1262 · +4 more
+- `ThreadListParts.tsx` (690)
+  SHELF_MIN_HEIGHT L52-54 · ShelfHeader L55-94 · ThreadGroupHeader L138-423 · ProjectFolderHeader L425-518 · ProjectFolderMoreRow L520-554 · ShowMoreRow L555-594 · ListEmptyCard L595-620 · HomeEmptyState L621-689
+- `ThreadListRow.tsx` (2261)
+  ThreadRowTone L316-324 · buildThemeRowStyles L326-364 · themeRowStyles L368-377 · ThreadRowContext L378-412 · threadRowContextsEqual L414-421 · rowSnoozeMenu L436-460 · RowSnoozePresets L462 · StatusEntry L465-469 · preloadRowIcons L542-568 · StatusThread L570-573 · threadCardStatus L574-617 · Duration L619-639 · SearchMatchExcerpt L640-687 · RowMenuAction L689-695 · toMenuEntry L697-709 · filterMenu L711-713 · CardContext L715-730 · ThreadPrBadge L732-734 · ThreadCardLive L735-740 · ThreadCardProps L742-757 · threadCardProvider L759-778 · slimIssuesContent L783-804 · threadCardError L806-831 · threadCardLines L832-964 · renderStatusControl L966-1025 · defaultThreadCard L1026-1221 · ThreadGroupRail L1226-1254 · ThreadRowData L1256-1261 · threadRowsEqual L1263-1269 · ThreadListRowView L1271-1945 · +3 more
 - `ThreadListSelectionBar.tsx` (483)
   ThreadListSelectionBar L24-482
-- `ThreadRowLines.tsx` (617)
-  makeLineLayout L41-51 · lineLayout L53-61 · TITLE_TEXT_LAYOUT L73-74 · searchTitleParts L131-137 · HighlightedTitle L138-163 · ThreadRowPrDisplay L166-171 · ThreadRowItemContent L173-210 · isTextItem L212-221 · WorktreeIcon L222-244 · renderThreadRowToken L245-472 · ThreadRowLines L473-616
+- `ThreadRowLines.tsx` (615)
+  makeLineLayout L35-45 · lineLayout L47-55 · TITLE_TEXT_LAYOUT L67-68 · searchTitleParts L125-131 · HighlightedTitle L132-157 · ThreadRowPrDisplay L160-165 · ThreadRowItemContent L167-205 · isTextItem L207-216 · WorktreeIcon L217-239 · renderThreadRowToken L240-469 · ThreadRowLines L470-614
 - `ThreadSearchRecents.tsx` (70) — What an open, empty search shows instead of the thread list: recent searches, newest first.
   ThreadSearchRecents L12-69
 - `agentThreadRowLayout.ts` (22) — Like the other clients, each agent set applies once; later edits in Settings win.
@@ -33,8 +33,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadDragGap.test.ts` (21)
 - `threadDragGap.ts` (13)
   threadDragGapOffset L1-12
-- `threadGroupActions.ts` (191)
-  Thread L28 · GroupChange L29 · liveThreads L31-33 · liveThread L35-41 · canChange L43-58 · setThreadGroups L59-92 · joinThreadGroup L94-99 · removeThreadFromGroup L101-108 · addThreadToNewGroup L109-133 · threadGroupDraft L135-137 · editThreadGroup L139-145 · ungroupThreadGroup L147-161 · runThreadGroupHeadingAction L162-190
+- `threadGroupActions.ts` (225)
+  Thread L32 · GroupChange L33 · liveThreads L35-37 · liveThread L39-45 · canChange L47-62 · setThreadGroups L63-96 · joinThreadGroup L98-103 · removeThreadFromGroup L105-112 · addThreadToNewGroup L113-137 · threadGroupDraft L139-141 · editThreadGroup L143-149 · ungroupThreadGroup L151-165 · runThreadGroupHeadingAction L166-194 · destinationTitle L196-200 · startNewThreadInGroup L202-207 · chooseNewThreadInGroup L208-224
 - `threadListActions.ts` (1640)
   Thread L48 · ListAction L49 · failureText L68-71 · configLoaded L73-77 · scopeDenied L78-84 · hasPermission L86-92 · checkPermission L93-99 · deduplicateLiveThreads L101-114 · liveThread L115-121 · executeAction L125-195 · runUndoPlan L197-268 · offerUndo L270-294 · offerBulkUndo L296-340 · archiveThread L342-344 · confirmDeleteThread L346-358 · settleThread L360-378 · unsettleThread L380-382 · chooseCustomSnooze L394-432 · snoozeThread L436-491 · unsnoozeThread L493-528 · pinThread L530-572 · unpinThread L574-606 · setThreadAutoSettle L608-639 · regenerateThreadTitle L643-681 · renameThread L683-710 · markThreadUnread L712-727 · turnThreadIntoProject L728-743 · acknowledgeWoke L744-756 · moveThread L757-885 · sendMoves L887-914 · +10 more
 - `threadPrBadge.ts` (65) — A thread row's pull request badge from its linked pull requests, as apps/mobile's

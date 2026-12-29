@@ -9,33 +9,33 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `WorkflowDefinitionEditor.logic.test.ts` (48)
 - `WorkflowDefinitionEditor.logic.ts` (36) — What a new version of the file on disk means for an editor holding `baseline`. A change that
   diskChange L7-18 · DiskChange L19-23 · staleAfterSave L24-27 · isSaveChord L28-35
-- `WorkflowDefinitionEditor.tsx` (601)
-  DefinitionEditor L37 · ProblemList L63-89 · Surface L91-359 · WorkflowDefinitionEditor L360-600
-- `WorkflowInbox.browser.test.tsx` (311)
-  desktop L186-191 · setup L196-310
-- `WorkflowInbox.tsx` (2292)
-  scrollReading L114-141 · FocusArea L155-174 · Answered L184-188 · WorkflowsScope L190-192 · WorkflowInbox L208-1435 · ItemGlyph L1437-1446 · InboxList L1447-1491 · InboxRowItem L1492-1575 · RunPhase L1577-1587 · RowAge L1589-1599 · InboxPreview L1601-1889 · RunContext L1890-1932 · LinkActions L1933-1959 · RunLayer L1960-1996 · LinkedViewer L1997-2091 · Evidence L2092-2126 · QueueClear L2128-2163 · Hint L2165-2182 · ShortcutLegend L2183-2291
-- `WorkflowReferences.tsx` (216)
-  Shown L23-28 · referenceGlyph L29-49 · WorkflowReferenceMark L51-56 · WorkflowReferenceChip L57-94 · useOpenReferencePage L106-158 · WorkflowReferencePanel L159-215
-- `WorkflowRunFeed.tsx` (2143)
-  WorkflowThreadTarget L101-106 · reportFailure L114-127 · useNowMs L128-132 · useRunNowMs L141-150 · RelativeLabel L152-155 · WorkflowChip L166-181 · WorkflowStateWord L190-208 · WorkflowRunFeed L243-717 · StepTone L719-721 · StepMark L742-821 · TimelineRow L822-948 · Rail L949-965 · BranchOut L966-981 · BranchBack L983-1009 · WorkflowTimeline L1010-1261 · WorkflowBeatRow L1272-1444 · FeedCard L1453-1474 · CardHead L1476-1503 · ResultLines L1505-1525 · Facts L1526-1543 · Note L1544-1559 · WorkflowQuickStepsCard L1561-1575 · WorkflowBeatCard L1577-1769 · WorkflowAgentCard L1771-1900 · WorkflowPauseCard L1902-1964 · DecisionLink L1965-1989 · WorkflowQuestionCard L1991-2142
+- `WorkflowDefinitionEditor.tsx` (602)
+  DefinitionEditor L38 · ProblemList L64-90 · Surface L92-360 · WorkflowDefinitionEditor L361-601
+- `WorkflowInbox.browser.test.tsx` (312)
+  desktop L187-192 · setup L197-311
+- `WorkflowInbox.tsx` (2291)
+  scrollReading L113-140 · FocusArea L154-173 · Answered L183-187 · WorkflowsScope L189-191 · WorkflowInbox L207-1434 · ItemGlyph L1436-1445 · InboxList L1446-1490 · InboxRowItem L1491-1574 · RunPhase L1576-1586 · RowAge L1588-1598 · InboxPreview L1600-1888 · RunContext L1889-1931 · LinkActions L1932-1958 · RunLayer L1959-1995 · LinkedViewer L1996-2090 · Evidence L2091-2125 · QueueClear L2127-2162 · Hint L2164-2181 · ShortcutLegend L2182-2290
+- `WorkflowReferences.tsx` (217)
+  Shown L24-29 · referenceGlyph L30-50 · WorkflowReferenceMark L52-57 · WorkflowReferenceChip L58-95 · useOpenReferencePage L107-159 · WorkflowReferencePanel L160-216
+- `WorkflowRunFeed.tsx` (2142)
+  WorkflowThreadTarget L100-105 · reportFailure L113-126 · useNowMs L127-131 · useRunNowMs L140-149 · RelativeLabel L151-154 · WorkflowChip L165-180 · WorkflowStateWord L189-207 · WorkflowRunFeed L242-716 · StepTone L718-720 · StepMark L741-820 · TimelineRow L821-947 · Rail L948-964 · BranchOut L965-980 · BranchBack L982-1008 · WorkflowTimeline L1009-1260 · WorkflowBeatRow L1271-1443 · FeedCard L1452-1473 · CardHead L1475-1502 · ResultLines L1504-1524 · Facts L1525-1542 · Note L1543-1558 · WorkflowQuickStepsCard L1560-1574 · WorkflowBeatCard L1576-1768 · WorkflowAgentCard L1770-1899 · WorkflowPauseCard L1901-1963 · DecisionLink L1964-1988 · WorkflowQuestionCard L1990-2141
 - `WorkflowRunProgress.tsx` (97) — Past this long without a change, a run that says it is working is worth a second look.
   WORKFLOW_TONE_TEXT L21-29 · WorkflowRunTrack L30-67 · useWorkflowRunPhase L68-96
 - `WorkflowRunsAbout.tsx` (52) — The workflow runs about `item` or that touched it on any connected server, on its own view.
   WorkflowRunsAbout L12-51
-- `WorkflowThreadPane.tsx` (106)
-  useOpenThreadPage L22-39 · WorkflowThreadPane L40-59 · ConnectedWorkflowThreadPane L61-105
+- `WorkflowThreadPane.tsx` (118)
+  useOpenThreadPage L25-42 · WorkflowThreadPane L43-62 · ConnectedWorkflowThreadPane L64-117
 - `WorkflowsEmpty.tsx` (27)
   WorkflowsEmpty L6-26
-- `WorkflowsPage.tsx` (454)
-  WorkflowsSearch L48-58 · WorkflowsPage L60-453
+- `WorkflowsPage.tsx` (466)
+  WorkflowsSearch L51-61 · WorkflowsPage L63-465
 - `useWorkflowEnvironmentIds.ts` (65)
   useWorkflowEnvironmentIds L50-57 · useWorkflowsStarting L58-60 · readWorkflowEnvironmentIds L62-64
 - `useWorkflowThreadOpen.ts` (32) — How this client opens an agent's thread on `environmentId` from a run on `viaEnvironmentId`:
   useWorkflowThreadOpen L14-31
 - `workflowInbox.logic.test.ts` (84)
-- `workflowInbox.logic.ts` (230)
-  WorkflowInboxAsk L20-32 · WorkflowInboxRow L33-40 · WorkflowInboxSort L49 · WorkflowInboxFilter L51-56 · workflowInboxRows L69-76 · workflowInboxRunRows L89-102 · workflowInboxRunList L119-129 · workflowInboxQueue L130-153 · workflowInboxNext L154-166 · workflowInboxStep L167-181 · WorkflowInboxLinks L182-186 · workflowInboxPrimaryLink L194-197 · workflowInboxLinks L199-229
+- `workflowInbox.logic.ts` (231)
+  WorkflowInboxAsk L21-33 · WorkflowInboxRow L34-41 · WorkflowInboxSort L50 · WorkflowInboxFilter L52-57 · workflowInboxRows L70-77 · workflowInboxRunRows L90-103 · workflowInboxRunList L120-130 · workflowInboxQueue L131-154 · workflowInboxNext L155-167 · workflowInboxStep L168-182 · WorkflowInboxLinks L183-187 · workflowInboxPrimaryLink L195-198 · workflowInboxLinks L200-230
 - `workflowPane.logic.test.ts` (31)
 - `workflowPane.logic.ts` (123) — What is open beside a run: agent transcripts and the things the run touched, one tab each. It
   WorkflowPaneTab L7-11 · WorkflowPaneState L13-19 · readTab L28-42 · readWorkflowPane L50-75 · activeWorkflowPaneIndex L76-79 · activeWorkflowPaneTab L81-83 · openWorkflowPaneTab L93-104 · closeWorkflowPaneTab L105-113 · toggleWorkflowPaneTab L114-122

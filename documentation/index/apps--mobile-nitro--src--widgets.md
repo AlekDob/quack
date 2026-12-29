@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/widgets/
 - `WidgetSyncCoordinator.tsx` (197)
   makeSnapshotAtom L50-59 · snapshotAtom L61-68 · installSubscriptionUsageRefresh L90-121 · widgetTheme L123-132 · WidgetSyncCoordinator L133-196
-- `addHomeWidget.ts` (33) — Places an agent-made widget on the Home Screen. Android asks the launcher to pin it already
-  addHomeWidgetToHomeScreen L14-32
+- `addHomeWidget.ts` (34) — Places an agent-made widget on the Home Screen. Android asks the launcher to pin it already
+  addHomeWidgetToHomeScreen L15-33
 - `agentActivityWidget.test.ts` (74)
   makeAggregate L9-73
 - `agentActivityWidget.ts` (45)
@@ -17,10 +17,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `agentActivityWidgetTimeline.ts` (172)
   AGENT_ACTIVITY_WIDGET_STALE_AFTER_MS L6 · AgentActivityPhase L8-15 · AgentActivityRowProps L17-27 · AgentActivityText L29-43 · AgentActivityProps L45-52 · AgentActivityWidgetSource L54-58 · countTable L60-66 · agentActivityText L67-126 · buildAgentActivityWidgetPayload L128-171
 - `homeWidgets.test.ts` (15)
-- `homeWidgets.ts` (154) — What the native Home Screen widget reads; see ios/ReactNitroWidgets/HomeWidget.swift.
-  HomeWidgetEntry L15-26 · HomeWidgetEntry L27-29 · HomeWidgetCache L30 · HomeWidgetCache L31 · EnvironmentHomeWidgets L33-38 · homeWidgetKey L40-42 · homeWidgetEntries L44-66 · mergeHomeWidgetCache L67-80 · homeWidgetText L82-89 · homeWidgetPayloadWidgets L91-97 · HomeWidgetEdits L98-110 · HomeWidgetEdits L111 · homeWidgetEditInput L113-130 · unsyncedHomeWidgetEdits L131-153
-- `homeWidgetsRuntime.ts` (205)
-  HomeWidgetSources L29-34 · isUnsupportedServer L35-42 · homeWidgetSourcesAtom L44-69 · loadCache L75-89 · publishHomeWidgets L92-120 · syncHomeWidgetEdits L136-150 · syncHomeWidgetEditsOnce L152-204
+- `homeWidgets.ts` (149) — What the native Home Screen widget reads; see ios/ReactNitroWidgets/HomeWidget.swift.
+  HomeWidgetEntry L10-21 · HomeWidgetEntry L22-24 · HomeWidgetCache L25 · HomeWidgetCache L26 · EnvironmentHomeWidgets L28-33 · homeWidgetKey L35-37 · homeWidgetEntries L39-61 · mergeHomeWidgetCache L62-75 · homeWidgetText L77-84 · homeWidgetPayloadWidgets L86-92 · HomeWidgetEdits L93-105 · HomeWidgetEdits L106 · homeWidgetEditInput L108-125 · unsyncedHomeWidgetEdits L126-148
+- `homeWidgetsRuntime.ts` (206)
+  HomeWidgetSources L30-35 · isUnsupportedServer L36-43 · homeWidgetSourcesAtom L45-70 · loadCache L76-90 · publishHomeWidgets L93-121 · syncHomeWidgetEdits L137-151 · syncHomeWidgetEditsOnce L153-205
 - `subscriptionUsageSnapshot.test.ts` (152)
   presentation L12-151
 - `subscriptionUsageSnapshot.ts` (365)

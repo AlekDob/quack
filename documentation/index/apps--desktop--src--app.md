@@ -6,18 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/app/
-- `CodexAuthCallback.test.ts` (133) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch -- Tests exercise the real native loopb
-  freePorts L9-23 · freePort L24-27 · request L28-39 · callback L40-132
+- `CodexAuthCallback.test.ts` (134) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch -- Tests exercise the real native loopb
+  freePorts L10-24 · freePort L25-28 · request L29-40 · callback L41-133
 - `CodexAuthCallback.ts` (6)
-- `DesktopApp.test.ts` (405)
-  StubbedDesktop L84-96
-- `DesktopApp.ts` (491)
-  DesktopBackendPortUnavailableError L66-77 · DesktopDevelopmentBackendPortRequiredError L79-92 · program L490
-- `DesktopAppActivation.test.ts` (109) — oxlint-disable effecttsgo/node-builtin-import -- This adapter test binds a real local socket or Windows named 
-  makeTarget L26-34 · request L36-44 · startOkServer L46-68 · exchange L70-108
+- `DesktopApp.test.ts` (466)
+  StubbedDesktop L89-102
+- `DesktopApp.ts` (511)
+  DesktopBackendPortUnavailableError L68-79 · DesktopDevelopmentBackendPortRequiredError L81-94 · program L510
+- `DesktopAppActivation.test.ts` (108) — oxlint-disable effecttsgo/node-builtin-import -- This adapter test binds a real local socket or Windows named 
+  makeTarget L25-33 · request L35-43 · startOkServer L45-67 · exchange L69-107
 - `DesktopAppActivation.ts` (420) — oxlint-disable effecttsgo/node-builtin-import -- Local socket ownership checks need lstat, an atomic rename, a
   DesktopAppActivationStartError L42-52 · RunningControlServer L54-57 · invalidResponse L59-67 · requestIdFromUnknown L69-80 · prepareUnixDirectory L82-96 · inodeAt L98-106 · closeServer L108-110 · startDesktopAppControlServer L112-305 · DesktopAppActivation L307-318 · make L319-417 · layer L419
-- `DesktopAppActivationBroker.test.ts` (38)
+- `DesktopAppActivationBroker.test.ts` (39)
 - `DesktopAppActivationBroker.ts` (146) — oxlint-disable effecttsgo/global-timers -- This protocol broker owns cancellable request deadlines outside the
   PendingActivation L9-14 · RendererSender L16 · failure L18-30 · DesktopAppActivationBroker L32-145
 - `DesktopAppIdentity.test.ts` (185)
@@ -26,7 +26,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopAppIdentity L23-32 · make L42-123 · layer L125
 - `DesktopAssets.ts` (144)
   DesktopIconPaths L10-14 · DesktopAssetProbeError L16-27 · DesktopAssets L29-37 · resolveSourceTreeIconPath L77-91 · make L123-141 · layer L143
-- `DesktopClerk.test.ts` (658) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch-in-effect -- Hosted handoff test uses a
+- `DesktopClerk.test.ts` (659) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch-in-effect -- Hosted handoff test uses a
 - `DesktopClerk.ts` (403)
   DesktopClerkBridgeInitializationError L35-46 · DesktopClerkBridgeCleanupError L48-59 · DesktopClerk L61-82 · resolveDesktopClerkFrontendApiHostname L84-95 · desktopClerkFrontendApiHostname L97-101 · createDesktopClerkBridge L110-122 · make L126-400 · layer L402
 - `DesktopCliCommand.test.ts` (455) — oxlint-disable-next-line effecttsgo/node-builtin-import -- runs the installed launcher like a terminal would.
@@ -38,19 +38,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopClockFormat.test.ts` (54)
 - `DesktopClockFormat.ts` (42) — GNOME keeps the 12h/24h choice apart from LC_TIME. Its schema default ('24h') is what GNOME's
   DesktopClockFormat L8-16 · readGnomeHourCycle L23-32 · layer L41
-- `DesktopConfig.ts` (71)
-  trimmedString L11-12 · DesktopConfig L36-67 · layerTest L69-70
-- `DesktopConnectionCatalogStore.test.ts` (327)
-  layerSafeStorageFor L32-54 · layerFor L56-93
+- `DesktopConfig.ts` (75) — The XDG spec ignores relative base directories; using one would follow the working directory.
+  trimmedString L11-14 · xdgBaseDirectory L15-16 · DesktopConfig L40-71 · layerTest L73-74
+- `DesktopConnectionCatalogStore.test.ts` (328)
+  layerSafeStorageFor L33-55 · layerFor L57-94
 - `DesktopConnectionCatalogStore.ts` (584) — oxlint-disable effecttsgo/node-builtin-import -- `node:crypto` names the backup of an undecryptable catalog by
   EncryptedConnectionCatalogDocument L37 · DesktopConnectionCatalogStoreWriteError L78-89 · DesktopConnectionCatalogStoreDecodeError L91-102 · DesktopConnectionCatalogStoreReadError L104-114 · DesktopConnectionCatalogStoreDocumentDecodeError L116-126 · DesktopConnectionCatalogStoreMigrationError L128-142 · DesktopConnectionCatalogStoreProtectionError L144-155 · DesktopConnectionCatalogStore L157-176 · decodeSecretBytes L178-192 · connectionId L277-279 · make L374-581 · layer L583
 - `DesktopCustomFrontend.test.ts` (96)
 - `DesktopCustomFrontend.ts` (215)
   Selection L19 · FrontendInput L20 · CustomFrontendSource L21 · DesktopCustomFrontend L23-35 · layer L214
-- `DesktopEarlyElectronStartup.test.ts` (116) — oxlint-disable effecttsgo/node-builtin-import -- tests use POSIX path joining to match the Linux startup bound
-- `DesktopEarlyElectronStartup.ts` (205)
-  EarlyDesktopSettingsInput L18-23 · EarlyLinuxElectronOptionsInput L25 · EarlyLinuxElectronOptions L27-31 · resolveLinuxDesktopEntryName L33-34 · resolveEarlyDesktopSettingsPath L51-69 · resolveEarlyLinuxPasswordStorePreference L71-81 · resolveLinuxDisableFeaturesSwitch L128-149 · resolveEarlyLinuxElectronOptions L151-166 · restoreEarlyLinuxDeviceScaleFactor L167-204
-- `DesktopEnvironment.test.ts` (76)
+- `DesktopEarlyElectronStartup.test.ts` (123) — oxlint-disable effecttsgo/node-builtin-import -- tests use POSIX path joining to match the Linux startup bound
+- `DesktopEarlyElectronStartup.ts` (212)
+  EarlyDesktopSettingsInput L18-23 · EarlyLinuxElectronOptionsInput L25 · EarlyLinuxElectronOptions L27-31 · resolveLinuxDesktopEntryName L33-34 · resolveEarlyDesktopSettingsPath L51-69 · resolveEarlyLinuxPasswordStorePreference L71-81 · resolveDisableFeaturesSwitch L133-156 · resolveEarlyLinuxElectronOptions L158-173 · restoreEarlyLinuxDeviceScaleFactor L174-211
+- `DesktopEnvironment.test.ts` (87)
 - `DesktopEnvironment.ts` (288)
   MakeDesktopEnvironmentInput L22-32 · DesktopEnvironment L34-90 · resolveDesktopAppStageLabel L94-103 · resolveDesktopAppBranding L105-115 · normalizeDesktopArch L117-121 · resolveDesktopRuntimeInfo L123-145 · layer L286-287
 - `DesktopExitChildren.test.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- Spawns a real process tree for /proc.
@@ -60,8 +60,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopLegacyLocalStorage L14-21 · layer L106
 - `DesktopLifecycle.test.ts` (338)
   layerElectronApp L22-60 · layerElectronWindow L68-82 · layerDesktopWindow L84-337
-- `DesktopLifecycle.ts` (384)
-  DesktopLifecycleRelaunchError L26-36 · DesktopLifecycleRuntimeServices L38-44 · DesktopLifecycleRegistrationServices L46-52 · DesktopLifecycle L53-71 · addScopedListener L73-95 · QuitState L110-117 · handleBeforeQuit L146-203 · quitFromSignal L205-230 · layer L381-383
+- `DesktopLifecycle.ts` (382)
+  DesktopLifecycleRelaunchError L26-36 · DesktopLifecycleRuntimeServices L38-44 · DesktopLifecycleRegistrationServices L46-52 · DesktopLifecycle L53-71 · addScopedListener L73-95 · QuitState L110-117 · handleBeforeQuit L146-203 · quitFromSignal L205-230 · layer L379-381
 - `DesktopLinuxUrlHandler.test.ts` (353)
   RecordedRegistration L17-25
 - `DesktopLinuxUrlHandler.ts` (479) — AppImage integrators choose the .desktop filename, so setDesktopName cannot identify it for protocol registrat
@@ -72,13 +72,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopNetworkCost L9-15 · layer L76
 - `DesktopObservability.test.ts` (299)
   ExportedRequest L73-77
-- `DesktopObservability.ts` (750)
-  RotatingLogFileWriter L46-49 · DesktopBackendOutputLogShape L51-60 · DesktopBackendOutputLogFactory L62-67 · DesktopLogAnnotations L71 · DesktopComponentLogger L73-85 · makeComponentLogger L87-103 · DesktopLogFileWriterConfigurationError L105-115 · DesktopLogFileWriterError L117-119 · BufferedBackendOutputChunk L144-148 · BackendOutputSession L150-157 · appendBoundedOutputChunk L159-236 · makeRotatingLogFileWriter L253-365 · layer L743-749
+- `DesktopObservability.ts` (752)
+  RotatingLogFileWriter L48-51 · DesktopBackendOutputLogShape L53-62 · DesktopBackendOutputLogFactory L64-69 · DesktopLogAnnotations L73 · DesktopComponentLogger L75-87 · makeComponentLogger L89-105 · DesktopLogFileWriterConfigurationError L107-117 · DesktopLogFileWriterError L119-121 · BufferedBackendOutputChunk L146-150 · BackendOutputSession L152-159 · appendBoundedOutputChunk L161-238 · makeRotatingLogFileWriter L255-367 · layer L745-751
 - `DesktopPreReadyFileSystem.ts` (66) — oxlint-disable effecttsgo/node-builtin-import -- Effect's Node FileSystem is async, and pre-ready startup must
   make L36-63 · layer L65
-- `DesktopPreReadyPlatform.test.ts` (222)
-- `DesktopPreReadyPlatform.ts` (244) — oxlint-disable effecttsgo/node-builtin-import -- pre-ready Electron setup reads settings, prepares the Linux d
-  DesktopPreReadyCommandLineReader L27-30 · readCommandLineSwitchValue L32-45 · keepAliveAfterLastGpuFallback L46-54 · resolveEarlyLinuxElectronOptionsFromProcess L56-64 · DesktopPreReadyElectronOptions L66-72 · make L84-239 · layer L240-243
+- `DesktopPreReadyPlatform.test.ts` (243)
+- `DesktopPreReadyPlatform.ts` (284) — oxlint-disable effecttsgo/node-builtin-import -- pre-ready Electron setup reads settings, prepares the Linux d
+  DesktopPreReadyCommandLineReader L29-32 · readCommandLineSwitchValue L34-47 · keepAliveAfterLastGpuFallback L48-59 · watchForWaylandWithoutOutputs L60-78 · resolveEarlyLinuxElectronOptionsFromProcess L80-88 · DesktopPreReadyElectronOptions L90-96 · make L108-265 · layer L266-272 · layerWaylandOutputWatch L273-283
 - `DesktopPrimaryPaste.test.ts` (76)
 - `DesktopPrimaryPaste.ts` (51) — Chrome applies gtk-enable-primary-paste from chrome/, which Electron does not include.
   DesktopPrimaryPaste L8-18 · readGtkPrimaryPasteEnabled L30-40 · layer L50
@@ -87,18 +87,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopStartupRecovery.test.ts` (187)
 - `DesktopStartupRecovery.ts` (364)
   StartupRecoveryOffer L33-38 · StartupRecoveryAction L41-43 · isRecoveryUpdate L44-49 · resolveStartupRecoveryOffer L51-77 · describeOffer L82-116 · buildStartupRecoveryHtml L118-145 · listen L146-363
-- `DesktopState.ts` (40) — Startup health of the primary local backend, read by the startup recovery window.
-  PrimaryBackendStartup L11-14 · DesktopState L16-28 · layer L39
+- `DesktopState.ts` (46) — Startup health of the primary local backend, read by the startup recovery window.
+  PrimaryBackendStartup L11-14 · DesktopState L16-32 · layer L45
 - `DesktopStatePaths.ts` (35)
   JoinPath L3 · normalizeConfiguredBaseDir L5-11 · resolveDesktopBaseDir L13-23 · resolveDesktopStateDir L25-34
 - `DesktopUserData.test.ts` (93)
 - `DesktopUserData.ts` (143)
   DesktopUserDataInitializationError L7-32 · resolveUserDataPath L34-102 · clearStaleGpuCaches L114-142
+- `DesktopWaylandOutputWorker.ts` (74) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers -- Runs on its own thread while Chromi
+  DesktopWaylandOutputWorkerData L10-15 · report L26-32 · leaveWayland L34-56
 - `DesktopWebLinks.test.ts` (111)
 - `DesktopWebLinks.ts` (90)
   isWebLink L10-14 · isWebPageFile L16 · DesktopWebLinks L18-24 · layer L89
 - `chromiumLocalStorage.ts` (432) — Read without LevelDB's lock so another app can keep the profile open.
   LevelDbFormatError L14-16 · decodeLatin1 L29-31 · Reader L33-67 · crc32c L83-87 · decompressSnappy L94-139 · readLogRecords L140-190 · LiveFiles L192-196 · readManifest L198-246 · VersionedEntry L248-251 · EntryMap L253 · record L257-261 · readWriteBatch L263-279 · readBlock L281-292 · blockEntries L294-312 · readTable L314-336 · decodeChromiumString L337-343 · ChromiumLocalStorageReadError L345-355 · readChromiumLocalStorage L357-431
 - `stdioErrors.test.ts` (11)
-- `stdioErrors.ts` (14) — libuv has no name for EDQUOT, so Node reports it as code "UNKNOWN" with the raw errno.
-  handleStdioError L7-13
+- `stdioErrors.ts` (27) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Stream error listeners run outside the Effect runti
+  isRegularFile L8-17 · handleStdioError L18-26

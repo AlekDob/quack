@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/devices/
-- `DevicePreviewScreen.tsx` (463)
-  DevicePreviewInspectorProps L41-49 · DevicePreviewScreen L50-398 · OpenDevicePreview L400-462
+- `DevicePreviewScreen.tsx` (462)
+  DevicePreviewInspectorProps L40-48 · DevicePreviewScreen L49-397 · OpenDevicePreview L399-461
 - `DeviceStreamWebView.tsx` (260)
   streamDetailText L22-33 · DeviceStreamRef L35-40 · NativeStreamBridge L42-46 · DeviceStreamWebView L48-102 · DeviceStreamDocumentView L104-259
 - `deviceStream.generated.d.ts` (4) — `vp run preview-stream` writes deviceStream.generated.ts (git-ignored) beside this file.
@@ -17,6 +17,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `shakeDetector.test.ts` (47) — Cooldown suppresses immediate subsequent jolts
 - `shakeDetector.ts` (45) — Acceleration per axis in g, gravity included.
   AccelerationSample L1-7 · createShakeDetector L9-44
-- `threadDevicePreviews.test.ts` (35)
-- `threadDevicePreviews.ts` (30) — Host identity is part of the selection because Android serials repeat across hosts.
-  threadDevicePreviews L4-20 · ThreadDevicePreview L22 · selectedThreadDevicePreview L24-29
+- `threadDevicePreviews.test.ts` (36)
+- `threadDevicePreviews.ts` (31) — Host identity is part of the selection because Android serials repeat across hosts.
+  threadDevicePreviews L5-21 · ThreadDevicePreview L23 · selectedThreadDevicePreview L25-30

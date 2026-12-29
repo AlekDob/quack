@@ -11,7 +11,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FetchCall L25
 - `remote.ts` (400)
   RemoteEnvironmentAuthError L28 · appendClientAnalyticsParams L62-129 · currentClientAnalyticsParams L130-142 · exchangeRemoteDpopAccessToken L144-173 · bootstrapRemoteBearerSession L175-200 · fetchRemoteSessionState L202-219 · issueWebSocketTicketWithFallback L229-243 · issueRemoteWebSocketTicket L245-268 · issueRemoteDpopWebSocketTicket L270-301 · rpcSocketUrl L303-309 · resolveDirectBearerWebSocketConnection L311-325 · resolveRemoteWebSocketConnectionUrl L327-354 · resolveRemoteDpopWebSocketConnectionUrl L355-399
-- `service.ts` (908)
-  AuthorizedRemoteEnvironment L58-66 · RemoteEnvironmentAuthorizationOptions L68-74 · AuthorizedRemoteHttpEnvironment L76-81 · RemoteEnvironmentAuthorization L83-142 · IssuedDpopToken L151-154 · mapDpopSocketError L159-166 · approvalPendingError L168-186 · layerWithOptions L906-907
+- `service.ts` (921)
+  AuthorizedRemoteEnvironment L54-62 · RemoteEnvironmentAuthorizationOptions L64-70 · AuthorizedRemoteHttpEnvironment L72-77 · RemoteEnvironmentAuthorization L79-138 · IssuedDpopToken L148-151 · mapDpopSocketError L156-163 · approvalPendingError L165-183 · layerWithOptions L919-920
 - `tokenStore.ts` (35)
   RemoteDpopAccessToken L10-20 · RemoteDpopAccessTokenStore L22-31 · make L33-34

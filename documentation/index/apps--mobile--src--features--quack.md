@@ -18,29 +18,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NotesPageUrl L10-15 · buildNotesPageUrl L16-25 · useNotesPageUrl L26-49
 
 ## apps/mobile/src/features/quack/paperi/
-- `PaperiStories.tsx` (136)
-  usePaperiOrder L25-38 · PaperiStories L39-55 · PaperiStoriesRow L57-101 · ChooseQuackServerRow L102-120 · StoriesSkeleton L121-135
+- `PaperiStories.tsx` (137)
+  usePaperiOrder L26-39 · PaperiStories L40-56 · PaperiStoriesRow L58-102 · ChooseQuackServerRow L103-121 · StoriesSkeleton L122-136
 - `PaperoAppearanceSection.tsx` (100) — The duck, a random pick, the name, and a strip of every duck to choose from.
   PaperoAppearanceSection L11-43 · DuckStrip L45-74 · PaperoInstructionsSection L76-99
 - `PaperoDuck.tsx` (73) — Copies of apps/web/src/duck/ducks: Metro bundles only literal requires, so each duck is listed.
   DUCK_IDS L44 · randomDuck L46-49 · paperoDuckId L50-54 · DuckImage L55-72
 - `PaperoMemorySection.tsx` (154)
   usePaperoMemory L26-31 · useMemoryActions L33-58 · PaperoMemorySection L60-97 · MemoryEntry L98-127 · MemoryAddField L129-153
-- `PaperoRemoveSection.tsx` (64)
-  PaperoRemoveSection L13-63
-- `PaperoRouteScreen.tsx` (121)
-  PaperoRouteParams L22-27 · PaperoRouteScreen L28-51 · SavedPapero L53-94 · PaperoModelSection L95-120
-- `PaperoStory.tsx` (127)
-  StoryAction L16 · PAPERO_STORY_SIZE L18-20 · usePaperoUnread L21-26 · useRenamePapero L27-51 · PaperoStory L52-126
-- `usePaperoAutosaveForm.ts` (71) — Runs before the caller's scheduling effects, so a scheduled save sees this render's form.
-  useAutosave L9-24 · useSyncedName L25-35 · usePaperoAutosaveForm L36-70
+- `PaperoRemoveSection.tsx` (65)
+  PaperoRemoveSection L14-64
+- `PaperoRouteScreen.tsx` (122)
+  PaperoRouteParams L23-28 · PaperoRouteScreen L29-52 · SavedPapero L54-95 · PaperoModelSection L96-121
+- `PaperoStory.tsx` (128)
+  StoryAction L17 · PAPERO_STORY_SIZE L19-21 · usePaperoUnread L22-27 · useRenamePapero L28-52 · PaperoStory L53-127
+- `usePaperoAutosaveForm.ts` (72) — Runs before the caller's scheduling effects, so a scheduled save sees this render's form.
+  useAutosave L10-25 · useSyncedName L26-36 · usePaperoAutosaveForm L37-71
 
 ## apps/mobile/src/features/quack/planner/
 - `PlannerRow.tsx` (70) — One line of the queue or of a day: a state button, the title, an optional detail and a menu.
   PlannerRow L12-49 · PlannerRowMenu L50-69
 - `PlannerWeek.tsx` (247)
   PlannerWeek L50-67 · WeekNav L69-101 · WeekDays L103-127 · DayHeader L128-161 · DayEntries L163-184 · EntryRow L185-219 · useEntryActions L221-246
-- `TaskQueue.tsx` (251)
-  TaskQueue L36-47 · LoadedQueue L49-68 · QueueHeader L70-93 · EmptyQueue L95-106 · useAddTask L107-119 · useRenameTask L121-138 · useDescribeTask L139-150 · OpenTaskRow L152-182 · useTaskActions L183-202 · FinishedTasks L203-233 · FinishedTaskRow L234-250
+- `TaskQueue.tsx` (252)
+  TaskQueue L37-48 · LoadedQueue L50-69 · QueueHeader L71-94 · EmptyQueue L96-107 · useAddTask L108-120 · useRenameTask L122-139 · useDescribeTask L140-151 · OpenTaskRow L153-183 · useTaskActions L184-203 · FinishedTasks L204-234 · FinishedTaskRow L235-251
 - `plannerData.ts` (111)
   WEEK_START_DAY L19 · useQuackTasks L21-26 · useQuackSchedule L28-35 · isFinished L37-39 · queueOf L40-49 · usePlannerWrites L50-70 · PlannerWrites L72-74 · formatDay L75-83 · useDayLabel L84-90 · dayMenuAction L95-106 · dayOfAction L108-110

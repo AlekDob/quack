@@ -6,22 +6,22 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/git/
-- `GitManager.test.ts` (6447) — large file, probably generated
-- `GitManager.ts` (5252)
-  GitActionProgressReporter L112-114 · GitRunStackedActionOptions L116-122 · GitLocalStatusOptions L124-127 · GitRemoteStatusOptions L129-133 · GitBranchPullRequest L135-141 · SourceControlTextGenerationSettings L143-149 · GitPushHooksUnapprovedError L150-164 · GitPullRequestNotOpenedError L165-184 · GitCreatePullRequestResult L188-201 · GitManager L203-328 · prLookupFailureTtl L353-357 · StripProgressContext L358 · GitActionProgressPayload L359 · GitActionProgressEmitter L360 · isNotGitRepositoryError L362-364 · RememberedPrLookupValue L366-372 · SharedPrLookupGitReads L373-381 · parseRemoteNames L388-395 · configuredFetchUrl L396-399 · OpenPrInfo L408-414 · PullRequestInfo L416-423 · ResolvedPullRequest L430-437 · PullRequestHeadRemoteInfo L439-443 · BranchHeadContext L445-456 · pullRequestRepositoryKey L458-465 · resolveHeadRepositoryNameWithOwner L466-470 · isPullRequestWorktreeLocalBranchName L471-473 · resolvePullRequestWorktreeLocalBranchName L477-505 · parseRepositoryNameWithOwnerFromRemoteUrl L507-520 · parseRepositoryOwnerLogin L522-532 · +29 more
-- `GitWorkflowService.test.ts` (190)
-- `GitWorkflowService.ts` (691)
-  GitWorkflowCheckoutOptions L38-41 · GitWorkflowService L43-177 · nonRepositoryLocalStatus L179-192 · nonRepositoryStatus L194-203 · nonRepositoryListRefs L205-213 · GitWorkflowManager L218-231 · make L660-663 · layer L665-670 · layerGitOnly L671-690
+- `GitManager.test.ts` (6520) — large file, probably generated
+- `GitManager.ts` (5342)
+  GitActionProgressReporter L112-114 · GitRunStackedActionOptions L116-122 · GitLocalStatusOptions L124-127 · GitRemoteStatusOptions L129-133 · GitBranchPullRequest L135-141 · SourceControlTextGenerationSettings L143-149 · GitPushHooksUnapprovedError L150-164 · GitPullRequestNotOpenedError L165-184 · GitCreatePullRequestResult L188-203 · GitManager L205-332 · prLookupFailureTtl L357-361 · StripProgressContext L362 · GitActionProgressPayload L363 · GitActionProgressEmitter L364 · isNotGitRepositoryError L366-368 · RememberedPrLookupValue L370-376 · SharedPrLookupGitReads L377-385 · parseRemoteNames L392-399 · configuredFetchUrl L400-403 · OpenPrInfo L412-418 · PullRequestInfo L420-427 · ResolvedPullRequest L434-441 · PullRequestHeadRemoteInfo L443-447 · BranchHeadContext L449-460 · pullRequestRepositoryKey L462-467 · resolveHeadRepositoryNameWithOwner L468-472 · isPullRequestWorktreeLocalBranchName L473-475 · resolvePullRequestWorktreeLocalBranchName L483-511 · parseRepositoryNameWithOwnerFromRemoteUrl L513-526 · parseRepositoryOwnerLogin L528-538 · +29 more
+- `GitWorkflowService.test.ts` (191)
+- `GitWorkflowService.ts` (693)
+  GitWorkflowCheckoutOptions L38-41 · GitWorkflowService L43-176 · nonRepositoryLocalStatus L178-191 · nonRepositoryStatus L193-202 · nonRepositoryListRefs L204-212 · GitWorkflowManager L217-231 · make L661-664 · layer L666-671 · layerGitOnly L672-692
 - `detachStackFrame.ts` (23) — Wrap a `Cache.get` so its lookup fiber inherits a materialized stack. The lazy
   detachStackFrame L17-22
-- `linkCreatedPullRequest.test.ts` (251)
-  prResult L59-61 · makeTestLayer L63-250
-- `linkCreatedPullRequest.ts` (118)
-  CreatedPullRequestKey L16-21 · isLinkable L23-28 · createdPullRequestKey L30-60 · linkCreatedPullRequest L61-117
+- `linkCreatedPullRequest.test.ts` (247)
+  prResult L55-57 · makeTestLayer L59-246
+- `linkCreatedPullRequest.ts` (115)
+  CreatedPullRequestKey L13-18 · isLinkable L20-25 · createdPullRequestKey L27-57 · linkCreatedPullRequest L58-114
 - `refreshPushedPullRequests.ts` (36)
   refreshPushedPullRequests L8-35
 - `remoteRefs.ts` (74)
   parseRemoteNamesInGitOrder L3-12 · parseRemoteNames L14-16 · parseRemoteRefWithRemoteNames L18-44 · extractBranchNameFromRemoteRef L46-73
-- `sharedCheckoutGuard.test.ts` (643)
-- `sharedCheckoutGuard.ts` (194)
-  CheckoutThread L17-20 · busyThreadsInCheckout L30-42 · describeBusyCheckout L44-53 · assertCheckoutIdle L58-193
+- `sharedCheckoutGuard.test.ts` (637)
+- `sharedCheckoutGuard.ts` (192)
+  CheckoutThread L15-18 · busyThreadsInCheckout L28-40 · describeBusyCheckout L42-51 · assertCheckoutIdle L56-191

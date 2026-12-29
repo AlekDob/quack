@@ -6,28 +6,28 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/telemetry/
-- `AnalyticsService.test.ts` (520)
-  SentBatch L45 · Harness L48-58
-- `AnalyticsService.ts` (660) — T3 ingest retains events and deduplicates retries by UUID.
-  SendingTier L44 · BufferedAnalyticsEvent L46-60 · AnalyticsErrorReport L61-68 · DeliveryState L70-78 · retryDelayMs L109-112 · AnalyticsService L150-200 · serverOsFromNodePlatform L202-217 · make L218-657 · layer L659
+- `AnalyticsService.test.ts` (518)
+  SentBatch L43 · Harness L46-56
+- `AnalyticsService.ts` (662) — T3 ingest retains events and deduplicates retries by UUID.
+  SendingTier L46 · BufferedAnalyticsEvent L48-62 · AnalyticsErrorReport L63-70 · DeliveryState L72-80 · retryDelayMs L111-114 · AnalyticsService L152-202 · serverOsFromNodePlatform L204-219 · make L220-659 · layer L661
 - `DelegatedTaskAnalytics.ts` (90) — Record one `mcp.delegated_task.finished` event per app-owned task reaching final status.
   SubagentEvent L19 · layer L89
-- `FeatureUsage.ts` (92)
-  FeatureUsage L3-6 · Payload L8 · commandFeatureUsage L79-87 · featureUsage L88-91
-- `HealthTelemetry.test.ts` (216)
-  Recorded L22-27
+- `FeatureUsage.ts` (94)
+  FeatureUsage L4-7 · Payload L9 · commandFeatureUsage L80-88 · featureUsage L89-93
+- `HealthTelemetry.test.ts` (217)
+  Recorded L23-28
 - `HealthTelemetry.ts` (292) — Full-only health events: a server update's result, a server or desktop window that died, and a
   HealthState L41 · TimerReading L47-55 · summarizeTimer L81-107 · HealthTelemetry L109-115 · layer L291
 - `Identify.test.ts` (62)
 - `Identify.ts` (164) — Who an install belongs to, from strongest to weakest. `connect` is the T3
   TelemetryOwnerSource L18 · TelemetryOwnerSource L19 · TelemetryOwner L21-25 · TelemetryIdentityReadError L27-37 · TelemetryAnonymousIdGenerationError L39-49 · TelemetryAnonymousIdPersistenceError L51-61 · TelemetryIdentityError L63-66 · isNotFoundError L68-70 · getTelemetryIdentity L139-149 · getServerOwners L150-163
-- `ProviderDimensions.test.ts` (223)
-- `ProviderDimensions.ts` (346)
-  ProviderDimensions L10-18 · providerDimensions L19-30 · claudePlan L77-87 · providerAuthKind L88-115 · modelLabel L116-122 · catalogSlug L124-150 · AgentThread L151-154 · Fields L156 · crossProvider L172-173 · MAX_REPORTED_DEPTH L183-188 · callerOrigin L189-202 · handoffSettings L203-254 · toolOutcome L262-288 · agentToolProperties L289-345
-- `ProviderUsageAnalytics.test.ts` (235)
-- `ProviderUsageAnalytics.ts` (489) — Provider token reporting: one `provider.turn.completed` per provider turn and one
-  ProviderTurnOrigin L42-49 · ProviderTurnSegment L50-53 · ProviderTurnAnalyticsContext L55-63 · ProviderTurnReport L65-75 · RunSettledReport L77-87 · Properties L89-90 · ModelLabeler L91 · selectedEffort L117-125 · selectedServiceTier L134-144 · modelObservation L145-160 · selectionProperties L162-177 · childKind L179-182 · counters L184-192 · providerTurnProperties L194-231 · requestKind L232-239 · sumOf L241-257 · combinedStatus L258-267 · RequestTurn L269-273 · RequestEntry L275-280 · RequestUsageLedger L289-404 · evictOldest L406-410 · ProviderTurnAnalytics L412-426 · layer L428-488
-- `eventProjection.ts` (390) — What each analytics event may carry at each tier. Every other property is dropped here, on the
-  TOOL_COUNT_FIELDS L11-18 · ToolCountField L19 · Check L23 · Fields L24 · EventSpec L26-37 · OPERATION_NAME L71 · ProjectedEvent L358-366 · projectEvent L367-389
+- `ProviderDimensions.test.ts` (220)
+- `ProviderDimensions.ts` (344) — Provider and catalog model for a model selection. Instance ids are
+  ProviderDimensions L8-16 · providerDimensions L17-28 · listsVendorModels L62-69 · claudePlan L75-85 · providerAuthKind L86-113 · modelLabel L114-122 · modelIdCandidates L123-126 · catalogSlug L128-148 · AgentThread L149-152 · Fields L154 · crossProvider L170-171 · MAX_REPORTED_DEPTH L181-186 · callerOrigin L187-200 · handoffSettings L201-252 · toolOutcome L260-286 · agentToolProperties L287-343
+- `ProviderUsageAnalytics.test.ts` (229)
+- `ProviderUsageAnalytics.ts` (488) — Provider token reporting: one `provider.turn.completed` per provider turn and one
+  ProviderTurnOrigin L41-48 · ProviderTurnSegment L49-52 · ProviderTurnAnalyticsContext L54-62 · ProviderTurnReport L64-74 · RunSettledReport L76-86 · Properties L88-89 · ModelLabeler L90 · selectedEffort L116-124 · selectedServiceTier L133-143 · modelObservation L144-159 · selectionProperties L161-176 · childKind L178-181 · counters L183-191 · providerTurnProperties L193-230 · requestKind L231-238 · sumOf L240-256 · combinedStatus L257-266 · RequestTurn L268-272 · RequestEntry L274-279 · RequestUsageLedger L288-403 · evictOldest L405-409 · ProviderTurnAnalytics L411-425 · layer L427-487
+- `eventProjection.ts` (391) — What each analytics event may carry at each tier. Every other property is dropped here, on the
+  TOOL_COUNT_FIELDS L12-19 · ToolCountField L20 · Check L24 · Fields L25 · EventSpec L27-38 · OPERATION_NAME L72 · ProjectedEvent L359-367 · projectEvent L368-390
 - `toolNames.ts` (67) — Provider tools that reach T3 Code as a generic tool call. A tool with its own kind, such as a
   TOOL_NAME_KEYS L44-50 · toolNameKey L51-57 · countToolNames L58-66

@@ -6,31 +6,37 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/composerEditor/
-- `attachmentInsertion.ts` (126)
-  captureComposerAttachmentInsertion L21-123 · ComposerAttachmentInsertion L125
-- `codeBlock.ts` (209)
-  leadingWhitespace L10-12 · outdentLine L14-19 · indentLines L21-26 · selectionInOneCodeBlock L28-31 · codeBlockRange L33-43 · indentedNewlineInCodeBlock L45-67 · defaultBlockAt L69-75 · exitCodeBlockOnTrailingBlankLines L77-101 · exitCodeBlockOnClosingFence L103-137 · indentCodeBlock L139-183 · convertCodeFenceOnEnter L184-208
+- `attachmentInsertion.ts` (128)
+  captureComposerAttachmentInsertion L21-125 · ComposerAttachmentInsertion L127
+- `codeBlock.ts` (222)
+  leadingWhitespace L11-13 · outdentLine L15-20 · indentLines L22-27 · selectionInOneCodeBlock L29-32 · codeBlockRange L34-46 · closedCodeBlockNode L47-56 · indentedNewlineInCodeBlock L58-80 · defaultBlockAt L82-88 · exitCodeBlockOnTrailingBlankLines L90-114 · exitCodeBlockOnClosingFence L116-150 · indentCodeBlock L152-196 · convertCodeFenceOnEnter L197-221
+- `codeFence.ts` (37) — Unlike `.`, `[^\n]` accepts the stored \r in CRLF lines.
+  parseOpeningFence L1-9 · isClosingFence L11-18 · composerCodeBlockRanges L19-36
 - `draftHistory.ts` (188)
   HistorySnapshot L16-19 · hasComposerHistory L21-23 · snapshotOf L25-30 · applySnapshotSelection L32-44 · rehydrateEditorState L45-124 · saveComposerDraftEditorState L126-145 · restoreComposerDraftEditorState L147-187
 - `draftHistoryCache.ts` (102)
   ComposerEditorMode L3 · CachedDraftPayloads L7-10 · CachedComposerDraftEntry L12-16 · draftHistoryByKey L18 · touchEntry L20-23 · markComposerDraftMounted L28-35 · evictOverflowEntries L37-44 · getOrCreateComposerDraftPayloads L46-66 · deleteEntry L68-73 · clearComposerDraftHistory L75-82 · forgetComposerDraftEditorState L83-88 · clearComposerDraftHistoryWhere L90-94 · clearAllComposerDraftHistory L96-101
-- `inlineContextReferences.ts` (152)
-  ComposerContextReference L10-14 · producerIdFromComposerContextId L16-22 · formatInlineContextReference L24-30 · collectInlineContextIds L32-36 · stripInlineContextReferences L38-40 · leadingBoundary L45-78 · inlineContextReferenceReplacement L80-92 · insertInlineContextReference L94-106 · appendInlineContextReference L108-113 · removeInlineContextReference L115-137 · ensureInlineContextReferences L139-151
-- `listContinuation.ts` (665) — Expanded caret offset after the edit is applied.
-  ComposerListEdit L3-9 · ListMarker L11-21 · ParsedListMarker L23-28 · parseListMarker L32-79 · contentColumn L80-86 · nextOrderedMarkerText L89-94 · nextMarkerText L96-107 · indentWidth L108-116 · renumberFollowingItems L118-233 · inlineTokenRanges L235-244 · isInsideInlineToken L246-251 · currentLine L253-258 · listMarkersAbove L260-279 · parentMarker L281-292 · nestedNumber L294-307 · listContinuationForEnter L309-368 · isValidRange L370-380 · lineStartFrom L381-390 · editSelectedLines L391-525 · listIndentForTab L527-535 · listOutdentForTab L537-545 · indentListLine L547-611 · outdentListLine L613-664
+- `inlineContextReferences.ts` (158)
+  ComposerContextReference L10-14 · producerIdFromComposerContextId L16-22 · formatInlineContextReference L24-30 · collectInlineContextIds L32-36 · stripInlineContextReferences L38-40 · leadingBoundary L45-82 · inlineContextReferenceReplacement L84-96 · insertInlineContextReference L98-110 · appendInlineContextReference L112-117 · removeInlineContextReference L119-143 · ensureInlineContextReferences L145-157
+- `listContinuation.ts` (670) — Expanded caret offset after the edit is applied.
+  ComposerListEdit L3-9 · ListMarker L11-21 · ParsedListMarker L23-28 · parseListMarker L32-79 · contentColumn L80-86 · nextOrderedMarkerText L89-94 · nextMarkerText L96-107 · indentWidth L108-116 · renumberFollowingItems L118-233 · inlineTokenRanges L235-244 · isInsideInlineToken L246-251 · currentLine L253-258 · listMarkersAbove L260-279 · parentMarker L281-292 · nestedNumber L294-307 · listContinuationForEnter L309-373 · isValidRange L375-385 · lineStartFrom L386-395 · editSelectedLines L396-530 · listIndentForTab L532-540 · listOutdentForTab L542-550 · indentListLine L552-616 · outdentListLine L618-669
 - `markdownMath.ts` (14) — Formulas come from the app's Markdown renderer (Words), which each app initializes itself.
   MathRanges L1-4 · installMarkdownMathRanges L7-9 · markdownMathRanges L11-13
 - `markdownSource.ts` (680)
   TextRange L43 · StyledRange L45-48 · collectStyledRanges L50-91 · revealsFaithfully L92-123 · touches L125-129 · sourceRegions L131-152 · withAdjacentDelimiters L153-175 · sameMarks L177-182 · forEachUnitRun L183-194 · regionUnits L196-199 · collapseRegion L201-218 · collapseMarkdownSource L219-237 · mapSelection L239-248 · collapseShownMarkdownSource L249-259 · mapRange L261-263 · stripAdjacentStyledWhitespace L265-315 · revealStyledText L316-361 · normalizeMarkdownSource L362-376 · normalizeDetached L377-392 · collapseRevealed L393-404 · rebaseEdit L405-417 · previewDecorations L435-479 · MarkdownSourceState L481-487 · markdownSourcePlugin L491-588 · collapseDetachedMarkdownSource L590-596 · ComposerMarkdownSourceExtension L631-679
-- `mentions.ts` (282)
-  ComposerPromptSegment L17-60 · ContextReferences L62 · rangeIncludesIndex L64-66 · pushTextSegment L68-76 · forEachPromptTextSlice L78-83 · forEachMentionMatch L85-105 · collectModelTokens L106-124 · withPastedSecretFiles L126-143 · collectComposerPromptInlineTokens L144-176 · splitPromptTextIntoComposerSegments L178-240 · selectionTouchesMentionBoundary L242-274 · splitPromptIntoComposerSegments L276-281
-- `richText.ts` (268) — A run of `text` from `start` to `end` that parses with `marks`.
-  RichTextMark L1 · RichTextSpan L3-6 · RICH_TEXT_DELIMITERS L8-15 · SourcePiece L16-20 · sameMarks L22-26 · flanksPunctuation L42-48 · literalUnderscoreRuns L49-81 · parseInlineMarkdownPieces L87-240 · parseInlineMarkdown L241-254 · MARKDOWN_SOURCE_MARK L255-260 · inlineMarkdownUnitMarks L261-267
-- `richTextDoc.ts` (2143)
-  SkillMeta L61 · IsKnownModel L63 · ChipResolver L65-68 · CodePair L88 · codePairCaretPlugin L94-180 · closesBacktickPair L181-194 · composedCodePair L195-219 · ComposerCodeExtension L220-257 · literalBackticksBefore L258-277 · touchesMarkdownSource L278-286 · markInputRuleOutsideCode L287-310 · surroundSelectionWithMark L314-355 · ComposerItalicExtension L356-360 · ComposerBoldExtension L362-366 · ComposerStrikeExtension L368-377 · withoutBlockChords L378-387 · ComposerTaskListExtension L391-397 · ComposerTaskItemExtension L400-413 · ComposerCodeBlockExtension L415-432 · unwrapCodeBlockAtStart L433-444 · codeBlockSource L446-474 · ComposerListExtensions L528-546 · isTrailingLineAfterRule L576-585 · ComposerBlockExtensions L596-600 · randomNodeKey L602-605 · TaskLinePrefix L607-612 · parseTaskPrefix L614-628 · parseOpeningFence L630-638 · isClosingFence L640-645 · ListLinePrefix L647-649 · +58 more
+- `mentions.ts` (277)
+  ComposerPromptSegment L18-61 · ContextReferences L63 · rangeIncludesIndex L65-67 · pushTextSegment L69-77 · forEachPromptTextSlice L79-84 · forEachMentionMatch L86-106 · collectModelTokens L107-124 · withPastedSecretFiles L126-141 · collectComposerPromptInlineTokens L142-171 · splitPromptTextIntoComposerSegments L173-235 · selectionTouchesMentionBoundary L237-269 · splitPromptIntoComposerSegments L271-276
+- `richText.ts` (271) — A line the composer draws as a divider.
+  RichTextMark L1-3 · RULE_LINE L4 · RichTextSpan L6-9 · RICH_TEXT_DELIMITERS L11-18 · SourcePiece L19-23 · sameMarks L25-29 · flanksPunctuation L45-51 · literalUnderscoreRuns L52-84 · parseInlineMarkdownPieces L90-243 · parseInlineMarkdown L244-257 · MARKDOWN_SOURCE_MARK L258-263 · inlineMarkdownUnitMarks L264-270
+- `richTextDoc.ts` (2207)
+  SkillMeta L63 · IsKnownModel L65 · ChipResolver L67-70 · CodePair L90 · codePairCaretPlugin L96-182 · closesBacktickPair L183-196 · composedCodePair L197-221 · ComposerCodeExtension L222-259 · literalBackticksBefore L260-279 · touchesMarkdownSource L280-288 · markInputRuleOutsideCode L289-312 · surroundSelectionWithMark L316-357 · ComposerItalicExtension L358-362 · ComposerBoldExtension L364-368 · ComposerStrikeExtension L370-379 · withoutBlockChords L380-389 · ComposerTaskListExtension L393-399 · ComposerTaskItemExtension L402-415 · ComposerCodeBlockExtension L417-434 · unwrapCodeBlockAtStart L435-446 · codeBlockSource L448-476 · ComposerListExtensions L530-548 · isTrailingLineAfterRule L578-587 · ComposerBlockExtensions L598-602 · randomNodeKey L604-607 · TaskLinePrefix L609-614 · parseTaskPrefix L616-630 · ListLinePrefix L632-634 · trackDiffHunk L636-655 · dropDiffHunkLines L656-679 · +58 more
 - `selection.ts` (16)
   ComposerSelectionRange L1-4 · didComposerSelectionChangeVisibly L6-15
 - `textDirection.ts` (91) — One entry per top-level block.
   ComposerTextDirections L8-16 · proseText L20-30 · blockDirection L32-46 · composerTextDirections L47-66 · caretLineDirection L68-70 · ComposerTextDirectionExtension L72-90
+- `triggerContinuation.test.ts` (118)
+  typeSequence L11-117
+- `triggerContinuation.ts` (179) — Null when only the active trigger's range is known, before the first tracked edit.
+  ComposerTriggerSnapshot L9-17 · clampCursor L20-23 · sameComposerTrigger L25-41 · resolveActiveComposerTrigger L42-64 · continueComposerTrigger L65-115 · finishedWords L116-118 · composerSearchQuery L120-125 · foldName L126-135 · settleComposerSearch L136-178
 - `undoGrouping.ts` (54) — Whole-draft rewrites make all edits adjacent; explicit boundaries keep change kinds separate.
   COMPOSER_UNDO_GROUP_DELAY L6 · ComposerChangeKind L8 · markAsClipboardEdit L14-16 · isPasteTransaction L18-22 · markAsCompositionReplace L23-25 · changeKindOf L27-43 · groupUndoByChangeKind L44-53

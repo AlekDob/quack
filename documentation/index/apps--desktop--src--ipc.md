@@ -9,14 +9,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopIpc.test.ts` (68)
 - `DesktopIpc.ts` (324)
   DesktopIpcInvokeEvent L10-13 · DesktopIpcSyncEvent L15-17 · DesktopIpcSenderGuard L19 · DesktopIpcHandleListener L21-24 · DesktopIpcSyncListener L26 · DesktopIpcMain L28-33 · DesktopIpcRegistrationError L35-46 · DesktopIpcUnregistrationError L48-59 · DesktopIpcUntrustedSenderError L61-68 · DesktopIpcMethod L70-73 · DesktopSyncIpcMethod L75-79 · DesktopIpc L81-93 · make L94-177 · layer L179-194 · layerTest L196-200 · DesktopIpcMethodRegistration L202-228 · makeIpcMethod L230-270 · DesktopSyncIpcMethodRegistration L272-289 · makeSyncIpcMethod L291-323
-- `DesktopIpcHandlers.ts` (213)
-  installDesktopIpcHandlers L105-212
+- `DesktopIpcHandlers.ts` (216)
+  installDesktopIpcHandlers L106-215
 - `SshOnboardingClaims.test.ts` (67)
   openRenderer L9-66
 - `SshOnboardingClaims.ts` (83)
   Renderer L4 · Claim L6-9 · watchDocument L13-37 · track L39-50 · finish L52-61 · save L63-82
-- `channels.ts` (169)
-  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · CONTEXT_MENU_CHANNEL L7 · OPEN_EXTERNAL_CHANNEL L8 · READ_MEDIA_CHANNEL L9 · TAKE_WSL_IMAGE_PASTE_CHANNEL L10 · WRITE_CLIPBOARD_PNG_CHANNEL L11 · OPEN_SYSTEM_SETTINGS_CHANNEL L12 · PROBE_REMOTE_EDITORS_CHANNEL L13 · MENU_ACTION_CHANNEL L14 · PASTE_AS_TEXT_CHANNEL L15 · REVEAL_WINDOW_CHANNEL L16 · ALLOW_THREAD_POPOUT_CHANNEL L17 · REVEAL_THREAD_POPOUT_CHANNEL L18 · SNAP_SHOT_EVENT_CHANNEL L19 · WEB_LINK_OPEN_CHANNEL L20 · WEB_LINK_READY_CHANNEL L21 · QUIT_SHORTCUT_CHANNEL L22 · SYSTEM_RESUME_CHANNEL L23 · TRACKPAD_SCROLL_BEGIN_CHANNEL L24 · TRACKPAD_SCROLL_END_CHANNEL L25 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L26 · WINDOW_FULLSCREEN_STATE_CHANNEL L27 · WINDOW_HIDDEN_STATE_CHANNEL L28 · SYNC_HTML_FULLSCREEN_CHANNEL L29 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L30 · +127 more
+- `channels.ts` (171)
+  PICK_FOLDER_CHANNEL L1 · TO_LOCAL_BACKEND_PATH_CHANNEL L2 · SET_NOTIFICATION_BADGE_CHANNEL L3 · PICK_PROJECT_FAVICON_CHANNEL L4 · PICK_THEME_FILES_CHANNEL L5 · SET_THEME_CHANNEL L6 · OPEN_EXTERNAL_CHANNEL L7 · READ_MEDIA_CHANNEL L8 · TAKE_WSL_IMAGE_PASTE_CHANNEL L9 · WRITE_CLIPBOARD_PNG_CHANNEL L10 · COPY_FILE_CHANNEL L11 · OPEN_SYSTEM_SETTINGS_CHANNEL L12 · PROBE_REMOTE_EDITORS_CHANNEL L13 · MENU_ACTION_CHANNEL L14 · PASTE_AS_TEXT_CHANNEL L15 · REVEAL_WINDOW_CHANNEL L16 · ALLOW_THREAD_POPOUT_CHANNEL L17 · REVEAL_THREAD_POPOUT_CHANNEL L18 · SNAP_SHOT_EVENT_CHANNEL L19 · WEB_LINK_OPEN_CHANNEL L20 · WEB_LINK_READY_CHANNEL L21 · QUIT_SHORTCUT_CHANNEL L22 · SYSTEM_RESUME_CHANNEL L23 · TRACKPAD_SCROLL_BEGIN_CHANNEL L24 · TRACKPAD_SCROLL_END_CHANNEL L25 · GET_WINDOW_FULLSCREEN_STATE_CHANNEL L26 · WINDOW_FULLSCREEN_STATE_CHANNEL L27 · WINDOW_HIDDEN_STATE_CHANNEL L28 · SYNC_HTML_FULLSCREEN_CHANNEL L29 · DESKTOP_APP_ACTIVATION_READY_CHANNEL L30 · +129 more
 
 ## apps/desktop/src/ipc/methods/
 - `appActivation.ts` (28)
@@ -25,10 +25,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   appleSpeechAvailable L12-19 · appleSpeechPrepare L21-28 · appleSpeechTranscribe L30-37
 - `cliCommand.ts` (44)
   getCliCommandState L9-16 · installCliCommand L18-25 · uninstallCliCommand L27-34 · addCliCommandToPath L36-43
-- `clientSettings.ts` (34)
-  getClientSettings L12-20 · setClientSettings L22-33
+- `clientSettings.ts` (37)
+  getClientSettings L13-21 · setClientSettings L23-36
 - `connectionCatalog.ts` (37)
   getConnectionCatalog L11-19 · setConnectionCatalog L21-36
+- `copyFile.ts` (194)
+  CopyFileError L22-25 · copyFile L122-184 · removeStaleCopies L185-193
+- `copyFilePaths.test.ts` (53) — oxlint-disable effecttsgo/node-builtin-import -- These functions run on Node's filesystem.
+- `copyFilePaths.ts` (47) — oxlint-disable effecttsgo/node-builtin-import -- Effect's realPath keeps the requested letter case.
+  copiedFileName L8-29 · hostFileOutsideState L30-46
 - `fileDrag.test.ts` (56)
 - `fileDrag.ts` (38)
   startFileDrag L13-37
@@ -41,8 +46,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `notificationBadge.ts` (72)
   applyNotificationBadge L20-42 · installNotificationBadge L44-71
 - `preview.test.ts` (123)
-- `preview.ts` (604)
-  installPreviewEventForwarding L54-78 · startRecording L268-287 · resolvePartitionScope L325-344 · listBrowserImportSources L432-440 · importBrowserCookies L442-462 · captureScreenshot L507-517 · methods L559-603
+- `preview.ts` (613)
+  installPreviewEventForwarding L57-81 · startRecording L276-295 · resolvePartitionScope L333-352 · listBrowserImportSources L440-448 · importBrowserCookies L450-470 · captureScreenshot L515-525 · methods L567-612
 - `providerAuth.ts` (55)
   receiveProviderAuthCallback L16-43 · cancelProviderAuthCallback L45-54
 - `serverExposure.ts` (70)
@@ -50,18 +55,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `snapShot.test.ts` (65)
 - `snapShot.ts` (242)
   SnapShotIpcUnauthorizedSenderError L27-34 · snapShotScreenFrame L50-61 · snapShotRelativeFrame L63-75 · getSnapShotState L77-84 · requestSnapShotPermissions L86-96 · setupSnapShot L98-106 · previewSnapShotConfig L108-134 · applySnapShotConfig L136-144 · checkSnapShotShortcut L146-154 · setSnapShotShortcutSuppressed L156-164 · listPendingSnapShots L166-174 · readSnapShot L176-184 · setSnapShotAnimationDestination L186-221 · dismissSnapShotAnimation L223-231 · acknowledgeSnapShot L233-241
-- `sshEnvironment.test.ts` (63)
-  jsonResponse L15-23 · layerHttpClient L25-62
-- `sshEnvironment.ts` (243)
-  DesktopSshEnvironmentRequestOperation L44 · DesktopSshEnvironmentRequestCause L46 · readSshHttpStatus L58-78 · DesktopSshEnvironmentRequestError L80-93 · discoverSshHosts L113-121 · resolveSshHost L123-131 · ensureSshEnvironment L133-164 · releaseSshTunnelClaim L166-174 · disconnectSshEnvironment L176-184 · fetchSshEnvironmentDescriptor L186-195 · bootstrapSshBearerSession L197-212 · fetchSshSessionState L214-229 · resolveSshPasswordPrompt L231-242
+- `sshEnvironment.test.ts` (65)
+  jsonResponse L17-25 · layerHttpClient L27-64
+- `sshEnvironment.ts` (244)
+  DesktopSshEnvironmentRequestOperation L45 · DesktopSshEnvironmentRequestCause L47 · readSshHttpStatus L59-79 · DesktopSshEnvironmentRequestError L81-94 · discoverSshHosts L114-122 · resolveSshHost L124-132 · ensureSshEnvironment L134-165 · releaseSshTunnelClaim L167-175 · disconnectSshEnvironment L177-185 · fetchSshEnvironmentDescriptor L187-196 · bootstrapSshBearerSession L198-213 · fetchSshSessionState L215-230 · resolveSshPasswordPrompt L232-243
 - `updates.ts` (69)
   getUpdateState L14-22 · setUpdateChannel L24-35 · downloadUpdate L37-45 · installUpdate L47-58 · checkForUpdate L60-68
 - `webLinks.ts` (17)
   setReady L8-16
 - `window.test.ts` (522)
-- `window.ts` (776)
-  toWebSocketBaseUrl L78-82 · getDatabaseMigrationProgress L84-92 · isCustomFrontend L94-100 · restoreBundledFrontend L102-109 · chooseCustomFrontend L111-123 · getAppBranding L125-138 · installRelayTelemetryEnabled L139-161 · getSystemLocale L163-174 · getPrimaryPasteEnabled L176-183 · getPreferredSystemLanguages L185-192 · getWindowFullscreenState L194-202 · getLocalEnvironmentBootstraps L204-258 · extractWslDistroFromEnvironmentId L260-266 · getLocalEnvironmentBearerToken L268-278 · pickFolder L310-370 · toLocalBackendPath L372-388 · pickProjectFavicon L390-414 · setTheme L416-424 · showContextMenu L426-446 · openExternal L448-456 · MediaReadError L461-466 · readMedia L467-530 · takeWslImagePaste L532-542 · writeClipboardPng L544-557 · openSystemSettings L559-576 · probeRemoteEditors L580-598 · pasteAsText L600-631 · revealWindow L633-649 · allowThreadPopout L651-658 · revealThreadPopout L660-667 · +4 more
+- `window.ts` (747)
+  toWebSocketBaseUrl L63-67 · getDatabaseMigrationProgress L69-77 · isCustomFrontend L79-85 · restoreBundledFrontend L87-94 · chooseCustomFrontend L96-108 · getAppBranding L110-123 · installRelayTelemetryEnabled L124-146 · getSystemLocale L148-159 · getPrimaryPasteEnabled L161-168 · getPreferredSystemLanguages L170-177 · getWindowFullscreenState L179-187 · getLocalEnvironmentBootstraps L189-243 · extractWslDistroFromEnvironmentId L245-251 · getLocalEnvironmentBearerToken L253-266 · pickFolder L297-357 · toLocalBackendPath L359-375 · pickProjectFavicon L377-401 · setTheme L403-411 · openExternal L413-421 · MediaReadError L426-431 · readMedia L432-495 · takeWslImagePaste L497-507 · writeClipboardPng L509-516 · openSystemSettings L518-535 · probeRemoteEditors L539-557 · pasteAsText L559-590 · revealWindow L592-608 · flushLocalStorage L610-620 · allowThreadPopout L622-629 · revealThreadPopout L631-638 · +4 more
 - `wsl.test.ts` (190)
   layerWslBackend L31-39 · layerLifecycle L41-52
-- `wsl.ts` (112)
-  getWslState L38-45 · setWslBackendEnabled L47-73 · setWslDistro L75-94 · setWslOnly L96-111
+- `wsl.ts` (111)
+  getWslState L38-45 · setWslBackendEnabled L47-72 · setWslDistro L74-93 · setWslOnly L95-110

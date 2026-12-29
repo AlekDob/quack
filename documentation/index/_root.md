@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `.coderabbit.config.ts` (160)
 - `.pnpmfile.cjs` (50) — Our forks ship as tarballs in apps/mobile/deps and apps/web/deps. A pnpm patch on one is a
   forkTarballPatches L9-49
-- `AGENTS.md` (160) — T3 Code
-  What makes T3 Code special? L7-9 · 1. Open at the core L11-13 · 2. Performance without compromise L15-17 · 3. Remote ready L19-21 · 4. Multi-surface L23-31 · A note from Theo L33-41 · Terminology L43-46 · The three ways to hurt yourself L48-52 · Hit every surface L54-67 · Dev servers and test data L69-77 · Verifying L79-84 · Evals L86-88 · Pull requests L90-98 · Documentation L100-109 · Plans and work artifacts L111-114 · Where code lives L116-123 · Internal docs by area L125-146 · Taste L148-159
+- `AGENTS.md` (161) — T3 Code
+  What makes T3 Code special? L7-9 · 1. Open at the core L11-13 · 2. Performance without compromise L15-17 · 3. Remote ready L19-21 · 4. Multi-surface L23-31 · A note from Theo L33-41 · Terminology L43-46 · The four ways to hurt yourself L48-53 · Hit every surface L55-68 · Dev servers and test data L70-78 · Verifying L80-85 · Evals L87-89 · Pull requests L91-99 · Documentation L101-110 · Plans and work artifacts L112-115 · Where code lives L117-124 · Internal docs by area L126-147 · Taste L149-160
 - `CLAUDE.md` (2)
 - `CONTRIBUTING.md` (148) — Contributing
   The best way to help L38-50 · Rules for a PR L52-58 · Fix a bug L60-78 · One problem per PR L80-85 · Show that it works L87-94 · Models we do not accept L96-105 · 3 open PRs per person L107-112 · Keep your PR mergeable L114-120 · Bans L122-131 · When your PR is closed L133-139 · Forks and branding L141-143 · Setup L145-147
@@ -22,6 +22,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   The model in one paragraph L14-22 · Principals L24-40 · A real finding crosses one of these L42-70 · Intended, not vulnerabilities L72-140 · Where enforcement lives L142-151 · How to audit and triage L153-187
 - `TRADEMARK.md` (39) — Trademark and Branding Policy
   Protected marks and brand assets L5-11 · Forks and derivative projects L13-19 · Prohibited uses and enforcement L21-25 · Official channels L27-34 · Contact L36-38
-- `vite.config.ts` (987)
-  lintIgnorePatterns L277-298 · untranslatedCopy L299-986
+- `vite.config.ts` (979)
+  lintIgnorePatterns L283-304 · untranslatedCopy L305-978
 - `vite.i18n-audit.config.ts` (14) — This counter needs an AST rule, not the full Effect-aware lint and type check.

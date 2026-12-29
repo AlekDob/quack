@@ -9,11 +9,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `McpAppModelContext.test.ts` (155)
 - `McpAppModelContext.ts` (185)
   MCP_APP_MODEL_CONTEXT_MAX_BYTES L10 · McpAppModelContextError L12-15 · McpAppModelContextEntry L17-24 · McpAppModelContext L26-43 · forProvider L44-65 · layer L67-172 · layerEmpty L174-184
-- `McpAppRequests.test.ts` (341)
-- `McpAppRequests.ts` (226)
-  McpAppRequests L30-46 · layer L225
+- `McpAppRequests.test.ts` (340)
+- `McpAppRequests.ts` (225)
+  McpAppRequests L29-45 · layer L224
 - `McpAppSnapshot.ts` (95)
   readMcpAppDocument L20-46 · snapshotMcpApp L48-94
-- `McpSignIn.test.ts` (1133)
-- `McpSignIn.ts` (889)
-  McpSignIn L59-102 · layer L888
+- `McpSignIn.test.ts` (1146)
+- `McpSignIn.ts` (895)
+  McpSignIn L63-108 · layer L894

@@ -15,3 +15,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `definition.test.ts` (29)
 - `definition.ts` (42) — Any value `op --account` accepts: shorthand, sign-in address, account ID, or user ID.
   OnePasswordAccount L11-18 · OnePasswordAccount L19 · OnePasswordSecretProviderConfig L21-23 · OnePasswordSecretProviderConfig L24-27 · definition L34-41
+
+## packages/secret-provider-onepassword/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

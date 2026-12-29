@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `client.ts` (27) — fx's client definition: settings form, label, and glyph.
   fxClient L12-26
 - `server.ts` (8) — fx's server entry: the driver the server registers.
-- `settings.ts` (38) — fx instance settings. Shared by the server driver and the client
-  FxSettings L15-36 · FxSettings L37
+- `settings.ts` (35) — fx instance settings. Shared by the server driver and the client
+  FxSettings L12-33 · FxSettings L34
 - `testing.ts` (12) — fx internals the server's replay tests and fixture recorder drive directly.
 
 ## packages/provider-fx/src/server/
@@ -18,15 +18,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `acpSupport.ts` (351)
   FX_ACP_CANCEL_BEHAVIOR L43-44 · FX_SESSION_META L45 · fxToolCallWasCancelled L78-103 · fxSessionModeForPolicy L104-121 · fxPermissionDisposition L122-141 · fxModeId L142-157 · withFxSessionMode L158-212 · parseFxModelSlug L213-219 · applyFxModelSelection L230-297 · applyFxEffortDefault L298-319 · FxAcpRuntimeInput L321-327 · makeFxAcpRuntime L329-350
 - `adapter.test.ts` (73)
-- `adapter.ts` (322)
-  fxSubagentOutcome L113-131 · extractFxSubagentUpdate L132-189 · FxAdapterOptions L191-209 · makeFxAcpAdapterFlavor L211-263 · makeFxAdapter L265-273 · FxAdapterDriverEnv L275-283 · makeFxAdapterDriver L285-321
-- `constants.ts` (97) — T3's slug for "Default": the model `fx status` reports, never an fx model id.
-  FX_DRIVER_KIND L9-10 · FX_DEFAULT_MODEL_SLUG L11 · FX_MODE_CONFIG_ID L12 · FX_EFFORT_CONFIG_ID L13 · FX_DEFAULT_EFFORT L14 · FX_DEFAULT_EFFORT_LEVELS L16 · fxEffortOptionDescriptor L34-50 · FX_SUPPORTED_RUNTIME_MODES L52-56 · FX_FULL_ACCESS_MODE_ID L57-59 · FxModelChoice L60-65 · fxModelSlug L66 · FxProviderCapabilities L68-96
+- `adapter.ts` (323)
+  fxSubagentOutcome L113-131 · extractFxSubagentUpdate L132-189 · FxAdapterOptions L191-209 · makeFxAcpAdapterFlavor L211-263 · makeFxAdapter L265-274 · FxAdapterDriverEnv L276-284 · makeFxAdapterDriver L286-322
+- `constants.ts` (95) — T3's slug for "Default": the model `fx status` reports, never an fx model id.
+  FX_DRIVER_KIND L7-8 · FX_DEFAULT_MODEL_SLUG L9 · FX_MODE_CONFIG_ID L10 · FX_EFFORT_CONFIG_ID L11 · FX_DEFAULT_EFFORT L12 · FX_DEFAULT_EFFORT_LEVELS L14 · fxEffortOptionDescriptor L32-48 · FX_SUPPORTED_RUNTIME_MODES L50-54 · FX_FULL_ACCESS_MODE_ID L55-57 · FxModelChoice L58-63 · fxModelSlug L64 · FxProviderCapabilities L66-94
 - `driver.ts` (218)
   FxDriverEnv L68-76 · FxDriver L78-217
-- `maintenance.test.ts` (265)
+- `maintenance.test.ts` (266)
 - `maintenance.ts` (84)
-  fetchLatestFxVersion L21-33 · makeFxMaintenance L34-83
+  fetchLatestFxVersion L22-33 · makeFxMaintenance L34-83
 - `skills.test.ts` (58) — fx 0.0.13 scans workspace roots from the workspace up to HOME, then
 - `skills.ts` (378) — Discovers fx skills for the `$` picker by scanning the SKILL.md folders fx
   SkillRoot L23-27 · decodeSkillFile L59-72 · concatBytes L74-83 · compareUtf8 L84-93 · recognizedValue L100-112 · parseSkillMetadata L113-197 · decodeBlockDescription L198-211 · validSkillName L212-227 · skillRoots L228-257 · discoverFxSkills L348-377
@@ -34,3 +34,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   processHandle L24-57 · MockOutput L70-72 · Invocation L74-85
 - `status.ts` (487)
   FxListedModel L67-74 · FxBackendProbe L75-88 · buildInitialFxProviderSnapshot L151-164 · fxAuth L272-278 · checkFxProviderStatus L357-470 · readFxDefaultChoice L471-486
+
+## packages/provider-fx/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

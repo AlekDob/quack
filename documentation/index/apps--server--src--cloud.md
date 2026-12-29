@@ -13,35 +13,35 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RecordedTokenRequest L29-32 · DeviceFlowServer L59-62
 - `CliTokenManager.ts` (652) — oxlint-disable effecttsgo/node-builtin-import -- The CLI loopback OAuth callback is a Node HTTP boundary.
   formatLoopbackAuthorizationPrompt L52-60 · LoopbackAuthorizationResult L62-64 · PersistedToken L131 · idTokenIdentity L183-195 · CloudCliCredentialRemovalError L197-204 · CloudCliCredentialRefreshError L206-225 · isCloudCliCredentialRefreshError L227 · CloudCliCredentialReadError L229-236 · CloudCliAuthorizationError L238-245 · CloudCliAuthorizationTimeoutError L247-254 · CloudCliAuthorizationDeniedError L256-263 · CloudCliTokenManagerError L265-272 · CloudCliTokenManagerError L273 · isCloudCliTokenManagerError L274 · CloudCliTokenManager L276-289 · stringToBytes L291-293 · bytesToString L295-297 · DeviceAuthorizationPrompt L382-387 · deviceAuthorizationLogin L440-473 · make L474-649 · layer L651
-- `CloudLink.lifecycle.test.ts` (965)
-- `CloudLink.test.ts` (476) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
-- `CloudLink.ts` (1934)
-  CLOUD_REPLAY_MARKER_PREFIXES L125-130 · CloudLinkRelayConfigInvalidError L140-156 · CloudLinkOriginInvalidError L158-167 · CloudLinkNotLinkedError L169-176 · CloudLinkAccountMismatchError L178-185 · CloudLinkAuthorizationMissingError L187-194 · CloudLinkProofRejectedError L198-205 · CloudLinkProofUnavailableError L207-214 · CloudLinkProofReplayedError L216-223 · CloudLinkTunnelSupersededError L225-232 · CloudLinkEndpointUnavailableError L234-246 · CloudLinkInternalError L270-285 · shouldRetryCloudLink L306-309 · bytesToString L320-322 · stringToBytes L324-326 · consumeCloudReplayGuards L328-346 · validateCloudMintPublicKey L348-357 · invalidRelayConfigField L359-369 · validateRelayConfigPayload L371-378 · normalizePemForSignedPayload L380-382 · ManagedTunnelRecoveryProofInput L384-395 · CloudLinkError L397-408 · CloudLinkBackgroundError L410-417 · ManagedTunnelRegistration L419-425 · CloudLink L427-547 · layer L1917-1925 · layerWithAwarenessCatchUp L1927-1933
-- `CloudMintKeys.test.ts` (553) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
-  Signal L206-209
-- `CloudMintKeys.ts` (567) — Relay tokens are verified with the environment's current mint key set: the key pinned at link
-  KeySet L84-88 · RefreshState L90-99 · RelayProof L119-122 · verifiedClaims L127-128 · CloudMintKeyStateInvalidError L130-133 · CloudMintKeys L136-162 · layer L566
-- `ConnectReachability.test.ts` (511)
-  ServedResponse L62-67 · Served L73
-- `ConnectReachability.ts` (662)
-  PUBLICATION_WAIT L47 · EndpointProbe L60-69 · ReachabilityFacts L70-76 · Unreachable L78 · exitNodeHint L80-86 · classifyReachability L87-220 · formatReachabilityFailure L221-231 · dnsLookupErrorCode L232-242 · networkUnreachable L244-255 · TcpConnector L277-281 · CheckedTunnel L286-289 · ConnectReachability L291-302 · layer L661
-- `HostEnrollment.test.ts` (229)
-  makeFakeRelay L28-71 · makeLayer L73-84
-- `HostEnrollment.ts` (448)
-  LocalHostRequestStatus L38-41 · LocalHostRequestStatus L42-44 · LocalHostRequest L45-53 · LocalHostRequest L54 · HostEnrollmentRefusedError L59-67 · HostEnrollmentUnavailableError L69-72 · isActiveHostRequestStatus L74-77 · isLinkedLocally L88-100 · withHostRequestLock L101-119 · readLocalHostRequest L121-129 · isCurrentHostRequest L149-152 · removeLocalHostRequestUnlocked L153-162 · updateHostRequestIfCurrent L163-187 · activateHostRequest L188-201 · cancelHostRequest L287-289 · hostReported L290-304 · createHostRequest L305-350 · stepHostEnrollment L351-407 · runHostEnrollment L417-447
-- `ManagedEndpointRuntime.test.ts` (1407)
-  makeHandle L130-1406
-- `ManagedEndpointRuntime.ts` (1326)
-  CloudManagedEndpointRuntimeStatus L34-58 · ConnectorFacts L59-67 · CloudManagedEndpointRecoveryRequest L69-75 · CloudManagedEndpointRuntime L77-102 · ActiveConnector L104-119 · RELAY_CLIENT_LOG_FILE L175-177 · needsPinnedRelayClient L178-185 · classifyRelayClientOutput L187-208 · isRejectedRelayClientTunnelOutput L209-218 · isQuicTimeoutOutput L219-223 · isQuicRegistrationTimeoutOutput L225-230 · isRetryableManagedEndpointRuntimeStatus L232-240 · runtimeConfigKey L242-249 · make L269-1323 · layer L1325
+- `CloudLink.lifecycle.test.ts` (996)
+- `CloudLink.test.ts` (479) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
+- `CloudLink.ts` (1948)
+  CLOUD_REPLAY_MARKER_PREFIXES L127-132 · CloudLinkRelayConfigInvalidError L142-158 · CloudLinkOriginInvalidError L160-169 · CloudLinkNotLinkedError L171-178 · CloudLinkAccountMismatchError L180-187 · CloudLinkAuthorizationMissingError L189-196 · CloudLinkProofRejectedError L200-207 · CloudLinkProofUnavailableError L209-216 · CloudLinkProofReplayedError L218-225 · CloudLinkTunnelSupersededError L227-234 · CloudLinkEndpointUnavailableError L236-248 · CloudLinkInternalError L272-287 · shouldRetryCloudLink L308-311 · bytesToString L322-324 · stringToBytes L326-328 · consumeCloudReplayGuards L330-348 · validateCloudMintPublicKey L350-359 · invalidRelayConfigField L361-371 · validateRelayConfigPayload L373-380 · normalizePemForSignedPayload L382-384 · ManagedTunnelRecoveryProofInput L386-401 · CloudLinkError L403-414 · CloudLinkBackgroundError L416-423 · ManagedTunnelRegistration L425-431 · CloudLink L433-554 · layer L1931-1939 · layerWithAwarenessCatchUp L1941-1947
+- `CloudMintKeys.test.ts` (556) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
+  Signal L209-212
+- `CloudMintKeys.ts` (569) — Relay tokens are verified with the environment's current mint key set: the key pinned at link
+  KeySet L86-90 · RefreshState L92-101 · RelayProof L121-124 · verifiedClaims L129-130 · CloudMintKeyStateInvalidError L132-135 · CloudMintKeys L138-164 · layer L568
+- `ConnectReachability.test.ts` (579)
+  ServedResponse L69-74 · Served L80
+- `ConnectReachability.ts` (766)
+  PUBLICATION_WAIT L53 · EndpointProbe L73-82 · ReachabilityFacts L83-91 · Unreachable L93 · exitNodeHint L95-101 · classifyReachability L102-243 · nextNotConnectedSince L244-259 · formatReachabilityFailure L260-270 · dnsLookupErrorCode L271-281 · networkUnreachable L283-294 · TcpConnector L316-320 · CheckedTunnel L325-328 · ConnectReachability L330-341 · layer L765
+- `HostEnrollment.test.ts` (230)
+  makeFakeRelay L29-72 · makeLayer L74-85
+- `HostEnrollment.ts` (450)
+  LocalHostRequestStatus L40-43 · LocalHostRequestStatus L44-46 · LocalHostRequest L47-55 · LocalHostRequest L56 · HostEnrollmentRefusedError L61-69 · HostEnrollmentUnavailableError L71-74 · isActiveHostRequestStatus L76-79 · isLinkedLocally L90-102 · withHostRequestLock L103-121 · readLocalHostRequest L123-131 · isCurrentHostRequest L151-154 · removeLocalHostRequestUnlocked L155-164 · updateHostRequestIfCurrent L165-189 · activateHostRequest L190-203 · cancelHostRequest L289-291 · hostReported L292-306 · createHostRequest L307-352 · stepHostEnrollment L353-409 · runHostEnrollment L419-449
+- `ManagedEndpointRuntime.test.ts` (1417)
+  makeHandle L132-1416
+- `ManagedEndpointRuntime.ts` (1358)
+  CloudManagedEndpointRuntimeStatus L35-59 · ConnectorFacts L60-70 · CloudManagedEndpointRecoveryRequest L72-82 · CloudManagedEndpointRuntime L84-112 · ActiveConnector L114-129 · RELAY_CLIENT_LOG_FILE L185-187 · needsPinnedRelayClient L188-195 · classifyRelayClientOutput L197-218 · isRejectedRelayClientTunnelOutput L219-228 · isQuicTimeoutOutput L229-233 · isQuicRegistrationTimeoutOutput L235-240 · isRetryableManagedEndpointRuntimeStatus L242-250 · runtimeConfigKey L252-259 · make L279-1355 · layer L1357
 - `RelayClientLedger.test.ts` (113) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real sleep process for the ledger to track and reap
 - `RelayClientLedger.ts` (259)
   ProcessIdentity L18 · RelayClientEntry L26 · RelayClientLedger L32-38 · ObservedProcess L45-51 · make L69-240 · layer L241-249 · layerTest L251-258
 - `alwaysOn.test.ts` (46) — A history that answered `answered[n]` slots in the day that ended `n` days before this slot.
 - `alwaysOn.ts` (89) — Not a secret. The secret store is the one file store both the check and the descriptor reach.
   UptimeHistory L18-23 · UptimeHistory L24 · recordUptime L29-43 · classifyAlwaysOn L44-57 · saveUptime L72-80 · readAlwaysOn L82-88
-- `bootService.test.ts` (1502)
-- `bootService.ts` (1966)
-  BOOT_SERVICE_UNIT_FILE L69-71 · BOOT_SERVICE_LAUNCHD_LABEL L72 · BOOT_SERVICE_PLIST_FILE L73 · BOOT_SERVICE_LOG_FILE L74-75 · escapeSystemdSpecifiers L81-83 · quoteSystemdValue L85-92 · BootServicePlan L95-106 · renderBootServiceUnit L111-154 · escapeXmlText L156-160 · renderLaunchAgentPlist L161-204 · renderBootServicePlist L206-234 · renderBootServiceTask L248-306 · BootServiceStep L308-319 · BootServiceHandoff L322-325 · BootServiceManager L327-340 · systemdManager L355-437 · launchdManager L439-503 · WindowsSession L505-513 · WindowsTaskSteps L514-522 · schtasksManager L526-582 · selectBootServiceManager L584-621 · launcherConsoleHostsOf L643-658 · bootServiceUnitPath L688-703 · BootServiceUnsupportedError L705-712 · BootServiceCommandError L714-729 · BootServiceInstallError L731-738 · BootServiceProblem L748 · formatBootServiceProblem L750-771 · BootServicePrerequisiteError L773-780 · BootServiceUpdatePendingError L782-792 · +10 more
+- `bootService.test.ts` (1539)
+- `bootService.ts` (2023)
+  BOOT_SERVICE_UNIT_FILE L70-72 · BOOT_SERVICE_LAUNCHD_LABEL L73 · BOOT_SERVICE_PLIST_FILE L74 · BOOT_SERVICE_LOG_FILE L75 · escapeSystemdSpecifiers L122-124 · quoteSystemdValue L126-133 · BootServicePlan L136-147 · renderBootServiceUnit L152-195 · escapeXmlText L197-201 · renderLaunchAgentPlist L202-245 · renderBootServicePlist L247-275 · renderBootServiceTask L289-347 · BootServiceStep L349-360 · BootServiceHandoff L363-366 · BootServiceManager L368-381 · installedBootServiceLogPath L397-409 · systemdManager L411-493 · launchdManager L495-559 · WindowsSession L561-569 · WindowsTaskSteps L570-578 · schtasksManager L582-638 · selectBootServiceManager L640-677 · launcherConsoleHostsOf L699-714 · bootServiceUnitPath L744-759 · BootServiceUnsupportedError L761-768 · BootServiceCommandError L770-785 · BootServiceInstallError L787-794 · BootServiceProblem L804 · formatBootServiceProblem L806-827 · BootServicePrerequisiteError L829-836 · +11 more
 - `cliAuthHtml.ts` (26)
   LoopbackAuthorizationStage L3-5 · resolveLoopbackAuthorizationStage L7-9 · renderLoopbackAuthorizationCompleteHtml L19-25
 - `config.ts` (105) — The newest relay mint key manifest this environment followed; see CloudMintKeys.ts.
@@ -51,41 +51,41 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   EnvironmentKeyPair L21 · bytesToString L27-29 · stringToBytes L31-33 · getOrCreateEnvironmentKeyPairFromSecretStore L83-117 · EnvironmentSigningKey L118-128 · layer L130-154
 - `hasCloudPublicConfig.ts` (33)
   readBuildTimeValue L7-9 · buildTimeRelayUrl L11-14 · buildTimeClerkPublishableKey L16-20 · buildTimeClerkCliOAuthClientId L22-26 · hasCloudPublicConfig L28-32
-- `http.test.ts` (322)
-  LinkProofTestApi L60-63
-- `http.ts` (180)
-  ConnectFailure L81-85 · layer L114-179
+- `http.test.ts` (323)
+  LinkProofTestApi L61-64
+- `http.ts` (184)
+  ConnectFailure L85-89 · layer L118-183
 - `linkChecks.ts` (103)
   normalizeHostname L12-17 · isLoopbackHostname L19-21 · endpointRequestPort L23-25 · parseManagedEndpointLocalOrigin L27-52 · isLoopbackEndpointOrigin L54-56 · isSupportedLinkProviderKind L58-63 · linkProofScopes L65-71 · hasExactScope L73-78 · hasBoundedCloudProofLifetime L80-90 · managedEndpointRuntimeConfigsMatch L92-102
 - `managedTunnelStartup.test.ts` (127)
-- `managedTunnelStartup.ts` (317) — Relinking revoked environments is the user's choice; startup takes no action.
-  ManagedTunnelRegistrationResult L14-19 · ManagedTunnelStartupAction L21-27 · managedTunnelStartupAction L29-43 · retryManagedTunnelRegistration L104-120 · retryDesiredLinkReconcile L121-133 · nextManagedTunnelRecoveryCooldown L154-167 · MANAGED_TUNNEL_FIRST_REGISTRATION_JITTER L168-174 · makeManagedTunnelRecovery L175-263 · watchManagedTunnelOrigin L280-316
-- `npmRelease.test.ts` (179)
+- `managedTunnelStartup.ts` (323) — Relinking revoked environments is the user's choice; startup takes no action.
+  ManagedTunnelRegistrationResult L14-19 · ManagedTunnelStartupAction L21-27 · managedTunnelStartupAction L29-43 · retryManagedTunnelRegistration L104-120 · retryDesiredLinkReconcile L121-133 · nextManagedTunnelRecoveryCooldown L154-167 · MANAGED_TUNNEL_FIRST_REGISTRATION_JITTER L168-174 · makeManagedTunnelRecovery L175-269 · watchManagedTunnelOrigin L286-322
+- `npmRelease.test.ts` (180)
 - `npmRelease.ts` (135)
   NpmRelease L32-39 · toRelease L41-57 · make L59-132 · layer L134
-- `pinnedRuntime.test.ts` (773) — oxlint-disable-next-line effecttsgo/node-builtin-import -- only Node can create the NTFS junction this test ne
-- `pinnedRuntime.ts` (1236)
-  PinnedRuntimePaths L54-58 · pinnedRuntimeCommand L60-65 · pinnedRuntimeVersionsDir L67-69 · pinnedRuntimePaths L71-83 · PinnedRuntimeInstallError L85-102 · PinnedRuntimePreflightBlockedError L104-114 · PinnedRuntimeProgress L116-120 · PinnedRuntimeInstallInput L122-141 · isUnpublishedRelease L561-566 · ensurePinnedRuntimeInstalled L702-703 · launcherOwnsVersionsDir L727-739 · pointServicePathAtRuntime L740-762 · resolveLauncherPath L763-795 · recordPinnedRuntimeLauncher L796-813 · isVersionExecutable L814-834 · windowsShimTarget L835-837 · generatedWindowsShimTarget L838-844 · posixLauncherScript L845-848 · readPosixLauncherTarget L849-868 · findPosixLaunchers L869-931 · findPosixLauncher L932-937 · writePosixLauncher L938-958 · prunePinnedRuntimes L1206-1235
+- `pinnedRuntime.test.ts` (791) — oxlint-disable-next-line effecttsgo/node-builtin-import -- only Node can create the NTFS junction this test ne
+- `pinnedRuntime.ts` (1242)
+  PinnedRuntimePaths L57-61 · pinnedRuntimeCommand L63-68 · pinnedRuntimeVersionsDir L70-72 · pinnedRuntimePaths L74-86 · PinnedRuntimeInstallError L88-105 · PinnedRuntimePreflightBlockedError L107-118 · PinnedRuntimeProgress L120-124 · PinnedRuntimeInstallInput L126-145 · isUnpublishedRelease L567-572 · ensurePinnedRuntimeInstalled L708-709 · launcherOwnsVersionsDir L733-745 · pointServicePathAtRuntime L746-768 · resolveLauncherPath L769-801 · recordPinnedRuntimeLauncher L802-819 · isVersionExecutable L820-840 · windowsShimTarget L841-843 · generatedWindowsShimTarget L844-850 · posixLauncherScript L851-854 · readPosixLauncherTarget L855-874 · findPosixLaunchers L875-937 · findPosixLauncher L938-943 · writePosixLauncher L944-964 · prunePinnedRuntimes L1212-1241
 - `publicConfig.test.ts` (27)
 - `publicConfig.ts` (209)
   validateRelayUrl L31-44 · normalizeSecureUrl L46-53 · resolveRelayClientTracingConfig L73-89 · makeRelayUrlConfig L91-96 · relayUrlConfig L98 · hostedAppUrlConfig L100-103 · agentApprovalAppUrlConfig L111-116 · validateHostedAppUrl L118-144 · makePublicValueConfig L146-151 · CloudCliOAuthConfig L153-160 · makeCloudCliOAuthConfig L162-204 · cloudCliOAuthConfig L206-208
-- `relayResponse.test.ts` (111)
-- `relayResponse.ts` (132) — Only unavailable is retryable. Descriptions expose relay explanations and trace IDs, never request details.
-  RelayRequestError L11-23 · relayRequestError L27-34 · relayFailureReason L36-40 · shouldRetryRelayRequest L42-45 · isRelayUnavailable L46-49 · parseRetryAfterMillis L51-59 · relayRetryAfterMillis L60-67 · recoveryHint L69-85 · filterRelayResponse L87-131
+- `relayResponse.test.ts` (112)
+- `relayResponse.ts` (133) — Only unavailable is retryable. Descriptions expose relay explanations and trace IDs, never request details.
+  RelayRequestError L11-23 · relayRequestError L27-34 · relayFailureReason L36-41 · shouldRetryRelayRequest L43-46 · isRelayUnavailable L47-50 · parseRetryAfterMillis L52-60 · relayRetryAfterMillis L61-68 · recoveryHint L70-86 · filterRelayResponse L88-132
 - `relayTracing.test.ts` (51)
-- `relayTracing.ts` (103)
-  allowedFor L24-33 · relayLayer L56-81 · layerHeadlessRelayClient L83-91 · layerServerRelayBroker L93-102
-- `selfUpdate.test.ts` (627)
-  HarnessOptions L33-47
-- `selfUpdate.ts` (396)
-  resolveServerSelfUpdateCapability L61-67 · ServerSelfUpdate L69-90 · pruneRuntimes L91-136 · trackSwitchBlockReason L137-152 · make L154-370 · layer L372-376 · updateProgressStream L377-395
-- `serviceLauncherClient.test.ts` (443) — oxlint-disable effecttsgo/node-builtin-import -- a directory junction needs no privilege on Windows.
-  FakeLauncherProcess L31-61
+- `relayTracing.ts` (104)
+  allowedFor L25-34 · relayLayer L57-82 · layerHeadlessRelayClient L84-92 · layerServerRelayBroker L94-103
+- `selfUpdate.test.ts` (730)
+  HarnessOptions L36-55
+- `selfUpdate.ts` (433)
+  resolveServerSelfUpdateCapability L63-69 · ServerSelfUpdate L71-88 · RefusedUpdates L93-96 · layerRefusedUpdates L98-107 · pruneRuntimes L108-153 · trackSwitchBlockReason L154-169 · make L171-407 · layer L409-413 · updateProgressStream L414-432
+- `serviceLauncherClient.test.ts` (444) — oxlint-disable effecttsgo/node-builtin-import -- a directory junction needs no privilege on Windows.
+  FakeLauncherProcess L32-62
 - `serviceLauncherClient.ts` (547)
   ServiceLauncherClientError L42-72 · ServiceLauncherRejectedError L74-84 · ServiceLauncherProcess L86-100 · ServiceLauncherHostProcess L102-119 · ServiceLauncherClient L121-137 · resolveServiceLauncherMode L161-166 · repointLaunchers L230-333 · awaitServiceLauncherStop L334-353 · capLegacyLauncherLog L354-376 · make L378-520 · layerReportTrialMigrations L527-544 · layer L546
-- `servicePreflight.test.ts` (342)
-- `servicePreflight.ts` (274)
-  ServicePreflightResult L41-55 · ServicePreflightTrial L56-72 · runServicePreflight L75-169 · installedLauncherVersion L170-182 · decodeServicePreflightResult L184-209 · runStagedServicePreflight L210-273
+- `servicePreflight.test.ts` (398)
+- `servicePreflight.ts` (465)
+  ServicePreflightResult L55-73 · ServicePreflightTrial L74-97 · runServicePreflight L100-235 · runningLauncherVersion L236-338 · installedLauncherVersion L339-367 · decodeServicePreflightResult L369-399 · runStagedServicePreflight L400-464
 - `serviceProtection.test.ts` (266) — oxlint-disable effecttsgo/node-builtin-import -- runs the protection scripts against a real sleep process and 
 - `serviceProtection.ts` (377)
   REMOTE_ACCESS_UNITS L15-17 · DropIn L22-28 · ProtectionPlan L30-42 · protectionPlan L61-97 · renderPrivilegedScript L102-143 · ServiceProtectionError L145-158 · parseUnits L160-175 · loadedRemoteAccessUnits L176-182 · detectRemoteAccessUnits L203-212 · applyProtection L261-279 · removeProtection L281-291 · installedProtection L292-317 · memoryControllerAvailable L318-327 · ServiceProtectionState L329-337 · readProtection L338-376
@@ -95,8 +95,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `serviceSelectionLock.ts` (105) — oxlint-disable effecttsgo/node-builtin-import -- Shared with the standalone launcher, which has no Effect runt
   acquireServiceSelectionLock L13-104
 - `traceRelayRequest.test.ts` (51)
-- `traceRelayRequest.ts` (59)
-  traceRelayRequest L14-18 · traceAuthenticatedRelayRequest L19-56 · traceLocalHandlerWork L58
+- `traceRelayRequest.ts` (60)
+  traceRelayRequest L15-19 · traceAuthenticatedRelayRequest L20-57 · traceLocalHandlerWork L59
 - `updateHandoff.ts` (61)
   pendingServiceUpdateExists L18-27 · pendingUpdateHandoffExists L29-43 · desktopUpdateRestartPending L44-60
 - `userManagerOom.test.ts` (63) — oxlint-disable effecttsgo/node-builtin-import -- runs the restore shell script with spawnSync against stub bin

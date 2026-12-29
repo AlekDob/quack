@@ -8,12 +8,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/connection/
 - `CloudEnvironmentRows.tsx` (475)
   CloudEnvironmentRowsProps L37-46 · CloudEnvironmentRows L48-58 · SignedInCloudEnvironmentRows L60-64 · ConnectedOnlyCloudEnvironmentRows L66-69 · CloudEnvironmentRowsContent L71-181 · ConnectedCloudEnvironmentRow L183-240 · CloudEnvironmentRow L242-282 · CloudEnvironmentRowShell L284-460 · CopyTraceIdButton L462-474
-- `ConnectDeviceApprovalCoordinator.tsx` (344)
-  ConnectDeviceApprovalCoordinator L32-64 · NewDeviceNotice L66-72 · NewConnectDeviceWatcher L181-229 · ApprovalAnswer L230 · QueuedApprovalPrompt L232-237 · EnvironmentApprovalWatcher L286-343
+- `ConnectDeviceApprovalCoordinator.tsx` (383)
+  ConnectDeviceApprovalCoordinator L36-68 · NewDeviceNotice L70-76 · NewConnectDeviceWatcher L190-238 · ApprovalAnswer L239 · QueuedApprovalPrompt L241-246 · reviewWaitingConnectDevice L327-341 · EnvironmentApprovalWatcher L343-382
 - `ConnectionDiagnosisDetails.tsx` (113)
   useConnectionDiagnosis L27-52 · ConnectionDiagnosisDetails L54-112
-- `ConnectionEnvironmentRow.tsx` (356)
-  connectionStatusLabel L30-48 · ConnectionEnvironmentRow L50-355
+- `ConnectionEnvironmentRow.tsx` (357)
+  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-356
 - `ConnectionFormField.tsx` (29)
   ConnectionFormFieldProps L6-9 · ConnectionFormField L11-28
 - `ConnectionStatusDot.tsx` (88)
@@ -27,19 +27,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectionsRouteScreen L18-142
 - `EnvironmentConnectionNotice.tsx` (151)
   noticeTitle L16-40 · ConnectionNoticeResource L42 · noticeDetail L66-94 · EnvironmentConnectionNotice L96-150
-- `LinkSeveralEnvironments.tsx` (345)
-  LinkSeveralEnvironmentsAction L44-71 · LinkSeveralSheet L72-344
-- `LinkedEnvironmentsSection.tsx` (106)
-  LinkedEnvironmentsSection L18-105
+- `LinkSeveralEnvironments.tsx` (341)
+  LinkSeveralEnvironmentsAction L41-68 · LinkSeveralSheet L69-340
+- `LinkedEnvironmentsSection.tsx` (107)
+  LinkedEnvironmentsSection L19-106
 - `LocalEnvironmentList.tsx` (74)
   EnvironmentRowProps L10 · LocalEnvironmentList L12-73
 - `PullRequestRoutingSettings.tsx` (120)
   PullRequestRoutingSettings L44-119
 - `WelcomeRouteScreen.tsx` (241)
   WelcomeRouteScreen L41-166 · WelcomeAfterSignOut L181-240
-- `connectDeviceApproval.test.ts` (59)
-- `connectDeviceApproval.ts` (98)
-  ConnectDeviceApprovalPrompt L4-8 · describeConnectDevice L10-17 · connectDeviceApprovalPrompts L18-49 · createApprovalPromptQueue L50-97
+- `connectDeviceApproval.test.ts` (80)
+- `connectDeviceApproval.ts` (107)
+  ConnectDeviceApprovalPrompt L4-8 · describeConnectDevice L10-17 · connectDeviceApprovalPrompts L18-49 · createApprovalPromptQueue L50-106
 - `connectionTone.ts` (64)
   connectionTone L7-63
 - `devAutoConnect.test.ts` (71) — The root stack the form sits on when pairing succeeds.

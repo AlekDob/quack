@@ -9,16 +9,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `app-state-wakeups.test.ts` (14)
 - `app-state-wakeups.ts` (20) — iOS goes inactive without suspending for Control Center, alerts, and the app switcher.
   MobileApplicationActiveWakeup L5-8 · mobileApplicationActiveWakeup L10-19
-- `background-activity.ts` (25)
-  layerObserver L23 · layerReporter L24
+- `background-activity.ts` (27)
+  appState L7-13 · layerObserver L25 · layerReporter L26
 - `catalog-store.ts` (139)
   CONNECTION_CATALOG_KEY L18 · LEGACY_CONNECTIONS_KEY L19 · catalogError L36-41 · CatalogStore L61-66 · make L68-138
 - `catalog.ts` (6)
   environmentCatalog L5
-- `environment-cache-store.test.ts` (663)
-  cacheId L159-165 · threadSnapshotWithItems L167-220 · threadSnapshotWithManyItems L221-247 · makeDatabase L249-292 · storedServerConfig L294-662
-- `environment-cache-store.ts` (383)
-  EncodedProviders L54 · makeStoredServerConfigEncoder L69-89 · CacheOperation L91 · persistenceError L93-98 · mapDatabaseError L100-102 · loadDecodedCache L104-140 · make L142-380 · layer L382
+- `environment-cache-store.test.ts` (665)
+  cacheId L161-167 · threadSnapshotWithItems L169-222 · threadSnapshotWithManyItems L223-249 · makeDatabase L251-294 · storedServerConfig L296-664
+- `environment-cache-store.ts` (377)
+  EncodedProviders L51 · makeStoredServerConfigEncoder L66-86 · CacheOperation L88 · persistenceError L90-95 · mapDatabaseError L97-99 · loadDecodedCache L101-137 · make L139-374 · layer L376
 - `environment-owned-data-cleanup.ts` (54)
   EnvironmentOwnedDataClearError L15-18 · layer L20-53
 - `migration.test.ts` (56)
@@ -30,8 +30,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RemovableSubscription L8-10 · MobileNetworkAdapter L12-20 · PendingRead L22-25 · PendingForegroundBroadcast L27-30 · networkStatusFromState L32-40 · createMobileNetworkState L42-293
 - `onboarding.ts` (64)
   connectPairingUrl L13-29 · updateBearerConnection L31-42 · reachesEnvironment L44-50 · pairRouteDirectly L52-63
-- `platform.ts` (205)
-  ConnectionPlatformLayerSource L183-190 · layer L192-204
+- `platform.ts` (207)
+  ConnectionPlatformLayerSource L185-192 · layer L194-206
 - `pull-request-cache-store.ts` (23)
   layer L7-22
 - `runtime.ts` (91)

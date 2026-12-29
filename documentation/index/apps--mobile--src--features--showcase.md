@@ -16,8 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SHOWCASE_THREAD_ID L5 · sceneFromPathname L7-19 · showcaseSceneOnScreen L20-28 · ShowcaseNavigationTarget L30-41 · shouldNavigateToShowcaseScene L42-53 · isShowcaseThemeApplied L55-64 · ShowcaseReadinessInput L66-82 · showcaseReadinessKey L83-101
 - `showcaseEnvironmentRows.ts` (75)
   applyShowcaseLocalEnvironmentDisplayUrls L12-21 · resolveShowcaseEnvironmentUpdateDisplayUrl L23-31 · SHOWCASE_CONNECTED_CLOUD_ENVIRONMENTS L40-53 · SHOWCASE_AVAILABLE_CLOUD_ENVIRONMENTS L55-74
-- `showcasePendingTasks.ts` (69)
-  SHOWCASE_PENDING_TASK_DEFINITIONS L13-30 · buildShowcasePendingTasks L37-68
+- `showcasePendingTasks.ts` (67) — oxlint-disable-next-line t3code/no-untranslated-copy -- showcase fixture data
+  SHOWCASE_PENDING_TASK_DEFINITIONS L11-28 · buildShowcasePendingTasks L35-66
 - `showcaseRenderSignal.ts` (46) — A redraw can repeat the same scene and theme; counting reports lets it restart the settle delay.
   ShowcaseRenderSignal L4-7 · ShowcaseRenderSnapshot L10-14 · getShowcaseRenderSnapshot L18-20 · subscribeToShowcaseRenderSignal L22-25 · reportShowcaseSceneRendered L27-30 · clearShowcaseRenderSignal L32-36 · isShowcaseNativeContentReady L38-45
 - `showcaseRetry.ts` (46)

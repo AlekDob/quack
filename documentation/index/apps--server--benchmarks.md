@@ -6,24 +6,24 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/benchmarks/
-- `NetworkTransferMeasurement.integration.ts` (603) — oxlint-disable effecttsgo/node-builtin-import -- Measures the real Node HTTP and WebSocket transports.
-  TransferHttpRequestError L19-25 · TransferWebSocketOpenError L27-32 · HttpTransferMeasurement L34-47 · decompressHttpBody L49-63 · measureHttpGet L167-178 · measureHttpPost L180-195 · WebSocketTransferTotals L197-201 · BidirectionalWebSocketTransferTotals L203-213 · assertNonNegativeDelta L215-221 · diffWebSocketTransferTotals L223-255 · WebSocketTransferRecorder L257-269 · NodeWebSocketWithTransport L271-284 · rawDataBytes L286-291 · outboundPayloadBytes L293-298 · makeWebSocketTransferRecorder L300-519 · withFramePartsQueryParam L521-527 · layerCountingWsRpcProtocol L529-553 · CountingWsRpcClient L556 · MeasuredWsClient L558-563 · openMeasuredWsClient L565-602
+- `NetworkTransferMeasurement.integration.ts` (604) — oxlint-disable effecttsgo/node-builtin-import -- Measures the real Node HTTP and WebSocket transports.
+  TransferHttpRequestError L20-26 · TransferWebSocketOpenError L28-33 · HttpTransferMeasurement L35-48 · decompressHttpBody L50-64 · measureHttpGet L168-179 · measureHttpPost L181-196 · WebSocketTransferTotals L198-202 · BidirectionalWebSocketTransferTotals L204-214 · assertNonNegativeDelta L216-222 · diffWebSocketTransferTotals L224-256 · WebSocketTransferRecorder L258-270 · NodeWebSocketWithTransport L272-285 · rawDataBytes L287-292 · outboundPayloadBytes L294-299 · makeWebSocketTransferRecorder L301-520 · withFramePartsQueryParam L522-528 · layerCountingWsRpcProtocol L530-554 · CountingWsRpcClient L557 · MeasuredWsClient L559-564 · openMeasuredWsClient L566-603
 - `SqlStatementCounter.integration.ts` (19) — Install on every test runtime to include background reactor statements.
   SqlStatementCounter L3-8 · makeSqlStatementCounter L9-18
 - `TransferBudgetReport.integration.ts` (572)
   WebSocketCatchUpMeasurement L23-25 · TimelineHttpMeasurement L27-30 · StaleTodoRecordCounts L39-41 · SocketOpenMeasurement L42-44 · TransferBudgetRun L46-97 · ProviderTransferBudget L99-107 · totalWireBytes L193-195 · serverEgressWireBytes L197-203 · observedTransfer L205-214 · formatTransferBudgetResult L216-240 · formatBytes L242-248 · row L250-262 · infoRow L263-271 · webSocketRows L273-283 · ScenarioRow L285-292 · httpRows L294-316 · socketRows L318-352 · scenarioRows L353-413 · formatTransferBudgetScenarios L414-424 · transferBudgetViolations L426-463 · formatTransferBudgetReport L465-571
-- `TransferBudgetV2Fixture.integration.ts` (916)
-  THREAD_ID L32 · ThreadCreatedEvent L33 · threadCreated L34-73 · turnEvents L74-216 · LONG_TURN_THREAD_ID L218 · LONG_TURN_WORK_ROWS L219-226 · longTurnThreadBatches L227-448 · STALE_TODO_THREAD_ID L450 · STALE_TODO_SETTLED_RUNS L451 · STALE_TODO_SUBAGENTS_PER_RUN L452 · STALE_TODO_LIVE_ROWS L453 · STALE_TODO_LAST_FINISHED_CHECKPOINT_ID L458-460 · STALE_TODO_LIVE_RUN_ID L463-469 · staleTodoListThreadBatches L470-840 · FLEET_PROJECT_IDENTITY L843-857 · fleetProjectCreated L858-878 · SHELL_SETTLED_THREADS L880 · SHELL_IDLE_SUBAGENTS L881-886 · shellFleetEvents L887-915
-- `WireTransferBenchmarkLayers.integration.ts` (783)
-  makeBenchmarkProviderInstance L131-175 · WireBenchmarkServicesInput L177-198 · makeWireBenchmarkServicesLayer L200-782
+- `TransferBudgetV2Fixture.integration.ts` (917)
+  THREAD_ID L33 · ThreadCreatedEvent L34 · threadCreated L35-74 · turnEvents L75-217 · LONG_TURN_THREAD_ID L219 · LONG_TURN_WORK_ROWS L220-227 · longTurnThreadBatches L228-449 · STALE_TODO_THREAD_ID L451 · STALE_TODO_SETTLED_RUNS L452 · STALE_TODO_SUBAGENTS_PER_RUN L453 · STALE_TODO_LIVE_ROWS L454 · STALE_TODO_LAST_FINISHED_CHECKPOINT_ID L459-461 · STALE_TODO_LIVE_RUN_ID L464-470 · staleTodoListThreadBatches L471-841 · FLEET_PROJECT_IDENTITY L844-858 · fleetProjectCreated L859-879 · SHELL_SETTLED_THREADS L881 · SHELL_IDLE_SUBAGENTS L882-887 · shellFleetEvents L888-916
+- `WireTransferBenchmarkLayers.integration.ts` (785)
+  makeBenchmarkProviderInstance L132-176 · WireBenchmarkServicesInput L178-199 · makeWireBenchmarkServicesLayer L201-784
 - `WireTransferBenchmarkReport.integration.ts` (464)
   WireTransportMode L6 · WireBenchmarkBucketId L8-14 · WireBenchmarkBucketDefinition L16-22 · WIRE_BENCHMARK_BUCKETS L23-30 · WireScenarioId L63 · WireMetricCeiling L65-68 · WireScenarioMeasurement L70-84 · WireScenarioInput L86-99 · WireModeRun L101-104 · WireByteTotals L106-113 · WireBucketSummary L115-122 · WireModeSummary L124-128 · WireTransferBenchmarkReport L130-136 · httpScenarioInput L207-229 · wsScenarioInput L231-252 · addTotals L263-272 · scaleTotals L274-283 · summarizeMode L285-335 · buildWireTransferBenchmarkReport L337-348 · wireTransferBenchmarkViolations L350-380 · formatBytes L382-388 · sharePercent L390-393 · formatWireBenchmarkMarkdown L395-459 · formatWireBenchmarkJson L461-463
 - `WireTransferBenchmarkReport.test.ts` (139)
   makeScenarios L45-138
-- `transferBudgetV2.integration.test.ts` (757) — oxlint-disable effecttsgo/node-builtin-import -- Measures real local HTTP/WebSocket sockets.
-  ShellResumeField L150 · TransferApi L252-254 · difference L296-305 · StreamItem L306 · Subscription L318-320 · subscriptionStream L321-338
-- `wireTransferBenchmark.integration.test.ts` (2398) — oxlint-disable effecttsgo/node-builtin-import -- Measures real local HTTP, SSE, and WebSocket sockets.
-  makeBenchmarkProviders L268-318 · makeRichMultiTurnThreadBatches L320-625 · makeUnifiedPrDiff L627-646 · makeReviewDiffPreviewFixture L648-676 · makeVcsLocalStatus L702-724 · makeResourceTelemetrySnapshots L740-798 · InMemoryPtyProcess L819-856 · InMemoryPtyAdapter L858-868
+- `transferBudgetV2.integration.test.ts` (771) — oxlint-disable effecttsgo/node-builtin-import -- Measures real local HTTP/WebSocket sockets.
+  ShellResumeField L160-164 · TransferApi L266-268 · difference L310-319 · StreamItem L320 · Subscription L332-334 · subscriptionStream L335-352
+- `wireTransferBenchmark.integration.test.ts` (2419) — oxlint-disable effecttsgo/node-builtin-import -- Measures real local HTTP, SSE, and WebSocket sockets.
+  makeBenchmarkProviders L283-333 · makeRichMultiTurnThreadBatches L335-640 · makeUnifiedPrDiff L642-661 · makeReviewDiffPreviewFixture L663-691 · makeVcsLocalStatus L717-739 · makeResourceTelemetrySnapshots L755-813 · InMemoryPtyProcess L834-871 · InMemoryPtyAdapter L873-883
 
 ## apps/server/benchmarks/fixtures/
 - `transferBudget.ts` (74)

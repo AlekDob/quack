@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopLowPowerMode.test.ts` (88)
 - `DesktopLowPowerMode.ts` (98)
   LowPowerMode L10 · DesktopLowPowerMode L16-21 · PowerBus L22-24 · openBus L26-34 · closeBus L36-39 · readActiveProfile L41-58 · make L60-95 · layer L97
-- `DesktopRendererHistory.ts` (310)
-  RendererIdentity L17-20 · DesktopRendererHistory L22-34 · RendererMemory L36-42 · RendererRecord L44-65 · TrackedRenderer L67-75 · layer L309
+- `DesktopRendererHistory.ts` (313)
+  RendererIdentity L20-23 · DesktopRendererHistory L25-37 · RendererMemory L39-45 · RendererRecord L47-68 · TrackedRenderer L70-78 · layer L312
 - `DesktopTelemetryPublisher.test.ts` (275)
   layerElectronApp L35-274
 - `DesktopTelemetryPublisher.ts` (469)

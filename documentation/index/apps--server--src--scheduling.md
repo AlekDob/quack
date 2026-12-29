@@ -6,8 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/scheduling/
-- `DueHint.ts` (31) — Backstop for a write path that forgets to invalidate; the tick still runs every few seconds.
-  make L11-30
+- `DueHint.ts` (35) — Backstop for a write path that forgets to invalidate; the tick still runs every few seconds.
+  make L11-34
+- `HostTimeZone.ts` (31) — Node reads the system time zone once and keeps it. Any write to `process.env.TZ` makes it read
+  layer L11-30
 - `Scheduler.test.ts` (80)
 - `Scheduler.ts` (63)
   Scheduler L11-19 · layer L62

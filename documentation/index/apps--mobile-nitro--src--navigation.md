@@ -8,26 +8,26 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/navigation/
 - `SplitEmptyDetail.tsx` (160)
   SplitEmptyDetailKind L19-25 · SplitEmptyDetail L26-32 · ChatsEmptyDetail L34-59 · ForgeEmptyDetail L61-85 · SimpleEmptyDetail L87-107 · EmptyDetailFrame L109-159
-- `appLinks.test.ts` (242)
-- `appLinks.ts` (372) — Where a link opens. apps/mobile's paths (Stack.tsx), mapped onto Nitro's tabs: threads and
-  AppLink L10-85 · SettingsLinkScreen L87-122 · decode L164-171 · decodePathSegments L173-182 · withHost L184-191 · parseAppLink L192-371
-- `createSheetSplitNavigator.tsx` (836)
-  SheetSplitNavigationOptions L74-79 · NavigatorProps L81-102 · Builder L104-112 · Route L113 · isInspector L115-117 · inspectorConfigSignature L119-131 · createInspectorStore L132-173 · SheetSplitNavigator L174-783 · InspectorSheetStack L784-819 · SheetSplitTypeBag L821-831 · createSheetSplitNavigator L833-835
+- `appLinks.test.ts` (258)
+- `appLinks.ts` (407) — Where a link opens. apps/mobile's paths (Stack.tsx), mapped onto Nitro's tabs: threads and
+  AppLink L10-86 · SettingsLinkScreen L88-154 · decode L197-204 · decodePathSegments L206-215 · withHost L217-224 · parseAppLink L225-406
+- `createSheetSplitNavigator.tsx` (842)
+  SheetSplitNavigationOptions L74-79 · NavigatorProps L81-102 · Builder L104-112 · Route L113 · isInspector L115-117 · inspectorConfigSignature L119-131 · createInspectorStore L132-173 · SheetSplitNavigator L174-789 · InspectorSheetStack L790-825 · SheetSplitTypeBag L827-837 · createSheetSplitNavigator L839-841
 - `createSheetStackNavigator.tsx` (134)
   Presentation L26 · SheetStackNavigationOptions L28-32 · ModalHostProps L34-45 · isPresentedOptions L60-63 · GroupStack L64-87 · PresentedGroup L89-113 · createSizeStore L115-129 · useViewControllerSize L130-133
-- `detailScreens.tsx` (399)
-  StandaloneWorkflowsScreen L64-66 · detailScreens L70-398
+- `detailScreens.tsx` (406)
+  StandaloneWorkflowsScreen L65-67 · detailScreens L71-405
 - `navigationTabs.test.ts` (53)
 - `navigationTabs.ts` (82) — Maximum customizable tabs shown in the bottom bar beside Settings (total 4 tabs + compose).
   NAVIGATION_TAB_ORDER L3 · NavigationTab L4-6 · DEFAULT_NAVIGATION_TAB_CAPACITY L7 · NAVIGATION_TAB_LABELS L9-14 · NAVIGATION_TAB_SETTINGS_LABELS L16-21 · isNavigationTab L23-27 · resolveNavigationTabOrder L28-31 · moveNavigationTab L33-45 · resolveHiddenNavigationTabs L47-49 · toggleNavigationTabVisibility L51-57 · enabledNavigationTabs L59-65 · visibleNavigationTabs L67-73 · overflowNavigationTabs L75-81
-- `notificationLinks.ts` (30) — The thread a tapped notification opens, from the relay's `{ environmentId, threadId, deepLink }`
-  notificationLinkFromBody L7-29
-- `rootNavigation.ts` (721)
+- `notificationLinks.ts` (45) — The thread a tapped notification opens, from the relay's `{ environmentId, threadId, deepLink }`
+  notificationLinkFromBody L8-35 · threadDeepLinkOnScreen L36-44
+- `rootNavigation.ts` (731)
   Container L44 · NavState L45 · NavRoute L46 · ActiveNavigationRoute L48-51 · SelectedSplitDetail L53-56 · activeNavigationRouteAtom L58-61 · sameSelectedDetail L69-80 · selectedDetailAtomForTab L84-99 · useSelectedSplitDetail L100-103 · attachRootNavigation L109-113 · flushRootNavigation L114-121 · tabsState L123-126 · hasTab L128-130 · stackOf L132-136 · activeTabEntry L138-147 · topOf L149-153 · syncComposeTabVisibility L154-166 · canGoBackInActiveStack L167-177 · goBackInActiveStack L178-186 · canToggleActiveSidebar L187-194 · toggleActiveSidebar L195-208 · canToggleActiveInspector L209-220 · toggleActiveInspector L221-236 · openNewChatWithDraft L237-243 · openScheduledTask L244-257 · openTabDetail L258-269 · showDetailInTab L270-305 · pushInTab L306-333 · threadParams L335-347 · isThreadOnActiveStack L352-361 · +4 more
-- `routePresentations.ts` (69) — apps/mobile's sheetRoute on iOS: opens at `detent` and expands to full height.
-  Options L4-6 · routePresentation L63-65 · isPresentedRoute L67-68
-- `splitView.logic.ts` (347) — Where a screen currently sits inside a split navigator.
-  SplitRole L6 · TabSplitLayoutState L8-13 · TabSplitController L15-25 · notifyTabSplitListeners L31-35 · reportTabSplitLayout L36-51 · clearTabSplitLayout L52-57 · getTabSplitLayout L59-61 · registerTabSplitController L63-68 · unregisterTabSplitController L70-77 · getTabSplitController L79-81 · subscribeTabSplitLayout L83-88 · MountedInspectorState L90-93 · EMPTY_MOUNTED_INSPECTOR_STATE L95-104 · reconcileMountedInspectorPanes L105-136 · FILE_INSPECTOR_MIN_VIEWPORT_WIDTH L137 · InspectorVisibilityState L139-148 · EMPTY_INSPECTOR_VISIBILITY_STATE L150-160 · reconcileInspectorVisibility L161-215 · openInspectorVisibility L216-232 · closeInspectorVisibility L233-251 · autoRevealInspectorVisibility L252-268 · supportsInspectorColumn L269-284 · shouldAutoRevealInspector L285-301 · shouldHideComposeTabBar L302-311 · SelectableNavigation L313-325 · selectSplitDetail L326-346
-- `splitView.test.ts` (496)
+- `routePresentations.ts` (76) — apps/mobile's sheetRoute on iOS: opens at `detent` and expands to full height.
+  Options L4-6 · routePresentation L70-72 · isPresentedRoute L74-75
+- `splitView.logic.ts` (348) — Where a screen currently sits inside a split navigator.
+  SplitRole L6 · TabSplitLayoutState L8-13 · TabSplitController L15-25 · notifyTabSplitListeners L31-35 · reportTabSplitLayout L36-51 · clearTabSplitLayout L52-57 · getTabSplitLayout L59-61 · registerTabSplitController L63-68 · unregisterTabSplitController L70-77 · getTabSplitController L79-81 · subscribeTabSplitLayout L83-88 · MountedInspectorState L90-93 · EMPTY_MOUNTED_INSPECTOR_STATE L95-104 · reconcileMountedInspectorPanes L105-136 · FILE_INSPECTOR_MIN_VIEWPORT_WIDTH L137 · InspectorVisibilityState L139-148 · EMPTY_INSPECTOR_VISIBILITY_STATE L150-161 · reconcileInspectorVisibility L162-216 · openInspectorVisibility L217-233 · closeInspectorVisibility L234-252 · autoRevealInspectorVisibility L253-269 · supportsInspectorColumn L270-285 · shouldAutoRevealInspector L286-302 · shouldHideComposeTabBar L303-312 · SelectableNavigation L314-326 · selectSplitDetail L327-347
+- `splitView.test.ts` (503)
 - `splitView.ts` (152)
   InspectorPaneSpec L33-39 · SplitInspectorConfig L41-57 · SplitInspectorRegistry L59-62 · InspectorPaneHandle L64-74 · SplitRoleContext L76 · SplitInspectorRegistryContext L77 · InspectorPaneContext L78 · InspectorColumnSupportedContext L79-81 · useOptionalSplitView L82-86 · useSplitRole L87-91 · useIsSplitExpanded L92-101 · useCanUseSplitInspector L102-116 · useCanUseInspectorSheet L117-126 · useInspectorPane L127-134 · SplitInspector L135-151

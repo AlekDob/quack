@@ -6,22 +6,25 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/provider-kiro/src/
-- `client.ts` (44)
-  kiroClient L17-43
+- `client.ts` (43)
+  kiroClient L17-42
 - `server.ts` (3)
-- `settings.ts` (33) — Off by default like Grok: users opt in from Settings.
-  KiroSettings L9-31 · KiroSettings L32
+- `settings.ts` (30) — Off by default like Grok: users opt in from Settings.
+  KiroSettings L6-28 · KiroSettings L29
 - `testing.ts` (9)
 
 ## packages/provider-kiro/src/server/
 - `acpSupport.ts` (214)
   KIRO_AUTOPILOT_CONFIG_ID L35-37 · KIRO_MODEL_CONFIG_ID L38-43 · KIRO_EFFORT_CONFIG_ID L44-53 · kiroAutopilotValue L54-64 · KiroAcpRuntimeSettings L66 · buildKiroAcpSpawnInput L68-85 · kiroApprovalOptions L86-107 · kiroPermissionDisposition L108-122 · kiroApprovalPresentation L123-188 · KiroAcpRuntimeInput L190-196 · makeKiroAcpRuntime L198-213
-- `adapter.ts` (618)
-  KIRO_PROVIDER L50-51 · KiroAdapterOptions L162-185 · selectValues L306-312 · isKiroPromptActivity L321-343 · makeKiroCloudConfigFilter L354-376 · steeringNotePrefixLength L384-395 · makeKiroSteeringNoteFilter L396-445 · normalizeKiroSessionUpdate L461-471 · extractKiroSubagentUpdate L472-494 · kiroPromptFailure L495-501 · makeKiroAcpAdapterFlavor L503-556 · makeKiroAdapter L558-568 · KiroAdapterDriverEnv L570-580 · makeKiroAdapterDriver L581-617
-- `constants.ts` (50) — Kiro's agent session option. Kiro V3 offers its agents (the bundled ones,
-  KIRO_AGENT_CONFIG_ID L9-14 · KIRO_SUPPORTED_RUNTIME_MODES L15-18 · KiroProviderCapabilities L20-49
-- `driver.test.ts` (201) — Outputs recorded from `kiro-cli whoami --format json` on Kiro CLI 2.27.0.
-- `driver.ts` (163)
-  KiroDriverEnv L63-66 · KiroDriver L68-162
-- `status.ts` (469)
-  buildInitialKiroProviderSnapshot L94-107 · kiroAuthFromWhoami L138-158 · kiroModelCapabilities L196-212 · kiroModelsFromList L233-269 · kiroDefaultModelId L270-275 · kiroAgentDescriptor L302-340 · checkKiroProviderStatus L356-468
+- `adapter.ts` (620)
+  KIRO_PROVIDER L51-52 · KiroAdapterOptions L163-186 · selectValues L307-313 · isKiroPromptActivity L322-344 · makeKiroCloudConfigFilter L355-377 · steeringNotePrefixLength L385-396 · makeKiroSteeringNoteFilter L397-446 · normalizeKiroSessionUpdate L462-472 · extractKiroSubagentUpdate L473-495 · kiroPromptFailure L496-502 · makeKiroAcpAdapterFlavor L504-557 · makeKiroAdapter L559-570 · KiroAdapterDriverEnv L572-582 · makeKiroAdapterDriver L583-619
+- `constants.ts` (51) — Kiro's agent session option. Kiro V3 offers its agents (the bundled ones,
+  KIRO_AGENT_CONFIG_ID L10-15 · KIRO_SUPPORTED_RUNTIME_MODES L16-19 · KiroProviderCapabilities L21-50
+- `driver.test.ts` (214)
+- `driver.ts` (164)
+  KiroDriverEnv L64-67 · KiroDriver L69-163
+- `status.ts` (468)
+  buildInitialKiroProviderSnapshot L93-106 · kiroAuthFromWhoami L137-157 · kiroModelCapabilities L195-211 · kiroModelsFromList L232-268 · kiroDefaultModelId L269-274 · kiroAgentDescriptor L301-339 · checkKiroProviderStatus L355-467
+
+## packages/provider-kiro/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AndroidHingeObserver L3-7
 - `CodeBlockFrame.tsx` (99) — The native code block's border and header, for a fence drawn in React once it closes.
   CodeBlockFrame L12-53 · CodeBlockHeaderButton L54-80
-- `EnrichedMarkdownText.tsx` (547)
-  enrichedStyle L39-178 · codeBlockElement L179-226 · MobileEnrichedMarkdownText L228-539 · MarkdownMenuAnchor L541-546
+- `EnrichedMarkdownText.tsx` (551)
+  enrichedStyle L40-179 · codeBlockElement L180-230 · MobileEnrichedMarkdownText L232-543 · MarkdownMenuAnchor L545-550
 - `HighlightedCodeBlock.tsx` (145)
   HighlightedCodeBlock L45-144
 - `MermaidCodeBlock.tsx` (306)
@@ -36,12 +36,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NATIVE_WORKSPACE_COLUMNS_SUPPORTED L13-16 · nativeWorkspaceColumnsSupportedFor L17-22 · useNativeWorkspaceColumnsReady L24-34 · useNativeWorkspaceColumnsSupported L36-38
 - `NativeWorkspaceColumns.tsx` (18) — oxlint-disable-next-line t3code/no-hookless-use-function -- Non-iOS stub of a hook; the .ios.tsx file calls ho
   NATIVE_WORKSPACE_COLUMNS_SUPPORTED L2 · NATIVE_METRICS_TIMEOUT_MS L3 · nativeWorkspaceColumnsSupportedFor L5-9 · useNativeWorkspaceColumnsReady L10-14 · useNativeWorkspaceColumnsSupported L15-17
-- `ProjectChipIconImages.tsx` (223)
-  TileSource L27-29 · TileContent L30 · PendingTile L32-36 · rasterize L42-64 · notify L66-68 · subscribe L70-73 · ProjectIconRasterizeError L75-78 · svgTile L82-97 · readProjectChipImage L107-117 · ProjectChipIconRasterizer L119-129 · TileErrorBoundary L130-147 · captureTile L149-158 · GlyphCapture L160-184 · GlyphTile L186-194 · MonogramTile L196-222
+- `ProjectChipIconImages.tsx` (224)
+  TileSource L28-30 · TileContent L31 · PendingTile L33-37 · rasterize L43-65 · notify L67-69 · subscribe L71-74 · ProjectIconRasterizeError L76-79 · svgTile L83-98 · readProjectChipImage L108-118 · ProjectChipIconRasterizer L120-130 · TileErrorBoundary L131-148 · captureTile L150-159 · GlyphCapture L161-185 · GlyphTile L187-195 · MonogramTile L197-223
 - `SelectableMarkdownText.tsx` (82)
   SelectableMarkdownText L25-81
-- `SelectableMarkdownText.types.ts` (123)
-  NativeMarkdownTextStyle L1-23 · SelectableMarkdownSkill L25-29 · SelectableMarkdownModel L31-37 · MarkdownImageRequest L39-45 · MarkdownImageRenderer L46 · MarkdownImageSourceResolver L48-53 · MarkdownFileContextMenuAction L55-59 · MarkdownFileContextMenu L61-64 · MarkdownLinkCustomization L66-72 · SelectableMarkdownTextProps L74-122
+- `SelectableMarkdownText.types.ts` (124)
+  NativeMarkdownTextStyle L1-23 · SelectableMarkdownSkill L25-29 · SelectableMarkdownModel L31-37 · MarkdownImageRequest L39-45 · MarkdownImageRenderer L46 · MarkdownImageSourceResolver L48-53 · MarkdownFileContextMenuAction L55-59 · MarkdownFileContextMenu L61-64 · MarkdownLinkCustomization L66-72 · SelectableMarkdownTextProps L74-123
 - `StackHeader.tsx` (263)
   AppNativeStackNavigationOptions L24-40 · useNativeStackNavigation L42-45 · normalizeScreenOptions L47-71 · isReactObject L72-74 · identitySignature L79-89 · optionsSignature L91-131 · stabilizeOptionFunctions L133-169 · ScreenOptions L171-178 · useScreenOptionsWriter L179-188 · NativeStackScreenOptions L190-262
 - `T3ComposerEditor.android.tsx` (7)
@@ -51,8 +51,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeEditorEvent L45-50 · NativePasteImagesEvent L52-54 · NativePasteTextEvent L56-58 · NativeComposerEditorRef L60-67 · NativeComposerEditorProps L69-107 · settleViewCommand L114-116 · ComposerEditor L118-415
 - `T3ComposerEditor.tsx` (78)
   ComposerEditor L10-77
-- `T3ComposerEditor.types.ts` (107)
-  ComposerEditorSelection L10-13 · ComposerTextPaste L15-20 · ComposerEditorHandle L22-28 · ComposerEditorProps L30-106
+- `T3ComposerEditor.types.ts` (108)
+  ComposerEditorSelection L11-14 · ComposerTextPaste L16-21 · ComposerEditorHandle L23-29 · ComposerEditorProps L31-107
 - `T3KeyboardCommands.native.tsx` (32)
   NativeKeyboardCommandsProps L7-12 · T3KeyboardCommands L16-31
 - `T3KeyboardCommands.tsx` (14)
@@ -93,7 +93,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layer L3
 - `scrollEdgeEffects.ts` (22) — Avoid RN/navigation imports so node checks do not load their untranspiled Flow.
   NativeTopScrollEdgeEffect L3 · NativeHeaderScrollEdgeEffects L4-9 · nativeHeaderScrollEdgeEffects L11-21
-- `selectionCopyComposerContext.test.ts` (45)
+- `selectionCopyComposerContext.test.ts` (43)
 - `selectionCopyComposerContext.ts` (35) — Attaches T3 context metadata when a copied selection includes a context reference backed by
   writeCopiedSelectionComposerContext L13-34
 - `sheet-surface.ts` (7) — Duo moves the status bar above the sheet only at the maximum native detent.
@@ -104,8 +104,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useNativeMailSearchToolbar L4-12
 - `useComposerModelTokens.ts` (27) — Render-phase state, like the editors' inline tokens, so an abandoned render leaves no chip behind.
   useComposerModelTokens L7-26
-- `useEnrichedLinkVariants.ts` (214)
-  chipCustomization L32-41 · enrichedContextLinkCustomization L43-50 · enrichedThreadLinkCustomization L52-54 · withChipIcon L56-67 · presentation L69-118 · useEnrichedLinkVariants L120-213
+- `useEnrichedLinkVariants.ts` (233)
+  chipCustomization L32-41 · enrichedContextLinkCustomization L43-50 · enrichedThreadLinkCustomization L52-54 · withChipIcon L56-67 · presentation L69-121 · useEnrichedLinkVariants L123-232
 - `useMarkdownImageSource.ts` (79)
   useMarkdownImageSource L18-78
 - `useOpenPullRequest.ts` (148)
@@ -131,7 +131,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   getLocalVoiceTranscriber L3-5
 - `window-hinge-context.ts` (6) — A creased vertical hinge in window coordinates, for overlays placed in window space.
   WindowHingeContext L5
-- `workspace-stack-projection.test.ts` (290)
-  history L30-289
-- `workspace-stack-projection.ts` (179) — Keep the presenting history mounted while modal routes cover the whole workspace.
-  Route L7-9 · projectStackPresentation L10-21 · projectWorkspaceStack L22-35 · nativeWorkspacePopCount L36-44 · nativeWorkspacePopAction L45-60 · nativeStackPopAction L61-90 · CollapsedSplitColumn L91-102 · collapsedSplitTransition L103-144 · partitionStackPresentations L146-158 · reconcileStackScreens L159-174 · isPresentedRoute L175-178
+- `workspace-stack-projection.test.ts` (312)
+  history L32-311
+- `workspace-stack-projection.ts` (218) — Keep the presenting history mounted while modal routes cover the whole workspace.
+  Route L7-9 · projectStackPresentation L10-21 · projectWorkspaceStack L22-35 · nativeWorkspacePopCount L36-44 · nativeWorkspacePopAction L45-60 · nativeStackPopAction L61-90 · CollapsedSplitColumn L91-102 · collapsedSplitTransition L103-144 · partitionStackPresentations L146-158 · reconcileStackScreens L159-172 · DetailScreenKeys L174-179 · detailScreenKey L181-188 · nextDetailScreenKeys L189-213 · isPresentedRoute L214-217

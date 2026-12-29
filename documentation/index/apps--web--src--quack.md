@@ -50,12 +50,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useBlockTask L20-35 · useBlockTaskWrites L37-56
 - `graphHooks.ts` (128) — Ported from Alek Notes (useGraphSim.ts, usePanZoom.ts): the force simulation runs a frame at a time
   useGraphSim L18-56 · View L57-61 · usePanZoom L72-107 · useFitAndWheel L108-127
-- `notesContext.ts` (21) — What every Notes view shares: the vault list, its writes and whether it runs in the WebView.
-  NotesContextValue L7-12 · NotesContext L14 · useNotesContext L16-20
-- `notesData.ts` (59) — The vault Alek Notes kept behind useVault() and remote.ts, now Quack's live note atoms: the
-  useNotesList L10-18 · useNote L19-27 · findByTitle L29-32 · NotesActions L34-36 · useNotesActions L37-58
-- `typeColors.ts` (33) — Ported from Alek Notes (src/lib/typeColors.ts): the colour of each supertag lives in the vault
-  TYPES_PATH L10 · typeColorVars L14-24 · useTypeColors L25-32
+- `notesContext.ts` (22) — What every Notes view shares: the vault list, its writes and whether it runs in the WebView.
+  NotesContextValue L8-13 · NotesContext L15 · useNotesContext L17-21
+- `notesData.ts` (60) — The vault Alek Notes kept behind useVault() and remote.ts, now Quack's live note atoms: the
+  useNotesList L11-19 · useNote L20-28 · findByTitle L30-33 · NotesActions L35-37 · useNotesActions L38-59
+- `typeColors.ts` (34) — Ported from Alek Notes (src/lib/typeColors.ts): the colour of each supertag lives in the vault
+  TYPES_PATH L11 · typeColorVars L15-25 · useTypeColors L26-33
 - `useInlinePicker.ts` (54) — A popup that opens while the caret sits after a trigger ("@word", "[[title") and swaps the typed
   InlineQuery L5-10 · InlinePickerConfig L12-22 · useInlinePicker L24-53
 - `useMentions.ts` (70) — What "@" can mention: the Paperi first, then the projects of every linked environment.
@@ -102,30 +102,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WikiOption L5-11 · wikiQuery L16-23 · wikiOptions L24-37 · applyWiki L38-43
 
 ## apps/web/src/quack/paperi/
-- `PaperiSidebar.tsx` (196) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (SidebarBots, BotsSection)
-  PaperiSidebar L48-108 · useIsPaperoActive L109-121 · PaperiRows L122-183 · PaperiSkeleton L184-195
+- `PaperiSidebar.tsx` (197) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (SidebarBots, BotsSection)
+  PaperiSidebar L49-109 · useIsPaperoActive L110-122 · PaperiRows L123-184 · PaperiSkeleton L185-196
 - `PaperoAppearanceSection.tsx` (86) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Appearance section, Tile)
   randomDuck L13-15 · PaperoAppearanceSection L16-85
 - `PaperoMemorySection.tsx` (256) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (MemorySections, MemoryEntry)
   usePaperoMemory L27-33 · PaperoMemorySection L35-100 · InfoTip L102-116 · MemoryAddField L118-143 · handleMemoryKey L144-159 · MemoryEntry L160-255
 - `PaperoMentionChip.tsx` (38) — A `[Duck: name](duck:<id>)` mention: the Duck's face and name, its role on click.
   PaperoMentionChip L9-37
-- `PaperoModelSection.tsx` (201) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Model, Permissions and Project sectio
-  PaperoModelSection L24-93 · PermissionsRow L95-146 · PaperoProjectSection L151-200
-- `PaperoPage.tsx` (329) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (BotRoute, BotForm)
-  PaperiSearch L38-42 · PaperoPage L43-76 · PaperoPageFrame L78-117 · InstructionsSection L119-142 · NewPapero L144-222 · SavedPapero L224-286 · usePaperoAutosaveForm L287-328
-- `PaperoRemoveSection.tsx` (86) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Remove section and dialog)
-  PaperoRemoveSection L22-85
-- `PaperoSidebarRow.tsx` (246) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (BotRow, SortableBotItem)
-  SortablePaperoItem L41-60 · usePaperoChatStatus L61-75 · PaperoSidebarRow L76-186 · Rename L188 · useRenamePapero L190-215 · RenameField L217-245
+- `PaperoModelSection.tsx` (203) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Model, Permissions and Project sectio
+  PaperoModelSection L26-95 · PermissionsRow L97-148 · PaperoProjectSection L153-202
+- `PaperoPage.tsx` (325) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (BotRoute, BotForm)
+  PaperiSearch L34-38 · PaperoPage L39-72 · PaperoPageFrame L74-113 · InstructionsSection L115-138 · NewPapero L140-218 · SavedPapero L220-282 · usePaperoAutosaveForm L283-324
+- `PaperoRemoveSection.tsx` (87) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/BotPage.tsx (Remove section and dialog)
+  PaperoRemoveSection L23-86
+- `PaperoSidebarRow.tsx` (247) — Adapted from Up.computer (MIT), packages/tasks-web/src/bots/Bots.tsx (BotRow, SortableBotItem)
+  SortablePaperoItem L42-61 · usePaperoChatStatus L62-76 · PaperoSidebarRow L77-187 · Rename L189 · useRenamePapero L191-216 · RenameField L218-246
 - `paperoAutosave.ts` (18) — Runs before the caller's scheduling effects, so a scheduled save sees this render's form.
   useAutosave L4-17
 - `sidebarParts.tsx` (134) — Adapted from Up.computer (MIT), apps/web/src/sidebarMetrics/sidebarMetrics.ts,
   SIDEBAR_SECTION_HEADER_GAP L18-23 · SIDEBAR_MENU_SCOPE L24-27 · SIDEBAR_FACE_SLOT L28-29 · SIDEBAR_LIST_ROW L31-35 · SIDEBAR_LIST_ROW_ACTIVE L36 · SIDEBAR_LIST_ROW_REST L37 · sidebarListRowTitleClassName L39-46 · SIDEBAR_LIST_ROW_ACTION L51-56 · SidebarSectionHeader L57-95 · SidebarSectionHeaderAction L96-123 · SidebarEmptyRow L124-133
 
 ## apps/web/src/quack/planner/data/
-- `plannerData.ts` (311) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/data/plannerStore.ts and hooks.ts
-  PlannerTask L27 · PlannerEntry L28 · PlannerSnapshot L30-43 · progressWindowOf L44-46 · groupBy L48-57 · useSchedule L59-65 · useTaskList L67-75 · usePlannerSnapshot L76-97 · listTasks L102-114 · progressOf L115-124 · ReorderAnchor L126-130 · TaskPatch L132-134 · placementOf L140-144 · EntryPlacement L146 · EntryTimingInput L148-153 · PlannerActions L154 · usePlannerActions L158-310
+- `plannerData.ts` (310) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/data/plannerStore.ts and hooks.ts
+  PlannerTask L26 · PlannerEntry L27 · PlannerSnapshot L29-42 · progressWindowOf L43-45 · groupBy L47-56 · useSchedule L58-64 · useTaskList L66-74 · usePlannerSnapshot L75-96 · listTasks L101-113 · progressOf L114-123 · ReorderAnchor L125-129 · TaskPatch L131-133 · placementOf L139-143 · EntryPlacement L145 · EntryTimingInput L147-152 · PlannerActions L153 · usePlannerActions L157-309
 - `preferences.ts` (158) — Adapted from Up.computer (MIT), packages/tasks-web/src/planner/data/preferences.ts
   PlannerPreferences L33-41 · PlannerViewState L43-50 · localeWeekStart L51-62 · usePlannerPreferences L72-90 · usePlannerViewState L92-105 · PlannerKind L109 · useStoredPlannerKind L111-115 · useTodayKey L116-126 · scrollMemory L127-157
 
@@ -208,7 +208,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WindowPosition L10-15 · CreateWindowInitial L16-21 · PlannerWindow L23-40 · WindowStore L45-121 · windowStoreFor L125-132 · usePlannerWindows L134-136
 
 ## apps/web/src/quack/projectStatus/
-- `ProjectStatusCard.tsx` (200)
-  ProjectStatusCard L32-46 · ProjectStatusBody L48-102 · HealthPill L104-118 · NextSteps L120-137 · ProjectStatusEmpty L139-170 · ProjectStatusSkeleton L172-182 · useProjectTasks L190-199
+- `ProjectStatusCard.tsx` (201)
+  ProjectStatusCard L33-47 · ProjectStatusBody L49-103 · HealthPill L105-119 · NextSteps L121-138 · ProjectStatusEmpty L140-171 · ProjectStatusSkeleton L173-183 · useProjectTasks L191-200
 - `ProjectTaskRing.tsx` (48) — Done / total tasks of the project as a ring, like a Linear project's progress.
   ProjectTaskRing L9-47

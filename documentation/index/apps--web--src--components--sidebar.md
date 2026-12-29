@@ -8,75 +8,75 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/sidebar/
 - `DesktopUpdateStatusIcon.tsx` (132)
   DesktopUpdateStatusIconState L8-14 · normalizeDesktopUpdateDownloadPercent L16-19 · shouldShowDesktopUpdateCheckIcon L21-31 · shouldContinueDesktopUpdateCheckAnimation L33-41 · DesktopUpdateAvailableIcon L43-53 · DesktopUpdateDownloadingIcon L55-90 · DesktopUpdateDownloadedIcon L92-104 · DesktopUpdateStatusIcon L106-131
-- `SidebarChrome.tsx` (377)
-  SidebarChromeHeader L57-109 · SidebarBrandWidthProbe L111-136 · HistoryNavigationButton L138-180 · SidebarBrand L182-203 · SidebarBrandMark L205-220 · SidebarUtilityItem L222-243 · SidebarChromeFooter L359-376
+- `SidebarChrome.tsx` (401)
+  SidebarChromeHeader L59-111 · SidebarBrandWidthProbe L113-138 · HistoryNavigationButton L140-182 · SidebarBrand L184-205 · SidebarBrandMark L207-222 · SidebarUtilityItem L224-246 · SidebarChromeFooter L383-400
 - `SidebarDraftBlock.browser.test.tsx` (222)
   DraftBlock L14-221
 - `SidebarDraftBlock.tsx` (438)
   draftCardHeightRem L48-69 · useDraftTerminalLabels L86-118 · draftTerminalLabel L120-125 · listedDraftComposer L299-312 · useSidebarDrafts L313-355 · SidebarDraftBlock L357-437
-- `SidebarEnvironmentFilter.tsx` (101)
-  SidebarEnvironmentFilter L9-100
+- `SidebarEnvironmentFilter.tsx` (102)
+  SidebarEnvironmentFilter L10-101
 - `SidebarFolderDrop.tsx` (141)
   isFileDrag L22-33 · SidebarFolderDrop L34-140
-- `SidebarHostPressureWarning.browser.test.tsx` (171)
-  Machine L10-16 · setup L66-88
+- `SidebarHostPressureWarning.browser.test.tsx` (172)
+  Machine L11-17 · setup L67-89
 - `SidebarHostPressureWarning.tsx` (305)
   GT L42 · Strained L43-49 · SidebarHostPressureWarning L53-152 · KindExplanations L154-172 · MachinesDetails L173-201 · AgentList L203-223 · hostPressureAgentUsage L224-238 · HostPressureAgentRow L240-304
 - `SidebarListMarkers.tsx` (162)
   SortableSidebarMarker L14-47 · SidebarSectionPlaceholder L49-77 · SidebarDragBoundary L79-114 · SidebarSectionHeader L121-161
 - `SidebarProjectFolderHeader.tsx` (226)
   folderSection L36-40 · sidebarFolderRowId L41-49 · SidebarProjectFolderHeader L50-225
-- `SidebarProjectScopeMenu.tsx` (497)
-  identityKey L48-50 · ProjectScopeRowIcon L52-66 · SidebarProjectScopeMenuProps L68-88 · SidebarProjectScopeMenu L89-496
-- `SidebarProviderUpdatePill.browser.test.tsx` (68)
-  provider L19-40 · setup L42-44
+- `SidebarProjectScopeMenu.tsx` (499)
+  identityKey L47-49 · ProjectScopeRowIcon L51-65 · SidebarProjectScopeMenuProps L67-88 · SidebarProjectScopeMenu L89-498
+- `SidebarProviderUpdatePill.browser.test.tsx` (69)
+  provider L20-41 · setup L43-45
 - `SidebarProviderUpdatePill.tsx` (228)
   latestProviderCheckedAt L39-47 · SidebarProviderUpdatePill L49-227
 - `SidebarSearchResults.tsx` (182)
   RowProps L14-16 · createSearchHighlight L17-23 · SearchHighlight L25-27 · activeSearchResultIndex L28-35 · searchResultElementId L37 · SidebarRecentSearches L43-95 · SidebarThreadSearchResults L99-181
-- `SidebarThreadGroup.tsx` (600)
-  Thread L77 · Outline L78-90 · resolveHeadingStatus L104-127 · outlineGroupId L128-129 · outlineSection L130-132 · collapseKey L139-143 · sidebarOutlines L144-183 · useSidebarOutlines L195-242 · SidebarThreadGroup L244-599
+- `SidebarThreadGroup.tsx` (603)
+  Thread L79 · Outline L80-92 · resolveHeadingStatus L107-130 · outlineGroupId L131-132 · outlineSection L133-135 · collapseKey L142-146 · sidebarOutlines L147-186 · useSidebarOutlines L198-245 · SidebarThreadGroup L247-602
 - `SidebarThreadHeader.tsx` (202)
   SidebarThreadHeaderProps L23-40 · SidebarThreadHeader L42-123 · SidebarSearchInput L124-164 · SidebarHeaderIconButton L166-201
-- `SidebarThreadHostPressure.tsx` (65) — Selects primitives and the server's own agent object, so only culprit rows re-render.
-  useThreadHostPressureNote L15-35 · SidebarThreadHostPressureIcon L36-50 · SidebarThreadHostPressureLine L52-64
-- `SidebarThreadRow.tsx` (2668)
-  SidebarProviderEntry L185-195 · PendingSyncLabel L196-212 · RelativeTimeLabel L213-219 · SnoozeWakeLabel L221-225 · JumpHintBadge L227-236 · JUMP_HINT_SLOT_CLASS_NAME L237-238 · WorkingDuration L240-246 · WorkingDurationLabel L247-256 · terminalProcessLabel L258-271 · SidebarProviderStack L276-325 · SidebarThreadTooltip L327-501 · ThreadRowQuickActions L502-550 · SnoozeMenuButton L552-643 · SortableThreadRowBag L645-648 · draftSurfaceClassName L650 · draftPenClassName L651-653 · sidebarCardHeightRem L654-676 · SIDEBAR_GROUP_DRAG_OFFSET L677 · SIDEBAR_SORTABLE_DRAG_DISABLED L678 · SIDEBAR_SORTABLE_DRAG_ENABLED L679-683 · SortableThreadRow L684-728 · SidebarSweepAction L729 · TopStatusIcon L776-787 · resolveThreadStatusPresentation L788-869 · resolveSidebarThreadStatus L870-903 · ThreadTopStatusLabel L905-931 · SidebarThreadRowProps L933-1013 · ThreadRenameInput L1014-1059 · withoutStraySpacers L1060-1069 · SidebarThreadRow L1077-2431 · +1 more
+- `SidebarThreadHostPressure.tsx` (61) — Selects primitives and the server's own agent object, so only culprit rows re-render.
+  useThreadHostPressureNote L11-31 · SidebarThreadHostPressureIcon L32-46 · SidebarThreadHostPressureLine L48-60
+- `SidebarThreadRow.tsx` (2681)
+  SidebarProviderEntry L182-192 · PendingSyncLabel L193-209 · RelativeTimeLabel L210-216 · SnoozeWakeLabel L218-222 · JumpHintBadge L224-233 · JUMP_HINT_SLOT_CLASS_NAME L234-235 · WorkingDuration L237-243 · WorkingDurationLabel L244-253 · terminalProcessLabel L255-268 · SidebarProviderStack L273-322 · SidebarThreadTooltip L324-498 · ThreadRowQuickActions L499-547 · SnoozeMenuButton L549-640 · SortableThreadRowBag L642-645 · draftSurfaceClassName L647-648 · draftPenClassName L650-652 · sidebarCardHeightRem L653-675 · SIDEBAR_GROUP_DRAG_OFFSET L676 · SIDEBAR_SORTABLE_DRAG_DISABLED L677 · SIDEBAR_SORTABLE_DRAG_ENABLED L678-682 · SortableThreadRow L683-727 · SidebarSweepAction L728 · TopStatusIcon L775-786 · resolveThreadStatusPresentation L787-868 · resolveSidebarThreadStatus L869-902 · ThreadTopStatusLabel L904-930 · SidebarThreadRowProps L932-1012 · ThreadRenameInput L1013-1058 · withoutStraySpacers L1059-1068 · SidebarThreadRow L1076-2444 · +1 more
 - `SidebarThreadUndoNotice.tsx` (104)
   SidebarThreadUndoNotice L60-103
-- `SidebarUpdateCapsule.tsx` (247)
-  useNow L29-37 · useUpdateRunMachineViews L39-54 · restartSecondsLeft L56-60 · localStatusLabel L62-77 · SidebarUpdateCapsule L79-246
-- `SidebarUpdatePill.browser.test.tsx` (160)
-  nightlyUpdate L60-79 · setup L81-159
-- `SidebarUpdatePill.tsx` (714)
-  SidebarUpdatePopoverChangeDetails L65-67 · SidebarUpdatePopoverHandle L68 · shouldUseSidebarUpdateReleaseNotesPopover L70-75 · handleSidebarUpdateReleaseNotesPopoverOpenChange L77-82 · openSidebarUpdateReleaseNotesPopoverOnForwardTab L84-92 · resolveSidebarUpdatePresentation L94-129 · SidebarUpdateArchitectureWarning L131-133 · SidebarUpdateArchitectureWarningContent L135-153 · downloadLocalUpdate L159-183 · installLocalUpdate L185-208 · confirmAndInstallLocalUpdate L210-231 · ManualUpdateNotice L233-277 · SidebarUpdatePill L279-281 · SidebarUpdateControl L283-713
-- `SidebarUpdateReleaseNotes.tsx` (174)
-  DesktopUpdateShell L15 · keyReleaseNoteItems L17-26 · formatReleaseAge L27-36 · ReleaseLink L38-60 · SidebarUpdateReleaseNotes L62-173
-- `UpdateEverythingDialog.tsx` (351)
-  UpdateEverythingDialogProps L43-63 · UpdateEverythingDialogContentProps L65-70 · UpdateEverythingDialog L72-90 · UpdateEverythingDialogContent L98-334 · RunningThreads L336-350
+- `SidebarUpdateCapsule.tsx` (249)
+  useNow L29-37 · useUpdateRunMachineViews L39-54 · restartSecondsLeft L56-60 · localStatusLabel L62-77 · SidebarUpdateCapsule L79-248
+- `SidebarUpdatePill.browser.test.tsx` (242)
+  nightlyUpdate L71-90 · setup L92-241
+- `SidebarUpdatePill.tsx` (737)
+  SidebarUpdatePopoverChangeDetails L66-68 · SidebarUpdatePopoverHandle L69 · shouldUseSidebarUpdateReleaseNotesPopover L71-76 · handleSidebarUpdateReleaseNotesPopoverOpenChange L78-83 · openSidebarUpdateReleaseNotesPopoverOnForwardTab L85-93 · resolveSidebarUpdatePresentation L95-130 · SidebarUpdateArchitectureWarning L132-134 · SidebarUpdateArchitectureWarningContent L136-154 · downloadLocalUpdate L160-184 · installLocalUpdate L186-209 · confirmAndInstallLocalUpdate L211-240 · ManualUpdateNotice L242-286 · SidebarUpdatePill L288-290 · SidebarUpdateControl L292-736
+- `SidebarUpdateReleaseNotes.tsx` (189)
+  DesktopUpdateShell L16 · keyReleaseNoteItems L18-27 · formatReleaseAge L28-37 · ReleaseLink L39-61 · SidebarUpdateReleaseNotes L63-188
+- `UpdateEverythingDialog.tsx` (362)
+  UpdateEverythingDialogProps L44-65 · UpdateEverythingDialogContentProps L67-72 · UpdateEverythingDialog L74-92 · UpdateEverythingDialogContent L100-345 · RunningThreads L347-361
 - `delegatedGroups.test.ts` (139)
   thread L20-49
-- `delegatedGroups.ts` (91) — Quack: delegated tasks (`delegatedFrom`) nest under their parent thread in the
-  DelegatedThread L13-18 · DelegatedChildrenIndex L20 · delegatedThreadKey L22-25 · indexDelegatedChildren L26-44 · delegatedDescendants L45-62 · SidebarDelegatedThread L64-73 · indexSidebarDelegatedChildren L74-90
+- `delegatedGroups.ts` (90) — Quack: delegated tasks (`delegatedFrom`) nest under their parent thread in the
+  DelegatedThread L12-17 · DelegatedChildrenIndex L19 · delegatedThreadKey L21-24 · indexDelegatedChildren L25-43 · delegatedDescendants L44-61 · SidebarDelegatedThread L63-72 · indexSidebarDelegatedChildren L73-89
 - `mainAppLocation.browser.test.tsx` (171)
   ReturnControls L14-29 · settled L30-170
-- `mainAppLocation.ts` (181) — Settings and Usage open as modals over the last main-app view.
-  isAppModalPage L8-15 · isSidebarUtilityPage L17-25 · isShellLessPage L34-36 · AppModalReturnLocation L41-51 · readDismissedAppModalEntryKeys L59-68 · dismissAppModalEntries L70-77 · startMainAppLocationTracking L78-143 · getAppModalReturnThreadTarget L144-146 · useNavigateToMainApp L148-153 · useCloseAppModal L154-180
+- `mainAppLocation.ts` (182) — Settings and Usage open as modals over the last main-app view.
+  isAppModalPage L8-15 · isSidebarUtilityPage L17-26 · isShellLessPage L35-37 · AppModalReturnLocation L42-52 · readDismissedAppModalEntryKeys L60-69 · dismissAppModalEntries L71-78 · startMainAppLocationTracking L79-144 · getAppModalReturnThreadTarget L145-147 · useNavigateToMainApp L149-154 · useCloseAppModal L155-181
 - `routeReveal.browser.test.tsx` (173)
   RevealList L9-30
 - `routeReveal.ts` (135) — AppSidebarLayout owns this so drawer and Settings remounts preserve the chosen project scope.
   SidebarRouteReveal L14-19 · pendingSidebarRouteReveal L21-33 · completeSidebarRouteReveal L35-41 · useActiveRowReveal L42-106 · RevealableThread L108-112 · resolveSidebarRouteReveal L113-134
 - `sidebarRowLayout.ts` (29) — Text items split a crowded line evenly and give back what they don't need, so a short branch
   sidebarRowItemFlexClassName L11-28
-- `updateEverything.logic.test.ts` (488)
-  machine L23-56 · withoutDesktopControl L57-487
-- `updateEverything.logic.ts` (1156)
-  UpdateEverythingMachine L31-47 · RestartingMachine L49-52 · collectRestartingMachines L54-76 · SkippedMachine L78-85 · resolveFleetTargetVersion L90-103 · collectServerUpdateTargets L104-170 · unavailableReason L172-193 · ChannelSwitchRelease L194-200 · channelSwitchLabel L201-210 · ChannelSwitchBlock L214 · channelSwitchBlock L216-226 · channelSwitchBlockReason L228-251 · localChannelSwitchBlockReason L253-281 · localSwitchBlockReason L282-316 · managedMachineUpdateDenial L317-335 · collectChannelSwitchTargets L336-423 · awaitsTrackSwitch L424-436 · isOnTrack L438-442 · trackSwitchMove L443-466 · UpdateEverythingSteps L468-489 · runUpdateEverything L490-562 · UpdateRunMachineStatus L564-570 · UpdateRunMachine L572-582 · UpdateEverythingRun L584-591 · machineProviderFailure L593-602 · finishMachineProviders L604-617 · resolveUpdateRunMachineStatus L619-632 · RestoredRetry L633-636 · resolveRestoredRetry L637-655 · isServerUpdateHandedOff L657-659 · +14 more
-- `updateEverythingRun.test.ts` (190)
-  relaunchWhileRestarting L15-189
-- `updateEverythingRun.tsx` (459)
-  useUpdateEverythingRun L40-42 · setUpdateEverythingRun L44-48 · updateRunMachines L50-54 · settleUpdateRunMachine L56-75 · runsVersion L77-82 · retryFailedUpdateRunServers L84-150 · dismissSettledUpdateRunMachines L152-161 · waitForServerUpdateHandoff L163-184 · waitForUpdateRestart L188-201 · postponeUpdateRestart L203-205 · HandedOffServer L219 · saveUpdateEverythingResult L233-268 · clearSavedUpdateEverythingResult L270-274 · takeSavedUpdateEverythingResult L276-290 · showUpdateEverythingResult L292-304 · followHandedOffServers L306-426 · startDesktopUpdateLaunchNotice L427-458
+- `updateEverything.logic.test.ts` (506)
+  machine L21-54 · withoutDesktopControl L55-66 · refusing L68-505
+- `updateEverything.logic.ts` (1169)
+  UpdateEverythingMachine L29-46 · RestartingMachine L48-51 · collectRestartingMachines L53-75 · SkippedMachine L77-84 · resolveFleetTargetVersion L89-102 · collectServerUpdateTargets L103-178 · unavailableReason L180-201 · ChannelSwitchRelease L202-208 · channelSwitchLabel L209-218 · ChannelSwitchBlock L222 · channelSwitchBlock L224-234 · channelSwitchBlockReason L236-259 · localChannelSwitchBlockReason L261-289 · localSwitchBlockReason L290-324 · managedMachineUpdateDenial L325-343 · collectChannelSwitchTargets L344-436 · awaitsTrackSwitch L437-449 · isOnTrack L451-455 · trackSwitchMove L456-479 · UpdateEverythingSteps L481-502 · runUpdateEverything L503-575 · UpdateRunMachineStatus L577-583 · UpdateRunMachine L585-595 · UpdateEverythingRun L597-604 · machineProviderFailure L606-615 · finishMachineProviders L617-630 · resolveUpdateRunMachineStatus L632-645 · RestoredRetry L646-649 · resolveRestoredRetry L650-668 · isServerUpdateHandedOff L670-672 · +14 more
+- `updateEverythingRun.test.ts` (193)
+  relaunchWhileRestarting L17-192
+- `updateEverythingRun.tsx` (503)
+  useUpdateEverythingRun L48-50 · setUpdateEverythingRun L52-56 · updateRunMachines L58-62 · settleUpdateRunMachine L64-83 · runsVersion L85-90 · retryFailedUpdateRunServers L92-158 · dismissSettledUpdateRunMachines L160-169 · waitForServerUpdateHandoff L171-192 · waitForUpdateRestart L196-209 · postponeUpdateRestart L211-213 · HandedOffServer L227 · saveUpdateEverythingResult L241-276 · clearSavedUpdateEverythingResult L278-282 · takeSavedUpdateEverythingResult L284-298 · formatUpdateEverythingToastDescription L300-319 · showUpdateEverythingResult L321-340 · followHandedOffServers L342-462 · startDesktopUpdateLaunchNotice L463-502
 - `useThreadIntentPrefetch.ts` (53) — A tap leaves the row before its click opens the thread, so the hold outlives the pointer.
   useThreadIntentPrefetch L16-52
-- `useUpdateEverything.ts` (316)
-  isHostedByThisApp L50-58 · ReportLocalUpdateError L60 · useUpdateEverything L69-315
+- `useUpdateEverything.ts` (324)
+  isHostedByThisApp L50-58 · ReportLocalUpdateError L60 · useUpdateEverything L69-323

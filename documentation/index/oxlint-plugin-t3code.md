@@ -11,6 +11,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `index.ts` (91)
 - `utils.ts` (59)
   ExpressionWrapper L4-9 · AstNode L11 · unwrapExpression L25-33 · getPropertyName L35-48 · isIdentifier L50-58
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
 
 ## oxlint-plugin-t3code/rules/
 - `max-settings-description-length.test.ts` (44)
@@ -60,8 +61,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `no-polling-loop-in-tests.test.ts` (194)
 - `no-polling-loop-in-tests.ts` (195)
   LoopNode L13
-- `no-raw-mcp-registration.test.ts` (132)
-- `no-raw-mcp-registration.ts` (132)
+- `no-raw-mcp-registration.test.ts` (140)
+- `no-raw-mcp-registration.ts` (135)
 - `no-raw-resize-observer.test.ts` (27)
 - `no-raw-resize-observer.ts` (34)
   isResizeObserverConstructor L5-33
@@ -84,7 +85,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `no-unscoped-has.test.ts` (124) — oxlint-disable t3code/no-unscoped-has -- the fixtures are invalid on purpose
 - `no-unscoped-has.ts` (220) — A class, id, attribute, or leading tag narrows a compound. Negated ones don't,
   variantGroups L23-45 · closingParen L47-54 · isWrapperSubject L56-73 · hasCompounds L75-107 · withoutNegations L109-126 · findUnscopedHasVariants L128-151 · siblingCompounds L152-166 · hasArguments L168-172 · findNegatedPositionVariants L174-219
-- `no-untranslated-copy.ts` (455) — Props and object keys whose string values users read.
+- `no-untranslated-copy.ts` (457) — Props and object keys whose string values users read.
 - `no-wall-clock-in-tests.test.ts` (48)
 - `no-wall-clock-in-tests.ts` (108)
 - `prefer-catch-tags.test.ts` (44)
@@ -106,5 +107,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `require-suppression-reason.ts` (73)
 
 ## oxlint-plugin-t3code/test/
-- `utils.ts` (421) — oxlint is only a transitive dependency (via vite-plus), so its bin placement
-  OxlintFixtureFailure L21-28 · OxlintHarnessFailure L32-40 · OxlintFixtureExpectedFailure L42-49 · OxlintJsonDiagnostic L59 · RuleHarness L71-91 · RuleHarnessOptions L93-96 · BatchFixtureCase L98-103 · BatchCaseResult L105-109 · BatchError L111-115 · BatchOutcome L117-119 · BatchState L121-126 · createOxlintRuleHarness L348-420
+- `utils.ts` (422) — oxlint is only a transitive dependency (via vite-plus), so its bin placement
+  OxlintFixtureFailure L22-29 · OxlintHarnessFailure L33-41 · OxlintFixtureExpectedFailure L43-50 · OxlintJsonDiagnostic L60 · RuleHarness L72-92 · RuleHarnessOptions L94-97 · BatchFixtureCase L99-104 · BatchCaseResult L106-110 · BatchError L112-116 · BatchOutcome L118-120 · BatchState L122-127 · createOxlintRuleHarness L349-421

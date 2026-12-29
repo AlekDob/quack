@@ -9,43 +9,43 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `IgnorePatterns.test.ts` (101)
 - `IgnorePatterns.ts` (305) — Gitignore-syntax matching for `.ignore` files, which git cannot evaluate for us. Patterns come
   Token L7-14 · Pattern L16-23 · IgnoreDecision L25-27 · globBytes L28-33 · parseClass L50-84 · isTrailingCharacterEscaped L86-93 · compileFastMatcher L94-106 · parseLine L108-172 · matches L183-266 · IgnoreFile L268-271 · parseIgnoreFile L273-304
-- `KnownWorkspaces.ts` (158) — Client-supplied worktrees count only under managed folders or when Git lists them for the project.
-  UnknownWorkspaceError L18-30 · isWithinRoot L31-37 · KnownWorkspaces L39-49 · make L50-155 · layer L157
-- `LayoutCommandApprovalWrites.ts` (53) — Records and withdraws approvals of a project's `worktreeLayout` commands. An approval lets the
-  LayoutCommandApprovalWrites L15-25 · layer L52
-- `LayoutCommandApprovals.ts` (64) — Which of a project's `worktreeLayout` commands a person approved, by the hash of the exact
-  LayoutCommandApprovals L17-26 · failed L28-35 · commandHash L36-39 · layer L63
-- `TaskFolderStore.ts` (194) — The record of each task folder. Reads live here so the services that only need to know where a
-  TaskFolderStore L17-26 · layer L193
-- `TaskFolders.test.ts` (1870) — oxlint-disable-next-line effecttsgo/node-builtin-import -- a clone needs a remote that never answers.
-- `TaskFolders.testkit.ts` (221)
-  taskFoldersTestProjectId L27-29 · TaskFoldersTestState L30-50 · layerTaskFoldersWithGit L51-204 · approveLayoutCommands L205-216 · revokeCreateCommand L217-220
-- `TaskFolders.ts` (2179)
-  TaskFolderPlan L73-95 · requireSomeRepository L96-119 · leftOutRepositoriesDetail L120-125 · TaskFolderRemoval L127-132 · TaskFolderCheckout L133-137 · TaskFolders L139-287 · TaskFolderCheckoutBlockedError L292-309 · ProjectCommands L310-315 · ProjectCommandsNow L316-321 · projectCommandsForLink L322-332 · projectCommandsForAgent L333-350 · ClearedLayoutCommand L352-359 · findWorktreeThreadIds L368-395 · layer L2178
-- `WorkspaceEntries.test.ts` (975)
+- `KnownWorkspaces.ts` (148) — Client-supplied worktrees count only under managed folders or when Git lists them for the project.
+  UnknownWorkspaceError L18-30 · isWithinRoot L31-37 · KnownWorkspaces L39-49 · make L50-145 · layer L147
+- `LayoutCommandApprovalWrites.ts` (57)
+  LayoutCommandApprovalWrites L19-29 · layer L56
+- `LayoutCommandApprovals.ts` (68)
+  LayoutCommandApprovals L21-30 · failed L32-39 · commandHash L40-43 · layer L67
+- `TaskFolderStore.ts` (199)
+  TaskFolderStore L22-31 · layer L198
+- `TaskFolders.test.ts` (1985) — oxlint-disable-next-line effecttsgo/node-builtin-import -- a clone needs a remote that never answers.
+- `TaskFolders.testkit.ts` (229)
+  taskFoldersTestProjectId L25-27 · TaskFoldersTestState L28-53 · layerTaskFoldersWithGit L54-212 · approveLayoutCommands L213-224 · revokeCreateCommand L225-228
+- `TaskFolders.ts` (2246)
+  TaskFolderPlan L81-103 · requireSomeRepository L104-127 · leftOutRepositoriesDetail L128-133 · TaskFolderRemoval L135-140 · TaskFolderCheckout L141-145 · TaskFolders L147-295 · TaskFolderCheckoutBlockedError L300-317 · ProjectCommands L318-323 · ProjectCommandsNow L324-329 · projectCommandsForLink L330-340 · projectCommandsForAgent L341-358 · ClearedLayoutCommand L360-367 · findWorktreeThreadIds L376-403 · layer L2245
+- `WorkspaceEntries.test.ts` (990)
   writeTextFile L35-47
-- `WorkspaceEntries.ts` (878) — oxlint-disable effecttsgo/node-builtin-import -- listing needs Dirents from readdir and Promise-based stat/rea
-  WorkspaceEntriesWindowsPathUnsupportedError L36-48 · WorkspaceEntriesCurrentProjectRequiredError L50-59 · WorkspaceEntriesReadDirectoryError L61-78 · WorkspaceEntriesBrowseError L80-84 · WorkspaceEntriesBrowseError L85 · WorkspaceEntriesError L87-96 · WorkspaceEntriesError L97 · WorkspaceEntries L99-121 · make L174-872 · layer L874-877
-- `WorkspaceFileSystem.test.ts` (838)
-- `WorkspaceFileSystem.ts` (783) — oxlint-disable effecttsgo/node-builtin-import -- contained reads and writes open with O_NOFOLLOW and O_NONBLOC
-  Realpath L61-66 · WorkspaceFileSystemOperationError L68-91 · WorkspaceFilePathEscapeError L93-105 · WorkspacePathNotFileError L107-118 · WorkspaceBinaryFileError L120-131 · WorkspaceFileChangedError L133-144 · WorkspaceFileSystemError L146-151 · WorkspaceFileSystemError L152 · WorkspaceFileSystem L154-178 · startsWithUtf8Bom L182-201 · make L202-780 · layer L782
-- `WorkspaceFolders.test.ts` (806) — oxlint-disable effecttsgo/node-builtin-import -- FileSystem cannot create a FIFO.
-- `WorkspaceFolders.ts` (819)
-  ThreadFolder L40-46 · ThreadWorkspace L48-52 · WorkspaceFolders L58-86 · parseGitmodulesPaths L116-166 · DeclaredSubmodules L183-186 · discoverFolders L482-533 · mergeProjectFolders L534-548 · projectFolders L549-560 · sameProjectFolders L561-573 · layer L818
+- `WorkspaceEntries.ts` (888) — oxlint-disable effecttsgo/node-builtin-import -- listing needs Dirents from readdir and Promise-based stat/rea
+  WorkspaceEntriesWindowsPathUnsupportedError L36-48 · WorkspaceEntriesCurrentProjectRequiredError L50-59 · WorkspaceEntriesReadDirectoryError L61-78 · WorkspaceEntriesBrowseError L80-84 · WorkspaceEntriesBrowseError L85 · WorkspaceEntriesError L87-96 · WorkspaceEntriesError L97 · WorkspaceEntries L99-121 · make L174-882 · layer L884-887
+- `WorkspaceFileSystem.test.ts` (912)
+- `WorkspaceFileSystem.ts` (866) — oxlint-disable effecttsgo/node-builtin-import -- contained reads and writes open with O_NOFOLLOW and O_NONBLOC
+  Realpath L65-70 · WorkspaceFileSystemOperationError L72-95 · WorkspaceFilePathEscapeError L97-109 · WorkspacePathNotFileError L111-122 · WorkspaceBinaryFileError L124-135 · WorkspaceFileChangedError L137-148 · WorkspaceFileSystemError L150-155 · WorkspaceFileSystemError L156 · WorkspaceFileSystem L158-182 · startsWithUtf8Bom L186-203 · readStart L205-214 · restoreStart L216-233 · replaceContents L234-271 · make L272-863 · layer L865
+- `WorkspaceFolders.test.ts` (826) — oxlint-disable effecttsgo/node-builtin-import -- FileSystem cannot create a FIFO.
+- `WorkspaceFolders.ts` (834)
+  ThreadFolder L40-46 · ThreadWorkspace L48-52 · WorkspaceFolders L58-86 · parseGitmodulesPaths L116-166 · DeclaredSubmodules L183-186 · discoverFolders L482-533 · mergeProjectFolders L534-563 · projectFolders L564-575 · sameProjectFolders L576-588 · layer L833
 - `WorkspacePaths.test.ts` (55)
-- `WorkspacePaths.ts` (216)
-  WorkspaceRootNotExistsError L12-22 · WorkspaceRootCreateFailedError L24-35 · WorkspaceRootStatFailedError L37-49 · WorkspaceRootNotDirectoryError L51-61 · WorkspacePathOutsideRootError L63-73 · WorkspacePathsError L75-81 · WorkspacePathsError L82 · WorkspacePaths L84-105 · layer L215
-- `WorkspaceSearchIndex.test.ts` (1196)
-  WatchAttempt L1000-1002
-- `WorkspaceSearchIndex.ts` (3004) — oxlint-disable effecttsgo/node-builtin-import -- readdir with file types avoids an lstat per child
-  FileFinderCreate L49-56 · WORKSPACE_INDEX_IDLE_TTL L69 · WorkspaceSearchIndexCreateFailed L94-105 · WorkspaceSearchIndexScanTimedOut L107-117 · WorkspaceSearchIndexSearchFailed L119-132 · WorkspaceSearchIndexRefreshFailed L134-145 · WorkspaceSearchIndexDestroyFailed L147-157 · WorkspaceSearchIndex L159-179 · toPosixPath L180-182 · trimDirectorySeparator L184-186 · parentPathOf L188-191 · toProjectEntry L193-203 · toFileEntry L205-208 · toDirectoryEntry L210-213 · isLoneFuzzyPath L215-221 · SearchPage L223 · mapFileSearchResult L225-243 · mapDirectorySearchResult L245-259 · mapMixedSearchResult L261-286 · codePointAt L290-293 · codePointBefore L295-304 · isGrepGlob L305-310 · isGrepFilterWord L312-323 · insertRegexFlags L325-337 · withGitGrepCrlfRegex L340-345 · stripInternalRegexFlags L346-348 · preserveRegexWhitespace L355-409 · isLonePathSearchWord L410-415 · isPlainGrepFilterWord L416-419 · foldCaseForFffLiteralQuery L421-473 · +43 more
+- `WorkspacePaths.ts` (278)
+  isUnreachableFolder L21-22 · WorkspaceRootNotExistsError L24-38 · WorkspaceRootCreateFailedError L40-51 · WorkspaceRootStatFailedError L53-65 · WorkspaceRootNotDirectoryError L67-81 · WorkspacePathOutsideRootError L83-93 · WorkspacePathsError L95-101 · WorkspacePathsError L102 · WorkspacePaths L104-125 · projectFileProbe L134-167 · layer L277
+- `WorkspaceSearchIndex.test.ts` (1223)
+  WatchAttempt L1027-1029
+- `WorkspaceSearchIndex.ts` (3065) — oxlint-disable effecttsgo/node-builtin-import -- readdir with file types avoids an lstat per child
+  FileFinderCreate L55-62 · WORKSPACE_INDEX_IDLE_TTL L75 · WorkspaceSearchIndexCreateFailed L100-111 · WorkspaceSearchIndexScanTimedOut L113-123 · WorkspaceSearchIndexSearchFailed L125-138 · WorkspaceSearchIndexRefreshFailed L140-151 · WorkspaceSearchIndexDestroyFailed L153-163 · WorkspaceSearchIndex L165-185 · toPosixPath L186-188 · trimDirectorySeparator L190-192 · parentPathOf L194-197 · toProjectEntry L199-209 · toFileEntry L211-214 · toDirectoryEntry L216-219 · isLoneFuzzyPath L221-227 · SearchPage L229 · mapFileSearchResult L231-249 · mapDirectorySearchResult L251-265 · mapMixedSearchResult L267-292 · codePointAt L296-299 · codePointBefore L301-310 · isGrepGlob L311-316 · isGrepFilterWord L318-329 · insertRegexFlags L331-343 · withGitGrepCrlfRegex L346-351 · stripInternalRegexFlags L352-354 · preserveRegexWhitespace L361-417 · isLonePathSearchWord L418-423 · isPlainGrepFilterWord L424-427 · foldCaseForFffLiteralQuery L429-481 · +44 more
 - `fileHeaderMimeType.ts` (45) — A CRLF checkout must not make the line-ending carriage return part of the interpreter name.
   fileHeaderMimeType L3-44
 - `hostDrivePath.test.ts` (46)
 - `hostDrivePath.ts` (50) — Git Bash, which runs Claude Code's Bash tool on Windows, prints `C:\x` as `/c/x`.
   toHostDrivePath L14-43 · opensWindowsDrivePaths L44-49
-- `restoreMissingWorktree.ts` (631)
-  WorktreeRecreateError L31-42 · WorktreeRecreateNoBaseError L44-53 · RecreatedWorktree L60-63 · WorktreeThread L65-73 · makeFindRemovedWorktree L112-144 · makeRestoreMissingWorktree L146-445 · RestoreError L447-450 · ThreadWorktreeRestore L452-477 · layerThreadWorktreeRestore L478-591 · makePrepareTerminalLaunch L592-630
+- `restoreMissingWorktree.ts` (644)
+  WorktreeRecreateError L28-39 · WorktreeRecreateNoBaseError L41-50 · RecreatedWorktree L57-60 · WorktreeThread L62-70 · makeFindRemovedWorktree L109-141 · makeRestoreMissingWorktree L143-458 · RestoreError L460-463 · ThreadWorktreeRestore L465-490 · layerThreadWorktreeRestore L491-604 · makePrepareTerminalLaunch L605-643
 - `windowsDriveMount.ts` (56) — The Windows directory behind the deepest mount holding `dir`, read from
   normalizeWindowsPath L9-16 · windowsMountFor L17-55
 - `workspaceLease.ts` (279) — oxlint-disable effecttsgo/node-builtin-import -- lease wrappers do not require FileSystem/Path services

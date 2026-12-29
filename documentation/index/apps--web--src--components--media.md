@@ -10,14 +10,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L13-16 · image L18-24 · failDecode L25-58
 - `AttachmentImage.tsx` (93) — Keep import expressions outside hooks until React Compiler supports them.
   AttachmentImageProps L4-11 · AttachmentImage L14-37 · DecodeAttempt L39 · DecodedImage L41-92
-- `MediaActions.test.tsx` (186)
-  hostSource L78-87 · openMenu L89-185
-- `MediaActions.tsx` (303)
-  MediaActionSource L40-48 · mediaFileName L50-54 · allowsHostMedia L56-58 · canReadHostMedia L60-64 · useMediaActions L66-138 · MediaActions L140-302
-- `MediaVideoPlayer.browser.test.tsx` (87) — The observer never reports the video as visible, so it keeps preload="none" and never
-  HiddenIntersectionObserver L10-13 · expectVideoSrc L15-17 · loadMetadata L19-86
-- `MediaVideoPlayer.tsx` (226)
-  MediaVideoPlayerProps L14-31 · MediaVideoPlayer L33-225
+- `MediaActions.test.tsx` (202)
+  hostSource L79-88 · openMenu L90-201
+- `MediaActions.tsx` (327)
+  MediaActionSource L40-48 · mediaFileName L50-54 · allowsHostMedia L56-58 · canReadHostMedia L60-64 · useMediaActions L66-155 · MediaActions L157-326
+- `MediaVideoPlayer.browser.test.tsx` (111) — The observer never reports the video as visible, so it keeps preload="none" and never
+  HiddenIntersectionObserver L10-13 · expectVideoSrc L15-17 · loadMetadata L19-110
+- `MediaVideoPlayer.tsx` (251)
+  MediaVideoPlayerProps L15-35 · MediaVideoPlayer L37-250
 - `OpenMediaLink.tsx` (47)
   OpenMediaLink L8-46
 - `cancelDetachedImage.ts` (12) — Removing an img from the DOM leaves its download running. React also detaches refs

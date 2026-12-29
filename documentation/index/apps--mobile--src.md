@@ -6,15 +6,17 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/
-- `App.tsx` (466)
-  getAppStateFromPath L159-170 · appLinkAction L218-222 · linkToAppPath L224-226 · handleNavigationStateChange L230-243 · handleNavigationReady L245-257 · installForegroundReturns L258-267 · ConnectLaunch L310-343 · SplashScreenCoordinator L345-387 · QuickActionsLanguage L389-399 · App L401-413 · AppContent L415-465
-- `Stack.tsx` (1045)
-  modelPickerDetent L242-247 · workspaceLocationFromState L485-498 · rootPathnameFromState L500-503 · RootStackLayout L505-554 · NotFoundScreen L556-595 · GuardedScreenLayout L946-961 · ScreenRenderFallback L963-989 · RootStack L997-1034 · RootStackType L1036
+- `App.tsx` (484)
+  getAppStateFromPath L161-172 · appLinkAction L220-224 · linkToAppPath L226-228 · handleNavigationStateChange L232-245 · handleNavigationReady L247-259 · installForegroundReturns L260-273 · ConnectLaunch L317-350 · SplashScreenCoordinator L352-392 · QuickActionsLanguage L394-404 · App L406-418 · AppContent L420-483
+- `Stack.tsx` (1125)
+  modelPickerDetent L268-273 · workspaceLocationFromState L560-573 · rootPathnameFromState L575-578 · RootStackLayout L580-629 · NotFoundScreen L631-670 · GuardedScreenLayout L1026-1041 · ScreenRenderFallback L1043-1069 · RootStack L1077-1114 · RootStackType L1116
 - `dependency-graph.test.ts` (213) — Dynamic imports cannot create Metro initialization cycles: they resolve after both modules initialize.
   Platform L14 · isRelevantForPlatform L24-30 · collectSourceFiles L32-45 · resolveRelative L47-67 · ParsedImport L69-72 · parseImports L74-89 · Layer L91 · layerOf L93-99 · PlatformGraph L101-106 · buildPlatformGraph L108-142 · findCycles L144-202
-- `reactCompilerCoverage.test.ts` (207) — Remove bailout entries and manual memoization when compilation starts; this check rejects stale entries.
-  CompilerLoc L43 · CompilerEvent L45-58 · compileLikeMetro L59-84 · compilerBailouts L86-95 · AstNode L97-100 · walkAst L105-118 · compilerCachedCalls L119-206
+- `reactCompilerCoverage.test.ts` (214)
+  startCompilerPool L37-84 · AstNode L86-89 · walkAst L94-107 · compilerCachedCalls L108-213
+- `reactCompilerCoverage.worker.mts` (113) — oxlint-disable effecttsgo/node-builtin-import -- a plain worker thread that compiles source files on disk, wit
+  mobileRoot L6 · requireFromMobile L7-9 · CompilerLoc L26 · CompilerEvent L28-38 · compileLikeMetro L60-71 · compilerBailouts L73-82 · CompilerWorkerData L84-88 · CompilerWorkerMessage L90-95
 - `startup.ts` (154)
   startRememberedThreadPreopen L36-80 · waitForEarlyStartup L101-153
-- `test-fixtures.ts` (73)
-  makeRawThreadShell L16-54 · makeThreadShellFixture L56-72
+- `test-fixtures.ts` (69)
+  makeRawThreadShell L12-50 · makeThreadShellFixture L52-68

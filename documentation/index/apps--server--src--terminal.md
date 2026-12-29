@@ -6,21 +6,21 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/terminal/
-- `Manager.clear.test.ts` (124)
-- `Manager.metadata.test.ts` (114)
+- `Manager.clear.test.ts` (125)
+- `Manager.metadata.test.ts` (115)
 - `Manager.startup.test.ts` (129)
   fakePtyProcess L22-128
-- `Manager.test.ts` (3369)
-  FakePtyProcess L92-149 · FakePtyAdapter L151-181 · GatedPtyAdapter L200-217 · openInput L219-228 · CreateManagerOptions L235-261 · ManagerFixture L263-269 · retainedHistory L355-3368
-- `Manager.ts` (5188) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto digest is effectful; a sync hash ke
-  TerminalSubprocessCheckError L164-184 · TerminalProcessSignalError L186-197 · TerminalCwdRecovery L199-201 · TerminalManager L203-295 · TerminalSubprocessInspectResult L297-301 · TerminalSubprocessInspector L303-308 · ShellCandidate L329-332 · TerminalStartInput L334-339 · TerminalOutputDeltaEntry L341-346 · TerminalSessionState L348-388 · TerminalGrid L390-395 · TerminalViewer L396-404 · PersistHistoryRequest L406-409 · PendingProcessEvent L411-413 · DrainProcessEventAction L415-433 · TerminalManagerState L435-438 · TerminalMetadataChange L440-444 · truncateTerminalWireLabel L446-449 · normalizeChildCommandName L451-466 · terminalWireLabel L468-476 · snapshot L478-501 · incrementalSnapshotHistory L503-553 · snapshotForAttach L555-593 · summary L595-609 · shouldPublishTerminalMetadataEvent L611-625 · terminalEventToAttachEvent L627-643 · isDuplicateAttachSnapshotEvent L645-655 · advanceEventSequence L657-665 · recordOmittedQueries L667-677 · DeliveredOutput L678-681 · +63 more
+- `Manager.test.ts` (3399)
+  FakePtyProcess L89-146 · FakePtyAdapter L148-178 · GatedPtyAdapter L197-214 · openInput L216-225 · CreateManagerOptions L232-258 · ManagerFixture L260-266 · retainedHistory L352-3398
+- `Manager.ts` (5323) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto digest is effectful; a sync hash ke
+  TerminalSubprocessCheckError L163-183 · TerminalProcessSignalError L185-196 · TerminalCwdRecovery L198-200 · TerminalManager L202-294 · TerminalSubprocessInspectResult L296-300 · TerminalSubprocessInspector L302-307 · ShellCandidate L328-331 · TerminalStartInput L333-338 · TerminalOutputDeltaEntry L340-345 · TerminalSessionState L347-387 · TerminalGrid L389-394 · TerminalViewer L395-403 · PersistHistoryRequest L405-408 · PendingProcessEvent L410-412 · DrainProcessEventAction L414-432 · TerminalManagerState L434-437 · TerminalMetadataChange L439-443 · truncateTerminalWireLabel L445-448 · normalizeChildCommandName L450-465 · terminalWireLabel L467-475 · snapshot L477-501 · incrementalSnapshotHistory L503-553 · snapshotForAttach L555-593 · summary L595-609 · shouldPublishTerminalMetadataEvent L611-625 · terminalEventToAttachEvent L627-643 · isDuplicateAttachSnapshotEvent L645-655 · advanceEventSequence L657-665 · recordOmittedQueries L667-677 · DeliveredOutput L678-681 · +64 more
 - `NodePtyAdapter.test.ts` (258)
   makeNativeProcess L17-44 · preparePendingProcess L48-56
 - `NodePtyAdapter.ts` (390)
   NodePtyModuleLoadError L14-25 · NodePtyCancelError L27-34 · NodePtyModuleLoader L36-38 · NodePtyModuleLoaderRef L44-47 · createWindowsInitialClearRewriter L187-232 · NodePtyProcess L234-319 · layer L389
-- `OutputProtocol.test.ts` (627)
-- `OutputProtocol.ts` (393)
-  Window L68-76 · recordSend L83-97 · recordAck L98-110 · OutputWindowOptions L114-116 · withOutputWindow L118-218 · coalesceBatch L225-273 · Listener L275-276 · Subscribe L277-280 · terminalOutputStream L282-392
+- `OutputProtocol.test.ts` (631)
+- `OutputProtocol.ts` (390)
+  Window L65-73 · recordSend L80-94 · recordAck L95-107 · OutputWindowOptions L111-113 · withOutputWindow L115-215 · coalesceBatch L222-270 · Listener L272-273 · Subscribe L274-277 · terminalOutputStream L279-389
 - `browserCommand.test.ts` (50)
 - `browserCommand.ts` (45) — Writes the script integrated terminals get as BROWSER: it runs `t3 browser open` against this
   writeTerminalBrowserCommand L17-44

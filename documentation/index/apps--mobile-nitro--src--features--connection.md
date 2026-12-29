@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/connection/
-- `ConnectDeviceApprovalCoordinator.tsx` (352)
-  ConnectDeviceApprovalCoordinator L36-62 · ManagedHostWatchers L64-86 · NewDeviceNotice L88-91 · NewConnectDeviceWatcher L194-241 · ApprovalAnswer L243 · QueuedApprovalPrompt L245-249 · EnvironmentApprovalWatcher L293-351
+- `ConnectDeviceApprovalCoordinator.tsx` (384)
+  ConnectDeviceApprovalCoordinator L39-65 · ManagedHostWatchers L67-89 · NewDeviceNotice L91-94 · NewConnectDeviceWatcher L206-253 · ApprovalAnswer L255 · QueuedApprovalPrompt L257-261 · reviewWaitingConnectDevice L335-346 · EnvironmentApprovalWatcher L348-383
 - `WelcomeCoordinator.tsx` (72)
   WelcomeRoutes L22 · Welcome L38-46 · WelcomeCoordinator L48-71
 - `WelcomeIntro.tsx` (158)
@@ -15,5 +15,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `WelcomeScreen.tsx` (118) — Backgrounds match the edges of the welcome artwork.
   WelcomeScreen L32-117
 - `connectDeviceApproval.test.ts` (40)
-- `connectDeviceApproval.ts` (93)
-  ConnectDeviceApprovalPrompt L6-10 · describeConnectDevice L12-19 · connectDeviceApprovalPrompts L20-47 · createApprovalPromptQueue L48-92
+- `connectDeviceApproval.ts` (102)
+  ConnectDeviceApprovalPrompt L6-10 · describeConnectDevice L12-19 · connectDeviceApprovalPrompts L20-47 · createApprovalPromptQueue L48-101

@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/terminal/ghostty/
-- `core.test.ts` (914)
-- `host.ts` (42)
-  TerminalLabels L9 · subscribeLabels L19-31 · webGhosttyHost L32-41
+- `core.test.ts` (918)
+- `host.ts` (79)
+  TerminalLabels L9 · subscribeLabels L19-31 · browserZoomFactor L56-67 · webGhosttyHost L68-78
 - `keyCodes.test.ts` (64)
 - `renderer.browser.test.ts` (85)
   pixelsOffBackground L23-32 · scaledContext L33-41
 - `runtimeAbi.test.ts` (36)
   WasmFunction L6 · decodeWasmDataUrl L8-35
-- `surface.test.ts` (1439)
+- `surface.test.ts` (1478)

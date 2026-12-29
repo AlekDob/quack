@@ -8,5 +8,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/
 - `vercel.ts` (75)
   channelCookie L15-24 · config L26-74
-- `vite.config.ts` (571)
-  pendingResponsePlugin L120-127 · resolveDevProxyTarget L196-229 · devCompressionPlugin L238-253 · chunkCycleGuardPlugin L254-278 · dropUnreferencedAssetsPlugin L279-353 · wholeCjkFontsOnlyPlugin L355-368 · bundledDevStableNamesPlugin L369-383 · bootstrapTitlePlugin L384-403
+- `vite.config.ts` (587)
+  pendingResponsePlugin L121-128 · resolveDevProxyTarget L197-230 · devCompressionPlugin L239-254 · chunkCycleGuardPlugin L255-279 · dropUnreferencedAssetsPlugin L280-354 · wholeCjkFontsOnlyPlugin L356-369 · bundledDevStableNamesPlugin L370-384 · bootstrapTitlePlugin L385-404

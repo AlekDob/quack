@@ -11,39 +11,41 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `BrowserDeviceToolbar.tsx` (341)
   Props L39-45 · BrowserDeviceToolbar L47-340
 - `BrowserProfileReporter.test.ts` (111)
-- `BrowserProfileReporter.ts` (163)
-  ProfileReport L18-24 · startBrowserProfileReporting L43-74 · ReportedProfileEntry L76-79 · ReportedProfiles L81 · DueProfileReport L83-92 · takeDueProfileReports L93-113 · dispatchDueProfileReports L114-137 · sameReportInput L139-145 · sameBrowserProfiles L147-162
+- `BrowserProfileReporter.ts` (164)
+  ProfileReport L19-25 · startBrowserProfileReporting L44-75 · ReportedProfileEntry L77-80 · ReportedProfiles L82 · DueProfileReport L84-93 · takeDueProfileReports L94-114 · dispatchDueProfileReports L115-138 · sameReportInput L140-146 · sameBrowserProfiles L148-163
 - `BrowserSurfaceSlot.browser.test.tsx` (43)
-- `BrowserSurfaceSlot.tsx` (190)
-  BrowserSurfaceSlotProps L17-33 · BrowserSurfaceSlot L34-40 · BrowserInMainWindow L42-58 · MainWindowBrowserSurfaceSlot L60-189
+- `BrowserSurfaceSlot.tsx` (194)
+  BrowserSurfaceSlotProps L18-34 · BrowserSurfaceSlot L35-41 · BrowserInMainWindow L43-59 · MainWindowBrowserSurfaceSlot L61-193
 - `BrowserViewportResizeHandles.tsx` (171)
   Props L16-27 · HandleKind L29 · ResizeHandle L36-99 · BrowserViewportResizeHandles L101-170
-- `ElectronBrowserHost.browser.test.tsx` (165)
-  setup L77-95 · renderHost L97-164
-- `ElectronBrowserHost.tsx` (191)
-  hostedBrowserSessions L37-65 · startAnnotationThemeSync L67-96 · openLinkInPreview L98-113 · startElectronBrowserHost L114-132 · ElectronBrowserHost L134-170 · AuthorizedBrowserWebview L172-181 · useTabProfileId L182-190
-- `HostedBrowserWebview.tsx` (500)
-  ElectronWebview L48-61 · HostedBrowserWebview L63-499
+- `ElectronBrowserHost.browser.test.tsx` (161)
+  setup L73-91 · renderHost L93-160
+- `ElectronBrowserHost.tsx` (188)
+  hostedBrowserSessions L34-62 · startAnnotationThemeSync L64-93 · openLinkInPreview L95-110 · startElectronBrowserHost L111-129 · ElectronBrowserHost L131-167 · AuthorizedBrowserWebview L169-178 · useTabProfileId L179-187
+- `HostedBrowserWebview.tsx` (546)
+  ElectronWebview L47-60 · HostedBrowserWebview L62-532 · BrowserSurfaceGuard L533-545
 - `ScreenRotationIcon.tsx` (20)
   ScreenRotationIcon L1-19
 - `ServerBrowserSurface.browser.test.tsx` (545)
   setup L40-52 · renderSurface L54-81 · growPanel L495-544
-- `ServerBrowserSurface.tsx` (1301)
-  ServerBrowserHandle L52-59 · MouseInput L90 · WheelInput L91 · PagePoint L93-97 · TouchGesture L99-106 · TouchProbe L108-114 · DialogIdentity L116-121 · sameDialogIdentity L123-131 · sameUnidentifiedDialog L133-147 · copyPageText L160-177 · offerDownload L179-194 · ServerBrowserSurface L196-1253 · selectMenuAnchor L1255-1275 · AgentCursorPlacement L1277-1282 · placeAgentCursor L1284-1300
+- `ServerBrowserSurface.tsx` (1314)
+  ServerBrowserHandle L49-56 · MouseInput L87 · WheelInput L88 · PagePoint L90-94 · TouchGesture L96-104 · TouchProbe L106-112 · DialogIdentity L114-119 · sameDialogIdentity L121-129 · sameUnidentifiedDialog L131-145 · copyPageText L158-175 · offerDownload L177-192 · ServerBrowserSurface L194-1266 · selectMenuAnchor L1268-1288 · AgentCursorPlacement L1290-1295 · placeAgentCursor L1297-1313
 - `annotationTheme.ts` (29)
   readPreviewAnnotationTheme L6-28
-- `browserDefaults.ts` (83)
-  BrowserDefaults L19-26 · getBrowserDefaults L51-55 · resolveBrowserDefaults L56-59 · useBrowserDefaults L61-63 · browserDefaultTabState L65-67 · browserResponsiveViewportForToggle L71-82
+- `browserDefaults.ts` (85)
+  BrowserDefaults L21-28 · getBrowserDefaults L53-57 · resolveBrowserDefaults L58-61 · useBrowserDefaults L63-65 · browserDefaultTabState L67-69 · browserResponsiveViewportForToggle L73-84
 - `browserDeviceToolbarState.ts` (28) — Keeps the ratio chosen at lock time while the viewport still rounds to it, so rounded sizes
   commitViewportAndAspectRatio L3-17 · lockedViewportAspectRatio L18-27
-- `browserLinkTarget.ts` (55)
-  ResolveLinkTargetInput L14-25 · resolveLinkTarget L27-42 · resolveBrowserLinkTargetPreference L43-46 · canOpenLinksInApp L48-54
+- `browserLinkTarget.ts` (53)
+  ResolveLinkTargetInput L12-23 · resolveLinkTarget L25-40 · resolveBrowserLinkTargetPreference L41-44 · canOpenLinksInApp L46-52
 - `browserPointerStore.ts` (26)
   BrowserPointerStoreState L4-8 · useBrowserPointerStore L10-25
-- `browserRecording.test.ts` (203)
-  FakeMediaRecorder L92-202
-- `browserRecording.ts` (853)
-  BrowserRecordingUnavailableError L21-30 · BrowserRecordingConflictError L32-42 · BrowserRecordingStartCancelledError L44-53 · BrowserRecordingFormatUnavailableError L55-62 · BrowserRecordingCaptureTimeoutError L64-74 · BrowserRecordingOperationError L76-113 · isBrowserRecordingStartCancelledError L117 · StartingBrowserRecordingLifecycle L119-133 · SavedBrowserRecording L134 · BrowserRecordingLifecycle L136-142 · ActiveRecording L144-156 · ActiveBrowserRecordingTarget L158-161 · ActiveBrowserRecordingIndex L163-165 · useActiveBrowserRecordingTabIds L171-173 · readActiveBrowserRecordingTabIds L231-243 · readActiveBrowserRecordingTargets L245-254 · findActiveBrowserRecordingRuntimeTabId L256-265 · PendingTabMediaCapture L311-313 · startBrowserRecording L508-695 · stopBrowserRecording L831-852
+- `browserRecording.test.ts` (202)
+  FakeMediaRecorder L91-201
+- `browserRecording.ts` (854)
+  BrowserRecordingUnavailableError L22-31 · BrowserRecordingConflictError L33-43 · BrowserRecordingStartCancelledError L45-54 · BrowserRecordingFormatUnavailableError L56-63 · BrowserRecordingCaptureTimeoutError L65-75 · BrowserRecordingOperationError L77-114 · isBrowserRecordingStartCancelledError L118 · StartingBrowserRecordingLifecycle L120-134 · SavedBrowserRecording L135 · BrowserRecordingLifecycle L137-143 · ActiveRecording L145-157 · ActiveBrowserRecordingTarget L159-162 · ActiveBrowserRecordingIndex L164-166 · useActiveBrowserRecordingTabIds L172-174 · readActiveBrowserRecordingTabIds L232-244 · readActiveBrowserRecordingTargets L246-255 · findActiveBrowserRecordingRuntimeTabId L257-266 · PendingTabMediaCapture L312-314 · startBrowserRecording L509-696 · stopBrowserRecording L832-853
+- `browserSurfaceFocus.ts` (101) — 1 follows Tab, -1 follows Shift+Tab.
+  TabDirection L6 · isTabStop L18-28 · adjacentTabStop L29-46 · enterBrowserSurfaceOnTab L47-69 · connectBrowserSurfaceFocus L70-83 · leaveBrowserSurface L84-100
 - `browserSurfaceStore.test.ts` (28)
 - `browserSurfaceStore.ts` (236)
   BrowserSurfaceRect L3-8 · BrowserSurfacePresentation L10-20 · BrowserSurfaceContentPresentation L22-30 · BrowserSurfaceStoreState L32-47 · BrowserSurfaceLease L49-59 · browserSurfaceElementId L60-61 · resolveBrowserSurfacePanelRect L63-69 · useBrowserSurfaceStore L78-209 · acquireBrowserSurfaceActivity L211-212 · acquireBrowserSurface L214-235
@@ -51,25 +53,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `browserTargetResolver.ts` (126)
   tunnelsEnvironmentLoopback L73-74 · resolveDiscoveredServerUrl L114-117 · resolveExternalServerUrl L118-121 · resolveReachableExternalServerUrl L122-125
 - `browserViewportActions.test.ts` (58)
-- `browserViewportActions.ts` (117) — One browser tab as both the server (thread + tab id) and this window's runtime know it.
-  BrowserViewportTarget L14-18 · BrowserViewportCommitTimeoutError L22-29 · resizeBrowserViewport L70-100 · queueBrowserViewportCommit L101-107 · commitBrowserViewportChange L109-116
+- `browserViewportActions.ts` (118) — One browser tab as both the server (thread + tab id) and this window's runtime know it.
+  BrowserViewportTarget L15-19 · BrowserViewportCommitTimeoutError L23-30 · resizeBrowserViewport L71-101 · queueBrowserViewportCommit L102-108 · commitBrowserViewportChange L110-117
 - `browserViewportLayout.test.ts` (50)
 - `browserViewportLayout.ts` (367)
   BrowserViewportLayout L9-18 · BROWSER_DEVICE_TOOLBAR_HEIGHT L20 · BROWSER_VIEWPORT_RESIZE_RAIL_SIZE L21 · BrowserViewportResizeDirection L23-31 · browserViewportSettingKey L33-36 · resolveBrowserLayoutZoomFactor L42-45 · resolveFittedBrowserViewport L47-72 · resolveHiddenBrowserViewportSize L74-96 · resolveHiddenBrowserViewportFitScale L98-105 · resolveBrowserDeviceViewportArea L107-118 · resolveBrowserViewportLayout L120-165 · resolveBrowserViewportTransform L166-175 · resolveBrowserDeviceViewportLayout L177-194 · resizeAtAspectRatio L202-244 · resizeFreeformViewport L246-299 · resizeBrowserViewportFromRail L318-351 · resolveResponsiveBrowserViewportSize L353-366
-- `desktopTabLifetime.test.ts` (61)
-- `desktopTabLifetime.ts` (85)
-  DesktopTabLease L6-10 · withDesktopTab L35-37 · AcquiredDesktopTab L39-42 · acquireDesktopTab L44-84
+- `desktopTabLifetime.test.ts` (82)
+- `desktopTabLifetime.ts` (136)
+  DesktopTabLease L13-17 · withDesktopTab L42-46 · forgetDevTools L49-52 · closeDevTools L54-59 · toggleDesktopTabDevTools L69-80 · closeThreadDevTools L82-87 · AcquiredDesktopTab L89-92 · acquireDesktopTab L94-135
 - `hostedBrowserWebviewStyle.test.ts` (20)
 - `hostedBrowserWebviewStyle.ts` (69)
   HostedBrowserWebviewSize L3-6 · HostedBrowserWebviewWrapperStyle L8-18 · resolveHostedBrowserWebviewWrapperStyle L24-68
-- `openFileInPreview.ts` (172)
-  isBrowserPreviewFile L37 · BrowserPreviewUnavailableError L39-42 · BrowserSettingsReadError L44-55 · isBrowserSettingsReadError L57 · OpenPreviewMutation L59-62 · openUrlInPreview L64-115 · openFileInPreview L117-171
-- `previewRuntime.ts` (92)
-  previewRuntimeFor L33-44 · alternatePreviewRuntime L46-57 · useDesktopLoadsLoopback L59-61 · isPreviewAvailableFor L63-65 · usePreviewAvailable L67-70 · rendersServerTabNatively L72-84 · useRendersServerTabNatively L86-91
+- `openFileInPreview.ts` (174)
+  isBrowserPreviewFile L34 · BrowserPreviewUnavailableError L36-39 · BrowserSettingsReadError L41-52 · isBrowserSettingsReadError L54 · OpenPreviewMutation L56-59 · openUrlInPreview L61-115 · openFileInPreview L117-173
+- `previewRuntime.ts` (89)
+  previewRuntimeFor L30-41 · alternatePreviewRuntime L43-54 · useDesktopLoadsLoopback L56-58 · isPreviewAvailableFor L60-62 · usePreviewAvailable L64-67 · rendersServerTabNatively L69-81 · useRendersServerTabNatively L83-88
 - `previewRuntimeTabId.ts` (11) — Desktop ids must distinguish environments and server restarts; server tab ids are process-local.
   previewRuntimeTabId L4-10
-- `previewWebviewConfigState.ts` (108)
-  PreviewWebviewBridgeUnavailableError L19-26 · PreviewWebviewConfigLoadError L28-38 · PreviewWebviewConfigError L40-43 · PreviewWebviewConfigError L44 · PreviewConfigBridge L46 · usePreviewWebviewConfig L101-107
+- `previewWebviewConfigState.ts` (106)
+  PreviewWebviewBridgeUnavailableError L17-24 · PreviewWebviewConfigLoadError L26-36 · PreviewWebviewConfigError L38-41 · PreviewWebviewConfigError L42 · PreviewConfigBridge L44 · usePreviewWebviewConfig L99-105
 - `recordingCompositor.browser.test.ts` (61)
 - `recordingCompositor.ts` (207)
   RecordingDecorationOptions L5-9 · createRecordingCompositor L11-92 · RecordingDecorations L94-206
@@ -79,8 +81,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useBrowserLayoutZoomFactor L12-15
 - `useBrowserViewportResize.ts` (294)
   ViewportDrag L24-29 · useBrowserViewportResize L36-293
-- `useOpenInSystemBrowser.ts` (93)
-  loopbackWebPort L25-40 · useOpenInSystemBrowser L41-92
+- `useOpenInSystemBrowser.ts` (94)
+  loopbackWebPort L26-41 · useOpenInSystemBrowser L42-93
 - `useOpenLink.ts` (53)
   useOpenLink L22-52
 - `webviewCrashRecovery.ts` (39)

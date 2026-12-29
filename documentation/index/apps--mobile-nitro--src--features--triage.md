@@ -6,5 +6,5 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/triage/
-- `useStartTriage.ts` (116)
-  nitroClientMetadata L23-41 · errorText L43-45 · showTriageFailure L47-66 · startTriage L67-111 · useStartTriage L113-115
+- `useStartTriage.ts` (117)
+  nitroClientMetadata L24-42 · errorText L44-46 · showTriageFailure L48-67 · startTriage L68-112 · useStartTriage L114-116

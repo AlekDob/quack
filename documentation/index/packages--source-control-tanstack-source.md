@@ -41,13 +41,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Row L6 · source L10-60
 - `tanStackSourceListing.ts` (147) — A row of a Source listing, which comes newest first by creation within one state.
   ListedRow L6-15 · ListCursor L18-27 · encodeCursor L28-35 · decodeCursor L37-59 · readMerged L69-146
-- `tanStackSourceMediaFetch.test.ts` (132)
-- `tanStackSourceMediaFetch.ts` (65)
-  make L21-64
+- `tanStackSourceMediaFetch.test.ts` (133)
+- `tanStackSourceMediaFetch.ts` (63) — The token only goes to Source itself, never to a host a redirect names.
+  make L19-62
 
 ## packages/source-control-tanstack-source/src/shared/
-- `definition.test.ts` (128)
-- `definition.ts` (217)
-  TANSTACK_SOURCE_HOST L19-21 · pullRequestRepository L39 · parseChangeRequestUrl L41-57 · withoutOwnerMark L58-63 · canonicalRepositoryKey L64-69 · sameRepository L71-79 · repositoryKeyFromRemote L80-91 · tanStackSourceMediaUrl L92-113 · settings L115 · TanStackSourceSettings L116 · definition L118-208 · parsePullRequestUrl L210-216
+- `definition.test.ts` (143)
+- `definition.ts` (222)
+  TANSTACK_SOURCE_HOST L20-22 · pullRequestRepository L43 · parseChangeRequestUrl L45-61 · withoutOwnerMark L62-67 · canonicalRepositoryKey L68-73 · sameRepository L75-83 · repositoryKeyFromRemote L84-95 · tanStackSourceMediaUrl L96-117 · settings L119 · TanStackSourceSettings L120 · definition L122-213 · parsePullRequestUrl L215-221
 - `icon.ts` (13) — The TanStack Source favicon, drawn in the text colour as the site draws it per theme.
   icon L4-12
+
+## packages/source-control-tanstack-source/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

@@ -16,8 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `native.ts` (54) — The app's native platform module, created on first use.
   t3Platform L6-9 · toArrayBuffer L11-19 · randomUUID L20-26 · subscribeClipboardWriteStart L31-36 · notifyClipboardWriteStart L38-44 · copyText L45-50 · openUrl L51-53
 - `startupTrace.test.ts` (28)
-- `startupTrace.ts` (93)
-  StartupTraceSink L1-4 · setStartupTraceSink L15-19 · onFirstThreadRowsLoaded L20-31 · onLiveThreadShellDrawn L32-41 · markEnvironmentShellSubmitted L43-47 · markStartupPhase L49-51 · markFirstThreadRowsSubmitted L53-71 · markPerf L72-74 · markLiveThreadShellSubmitted L76-88 · startupTraceIsActive L90-92
+- `startupTrace.ts` (109)
+  StartupTraceSink L1-4 · setStartupTraceSink L15-19 · onFirstThreadRowsLoaded L20-29 · whenLaunchSettled L37-47 · onLiveThreadShellDrawn L48-57 · markEnvironmentShellSubmitted L59-63 · markStartupPhase L65-67 · markFirstThreadRowsSubmitted L69-87 · markPerf L88-90 · markLiveThreadShellSubmitted L92-104 · startupTraceIsActive L106-108
 - `webSocket.ts` (75)
   openHeaderSocket L10-32 · layer L42-74
 - `webSocketConnection.test.ts` (220) — onSent: ((count: number) => void) | undefined;

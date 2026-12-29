@@ -31,7 +31,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ClerkSignInProps L1-4 · resolveClerkSignInProps L6-20
 - `clerkAppearance.ts` (49) — Scoped to auth flows: UserProfile reuses formButtonPrimary for destructive confirmations.
   clerkAppearance L9-48
-- `clerkLoadFailure.ts` (12) — Clerk caches its failed script load for the life of the page and never
+- `clerkLoadFailure.ts` (12) — Clerk never retries a failed script load. managedAuth starts it over when the
   useClerkLoadFailed L3-5 · retryClerkLoad L7-11
 - `preloadClerkScript.ts` (10) — Clerk loads its scripts with `async`, which Chromium holds back on a slow connection while a few
   preloadClerkScript L7-9

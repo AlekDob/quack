@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `build-apple-speech.mjs` (77) — oxlint-disable-next-line t3code/no-global-process-runtime -- The Swift compiler targets the actual host; this 
 - `build-browser-secret.mjs` (65) — oxlint-disable-next-line t3code/no-global-process-runtime -- The native compiler targets the actual host; this
 - `build-preview-annotation-css.mjs` (64)
-- `dev-app-cleanup.ts` (65) — Every Electron main process for this checkout, including copies no child handle points at,
-  devAppPattern L12-16 · findDevApps L17-25 · terminateDevApps L44-61 · runDevAppCleanup L62-64
+- `dev-app-cleanup.ts` (66)
+  devAppPattern L13-17 · findDevApps L18-26 · terminateDevApps L45-62 · runDevAppCleanup L63-65
 - `dev-electron.mjs` (349)
   killChildTreeByPid L105-111 · log L113-117 · findDevApps L121-125 · terminateDevApps L127-131 · startApp L133-191 · restartAfterUnexpectedExit L193-217 · stopApp L219-245 · scheduleRestart L247-267 · startWatchers L269-288 · killChildTree L290-298 · shutdown L300-348
 - `electron-launcher.mjs` (475)
@@ -19,7 +19,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `electron-launcher.test.mjs` (77) — oxlint-disable-next-line t3code/no-global-process-runtime -- Native pgrep is unavailable on Windows.
 - `ensure-electron-runtime.mjs` (221) — oxlint-disable-next-line t3code/no-global-process-runtime -- Standalone repair script has no Effect runtime.
   getPlatformPath L14-27 · ensureExecutable L29-33 · repairPathFile L35-44 · getRequiredRuntimePaths L46-65 · isMachO L67-77 · missingRuntimePaths L79-83 · invalidRuntimePaths L85-102 · runChecked L104-122 · installFromElectronCache L123-136 · downloadElectronRuntime L138-169 · resetRuntime L171-174 · ensureElectronRuntime L176-210 · setup L212-220
-- `main-process-bundle.test.mjs` (178)
+- `main-process-bundle.test.mjs` (180)
 - `preview-preload-bundle.test.mjs` (71)
 - `start-electron.mjs` (34)
 - `verify-preload-bundle.mjs` (159)

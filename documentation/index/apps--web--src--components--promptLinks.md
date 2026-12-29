@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/promptLinks/
-- `HostedPromptLinkLanding.tsx` (239)
-  Opener L29 · LinkSummary L31-36 · summarize L38-103 · useHostedPromptLinkLanding L105-131 · HostedPromptLinkLanding L133-238
+- `HostedPromptLinkLanding.tsx` (264)
+  Opener L30-33 · wasLaunched L37-44 · markLaunched L46-51 · LinkSummary L53-58 · summarize L60-125 · useHostedPromptLinkLanding L127-153 · HostedPromptLinkLanding L155-263
 - `NewThreadLinkView.tsx` (483)
   LinkState L62-70 · LinkLaunch L72-78 · PullRequestThreadLookup L82-89 · NewThreadLinkView L112-411 · PullRequestLinkCheckout L412-459 · LinkPage L461-482
 - `ThreadLinkPrompt.tsx` (56)
   ThreadLinkPrompt L16-55
-- `copyPromptLink.test.ts` (59)
-- `copyPromptLink.ts` (96)
-  promptLinkFor L31-43 · promptLinkRepositoryOf L45-52 · composerPromptLink L54-80 · copyPromptLink L82-95
+- `copyPromptLink.test.ts` (60)
+- `copyPromptLink.ts` (94)
+  promptLinkFor L29-41 · promptLinkRepositoryOf L43-50 · composerPromptLink L52-78 · copyPromptLink L80-93
 - `linkedPrompt.test.ts` (88)
   preparingImage L26-29 · attachDraft L31-37 · seedPendingKey L39-48 · expectReplaceDraft L50-87
 - `linkedPrompt.ts` (84)

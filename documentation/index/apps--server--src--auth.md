@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/auth/
-- `EnvironmentAuth.test.ts` (1098)
-- `EnvironmentAuth.ts` (1947)
-  INTERNAL_ADMINISTRATIVE_BOOTSTRAP_SUBJECT L64-65 · CLOUD_CONNECT_SUBJECT L66 · IssuedPairingLink L68-76 · IssuedBearerSession L78-88 · McpClientSession L101-111 · clientSessionLabel L112-115 · AuthenticatedSession L117-124 · ServerAuthBootstrapCredentialValidationError L130-139 · ServerAuthSessionCredentialValidationError L141-150 · ServerAuthAuthenticatedSessionIssueError L152-161 · ServerAuthAuthenticatedAccessTokenIssueError L163-172 · ServerAuthPairingLinkCreationError L174-183 · ServerAuthPairingLinksListError L185-194 · ServerAuthPairingLinkRevocationError L196-205 · ServerAuthSessionTokenIssueError L207-216 · ServerAuthSessionsListError L218-227 · ServerAuthSessionRevocationError L229-238 · ServerAuthOtherSessionsRevocationError L240-249 · ServerAuthWebSocketTokenIssueError L251-260 · ServerAuthDpopReplayStateRecordError L262-271 · ServerAuthDpopReplayKeyCalculationError L273-282 · ServerAuthLinkedCloudAccountVerificationError L284-293 · ServerAuthLinkedCloudAccountReadError L295-304 · ServerAuthLinkedCloudAccountMissingError L306-313 · ServerAuthCloudLinkJwtSigningError L315-324 · ServerAuthCloudMintPublicKeyMissingError L326-333 · ServerAuthCloudRelayIssuerMissingError L335-342 · ServerAuthCloudHealthJwtSigningError L344-353 · ServerAuthCloudMintJwtSigningError L355-364 · ServerAuthConnectDevicesError L366-375 · +33 more
+- `EnvironmentAuth.test.ts` (1127)
+- `EnvironmentAuth.ts` (1955)
+  INTERNAL_ADMINISTRATIVE_BOOTSTRAP_SUBJECT L68-69 · CLOUD_CONNECT_SUBJECT L70 · IssuedPairingLink L72-80 · IssuedBearerSession L82-92 · McpClientSession L105-115 · clientSessionLabel L116-119 · AuthenticatedSession L121-128 · ServerAuthBootstrapCredentialValidationError L134-143 · ServerAuthSessionCredentialValidationError L145-154 · ServerAuthAuthenticatedSessionIssueError L156-165 · ServerAuthAuthenticatedAccessTokenIssueError L167-176 · ServerAuthPairingLinkCreationError L178-187 · ServerAuthPairingLinksListError L189-198 · ServerAuthPairingLinkRevocationError L200-209 · ServerAuthSessionTokenIssueError L211-220 · ServerAuthSessionsListError L222-231 · ServerAuthSessionRevocationError L233-242 · ServerAuthOtherSessionsRevocationError L244-253 · ServerAuthWebSocketTokenIssueError L255-264 · ServerAuthDpopReplayStateRecordError L266-275 · ServerAuthDpopReplayKeyCalculationError L277-286 · ServerAuthLinkedCloudAccountVerificationError L288-297 · ServerAuthLinkedCloudAccountReadError L299-308 · ServerAuthLinkedCloudAccountMissingError L310-317 · ServerAuthCloudLinkJwtSigningError L319-328 · ServerAuthCloudMintPublicKeyMissingError L330-337 · ServerAuthCloudRelayIssuerMissingError L339-346 · ServerAuthCloudHealthJwtSigningError L348-357 · ServerAuthCloudMintJwtSigningError L359-368 · ServerAuthConnectDevicesError L370-379 · +33 more
 - `EnvironmentAuthAdmin.test.ts` (157)
 - `EnvironmentAuthPolicy.test.ts` (71)
 - `EnvironmentAuthPolicy.ts` (65)
   EnvironmentAuthPolicy L14-21 · resolveServerAuthPolicy L22-29 · make L30-62 · layer L64
-- `McpOAuth.test.ts` (967)
-  AuthTestApi L38-40 · Handler L101
+- `McpOAuth.test.ts` (966)
+  AuthTestApi L37-39 · Handler L100
 - `McpOAuth.ts` (681)
   McpOAuthUrls L73-76 · requestUrls L78-84 · protectedResourceMetadata L86-94 · authorizationServerMetadata L96-110 · redirectMatches L127-137 · McpOAuthClient L161-166 · McpOAuthPageError L168-175 · McpOAuthRedirectError L177-185 · AuthorizationRequest L187-194 · PendingCode L196-206 · ApprovalDecision L208 · McpOAuth L210-245 · redirectForError L260-266 · layer L624 · layerMcpClientAuthenticator L626-680
 - `PairingGrantStore.test.ts` (243)
@@ -24,14 +24,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PayloadSigner L9-12 · fromSecret L35-41 · make L42-59
 - `ReusableDevAuth.ts` (34) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Digest is effectful; this resolves the dev
   REUSABLE_DEV_SESSION_PREFIX L10-11 · REUSABLE_DEV_SESSION_EXPIRES_AT L12 · resolveReusableDevAuth L14-33
-- `RpcAuthorization.test.ts` (1005)
-- `RpcAuthorization.ts` (416)
-  WsRpcMethod L45 · RPC_REQUIRED_SCOPES L47-278 · requiredScopeForRpcMethod L280-289 · rpcAuthorizationError L291-295 · layer L398-411 · requiredScopeForDeviceList L412-415
+- `RpcAuthorization.test.ts` (1019)
+- `RpcAuthorization.ts` (424)
+  WsRpcMethod L48 · RPC_REQUIRED_SCOPES L50-283 · requiredScopeForRpcMethod L285-294 · rpcAuthorizationError L296-300 · layer L406-419 · requiredScopeForDeviceList L420-423
 - `ServerSecretStore.test.ts` (124)
 - `ServerSecretStore.ts` (373)
   SecretStoreSecureError L21-30 · SecretStoreNameError L32-41 · SecretStoreReadError L43-52 · SecretStoreTemporaryPathError L54-63 · SecretStorePersistError L65-74 · SecretStoreRandomGenerationError L76-85 · SecretStoreConcurrentReadError L87-96 · SecretStoreRemoveError L98-107 · SecretStoreDecodeError L109-118 · SecretStoreEncodeError L120-129 · SecretStoreError L131-142 · SecretStoreError L143 · isSecretStoreError L144 · isSecretAlreadyExistsError L149-150 · ServerSecretStore L152-167 · make L168-370 · layer L372
-- `SessionStore.test.ts` (583)
-- `SessionStore.ts` (1394)
+- `SessionStore.test.ts` (593)
+- `SessionStore.ts` (1399)
   IssuedSession L46-54 · VerifiedSession L56-68 · VerifiedWebSocketTicket L70-72 · SessionCredentialChange L74-82 · MalformedSessionTokenError L84-91 · InvalidSessionTokenSignatureError L93-100 · InvalidSessionTokenPayloadError L102-111 · SessionTokenExpiredError L113-124 · UnknownSessionTokenError L126-135 · SessionTokenNotRenewableError L137-146 · SessionTokenRevokedError L148-158 · InvalidSessionExpirationClaimError L160-170 · MalformedWebSocketTokenError L172-179 · InvalidWebSocketTokenSignatureError L181-188 · InvalidWebSocketTokenPayloadError L190-199 · WebSocketTokenExpiredError L201-212 · UnknownWebSocketSessionError L214-223 · WebSocketSessionExpiredError L225-236 · WebSocketSessionRevokedError L238-248 · SessionCredentialInvalidError L250-266 · SessionCredentialInvalidError L267 · isSessionCredentialInvalidError L268 · SessionClaimsEncodingError L274-285 · SessionCredentialIssueError L287-297 · SessionCredentialVerificationError L299-309 · WebSocketTokenIssueError L311-321 · WebSocketTokenVerificationError L323-333 · ActiveSessionsListError L335-344 · SessionRevocationError L346-356 · OtherSessionsRevocationError L358-368 · +12 more
 - `dpop.testkit.ts` (40) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync or sign.
   makeDpopKey L11-39
@@ -39,12 +39,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DPOP_REPLAY_MARKER_PREFIX L22 · checkRequestDpopProof L57-131 · verifyRequestDpopProof L133-139
 - `http.test.ts` (315)
   AuthTestApi L37
-- `http.ts` (636)
-  annotateEnvironmentRequest L78-102 · failEnvironmentAuthInvalid L104-122 · failEnvironmentInvalidRequest L124-130 · failEnvironmentScopeRequired L132-144 · failEnvironmentOperationForbidden L146-158 · failEnvironmentNotFound L160-172 · authenticateMediaRequest L173-196 · failEnvironmentInternal L198-221 · requireEnvironmentScope L249-257 · layerAuthenticatedAuth L259-291 · layer L293-635
+- `http.ts` (642)
+  annotateEnvironmentRequest L84-108 · failEnvironmentAuthInvalid L110-128 · failEnvironmentInvalidRequest L130-136 · failEnvironmentScopeRequired L138-150 · failEnvironmentOperationForbidden L152-164 · failEnvironmentNotFound L166-178 · authenticateMediaRequest L179-202 · failEnvironmentInternal L204-227 · requireEnvironmentScope L255-263 · layerAuthenticatedAuth L265-297 · layer L299-641
 - `mcpOAuthHtml.ts` (15)
   renderErrorPage L12-14
-- `mcpOAuthHttp.ts` (237)
-  McpOAuthCloudLinkState L77-80 · layerWithLinkState L82-232 · layer L234-236
+- `mcpOAuthHttp.ts` (240)
+  McpOAuthCloudLinkState L80-83 · layerWithLinkState L85-235 · layer L237-239
 - `replayMarkers.test.ts` (92)
 - `replayMarkers.ts` (68)
   REPLAY_MARKER_MAX_AGE L22-24 · pruneExpiredReplayMarkers L25-56 · layer L58-67

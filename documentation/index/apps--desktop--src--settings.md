@@ -8,13 +8,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/desktop/src/settings/
 - `DesktopAppSettings.test.ts` (396)
   layerEnvironment L43-63 · writeSettingsPatch L88-395
-- `DesktopAppSettings.ts` (692)
-  CustomFrontend L34 · DesktopSettings L36-51 · DesktopSettingsChange L53-56 · MIN_MAIN_WINDOW_SIZE L62-65 · DesktopWindowBoundsSchema L66-71 · DesktopWindowBounds L72 · DEFAULT_MAIN_WINDOW_SIZE L73-76 · DEFAULT_DESKTOP_SETTINGS L78-92 · DesktopSettingsDocument L123 · Mutable L124 · DesktopSettingsWriteOperation L145 · DesktopSettingsWriteError L147-158 · DesktopAppSettings L160-200 · resolveDefaultDesktopSettings L202-207 · normalizeTailscaleServePort L209-213 · normalizeWslDistro L215-217 · normalizeMainWindowBounds L219-221 · normalizeDesktopSettingsDocument L223-257 · toDesktopSettingsDocument L259-307 · setServerExposureMode L309-319 · setMainWindowBounds L321-335 · setTailscaleServe L337-352 · setUpdateChannel L354-365 · setWslBackendEnabled L367-374 · setWslDistro L376-384 · setWslOnly L386-393 · setLocalEnvironmentEnabled L395-399 · applyWslWindowsFallback L401-405 · readSettings L406-430 · make L501-628 · +2 more
-- `DesktopClientSettings.test.ts` (212)
+- `DesktopAppSettings.ts` (745)
+  CustomFrontend L34 · DesktopSettings L36-51 · DesktopSettingsChange L53-56 · MIN_MAIN_WINDOW_SIZE L62-65 · DesktopWindowBoundsSchema L66-71 · DesktopWindowBounds L72 · DEFAULT_MAIN_WINDOW_SIZE L73-76 · DEFAULT_DESKTOP_SETTINGS L78-92 · DesktopSettingsDocument L123 · Mutable L124 · DesktopSettingsWriteOperation L145 · DesktopSettingsWriteError L147-158 · DesktopAppSettings L160-202 · resolveDefaultDesktopSettings L204-209 · normalizeTailscaleServePort L211-215 · normalizeWslDistro L217-219 · normalizeMainWindowBounds L221-223 · normalizeDesktopSettingsDocument L225-259 · toDesktopSettingsDocument L261-309 · setServerExposureMode L311-321 · setMainWindowBounds L323-337 · setTailscaleServe L339-354 · setUpdateChannel L356-367 · setWslBackendEnabled L369-376 · setWslDistro L378-386 · setWslOnly L388-395 · setLocalEnvironmentEnabled L397-401 · applyWslWindowsFallback L403-407 · readSettings L408-432 · make L503-648 · +2 more
+- `DesktopClientSettings.test.ts` (229)
   layer L74-99
-- `DesktopClientSettings.ts` (221)
-  DesktopClientSettingsReadError L20-31 · DesktopClientSettingsWriteError L42-53 · DesktopClientSettings L55-63 · make L179-204 · layer L206 · layerTest L208-220
-- `DesktopSavedEnvironments.test.ts` (221)
-  layerSafeStorageFor L61-97 · layer L99-137
-- `DesktopSavedEnvironments.ts` (290)
-  PersistedSavedEnvironmentDesktopSsh L14-16 · PersistedSavedEnvironmentStorageRecord L18-24 · SavedEnvironmentRegistryDocument L26-29 · SavedEnvironmentRegistryStorageDocument L31-34 · DesktopSavedEnvironmentsReadError L72-82 · DesktopSavedEnvironmentsDocumentDecodeError L84-94 · DesktopSavedEnvironmentSecretDecodeError L96-108 · DesktopSavedEnvironmentSecretProtectionError L110-122 · DesktopSavedEnvironmentsReadRegistryError L124-126 · DesktopSavedEnvironmentsGetSecretError L128-131 · DesktopSavedEnvironments L133-145 · toPersistedSavedEnvironmentRecord L147-163 · normalizeSavedEnvironmentRegistryDocument L165-172 · readRegistryDocument L174-204 · decodeSecretBytes L206-224 · make L225-287 · layer L289
+- `DesktopClientSettings.ts` (174)
+  DesktopClientSettingsReadError L19-30 · DesktopClientSettingsWriteError L32-43 · DesktopClientSettings L45-53 · make L139-157 · layer L159 · layerTest L161-173
+- `DesktopSavedEnvironments.test.ts` (222)
+  layerSafeStorageFor L62-98 · layer L100-138
+- `DesktopSavedEnvironments.ts` (291)
+  PersistedSavedEnvironmentDesktopSsh L15-17 · PersistedSavedEnvironmentStorageRecord L19-25 · SavedEnvironmentRegistryDocument L27-30 · SavedEnvironmentRegistryStorageDocument L32-35 · DesktopSavedEnvironmentsReadError L73-83 · DesktopSavedEnvironmentsDocumentDecodeError L85-95 · DesktopSavedEnvironmentSecretDecodeError L97-109 · DesktopSavedEnvironmentSecretProtectionError L111-123 · DesktopSavedEnvironmentsReadRegistryError L125-127 · DesktopSavedEnvironmentsGetSecretError L129-132 · DesktopSavedEnvironments L134-146 · toPersistedSavedEnvironmentRecord L148-164 · normalizeSavedEnvironmentRegistryDocument L166-173 · readRegistryDocument L175-205 · decodeSecretBytes L207-225 · make L226-288 · layer L290

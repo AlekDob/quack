@@ -12,5 +12,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `endpoint.ts` (10)
   environmentEndpointUrl L3-9
 - `index.ts` (4)
-- `scoped.ts` (78)
-  scopeProjectRef L11-16 · scopeThreadRef L18-23 · scopedRefKey L25-28 · scopedProjectKey L30-32 · scopedThreadKey L34-38 · lazyScopedThreadKeySet L39-44 · parseScopedKey L46-55 · parseScopedProjectKey L57-66 · parseScopedThreadKey L68-77
+- `scoped.ts` (77)
+  scopeProjectRef L10-15 · scopeThreadRef L17-22 · scopedRefKey L24-27 · scopedProjectKey L29-31 · scopedThreadKey L33-37 · lazyScopedThreadKeySet L38-43 · parseScopedKey L45-54 · parseScopedProjectKey L56-65 · parseScopedThreadKey L67-76

@@ -14,5 +14,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   heldSend L11-181
 - `terminalInputWriter.ts` (154) — v0.1.12 ignores plainWrite, so it holds no paste. Its RPC decoder rejects empty
   isLegacyPlainWriteAbort L10-22 · SendTerminalChunk L23-33 · createTerminalInputWriter L34-130 · isInterrupt L134-140 · terminalInputWriter L145-153
-- `useThreadTerminalActions.ts` (176)
-  TerminalLaunchLocation L24-29 · useThreadTerminalActions L30-175
+- `useThreadTerminalActions.ts` (173)
+  TerminalLaunchLocation L21-26 · useThreadTerminalActions L27-172

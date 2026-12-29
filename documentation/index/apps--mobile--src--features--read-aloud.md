@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/read-aloud/
-- `ReadAloudBar.tsx` (253)
-  ReadAloudBar L42-65 · ReadAloudBarControls L67-187 · BarButton L189-209
+- `ReadAloudBar.tsx` (254)
+  ReadAloudBar L43-66 · ReadAloudBarControls L68-188 · BarButton L190-210
 - `ReadAloudButton.tsx` (87) — The block and word being read in message `id` (the button's id), as markdown ranges of the
   useReadAloudHighlight L15-22 · alertReadAloudError L23-26 · ReadAloudButtonProps L28-35 · ReadAloudButton L37-41 · EnabledReadAloudButton L43-86
 - `ReadAloudMarkdownText.tsx` (137)
   locator L35-47 · ReadAloudMarkdownText L48-136
-- `playback.test.ts` (383)
-- `playback.ts` (297)
-  pauseInBackground L26-30 · watchForeground L32-37 · systemPlayback L39-119 · downloadSpeech L120-128 · deleteSpeech L130-134 · warmReadAloud L142-148 · prepareReadAloudMath L149-165 · readAloudController L167-296
+- `playback.test.ts` (432)
+- `playback.ts` (285)
+  pauseInBackground L27-31 · watchForeground L33-38 · systemPlayback L40-102 · downloadSpeech L103-111 · deleteSpeech L113-117 · warmReadAloud L125-131 · prepareReadAloudMath L132-148 · readAloudController L150-284
 - `readAloudFollow.ts` (151) — After the user scrolls, following waits this long and for the word to be back in view.
   ReadAloudSpan L7-12 · ReadAloudFeed L13-19 · ReadAloudAway L20-25 · readAloudFollowDelta L26-51 · readAloudAway L52-62 · updateAway L77-88 · registerReadAloudFeed L89-99 · readAloudFeedScrolled L100-104 · getReadAloudAway L105-107 · subscribeReadAloudAway L109-116 · scrollToReadAloud L117-125 · markReadAloudUserScroll L126-133 · followReadAloud L134-150
 - `readAloudTap.test.ts` (79)

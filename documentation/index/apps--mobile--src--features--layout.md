@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/layout/
-- `AdaptiveWorkspaceLayout.tsx` (1225)
-  Inspector L151-225 · useStableActions L226-248 · AdaptiveWorkspaceLayout L250-273 · AdaptiveWorkspaceLayoutContent L275-1224
+- `AdaptiveWorkspaceLayout.tsx` (1226)
+  Inspector L152-226 · useStableActions L227-249 · AdaptiveWorkspaceLayout L251-274 · AdaptiveWorkspaceLayoutContent L276-1225
 - `WorkspaceEmptyDetail.tsx` (98)
   WorkspaceEmptyDetail L12-97
 - `account-presentation.android.tsx` (23) — Opens sign-in, or the account profile when signed in. Android shows it as a route.
@@ -18,10 +18,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AdaptiveWorkspaceActions L15-44 · AdaptiveWorkspaceLayoutValue L45-52 · WorkspacePaneStateValue L53-67 · AdaptiveWorkspaceContext L80-94 · WorkspacePaneStateContext L95-103 · useAdaptiveWorkspaceLayout L104-108 · useWorkspacePaneState L109-111
 - `createWorkspaceStackNavigator.android.tsx` (172)
   ViewProps L35 · Descriptor L36 · Route L37 · WorkspaceStackView L39-90 · WorkspaceStackNavigator L92-155 · WorkspaceTypeBag L157-162 · createWorkspaceStackNavigator L164-171
-- `createWorkspaceStackNavigator.ios.tsx` (717)
-  ViewProps L85 · Descriptor L86 · Route L87 · ColumnScreen L99-188 · EmptyDetailHeader L190-203 · WorkspaceColumns L205-504 · followNativeCardPop L505-508 · WorkspaceStackView L510-640 · WorkspaceStackNavigator L642-695 · WorkspaceTypeBag L697-702 · createWorkspaceStackNavigator L704-711 · sidebarDisplayMode L713-716
+- `createWorkspaceStackNavigator.ios.tsx` (729)
+  ViewProps L87 · Descriptor L88 · Route L89 · ColumnScreen L98-187 · EmptyDetailHeader L189-202 · WorkspaceColumns L204-516 · followNativeCardPop L517-520 · WorkspaceStackView L522-652 · WorkspaceStackNavigator L654-707 · WorkspaceTypeBag L709-714 · createWorkspaceStackNavigator L716-723 · sidebarDisplayMode L725-728
 - `createWorkspaceStackNavigator.tsx` (2)
-- `deferred-navigation.test.ts` (37)
+- `deferred-navigation.test.ts` (55)
 - `deferred-navigation.ts` (47) — Hold in-place route changes while a workspace mutation or a native pop is still running.
   createDeferredNavigation L2-45 · threadSelectionDeferral L46
 - `inspector-bar-store.tsx` (41) — Closes the inspector from its bar: hides the column, or dismisses the sheet.
@@ -114,10 +114,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceTabDock L1-3
 - `WorkspaceTabPanes.tsx` (65) — A tab mounts on first visit, then stays a live native view under the shown one, like iOS's
   WorkspaceTabPanes L11-37 · WorkspaceTabPane L38-62
-- `WorkspaceTabsContext.tsx` (134)
-  WorkspaceTabsContext L24-34 · useWorkspaceTabControls L38-42 · useWorkspaceTabsSelector L43-52 · useWorkspaceTabs L53-57 · MobilePreferencesResult L59-61 · resolveWorkspaceTabsSelection L62-80 · createWorkspaceTabsModel L81-102 · WorkspaceTabsProvider L104-133
-- `WorkspaceThreadSidebar.tsx` (103)
-  Route L20 · selectedThreadKey L22-45 · WorkspaceThreadSidebar L46-102
+- `WorkspaceTabsContext.tsx` (135)
+  WorkspaceTabsContext L25-35 · useWorkspaceTabControls L39-43 · useWorkspaceTabsSelector L44-53 · useWorkspaceTabs L54-58 · MobilePreferencesResult L60-62 · resolveWorkspaceTabsSelection L63-81 · createWorkspaceTabsModel L82-103 · WorkspaceTabsProvider L105-134
+- `WorkspaceThreadSidebar.tsx` (115)
+  Route L22 · selectedThreadKey L24-47 · WorkspaceThreadSidebar L48-114
 - `WorkspaceToolbar.tsx` (267)
   WorkspaceToolbar L35-266
 - `android-workspace-navigation-colors.ts` (57) — A dark page swallows the native shadow, so the fill alone has to lift the pill off the page

@@ -18,22 +18,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Where a feature lives L9-36 · Shape of a service module L38-91 · Effect functions and tracing L93-110 · Runtime boundaries L112-122 · Errors L124-154 · Before you push L156-163
 - `03_providers.md` (118) — Providers
   Identity and integration shape L7-26 · Choose the integration shape L28-40 · Honest capabilities and permissions L42-63 · Process, setup, and security boundaries L65-76 · Model manifest L78-85 · Cross-provider traps and testing L87-117
-- `04_environment-auth.md` (170) — Environment authentication
-  Scoped sessions and delegation L8-44 · Non-standard principals L46-138 · Desktop frontend selection L140-144 · Reusable dev credential L146-154 · The environment is the filesystem boundary L156-169
+- `04_environment-auth.md` (177) — Environment authentication
+  Scoped sessions and delegation L8-51 · Non-standard principals L53-145 · Desktop frontend selection L147-151 · Reusable dev credential L153-161 · The environment is the filesystem boundary L163-176
 - `05_remote.md` (79) — Remote architecture
   Identity is independent of the route L7-20 · Peer links L22-46 · Hosted web is a client L48-53 · Desktop previews tunnel loopback L55-69 · Access and process ownership are separate L71-78
-- `06_t3-connect.md` (159) — T3 Connect
-  The relay is a trusted broker L16-106 · Link, allocation, and tunnel lifetimes L108-122 · Host requests L124-142 · T3 Chat plan cap link L144-149 · OAuth traps L151-158
-- `07_server-updates.md` (82) — Server updates
-  Launcher ownership and compatibility L3-28 · Commit boundary and database rollback L30-65 · Client acknowledgement L67-72 · Recovering interrupted threads L74-81
+- `06_t3-connect.md` (167) — T3 Connect
+  The relay is a trusted broker L16-106 · Link, allocation, and tunnel lifetimes L108-122 · Host requests L124-150 · T3 Chat plan cap link L152-157 · OAuth traps L159-166
+- `07_server-updates.md` (84) — Server updates
+  Launcher ownership and compatibility L3-28 · Commit boundary and database rollback L30-67 · Client acknowledgement L69-74 · Recovering interrupted threads L76-83
 - `08_product-analytics.md` (59) — Product analytics
   Identity L5-11 · Attribution boundaries L13-20 · Tiers, precedence, and fleet sync L22-34 · Collection boundary and delivery L36-49 · Relay traces L51-53 · Rollout and rollback L55-58
-- `09_connection-runtime.md` (97) — Connection runtime
-  One transport retry owner L7-35 · HTTP authorization vs. socket lifetime L37-44 · Transport health and data freshness are separate L46-60 · Machines that are often offline L62-73 · Subscriptions, caching, and mutations L75-96
+- `09_connection-runtime.md` (109) — Connection runtime
+  One transport retry owner L7-42 · HTTP authorization vs. socket lifetime L44-51 · Transport health and data freshness are separate L53-68 · Machines that are often offline L70-81 · Subscriptions, caching, and mutations L83-108
 - `10_web-ui.md` (168) — Web UI
   Primitives L3-13 · Styles L15-25 · Text direction L27-51 · Composition L53-66 · Handlers in large components L68-82 · Thread pop-out windows L84-146 · React Compiler L148-167
-- `11_mobile-layout.md` (80) — Mobile layout
-  The layers L11-44 · Traps L46-59 · Bottom insets in the Nitro client L61-79
+- `11_mobile-layout.md` (83) — Mobile layout
+  The layers L11-44 · Traps L46-59 · Bottom insets in the Nitro client L61-82
 - `12_mobile-navigation.md` (51) — Mobile navigation
   Selecting versus drilling in L7-19 · UIKit and `react-native-screens` fork constraints L21-36 · Native media presentations L38-50
 - `13_mobile-development.md` (23) — Mobile development lifecycle
@@ -58,37 +58,37 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   What works L5-8 · State and caching L10-12 · Out of scope L14-17 · Prebuilds L19-25
 - `02_connect-setup.md` (80) — T3 Connect setup
   Public application configuration L5-16 · Clerk setup L18 · CLI OAuth application L20-27 · JWT template L29-31 · Desktop OAuth redirects L33-35 · Android native sign-in redirects L37-45 · Restricting sign-ups L47-49 · Account deletion webhook L51-55 · Android FCM push setup L57-64 · Desktop passkeys L66-79
-- `03_release.md` (71) — Release Runbook
-  Channels and triggers L5-11 · Critical release invariants L13-19 · Update feed L21-28 · T3 Connect relay deployment L30-34 · Managed tunnel cleanup rollout L36-38 · Mobile releases L40-43 · Windows payload topology and update validation L45-47 · One-time credentials setup L49 · npm OIDC trusted publishing L51-53 · Apple signing and notarization (macOS) L55-59 · Azure Trusted Signing (Windows) L61-63 · Ongoing stable release checklist L65-70
+- `03_release.md` (72) — Release Runbook
+  Channels and triggers L5-11 · Critical release invariants L13-20 · Update feed L22-29 · T3 Connect relay deployment L31-35 · Managed tunnel cleanup rollout L37-39 · Mobile releases L41-44 · Windows payload topology and update validation L46-48 · One-time credentials setup L50 · npm OIDC trusted publishing L52-54 · Apple signing and notarization (macOS) L56-60 · Azure Trusted Signing (Windows) L62-64 · Ongoing stable release checklist L66-71
 - `04_observability.md` (62) — Observability
   Local traces and event-loop stalls L5-24 · Local OTLP stack (Grafana LGTM) L26-40 · OTLP configuration and kill switches L42-48 · Heap snapshots L50-61
-- `05_relay-observability.md` (43) — Relay observability
-  Alerts L7-18 · Mobile crashes and errors L20-42
+- `05_relay-observability.md` (47) — Relay observability
+  Alerts L9-22 · Mobile crashes and errors L24-46
 
 ## docs/user/
-- `README.md` (124) — Publishes this page at t3.codes/docs.
-  How T3 Code works L10-14 · Core concepts L16-22 · Prerequisites and expectations L24-31 · Quickstart L33-40 · Documentation index L42 · Getting started L44-49 · Everyday workflow L51-62 · Workspace tools & media L64-73 · Projects, automation & customization L75-86 · Providers L88-99 · Remote, mobile & integrations L101-111 · Operations, monitoring & admin L113-123
+- `README.md` (125) — Publishes this page at t3.codes/docs.
+  How T3 Code works L10-14 · Core concepts L16-22 · Prerequisites and expectations L24-31 · Quickstart L33-40 · Documentation index L42 · Getting started L44-49 · Everyday workflow L51-62 · Workspace tools & media L64-73 · Projects, automation & customization L75-86 · Providers L88-100 · Remote, mobile & integrations L102-112 · Operations, monitoring & admin L114-124
 - `activity-log.md` (39) — Activity log
   Inspect tool calls L5-9 · Hide tool calls L11-22 · Screen reader announcements L24-32 · Screen reader window title L34-38
 - `appearance.md` (94) — Appearance and themes
   Switch themes and appearance L5-13 · Composer context L15-17 · Math L19-25 · Motion L27-29 · Custom themes L31-33 · Custom CSS L35-42 · Ask an agent L44-46 · Environment themes L48-60 · Publish a theme L62-81 · Background image L83-93
-- `background-service.md` (116) — Running T3 Code in the background
-  Manage the service L5-21 · Local network access L23-27 · Configure the service environment L29-39 · Platform support L41-47 · Keep the server responsive under memory pressure (Linux) L49-76 · Troubleshooting L78-90 · Reclaim database space L92-115
+- `background-service.md` (122) — Running T3 Code in the background
+  Manage the service L5-21 · Use the desktop app on the same computer L23-27 · Local network access L29-33 · Configure the service environment L35-45 · Platform support L47-53 · Keep the server responsive under memory pressure (Linux) L55-82 · Troubleshooting L84-96 · Reclaim database space L98-121
 - `browser-import.md` (18) — Import browser sessions
   Import a profile L5-11 · Platform notes L13-17
-- `browser.md` (33) — Built-in browser
-  Open and navigate L5-11 · Profiles, viewports, and settings L13-19 · Pick elements, annotate, and record L21-24 · Agent browser access L26-32
+- `browser.md` (34) — Built-in browser
+  Open and navigate L5-12 · Profiles, viewports, and settings L14-20 · Pick elements, annotate, and record L22-25 · Agent browser access L27-33
 - `cli.md` (55) — CLI reference (`t3`)
   Running and connecting L7-17 · Background service and updates L19-26 · Threads, projects, and workflows L28-34 · Environments, auth, themes, and policy L36-43 · Diagnostics and maintenance L45-54
-- `composer.md` (221) — Messages and context
-  Limits and large pastes L5-8 · Formatting L10-17 · Attach files L19-36 · Send while the agent is working L38-52 · Queue messages offline on mobile L54-56 · Custom models and defaults L58-73 · Quote an assistant response L75-80 · Recall a sent prompt L82-84 · Suggested next prompt L86-92 · Edit an earlier prompt L94-101 · Prompt stash L103-108 · Read replies aloud L110-150 · Voice input L152-154 · Queued messages L156-164 · Commands and skills L166-178 · Goals L180-187 · Context in your message L189-197 · Attached files L199-203 · Images and videos in messages L205-212 · Files outside the workspace L214-216 · HTML and PDF files in the file viewer L218-220
+- `composer.md` (226) — Messages and context
+  Limits and large pastes L5-8 · Formatting L10-17 · Attach files L19-36 · Send while the agent is working L38-52 · Queue messages offline on mobile L54-56 · Custom models and defaults L58-74 · Quote an assistant response L76-81 · Recall a sent prompt L83-85 · Suggested next prompt L87-93 · Edit an earlier prompt L95-102 · Prompt stash L104-109 · Read replies aloud L111-152 · Voice input L154-156 · Queued messages L158-168 · Commands and skills L170-182 · Goals L184-191 · Context in your message L193-201 · Attached files L203-207 · Images and videos in messages L209-217 · Files outside the workspace L219-221 · HTML and PDF files in the file viewer L223-225
 - `cursor.md` (4) — Grok Build
 - `custom-frontends.md` (89) — Custom frontends on desktop
   Watch your agent’s edits live L7-19 · Choose a frontend L21-28 · Run your own fork L30-48 · Keep your fork up to date L50-68 · Use your existing T3 Connect sign-in L70-74 · Connect over Tailscale or a LAN L76-80 · Switch back or recover L82-88
 - `default-browser.md` (14) — Use T3 Code as your default browser
   Enable L5-7 · How links open L9-13
-- `devices.md` (63) — Devices
-  Open a device L5-12 · Host prerequisites L14-22 · Agents and devices L24-28 · Remote connections L30-32 · SSH device hosts L34-42 · Simlock hosts (alpha) L44-50 · Enrolled phones and tablets L52-58 · Device tool updates L60-62
+- `devices.md` (65) — Devices
+  Open a device L5-12 · Host prerequisites L14-24 · Agents and devices L26-30 · Remote connections L32-34 · SSH device hosts L36-44 · Simlock hosts L46-52 · Enrolled phones and tablets L54-60 · Device tool updates L62-64
 - `diagnostics.md` (37) — Maintenance, power, and diagnostics
   Background activity and power L5-13 · Diagnostics view L15-24 · Inspect local trace files (`t3 trace`) L26-36
 - `diffs.md` (42) — Diffs and workspace files
@@ -98,46 +98,48 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `guest-links.md` (21) — Guest links
   Prerequisites and sharing L5-14 · What guests can see and attach L16-20
 - `home-screen-widgets.md` (33) — Home Screen widgets
-  Add a widget L7-15 · Buttons, checklists and counters L17-24 · Keep it up to date L26-28 · Remove a widget L30-32
-- `html-renders.md` (20) — Visual replies and MCP apps
-  Visual replies (HTML renders) L5-11 · MCP apps L13-19
-- `install.md` (132) — Install T3 Code
-  Requirements L5-7 · Command line L9-35 · Intel Macs L37-45 · Desktop app L47-64 · The `t3` command L66-70 · Windows Subsystem for Linux L72-74 · Mobile app L76-81 · Providers L83-102 · Provider check timeouts L104-123 · Next steps L125-131
+  Add a widget L7-15 · Buttons, checklists, and counters L17-24 · Keep it up to date L26-28 · Remove a widget L30-32
+- `html-renders.md` (21) — Visual replies and MCP apps
+  Visual replies (HTML renders) L5-12 · MCP apps L14-20
+- `install.md` (133) — Install T3 Code
+  Requirements L5-7 · Command line L9-35 · Intel Macs L37-45 · Desktop app L47-64 · The `t3` command L66-70 · Windows Subsystem for Linux L72-74 · Mobile app L76-81 · Providers L83-103 · Provider check timeouts L105-124 · Next steps L126-132
 - `keybindings.md` (106) — Keybindings
   Common composer shortcuts L9-27 · Copy pull request and thread references L29-34 · Find L36-41 · Hardware keyboards on iPad and Android L43-46 · Edit the configuration file L48-59 · Rule shape and key syntax L61-65 · When conditions L67-77 · Precedence L79-81 · Commands with special behavior L83-95 · Reserved and platform shortcuts L97-101 · Desktop quit shortcut L103-105
 - `keyboard-focus.md` (25) — Keyboard focus
   Move between workspace areas L5-9 · Browse threads and settings L11-18 · Focus behavior L20-24
-- `managed-policy.md` (163) — Managed policy
-  Roll out a policy L5-11 · Write a policy L13-32 · Where the policy goes L34-46 · Host the policy remotely L48-73 · Check what the server loaded L75-79 · Settings L81-94 · Limits L96-123 · Permission modes L125-129 · Clients and T3 Connect L131-136 · Other capabilities L138-145 · Providers L147-150 · Updates L152-156 · What a policy does not cover L158-162
+- `managed-policy.md` (164) — Managed policy
+  Roll out a policy L5-11 · Write a policy L13-32 · Where the policy goes L34-46 · Host the policy remotely L48-73 · Check what the server loaded L75-79 · Settings L81-94 · Limits L96-123 · Permission modes L125-129 · Clients and T3 Connect L131-136 · Other capabilities L138-146 · Providers L148-151 · Updates L153-157 · What a policy does not cover L159-163
 - `mobile-notifications.md` (21) — Mobile notifications
   Prerequisites L5-9 · Live updates and widgets L11-15 · Notes L17-20
 - `multi-repo-projects.md` (92) — Projects with several repositories
   Discovery and configuration L11-24 · Review, commit, and open pull requests L26-29 · Worktree threads L31-38 · Custom worktree layout L40-86 · Rewind and limits L88-91
 - `open-source-licenses.md` (9) — Open source licenses
-- `outside-agents.md` (63) — Outside agents
-  Quick setup L5-12 · CLI clients and ChatGPT L14-26 · Approve access and permissions L28-34 · Available tools and limits L36-43 · Host scripts (`t3 thread`) L45-62
-- `permission-modes.md` (46) — Permission modes
-  Remembering T3 Code tool approvals L16-20 · Git push hooks below Full access L22-28 · Provider differences L30-45
-- `portable-handoffs.md` (21) — Context in portable handoffs
-  What transfers L5-12 · Context limits and configuration L14-20
-- `project-settings.md` (74) — Settings and project overrides
-  Scope and inheritance L5-13 · Pin and archive projects L15-19 · Project icons and multi-repo projects L21-24 · Worktree settings L26-36 · Storage cleanup L38-47 · Keep the default branch current L49-51 · Scheduled tasks and webhooks L53-61 · Webhook automations L63-73
+- `outside-agents.md` (67) — Outside agents
+  Quick setup L5-12 · CLI clients and ChatGPT L14-26 · Approve access and permissions L28-34 · Available tools and limits L36-43 · Host scripts (`t3 thread`) L45-66
+- `permission-modes.md` (47) — Permission modes
+  Remembering T3 Code tool approvals L16-20 · Git push hooks below Full access L22-28 · Provider differences L30-46
+- `portable-handoffs.md` (22) — Context in portable handoffs
+  What transfers L5-13 · Context limits and configuration L15-21
+- `project-settings.md` (76) — Settings and project overrides
+  Scope and inheritance L5-14 · Pin and archive projects L16-20 · Project icons and multi-repo projects L22-25 · Worktree settings L27-37 · Storage cleanup L39-49 · Keep the default branch current L51-53 · Scheduled tasks and webhooks L55-63 · Webhook automations L65-75
 - `prompt-links.md` (44) — Prompt links
   Create a link L7-25 · How links open L27-39 · Share a thread L41-43
 - `providers-acp.md` (50) — ACP providers
   Add an agent L7-10 · Installation and updates L12-14 · Sign in L16-24 · Models, commands, and native sessions L26-31 · Permissions and terminals L33-41 · Token usage L43-45 · Checkpoints L47-49
 - `providers-antigravity.md` (64) — Antigravity
   Set up Antigravity L5-17 · Sign-in methods L19-30 · Models, planning, and goals L32-39 · Skills and attachments L41-47 · Multiple accounts and removal L49-57 · Usage and troubleshooting L59-63
-- `providers-claude.md` (74) — Claude
-  Set up Claude Code L5-12 · Multiple accounts and presets L14-27 · Compact long conversations L29-38 · Steering, usage limits, and tasks L40-45 · Skills and MCP sign-in L47-50 · Claude in Chrome L52-61 · OpenRouter and local routers L63-73
-- `providers-codex.md` (62) — Codex
-  Set up Codex L5-14 · Use multiple accounts L16-36 · Connect a ChatGPT account L38-46 · Features and options L48-57 · OpenAI Chrome extension L59-61
+- `providers-claude.md` (79) — Claude
+  Set up Claude Code L5-12 · Multiple accounts and presets L14-27 · Compact long conversations L29-38 · Steering, usage limits, and tasks L40-45 · Skills and MCP sign-in L47-50 · Claude in Chrome L52-61 · OpenRouter and local routers L63-78
+- `providers-codex.md` (64) — Codex
+  Set up Codex L5-14 · Use multiple accounts L16-36 · Connect a ChatGPT account L38-46 · Features and options L48-59 · OpenAI Chrome extension L61-63
+- `providers-copilot.md` (69) — GitHub Copilot
+  Set up GitHub Copilot L5-9 · Sign in and out L11-21 · Models and context window L23-30 · Permission modes L32-39 · Your Copilot settings L41-46 · Company policies L48-50 · Work with threads L52-64 · Coming from the ACP Registry L66-68
 - `providers-fx.md` (40) — fx
   Set up and update L5-16 · Backends, models, skills, and MCP L18-22 · Permission modes and steering L24-34 · Sub-agents and limitations L36-39
-- `providers-grok.md` (40) — Grok Build
-  Prerequisites and sign-in L5-11 · Upgrading L13-17 · Capabilities and limits L19-25 · MCP servers and plugins L27-39
-- `providers-kiro.md` (30) — Kiro
-  Set up Kiro L5-11 · Models and custom agents L13-16 · Permission modes L18-23 · Steering, forks, and compaction L25-29
+- `providers-grok.md` (60) — Grok Build
+  Prerequisites and sign-in L5-11 · Upgrading L13-17 · Capabilities and limits L19-25 · Sandbox blocked on Ubuntu L27-45 · MCP servers and plugins L47-59
+- `providers-kiro.md` (34) — Kiro
+  Set up Kiro L5-11 · Models and custom agents L13-16 · Permission modes L18-23 · Steering, forks, and compaction L25-29 · Limitations L31-33
 - `providers-muse.md` (23) — Muse Code
   Set up Muse Code L5-14 · Models, permissions, and limitations L16-22
 - `providers-opencode.md` (29) — OpenCode
@@ -146,8 +148,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Set up Pi L5-12 · Features and extensions L14-20 · Permission modes L22-28 · Troubleshooting L30-34
 - `question-attachments.md` (15) — Files in question answers
   Behavior and limits L8-14
-- `remote-access.md` (156) — Remote access
-  T3 Connect (recommended) L5-11 · Add a machine without signing in on it L13-27 · Name your environments L29-31 · Approve new devices L33-35 · More machines with T3 Chat L37-39 · Pair over a LAN or private network L41-46 · Reach one machine several ways L48-52 · Tailscale HTTPS L54-59 · Balance new threads across machines L61-63 · Machines that are often offline L65-67 · Desktop-managed SSH L69-76 · Browser on a remote environment L78-87 · Browser host setup L89-97 · Link another environment L99-107 · Read a linked machine's threads L109-111 · Continue a thread on another machine L113-139 · Manage or revoke access L141-147 · Desktop app as a remote only L149-151 · Troubleshooting L153-155
+- `remote-access.md` (167) — Remote access
+  T3 Connect (recommended) L5-15 · Add a machine without signing in on it L17-31 · Name your environments L33-35 · Approve new devices L37-39 · More machines with T3 Chat L41-43 · Pair over a LAN or private network L45-50 · Reach one machine several ways L52-56 · Tailscale HTTPS L58-63 · Balance new threads across machines L65-67 · Machines that are often offline L69-71 · Desktop-managed SSH L73-80 · Browser on a remote environment L82-91 · Browser host setup L93-101 · Link another environment L103-112 · Read a linked machine's threads L114-116 · Continue a thread on another machine L118-144 · Manage or revoke access L146-158 · Desktop app as a remote only L160-162 · Troubleshooting L164-166
 - `secrets-1password-connect.md` (28) — 1Password Connect on a remote server
   Set it up L5-11 · Verify L13-21 · Notes L23-27
 - `secrets-1password-service-account.md` (26) — 1Password service account on a remote server
@@ -156,12 +158,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Connect 1Password L7-12 · Use secret references L14-20 · When an agent asks for a secret L22-27 · When you paste API keys L29-37
 - `snap-shot.md` (26) — SnapShots
   Setup and usage L7-17 · Linux Wayland desktops L19-25
-- `source-control.md` (116) — Source control
-  Connect an account L5-18 · Several GitHub accounts L20-26 · Bitbucket tokens L28-35 · Show Git actions L37-41 · Start, clone, or publish a project L43-47 · Review turn changes L49-55 · Create, review, and merge pull requests L57-68 · Review guides (beta) L70-76 · Pull request sharing across environments L78-80 · Linked pull requests and watching L82-91 · GitHub stacks L93-98 · Issues L100-107 · Troubleshooting L109-115
-- `subagents.md` (22) — Subagents and delegation
-  Two kinds of subagents L5-12 · Follow and manage subagents L14-21
-- `t3-connect-troubleshooting.md` (86) — T3 Connect troubleshooting
-  The host's tunnel is offline L12-18 · Port 7844 is blocked on the host L20-25 · The tunnel works, but T3 Code does not answer L27-31 · The T3 Connect address does not resolve or answer L33-39 · This device can't reach T3 Connect L41-47 · Sign-in, account, or link problems L49-56 · The clock is off L58-60 · The host runs an older T3 Code L62-64 · T3 Connect returned an error L66-76 · Report a problem L78-85
+- `source-control.md` (126) — Source control
+  Connect an account L5-19 · Several GitHub accounts L21-27 · Bitbucket tokens L29-32 · Bitbucket Data Center L34-45 · Show Git actions L47-51 · Start, clone, or publish a project L53-57 · Review turn changes L59-65 · Create, review, and merge pull requests L67-78 · Review guides (beta) L80-86 · Pull request sharing across environments L88-90 · Linked pull requests and watching L92-101 · GitHub stacks L103-108 · Issues L110-117 · Troubleshooting L119-125
+- `subagents.md` (24) — Subagents and delegation
+  Two kinds of subagents L5-12 · Follow and manage subagents L14-23
+- `t3-connect-troubleshooting.md` (95) — T3 Connect troubleshooting
+  The host's tunnel is offline L12-18 · Port 7844 is blocked on the host L20-25 · The tunnel works, but T3 Code does not answer L27-31 · T3 Code on the host returned an error L33-39 · The T3 Connect address does not resolve or answer L41-48 · This device can't reach T3 Connect L50-56 · Sign-in, account, or link problems L58-65 · The clock is off L67-69 · The host runs an older T3 Code L71-73 · T3 Connect returned an error L75-85 · Report a problem L87-94
 - `t3-json.md` (81) — Project configuration (`t3.json`) and actions
   Inheritance order L5-12 · Schema reference L14-50 · Top-level fields L52-62 · Project actions (`scripts`) L64-80
 - `telemetry.md` (138) — Product usage data and diagnostics
@@ -174,17 +176,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   What migrates L5-8 · Continuing a migrated thread L10-12 · Keeping a recovery copy L14-38
 - `thread-sidebar.md` (159) — Working with threads
   Filter the thread list L5-9 · Start a thread L11-15 · Start without a project L17-23 · Start in the background and multi-model runs L25-29 · Move a thread on the same machine L31-38 · Sidebar layout and organization L40-46 · Working section (beta) L48-52 · Thread groups (beta) L54-75 · Group threads by project (beta) L77-81 · Settle, snooze, and archive L83-91 · Settlement rules and hooks L93-101 · Snooze options L103-105 · Link a pull request L107-113 · Find and reference work L115-118 · Usage limits, subagents, and thread details L120-125 · Open a thread beside the one you are in L127-136 · Pop a thread out into its own window (beta) L138-147 · Side chats L149-158
-- `tools.md` (141) — MCP servers and skills
-  MCP servers L21-109 · Skills L111-115 · Per project L117-140
+- `tools.md` (146) — MCP servers and skills
+  MCP servers L23-114 · Skills L116-120 · Per project L122-145
 - `triage.md` (21) — Triage an issue
   In the app L5-7 · In a terminal L9-20
-- `updating.md` (62) — Updating T3 Code
-  Update everything at once L5-13 · Switch between Stable and Nightly L15-20 · Continue threads after restarts L22-28 · Update a connected server manually L30-39 · Update providers L41-45 · Mobile updates L47-50 · Troubleshooting L52-61
-- `usage.md` (92) — Usage and limits
-  Understand your usage L8-17 · Read usage from the CLI L19-31 · Custom model prices and filtering L33-45 · Subscription limits L47-59 · Connect a CLIProxyAPI hub L61-63 · Connect an HTTP quota source L65-91
+- `updating.md` (121) — Updating T3 Code
+  Update everything at once L5-13 · Switch between Stable and Nightly L15-20 · Continue threads after restarts L22-28 · Update a connected server manually L30-39 · Update providers L41-45 · Mobile updates L47-51 · Troubleshooting L53-62 · Update refused: old service launcher L64-120
+- `usage.md` (104) — Usage and limits
+  Understand your usage L8-17 · See your year in Wrapped L19-27 · Read usage from the CLI L29-41 · Custom model prices and filtering L43-55 · Subscription limits L57-69 · Connect a CLIProxyAPI hub L71-75 · Connect an HTTP quota source L77-103
 - `voice-input.md` (59) — Voice input
   Send a recording L5-13 · Choose where audio goes L15-25 · Where settings live L27-31 · Set up a local transcription model L33-38 · Dictate and shortcuts L40-45 · Improve recognition and cleanup L47-52 · Microphones and testing L54-58
-- `welcome-page.md` (48) — Welcome page
-  Agents L10-28 · Phone L30-32 · Projects and conversation import L34-39 · Import limits L41-47
+- `welcome-page.md` (50) — Welcome page
+  Agents L10-28 · Phone L30-32 · Projects and conversation import L34-41 · Import limits L43-49
 - `workflows.md` (99) — Workflows
   Enable workflows L7-9 · Create a workflow L11-41 · Wait for delegated work L43-49 · CLI commands L51-71 · Questions, tags, and subjects L73-77 · Concurrency limits L79-83 · Triggers L85-89 · Follow runs, agent threads, and failures L91-98

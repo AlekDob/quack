@@ -6,40 +6,40 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/provider-pi/src/
-- `client.ts` (23)
-  piClient L6-22
+- `client.ts` (24)
+  piClient L6-23
 - `server.ts` (2)
-- `settings.ts` (41) — Shared with the client settings form; keep schema code browser-safe.
-  PiSettings L10-39 · PiSettings L40
+- `settings.ts` (38) — Shared with the client settings form; keep schema code browser-safe.
+  PiSettings L7-36 · PiSettings L37
 
 ## packages/provider-pi/src/server/
-- `adapter.test.ts` (4119)
-  EventPred L160 · OpenPiOptions L166-178
-- `adapter.ts` (5775)
-  PI_PROVIDER L112 · PiAdapterOptions L141-150 · contentText L152-162 · isBoundedStructuredToolValue L166-190 · piToolOutput L192-255 · providerRef L257-262 · PiStreamItemState L266-274 · PiCompactionStatus L276 · PiCompactionState L278-281 · PiProviderRetryState L283-288 · compactionTitle L290-301 · PiMessageTokenUsage L303-306 · OpenPiSubagentTask L308-312 · ActivePiTurn L314-365 · PiTurnTreeRefs L367-372 · PendingPiPrompt L374-390 · PiCustomAnswerRoute L391-395 · piApprovalRequestKind L397-405 · PiPromptSend L408-413 · PiThreadState L415-422 · PiWake L428-431 · makePiAdapter L433-5281 · PiSessionEntry L5285-5291 · PiSessionListing L5293-5296 · piSessionListing L5298-5304 · piSessionEntries L5306-5315 · readPiSessionEntry L5317-5336 · piUserEntryInWindow L5338-5345 · piTurnEntryId L5347-5350 · walkPiBranch L5352-5373 · +18 more
+- `adapter.test.ts` (4190)
+  EventPred L162 · OpenPiOptions L168-180
+- `adapter.ts` (5842)
+  PI_PROVIDER L116 · PiAdapterOptions L146-155 · contentText L157-167 · isBoundedStructuredToolValue L171-195 · piToolOutput L197-260 · providerRef L262-267 · PiStreamItemState L271-279 · PiCompactionStatus L281 · PiCompactionState L283-286 · PiProviderRetryState L288-293 · compactionTitle L295-306 · PiMessageTokenUsage L308-311 · OpenPiSubagentTask L313-317 · ActivePiTurn L319-370 · PiTurnTreeRefs L372-377 · PendingPiPrompt L379-395 · PiCustomAnswerRoute L396-400 · piApprovalRequestKind L402-410 · PiPromptSend L413-419 · PiThreadState L421-428 · PiWake L434-437 · makePiAdapter L439-5348 · PiSessionEntry L5352-5358 · PiSessionListing L5360-5363 · piSessionListing L5365-5371 · piSessionEntries L5373-5382 · readPiSessionEntry L5384-5403 · piUserEntryInWindow L5405-5412 · piTurnEntryId L5414-5417 · walkPiBranch L5419-5440 · +18 more
 - `adapterContract.test.ts` (146)
 - `capabilities.ts` (97) — Restart on mode changes so the permission hook retains one immutable lifetime policy.
   PiProviderCapabilities L3-96
 - `commands.test.ts` (50)
 - `commands.ts` (101) — Pi RPC get_commands omits TUI builtins. Advertise /compact so T3 can map it to RPC compact.
   PiCompactCommand L11-13 · parsePiCompactCommand L15-24 · withPiBuiltinSlashCommands L26-30 · PiDiscoveredCommands L32-35 · normalizePiSkillScope L37-43 · parsePiDiscoveredCommands L45-91 · recordField L93-95 · recordString L97-100
-- `driver.test.ts` (270)
-- `driver.ts` (239) — User-wide ~/.pi/agent state makes continuation identity use default instance grouping.
-  PiDriverEnv L53-60 · PiDriver L78-238
-- `fakePi.testkit.ts` (674)
-  PI_INSTANCE_ID L27 · FAKE_SESSION_FILE L28-29 · PI_COMPACTING_PROMPT_ERROR L32-33 · at L35 · piRef L37-41 · FakePiSessionEntry L43-49 · sessionMessage L51-62 · recordedIdleState L64-75 · makeFakeChildHandle L77-94 · textResult L99-102 · pi L112-198 · EmitFn L200 · FakePiOptions L202-212 · makeFakePi L221-542 · FakePi L544 · makeSessionTreeFake L546-632 · makeFakePiAdapter L634-673
+- `driver.test.ts` (271)
+- `driver.ts` (240) — User-wide ~/.pi/agent state makes continuation identity use default instance grouping.
+  PiDriverEnv L54-61 · PiDriver L79-239
+- `fakePi.testkit.ts` (676)
+  PI_INSTANCE_ID L28 · FAKE_SESSION_FILE L29-30 · PI_COMPACTING_PROMPT_ERROR L33-34 · at L36 · piRef L38-42 · FakePiSessionEntry L44-50 · sessionMessage L52-63 · recordedIdleState L65-76 · makeFakeChildHandle L78-95 · textResult L100-103 · pi L113-199 · EmitFn L201 · FakePiOptions L203-213 · makeFakePi L223-544 · FakePi L546 · makeSessionTreeFake L548-634 · makeFakePiAdapter L636-675
 - `maintenance.test.ts` (77)
 - `maintenance.ts` (123)
   PiMaintenanceResolver L120-122
 - `mcpBridge.testkit.ts` (239) — oxlint-disable effecttsgo/node-builtin-import -- Executes the shipped Pi extension at its native JavaScript bo
   mcpExtensionScript L12 · RegisteredTool L14-42 · AgentStartHook L44-53 · activatesOnRegistration L55-59 · loadMcpBridge L61-238
-- `mcpExtension.ts` (864) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch, t3code/no-global-process-runtime -- Pi
-  RuntimeMode L25 · JsonValue L27 · JsonRpcResponse L29-33 · McpTool L35-41 · env L43-46 · runtimeMode L48-56 · isInside L58-65 · resolveEditPath L66-91 · isWorkspaceEdit L93-141 · toolInputSummary L142-159 · parseSseOrJson L161-174 · jsonSchemaToTypebox L176-188 · ModelContent L190-192 · mcpModelContent L194-226 · mcpScriptResult L228-232 · mcpOutputSchema L234-245 · isMcpToolError L247-251 · createMcpClient L253-333 · t3McpExtension L335-863
-- `mcpExtensionSource.test.ts` (1035) — oxlint-disable effecttsgo/node-builtin-import -- Pi extensions run outside Effect; these tests exercise their 
-  RequestHook L20-30 · CommandHandler L32 · SkillCommand L34-38 · InputHook L40-43 · loadHooks L45-669 · loadRequestHook L671-979 · loadInputHook L981-1034
-- `mcpExtensionSource.ts` (135) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Unbundled Node loads the extension as text in dev a
-  PI_T3_MCP_EXTENSION_FILENAME L12 · T3_MCP_BROWSER_TOOLS_ENV L14 · T3_MCP_URL_ENV L16 · T3_MCP_BEARER_ENV L17 · T3_PI_RUNTIME_MODE_ENV L18 · T3_PI_MCP_EXTENSION_PATH_ENV L19 · PI_T3_SERVICE_TIER_COMMAND L20 · PI_T3_PREPARED_COMPACTION_COMMAND L21-23 · PI_T3_COMPACTION_POINT_STATUS L24-25 · PI_T3_COMPACTION_POINT_COMMAND L26-27 · PI_ANTHROPIC_FAST_MODE_MODELS L30-36 · PI_FILE_CHANGE_TOOLS L37-40 · T3_PI_CACHE_SESSION_ID_ENV L41-46 · PI_T3_SUGGESTION_GUARD_EXTENSION_SOURCE L47 · t3SuggestionGuard L50-68 · PI_T3_COMPACTION_EXTENSION_SOURCE L70-71 · preserveToolOutput L73-85 · t3Compaction L87-100 · piMcpConfig L102-123 · PI_T3_MCP_EXTENSION_SOURCE L131-134
-- `mcpInjection.test.ts` (209)
+- `mcpExtension.ts` (879) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch, t3code/no-global-process-runtime -- Pi
+  RuntimeMode L25 · JsonValue L27 · JsonRpcResponse L29-33 · McpTool L35-41 · env L43-46 · runtimeMode L48-56 · isInside L58-65 · resolveEditPath L66-91 · isWorkspaceEdit L93-141 · toolInputSummary L142-159 · parseSseOrJson L161-174 · jsonSchemaToTypebox L176-188 · ModelContent L190-192 · mcpModelContent L194-226 · mcpScriptResult L228-232 · mcpOutputSchema L234-245 · isMcpToolError L247-251 · createMcpClient L253-333 · t3McpExtension L335-878
+- `mcpExtensionSource.test.ts` (1071) — oxlint-disable effecttsgo/node-builtin-import -- Pi extensions run outside Effect; these tests exercise their 
+  RequestHook L21-31 · CommandHandler L33 · SkillCommand L35-39 · InputHook L41-44 · loadHooks L46-671 · loadRequestHook L673-981 · loadInputHook L983-1070
+- `mcpExtensionSource.ts` (138) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Unbundled Node loads the extension as text in dev a
+  PI_T3_MCP_EXTENSION_FILENAME L12 · T3_MCP_BROWSER_TOOLS_ENV L14 · T3_MCP_URL_ENV L16 · T3_MCP_BEARER_ENV L17 · T3_PI_RUNTIME_MODE_ENV L18 · T3_PI_MCP_EXTENSION_PATH_ENV L19 · PI_T3_SERVICE_TIER_COMMAND L20-21 · PI_T3_INLINE_CONTEXT_COMMAND L22 · PI_T3_PREPARED_COMPACTION_COMMAND L23-25 · PI_T3_COMPACTION_POINT_STATUS L26-27 · PI_T3_COMPACTION_POINT_COMMAND L28-29 · PI_ANTHROPIC_FAST_MODE_MODELS L32-38 · PI_FILE_CHANGE_TOOLS L39-42 · T3_PI_CACHE_SESSION_ID_ENV L43-48 · PI_T3_SUGGESTION_GUARD_EXTENSION_SOURCE L49 · t3SuggestionGuard L52-70 · PI_T3_COMPACTION_EXTENSION_SOURCE L72-73 · preserveToolOutput L75-87 · t3Compaction L89-102 · piMcpConfig L104-126 · PI_T3_MCP_EXTENSION_SOURCE L134-137
+- `mcpInjection.test.ts` (210)
 - `mcpInjection.ts` (333)
   PI_ARGUMENTS_WITH_VALUES L37-59 · PiLaunchArgsResolution L84-86 · reservedPiArgument L88-95 · normalizePiBuiltInEqualsArguments L97-104 · resolvePiLaunchArgs L106-165 · bearerTokenFromAuthorizationHeader L167-169 · normalizedPiPath L171-173 · hasExplicitExtension L175-185 · withoutExplicitExtensions L187-200 · withoutToolSelectionArgs L202-226 · piT3McpExtensionDestPath L228-230 · materializePiT3McpExtension L232-252 · buildPiRpcLaunch L254-332
 - `modelCapabilities.ts` (142) — xhigh/max require per-model thinkingLevelMap opt-in; global advertising makes set_thinking_level fail.
@@ -49,10 +49,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PiRpcError L24-32 · PiRpcTimeoutError L34-44 · PiRpcRecord L46 · piRecordField L48-50 · piRecordString L52-55 · piRecordNumber L57-63 · findReportedPiModel L64-76 · resolvePiModelSlug L78-87 · PiRpcSpawnOptions L89-96 · PiRpcConnection L98-107 · PendingPiRequest L113-118 · DroppedPiRecord L124-127 · makeJsonlFramer L129-163 · droppedResponseId L166-168 · summarizePiError L176-184 · describePiStdoutClosure L185-190 · parsePiRecord L192-205 · makePiRpcConnection L221-513
 - `status.test.ts` (448)
   processHandle L29-58 · piProbeSpawner L60-69
-- `status.ts` (695)
-  PiDiscovery L81-90 · piModelsFromSettings L92-102 · parseDiscoveredModels L104-144 · discoverPiCommandsForCwd L309-339 · runPiVersionCommand L341-365 · buildInitialPiProviderSnapshot L406-439 · checkPiProviderStatus L441-670 · enrichPiSnapshot L672-694
+- `status.ts` (692)
+  PiDiscovery L78-87 · piModelsFromSettings L89-99 · parseDiscoveredModels L101-141 · discoverPiCommandsForCwd L306-336 · runPiVersionCommand L338-362 · buildInitialPiProviderSnapshot L403-436 · checkPiProviderStatus L438-667 · enrichPiSnapshot L669-691
 - `textGeneration.test.ts` (227)
-- `textGeneration.ts` (197)
-  makePiTextGeneration L36-196
-- `usage.ts` (208)
-  parseRecord L56-109 · piUsageFormat L111-133 · PiUsageReaderEnv L135 · piUsageReader L137-159 · piLaunchSessionDir L161-174 · piHome L175-181 · resolvePiSessionsDir L188-207
+- `textGeneration.ts` (198)
+  makePiTextGeneration L37-197
+- `usage.ts` (216)
+  PI_FAUX_PROVIDER L21 · parseRecord L59-115 · piUsageFormat L117-139 · PiUsageReaderEnv L141 · piUsageReader L143-167 · piLaunchSessionDir L169-182 · piHome L183-189 · resolvePiSessionsDir L196-215
+
+## packages/provider-pi/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

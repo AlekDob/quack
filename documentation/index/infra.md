@@ -6,22 +6,25 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## infra/relay/
-- `README.md` (204) — T3 Connect Relay
-  Responsibilities L15-29 · Code Map L31-48 · Working Locally L50-92 · Deployment L94-138 · Deployment CI L140-203
+- `README.md` (208) — T3 Connect Relay
+  Responsibilities L15-29 · Code Map L31-48 · Working Locally L50-96 · Deployment L98-142 · Deployment CI L144-207
 - `alchemy.run.ts` (91) — oxlint-disable effecttsgo/layer-merge-all-with-dependencies -- Alchemy provider helpers expose framework-owned
 - `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
 
 ## infra/relay/scripts/
 - `android-push-smoke.ts` (154) — oxlint-disable effecttsgo/node-builtin-import -- This developer command reads local credential files.
   SmokeUsageError L28-32 · SmokeCredentialReadError L34-41 · SmokeDeviceReadError L43-50 · SmokeUnregisteredDeviceError L52-59
-- `android-push-watch.ts` (244) — oxlint-disable effecttsgo/node-builtin-import -- Local developer verification reads private credential files.
-  WatchReadFileError L49-56 · WatchUnregisteredDeviceError L63-70 · WatchStoppedError L72-78
+- `android-push-watch.ts` (243) — oxlint-disable effecttsgo/node-builtin-import -- Local developer verification reads private credential files.
+  WatchReadFileError L48-55 · WatchUnregisteredDeviceError L62-69 · WatchStoppedError L71-77
 - `tunnel-census.ts` (86)
   Tunnel L24
 
 ## infra/relay/src/
 - `Config.ts` (84)
   ApnsEnvironment L8 · ApnsEnvironment L9 · ManagedEndpointCleanupMode L11 · ManagedEndpointCleanupMode L12 · managedEndpointCleanupModeConfig L29 · legacyManagedEndpointCleanupModeConfig L30-32 · legacyTunnelGraceMinutesConfig L36-41 · ApnsCredentials L43-49 · T3ChatSettings L51-55 · RelayConfiguration L57-80 · layer L82-83
+- `SharedCache.test.ts` (26)
+- `SharedCache.ts` (65) — Postgres answers in about 15 ms, so waiting longer than this for the cache is never worth it.
+  SharedCache L15-21 · SharedCacheError L23-32 · layerCloudflare L33-64
 - `WebCrypto.ts` (6)
   WebCrypto L3-5
 - `clientConfig.test.ts` (119) — oxlint-disable effecttsgo/any-unknown-in-error-context -- ScratchStack.deploy is typed with `any` in its error
@@ -34,8 +37,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RelayDb L14-19 · RelayTransactions L21-36 · PlanetscaleDatabase L38-74 · RelayHyperdrive L76-90
 - `dbConfig.ts` (6)
   RelayDatabaseMode L1 · relayDatabaseMode L3-5
-- `deployAnnotation.ts` (55) — The stack lets provider credentials through by this tag; @alchemy.run/axiom does not add it as
-  DeployAnnotationInput L16-26 · AnnotateDeploy L27-54
+- `deployAnnotation.ts` (56) — The stack lets provider credentials through by this tag; @alchemy.run/axiom does not add it as
+  DeployAnnotationInput L17-27 · AnnotateDeploy L28-55
 - `deploymentConfig.test.ts` (12)
 - `deploymentConfig.ts` (142) — Workers Logs bills per GB; keep a sample of console output and uncaught exceptions for
   MANAGED_ENDPOINT_ZONE_OWNER_STAGE L7-12 · RELAY_WORKER_OBSERVABILITY L13-16 · RelayPublicDomainLabelTooLongError L18-29 · normalizeZoneName L31-36 · isDnsName L38-51 · stableSuffix L53-55 · appendDnsSafeSuffix L57-64 · relayStageSlug L65-71 · relayResourceNameForStage L73-75 · relayOwnsManagedEndpointZone L77-79 · relayPublicDomainForStage L81-92 · managedEndpointDigestInput L94-100 · managedEndpointHostname L102-105 · isManagedEndpointHostname L107-116 · managedEndpointForHostname L118-124 · managedEndpointTunnelNamePrefix L126-128 · managedEndpointTunnelName L130-134 · MANAGED_ENDPOINT_KEY_PATTERN L135-137 · managedEndpointTunnelNameForKey L139-141
@@ -53,8 +56,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RelayApnsDeliveryDeadLetterQueue L6-9 · RelayApnsDeliveryQueue L11 · RelayFcmDeliveryQueue L13 · RelayFcmDeliveryDeadLetterQueue L14-19 · RelayTunnelReleaseQueue L20 · RelayTunnelReleaseDeadLetterQueue L21-23
 - `runtime.ts` (247)
   layerWebcrypto L56-61 · layerHttpPlatformNotSupported L63-75 · layerRelayRuntime L94-145 · layerRelayHttpApp L147-156 · RelayHttpAppProvides L158 · makeRelayRoutes L160-170 · makeRelayHttpEffect L172-182 · runRelayCronPrune L184-210 · runRelayCronAccountDeletions L212-224 · runRelayCronTunnelReaper L226-237 · runRelayCronIdleLiveActivities L239-246
-- `worker.ts` (611)
-  Api L59 · layer L61-610
+- `worker.ts` (632)
+  Api L62 · layer L64-631
 - `zone.ts` (74)
   withLogicalId L14-20 · RelayDeploymentConfig L22-46 · ManagedEndpointZone L48-61 · RelayApiZone L63-73
 
@@ -67,20 +70,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## infra/relay/src/agentActivity/
 - `AgentActivityPublisher.ts` (256)
   AgentActivityPublishError L26-36 · AGENT_ACTIVITY_PUBLISH_RATE_LIMIT L37 · AgentActivityPublishRateLimiter L39-42 · AgentActivityPublishRateLimited L44-53 · AgentActivityPublishReplayed L54-61 · AgentActivityPublisher L63-82 · layer L255
-- `AgentActivityRows.ts` (274)
-  AgentActivityRowUpsertPersistenceError L16-27 · AgentActivityRowPrunePersistenceError L29-38 · AgentActivityRowListPersistenceError L46-56 · AgentActivityRows L58-86 · layer L273
+- `AgentActivityRows.ts` (273)
+  AgentActivityRowUpsertPersistenceError L18-29 · AgentActivityRowPrunePersistenceError L31-40 · AgentActivityRowListPersistenceError L48-58 · AgentActivityRows L60-88 · layer L272
 - `ApnsClient.test.ts` (270) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
 - `ApnsClient.ts` (428)
   ApnsLiveActivityEvent L32 · ApnsLiveActivityRequest L36-41 · ApnsPushNotificationRequest L43-47 · ApnsDeliveryResult L49-54 · ApnsHttpRequestError L56-72 · ApnsError L74 · contentState L83-88 · LiveActivityRequestBase L90-94 · MakeLiveActivityRequestInput L96-108 · liveActivityAlertPayload L109-122 · makeLiveActivityRequest L123-163 · fitsLiveActivityLimit L165-170 · buildLiveActivityRequest L172-210 · staleDateSeconds L211-218 · notificationThreadId L220-224 · makePushNotificationRequest L226-253 · causeWithoutRequestUrl L256-260 · apnsReasonFromBody L262-270 · ApnsClient L272-288 · layer L427
-- `ApnsDeliveries.ts` (1100)
-  LiveActivityDeliveryKind L64-67 · ChosenLiveActivityDelivery L69-81 · ChosenPushNotificationDelivery L83-87 · ChosenDelivery L89 · ApnsDeliveryError L91-97 · ApnsDeliveryJobClaimInFlight L99-108 · ApnsDeliveryTransportError L110-128 · parseAggregate L139-144 · parsePreferences L146-148 · aggregateNeedsAttention L150-154 · shouldUpdateLiveActivity L156-193 · notificationForState L194-208 · chooseLiveActivityDelivery L209-275 · chooseDelivery L277-299 · deliveryEvent L301-308 · isPermanentApnsTokenFailure L310-318 · duplicateJobResult L320-332 · staleJobResult L334-346 · deliveryAttemptOutcome L348-355 · LiveActivityDeliveryTarget L393-400 · credentialsForTarget L401-410 · expectedCurrentToken L412-423 · SendLiveActivityDeliveryInputBase L425-429 · SendLiveActivityDeliveryInput L431-441 · makeLiveActivityDeliveryRequest L443-478 · ApnsDeliveries L480-506 · layer L1099
+- `ApnsDeliveries.ts` (1127)
+  LiveActivityDeliveryKind L66-69 · ChosenLiveActivityDelivery L71-83 · ChosenPushNotificationDelivery L85-89 · ChosenDelivery L91 · ApnsDeliveryError L93-99 · ApnsDeliveryJobClaimInFlight L101-110 · ApnsDeliveryTransportError L112-130 · parseAggregate L141-146 · parsePreferences L148-150 · aggregateNeedsAttention L152-156 · shouldUpdateLiveActivity L158-195 · notificationForState L196-210 · chooseLiveActivityDelivery L211-288 · chooseDelivery L290-312 · deliveryEvent L314-321 · isPermanentApnsTokenFailure L323-331 · duplicateJobResult L333-345 · staleJobResult L347-359 · deliveryAttemptOutcome L361-368 · LiveActivityDeliveryTarget L406-413 · credentialsForTarget L414-423 · expectedCurrentToken L425-436 · SendLiveActivityDeliveryInputBase L438-442 · SendLiveActivityDeliveryInput L444-454 · makeLiveActivityDeliveryRequest L456-491 · ApnsDeliveries L493-519 · layer L1126
 - `ApnsDeliveryQueue.ts` (211)
   ApnsDeliveryQueueSendError L28-42 · ApnsDeliveryQueueError L44 · ApnsDeliveryQueueSender L46-53 · ApnsDeliveryQueue L55-77 · layer L210
 - `ApnsProviderTokens.test.ts` (62) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
 - `ApnsProviderTokens.ts` (54) — Reuse JWTs within their 60-minute validity; frequent refreshes trigger APNs TooManyProviderTokenUpdates.
   APNS_JWT_REUSE_SECONDS L13 · ApnsProviderTokens L15-20 · CachedProviderToken L22-27 · __resetApnsProviderTokenCacheForTest L30-32 · quantizedApnsJwtIssuedAt L34-36 · layer L53
-- `DeliveryAttempts.ts` (270)
-  DeliveryAttemptRecordPersistenceError L14-30 · DeliveryAttemptInput L32-44 · DeliveryAttemptCompletionInput L46-52 · DeliverySourceJobClaimResult L54 · DeliveryAttempts L56-68 · DELIVERY_ATTEMPT_RETENTION_DAYS L71 · DELIVERY_ATTEMPT_PRUNE_BATCH_SIZE L72-73 · DELIVERY_ATTEMPT_PRUNE_MAX_BATCHES L74 · insertValues L76-96 · layer L269
+- `DeliveryAttempts.ts` (290)
+  DeliveryAttemptRecordPersistenceError L15-31 · DeliveryAttemptInput L33-45 · DeliveryAttemptCompletionInput L47-53 · DeliverySourceJobClaimResult L55 · DeliveryAttempts L57-69 · DELIVERY_ATTEMPT_RETENTION_DAYS L72 · DELIVERY_ATTEMPT_PRUNE_BATCH_SIZE L73-75 · insertValues L81-101 · layer L289
 - `Devices.ts` (353)
   DeviceRegistrationPersistenceError L16-28 · DeviceUnregistrationPersistenceError L30-42 · DeviceListPersistenceError L44-54 · DevicePrunePersistenceError L56-65 · TOKENLESS_DEVICE_RETENTION_DAYS L67 · Devices L70-87 · layer L352
 - `FcmAssertionSigner.ts` (77)
@@ -89,20 +92,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layerTest L57-186
 - `FcmClient.ts` (167)
   FcmClientError L42-50 · FcmClient L52-62 · layer L166
-- `FcmDeliveries.ts` (358)
-  FcmDeliveryJob L35-42 · FcmDeliveryJob L43 · FcmDeliveryError L51-58 · androidAlertForState L60-74 · androidAlertForAggregate L76-116 · showsNothing L117-131 · FcmDeliveries L133-155 · layer L357
+- `FcmDeliveries.ts` (338)
+  FcmDeliveryJob L35-42 · FcmDeliveryJob L43 · FcmDeliveryError L51-58 · androidAlertForState L60-74 · androidAlertForAggregate L76-116 · showsNothing L117-131 · FcmDeliveries L133-154 · layer L337
 - `FcmDeliveryQueueConsumer.ts` (114)
   Message L11 · Delivery L13-16 · newestPerThread L39-54 · processBatch L77-113
 - `FcmDeliveryQueueSender.ts` (15)
   FcmDeliveryQueueSender L7-14
-- `LiveActivities.ts` (599)
-  LiveActivityRegistrationPersistenceError L27-38 · LiveActivityTargetListPersistenceError L40-50 · LiveActivityEnvironmentTargetListPersistenceError L52-62 · LiveActivityIdleTargetListPersistenceError L64-74 · LiveActivityDeliveryMarkPersistenceError L76-91 · LiveActivityDeviceNotRegisteredError L92-101 · LiveActivityAggregatePrunePersistenceError L103-114 · ENDED_LIVE_ACTIVITY_AGGREGATE_RETENTION_MINUTES L115 · DeviceRow L117-128 · LiveActivityRow L130-137 · TargetRow L139 · DeliveryTargetsForUser L141-144 · LiveActivities L146-191 · groupDeliveryTargetsByUser L242-270 · layer L598
+- `LiveActivities.ts` (616)
+  LiveActivityRegistrationPersistenceError L29-40 · LiveActivityTargetListPersistenceError L42-52 · LiveActivityEnvironmentTargetListPersistenceError L54-64 · LiveActivityIdleTargetListPersistenceError L66-76 · LiveActivityDeliveryMarkPersistenceError L78-93 · LiveActivityDeviceNotRegisteredError L94-103 · LiveActivityAggregatePrunePersistenceError L105-116 · ENDED_LIVE_ACTIVITY_AGGREGATE_RETENTION_MINUTES L117 · DeviceRow L119-130 · LiveActivityRow L132-139 · TargetRow L141 · DeliveryTargetsForUser L143-146 · LiveActivities L148-193 · groupDeliveryTargetsByUser L259-287 · layer L615
 - `MobileRegistrations.ts` (121)
   MobileRegistrationError L17-21 · MobileRegistrations L23-45 · layer L120
 - `agentActivityAggregate.ts` (142)
   statusForPhase L15-33 · aggregateRowForState L35-47 · terminalAggregateState L49-57 · TERMINAL_AGENT_ACTIVITY_DISPLAY_TTL_MS L59 · isRecentTerminalState L61-75 · aggregateExpiresAt L76-85 · makeAggregateState L87-134 · activityPhasePriority L136-141
-- `agentActivityAlerts.ts` (162)
-  AgentActivityAlert L9-12 · isFreshTerminalNotification L16-21 · TransitionInput L23-27 · rowKey L29-31 · rowPhasesChanged L33-42 · isAttentionPhase L44-46 · alertAllowedForPhase L48-67 · attentionTransitionRows L68-79 · newlyTerminalRows L81-99 · terminalTransitionRows L101-114 · alertForActivityRows L116-128 · alertForAttentionTransition L130-132 · alertForNewlyTerminal L134-138 · alertForTerminalAggregate L140-147 · shouldAlertForActivity L149-161
+- `agentActivityAlerts.ts` (184)
+  AgentActivityAlert L9-12 · isFreshTerminalNotification L16-21 · TransitionInput L23-27 · rowKey L29-31 · rowPhasesChanged L33-42 · isAttentionPhase L44-46 · alertAllowedForPhase L48-67 · attentionTransitionRows L68-79 · newlyTerminalRows L81-99 · terminalTransitionRows L101-114 · alertForActivityRows L116-128 · alertForAttentionTransition L130-132 · alertForNewlyTerminal L134-143 · alertForFirstResult L144-160 · alertForTerminalAggregate L162-169 · shouldAlertForActivity L171-183
 - `agentActivityPayloads.ts` (126) — Dead environments never publish terminal states; expire their rows so activeCount cannot remain inflated.
   isTerminalPhase L11-15 · MAX_AGENT_ACTIVITY_ROW_TTL_MS L18-21 · agentActivityExpiresAt L23-38 · isExpiredAgentActivityState L40-46 · MAX_SUMMARY_TEXT_LENGTH L48 · MAX_ACTIVITY_ROWS L52 · truncateText L54-65 · sanitizeDeepLink L67-73 · sanitizeAgentActivityAggregateRow L75-86 · sanitizeAgentActivityAggregateState L88-99 · sanitizeApnsNotificationPayload L101-110 · notificationForActivity L112-125
 - `agentActivityPolicy.test.ts` (254)
@@ -113,16 +116,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ApnsJwtEncodingError L14-27 · ApnsJwtSigningError L29-41 · ApnsJwtError L43 · ApnsJwtSigningInput L62-67 · makeApnsJwt L69-120 · apnsSigningScalar L124-141 · apnsProviderTokenCacheKey L143-153
 - `fcmPayloads.ts` (90) — Lets the device ignore pushes for an account it no longer has without FCM
   androidRecipientData L10-20 · androidActivityData L22-57 · fitFcmData L58-89
+- `publishShedding.test.ts` (62)
+- `publishShedding.ts` (49)
+  isAgentActivityPublish L12-22 · makePublishShedder L23-48
 
 ## infra/relay/src/auth/
+- `ClerkHttpClient.ts` (39) — Clerk's Backend API. The live test uses it too, so both talk to Clerk the same way.
+  ClerkHttpClient L14-16 · make L18-33 · layer L35-38
 - `CloudMintKeyPair.ts` (9) — Replacing the pair invalidates every token it has signed, so prod refuses to plan it.
   CloudMintKeyPair L6-8
 - `CloudMintSigner.ts` (112)
   CloudMintSigner L21-43 · make L58-104 · layer L106-111
-- `DpopProofs.ts` (183)
-  DpopProofReplayPersistenceError L16-30 · DpopProofFailureCode L32-35 · DpopProofFailureCode L36 · DpopProofRejected L38-47 · DpopProofReplay L49-68 · layer L182
-- `IdentityProvider.ts` (97)
-  IdentityProviderError L10-20 · IdentityUserEmails L22-25 · IdentityProvider L27-40 · layerClerk L96
+- `DpopProofs.ts` (230)
+  DpopProofReplayPersistenceError L16-30 · DpopProofFailureCode L32-35 · DpopProofFailureCode L36 · DpopProofRejected L38-47 · DpopProofInput L49-58 · VerifiedDpopProof L59-64 · DpopProofReplay L66-90 · layer L229
+- `IdentityProvider.test.ts` (233)
+- `IdentityProvider.ts` (228)
+  IdentityProviderError L16-26 · IdentityUserEmails L28-31 · IdentityProvider L33-46 · ClerkTokenRejected L85-100 · __resetKeySetCacheForTest L103-105 · layerClerk L227
 - `RelayTokens.test.ts` (188) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
 - `RelayTokens.ts` (215)
   RELAY_DPOP_ACCESS_TOKEN_TTL L24 · LinkChallengeClaims L38 · RelayDpopAccessTokenClaims L51-53 · resolveDpopAccessTokenScopes L67-75 · RelayTokens L77-106 · layer L214
@@ -131,28 +140,28 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CloudflareApiPause.test.ts` (110)
 - `CloudflareApiPause.ts` (81) — Every SqlClient's transaction connection lives under a key with this prefix.
   CloudflareApiPause L29-36 · layer L80
-- `EnvironmentConnector.ts` (712)
-  environmentConnectNotAuthorizedReasonMessage L53-74 · EnvironmentConnectNotAuthorized L76-87 · EnvironmentMintRequestFailed L89-102 · EnvironmentMintRequestTimedOut L104-114 · EnvironmentMintResponseInvalid L116-126 · EnvironmentConnectorError L128-134 · EnvironmentConnector L139-153 · offlineReasonFor L165-169 · environmentHealthRequestFailureMessage L171-175 · environmentHealthRequestFailureReason L177-188 · withoutRedirects L195-196 · verifyEnvironmentResponse L217-246 · verifyEnvironmentHealthResponse L248-289 · ManagedEndpointValidationFailure L291-297 · validateManagedEndpoint L299-370 · layer L711
-- `EnvironmentCredentials.ts` (394)
-  EnvironmentCredentialCreatePersistenceError L17-34 · EnvironmentCredentialAuthenticatePersistenceError L36-46 · EnvironmentCredentialRevokePersistenceError L48-58 · EnvironmentCredentialPrunePersistenceError L60-69 · REVOKED_ENVIRONMENT_CREDENTIAL_RETENTION_DAYS L71 · EnvironmentCredentialPrincipal L74-78 · EnvironmentCredentials L80-102 · makeIsolateCache L103-127 · __resetCredentialCachesForTest L137-140 · layer L393
-- `EnvironmentLinker.ts` (399)
-  EnvironmentLinkProofExpired L28-39 · EnvironmentLinkProofInvalid L41-67 · EnvironmentLinkError L69-77 · EnvironmentLinker L79-97 · proofAuthorizesRequestedCapabilities L101-113 · isSecureManagedEndpoint L115-123 · normalizeHostname L125-130 · isLoopbackManagedTunnelOrigin L132-142 · layer L398
-- `EnvironmentLinks.ts` (613)
-  RelayLinkedEnvironmentRecord L18-20 · AgentAwarenessDeliveryUserRecord L22-26 · EnvironmentLinkUpsertPersistenceError L28-40 · EnvironmentLinkUserListPersistenceError L42-52 · EnvironmentLinkListPersistenceError L54-64 · EnvironmentLinkLookupPersistenceError L66-77 · EnvironmentLinkEnvironmentLookupPersistenceError L79-89 · EnvironmentLinkRevokePersistenceError L91-102 · EnvironmentLinkPrunePersistenceError L104-113 · REVOKED_ENVIRONMENT_LINK_RETENTION_DAYS L115 · EnvironmentLinks L118-176 · agentAwarenessDeliveryUserKeyCondition L178-191 · layer L612
+- `EnvironmentConnector.ts` (734)
+  environmentConnectNotAuthorizedReasonMessage L54-75 · EnvironmentConnectNotAuthorized L77-88 · EnvironmentMintRequestFailed L90-103 · EnvironmentMintRequestTimedOut L105-115 · EnvironmentMintResponseInvalid L117-127 · EnvironmentConnectorError L129-134 · CONNECT_PROOF_RATE_LIMIT L141 · ConnectProofRateLimiter L143-146 · EnvironmentConnector L149-172 · offlineReasonFor L184-188 · environmentHealthRequestFailureMessage L190-194 · environmentHealthRequestFailureReason L196-207 · withoutRedirects L214-215 · verifyEnvironmentResponse L236-265 · verifyEnvironmentHealthResponse L267-308 · ManagedEndpointValidationFailure L310-316 · validateManagedEndpoint L318-389 · layer L733
+- `EnvironmentCredentials.ts` (396)
+  EnvironmentCredentialCreatePersistenceError L18-35 · EnvironmentCredentialAuthenticatePersistenceError L37-47 · EnvironmentCredentialRevokePersistenceError L49-59 · EnvironmentCredentialPrunePersistenceError L61-70 · REVOKED_ENVIRONMENT_CREDENTIAL_RETENTION_DAYS L72 · EnvironmentCredentialPrincipal L75-79 · EnvironmentCredentials L81-103 · makeIsolateCache L104-128 · __resetCredentialCachesForTest L138-141 · layer L395
+- `EnvironmentLinker.ts` (405)
+  EnvironmentLinkProofExpired L31-42 · EnvironmentLinkProofInvalid L44-70 · EnvironmentLinkError L72-80 · EnvironmentLinker L82-100 · proofAuthorizesRequestedCapabilities L104-116 · isSecureManagedEndpoint L118-126 · normalizeHostname L128-133 · isLoopbackManagedTunnelOrigin L135-145 · layer L404
+- `EnvironmentLinks.ts` (685)
+  RelayLinkedEnvironmentRecord L26-28 · EnvironmentDeliveryPreferences L30-33 · AgentAwarenessDeliveryUserRecord L35-37 · EnvironmentLinkUpsertPersistenceError L39-51 · EnvironmentLinkListPersistenceError L53-63 · EnvironmentLinkLookupPersistenceError L65-76 · EnvironmentLinkEnvironmentLookupPersistenceError L78-88 · EnvironmentLinkRevokePersistenceError L90-101 · EnvironmentLinkPrunePersistenceError L103-112 · REVOKED_ENVIRONMENT_LINK_RETENTION_DAYS L114 · EnvironmentLinks L117-192 · agentAwarenessDeliveryUserKeyCondition L194-207 · toLinkedEnvironment L226-241 · layer L684
 - `EnvironmentPublishSignatures.ts` (145)
   EnvironmentPublishSignatureExpired L22-33 · EnvironmentPublishSignatureInvalid L35-48 · EnvironmentPublishSignatureError L50-52 · EnvironmentPublishSignatures L54-67 · layer L144
-- `HostRequests.ts` (832)
-  HOST_REQUEST_CREATE_RATE_LIMIT L56 · HostRequestRow L63 · requestNetwork L65-72 · sanitizeReported L74-77 · HostRequestInvalid L79-86 · HostRequestNotFound L88-95 · HostRequestConflict L97-104 · HostRequestRateLimited L106-113 · HostRequestPersistenceError L115-122 · HostRequestDirectoryError L124-131 · HostRequestRateLimiter L133-136 · layerAllowAllRateLimiter L138-140 · HostRequestCreateResult L142-146 · HostRequestMatch L147-153 · HostRequestStore L154-191 · layerStore L198-372 · AccountAddresses L373-386 · layerAccountAddresses L388-428 · effectiveStatus L429-432 · toClientRecord L434-449 · HostRequestError L451-457 · HostRequests L459-504 · layer L831
+- `HostRequests.ts` (1002)
+  HOST_REQUEST_CREATE_RATE_LIMIT L59 · HostRequestRow L66 · requestNetwork L68-75 · sanitizeReported L77-80 · HostRequestInvalid L82-89 · HostRequestNotFound L91-98 · HostRequestConflict L100-107 · HostRequestRateLimited L109-116 · HostRequestPersistenceError L118-125 · HostRequestDirectoryError L127-134 · HostRequestRateLimiter L136-139 · layerAllowAllRateLimiter L141-143 · HostRequestCreateResult L145-149 · HostRequestMatch L150-156 · HostRequestStore L157-199 · ActiveRequests L206-212 · forgetActiveRequests L218-221 · __resetActiveRequestsForTest L223-226 · layerStore L233-495 · AccountAddresses L502-523 · layerAccountAddresses L525-584 · effectiveStatus L585-588 · toClientRecord L590-605 · HostRequestError L607-613 · HostRequests L615-660 · layer L1001
 - `ManagedEndpointAllocations.ts` (697)
-  ManagedEndpointAllocation L16-30 · ManagedEndpointTunnelAllocation L32-34 · resolveReadyManagedEndpoint L38-52 · ManagedEndpointAllocationPersistenceError L54-85 · ManagedEndpointAllocationKey L87-90 · ReserveManagedEndpointAllocationInput L92-95 · RecordManagedEndpointTunnelInput L97-100 · RecordManagedEndpointDnsInput L102-106 · MarkManagedEndpointReadyInput L108-114 · RecordManagedEndpointConnectorTokenInput L116-120 · ClaimManagedEndpointReleaseInput L122-126 · EnableManagedEndpointRecoveryInput L128-132 · ClaimManagedEndpointDeprovisionInput L134-136 · RemoveClaimedManagedEndpointAllocationInput L138-140 · ManagedEndpointAllocations L142-192 · layer L696
+  ManagedEndpointAllocation L16-30 · ManagedEndpointTunnelAllocation L32-34 · resolveReadyManagedEndpoint L38-52 · ManagedEndpointAllocationPersistenceError L54-85 · ManagedEndpointAllocationKey L87-90 · ReserveManagedEndpointAllocationInput L92-95 · RecordManagedEndpointTunnelInput L97-100 · RecordManagedEndpointDnsInput L102-106 · MarkManagedEndpointReadyInput L108-114 · RecordManagedEndpointConnectorTokenInput L116-120 · ClaimManagedEndpointReleaseInput L122-126 · EnableManagedEndpointRecoveryInput L128-132 · ClaimManagedEndpointDeprovisionInput L134-136 · RemoveClaimedManagedEndpointAllocationInput L138-140 · ManagedEndpointAllocations L142-192 · allocationSelection L194-207 · layer L696
 - `ManagedEndpointConnectorTokens.ts` (100) — A connector token lets anyone serve the user's hostname, so the database holds it
   ManagedEndpointConnectorTokens L19-35 · layer L99
-- `ManagedEndpointProvider.ts` (1871)
-  ManagedEndpointProvisioningNotConfigured L38-51 · ManagedEndpointProvisioningFailed L77-96 · ManagedEndpointDeprovisioningFailed L109-123 · ManagedEndpointOriginNotAllowed L125-137 · ManagedEndpointProviderError L139-143 · ManagedEndpointProvisioningResult L145-148 · ManagedEndpointOriginSyncResult L150 · ManagedEndpointDeprovisionTarget L152 · ManagedEndpointReleaseInput L154-163 · ManagedEndpointReleaseOutcome L164 · ManagedEndpointProvider L166-210 · ManagedEndpointTunnel L212-219 · ManagedEndpointTunnelListRequest L221-230 · ManagedEndpointTunnelClientError L243-256 · ManagedEndpointTunnelClient L258-313 · layerTunnelClient L315-316 · ManagedEndpointCnameRecordInput L318-324 · ManagedEndpointDnsClientError L333-346 · ManagedEndpointDnsClient L348-365 · layerDnsClient L367-368 · formatOriginService L395-400 · normalizeHostname L402-408 · isLoopbackOrigin L410-418 · isManagedEndpointNotFound L420-436 · CloudflareApiPaused L438-445 · isCloudflareRateLimited L447-463 · cloudflareRateLimitPauseMillis L468-480 · cloudflareRetryAfterMillis L481-503 · isManagedEndpointTunnelInUse L570-582 · ManagedEndpointClientError L584 · +2 more
+- `ManagedEndpointProvider.ts` (1893)
+  ManagedEndpointProvisioningNotConfigured L38-51 · ManagedEndpointProvisioningFailed L77-96 · ManagedEndpointDeprovisioningFailed L109-123 · ManagedEndpointOriginNotAllowed L125-137 · ManagedEndpointProviderError L139-143 · ManagedEndpointProvisioningResult L145-148 · ManagedEndpointOriginSyncResult L150 · ManagedEndpointDeprovisionTarget L152 · ManagedEndpointReleaseInput L154-163 · ManagedEndpointReleaseOutcome L164 · ManagedEndpointProvider L166-210 · ManagedEndpointTunnel L212-219 · ManagedEndpointTunnelListRequest L221-230 · ManagedEndpointTunnelClientError L243-256 · ManagedEndpointTunnelClient L258-313 · layerTunnelClient L315-316 · ManagedEndpointCnameRecordInput L318-324 · ManagedEndpointDnsClientError L333-346 · ManagedEndpointDnsClient L348-365 · layerDnsClient L367-368 · formatOriginService L395-400 · normalizeHostname L402-408 · isLoopbackOrigin L410-418 · isManagedEndpointNotFound L420-442 · managedEndpointDnsRefusal L443-455 · CloudflareApiPaused L457-464 · isCloudflareRateLimited L466-482 · cloudflareRateLimitPauseMillis L487-499 · cloudflareRetryAfterMillis L500-522 · isManagedEndpointTunnelInUse L589-601 · +3 more
 - `ManagedEndpointReaper.ts` (391)
   MANAGED_ENDPOINT_SWEEP_ATTEMPT_LIMIT L27 · ManagedEndpointSweepResult L43-62 · ManagedEndpointReaper L64-74 · isExpiredManagedTunnel L76-103 · inactiveDaysAt L105-115 · rotatedPages L117-135 · layer L390
-- `ManagedEndpointReleaseQueue.ts` (130) — One expired tunnel the reaper found; the consumer re-checks it with Cloudflare before deleting.
-  ReleaseJob L12-19 · ReleaseJob L20 · ManagedEndpointReleaseQueueSender L22-31 · processBatch L39-129
+- `ManagedEndpointReleaseQueue.ts` (157) — One expired tunnel the reaper found; the consumer re-checks it with Cloudflare before deleting.
+  ReleaseJob L15-22 · ReleaseJob L23 · ManagedEndpointReleaseQueueSender L25-34 · RELEASE_MAX_RETRIES L42 · processBatch L46-156
 - `ManagedTunnelBinding.ts` (48) — Rotates the tunnel secret so its connectors cannot reconnect, then drops the
   ManagedTunnelClient L23 · ManagedTunnel L25-35 · ManagedTunnel L36-39 · ManagedTunnelBinding L40-47
 - `ManagedTunnelLimits.test.ts` (209)
@@ -180,8 +189,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TUNNEL_OFFLINE_STATUS L19 · UpstreamHook L21-32 · UpstreamResponse L34-39 · ResponseTooLarge L43-45 · UpstreamRequestFailed L46-49 · sendUpstream L82-127
 
 ## infra/relay/src/http/
-- `Api.ts` (2075)
-  RELAY_HTTP_ROUTER_CONFIG L95-97 · layerCors L149-164 · layerNotFoundRoute L166-170 · layerDocsRedirectRoute L172-178 · traceRelayHttpRequestWith L289-304 · withoutCapturedParentSpan L306-314 · layerClientAuth L316-354 · layerEnvironmentAuth L356-387 · layerDpopClientAuth L389-421 · isDpopAuthorizationHeader L423-425 · readHttpAuthorizationCredential L427-430 · layerMetadataApi L432-473 · layerHealthApi L475-491 · unlinkEnvironmentRecord L520-585 · EnvironmentTunnelRecoveryProofInput L587-599 · verifyEnvironmentTunnelRecoveryProof L601-642 · registerEnvironmentTunnelRecovery L644-681 · recoverEnvironmentTunnelRecord L683-770 · layerMobileApi L772-837 · layerHostEnrollmentApi L982-1069 · layerClientApi L1071-1276 · layerTokenApi L1278-1338 · layerDpopClientApi L1340-1445 · layerServerApi L1447-1744 · ClerkTokenVerificationFailed L1746-1755 · RelayCommonPersistenceError L1787 · MapRelayCommonApiError L1790-1797 · relayDpopFailureReason L1799-1820 · relayInternalErrorResponse L1822-1828 · mapRelayCommonApiErrors L1830-1879 · +12 more
+- `Api.ts` (2123)
+  RELAY_HTTP_ROUTER_CONFIG L96-98 · layerCors L150-165 · layerNotFoundRoute L167-171 · layerDocsRedirectRoute L173-179 · traceRelayHttpRequestWith L307-322 · withoutCapturedParentSpan L324-332 · layerClientAuth L334-372 · layerEnvironmentAuth L374-405 · layerDpopClientAuth L407-439 · isDpopAuthorizationHeader L441-443 · readHttpAuthorizationCredential L445-448 · layerMetadataApi L450-491 · layerHealthApi L493-509 · unlinkEnvironmentRecord L538-603 · EnvironmentTunnelRecoveryProofInput L605-617 · verifyEnvironmentTunnelRecoveryProof L619-661 · registerEnvironmentTunnelRecovery L663-700 · recoverEnvironmentTunnelRecord L702-792 · layerMobileApi L794-859 · layerHostEnrollmentApi L1004-1091 · layerClientApi L1093-1298 · layerTokenApi L1300-1360 · layerDpopClientApi L1362-1473 · layerServerApi L1475-1773 · ClerkTokenVerificationFailed L1775-1784 · RelayCommonPersistenceError L1815 · MapRelayCommonApiError L1818-1825 · relayDpopFailureReason L1827-1848 · relayInternalErrorResponse L1850-1856 · mapRelayCommonApiErrors L1858-1907 · +12 more
 - `docsPage.ts` (35) — HttpApiScalar.layer loads its 5 MB script in every isolate, and layerCdn has no integrity hash,
   layer L34
 
@@ -197,8 +206,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CompactSourceMap L14-23 · OriginalPosition L25-31 · SegmentColumns L36-42 · decodeSegments L43-151 · decodeSourceMap L152-191 · originalPositionFor L192-226 · bundleFrame L234-255 · stripBundlePaths L261-271 · SymbolicatedStack L273-283 · symbolicateStack L284-312
 
 ## infra/relay/src/persistence/
-- `schema.ts` (275)
-  relayMobileDevices L24-47 · relayLiveActivities L49-67 · relayEnvironmentLinks L69-92 · relayManagedEndpointAllocations L94-122 · relayUpstreamApiPauses L123-126 · relayManagedTunnelLimits L128-133 · relayEnvironmentCredentials L135-154 · relayAgentActivityRows L156-175 · relayDeliveryAttempts L177-199 · relayDpopProofs L201-219 · relayAccountDeletions L220-241 · relayHostRequests L242-268 · relayHostRequestAddresses L270-274
+- `planSeparately.ts` (8) — `.offset(PLAN_SEPARATELY)` renders `OFFSET 0`, which keeps Postgres from merging a subquery into
+  PLAN_SEPARATELY L7
+- `schema.ts` (278)
+  relayMobileDevices L24-47 · relayLiveActivities L49-67 · relayEnvironmentLinks L69-92 · relayManagedEndpointAllocations L94-122 · relayUpstreamApiPauses L123-126 · relayManagedTunnelLimits L128-133 · relayEnvironmentCredentials L135-154 · relayAgentActivityRows L156-175 · relayDeliveryAttempts L177-199 · relayDpopProofs L201-219 · relayAccountDeletions L220-241 · relayHostRequests L242-271 · relayHostRequestAddresses L273-277
 
 ## infra/relay/src/t3chat/
 - `T3ChatAccounts.ts` (171)
@@ -206,24 +217,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## infra/relay/stories/
 - `AccountDeletionAndTelemetry.story.ts` (393)
-- `AgentActivityAndPush.story.ts` (721)
-- `AuthAndLinking.story.ts` (580)
+- `AgentActivityAndPush.story.ts` (813)
+- `AuthAndLinking.story.ts` (997)
 - `HooksAndInbox.story.ts` (319)
-- `LiveStage.e2e.test.ts` (479) — oxlint-disable effecttsgo/node-builtin-import -- Live E2E generates real Ed25519/P-256 keys for end-to-end ver
-  RelayHealthNotReadyError L45-52 · LiveClerkSession L79-82
-- `TunnelsAndConnect.story.ts` (652)
+- `LiveStage.e2e.test.ts` (506) — oxlint-disable effecttsgo/node-builtin-import -- Live E2E generates real Ed25519/P-256 keys for end-to-end ver
+  RelayHealthNotReadyError L52-59 · LiveClerkSession L86-89
+- `TunnelsAndConnect.story.ts` (1071)
 
 ## infra/relay/testkit/
-- `PGliteRelayDb.ts` (193)
-  makePgliteRelayDb L175-192
+- `PGliteRelayDb.ts` (196)
+  onSeparateConnection L36 · makePgliteRelayDb L178-195
 
 ## infra/relay/testkit/story/
-- `Actors.ts` (1428)
-  ok L52 · status L54-81 · header L83-110 · response L112-128 · advance L130-131 · cron L133-139 · reap L140-209 · drainApns L211-217 · drainFcm L219-239 · expectStep L241-256 · doStep L258-275 · Dpop L277-281 · User L283-724 · Host L726-1065 · Device L1067-1117 · Hook L1119-1164 · Webhook L1166-1184 · Telemetry L1186-1206 · Cloudflare L1208-1372 · External L1374-1427
-- `Boundaries.ts` (1189) — oxlint-disable effecttsgo/node-builtin-import -- Deterministic UUIDs for fake APNs/credential IDs.
-  decodeJsonOrText L86-93 · FakeCloudflareTunnel L95-105 · FakeDnsRecord L107-118 · SlowTunnelOp L119-126 · FakeCloudflareState L128-147 · FakeIdentityUser L445-451 · RecordedExternalRequest L529-535 · HostResponderOptions L537-543 · RelayContextOptions L872-875 · makeRelayTestContext L877-1186 · RelayTestContext L1188
-- `Crypto.ts` (408) — oxlint-disable effecttsgo/node-builtin-import -- Test key generation (Ed25519/P-256/RSA) needs Node crypto.
-  TEST_RELAY_ISSUER L21 · TEST_CLERK_AUDIENCE L22 · TEST_TUNNEL_DOMAIN L23 · TEST_NAMESPACE L24 · TEST_T3CHAT_BASE_URL L25 · TEST_T3CHAT_SECRET L26 · TEST_CLERK_WEBHOOK_SECRET L27 · CachedTestKeys L29-34 · getTestKeys L38-65 · TestHostIdentity L67-76 · makeTestHost L78-98 · TestDpopKey L100-116 · makeTestDpopKey L118-171 · randomJti L173 · tamperJwtPayload L175-185 · signLinkProof L187-243 · signHostCreateProof L245-273 · signHostActionProof L275-296 · signRecoveryProof L298-321 · makeActivityState L323-338 · signActivityPublishProof L340-360 · signClerkWebhook L362-386 · verifyHmacSha256Base64Url L388-404 · decodeBase64UrlJson L406-407
+- `Actors.ts` (1436)
+  ok L52 · status L54-81 · header L83-110 · response L112-128 · advance L130-131 · cron L133-139 · reap L140-209 · drainApns L211-217 · drainFcm L219-239 · expectStep L241-256 · doStep L258-275 · Dpop L277-281 · User L283-730 · Host L732-1073 · Device L1075-1125 · Hook L1127-1172 · Webhook L1174-1192 · Telemetry L1194-1214 · Cloudflare L1216-1380 · External L1382-1435
+- `Boundaries.ts` (1227) — oxlint-disable effecttsgo/node-builtin-import -- Deterministic UUIDs for fake APNs/credential IDs.
+  decodeJsonOrText L88-95 · FakeCloudflareTunnel L97-107 · FakeDnsRecord L109-120 · SlowTunnelOp L121-128 · FakeCloudflareState L130-149 · FakeIdentityUser L461-467 · RecordedExternalRequest L545-551 · HostResponderOptions L553-559 · RelayContextOptions L888-891 · makeRelayTestContext L893-1224 · RelayTestContext L1226
+- `Crypto.ts` (410) — oxlint-disable effecttsgo/node-builtin-import -- Test key generation (Ed25519/P-256/RSA) needs Node crypto.
+  TEST_RELAY_ISSUER L21 · TEST_CLERK_AUDIENCE L22 · TEST_TUNNEL_DOMAIN L23 · TEST_NAMESPACE L24 · TEST_T3CHAT_BASE_URL L25 · TEST_T3CHAT_SECRET L26 · TEST_CLERK_WEBHOOK_SECRET L27 · CachedTestKeys L29-34 · getTestKeys L38-65 · TestHostIdentity L67-76 · makeTestHost L78-98 · TestDpopKey L100-116 · makeTestDpopKey L118-171 · randomJti L173 · tamperJwtPayload L175-185 · signLinkProof L187-243 · signHostCreateProof L245-273 · signHostActionProof L275-296 · signRecoveryProof L298-323 · makeActivityState L325-340 · signActivityPublishProof L342-362 · signClerkWebhook L364-388 · verifyHmacSha256Base64Url L390-406 · decodeBase64UrlJson L408-409
 - `Match.ts` (58)
   isRecord L3-4 · partial L26-37 · clip L39-40 · summarize L57
 - `Report.ts` (75)
@@ -238,11 +249,41 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `alchemy.run.ts` (97) — The KMS alias the relay and task-cache stacks pass to `AWS.stateEncryption`.
   STATE_KEY_ALIAS L9
 
+## infra/status/
+- `README.md` (77) — Status page
+  Post a problem L7-16 · What the checks do L18-33 · How it is built L35-47 · Deploy L49-76
+- `alchemy.run.ts` (22) — Holds no secrets, so it needs neither the state key nor AWS credentials to deploy.
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+
+## infra/status/src/
+- `Checks.ts` (137) — `/health` runs one database query and connecting runs two, inside the relay's 9 second deadline.
+  Target L31 · Reading L32 · ChecksStorageError L37-44 · Checks L46-52 · ServiceRow L54-61 · layer L136
+- `Incidents.ts` (209)
+  Service L8 · Level L9 · Incident L11-20 · IncidentsStorageError L29-36 · IncidentAlreadyOpen L38-45 · IncidentNotOpen L47-53 · Database L55-57 · Incidents L59-84 · IncidentRow L86-93 · UpdateRow L95-99 · layer L208
+- `Uptime.ts` (106)
+  Service L16 · State L17 · HISTORY_DAYS L20-21 · Day L25-30 · ServiceUptime L32-39 · UptimeStorageError L41-48 · Uptime L50-53 · dayKey L55 · layer L105
+- `adminSite.ts` (431)
+  InvalidForm L25-32 · handle L375-430
+- `adminWorker.ts` (68) — Anyone who can read mail at one of these domains may post.
+  AdminWorker L12-14 · layer L21-67
+- `html.ts` (270) — Markup that is already safe to send. Everything else is escaped when interpolated.
+  Html L4-9 · Interpolation L11 · html L28-36 · css L37 · Mark L39-41 · mark L65-66 · page L211-237 · pageHeaders L242-250 · clock L251-258 · day L259-267 · moment L268-269
+- `publicPage.ts` (389)
+  renderStatus L309-344 · renderUnknown L346-359 · statusJson L367-388
+- `publicSite.ts` (58) — Browsers always revalidate, so a reload is never older than the shared copy.
+  handle L19-57
+- `publicWorker.ts` (42)
+  PublicWorker L12 · layer L14-41
+- `resources.ts` (28)
+  StatusDeployment L10-18 · Database L20-27
+- `status.test.ts` (205) — oxlint-disable-next-line effecttsgo/node-builtin-import -- the fake D1 loads its schema synchronously.
+
 ## infra/task-cache/
 - `README.md` (80) — Shared Vite Task cache
   Deploy L9-22 · Add a contributor or machine L24-42 · Verify L44-52 · Native clients L54-56 · Current limits L58-63 · Savings and tracing L65-79
 - `alchemy.run.ts` (32)
 - `install.sh` (4)
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
 
 ## infra/task-cache/scripts/
 - `install-ci.ts` (50) — oxlint-disable effecttsgo/node-builtin-import -- installs the hook before running project tasks.

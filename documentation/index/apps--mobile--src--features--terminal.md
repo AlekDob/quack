@@ -10,10 +10,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RawView L21-57 · setup L59-171
 - `NativeTerminalSurface.tsx` (316)
   TerminalInputEvent L35-37 · TerminalResizeEvent L39-42 · TerminalSurfaceHandle L44-49 · TerminalSurfaceProps L51-68 · ReadyTerminalSurfaceProps L70-72 · estimateGridSize L74-85 · TerminalSurface L207-215
-- `TerminalContextSheet.tsx` (129)
-  TerminalContextSheet L20-128
-- `ThreadTerminalRouteScreen.tsx` (1169)
-  TerminalHeader L97-222 · TerminalClipboardReadError L234-241 · TerminalToolbarAction L243-251 · firstRouteParam L253-256 · inferHostPlatform L258-277 · pickRunningTerminalSessionForBootstrap L279-293 · ThreadTerminalRouteScreenProps L295-299 · ThreadSelection L301 · useTerminalAccess L303-320 · ThreadTerminalRouteScreen L322-385 · readLiveTerminalSessions L387-405 · ThreadTerminal L407-1168
+- `TerminalContextSheet.tsx` (128)
+  TerminalContextSheet L19-127
+- `ThreadTerminalRouteScreen.tsx` (1168)
+  TerminalHeader L95-220 · TerminalClipboardReadError L232-239 · TerminalToolbarAction L241-249 · firstRouteParam L251-254 · inferHostPlatform L256-275 · pickRunningTerminalSessionForBootstrap L277-291 · ThreadTerminalRouteScreenProps L293-297 · ThreadSelection L299 · useTerminalAccess L301-318 · ThreadTerminalRouteScreen L320-383 · readLiveTerminalSessions L385-403 · ThreadTerminal L405-1167
 - `nativeTerminalModule.ts` (113)
   ExpoGlobalWithViewConfig L9-13 · TerminalInputEvent L15-17 · TerminalPasteEvent L19-21 · TerminalResizeEvent L23-26 · NativeTerminalSurfaceProps L28-51 · NativeTerminalSurfaceHandle L53-57 · getExpoViewConfig L62-66 · resolveNativeTerminalSurfaceView L68-97 · hasNativeTerminalSurface L99-101 · supportsNativeTerminalOutput L103-112
 - `terminalKeyboardShowing.ts` (41) — The accessory leaves on willHide, before `useKeyboardState` sees didHide. Android
@@ -21,10 +21,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `terminalLaunchContext.test.ts` (52)
 - `terminalLaunchContext.ts` (116)
   TerminalLocationLike L4-7 · PendingTerminalLaunchTarget L9-13 · PendingTerminalLaunch L15-21 · pendingTerminalLaunchKey L25-27 · stagePendingTerminalLaunch L29-40 · takePendingTerminalLaunch L42-52 · resolvePreferredThreadWorktreePath L54-59 · resolveTerminalOpenLocation L61-87 · useInitialTerminalLaunchLocation L88-115
-- `terminalMenu.test.ts` (114)
-  makeMenuSession L15-113
-- `terminalMenu.ts` (252)
-  TerminalMenuSession L16-23 · basename L33-43 · getTerminalStatusLabel L45-70 · nextOpenTerminalId L71-84 · buildTerminalMenuSessions L86-126 · previousLiveTerminalId L127-148 · resolveProjectScriptTerminalId L150-160 · projectScriptMenuIcon L162-169 · ThreadTerminalMenuInput L171-179 · buildThreadTerminalMenu L181-251
+- `terminalMenu.test.ts` (115)
+  makeMenuSession L16-114
+- `terminalMenu.ts` (253)
+  TerminalMenuSession L17-24 · basename L34-44 · getTerminalStatusLabel L46-71 · nextOpenTerminalId L72-85 · buildTerminalMenuSessions L87-127 · previousLiveTerminalId L128-149 · resolveProjectScriptTerminalId L151-161 · projectScriptMenuIcon L163-170 · ThreadTerminalMenuInput L172-180 · buildThreadTerminalMenu L182-252
 - `terminalOutputWriter.test.ts` (46)
   append L11-45
 - `terminalOutputWriter.ts` (57) — One writer per mounted native view; intermediate snapshots can be coalesced safely.

@@ -22,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3ChipIcons L12-60
 - `T3ComposerEditorModule.kt` (248) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
   T3ComposerClipboard L11-133 · T3ComposerEditorModule L135-247
-- `T3ComposerEditorView.kt` (1139)
-  T3ComposerEditorView L52-582 · singleLineContentWidth L583-584 · Int L586 · Context L588-591 · ComposerToken L593-603 · ComposerChipSpan L605-643 · parseTokens L645-663 · SelectionAwareEditText L665-1090 · HintPillSpan L1091-1138
+- `T3ComposerEditorView.kt` (1141)
+  T3ComposerEditorView L52-584 · singleLineContentWidth L585-586 · Int L588 · Context L590-593 · ComposerToken L595-605 · ComposerChipSpan L607-645 · parseTokens L647-665 · SelectionAwareEditText L667-1092 · HintPillSpan L1093-1140
 - `T3ContextChip.kt` (117)
   T3ContextChip L16-116
 
@@ -42,12 +42,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/modules/t3-composer-editor/ios/
 - `T3ComposerEditorModule.swift` (202) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
   T3ComposerClipboard L4-95 · T3ComposerEditorModule L96-201
-- `T3ComposerEditorView.swift` (1652)
-  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-38 · ComposerThemePayload L40-43 · ComposerEnterBehavior L45-48 · ComposerTextAttachment L50-65 · ComposerContextAccessibilityElement L67-76 · ComposerBackGestureBlocker L77-108 · ComposerTextView L110-602 · T3ComposerEditorView L604-1601 · UIColor L1603-1633 · composerHintPill L1634-1651
+- `T3ComposerEditorView.swift` (1686)
+  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-38 · ComposerThemePayload L40-43 · ComposerEnterBehavior L45-48 · ComposerTextAttachment L50-65 · ComposerContextAccessibilityElement L67-76 · ComposerBackGestureBlocker L77-108 · ComposerTextView L110-636 · T3ComposerEditorView L638-1635 · UIColor L1637-1667 · composerHintPill L1668-1685
 
 ## apps/mobile/modules/t3-composer-editor/tests/ios/
-- `main.swift` (345)
-  check L4-9 · T3ComposerEditorView L11-17 · document L19-30 · replace L32-38 · mention L40-42 · makeEditor L44-205 · ImmediateImageProvider L235-253 · interceptedPaste L271-281
+- `main.swift` (377)
+  check L4-9 · T3ComposerEditorView L11-17 · document L19-30 · replace L32-38 · mention L40-42 · makeEditor L44-237 · ImmediateImageProvider L267-285 · interceptedPaste L303-313
 
 ## apps/mobile/modules/t3-composer-editor/tests/
 - `run-ios.sh` (38) — Compile the real editor view; only the Expo bridge and clipboard are stubbed.
@@ -123,10 +123,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3FoldPostureModule L21-34 · T3FoldPostureView L35-129
 - `T3KeyboardCommandsModule.kt` (150)
   T3KeyboardCommandsModule L12-23 · T3KeyboardCommandsView L25-100 · JumpModifierTracker L101-135 · KeyCaptureCallback L136-149
-- `T3NativeControlsModule.kt` (224)
-  T3NativeControlsModule L27-160 · isConsumableLaunchIntent L164-188 · saveToMediaLibrary L189-223
+- `T3NativeControlsModule.kt` (240)
+  T3NativeControlsModule L28-176 · isConsumableLaunchIntent L180-204 · saveToMediaLibrary L205-239
 - `T3SecretInputModule.kt` (180)
   T3SecretInputModule L25-63 · T3SecretInputView L64-179
+- `T3StoreUpdateModule.kt` (27) — The newer version code Google Play offers, or null. Rejects when Play did not install the app.
+  T3StoreUpdateModule L9-26
 - `T3WorkspaceNavigationModule.kt` (474)
   T3WorkspaceNavigationModule L69-129 · T3WorkspaceNavigationView L130-473
 
@@ -147,10 +149,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3LayoutMetricsView L6-113
 - `T3MenuDismissTouchGate.swift` (76) — UIKit menu-dismiss taps still reach RN's surface handler (react-native#58983).
   T3MenuDismissTouchGate L7-59 · T3MenuDismissTouchGateSubscriber L61-75
-- `T3NativeControlsModule.swift` (415) — The last file preview that closed. Written on main, read synchronously from JS.
-  T3NativeControlsModule L10-414
-- `T3NativeFilePresentation.swift` (273)
-  FilePreviewItem L6-9 · FilePreviewController L11-28 · T3NativeFilePresentation L32-272
+- `T3NativeControlsModule.swift` (414) — The last file preview that closed. Written on main, read synchronously from JS.
+  T3NativeControlsModule L10-413
+- `T3NativeFilePresentation.swift` (304)
+  FilePreviewItem L6-9 · FilePreviewController L11-28 · T3NativeFilePresentation L32-303
 - `T3NativeImageViewer.swift` (953) — Full-screen image gallery modelled on Messages. It opens at once from the tapped thumbnail's
   T3NativeImageViewer L7-265 · Array L269-274 · T3ImageViewerPage L275-443 · T3ImageViewerNavigation L444-472 · T3ImageViewerController L474-952
 - `T3NativePresentation.swift` (132) — The same file embedded twice registers twice; removing one copy keeps the other.
@@ -171,16 +173,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   class L26-46 · isLoopbackName L47-61 · SocksListener L62-304
 - `T3PreviewTunnelModule.kt` (66)
   T3PreviewTunnelModule L10-42 · TunnelAccess L43-65
-- `T3TunnelWebView.kt` (204)
-  T3TunnelWebView L33-203
+- `T3TunnelWebView.kt` (210)
+  T3TunnelWebView L33-209
 
 ## apps/mobile/modules/t3-preview-tunnel/ios/
 - `T3PreviewTunnelModule.swift` (73)
   T3PreviewTunnelModule L4-47 · T3TunnelAccess L48-72
 - `T3SocksListener.swift` (387) — A SOCKS5 listener on 127.0.0.1 that carries each loopback CONNECT over one WebSocket to the
   T3SocksListener L7-71 · T3TunnelFailure L73-77 · T3TunnelFailure L79-87 · socksReply L95-97 · isLoopbackName L98-105 · SocksRequest L107-112 · parseConnect L113-135 · T3SocksConnection L137-332 · T3HostSwap L333-365 · T3TunnelDiagnostics L366-386
-- `T3TunnelWebView.swift` (383) — A webview whose loopback is another environment's: `localhost` requests go to a SOCKS
-  T3TunnelWebView L7-245 · T3EnvironmentProxy L246-344 · WeakView L346-353 · T3Loopback L354-382
+- `T3TunnelWebView.swift` (385) — A webview whose loopback is another environment's: `localhost` requests go to a SOCKS
+  T3TunnelWebView L7-247 · T3EnvironmentProxy L248-346 · WeakView L348-355 · T3Loopback L356-384
 
 ## apps/mobile/modules/t3-review-diff/android/src/main/java/expo/modules/t3reviewdiff/
 - `FileHeaderCounts.kt` (41) — Header counts depend only on the row and header style, and draw every frame, so each row is measured once.

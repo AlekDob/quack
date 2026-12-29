@@ -12,12 +12,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ElectronAudio.test.ts` (59)
 - `ElectronAudio.ts` (62) — oxlint-disable effecttsgo/global-timers -- The shared native restart deadline must outlive individual IPC call
   AudioServiceRestartError L8-11 · restart L15-61
+- `ElectronClipboard.ts` (113)
+  ClipboardWriteError L9-15 · ClipboardUnfocusedError L17-24 · ClipboardFormats L26 · windowFocused L30-35 · writeClipboardFile L96-104 · writeClipboardPng L105-112
 - `ElectronDialog.ts` (208)
   ElectronDialogPickFolderError L9-22 · ElectronDialogPickFilesError L24-37 · ElectronDialogShowMessageBoxError L39-54 · ElectronDialogShowErrorBoxError L56-67 · ElectronDialogPickFolderInput L69-72 · ElectronDialogPickFilesInput L74-79 · ElectronDialog L81-102 · make L115-205 · layer L207
-- `ElectronHttpExecutor.test.ts` (217) — oxlint-disable effecttsgo/node-builtin-import -- Fake Electron net request and response emitters.
-  DownloadOptions L12 · FakeRequest L13-15 · startRequest L31-42 · startDownload L43-116 · startResponse L118-126 · respond L128-216
-- `ElectronMenu.ts` (324)
-  ElectronMenuPosition L11-14 · ElectronMenuContextInput L16-21 · ElectronMenuTemplateInput L23-28 · ElectronMenuOperationError L36-50 · ElectronMenu L52-64 · normalizeContextMenuItems L66-106 · menuIconImage L120-130 · make L131-321 · layer L323
+- `ElectronHttpExecutor.test.ts` (226) — oxlint-disable effecttsgo/node-builtin-import -- Fake Electron net request and response emitters.
+  DownloadOptions L12 · FakeRequest L13-15 · startRequest L31-42 · startDownload L43-116 · startResponse L118-126 · respond L128-225
+- `ElectronMenu.ts` (97)
+  ElectronMenuTemplateInput L10-15 · ElectronMenuOperationError L19-33 · ElectronMenu L35-46 · make L47-94 · layer L96
 - `ElectronPowerMonitor.ts` (94)
   ElectronThermalState L8 · ElectronIdleState L9 · ElectronPowerMonitor L11-29 · make L79-91 · layer L93
 - `ElectronProtocol.test.ts` (340) — oxlint-disable effecttsgo/node-builtin-import -- Act as the Vite plugin with a real ML-DSA key.
@@ -33,12 +35,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ElectronTheme.ts` (99)
   ElectronThemeSetSourceError L13-23 · ElectronTheme L25-32 · WatchSystemColorScheme L34-36 · makeWith L38-92 · make L93-96 · layer L98
 - `ElectronUpdater.test.ts` (185) — oxlint-disable effecttsgo/node-builtin-import -- Intercepts the spawn electron-updater requires natively.
-- `ElectronUpdater.ts` (413) — oxlint-disable effecttsgo/node-builtin-import -- Runs the same shell command electron-updater would, without b
-  AutoUpdater L20 · SpawnLog L21-26 · DebUpdaterInternals L42-62 · ElectronUpdaterFeedUrl L144 · ElectronUpdaterCheckForUpdatesError L146-156 · ElectronUpdaterDownloadUpdateError L158-168 · ElectronUpdaterQuitAndInstallError L170-182 · ElectronUpdater L184-210 · make L277-410 · layer L412
+- `ElectronUpdater.ts` (408) — oxlint-disable effecttsgo/node-builtin-import -- Runs the same shell command electron-updater would, without b
+  AutoUpdater L22 · SpawnLog L23 · DebUpdaterInternals L37-57 · ElectronUpdaterFeedUrl L139 · ElectronUpdaterCheckForUpdatesError L141-151 · ElectronUpdaterDownloadUpdateError L153-163 · ElectronUpdaterQuitAndInstallError L165-177 · ElectronUpdater L179-205 · make L272-405 · layer L407
 - `ElectronUpdaterDeb.test.ts` (128) — oxlint-disable effecttsgo/node-builtin-import -- A synchronous fs watcher proves the main thread stays free.
-- `ElectronWindow.test.ts` (110)
-- `ElectronWindow.ts` (410) — oxlint-disable effecttsgo/node-builtin-import -- This desktop-only service resolves its bundled helper beside 
-  windowsForegroundFocusTarget L24-33 · isWindowsBrowserWindowForeground L35-43 · ElectronWindowCreateError L76-91 · ElectronWindowOperationError L93-108 · ElectronWindow L110-136 · make L137-407 · layer L409
+- `ElectronWindow.test.ts` (144)
+- `ElectronWindow.ts` (428) — oxlint-disable effecttsgo/node-builtin-import -- This desktop-only service resolves its bundled helper beside 
+  windowsForegroundFocusTarget L25-34 · isWindowsBrowserWindowForeground L36-44 · ElectronWindowCreateError L80-95 · ElectronWindowOperationError L97-112 · ElectronWindow L114-141 · make L142-425 · layer L427
 - `FrontendServer.ts` (277) — oxlint-disable effecttsgo/node-builtin-import -- Electron verifies signed Vite responses with Node's ML-DSA im
   ServerIdentity L26 · ProxySource L28 · ElectronProtocolFetchError L30-36 · frontendOrigin L85-92 · verifyServer L94-119 · serverFingerprint L121-122 · openDevFrontend L124-167 · proxyRequest L221-276
 - `LinuxColorScheme.test.ts` (78)
@@ -56,3 +58,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WindowsForegroundFocusTarget L9-15 · WindowsForegroundFocusThread L17-21 · FocusRequest L23-27 · FocusResult L29-33 · startWindowsForegroundFocusThread L41-147
 - `WindowsForegroundFocusWorker.ts` (94)
   FocusRequest L6-10 · matchesTarget L12-26 · findTarget L28-36 · prepareTarget L40-51 · focusTarget L53-70 · start L72-93
+- `appImageRelaunch.ts` (7) — Electron holds the AppImage runtime's keepalive pipe and some files without O_CLOEXEC; a
+  CLOSE_INHERITED_FDS_THEN_EXEC L5-6

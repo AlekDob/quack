@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/widgets/
-- `AgentActivity.tsx` (416)
-  LiveActivityEnvironment L23 · AgentActivityPhase L25-32 · AgentActivityRowProps L34-49 · AgentActivityText L50-64 · AgentActivityProps L66-75 · AgentActivity L76-415
-- `AgentActivityWidget.tsx` (203)
-  AgentActivityWidget L23-202
+- `AgentActivity.tsx` (429)
+  LiveActivityEnvironment L24 · AgentActivityPhase L26-33 · AgentActivityRowProps L35-50 · AgentActivityText L51-65 · AgentActivityProps L67-76 · AgentActivity L77-428
+- `AgentActivityWidget.tsx` (216)
+  AgentActivityWidget L24-215
 - `SubscriptionUsage.android.tsx` (491)
   SubscriptionUsage L29-490
 - `SubscriptionUsage.tsx` (322)
@@ -31,8 +31,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   publishSubscriptionUsage L8-13
 - `publishSubscriptionUsage.ts` (4)
   publishSubscriptionUsage L3
-- `subscriptionUsageSnapshot.test.ts` (183)
-  provider L27-43 · presentations L44-182
+- `subscriptionUsageSnapshot.test.ts` (182)
+  provider L26-42 · presentations L43-181
 - `subscriptionUsageSnapshot.ts` (361)
   SubscriptionUsageText L21-37 · WidgetLimitAccount L39-48 · SubscriptionUsageSnapshot L50-71 · WIDGET_REFRESH_INTERVAL L73 · createWidgetRefresher L75-100 · accountName L101-108 · clockLabel L110-118 · widgetAccounts L120-158 · subscriptionUsageText L170-212 · subscriptionUsageProps L214-301 · buildSubscriptionUsageSnapshot L303-338 · subscriptionUsageTimeline L340-360
 - `subscriptionUsageWidgetGate.test.ts` (298)
@@ -40,7 +40,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WidgetPresenceTracker L3-7 · WidgetInstallationProbe L9-20 · resolveSubscriptionUsageWidgetInstalled L21-42 · createWidgetPresenceTracker L44-79 · GatedSubscriptionUsageRefreshDeps L81-97 · installGatedSubscriptionUsageRefresh L98-201
 - `subscriptionUsageWidgetPresence.ts` (66)
   AndroidWidgetExpiryNativeModule L11-13 · IosNativeControlsWidgetModule L15-17 · checkSubscriptionUsageWidgetInstalled L19-54 · subscriptionUsageWidgetPresence L56-58 · useSubscriptionUsageWidgetInstalled L60-65
-- `useSubscriptionUsage.test.ts` (170)
+- `useSubscriptionUsage.test.ts` (171)
 - `useSubscriptionUsage.ts` (61) — A shell that failed never goes live, and its environment still needs fresh quotas.
   installSubscriptionUsageRefresh L41-60
 - `widgetTheme.ts` (39)

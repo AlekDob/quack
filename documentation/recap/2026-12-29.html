@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recap sync T3 2026-12-29</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #111;
+        --muted: #666;
+        --card: #f4f4f6;
+        --border: #e2e2e6;
+        --accent: #2433ff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0b0d;
+          --fg: #f2f2f4;
+          --muted: #9a9aa3;
+          --card: #16161a;
+          --border: #26262c;
+          --accent: #7b86ff;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.45 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 18px 16px 32px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 15px;
+        color: var(--accent);
+        margin: 20px 0 6px;
+      }
+      p {
+        margin: 0 0 8px;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 3px 0;
+      }
+      .sub {
+        color: var(--muted);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px;
+      }
+      .card b {
+        display: block;
+        font-size: 22px;
+      }
+      .card span {
+        color: var(--muted);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sync T3 del 29 dicembre</h1>
+      <h2>Esito</h2>
+      <p>Sync riuscito. 268 commit di T3 sono dentro Quack e i controlli passano.</p>
+      <h2>Numeri</h2>
+      <ul>
+        <li>Commit di T3: 268</li>
+        <li>Chiavi italiane nuove: 41 (web 33, mobile 8, desktop 0)</li>
+        <li>File in conflitto: 7, tutti risolti</li>
+        <li>
+          Controlli: traduzioni, tipi (shared, client-runtime, server, web, mobile), check desktop
+          ed eval, 345 test: tutti ok
+        </li>
+      </ul>
+      <h2>Novità da T3: nuove funzioni</h2>
+      <ul>
+        <li>Se usi la connessione ChatGPT, ora ti consiglia di passare a Codex CLI.</li>
+        <li>Sul telefono il colore di un provider si sceglie col selettore colori di sistema.</li>
+      </ul>
+      <h2>Più veloce</h2>
+      <ul>
+        <li>
+          La chat non si ridisegna più per intero a ogni uso di strumenti durante i lavori in
+          sottofondo.
+        </li>
+        <li>
+          Cerca nella conversazione è più rapida con output pieni di tabulazioni e log incollati.
+        </li>
+        <li>Su Windows il server parte caricando meno cose.</li>
+        <li>Cartelle fuori da Git e storie molto lunghe pesano meno sul server.</li>
+      </ul>
+      <h2>Correzioni principali</h2>
+      <ul>
+        <li>Il pannello destro non schiaccia più la chat quando cambi la finestra.</li>
+        <li>Il contatore del contesto di Claude ora misura sulla soglia di auto-compattazione.</li>
+        <li>Nuova chat: cambiando macchina resta la cartella del progetto.</li>
+        <li>Annullare le modifiche ai file non tocca più file che il turno non aveva cambiato.</li>
+        <li>
+          Il nome di un thread che stai rinominando resta anche se il thread riprende a lavorare.
+        </li>
+        <li>La nota vocale resta con la sua bozza.</li>
+        <li>iPhone: la connessione si riapre bene dopo un cambio di rete.</li>
+      </ul>
+      <h2>Cosa abbiamo toccato noi</h2>
+      <ul>
+        <li>Nome Quack nei test di identità e di avvio su Linux.</li>
+        <li>
+          Cartella dati: resta <code>~/.astronave</code>, con la nuova gestione di <code>~</code> di
+          T3.
+        </li>
+        <li>Claude: tenute le nostre categorie di /context accanto alle modifiche di T3.</li>
+        <li>Sidebar: i Paperi restano fuori dalla lista, insieme alla nuova rinomina di T3.</li>
+        <li>Eval: tenuti i Paperi e il nuovo mittente collegato di T3.</li>
+      </ul>
+      <h2>Attenzione</h2>
+      <ul>
+        <li>
+          Disco del VPS al 95% (circa 5 GB liberi). Ho tolto i node_modules di due vecchi worktree
+          di sync: conviene rimuovere quelli vecchi.
+        </li>
+        <li>
+          La cartella principale ha ancora modifiche non salvate su
+          <code>feat/quack-direct-push</code>: non le ho toccate.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

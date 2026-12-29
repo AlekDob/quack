@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/desktopUpdate/
-- `DesktopAppUpdate.test.ts` (206)
-  makeState L17-37 · report L39-59 · HarnessOptions L61-66
+- `DesktopAppUpdate.test.ts` (207)
+  makeState L18-38 · report L40-60 · HarnessOptions L62-67
 - `DesktopAppUpdate.ts` (246)
   desktopUpdateProgressStage L24-37 · DesktopAppUpdate L39-55 · make L57-243 · layer L245
 - `DesktopUpdateMarker.test.ts` (42)

@@ -6,15 +6,15 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/background/
-- `BackgroundPolicy.test.ts` (222)
-  makeReport L34-46 · layerFor L48-221
-- `BackgroundPolicy.ts` (306)
-  BackgroundPolicy L24-42 · scopeKey L48-61 · isLeaseActive L63-65 · leaseKey L67-69 · upsertClientActivityLease L71-112 · isForegroundLease L114-116 · leaseHasScope L118-121 · hasThermalPressure L123-125 · isHostConstrained L127-141 · isClientConstrained L143-148 · leaseMayRunScopedWork L150-164 · computeSnapshot L166-196 · make L197-303 · layer L305
+- `BackgroundPolicy.test.ts` (218)
+  makeReport L30-42 · layerFor L44-217
+- `BackgroundPolicy.ts` (305)
+  BackgroundPolicy L23-41 · scopeKey L47-60 · isLeaseActive L62-64 · leaseKey L66-68 · upsertClientActivityLease L70-111 · isForegroundLease L113-115 · leaseHasScope L117-120 · hasThermalPressure L122-124 · isHostConstrained L126-140 · isClientConstrained L142-147 · leaseMayRunScopedWork L149-163 · computeSnapshot L165-195 · make L196-302 · layer L304
 - `HostPowerMonitor.test.ts` (124)
 - `HostPowerMonitor.ts` (114)
   HostPowerMonitor L13-20 · samePowerState L38-49 · make L51-95 · layer L97-113
-- `KeepAwake.test.ts` (358)
-- `KeepAwake.ts` (362)
-  inhibitorCommand L50-120 · holdWhileWanted L121-137 · KeepAwakeInhibitorExited L152-161 · hasActiveWork L190-227 · hasProviderWork L228-242 · activeWork L243-274 · layer L276-361
+- `KeepAwake.test.ts` (438)
+- `KeepAwake.ts` (398)
+  inhibitorCommand L51-121 · holdWhileWanted L122-138 · KeepAwakeInhibitorExited L153-162 · hasActiveWork L199-236 · hasProviderWork L237-254 · activeWork L255-310 · layer L312-397
 - `windowsKeepAwake.ts` (75) — A single-executable server resolves packages on disk only through `require`.
   ES_CONTINUOUS L9 · ES_CONTINUOUS_SYSTEM_REQUIRED L11-13 · NativeBinding L17-30 · holdWindowsSleepInhibitorNative L52-74

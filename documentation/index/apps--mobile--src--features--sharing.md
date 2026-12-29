@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/sharing/
-- `IncomingShareProvider.tsx` (447)
-  receiveSharingEnabled L55-63 · resolvedPayloadsForFiles L70-78 · incomingShareIdForPayloads L80-90 · readBase64 L92-95 · readFileSize L97-102 · removeOwnedFile L103-130 · removeReplayedPayloadFiles L132-155 · IncomingShareSnapshot L218-221 · handedShareIdAtom L234-238 · noHandedShareIdAtom L240-242 · isPendingShare L244-248 · handPendingShareToOpenDraft L249-261 · publish L263-267 · subscribeIncomingShares L269-274 · getIncomingShareSnapshot L276-278 · reportRefreshFailure L280-297 · presentPendingIncomingShare L313-333 · startIncomingShareInbox L334-339 · consumeShare L341-343 · reserveShare L345-347 · releaseShareReservation L349-356 · incomingShareImports L357-422 · pruneIncomingShareImports L423-433 · useIncomingShare L435-446
+- `IncomingShareProvider.tsx` (450)
+  receiveSharingEnabled L56-64 · resolvedPayloadsForFiles L71-79 · incomingShareIdForPayloads L81-91 · readBase64 L93-96 · readFileSize L98-103 · removeOwnedFile L104-131 · removeReplayedPayloadFiles L133-156 · IncomingShareSnapshot L219-222 · handedShareIdAtom L235-239 · noHandedShareIdAtom L241-243 · isPendingShare L245-249 · handPendingShareToOpenDraft L250-262 · publish L264-268 · subscribeIncomingShares L270-275 · getIncomingShareSnapshot L277-279 · reportRefreshFailure L281-298 · presentPendingIncomingShare L314-336 · startIncomingShareInbox L337-342 · consumeShare L344-346 · reserveShare L348-350 · releaseShareReservation L352-359 · incomingShareImports L360-425 · pruneIncomingShareImports L426-436 · useIncomingShare L438-449
 - `incoming-share-inbox.test.ts` (179)
   draft L13-22 · deferred L24-30 · createHarness L32-178
 - `incoming-share-inbox.ts` (211)

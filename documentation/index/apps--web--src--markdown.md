@@ -6,9 +6,11 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/markdown/
+- `htmlBlocks.ts` (166) — Unlike CommonMark, an HTML parser keeps `=` in an unquoted attribute value (`src=a.png?size=2`).
+  VOID L3-9 · TAG L10-13 · CLOSES_PARAGRAPH L14-18 · hastSize L47-58 · HtmlBlock L60-68 · mayImplyEndTag L69-85 · htmlBlocks L86-165
 - `markdownText.ts` (88)
   replaceDirectives L17-49 · inlineDirectiveMarkdown L50-61 · renderCodexInlineDirectivesAsMarkdown L63-67 · renderCodexDirectivesForCopy L68-78 · decodeMarkdownLinkEscapes L79-87
-- `wordsHast.test.ts` (727)
-- `wordsHast.ts` (2005)
-  MarkdownExtensions L37-73 · WordsHastOptions L75-87 · RenderOptions L139 · renderToHtml L146-162 · properties L166-188 · Tokenized L190-196 · isMarkdownHardBreak L201-203 · isEscapedAlertQuote L208-210 · blockquotes L215-226 · opensWithAlertMarker L228-237 · tokenize L238-466 · hasRawHeading L475-493 · parse L494-563 · verifyPositions L565-582 · openParagraph L583-592 · normalizeRawTables L593-600 · normalizeRawTable L602-624 · sanitizeMath L701-723 · Walk L725-742 · utf16Offsets L743-754 · directiveAttributes L767-782 · codexDirective L783-822 · stripPositions L826-835 · recoverIndentedCode L836-893 · isLooseList L894-909 · keepListNumbers L913-926 · linkText L935-976 · expandChildren L977-994 · transform L996-1191 · imageOwnsLine L1192-1202 · +23 more
+- `wordsHast.test.ts` (747)
+- `wordsHast.ts` (2473)
+  MarkdownExtensions L41-80 · WordsHastOptions L82-97 · RenderOptions L137 · renderToHtml L144-160 · properties L164-186 · Tokenized L188-196 · isMarkdownHardBreak L201-203 · isEscapedAlertQuote L208-210 · blockquotes L215-226 · opensWithAlertMarker L228-238 · tokenize L239-476 · hasRawHeading L485-503 · parse L504-506 · MarkdownHtml L508-515 · markdownHtml L517-533 · parseHtml L540-580 · verifyPositions L582-599 · openParagraph L600-609 · normalizeRawTables L610-617 · normalizeRawTable L619-641 · sanitizeMath L718-740 · StashedMath L742-745 · Walk L747-764 · utf16Offsets L769-800 · directiveAttributes L813-828 · codexDirective L829-868 · stripPositions L872-881 · recoverIndentedCode L882-944 · isLooseList L945-960 · keepListNumbers L964-977 · +38 more
 - `wordsWasm.d.ts` (5)

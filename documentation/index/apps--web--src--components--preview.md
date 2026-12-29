@@ -14,18 +14,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewAnnotationSpeech L29-201
 - `PreviewChromeRow.tsx` (311)
   Props L26-53 · PreviewChromeRow L57-310
-- `PreviewEmptyState.tsx` (111)
-  Props L14-21 · PreviewEmptyState L23-110
+- `PreviewEmptyState.tsx` (112)
+  Props L15-22 · PreviewEmptyState L24-111
 - `PreviewFaviconIcon.tsx` (60)
   FaviconImage L9-23 · FaviconImageAttempt L25-43 · PreviewFaviconIcon L45-59
 - `PreviewFindBar.tsx` (71)
   PreviewFindBarProps L6-10 · PreviewFindBar L12-70
 - `PreviewLocalServerCard.tsx` (33)
   Props L10-14 · PreviewLocalServerCard L16-27 · describeServer L29-32
-- `PreviewMoreMenu.tsx` (210)
-  PreviewMoreMenuActions L32-43 · Props L45-56 · PreviewMoreMenu L80-209
-- `PreviewPanel.tsx` (64)
-  Props L15-25 · PreviewPanel L27-63
+- `PreviewMoreMenu.tsx` (211)
+  PreviewMoreMenuActions L33-44 · Props L46-57 · PreviewMoreMenu L81-210
+- `PreviewPanel.tsx` (62)
+  Props L13-23 · PreviewPanel L25-61
 - `PreviewPanelShell.browser.test.tsx` (138)
   Workspace L9-25 · openPanelFromComposer L26-137
 - `PreviewPanelShell.tsx` (247)
@@ -34,68 +34,68 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Props L11-16 · PreviewRecentUrlCard L18-57
 - `PreviewUnreachable.tsx` (158)
   Props L8-14 · PreviewFileNotShown L16-57 · PreviewUnreachable L59-133 · ErrorIcon L135-149 · safeHost L151-157
-- `PreviewView.browser.test.tsx` (337)
-  view L229-241 · setup L242-336
-- `PreviewView.tsx` (1199)
-  SavedCaptureArtifact L125-129 · Props L131-140 · previewProfileName L142-150 · ServerTabFileNotShown L154-176 · focusPreviewWebview L178-182 · focusPreviewPage L184-194 · PreviewView L196-1198
+- `PreviewView.browser.test.tsx` (338)
+  view L230-242 · setup L243-337
+- `PreviewView.tsx` (1254)
+  SavedCaptureArtifact L137-141 · Props L143-152 · previewProfileName L154-162 · ServerTabFileNotShown L166-188 · focusPreviewWebview L190-194 · focusPreviewPage L196-206 · PreviewView L208-1253
 - `RightPanelResizeHandle.tsx` (34)
   Props L5-12 · RightPanelResizeHandle L14-33
-- `ThreadPreviewMiniPlayer.tsx` (617)
-  Props L77-80 · ThreadPreviewMiniPlayer L98-115 · BrowserMiniPlayer L117-281 · DeviceMiniPlayer L283-342 · MiniPlayerShell L343-616
+- `ThreadPreviewMiniPlayer.tsx` (620)
+  Props L79-82 · ThreadPreviewMiniPlayer L100-117 · BrowserMiniPlayer L119-284 · DeviceMiniPlayer L286-345 · MiniPlayerShell L346-619
 - `ThreadPreviewMiniPlayerHost.tsx` (30)
   preloadThreadPreviewMiniPlayer L14-16 · Props L18-21 · ThreadPreviewMiniPlayerHost L23-29
 - `ZoomIndicator.tsx` (49)
   Props L8-10 · ZoomIndicator L12-48
-- `addBrowserSurface.ts` (51)
-  addBrowserSurface L12-50
+- `addBrowserSurface.ts` (53)
+  addBrowserSurface L13-52
 - `agentBrowserCursorLogic.ts` (7)
   BrowserController L1 · agentBrowserCursorOpacity L3-6
-- `agentOpenedPreviews.test.ts` (1017)
-  setup L84-89
-- `agentOpenedPreviews.ts` (532)
-  revealServerTabs L49-78 · panelBrowserTabId L84-102 · followPreviewSessions L103-161 · freshlyRevealedServerTabs L162-174 · followThread L176-200 · trackUserDeviceOpen L221-233 · hasLiveSession L235-253 · applyDeviceSnapshot L254-315 · floatDeviceSurface L316-325 · floatBrowserSurface L326-336 · panelSurfaceMiniPlayerSource L337-347 · dockFloatingPreviewInPanel L348-360 · floatPanelSurfaceOnClose L361-376 · resetDeviceSessionBaselinesForTests L378-381 · shouldWatchEnvironmentDevices L383-392 · watchEnvironmentDevices L394-407 · startEnvironmentDeviceWatches L409-509 · startAgentOpenedPreviews L510-531
-- `closePreviewSession.test.ts` (142)
-- `closePreviewSession.ts` (60)
-  ClosePreviewSessionInput L19-27 · closePreviewSession L29-59
+- `agentOpenedPreviews.test.ts` (1015)
+  setup L82-87
+- `agentOpenedPreviews.ts` (533)
+  revealServerTabs L48-77 · isHiddenFromPanel L79-84 · panelBrowserTabId L85-103 · followPreviewSessions L104-162 · freshlyRevealedServerTabs L163-175 · followThread L177-201 · trackUserDeviceOpen L222-234 · hasLiveSession L236-254 · applyDeviceSnapshot L255-316 · floatDeviceSurface L317-326 · floatBrowserSurface L327-337 · panelSurfaceMiniPlayerSource L338-348 · dockFloatingPreviewInPanel L349-361 · floatPanelSurfaceOnClose L362-377 · resetDeviceSessionBaselinesForTests L379-382 · shouldWatchEnvironmentDevices L384-393 · watchEnvironmentDevices L395-408 · startEnvironmentDeviceWatches L410-510 · startAgentOpenedPreviews L511-532
+- `closePreviewSession.test.ts` (140)
+- `closePreviewSession.ts` (57)
+  ClosePreviewSessionInput L16-24 · closePreviewSession L26-56
 - `errorCodeMessages.ts` (16) — Components pass `useMessages()` so the message follows a language switch.
   describePreviewError L7-15
-- `fileExplorerLabel.ts` (34) — Components pass `useMessages()` so labels follow a language switch.
-  revealInFileExplorerLabel L7-15 · revealInFileExplorerLabelForOs L17-24 · revealInFileExplorerLabelForKind L26-33
-- `openDiscoveredPort.ts` (33)
-  openDiscoveredPort L14-32
-- `openPreviewSession.test.ts` (215)
+- `fileExplorerLabel.ts` (35) — Components pass `useMessages()` so labels follow a language switch.
+  revealInFileExplorerLabel L8-16 · revealInFileExplorerLabelForOs L18-25 · revealInFileExplorerLabelForKind L27-34
+- `openDiscoveredPort.ts` (35)
+  openDiscoveredPort L15-34
+- `openPreviewSession.test.ts` (213)
 - `openPreviewSession.ts` (74)
   OpenPreviewSessionInput L20-32 · openPreviewSession L34-73
-- `openTerminalLinkInPreview.ts` (89)
-  TerminalLinkPreviewOpenError L20-27 · OpenTerminalLinkInPreviewInput L29-35 · openTerminalLinkInPreview L37-88
+- `openTerminalLinkInPreview.ts` (90)
+  TerminalLinkPreviewOpenError L20-27 · OpenTerminalLinkInPreviewInput L29-35 · openTerminalLinkInPreview L37-89
 - `previewActionBus.ts` (36) — An action for the right panel of one window: `view`, which is this page's unless a thread
   PreviewAction L1-10 · dispatchPreviewAction L18-21 · subscribePreviewAction L23-35
-- `previewBridge.ts` (29) — Decode here because contextBridge strips custom properties from rejected Errors.
-  unwrapPreviewCaptureResult L8-12 · previewBridge L17-28
+- `previewBridge.ts` (45) — Decode here because contextBridge strips custom properties from rejected Errors.
+  unwrapPreviewCaptureResult L11-15 · guestRequests L21 · previewBridge L23-44
 - `previewConstants.ts` (21) — Another environment's localhost tab, when its tunnel or the port on that machine is unreachable.
   PREVIEW_RECENT_URL_LIMIT L3 · PREVIEW_ERROR_CODE_MESSAGES L5-20
 - `previewEmptyStateLogic.ts` (8)
   getConfiguredPreviewUrls L3-7
 - `previewMiniPlayerGesture.test.ts` (35)
-- `previewMiniPlayerGesture.ts` (97)
-  PreviewMiniPlayerGesture L13-24 · GesturePointer L26-33 · PreviewMiniPlayerGestureStep L35-41 · stepPreviewMiniPlayerGesture L42-79 · settlePreviewMiniPlayerResize L80-96
+- `previewMiniPlayerGesture.ts` (103)
+  PreviewMiniPlayerGesture L14-25 · GesturePointer L27-34 · PreviewMiniPlayerGestureStep L36-42 · stepPreviewMiniPlayerGesture L43-80 · settlePreviewMiniPlayerResize L81-102
 - `previewMiniPlayerLayout.test.ts` (102)
-- `previewMiniPlayerLayout.ts` (337) — The mini-player shell straddles this webview at 47 and 49: above --z-sheet, under dialogs (50).
-  PREVIEW_MINI_PLAYER_EDGE_GAP L12 · PREVIEW_MINI_PLAYER_CORNER_RADIUS L13-14 · PREVIEW_MINI_PLAYER_WEBVIEW_Z_INDEX L15 · PREVIEW_MINI_PLAYER_MIN_SIZE L17 · PreviewMiniPlayerFrame L19 · resolvePreviewMiniPlayerSourceSize L21-32 · resolveDeviceMiniPlayerSourceSize L34-50 · resolveDeviceMiniPlayerCornerRadius L51-60 · HorizontalSpan L62-65 · PreviewMiniPlayerObstacles L67-70 · floorFor L81-90 · ceilingFor L92-95 · fitPreviewMiniPlayerWidth L113-126 · defaultPreviewMiniPlayerWidth L128-133 · clampPreviewMiniPlayerPosition L170-224 · resolvePreviewMiniPlayerFrame L225-271 · resizePreviewMiniPlayer L273-336
-- `showPreviewPopup.ts` (20)
-  showPreviewPopup L7-19
-- `threadPreviewMiniPlayerState.ts` (137)
-  useStreamedSourceSize L34-40 · useHeldSourceSize L41-44 · streamedSourceKey L50-55 · miniPlayerDeviceViewId L56-60 · useBrowserMiniPlayerSource L62-101 · useThreadPreviewCanvasSource L102-136
+- `previewMiniPlayerLayout.ts` (363) — The mini-player shell straddles this webview at 47 and 49: above --z-sheet, under dialogs (50).
+  PREVIEW_MINI_PLAYER_EDGE_GAP L13 · PREVIEW_MINI_PLAYER_CORNER_RADIUS L14-15 · PREVIEW_MINI_PLAYER_WEBVIEW_Z_INDEX L16 · PREVIEW_MINI_PLAYER_MIN_SIZE L18 · PreviewMiniPlayerFrame L20 · PreviewMiniPlayerSourceSize L22-25 · resolvePreviewMiniPlayerSourceSize L27-38 · resolveDeviceMiniPlayerSourceSize L40-56 · resolveDeviceMiniPlayerCornerRadius L57-66 · HorizontalSpan L68-71 · PreviewMiniPlayerObstacles L73-76 · floorFor L87-96 · ceilingFor L98-101 · fitPreviewMiniPlayerWidth L123-146 · defaultPreviewMiniPlayerWidth L148-153 · clampPreviewMiniPlayerPosition L190-244 · resolvePreviewMiniPlayerFrame L245-291 · resizePreviewMiniPlayer L293-362
+- `showPreviewPopup.ts` (21)
+  showPreviewPopup L7-20
+- `threadPreviewMiniPlayerState.ts` (144)
+  useStreamedSourceSize L35-41 · useControlBarHeight L42-45 · useHeldSourceSize L46-49 · streamedSourceKey L55-60 · miniPlayerDeviceViewId L61-65 · useBrowserMiniPlayerSource L67-108 · useThreadPreviewCanvasSource L109-143
 - `thumbButtons.ts` (20) — A thumb press would otherwise focus the URL bar, which then stops tracking the page.
   preventThumbButtonFocus L6-11 · takeThumbButtonNavigation L12-19
 - `useDiscoveredLocalServers.test.ts` (49)
 - `useDiscoveredLocalServers.ts` (94) — Pre-resolution loopback URL used as the history key; remote navigation URLs are volatile.
   PreviewableServer L8-12 · UseDiscoveredLocalServersInput L14-17 · useDiscoveredLocalServers L19-33 · mergeServers L35-71 · canonicalKey L73-76 · parseLocalUrl L78-93
-- `usePreviewBridge.test.ts` (66)
-  state L12-65
+- `usePreviewBridge.test.ts` (67)
+  state L13-66
 - `usePreviewBridge.ts` (204)
   originOf L20-31 · createCaptureActivity L32-44 · usePreviewBridge L45-114 · shouldClearBrowserPointer L116-124 · projectDesktopNavStatus L126-143 · projectDesktopState L145-162 · buildReportInput L164-203
-- `usePreviewSession.test.ts` (168)
-  makeSnapshot L22-33 · makeHarness L35-167
-- `usePreviewSession.ts` (169)
-  PreviewSessionThreadKeyParseError L26-33 · PREVIEW_SESSION_SYNC_IDLE_TTL_MS L35 · createPreviewSessionSyncAtom L37-111 · usePreviewSession L115-117 · useDesktopHostedPreviewSessions L162-168
+- `usePreviewSession.test.ts` (169)
+  makeSnapshot L23-34 · makeHarness L36-168
+- `usePreviewSession.ts` (166)
+  PreviewSessionThreadKeyParseError L23-30 · PREVIEW_SESSION_SYNC_IDLE_TTL_MS L32 · createPreviewSessionSyncAtom L34-108 · usePreviewSession L112-114 · useDesktopHostedPreviewSessions L159-165

@@ -6,37 +6,37 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/issue/
-- `IssueCommentComposer.tsx` (209)
-  IssueCommentComposer L33-208
+- `IssueCommentComposer.tsx` (210)
+  IssueCommentComposer L34-209
 - `IssueDetailGhost.tsx` (135)
   IssueDetailGhost L20-134
-- `IssueDetailPanel.browser.test.tsx` (289)
-  setComments L151-288
-- `IssueDetailPanel.tsx` (1122)
-  IssueReactionBar L95-127 · IssueLabelPicker L129-242 · IssueAssigneePicker L244-360 · TimelineItem L362-364 · LinkedPullRequestRow L366-414 · IssueEventText L415-445 · IssueDetailPanel L449-1121
-- `IssueLinkPreview.tsx` (118)
-  IssueLinkPreviewTarget L16-19 · IssueLinkPreview L21-62 · IssueLinkPreviewFallback L63-76 · IssuePreviewCardBody L78-117
+- `IssueDetailPanel.browser.test.tsx` (290)
+  setComments L152-289
+- `IssueDetailPanel.tsx` (1123)
+  IssueReactionBar L95-127 · IssueLabelPicker L129-242 · IssueAssigneePicker L244-360 · TimelineItem L362-364 · LinkedPullRequestRow L366-414 · IssueEventText L415-445 · IssueDetailPanel L449-1122
+- `IssueLinkPreview.tsx` (119)
+  IssueLinkPreviewTarget L17-20 · IssueLinkPreview L22-63 · IssueLinkPreviewFallback L64-77 · IssuePreviewCardBody L79-118
 - `IssueListFilterPickers.logic.test.ts` (30)
 - `IssueListFilterPickers.logic.ts` (61)
   IssueLabelChoice L3-7 · IssueAssigneeChoice L9-12 · matchesIssueFilterQuery L14-21 · issueFilterLabelChoices L23-40 · issueFilterAssigneeChoices L41-60
-- `IssueListFilterPickers.tsx` (392)
-  IssueFiltersMenu L48-170 · ProjectsSubmenu L175-182 · ProjectChoices L184-253 · LabelChoices L255-316 · AssigneeChoices L318-391
+- `IssueListFilterPickers.tsx` (406)
+  IssueFiltersMenu L51-176 · ProjectsSubmenu L181-188 · ProjectChoices L190-267 · LabelChoices L269-330 · AssigneeChoices L332-405
 - `IssueRow.tsx` (141)
   IssueRowTarget L22-27 · IssueRowImpl L28-138 · IssueRow L140
-- `IssueThreadLinks.tsx` (221)
-  IssueThreadLinks L42-220
-- `IssuesPage.browser.test.tsx` (392)
-  setup L146-158 · issuePage L165-391
-- `IssuesPage.tsx` (1057)
-  IssuesSearch L128-136 · getShortcutContext L165-175 · hostOptionsFor L177-214 · IssuesPage L216-1017 · FilterMenu L1019-1056
-- `issueListPreferences.ts` (118) — What the issues page remembers between visits; the selection in the URL is not part of it.
-  IssueListPreferences L18-29 · boundIssueFilterText L42 · IssueListPreferencesSchema L44-57 · PreferenceStorage L60 · storage L62-66 · issueListPreferences L67-96 · readIssueListPreferences L98-109 · writeIssueListPreferences L111-117
+- `IssueThreadLinks.tsx` (217)
+  IssueThreadLinks L38-216
+- `IssuesPage.browser.test.tsx` (393)
+  setup L147-159 · issuePage L166-392
+- `IssuesPage.tsx` (1059)
+  IssuesSearch L129-137 · getShortcutContext L166-177 · hostOptionsFor L179-216 · IssuesPage L218-1019 · FilterMenu L1021-1058
+- `issueListPreferences.ts` (117) — What the issues page remembers between visits; the selection in the URL is not part of it.
+  IssueListPreferences L17-28 · boundIssueFilterText L41 · IssueListPreferencesSchema L43-56 · PreferenceStorage L59 · storage L61-65 · issueListPreferences L66-95 · readIssueListPreferences L97-108 · writeIssueListPreferences L110-116
 - `issuePresentation.tsx` (72) — Name and mark per standalone tracker kind; one missing here falls back to its kind and a ticket.
   IssueGlyph L12-14 · issueTrackerPresentation L21-33 · issueStatePresentation L34-54 · IssueStateGlyph L56-71
 - `issueSavedViews.ts` (44)
   issueViewMatches L12-25 · ISSUE_SAVED_VIEWS L27-43
 - `issuesSearch.logic.test.ts` (35)
-- `issuesSearch.logic.ts` (108) — The router reads a bare `key=42` as a number.
-  issuesSearchFromUrl L39-60 · issueFilterProjects L61-70 · issueProjectKeys L74-81 · issueListTargets L82-107
+- `issuesSearch.logic.ts` (104) — The router reads a bare `key=42` as a number.
+  issuesSearchFromUrl L35-56 · issueFilterProjects L57-66 · issueProjectKeys L70-77 · issueListTargets L78-103
 - `useIssueIntentPrefetch.ts` (36)
   issuePanelReference L12-22 · useIssueIntentPrefetch L24-35

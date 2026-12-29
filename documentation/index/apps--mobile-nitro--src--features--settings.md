@@ -6,109 +6,188 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/settings/
-- `AboutScreens.tsx` (696)
-  AboutScreen L36-117 · useCacheSizes L118-143 · ClientStorageScreen L145-217 · LicensesScreen L219-293 · LicenseDetailScreen L295-353 · isLegalDocumentUrl L365-375 · LegalScreen L376-475 · appIdentity L477-484 · CrashRow L486-513 · DiagnosticsScreen L514-695
+- `AboutScreens.tsx` (718)
+  AboutScreen L38-139 · useCacheSizes L140-165 · ClientStorageScreen L167-239 · LicensesScreen L241-315 · LicenseDetailScreen L317-375 · isLegalDocumentUrl L387-397 · LegalScreen L398-497 · appIdentity L499-506 · CrashRow L508-535 · DiagnosticsScreen L536-717
+- `AccessClientScreen.tsx` (221)
+  AccessClientScreen L46-87 · Client L89-220
+- `AccessScreen.tsx` (269)
+  AccessScreen L44-84 · AccessPermissionsScreen L85-102 · AccessPage L104-125 · MachineIcon L127-132 · Clients L134-178 · NewPairingLink L179-207 · RevokeOthers L209-236 · UnreadAccess L237-268
+- `AccessSettings.tsx` (248)
+  AccessSettingsSection L88-164 · explainProblem L166-172 · explainFailure L174-184 · AccessSwitch L186-247
 - `AddEnvironmentScreen.tsx` (334)
   firstError L36-39 · AddEnvironmentScreen L41-316 · T3ConnectSection L318-333
+- `AddProviderScreens.tsx` (723)
+  useAddProvider L75-90 · Editor L92 · StepProps L93 · SheetPage L95-113 · AddProviderScreen L118-121 · ProviderChoices L123-178 · AddProviderEnvironmentsScreen L180-200 · EnvironmentChoices L202-216 · AddProviderAgentScreen L217-224 · AgentChoices L226-288 · AddProviderDetailsScreen L290-307 · ProviderDetails L309-553 · AddProviderSecretScreen L555-566 · SecretForm L568-602 · AddProviderVariableScreen L604-617 · VariableForm L619-674 · AddProviderSignInScreen L675-722
 - `AppearanceScreen.tsx` (766)
   FontChoice L72-76 · fontSizeFormat L106-113 · themeName L115-121 · SectionLabel L123-132 · Bar L133-151 · PreviewPane L152-175 · ModeCard L177-222 · orbGradient L227-250 · Orb L251-311 · ThemeCard L313-358 · FontSizeSliderRow L359-447 · FontMenuRow L449-496 · TextPreview L498-523 · CodePreview L525-543 · TerminalPreview L545-567 · AppearanceScreen L569-765
-- `ArchiveScreen.tsx` (428)
-  SortOrder L69 · ArchivedGroup L71-75 · archiveTimestamp L77-82 · archivedGroups L83-150 · runThreadAction L152-180 · confirmDelete L182-192 · openThreadActions L194-201 · swipeActions L203-225 · ArchivedThreadRow L226-284 · ArchiveScreen L285-427
-- `ClaudeAccounts.tsx` (315)
-  useProviderInstanceMutation L36-66 · ClaudeAccount L68-184 · AddClaudeAccount L186-228 · AccountField L230-247 · ClaudeAccountForm L249-314
+- `ArchiveScreen.tsx` (435)
+  SortOrder L71 · ArchivedGroup L73-77 · archiveTimestamp L79-84 · archivedGroups L85-152 · runThreadAction L154-182 · confirmDelete L184-194 · openThreadActions L196-203 · swipeActions L205-227 · ArchivedThreadRow L228-286 · ArchiveScreen L287-434
+- `ArgumentsSection.tsx` (73) — A command's arguments, one row each. A direct child of a page.
+  ArgumentsSection L15-72
 - `ConnectOnboardingScreen.tsx` (97)
   ConnectOnboardingScreen L21-96
+- `CustomModelScreens.tsx` (563)
+  FormProps L54-59 · useForm L60-64 · SheetPage L70-90 · CustomModelScreen L91-94 · ModelForm L96-318 · CustomModelOptionScreen L320-445 · CustomModelChoiceScreen L447-501 · CustomModelCopyScreen L505-562
+- `DatabaseStorageNotice.tsx` (128)
+  DatabaseStorageNotice L22-71 · ReclaimRow L73-127
 - `EllipsisMenu.tsx` (51) — An ellipsis button that opens a native menu: apps/mobile's ControlPill with `pill`,
   EllipsisMenuItem L7-12 · EllipsisMenu L13-50
-- `EnvironmentPicker.tsx` (268)
-  SettingsTarget L28-35 · settingsTargetsAtom L36-50 · settingsConfigPendingAtom L52-56 · selectSettingsProject L68-70 · selectAllSettingsEnvironments L72-74 · toggleSettingsScopeEnvironment L76-91 · useSettingsScopeFilter L92-164 · useSettingsEnvironmentMenu L165-267
-- `EnvironmentRows.tsx` (843)
-  MACHINE_SYMBOLS L53-61 · StatusDot L63-77 · reconnectEnvironment L78-86 · setEnvironmentEnabled L88-90 · setEnvironmentPinned L92-94 · removeEnvironment L103-148 · ConnectionDiagnosisDetails L149-209 · PillButton L211-240 · SquareButton L242-271 · FormField L273-298 · useConnectionStatus L300-320 · ConnectionEnvironmentRow L321-533 · CloudRowShell L535-616 · ConnectedCloudRow L618-659 · AvailableRelay L661-663 · availablePresentation L664-711 · AvailableCloudRow L713-745 · Card L747-762 · CloudEnvironmentRows L763-842
-- `EnvironmentScreen.tsx` (97)
-  EnvironmentScreen L22-96
-- `EnvironmentSections.tsx` (498)
-  failureText L58-69 · RoutesSection L70-205 · supportsEnvironmentUpdate L207-217 · ServerUpdateSection L218-363 · canUpdateProvider L365-378 · ProvidersSection L390-497
+- `EnvironmentMatrix.tsx` (469)
+  MatrixNote L37-42 · useCardWidth L44-56 · EnvironmentMatrix L57-132 · ColumnHeader L134-177 · GridRow L179-229 · StateMark L231-286 · MatrixListRow L287-468
+- `EnvironmentPicker.tsx` (305)
+  SettingsTarget L25-32 · settingsTargetsAtom L33-47 · settingsConfigPendingAtom L49-53 · selectSettingsProject L65-67 · selectAllSettingsEnvironments L69-71 · selectOnlySettingsEnvironment L73-75 · toggleSettingsScopeEnvironment L77-92 · useSettingsScopeFilter L93-166 · useSettingsEnvironmentMenu L167-294 · SettingsFilterBar L295-304
+- `EnvironmentRows.tsx` (845)
+  StatusDot L52-66 · reconnectEnvironment L67-75 · setEnvironmentEnabled L77-79 · setEnvironmentPinned L81-83 · removeEnvironment L92-137 · ConnectionDiagnosisDetails L138-198 · PillButton L200-229 · SquareButton L231-260 · FormField L262-287 · useConnectionStatus L289-309 · ConnectionEnvironmentRow L310-523 · CloudRowShell L525-614 · ConnectedCloudRow L616-657 · AvailableRelay L659-661 · availablePresentation L662-709 · AvailableCloudRow L711-747 · Card L749-764 · CloudEnvironmentRows L765-844
+- `EnvironmentScreen.tsx` (112)
+  EnvironmentScreen L24-111
+- `EnvironmentSections.tsx` (527)
+  failureText L63-74 · RoutesSection L75-210 · supportsEnvironmentUpdate L212-222 · ServerUpdateSection L223-387 · canUpdateProvider L389-402 · ProvidersSection L414-526
 - `EnvironmentsScreen.tsx` (166)
   EnvironmentsScreen L23-165
-- `HomeWidgetsScreen.tsx` (155)
-  HomeWidgetsScreen L28-45 · widgetSummary L47-64 · EnvironmentWidgets L66-154
-- `LabsScreen.tsx` (277)
-  LabsEnvironment L30-34 · MachineBetaSetting L36-41 · useConnectedEnvironments L49-65 · LabsScreen L66-205 · LabsNotice L207-252 · MachineBetaRow L254-276
-- `McpServerScreen.tsx` (415)
-  Editor L36 · FormSection L37 · McpServerScreen L50-53 · McpServerForm L55-324 · McpServerVariableScreen L325-338 · VariableForm L340-414
+- `FormEnvironments.tsx` (54)
+  FormEnvironments L17-53
+- `HomeWidgetsScreen.tsx` (156)
+  HomeWidgetsScreen L29-46 · widgetSummary L48-65 · EnvironmentWidgets L67-155
+- `LabsScreen.tsx` (275)
+  LabsEnvironment L28-32 · MachineBetaSetting L34-38 · useConnectedEnvironments L46-62 · LabsScreen L63-202 · LabsNotice L204-250 · MachineBetaRow L252-274
+- `McpServerScreen.tsx` (513)
+  Editor L50 · FormSection L51 · McpServerScreen L60-63 · McpServerForm L65-409 · McpServerVariableScreen L410-423 · VariableForm L425-512
 - `NavigationTabsScreen.tsx` (173)
   NAVIGATION_TAB_ICONS L25-30 · IconActionButton L32-58 · NavigationTabsScreen L60-172
 - `NotificationsScreen.tsx` (355)
   alertOpenSettings L35-41 · isAndroidLiveUpdateSettingsSupported L43-54 · NotificationsScreen L55-354
+- `PairingLinkDetails.tsx` (235)
+  PairingLinkDetails L51-214 · PairingQrCode L218-234
+- `PairingLinkScreen.tsx` (257)
+  PairingLinkScreen L47-171 · usePairingLinkForm L172-256
+- `PermissionTable.tsx` (35) — Every permission, with a check where it is granted: one column per environment.
+  PermissionTable L13-34
 - `PreferencePages.tsx` (265)
   KeyboardScreen L44-79 · GeneralScreen L103-164 · LanguageScreen L165-186 · ChatScreen L205-264
-- `ProjectRepositoriesSection.tsx` (208)
-  ProjectRepositoriesSection L46-207
-- `ProjectsScreen.tsx` (290)
-  Navigation L41 · ProjectsScreen L48-92 · failureText L94-100 · ProjectScreen L102-114 · ProjectOverview L116-289
-- `ProvidersScreen.tsx` (472)
-  ProvidersScreen L43-66 · canManageProvider L68-72 · EnvironmentProviders L74-124 · ProviderAccount L126-435 · ProviderAccountSummary L436-471
+- `ProblemRow.tsx` (36) — Shows all of a message that its row has only one line for, and what can be tried again.
+  showReason L9-17 · ProblemRow L18-35
+- `ProjectRepositoriesSection.tsx` (205)
+  ProjectRepositoriesSection L43-204
+- `ProjectsScreen.tsx` (441)
+  Navigation L50 · Presentations L57 · planRemoval L75-106 · removeMembers L107-130 · confirmRemoveProject L134-179 · ProjectsScreen L181-256 · failureText L258-264 · ProjectScreen L266-278 · ProjectOverview L280-440
+- `ProviderEnvironmentsScreen.tsx` (103)
+  ProviderEnvironmentsScreen L29-55 · AccountEnvironments L57-102
+- `ProviderFields.tsx` (247)
+  footerOf L36-41 · SecretRow L42-64 · ProviderSignInKeyRow L66-71 · providerSignInKeyRow L72-93 · providerConfigSections L94-198 · ProviderEnvironmentSection L200-246
+- `ProviderModelList.tsx` (332)
+  Place L31 · Rows L36 · ModelListProps L56-67 · ProviderModelList L79-146 · GroupTitle L148-161 · useRowHeight L163-166 · ModelRow L168-171 · ModelRowContent L173-331
+- `ProviderModelsRow.tsx` (45) — Opens a provider's models from its page, saying how many the model picker shows.
+  ProviderModelsRow L14-44
+- `ProviderModelsScreen.tsx` (290)
+  NoticeText L43-49 · ProviderModelsScreen L50-108 · ModelsNotice L110-122 · ProviderModels L124-289
+- `ProviderProgram.tsx` (273)
+  Environment L30 · useCommandRunner L40-60 · ProviderVersionSection L69-130 · ProviderProgramSection L131-272
+- `ProviderScreen.tsx` (642)
+  ProviderScreen L93-176 · ProviderPage L178-199 · ProviderDetail L201-564 · AccentSwatches L572-641
+- `ProviderSecretScreens.tsx` (502)
+  Settled L46-48 · useFormSave L49-84 · FormPage L86-109 · SourceSection L110-143 · ValueRow L145-178 · secretValueSections L179-225 · SecretCheckSection L226-278 · ProviderSecretScreen L284-298 · SecretForm L300-359 · providerVariableSections L360-424 · ProviderVariableScreen L425-439 · VariableForm L441-501
+- `ProviderSessionsScreen.tsx` (249)
+  ProviderSessionsScreen L43-102 · SessionList L104-248
+- `ProviderStatusDot.tsx` (22) — How a provider is doing, before the text that says it.
+  ProviderStatusDot L7-21
+- `ProviderUsageAccess.tsx` (37) — Whether T3 Code may read an agent's usage, and what it reads.
+  ProviderUsageAccess L13-36
+- `ProvidersAdvancedSection.tsx` (77)
+  ProvidersAdvancedSection L32-76
+- `ProvidersScreen.tsx` (879)
+  ProvidersScreen L86-183 · ProviderAccountIcon L190-202 · ProviderAccount L204-774 · ProviderSignInKeySection L775-789 · InstallProgress L791-808 · ProviderAccountSummary L809-871
 - `ScheduledTaskPickers.tsx` (376)
   useScheduledTaskThread L49-69 · useScheduledTaskDestinationLabel L71-79 · branchBadge L81-99 · useScheduledTaskBranches L101-151 · MoreRow L153-160 · MissingDraft L162-169 · ScheduledTaskBranchScreen L171-298 · ScheduledTaskThreadScreen L301-375
-- `ScheduledTasksScreen.tsx` (1624)
-  Navigation L109 · alertFailure L121-125 · ScheduledTasksScreen L127-148 · taskSummary L150-164 · EnvironmentTasks L166-296 · EnvironmentTaskTemplates L297-347 · ScheduledTaskScreen L349-389 · FormField L390-416 · ValueRow L417-465 · Caption L467-479 · defaultProjectForEnvironment L481-491 · newTaskDraft L492-508 · ScheduledTaskEditor L510-1422 · WebhookScheduleDetails L1424-1510 · Hairline L1511-1514 · WebhookFilterRows L1516-1623
-- `ServerSettingsScreen.tsx` (1110)
-  SERVER_SETTINGS_TITLES L67-72 · Choice L94-98 · BooleanSettingKey L196-198 · AutoSettleDaysField L200-269 · BranchNamingSettings L271-440 · ServerSettingsScreen L442-969 · MaintenanceSections L973-1051 · AgentFeedbackSection L1071-1109
-- `SettingsScreen.tsx` (697)
-  Navigation L41 · SettingsListRow L43-53 · SettingsListSection L55-58 · selectedSettingsRowId L79-143 · settingsSections L158-570 · SettingsScreen L572-696
-- `SettingsTab.tsx` (362)
-  standardSettings L59-68 · SettingsTab L98-361
-- `SourceControlScreens.tsx` (1104)
-  Navigation L58 · useQuery L60-69 · Mark L82-96 · IntegrationRow L97-189 · LabeledField L190-218 · SecretRow L219-250 · ActionLine L252-275 · SourceControlSections L276-289 · EnvironmentProviders L291-360 · EnvironmentTrackers L362-404 · useDetailEnvironment L405-414 · Unavailable L416-419 · SourceControlProviderScreen L421-488 · AppSignInRow L489-623 · SourceControlTokenForm L625-736 · SourceControlHostFieldsForm L737-831 · IssueTrackerScreen L833-891 · IssueTrackerCredentialForm L892-1001 · IssueTrackerProjectsSection L1006-1103
-- `T3ConnectProfilePage.tsx` (499)
-  linkedAtLabel L45-50 · endpointLabel L52-59 · useManagedRelayEnvironments L65-77 · accountSheetOpenAtom L79-84 · HostRequestRows L85-230 · T3ConnectProfilePage L231-423 · ClerkCell L425-445 · ClerkRow L447-466 · openAccount L471-498
-- `ThreadRowsScreen.tsx` (659)
-  formLabel L77-88 · HeightSketch L90-125 · HeightChoiceCard L127-177 · tokenShortLabel L179-185 · ThreadRowsScreen L187-658
-- `ToolsScreen.tsx` (1049)
-  TOOLS_TITLE L81 · useQuery L83-94 · ToolsScreen L111-144 · RenderStartup L146-149 · EnvironmentProject L151-153 · EnvironmentTools L155-357 · Run L361-363 · useRemoveMcpServer L385-406 · McpFailureRow L408-459 · McpServerSections L461-618 · McpServerRow L620-733 · AgentMcpServerSection L735-906 · ToolRow L908-972 · ToolAction L974-984 · RowActions L985-1016 · RowAction L1018-1048
-- `VoiceScreens.tsx` (1730)
-  readMicPermission L147-153 · saveVoiceDestination L155-171 · EnvironmentDestinationRow L173-216 · LocalModelMethodRow L218-285 · ModelMemorySection L286-350 · MicrophoneOrderRow L352-420 · EnvironmentVoiceStatus L425-567 · RecommendedModelRows L568-625 · CloudVoiceStatus L627-648 · EnvironmentMethodSections L649-702 · useGrantEnvironment L704-713 · VoiceScreen L715-883 · VoiceAdvancedScreen L885-997 · CloudModelPickerSection L999-1075 · CloudVoiceScreen L1077-1506 · VoiceModelsScreen L1508-1729
-- `claudeAccounts.test.ts` (131)
-- `claudeAccounts.ts` (88)
-  CLAUDE_DRIVER L19 · DEFAULT_CLAUDE_INSTANCE_ID L20 · ClaudeAccountDraft L22-25 · configRecord L27-30 · claudeConfigDir L32-37 · planClaudeAccountSave L38-87
+- `ScheduledTasksScreen.tsx` (1580)
+  Navigation L113 · alertFailure L125-129 · ScheduledTasksScreen L131-152 · taskSummary L154-168 · EnvironmentTasks L170-300 · EnvironmentTaskTemplates L301-351 · ScheduledTaskScreen L353-393 · FormField L394-418 · Caption L420-432 · defaultProjectForEnvironment L434-444 · newTaskDraft L445-461 · ScheduledTaskEditor L463-1378 · WebhookScheduleDetails L1380-1466 · Hairline L1467-1470 · WebhookFilterRows L1472-1579
+- `ScopedSettingChoice.tsx` (91) — One value picked for every environment in scope, "Mixed" while they differ.
+  ScopedSettingChoice L16-90
+- `ScopedSettingSwitch.tsx` (61) — One switch that saves to every environment in scope, and offers a retry where it failed.
+  ScopedSettingSwitch L15-60
+- `ServerSettingsScreen.tsx` (1111)
+  SERVER_SETTINGS_TITLES L67-72 · Choice L94-98 · BooleanSettingKey L196-198 · AutoSettleDaysField L200-269 · BranchNamingSettings L271-440 · ServerSettingsScreen L442-962 · MaintenanceSections L966-1052 · AgentFeedbackSection L1072-1110
+- `SettingsScreen.tsx` (765)
+  Navigation L42 · SettingsListRow L44-54 · SettingsListSection L56-59 · selectedSettingsRowId L80-172 · settingsSections L187-640 · SettingsScreen L642-764
+- `SettingsTab.tsx` (534)
+  standardSettings L89-98 · SettingsTab L127-533
+- `SharedThreadsSection.tsx` (54) — apps/mobile's SharedThreadsSection: the threads with a guest link that still works.
+  SharedThreadsSection L14-20 · SharedThreads L22-53
+- `SourceControlScreens.tsx` (1103)
+  Navigation L56 · useQuery L58-67 · Mark L80-94 · IntegrationRow L95-188 · LabeledField L189-217 · SecretRow L218-249 · ActionLine L251-274 · SourceControlSections L275-288 · EnvironmentProviders L290-359 · EnvironmentTrackers L361-403 · useDetailEnvironment L404-413 · Unavailable L415-418 · SourceControlProviderScreen L420-487 · AppSignInRow L488-622 · SourceControlTokenForm L624-735 · SourceControlHostFieldsForm L736-830 · IssueTrackerScreen L832-890 · IssueTrackerCredentialForm L891-1000 · IssueTrackerProjectsSection L1005-1102
+- `T3ConnectProfilePage.tsx` (500)
+  linkedAtLabel L46-51 · endpointLabel L53-60 · useManagedRelayEnvironments L66-78 · accountSheetOpenAtom L80-85 · HostRequestRows L86-231 · T3ConnectProfilePage L232-424 · ClerkCell L426-446 · ClerkRow L448-467 · openAccount L472-499
+- `TextGeneratorScreens.tsx` (623)
+  TextGeneratorIcon L98-112 · TextGeneratorsSection L113-157 · TextGeneratorFormScreen L158-166 · GeneratorForm L168-329 · TextGeneratorScreen L330-497 · TextGeneratorModelsScreen L498-622
+- `ThreadRowsScreen.tsx` (661)
+  formLabel L78-89 · HeightSketch L91-126 · HeightChoiceCard L128-178 · tokenShortLabel L180-186 · ThreadRowsScreen L188-660
+- `ToolsScreen.tsx` (181)
+  TOOLS_TITLE L33-38 · ToolsScreen L39-108 · UnreadToolsSection L109-140 · useAddedServerSignIn L141-180
+- `ToolsServerScreen.tsx` (466)
+  ToolsServerScreen L64-102 · ServerPage L104-403 · CellRow L405-465
+- `UpdateAllProviders.tsx` (74)
+  UpdateAllProviders L21-73
+- `UsageSourceScreens.tsx` (418)
+  UsageSourcesSection L68-112 · UsageSourceFormScreen L113-121 · SourceForm L123-293 · UsageSourceScreen L294-417
+- `VoiceScreens.tsx` (1734)
+  readMicPermission L151-157 · saveVoiceDestination L159-175 · EnvironmentDestinationRow L177-220 · LocalModelMethodRow L222-289 · ModelMemorySection L290-354 · MicrophoneOrderRow L356-424 · EnvironmentVoiceStatus L429-571 · RecommendedModelRows L572-629 · CloudVoiceStatus L631-652 · EnvironmentMethodSections L653-706 · useGrantEnvironment L708-717 · VoiceScreen L719-887 · VoiceAdvancedScreen L889-1001 · CloudModelPickerSection L1003-1079 · CloudVoiceScreen L1081-1510 · VoiceModelsScreen L1512-1733
+- `accessClients.ts` (204)
+  CLIENT_ICONS L38-44 · accessEnvironmentsAtom L51-56 · useAccessClients L57-79 · useForgetEndedPairingLinks L80-100 · refreshAccess L102-103 · runDeviceRevoke L114-147 · confirmRevokeOthers L148-182 · reviewAccessRequest L183-203
+- `addProviderEditor.ts` (168)
+  OnAdded L25-28 · AddProviderEditor L30-39 · AddProviderPage L40-42 · addProviderEditorAtom L43-46 · startAddProvider L51-62 · updateAddProvider L69-79 · closeAddProvider L80-87 · askToCloseAddProvider L88-113 · showAddProviderSignIn L114-123 · saveAddProvider L124-167
 - `connectOnboarding.ts` (21) — apps/mobile's requestConnectOnboarding: after `accountId` signs in, offers its environments,
   requestConnectOnboarding L10-14 · optOutOfConnectOnboarding L16-20
-- `controls.tsx` (475)
-  NOT_AVAILABLE_YET L15-21 · SETTINGS_SECTION_GAP L22 · SettingsPage L24-49 · Note L51-63 · RowBody L65-104 · ChoiceRow L105-130 · SwitchGlyph L131-173 · Switch L174-188 · ToggleRow L189-212 · ConfirmRow L213-278 · ActionRow L279-319 · FieldRow L320-401 · SecretInput L410-445 · TextBlock L446-474
+- `controls.tsx` (696)
+  NOT_AVAILABLE_YET L21-27 · SETTINGS_SECTION_GAP L28 · SettingsPage L30-55 · Note L57-69 · RowBody L71-127 · ChoiceRow L128-155 · ToggleRow L156-189 · ScopedToggleRow L190-261 · ConfirmRow L262-327 · ActionRow L328-393 · FieldRow L394-506 · SecretInput L515-550 · StatusRow L551-615 · TextBlock L616-646 · ValueRow L647-695
 - `crashLog.logic.test.ts` (95)
 - `crashLog.logic.ts` (93)
   StartupCrashRecord L4-9 · CRASH_LOG_WINDOW_MS L11 · compactFrame L24-31 · createStartupCrashRecord L33-52 · pruneStartupCrashRecords L54-63 · decodeStartupCrashRecords L65-73 · encodeStartupCrashRecords L75-77 · formatStartupCrashReport L79-92
 - `crashLog.ts` (76)
   StartupCrashStorage L13-17 · createStartupCrashLog L28-75
+- `customModelForm.ts` (128)
+  CustomModelPage L22-38 · FormPage L39 · CustomModelForm L41-52 · customModelPageAtom L54-57 · customModelFormAtom L59-62 · startCustomModel L67-78 · readCustomModelForm L80-83 · patchCustomModelForm L85-91 · changeCustomModel L93-105 · closeCustomModel L107-114 · askToCloseCustomModel L115-127
+- `environmentAccess.ts` (98)
+  useEnvironmentAccess L26-66 · usePairingShareOptions L67-97
 - `environmentStatus.ts` (78)
   Phase L20-22 · phaseColor L23-39 · environmentStatusText L40-48 · connectionState L50-56 · connectionDiagnosis L57-77
 - `environmentUpdate.logic.test.ts` (28)
 - `environmentUpdate.logic.ts` (28) — Tags in GitHub's releases Atom feed, newest first.
   Release L5-8 · Release L9-11 · releasesFromFeed L12-19 · newerRelease L20-27
-- `environmentUpdate.ts` (69)
-  ReleaseNotFoundError L16-23 · checkEnvironmentUpdate L63-68
+- `environmentUpdate.ts` (70)
+  ReleaseNotFoundError L17-24 · checkEnvironmentUpdate L64-69
 - `licenses.test.ts` (25)
-- `licenses.ts` (214) — The Nitro app's direct JS dependencies, bundled native libraries, and bundled fonts.
-  LicenseEntry L10-17 · mitNotice L19-31 · apacheNotice L33-45 · oflNotice L47-57 · NITRO_LICENSES L59-191 · filterNitroLicenses L193-206 · findNitroLicense L208-213
-- `mcpServerEditor.ts` (121)
-  McpServerEditorTarget L17-22 · McpServerEditor L24-32 · mcpServerEditorAtom L33-36 · startMcpServerEditor L41-49 · patchMcpServerEditor L56-62 · updateMcpServerDraft L64-76 · closeMcpServerEditor L77-79 · dropBlankVariable L81-90 · editorProblem L91-93 · saveMcpServerEditor L98-120
+- `licenses.ts` (230) — The Nitro app's direct JS dependencies, bundled native libraries, and bundled fonts.
+  LicenseEntry L10-17 · mitNotice L19-31 · apacheNotice L33-45 · oflNotice L47-57 · NITRO_LICENSES L59-207 · filterNitroLicenses L209-222 · findNitroLicense L224-229
+- `mcpServerEditor.ts` (123)
+  McpServerEditorTarget L24-30 · McpServerEditor L32-40 · mcpServerEditorAtom L41-44 · startMcpServerEditor L49-57 · patchMcpServerEditor L64-70 · updateMcpServerDraft L72-84 · closeMcpServerEditor L85-87 · dropBlankVariable L89-98 · editorTargets L99-114 · saveMcpServerEditor L116-122
 - `pairing.ts` (79) — apps/mobile's features/connection/pairing.ts.
   isIpLiteral L17-29 · buildPairingUrl L31-45 · parsePairingUrl L47-66 · extractPairingUrlFromQrPayload L67-78
+- `providerEditor.ts` (63)
+  ProviderEditor L10-19 · readProviderEditor L25-28 · holdProviderDraft L31-37 · readHeldProviderDraft L39-42 · dropHeldProviderDraft L44-49 · ProviderEditorScope L51-62
+- `providers.ts` (37)
+  acpAgentSearchAtom L20-22 · useProviderAccounts L23-36
 - `scheduledTaskDraft.test.ts` (304)
   editorSession L52-303
-- `scheduledTaskDraft.ts` (332)
-  ScheduledTaskWorkspace L23 · ScheduledTaskDraft L25-43 · ScheduledTaskEditorSession L45-51 · scheduledTaskEditorAtom L53-55 · setScheduledTaskEditorSession L57-59 · updateScheduledTaskEditorDraft L61-70 · readScheduledTaskEditorSession L72-76 · withImplicitFastModeSelection L77-91 · resolveWorktreeBranchLabel L93-103 · draftSignature L105-136 · hasScheduledTaskDraftChanges L138-145 · unbindDraftFromThread L146-155 · workspaceDraft L157-166 · changeDraftProject L167-183 · createDraft L185-208 · editDraft L210-227 · FieldGroups L229 · Rebased L258-264 · rebaseFields L265-289 · rebaseSchedule L291-307 · rebaseScheduledTaskEditorSession L308-331
+- `scheduledTaskDraft.ts` (330)
+  ScheduledTaskWorkspace L21 · ScheduledTaskDraft L23-41 · ScheduledTaskEditorSession L43-49 · scheduledTaskEditorAtom L51-53 · setScheduledTaskEditorSession L55-57 · updateScheduledTaskEditorDraft L59-68 · readScheduledTaskEditorSession L70-74 · withImplicitFastModeSelection L75-89 · resolveWorktreeBranchLabel L91-101 · draftSignature L103-134 · hasScheduledTaskDraftChanges L136-143 · unbindDraftFromThread L144-153 · workspaceDraft L155-164 · changeDraftProject L165-181 · createDraft L183-206 · editDraft L208-225 · FieldGroups L227 · Rebased L256-262 · rebaseFields L263-287 · rebaseSchedule L289-305 · rebaseScheduledTaskEditorSession L306-329
 - `scheduledTaskForm.test.ts` (133)
 - `scheduledTaskForm.ts` (348)
   ScheduleDraft L24-36 · DEFAULT_SCHEDULE L38-51 · scheduleDraftForTask L53-85 · parseIntervalMinutes L87-91 · scheduleFromDraft L92-165 · DAYS L166 · isWeekdays L168-171 · repeatLabel L173-186 · toggleWeekday L188-194 · formatTime L195-203 · formatRunAtDate L205-207 · formatRunAtTime L209-211 · describeSchedule L213-236 · formatScheduledTaskInterval L281-292 · localCalendarDay L294-297 · formatNextScheduledTaskRun L309-347
-- `scopedServerSettings.test.ts` (133)
-  makeConfig L22-132
-- `scopedServerSettings.ts` (239)
-  ScopedSettingsEnvironment L26-31 · ScopedMobileSettingsTarget L33-40 · AutoSettleSettings L42-45 · AutoSettleSyncTarget L47-52 · clampAutoSettleDays L61-67 · toggleSettingsEnvironment L69-81 · managedSettingReason L83-94 · resolveMobileSettingsTargets L96-119 · planMobileScopedSettingsPatch L121-161 · planServerSettingsWrites L163-184 · planMobileScopedSettingsClear L186-205 · uniformMobileSetting L207-215 · planAutoSettleSettingsSync L217-238
+- `scopedServerSettings.test.ts` (132)
+  makeConfig L21-131
+- `scopedServerSettings.ts` (238)
+  ScopedSettingsEnvironment L25-30 · ScopedMobileSettingsTarget L32-39 · AutoSettleSettings L41-44 · AutoSettleSyncTarget L46-51 · clampAutoSettleDays L60-66 · toggleSettingsEnvironment L68-80 · managedSettingReason L82-93 · resolveMobileSettingsTargets L95-118 · planMobileScopedSettingsPatch L120-160 · planServerSettingsWrites L162-183 · planMobileScopedSettingsClear L185-204 · uniformMobileSetting L206-214 · planAutoSettleSettingsSync L216-237
 - `settingsSearch.test.ts` (37)
 - `settingsSearch.ts` (51) — What the page holds besides its title, so search finds a setting by its own name: `msg()` keywords.
   SettingsSearchRow L6-11 · SettingsSearchSection L13-21 · filterSettingsSections L22-50
+- `sheetForm.ts` (65) — A form in a sheet of one page. The system reports a swipe and Back only once the sheet is gone,
+  sheetForm L14-56 · useCloseWithForm L57-64
+- `tools.ts` (143)
+  useAllToolsEnvironments L37-42 · readToolsEnvironments L44-53 · useToolsEnvironment L54-63 · useTools L64-94 · toolCommands L97-117 · runToolWrite L118-142
+- `useProviderInstanceEditor.ts` (219)
+  SaveOutcome L39-44 · useProviderInstanceEditor L45-218
+- `useProviderModels.ts` (84)
+  useProviderModels L28-83
 
 ## apps/mobile-nitro/src/features/settings/sourceControlIcons/
-- `index.ts` (28) — Generated by scripts/source-control-icons.ts.
-  sourceControlMarks L16-27
+- `index.ts` (30) — Generated by scripts/source-control-icons.ts.
+  sourceControlMarks L17-29

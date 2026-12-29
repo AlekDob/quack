@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `build.gradle.kts` (55) — CI writes the Firebase config for published builds; without it, push stays off.
 
 ## apps/mobile-nitro/android/app/src/main/java/com/t3tools/nitrotrial/
-- `AgentActivityWidgetProvider.kt` (193)
-  AgentActivityWidgetProvider L19-192
+- `AgentActivityWidgetProvider.kt` (204)
+  AgentActivityWidgetProvider L19-203
 - `HomeWidgetActionActivity.kt` (40) — Hands a widget button's prompt or task run to JS, then brings the app forward.
   HomeWidgetActionActivity L15-39
 - `HomeWidgetConfigureActivity.kt` (103) — Lets the user pick which agent-made widget a placed Home Screen widget shows.

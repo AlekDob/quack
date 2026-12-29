@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/
-- `App.tsx` (386)
-  ChatsTab L82-99 · PullRequestsTab L101-118 · IssuesTab L120-137 · UsageTab L139-155 · App L164-216 · NativeChromeSync L218-240 · TabsScreen L242-385
+- `App.tsx` (395)
+  ChatsTab L84-101 · PullRequestsTab L103-120 · IssuesTab L122-139 · UsageTab L141-162 · App L171-225 · NativeChromeSync L227-249 · TabsScreen L251-394
 - `index.tsx` (246) — Must stay first: installs the globals the shared runtime expects.
   FailureScreen L21-40 · Boundary L42-59 · AppLoad L61-66 · Root L220-245
 - `nitro-modules.d.ts` (4) — Nitrogen generates #nitro/<Name> runtime shims during `prepare:native`;
-- `routes.ts` (409)
-  RootRoutes L20-34 · AddProjectRoutes L35-59 · DetailRoutes L60-319 · ServerSettingsPage L321 · SettingsRoutes L323-383 · UsageRoutes L385-395 · TabStackRoutes L396-400 · TabRoutes L402-408
+- `routes.ts` (463)
+  RootRoutes L24-38 · AddProjectRoutes L39-63 · DetailRoutes L64-322 · ServerSettingsPage L324 · SettingsRoutes L326-436 · UsageRoutes L438-449 · TabStackRoutes L450-454 · TabRoutes L456-462

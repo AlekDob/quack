@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/diffs/
 - `AnnotatableCodeView.browser.test.tsx` (180)
   ViewerProps L11-54 · file L61-81 · view L83-104 · click L106-112 · editor L114-118 · typeComment L120-128 · setup L130-179
-- `AnnotatableCodeView.tsx` (508)
-  DiffCommentAnnotationEntry L31-37 · DiffCommentAnnotationGroup L39-42 · DiffCommentLineAnnotation L44 · AnnotatableCodeViewHandle L45 · DraftTextStore L49-53 · createDraftTextStore L55-71 · DiffCommentDraftComposerProps L73-82 · DiffCommentDraftComposer L84-122 · annotationSide L124-126 · draftAnnotation L128-138 · pushAnnotationEntry L140-158 · AnnotatableCodeViewProps L160-192 · DiffSelectionContext L194-196 · AnnotatableCodeView L198-507
+- `AnnotatableCodeView.tsx` (509)
+  DiffCommentAnnotationEntry L32-38 · DiffCommentAnnotationGroup L40-43 · DiffCommentLineAnnotation L45 · AnnotatableCodeViewHandle L46 · DraftTextStore L50-54 · createDraftTextStore L56-72 · DiffCommentDraftComposerProps L74-83 · DiffCommentDraftComposer L85-123 · annotationSide L125-127 · draftAnnotation L129-139 · pushAnnotationEntry L141-159 · AnnotatableCodeViewProps L161-193 · DiffSelectionContext L195-197 · AnnotatableCodeView L199-508
 - `DiffCommentAnnotation.browser.test.tsx` (78)
 - `DiffCommentAnnotation.tsx` (231)
   DiffCommentSecondaryAction L23-28 · DiffCommentAnnotationProps L30-49 · DiffCommentAnnotation L51-230
@@ -19,14 +19,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DiffFileLoadingBoundary L8-36
 - `DiffFileStatus.tsx` (31)
   DiffFileStatus L6-30
-- `DiffFileTree.browser.test.tsx` (77)
+- `DiffFileTree.browser.test.tsx` (82)
   findTreeRow L6-12
-- `DiffFileTree.tsx` (300)
-  DiffFileTreeProps L37-47 · DiffFileTree L49-299
-- `StyledDiffCodeView.browser.test.tsx` (168)
-  captureWorkerPools L18-32 · RepeatedDiffs L33-167
-- `StyledDiffCodeView.tsx` (118) — oxlint-disable eslint/no-restricted-imports -- This is the single styled adapter around Pierre's raw viewer.
-  DIFF_VIEW_UNSAFE_CSS L18 · useLongLineNotes L28-50 · StyledDiffCodeViewOptions L52-55 · StyledDiffCodeViewProps L57-64 · StyledDiffCodeView L66-117
+- `DiffFileTree.tsx` (304)
+  DiffFileTreeProps L37-47 · DiffFileTree L49-303
+- `StyledDiffCodeView.browser.test.tsx` (253)
+  captureWorkerPools L20-34 · RepeatedDiffs L35-193 · withoutSelectionApis L194-252
+- `StyledDiffCodeView.tsx` (134) — oxlint-disable eslint/no-restricted-imports -- This is the single styled adapter around Pierre's raw viewer.
+  DIFF_VIEW_UNSAFE_CSS L21 · useLongLineNotes L31-53 · StyledDiffCodeViewOptions L55-58 · StyledDiffCodeViewProps L60-67 · StyledDiffCodeView L69-133
 - `codeViewContextExpansion.browser.test.ts` (60) — - a/notes.txt
   parsePartialDiff L23-59
 - `commentSubmitShortcut.ts` (24)
@@ -34,19 +34,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `diffFileTree.logic.test.ts` (62)
 - `diffFileTree.logic.ts` (158)
   DiffFileTreeEntry L12-15 · toGitStatus L17-29 · diffFileTreeEntries L31-45 · diffFileTreeModel L46-76 · collectDirectoryPaths L78-93 · diffFileTreePositions L94-105 · compareDiffFileTreeEntries L107-119 · withDepth L121-123 · buildDiffFileTreeUpdates L125-157
-- `diffHeaderClick.ts` (29) — Controls own their actions; handling the chevron here too would toggle twice.
-  getDiffHeaderClickAction L3-20 · getDiffHeaderFileKey L22-28
+- `diffHeaderClick.ts` (30) — Controls own their actions; handling the chevron here too would toggle twice.
+  getDiffHeaderClickAction L3-15 · getDiffHeaderTitle L16-21 · getDiffHeaderFileKey L23-29
+- `diffTextSelection.ts` (318) — An offset is `line * LINE + column`: more columns than a string can hold characters.
+  DiffInstance L12-14 · shownLines L20-87 · DiffRows L89-94 · diffRows L95-145 · lightNode L146-155 · DiffTextSelection L156-317
 - `useCodeViewFileReveal.test.ts` (51)
   viewer L6-50
-- `useCodeViewFileReveal.ts` (187)
-  FileRevealHandle L9-30 · expandPartialDiffToLine L31-53 · createCodeViewFileReveal L63-179 · useCodeViewFileReveal L181-186
-- `useCodeViewScrollRestore.test.ts` (174) — A file whose first readable row under the sticky header is `topLineNumber`.
-  renderedFile L9-24 · splitRow L26-34 · splitViewer L36-70 · viewer L72-103 · mount L105-173
-- `useCodeViewScrollRestore.ts` (168) — StyledDiffCodeView's diffHeaderHeight.
-  Viewer L7-14 · ScrollRestoreHandle L16-19 · TopLine L21-25 · SavedPosition L27-34 · topLine L38-75 · createCodeViewScrollRestore L76-152 · useCodeViewScrollRestore L154-167
+- `useCodeViewFileReveal.ts` (221)
+  FileRevealHandle L9-31 · expandPartialDiffToLine L32-54 · createCodeViewFileReveal L64-210 · useCodeViewFileReveal L212-220
+- `useCodeViewScrollRestore.test.ts` (172) — A file whose first readable row under the sticky header is `topLineNumber`.
+  renderedFile L9-25 · splitRow L27-35 · splitViewer L37-68 · viewer L70-101 · mount L103-171
+- `useCodeViewScrollRestore.ts` (200) — StyledDiffCodeView's diffHeaderHeight.
+  Viewer L7-14 · ScrollRestoreHandle L16-19 · TopLine L21-25 · SavedPosition L27-34 · hitRow L38-49 · topLine L50-87 · createCodeViewScrollRestore L88-185 · useCodeViewScrollRestore L187-199
 - `useHideTestFiles.ts` (10)
   useHideTestFiles L7-9
-- `useReviewFilePatches.browser.test.tsx` (227)
-  PatchAtom L10 · source L38-51 · Probe L53-226
-- `useReviewFilePatches.ts` (373)
-  useReviewFilePatches L24-221 · ReviewPatchQuery L223 · ReviewPatchQueryAt L224 · ReviewPatchRequest L225-228 · ReviewFiles L229 · ReviewPatchRows L230-233 · createReviewPatchCache L242-335 · createParsedPatchAtom L337-353 · ParsedPatchAtom L354 · ReviewPatchResult L355-358 · parsedPatchAtom L364-372
+- `useReviewFilePatches.browser.test.tsx` (229)
+  PatchAtom L12 · source L40-53 · Probe L55-228
+- `useReviewFilePatches.ts` (370)
+  useReviewFilePatches L21-218 · ReviewPatchQuery L220 · ReviewPatchQueryAt L221 · ReviewPatchRequest L222-225 · ReviewFiles L226 · ReviewPatchRows L227-230 · createReviewPatchCache L239-332 · createParsedPatchAtom L334-350 · ParsedPatchAtom L351 · ReviewPatchResult L352-355 · parsedPatchAtom L361-369

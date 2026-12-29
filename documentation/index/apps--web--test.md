@@ -7,10 +7,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/test/
 - `browserSetup.ts` (42) — Files in one browser session share an origin, so storage a previous file persisted (a collapsed
-- `environmentHttpTest.ts` (142)
-  BrowserSessionHandler L28-30 · EnvironmentHttpTestScenario L32-39 · EnvironmentHttpTestCalls L41-46 · installEnvironmentHttpTest L64-141
-- `fakeEnvironment.ts` (705) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
-  ENVIRONMENT_ID L53 · PROJECT_ID L54 · CODEX_PROVIDER L99-102 · CLAUDE_PROVIDER L103-108 · userItem L178-189 · assistantItem L191-207 · run L209-233 · FakeThread L235-262 · threadWithHistory L263-287 · shellOf L291-337 · projectionOf L339-394 · fakeDriver L566-587 · FakeDriver L588 · installFakeEnvironment L605-673 · rejectPendingCommand L674-689 · dispatchedCommands L690-694 · answerRpc L695-704
+- `environmentHttpTest.ts` (144)
+  BrowserSessionHandler L30-32 · EnvironmentHttpTestScenario L34-41 · EnvironmentHttpTestCalls L43-48 · installEnvironmentHttpTest L66-143
+- `fakeEnvironment.ts` (729) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a
+  ENVIRONMENT_ID L57 · PROJECT_ID L58 · CODEX_PROVIDER L103-106 · CLAUDE_PROVIDER L107-112 · userItem L182-193 · assistantItem L195-211 · run L213-237 · FakeThread L239-266 · threadWithHistory L267-291 · shellOf L295-341 · projectionOf L343-398 · RpcHandler L464 · fakeDriver L577-598 · FakeDriver L599 · installFakeEnvironment L616-690 · pushThreadEvent L691-696 · rejectPendingCommand L698-713 · dispatchedCommands L714-718 · answerRpc L719-728
 - `i18n.ts` (6)
 - `openApp.tsx` (26) — Boots the whole app at `path`, with onboarding done. Install the fake environment first.
   AppRouter L9-14 · openApp L15-25

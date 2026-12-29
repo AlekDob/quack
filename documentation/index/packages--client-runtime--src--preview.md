@@ -6,7 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/preview/
+- `epubLocation.ts` (33) — Nonbreaking spaces can belong to a filename, so the literal name wins, but only
+  resolveEpubLocation L5-32
 - `serverBrowserStream.test.ts` (267)
   FakeSocket L7-31
-- `serverBrowserStream.ts` (611) — oxlint-disable effecttsgo/global-timers, effecttsgo/global-fetch -- This browser and WebView transport runs wi
-  PREVIEW_STREAM_BASE_PATH L12 · PreviewStreamViewport L14-17 · PreviewStreamMouseButton L19 · PreviewStreamControl L21-32 · previewStreamControlLabel L34-48 · PreviewStreamInput L63-112 · PreviewStreamDownload L114-119 · PreviewStreamFileChooser L121-127 · uploadPreviewStreamFiles L142-154 · previewStreamDownloadUrl L156-169 · PreviewStreamSelectMenu L170-178 · PreviewStreamProbe L190-194 · PreviewStreamPointer L196-201 · previewStreamModifiers L203-212 · PreviewStreamTarget L214-225 · PreviewStreamEvents L227-246 · PreviewStreamClient L248-257 · createPreviewStreamClient L262-530 · PreviewFramePainter L532-537 · createPreviewFramePainter L538-581 · previewStreamHostSetupMessage L596-610
+- `serverBrowserStream.ts` (613) — oxlint-disable effecttsgo/global-timers, effecttsgo/global-fetch -- This browser and WebView transport runs wi
+  PREVIEW_STREAM_BASE_PATH L12 · PreviewStreamViewport L14-17 · PreviewStreamMouseButton L19 · PreviewStreamControl L21-32 · previewStreamControlLabel L34-48 · PreviewStreamInput L63-114 · PreviewStreamDownload L116-121 · PreviewStreamFileChooser L123-129 · uploadPreviewStreamFiles L144-156 · previewStreamDownloadUrl L158-171 · PreviewStreamSelectMenu L172-180 · PreviewStreamProbe L192-196 · PreviewStreamPointer L198-203 · previewStreamModifiers L205-214 · PreviewStreamTarget L216-227 · PreviewStreamEvents L229-248 · PreviewStreamClient L250-259 · createPreviewStreamClient L264-532 · PreviewFramePainter L534-539 · createPreviewFramePainter L540-583 · previewStreamHostSetupMessage L598-612

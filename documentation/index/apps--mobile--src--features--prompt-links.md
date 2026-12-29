@@ -6,14 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/prompt-links/
-- `newTaskPromptLink.ts` (454)
-  LinkedDraftRequest L67-75 · takeNewTaskPromptLink L98-113 · resolvePendingNewTaskPromptLink L114-130 · dropPendingLink L132-138 · dispatchFromNewTask L139-148 · runQuery L150-155 · writeDraft L157-170 · openThread L172-188 · findServerPullRequestThread L189-224 · openProjectDraft L226-296 · openScratchDraft L298-340 · cloneRepository L342-382 · resolveLink L384-453
+- `newTaskPromptLink.ts` (455)
+  LinkedDraftRequest L68-76 · takeNewTaskPromptLink L99-114 · resolvePendingNewTaskPromptLink L115-131 · dropPendingLink L133-139 · dispatchFromNewTask L140-149 · runQuery L151-156 · writeDraft L158-171 · openThread L173-189 · findServerPullRequestThread L190-225 · openProjectDraft L227-297 · openScratchDraft L299-341 · cloneRepository L343-383 · resolveLink L385-454
 - `prompt-link-actions.ts` (60)
   showPromptLinkNotice L14-16 · replaceDraftWithPrompt L18-21 · applyLinkedPromptToThreadDraft L23-52 · copyPromptLink L54-59
 - `prompt-link-model.test.ts` (59)
 - `prompt-link-model.ts` (107)
   RouteParams L7 · promptLinkSearchFromParams L9-20 · withoutPromptLinkParams L22-28 · promptLinkNotice L30-57 · linkedThreadDraftAction L59-67 · promptLinkScratchEnvironmentId L69-78 · latestThreadEnvironmentIds L80-98 · stepPendingPromptLink L99-106
-- `threadPromptLink.test.ts` (94)
-  setup L52-59 · linkedState L63-65 · stack L67-76
-- `threadPromptLink.ts` (125)
-  PendingThreadLink L20 · firstString L22-25 · takeThreadPromptLink L37-72 · resolvePendingThreadPromptLink L73-110 · detailLoaded L112-116 · dropPendingLink L118-124
+- `threadPromptLink.test.ts` (95)
+  setup L53-60 · linkedState L64-66 · stack L68-77
+- `threadPromptLink.ts` (126)
+  PendingThreadLink L21 · firstString L23-26 · takeThreadPromptLink L38-73 · resolvePendingThreadPromptLink L74-111 · detailLoaded L113-117 · dropPendingLink L119-125

@@ -15,3 +15,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `providerEnv.ts` (28) — Agent shells carry real provider credentials (CLIProxy sets ANTHROPIC_AUTH_TOKEN and
 - `symlinks.ts` (22) — oxlint-disable effecttsgo/node-builtin-import -- one synchronous probe at module load, outside any Effect runt
   symlinksSupported L7-21
+- `workerLimit.ts` (9) — Vitest starts a worker per core; on 32 cores that uses ~2.5x the RAM of 8 workers and more CPU,
+  testWorkerLimit L7-8

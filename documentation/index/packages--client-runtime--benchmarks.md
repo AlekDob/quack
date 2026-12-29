@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/benchmarks/
-- `reactivityAndCache.test.ts` (636)
-  ClientEfficiencyMetric L46-52 · renderMarkdownReport L82-97
+- `reactivityAndCache.test.ts` (640)
+  ClientEfficiencyMetric L50-56 · renderMarkdownReport L86-101
 - `routingAndFailover.test.ts` (834)
   RoutingBenchmarkMetric L10-16 · formatValue L38-40 · renderMarkdownReport L42-60
-- `wireEfficiency.test.ts` (1222) — oxlint-disable effecttsgo/node-builtin-import -- Writes optional benchmark reports and JSON artifacts in Node.
-  ClientWireEfficiencyMetric L75-81 · ClientWireEfficiencyResult L83-86 · utf8Bytes L148-150 · formatMetricValue L152-157 · formatClientWireReportMarkdown L159-174 · emitClientWireReport L176-191 · makeRichCommandProjection L423-608
+- `wireEfficiency.test.ts` (1230) — oxlint-disable effecttsgo/node-builtin-import -- Writes optional benchmark reports and JSON artifacts in Node.
+  ClientWireEfficiencyMetric L83-89 · ClientWireEfficiencyResult L91-94 · utf8Bytes L156-158 · formatMetricValue L160-165 · formatClientWireReportMarkdown L167-182 · emitClientWireReport L184-199 · makeRichCommandProjection L431-616

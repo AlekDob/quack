@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/diagnostics/
-- `SettingsDiagnosticsRouteScreen.tsx` (265)
-  CrashLogState L38-41 · CrashLogReadError L43-51 · useCrashLogState L73-76 · appIdentity L78-85 · SettingsDiagnosticsRouteScreen L87-160 · CrashReportsSetting L162-211 · ConnectionTracesSetting L213-225 · EmptyState L227-245 · CrashRow L247-264
+- `SettingsDiagnosticsRouteScreen.tsx` (266)
+  CrashLogState L39-42 · CrashLogReadError L44-52 · useCrashLogState L74-77 · appIdentity L79-86 · SettingsDiagnosticsRouteScreen L88-161 · CrashReportsSetting L163-212 · ConnectionTracesSetting L214-226 · EmptyState L228-246 · CrashRow L248-265
 - `crash-log-model.ts` (107)
   UpdatesLogEntryLike L1-7 · StartupCrashRecord L9-16 · parseStartupCrashRecords L28-67 · androidCrashRecord L69-83 · compactFrame L85-91 · formatStartupCrashReport L93-106

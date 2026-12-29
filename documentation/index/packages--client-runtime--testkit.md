@@ -6,38 +6,38 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/testkit/
-- `FakeHost.ts` (1109)
-  FakeHostNetworkError L26-31 · SocketEventType L33 · FakeSocketEvent L35-40 · SocketListener L42 · FakeRpcRequestFrame L52 · FakeRpcAckFrame L57 · FakeWebSocket L78-220 · RecordedHostHttpRequest L222-230 · HostHttpHandler L232-238 · HostRpcHandler L240-245 · HostEndpointBehavior L247-270 · FakeHostOptions L286-306 · FakeSessionOverride L308-314 · FakeHost L316-395 · makeDefaultServerConfig L413-439 · makeFakeHost L499-1108
-- `FakePlatform.ts` (776)
-  InMemoryStorageLayer L47-55 · InMemoryStorage L57-129 · makeInMemoryStorage L136-533 · FakePlatform L535-585 · layerDeterministicRandom L586-589 · makeFakePlatform L591-775
-- `FakeRelay.ts` (356)
-  TEST_RELAY_URL L35 · RecordedDpopProof L37-42 · FakeDpopSigner L44-48 · makeFakeDpopSigner L50-72 · LinkedRelayEnvironment L74-92 · FakeRelay L94-122 · makeFakeRelay L162-355
+- `FakeHost.ts` (1110)
+  FakeHostNetworkError L27-32 · SocketEventType L34 · FakeSocketEvent L36-41 · SocketListener L43 · FakeRpcRequestFrame L53 · FakeRpcAckFrame L58 · FakeWebSocket L79-221 · RecordedHostHttpRequest L223-231 · HostHttpHandler L233-239 · HostRpcHandler L241-246 · HostEndpointBehavior L248-271 · FakeHostOptions L287-307 · FakeSessionOverride L309-315 · FakeHost L317-396 · makeDefaultServerConfig L414-440 · makeFakeHost L500-1109
+- `FakePlatform.ts` (783)
+  InMemoryStorageLayer L46-54 · InMemoryStorage L56-128 · makeInMemoryStorage L135-539 · FakePlatform L541-591 · layerDeterministicRandom L592-595 · makeFakePlatform L597-782
+- `FakeRelay.ts` (357)
+  TEST_RELAY_URL L36 · RecordedDpopProof L38-43 · FakeDpopSigner L45-49 · makeFakeDpopSigner L51-73 · LinkedRelayEnvironment L75-93 · FakeRelay L95-123 · makeFakeRelay L163-356
 
 ## packages/client-runtime/testkit/story/
-- `Actors.ts` (416)
-  doStep L55-64 · expectStep L66-75 · Host L77-155 · Relay L157-210 · Network L212-224 · Client L226-415
+- `Actors.ts` (414)
+  doStep L53-62 · expectStep L64-73 · Host L75-153 · Relay L155-208 · Network L210-222 · Client L224-413
 - `Auth.ts` (641)
   CountSnapshot L25-32 · FailureExpectation L34-39 · AuthorizeOptions L41-66 · Auth L147-640
-- `Commands.ts` (705)
-  ProjectFileRef L58 · SessionUpdate L59 · SessionOptions L60-63 · SessionGate L64-68 · PeerLinksHost L69-73 · ProjectFilesHost L74-79 · RuntimeBundle L94 · CommandsState L111 · CommandsContext L112 · StepFn L113-116 · Commands L231-704
-- `Connection.ts` (734)
-  DiscoveryPayload L44-47 · OAuthTokenBehavior L49-52 · HostConnectionContext L54-62 · Connection L97-733
+- `Commands.ts` (710)
+  ProjectFileRef L63 · SessionUpdate L64 · SessionOptions L65-68 · SessionGate L69-73 · PeerLinksHost L74-78 · ProjectFilesHost L79-84 · RuntimeBundle L99 · CommandsState L116 · CommandsContext L117 · StepFn L118-121 · Commands L236-709
+- `Connection.ts` (735)
+  DiscoveryPayload L45-48 · OAuthTokenBehavior L50-53 · HostConnectionContext L55-63 · Connection L98-734
 - `HttpAuth.ts` (994)
   LoaderKind L123-129 · CallKind L130-135 · RuntimeAuthInput L136-140 · LoaderDef L141-155 · EndpointResponseMode L206-220 · FetchOptions L222-230 · TokenExchangeArg L231-233 · RelayConnectFaultArg L234-237 · ObservedFetchCall L238-241 · CallStarts L242-247 · RecordedCall L269 · PendingCall L270-274 · RequestGate L276-279 · HttpAuthContext L291 · StepFn L292-295 · ExpectLastCallOptions L539-558 · HttpAuth L560-993
-- `Onboarding.ts` (499)
-  Onboarding L67-498
-- `PullRequests.ts` (1852)
-  HostSimConfig L350 · HostSimOptions L351-357 · HostGateName L372 · ScalarCountKey L384 · HostSim L412 · PullRequestAtoms L413-415 · IssueAtoms L416 · RunActionInput L417 · SetLabelsInput L418 · IssueLinkedThreadsInput L419 · RoutedInputs L421-426 · MutationInputs L427-431 · MountedAtomEntry L433-438 · ClientSession L519 · StoryTrace L538 · RefAtomKind L1000-1007 · MountAtomSpec L1009-1035 · PullRequests L1113-1851
-- `Rpc.ts` (1161)
-  ActivityDeliveryMode L122-128 · ActivityDeliveryRecord L130-135 · SubscribeServerConfigOptions L137 · ServerConfigStreamError L138-140 · DurableConfigRef L141 · ProbeError L142 · RawStreamRequest L144-162 · ConfigFrameAction L164-173 · ActiveStreamHandle L175-181 · RpcBoxContext L183-197 · ActivityStoryContext L199-213 · Rpc L391-1160
-- `Runner.ts` (787)
-  ClientStoryStepError L24-77 · HostRef L79-83 · ClientStoryOptions L85-99 · StoryRuntimeServices L101-122 · ClientStateServices L123 · ClientStoryState L125-167 · StoryStep L169-172 · Steps L174 · StoryRunner L176-178 · make L531-533 · advance L535-542 · settle L544-552 · atomRegistry L554-558 · awaitAtom L560-573 · awaitAtomSettled L575-579 · awaitAtomSuccess L581-593 · awaitRef L595-605 · createStoryStore L607-622 · createHostStore L624-653 · makeAtomRuntime L655-670 · dropSocketsSafe L672-683 · reconnectHost L685-701 · RecordedRpcSubscription L703-712 · RpcStreamRecorder L714-719 · recordRpcStream L721-777 · useFakePollingTimers L778-786
-- `Server.ts` (1407)
-  ServerAtoms L85 · ServerAtomOptions L86-90 · UpdateLossMode L91-97 · ServerQueryKey L99-108 · ServerCommandKey L110 · ServerQueryInput L112 · ServerQueryValue L113-116 · ServerCommandInput L117-121 · ServerBootOptions L129-133 · ServerHostContext L135-167 · ServerStoryContext L169-176 · Server L395-1406
-- `Shell.ts` (1143)
-  RecordedShellSub L90 · RecordedHttpShellQuery L92-96 · HttpShellMode L98-109 · ShellOpenOptions L111-120 · TimelineEntry L122-125 · Gate L127-130 · ShellStateExpectation L132-149 · ShellBoxContext L173 · Shell L428-1142
+- `Onboarding.ts` (500)
+  Onboarding L68-499
+- `PullRequests.ts` (1853)
+  HostSimConfig L351 · HostSimOptions L352-358 · HostGateName L373 · ScalarCountKey L385 · HostSim L413 · PullRequestAtoms L414-416 · IssueAtoms L417 · RunActionInput L418 · SetLabelsInput L419 · IssueLinkedThreadsInput L420 · RoutedInputs L422-427 · MutationInputs L428-432 · MountedAtomEntry L434-439 · ClientSession L520 · StoryTrace L539 · RefAtomKind L1001-1008 · MountAtomSpec L1010-1036 · PullRequests L1114-1852
+- `Rpc.ts` (1160)
+  ActivityDeliveryMode L121-127 · ActivityDeliveryRecord L129-134 · SubscribeServerConfigOptions L136 · ServerConfigStreamError L137-139 · DurableConfigRef L140 · ProbeError L141 · RawStreamRequest L143-161 · ConfigFrameAction L163-172 · ActiveStreamHandle L174-180 · RpcBoxContext L182-196 · ActivityStoryContext L198-212 · Rpc L390-1159
+- `Runner.ts` (791)
+  ClientStoryStepError L28-81 · HostRef L83-87 · ClientStoryOptions L89-103 · StoryRuntimeServices L105-126 · ClientStateServices L127 · ClientStoryState L129-171 · StoryStep L173-176 · Steps L178 · StoryRunner L180-182 · make L535-537 · advance L539-546 · settle L548-556 · atomRegistry L558-562 · awaitAtom L564-577 · awaitAtomSettled L579-583 · awaitAtomSuccess L585-597 · awaitRef L599-609 · createStoryStore L611-626 · createHostStore L628-657 · makeAtomRuntime L659-674 · dropSocketsSafe L676-687 · reconnectHost L689-705 · RecordedRpcSubscription L707-716 · RpcStreamRecorder L718-723 · recordRpcStream L725-781 · useFakePollingTimers L782-790
+- `Server.ts` (1441)
+  ServerAtoms L90 · ServerAtomOptions L91-95 · UpdateLossMode L96-102 · ServerQueryKey L104-113 · ServerCommandKey L115 · ServerQueryInput L117 · ServerQueryValue L118-121 · ServerCommandInput L122-126 · ServerBootOptions L134-138 · ServerHostContext L140-172 · ServerStoryContext L174-181 · Server L400-1440
+- `Shell.ts` (1146)
+  RecordedShellSub L88 · RecordedHttpShellQuery L90-94 · HttpShellMode L96-107 · ShellOpenOptions L109-118 · TimelineEntry L120-123 · Gate L125-128 · ShellStateExpectation L130-147 · ShellBoxContext L171 · Shell L426-1145
 - `Story.ts` (14)
-- `Thread.ts` (1145)
-  ThreadSub L77 · LoadEarlierResult L78 · GateOpts L79 · HistoryPageInput L81-89 · BoundedResponseSpec L91-101 · HistoryResponseSpec L103-105 · ThreadOpenOptions L107-120 · ThreadExpectSpec L122-139 · ThreadHostExpectSpec L141-155 · PendingHistoryLoad L157-162 · ThreadBoxContext L199 · baseTurnItem L395-417 · projectRows L419-430 · makeWorkItem L432-454 · makeTurnMessage L456-491 · Thread L493-1144
+- `Thread.ts` (1147)
+  ThreadSub L79 · LoadEarlierResult L80 · GateOpts L81 · HistoryPageInput L83-91 · BoundedResponseSpec L93-103 · HistoryResponseSpec L105-107 · ThreadOpenOptions L109-122 · ThreadExpectSpec L124-141 · ThreadHostExpectSpec L143-157 · PendingHistoryLoad L159-164 · ThreadBoxContext L201 · baseTurnItem L397-419 · projectRows L421-432 · makeWorkItem L434-456 · makeTurnMessage L458-493 · Thread L495-1146
 - `Vcs.ts` (1072)
   RemoteStatusInput L138-142 · StatusChannel L154 · StackedActionOutcome L163-169 · VcsOpenOptions L171-186 · VcsCommandInputMap L188-197 · VcsAtoms L199 · RefreshStatusInput L200 · VcsBoxContext L262 · Vcs L333-1071

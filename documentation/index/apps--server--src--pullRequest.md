@@ -9,40 +9,40 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PullRequestProviderRegistry.ts` (41)
   PullRequestProviderRegistry L9-15 · fromProviders L17-27 · make L28-36 · layer L38-40
 - `PullRequestReadCache.test.ts` (285)
-- `PullRequestReadCache.ts` (279)
-  ReadError L39 · Read L46-75 · PullRequestReadCache L77-87 · make L89-221 · layer L250-278
-- `PullRequestReviewGuideService.test.ts` (605)
-- `PullRequestReviewGuideService.ts` (617)
-  PullRequestReviewGuideService L62-75 · layer L616
-- `PullRequestService.test.ts` (4447)
-  project L40-73 · changeRequest L75-93 · hostedChangeRequest L95-208 · unusable L210-217 · makeService L240-387 · batchedChangeRequest L389-2614
-- `PullRequestService.ts` (5341)
-  PullRequestMergeEvent L120-122 · PullRequestReading L124-127 · supersedesReading L129-136 · PullRequestError L184 · CredentialRef L192 · PullRequestService L194-363 · SupportedProject L396-411 · IndexedProjectRepo L413-418 · WorkspaceProjects L420-434 · RepositoryBatch L440-446 · ListCursor L448-450 · parseListCursor L455-465 · listCursorKey L467-469 · splitRepositoryKey L471-475 · azureLegacyHost L477-483 · nextListCursor L484-501 · listCursorAt L503-516 · isProviderUnusable L518-520 · UnavailableRequirementOf L522-524 · unavailableRequirement L526-534 · repositoryReadError L536-546 · providerDetail L548-559 · mayHaveWritten L560-565 · toPullRequestErrorWith L583-603 · withRateLimitBackoff L605-825 · rankFilterOptions L839-881 · httpRemoteHost L887-898 · isHeadSha L899-904 · layer L5340
-- `PullRequestWatchService.test.ts` (434)
-  makeProject L37-59 · makeThread L61-94 · makeLink L96-125 · HarnessOptions L127-133
-- `PullRequestWatchService.ts` (273)
-  PullRequestWatchFailedError L32-39 · PullRequestWatchFromSubagentError L41-48 · PullRequestWatchThreadNotFoundError L50-57 · PullRequestWatchService L59-85 · layer L272
-- `http.test.ts` (128)
-  PullRequestTestApi L26-28
-- `http.ts` (25) — Large patches benefit from HTTP compression and flow control.
-  layer L10-24
-- `linkedThreads.test.ts` (307)
-- `linkedThreads.ts` (149)
-  listLinkedPullRequestThreads L24-85 · linkedKeys L86-92 · linkedThreadsView L94-114 · makeLinkedThreadsChangeDetector L115-148
+- `PullRequestReadCache.ts` (282)
+  ReadError L42 · Read L49-78 · PullRequestReadCache L80-90 · make L92-224 · layer L253-281
+- `PullRequestReviewGuideService.test.ts` (602)
+- `PullRequestReviewGuideService.ts` (627)
+  PullRequestReviewGuideService L64-77 · layer L626
+- `PullRequestService.test.ts` (4577)
+  project L43-76 · changeRequest L78-96 · hostedChangeRequest L98-211 · unusable L213-220 · makeService L243-390 · batchedChangeRequest L392-2744
+- `PullRequestService.ts` (5434)
+  PullRequestMergeEvent L124-126 · PullRequestReading L128-131 · supersedesReading L133-140 · PullRequestError L188 · CredentialRef L197 · PullRequestService L199-391 · SupportedProject L424-439 · IndexedProjectRepo L441-446 · WorkspaceProjects L448-462 · RepositoryBatch L468-476 · ListCursor L478-480 · parseListCursor L485-495 · listCursorKey L497-499 · splitRepositoryKey L501-505 · azureLegacyHost L507-513 · nextListCursor L514-532 · listCursorAt L534-547 · isProviderUnusable L549-551 · UnavailableRequirementOf L553-555 · unavailableRequirement L557-567 · repositoryReadError L569-582 · providerDetail L584-595 · mayHaveWritten L596-601 · toPullRequestErrorWith L619-639 · withRateLimitBackoff L641-862 · rankFilterOptions L876-918 · httpRemoteHost L924-935 · isHeadSha L936-941 · layer L5433
+- `PullRequestWatchService.test.ts` (464)
+  makeProject L35-57 · makeThread L59-92 · makeLink L94-123 · HarnessOptions L125-131
+- `PullRequestWatchService.ts` (286)
+  PullRequestWatchFailedError L34-41 · PullRequestWatchFromSubagentError L43-50 · PullRequestWatchThreadNotFoundError L52-59 · PullRequestWatchService L61-89 · layer L285
+- `http.test.ts` (127)
+  PullRequestTestApi L25-27
+- `http.ts` (26) — Large patches benefit from HTTP compression and flow control.
+  layer L11-25
+- `linkedThreads.test.ts` (306)
+- `linkedThreads.ts` (151)
+  listLinkedPullRequestThreads L26-87 · linkedKeys L88-94 · linkedThreadsView L96-116 · makeLinkedThreadsChangeDetector L117-150
 - `pullRequestChangeBreakdown.ts` (9)
   toChangeBreakdown L5-8
 - `pullRequestReviewGuideInput.ts` (49)
   oneLine L11-19 · settledReviewSummary L21-33 · reviewGuideInputFromPullRequest L35-48
 - `pullRequestReviewGuideNormalize.test.ts` (140)
-- `pullRequestReviewGuideNormalize.ts` (193)
-  LineRange L7-10 · FileHunks L12-15 · ReviewGuideChange L17-20 · HUNK_HEADER L22 · headerPath L33-39 · parseReviewGuideChange L43-74 · clampExcerpt L76-90 · mergeExcerpts L92-123 · normalizeReviewGuide L127-192
+- `pullRequestReviewGuideNormalize.ts` (196)
+  LineRange L10-13 · FileHunks L15-18 · ReviewGuideChange L20-23 · HUNK_HEADER L25 · headerPath L36-42 · parseReviewGuideChange L46-77 · clampExcerpt L79-93 · mergeExcerpts L95-126 · normalizeReviewGuide L130-195
 - `pullRequestReviewPosition.test.ts` (122)
 - `pullRequestReviewPosition.ts` (92) — `new` numbers a line in the PR's head, `old` in its base.
   ReviewLineSide L6 · ReviewPatchPosition L8-12 · ReviewTarget L14-19 · Lines L21-23 · reviewPositionsInPatch L24-91
-- `pullRequestSyncKey.test.ts` (44)
-- `pullRequestSyncKey.ts` (104) — Azure serves one organization as `dev.azure.com/{org}/...` and `{org}.visualstudio.com/...`; a
-  isProjectHost L15-24 · pullRequestSyncKey L26-66 · ownPullRequestRepositories L67-103
-- `pullRequestTarget.ts` (186)
-  PullRequestTarget L10-15 · PullRequestUrlInvalidError L17-24 · PullRequestTargetIncompleteError L26-33 · PullRequestHostRequiredError L35-42 · PullRequestUrlUnavailableError L44-51 · PullRequestRepositoryInvalidError L53-60 · PullRequestTargetError L62-67 · ResolvedTarget L69-74 · projectHostAndProvider L76-89 · hasKnownForge L90-94 · resolveTarget L96-185
+- `pullRequestSyncKey.test.ts` (46)
+- `pullRequestSyncKey.ts` (102) — Azure serves one organization as `dev.azure.com/{org}/...` and `{org}.visualstudio.com/...`; a
+  isProjectHost L13-22 · pullRequestSyncKey L24-64 · ownPullRequestRepositories L65-101
+- `pullRequestTarget.ts` (270)
+  PullRequestTarget L16-21 · PullRequestUrlInvalidError L23-30 · PullRequestTargetIncompleteError L32-39 · PullRequestBranchHasNoneError L41-48 · PullRequestHostRequiredError L50-57 · PullRequestUrlUnavailableError L59-66 · PullRequestRepositoryInvalidError L68-75 · PullRequestTargetError L77-82 · ResolvedTarget L84-89 · projectHostAndProvider L91-104 · hasKnownForge L105-109 · resolveTarget L111-226 · namesPullRequest L227-233 · resolveBranchTarget L234-269
 - `pullRequestViewedFiles.ts` (367)
   FileRevisionsDependencies L30-37 · Dependencies L173-184 · make L185-366

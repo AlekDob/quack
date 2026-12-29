@@ -65,7 +65,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `_chat.settings.projects.tsx` (7)
   Route L4-6
 - `_chat.settings.providers.tsx` (66)
-  SettingsProvidersRoute L17-51 · Route L53-65
+  SettingsProvidersRoute L18-51 · Route L53-65
 - `_chat.settings.scheduled-tasks.tsx` (15)
   SettingsScheduledTasksRoute L6-9 · Route L11-14
 - `_chat.settings.secrets.tsx` (20) — Only redirect once every environment reported flags; one may enable them after another loads.
@@ -108,5 +108,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L3-17
 - `threads.$environmentId.$threadId.tsx` (10) — A copied thread link. On the hosted app its chooser shows first; this opens the thread after it.
   Route L4-9
-- `welcome.tsx` (105)
-  Route L27-39 · WelcomeRouteView L41-104
+- `welcome.tsx` (106)
+  Route L28-40 · WelcomeRouteView L42-105
+- `wrapped.tsx` (10)
+  Route L6-9

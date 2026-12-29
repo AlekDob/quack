@@ -11,8 +11,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `build-target-arch.ts` (58)
   BuildArch L6 · BuildPlatform L7 · PlatformConfig L9-11 · normalizeWindowsArch L18-24 · getDefaultBuildArch L47-57
 - `cached-tests.test.ts` (106) — oxlint-disable effecttsgo/node-builtin-import -- verifies native task caching in isolated subprocesses.
-- `cached-tests.ts` (196) — oxlint-disable effecttsgo/node-builtin-import -- Vite loads this before dependency installation and service in
-  CachedTestTask L6-17 · TaskRunSummary L19-29 · cachedTestInclude L33-50 · readRunSummary L54-70 · matchesTestPath L72-79 · cachedTestTasks L84-195
+- `cached-tests.ts` (231) — oxlint-disable effecttsgo/node-builtin-import -- Vite loads this before dependency installation and service in
+  CachedTestTask L6-17 · TaskRunSummary L19-29 · cachedTestInclude L33-50 · readRunSummary L54-70 · matchesTestPath L72-79 · cachedTestTasks L119-230
 - `cli-assets.ts` (13) — oxlint-disable effecttsgo/node-builtin-import -- Build configs read this before any Effect runtime.
   cliAssets L6-12
 - `cli-executable-imports.ts` (37) — Node single-executable imports resolve only builtins; use createRequire for file-backed external packages.
@@ -55,8 +55,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `resolve-catalog.ts` (48)
   CatalogDependencyResolutionError L3-15 · resolveCatalogDependencies L17-47
 - `server-compile-cache.test.ts` (266) — oxlint-disable effecttsgo/node-builtin-import -- builds temp bundle layouts and spawns node to exercise the re
-- `server-compile-cache.ts` (187) — oxlint-disable t3code/no-global-process-runtime -- Runs in the packaged engine before an Effect runtime exists
-  runtimeIdentity L11-21 · cacheKey L22-25 · seedPreparedCache L27-73 · enablePreparedServerCache L75-144 · generatePreparedServerCache L146-186
+- `server-compile-cache.ts` (185) — oxlint-disable t3code/no-global-process-runtime -- Runs in the packaged engine before an Effect runtime exists
+  runtimeIdentity L11-21 · cacheKey L22-25 · seedPreparedCache L27-73 · enablePreparedServerCache L75-144 · generatePreparedServerCache L146-184
 - `sharded-tests.test.ts` (56) — oxlint-disable effecttsgo/node-builtin-import -- verifies Vitest discovery in a disposable project.
 - `sharded-tests.ts` (22) — oxlint-disable effecttsgo/node-builtin-import -- Vitest discovery runs outside the application runtime.
   shardedTestFiles L5-21
@@ -70,9 +70,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThirdPartyLicenseEntry L15-23 · ThirdPartyLicenseManifest L25-28 · ThirdPartyLicensePackageManifest L30-33 · ThirdPartyLicensesPluginOptions L35-39 · GeneratedNoticeConfigEntry L41-45 · PackageJson L47-66 · CustomNoticeConfigEntry L68-77 · PackageNoticeOverrideConfigEntry L79-87 · ThirdPartyLicensesConfig L89-92 · SpdxLicenseDetails L94-97 · CollectedPackage L99-103 · PackageCollection L105-107 · isNoticeTextFile L135-140 · asPath L142-144 · isRecord L146-148 · readRequiredString L150-156 · readOptionalString L158-169 · readOptionalStringArray L171-186 · decodeGeneratedNotice L188-197 · decodeGeneratedNotices L199-210 · decodeCustomNotices L212-248 · decodePackageOverrides L250-293 · readConfig L295-313 · spdxTemplatePath L315-322 · decodeSpdxLicenseDetails L324-334 · readSpdxLicense L336-348 · downloadSpdxLicense L350-362 · renderGeneratedNotice L364-381 · generatedNoticeText L383-399 · configuredGeneratedNotices L401-408 · +32 more
 - `update-manifest.ts` (278)
   UpdateManifestFile L1-5 · UpdateManifestScalar L7 · UpdateManifest L9-14 · MutableUpdateManifestFile L16-20 · stripSingleQuotes L22-27 · parseFileRecord L29-52 · parseScalarValue L54-65 · parseUpdateManifest L67-186 · mergeExtras L188-206 · mergeUpdateManifests L208-237 · quoteYamlString L239-241 · serializeScalarValue L243-248 · serializeUpdateManifest L250-277
-- `windows-jsign.test.ts` (146)
-  Reply L27-29 · stubJsign L30-60
-- `windows-jsign.ts` (123) — Azure Trusted Signing from a non-Windows host, for electron-builder's
-  JsignFailedError L23-33 · signWithJsign L56-114 · sign L116-122
+- `windows-jsign.test.ts` (147)
+  Reply L28-30 · stubJsign L31-61
+- `windows-jsign.ts` (160) — Azure Trusted Signing from a non-Windows host, for electron-builder's
+  JsignFailedError L26-36 · signWithJsign L60-130 · sign L141-151 · afterSign L153-159
 - `windows-tar.ts` (5)
   windowsSystemTar L1-4

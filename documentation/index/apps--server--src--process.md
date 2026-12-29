@@ -6,30 +6,34 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/process/
-- `NonBlockingSpawner.test.ts` (255)
-- `NonBlockingSpawner.ts` (265) — oxlint-disable effecttsgo/node-builtin-import -- execvp's X_OK test has no Effect FileSystem equivalent.
-  layer L264
+- `NonBlockingSpawner.test.ts` (501)
+- `NonBlockingSpawner.ts` (402) — oxlint-disable effecttsgo/node-builtin-import -- execvp's X_OK test has no Effect FileSystem equivalent.
+  AccessProbe L20-28 · InterruptiblePathChecks L29-32 · CheckResult L34 · PendingCheck L36-47 · layer L401
 - `ProcessLauncher.ts` (75) — Exposes the active Linux process-launcher helper PID so callers such as port discovery can
   ProcessLauncher L16-23 · layerServer L72-74
 - `SpawnWorker.test.ts` (208) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/process-env-in-effect -- fixtures need real temp pat
 - `SpawnWorker.ts` (489) — oxlint-disable effecttsgo/node-builtin-import -- worker threads and Node streams implement the platform spawne
   ToWorker L21-33 · SerializedError L35-38 · FromWorker L40-68 · WorkerChild L78-215 · SpawnWorker L217-370 · SpawnWorkerPool L372-446 · spawnPiped L451-467 · layer L469-480 · layerServer L481-488
-- `agentScope.test.ts` (534) — oxlint-disable effecttsgo/node-builtin-import -- fake systemd binaries live in a temp dir.
-  FakeUnit L25-30
-- `agentScope.ts` (722) — oxlint-disable effecttsgo/node-builtin-import -- unit names and RAM size come from the host.
-  ownedAgentSlice L34-37 · agentSliceMemoryLimits L46-51 · ScopeState L53-63 · classifyScope L64-85 · parseKeyValues L87-94 · parseCgroupCounter L96-102 · makeWindows L125-151 · make L153-716 · layer L718-721
-- `externalLauncher.test.ts` (1768)
-  MockSpawnResult L30-35 · makeMockDetachedHandle L37-66
-- `externalLauncher.ts` (1444)
-  EditorLaunch L54-61 · ProcessLaunch L63-68 · TargetPathAndPosition L70-76 · parseTargetPathAndPosition L135-146 · resolveCommandEditorArgs L148-201 · encodeUtf16LeBase64 L203-211 · escapePowerShellStringLiteral L213-216 · resolveWindowsRoot L218-220 · resolvePowerShellPath L222-224 · resolveWslPowerShellPath L226-230 · shouldUseWindowsHostFromWsl L233-244 · resolveWindowsBrowserLaunch L246-265 · hasGraphicalLinuxSession L267-271 · fileManagerCommandForPlatform L273-291 · wslUncFallbackPath L407-414 · resolveWslFileManagerPath L415-440 · buildBrowserLaunch L442-472 · ExternalLauncher L532-546 · windowsFolderClass L659-665 · buildFileManagerRevealPowerShellSource L666-671 · powerShellFileManagerLaunch L673-684 · normalizeWindowsFileManagerPath L686-688 · KoffiExternalLauncherModule L819 · WindowsRegistryStringResult L821-824 · WindowsNativeProbesService L826-832 · makeWindowsNativeProbes L841-942 · WindowsNativeProbes L949-954 · WindowsFolderHandlers L978 · make L1346-1441 · layer L1443
-- `launchedChild.ts` (171) — oxlint-disable effecttsgo/node-builtin-import -- the Claude SDK's spawn hook takes a ChildProcess-shaped objec
-  LaunchOptions L14-21 · Spawn L23-27 · spawnNative L29-32 · LaunchedChild L33-74 · makeLaunch L90-170
-- `macProcessEnvironment.ts` (80) — sys/sysctl.h
-  NativeBinding L17-36 · readMacProcessArguments L37-79
+- `WatchWorker.test.ts` (51)
+- `WatchWorker.ts` (253) — oxlint-disable effecttsgo/node-builtin-import -- worker threads and native watches implement the platform watc
+  ToWorker L23-30 · FromWorker L32-43 · Listener L45 · WorkerWatcher L47-77 · WatchWorker L79-158 · Watch L160-163 · layer L230-252
+- `agentScope.test.ts` (725) — oxlint-disable effecttsgo/node-builtin-import -- fake systemd binaries live in a temp dir.
+  FakeUnit L34-39
+- `agentScope.ts` (961) — oxlint-disable effecttsgo/node-builtin-import -- unit names and RAM size come from the host.
+  ownedAgentSlice L37-40 · agentSliceMemoryLimits L49-54 · ScopeState L56-66 · classifyScope L67-88 · parseKeyValues L90-97 · parseCgroupCounter L99-105 · makeWindows L132-161 · isMacApp L173-175 · MacProcessTable L177-179 · parseMacProcessTable L180-190 · macLineage L191-204 · macTreesStartedSince L205-216 · selectMacJobs L217-233 · make L354-955 · layer L957-960
+- `externalLauncher.test.ts` (1806)
+  MockSpawnResult L31-36 · makeMockDetachedHandle L38-67
+- `externalLauncher.ts` (1478)
+  EditorLaunch L55-62 · ProcessLaunch L64-69 · TargetPathAndPosition L71-77 · parseTargetPathAndPosition L136-147 · resolveCommandEditorArgs L149-202 · encodeUtf16LeBase64 L204-212 · escapePowerShellStringLiteral L214-217 · resolveWindowsRoot L219-221 · resolvePowerShellPath L223-225 · resolveWslPowerShellPath L227-231 · shouldUseWindowsHostFromWsl L234-245 · resolveWindowsBrowserLaunch L247-266 · hasGraphicalLinuxSession L268-272 · fileManagerCommandForPlatform L274-292 · wslUncFallbackPath L408-415 · resolveWslFileManagerPath L416-441 · buildBrowserLaunch L443-473 · ExternalLauncher L533-547 · windowsFolderClass L660-666 · buildFileManagerRevealPowerShellSource L667-672 · powerShellFileManagerLaunch L674-685 · normalizeWindowsFileManagerPath L687-689 · KoffiExternalLauncherModule L820 · WindowsRegistryStringResult L822-825 · WindowsNativeProbesService L827-833 · makeWindowsNativeProbes L842-943 · WindowsNativeProbes L950-955 · WindowsFolderHandlers L979 · make L1380-1475 · layer L1477
+- `launchedChild.ts` (189) — oxlint-disable effecttsgo/node-builtin-import -- the Claude SDK's spawn hook takes a ChildProcess-shaped objec
+  LaunchOptions L16-23 · Spawn L25-29 · spawnNative L31-34 · LaunchedChild L35-79 · makeLaunch L95-188
+- `macProcessEnvironment.ts` (120) — sys/sysctl.h
+  NativeBinding L17-30 · Binding L32-34 · readProcessArguments L35-76 · readMacProcessArguments L77-92 · parseMacProcessLaunch L93-107 · readMacProcessLaunches L108-119
 - `providerProcesses.test.ts` (202) — oxlint-disable effecttsgo/node-builtin-import -- real processes stand in for servers and CLIs.
 - `providerProcesses.ts` (153) — oxlint-disable effecttsgo/node-builtin-import -- the SDK's synchronous spawn callback must record ownership be
   ProviderProcesses L45-48 · layer L152
 - `spawn.raw.cjs` (115) — Wait on the owner compareExchange saw: an unlock after it changes the value, so no wakeup is lost.
+- `watch.raw.cjs` (49) — oxlint-disable-next-line unicorn/require-post-message-target-origin -- Node workers do not accept a target ori
 - `windowsJob.ts` (201) — A single-executable server resolves packages on disk only through `require`.
   WindowsKillJob L155-160 · windowsKillJob L162-200
 - `windowsProcessEnvironment.test.ts` (56) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real child process on Windows to verify native PEB r

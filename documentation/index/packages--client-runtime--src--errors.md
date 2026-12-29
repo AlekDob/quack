@@ -13,9 +13,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `index.ts` (7)
 - `network.ts` (9) — For a host that stopped answering on an open connection, so the network path was already working.
   NETWORK_BLOCKING_HINT L3-7 · UNRESPONSIVE_HOST_HINT L8
-- `orchestration.test.ts` (26)
-- `orchestration.ts` (25)
-  wasBootstrapThreadDeleted L10-14 · wasBootstrapThreadNotCreated L16-20 · wasLaunchThreadIdTaken L22-24
+- `orchestration.test.ts` (27)
+- `orchestration.ts` (23)
+  wasBootstrapThreadDeleted L8-12 · wasBootstrapThreadNotCreated L14-18 · wasLaunchThreadIdTaken L20-22
 - `safeLog.test.ts` (50)
 - `safeLog.ts` (110)
   SafeErrorLogAttributes L6-12 · readSafeLabel L14-16 · sanitizeStackUrl L18-31 · sanitizeStackFrame L33-35 · readSafeStack L37-48 · readErrorTag L50-59 · readTraceId L61-79 · safeErrorLogAttributes L81-109

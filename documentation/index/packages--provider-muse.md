@@ -9,34 +9,34 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `client.ts` (49)
   museClient L6-48
 - `server.ts` (3)
-- `settings.ts` (32) — Shared with the client settings form; keep schema code browser-safe.
-  MuseSettings L10-30 · MuseSettings L31
+- `settings.ts` (28) — Shared with the client settings form; keep schema code browser-safe.
+  MuseSettings L7-26 · MuseSettings L27
 - `testing.ts` (11)
 
 ## packages/provider-muse/src/server/
 - `MuseUsageHome.ts` (198)
   MuseUsageHome L29-39 · layer L197
-- `adapter.test.ts` (1245)
-- `adapter.ts` (2490)
-  MuseAdapterOptions L113-128 · ActiveTurn L130-147 · MuseRetryRow L149-156 · PendingRequest L158-169 · ChildContext L170-178 · makeMuseAdapter L202-2489
+- `adapter.test.ts` (1270)
+- `adapter.ts` (2519)
+  MuseAdapterOptions L109-124 · ActiveTurn L129-148 · MuseRetryRow L150-157 · PendingRequest L159-170 · ChildContext L171-179 · makeMuseAdapter L203-2518
 - `adapterContract.test.ts` (149)
 - `capabilities.ts` (108)
   makeMuseEnvironment L3-14 · MuseProviderCapabilities L16-107
-- `driver.test.ts` (220)
-  nativeHost L52-219
-- `driver.ts` (261)
-  MuseDriverEnv L54-63 · MuseDriver L65-260
-- `fakeMuseHost.ts` (291)
-  MUSE_DRIVER L23 · ENABLED_MUSE_SETTINGS L24 · MUSE_PLATFORM_LAYER L25 · MUSE_TEST_LAYER L26 · NativeMuseCall L28-32 · pendingPromise L34-42 · FakeMuseOptions L44-64 · FakeMuse L66 · makeFakeMuse L68-234 · openMuseHarness L236-290
+- `driver.test.ts` (217)
+  nativeHost L49-216
+- `driver.ts` (262)
+  MuseDriverEnv L55-64 · MuseDriver L66-261
+- `fakeMuseHost.ts` (287)
+  MUSE_DRIVER L19 · ENABLED_MUSE_SETTINGS L20 · MUSE_PLATFORM_LAYER L21 · MUSE_TEST_LAYER L22 · NativeMuseCall L24-28 · pendingPromise L30-38 · FakeMuseOptions L40-60 · FakeMuse L62 · makeFakeMuse L64-230 · openMuseHarness L232-286
 - `itemPresentation.test.ts` (87)
-- `itemPresentation.ts` (159)
-  Fields L25-28 · MuseToolPresentation L29-37 · museItemStatus L39-48 · isMuseCommand L50-52 · museToolPresentation L54-158
-- `maintenance.test.ts` (100)
-- `maintenance.ts` (151)
-  parseMuseVersion L26-28 · comparableMuseVersion L30-32 · compareMuseVersions L36-44 · museMaintenance L45-92 · shellQuote L94-96 · latestMuseVersion L98-123 · enrichMuseSnapshot L125-150
+- `itemPresentation.ts` (162)
+  Fields L28-31 · MuseToolPresentation L32-40 · museItemStatus L42-51 · isMuseCommand L53-55 · museToolPresentation L57-161
+- `maintenance.test.ts` (101)
+- `maintenance.ts` (152)
+  parseMuseVersion L27-29 · comparableMuseVersion L31-33 · compareMuseVersions L37-45 · museMaintenance L46-93 · shellQuote L95-97 · latestMuseVersion L99-124 · enrichMuseSnapshot L126-151
 - `modelCatalog.test.ts` (35)
-- `modelCatalog.ts` (172)
-  resolveMuseProbeTimeoutMs L20-29 · resolveMuseStartupTimeoutMs L31-34 · MuseReasoningEffort L36 · museModelCapabilities L72-104 · resolveMuseReasoningEffort L106-117 · MuseCatalogError L119-121 · discoverMuseModels L123-171
+- `modelCatalog.ts` (173)
+  resolveMuseProbeTimeoutMs L21-30 · resolveMuseStartupTimeoutMs L32-35 · MuseReasoningEffort L37 · museModelCapabilities L73-105 · resolveMuseReasoningEffort L107-118 · MuseCatalogError L120-122 · discoverMuseModels L124-172
 - `protocol.test.ts` (17)
 - `protocol.ts` (257)
   MuseItem L15-61 · MuseItem L62 · MuseSessionResult L64-84 · MuseTurnStartResult L85 · MuseApproval L87-115 · MuseApproval L116 · MuseUserInput L118-137 · MuseUserInput L138 · MuseTokenUsageEvent L140-144 · MuseContextUsage L145-148 · MuseTodoList L149-151 · MuseTurnCompleted L152-164 · LATEST_DATE_MS L165 · MuseSubscriptionUsage L171-183 · MuseSubscriptionUsage L184-185 · MuseRetryScheduled L186-196 · MuseCompactResult L197-200 · MuseItemEvent L202 · MuseDelta L203-207 · museApprovalDecision L209-233 · museApprovalChoices L234-248 · museApprovalOptions L250-256
@@ -47,13 +47,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `status.test.ts` (110)
 - `status.ts` (169)
   makePendingMuseProvider L41-60 · checkMuseProviderStatus L62-168
-- `textGeneration.test.ts` (199)
-  fixture L28-101
-- `textGeneration.ts` (409)
-  Operation L90 · MuseTurnFailure L91-97 · museFailureDetail L100-111 · generateMuseText L113-238 · makeMuseTextGeneration L240-408
+- `textGeneration.test.ts` (200)
+  fixture L29-102
+- `textGeneration.ts` (412)
+  Operation L90 · MuseTurnFailure L91-97 · museFailureDetail L100-111 · generateMuseText L113-238 · makeMuseTextGeneration L240-411
 - `usage.test.ts` (249)
 - `usage.ts` (150)
   parseRecord L52-92 · museUsageFormat L94-116 · museUsageReader L118-149
 - `usageLimits.test.ts` (38)
-- `usageLimits.ts` (66) — Muse's account-wide report as Limits windows, with its tier as the plan.
-  museUsageToLimits L10-36 · isMuseUsageLimitFailure L37-39 · museUsageLimitResetAt L45-65
+- `usageLimits.ts` (64) — Muse's account-wide report as Limits windows; tier is an opaque ID, not a plan name.
+  museUsageToLimits L10-34 · isMuseUsageLimitFailure L35-37 · museUsageLimitResetAt L43-63
+
+## packages/provider-muse/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

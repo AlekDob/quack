@@ -11,10 +11,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
 
 ## evals/mcp-tool-use/
-- `README.md` (440) — MCP tool use
-  Run L7-22 · Add a case L24-35 · Device manager cases L37-88 · Results L90-136 · Threads vs tasks cases L138-150 · Blocked question cases L152-164 · Provider-run subagent cases L166-181 · Native slot cases L183-196 · Secrets cases L198-278 · Results L280-297 · Browser routing cases L299-346 · File links cases L348-352 · Results L354-365 · PR tools vs raw CLIs L367-384 · Results L386-422 · Where T3's text lives L424-430 · Templates L432-439
-- `backgroundWait.ts` (160) — T3's real `t3_background_wait` handler and ThreadManagementService over a Claude session.
-  makeBackgroundWait L51-158 · BackgroundWait L159
+- `README.md` (454) — MCP tool use
+  Run L7-22 · Add a case L24-35 · Pull request diff cases L37-48 · Device manager cases L50-102 · Results L104-150 · Threads vs tasks cases L152-164 · Blocked question cases L166-178 · Provider-run subagent cases L180-195 · Native slot cases L197-210 · Secrets cases L212-292 · Results L294-311 · Browser routing cases L313-360 · File links cases L362-366 · Results L368-379 · PR tools vs raw CLIs L381-398 · Results L400-436 · Where T3's text lives L438-444 · Templates L446-453
+- `backgroundWait.ts` (173) — T3's real `t3_background_wait` handler and ThreadManagementService over a Claude session.
+  makeBackgroundWait L56-171 · BackgroundWait L172
 - `compare-arms.ts` (197) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console
   Usage L44 · Call L45 · Row L46-57 · Stats L108-119
 - `device-grading.ts` (1167)
@@ -25,10 +25,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `file-link-grading.test.ts` (49)
 - `file-link-grading.ts` (130)
   FileLinksExpect L21-26 · fileLinkPills L62-107 · gradeFileLinks L109-129
+- `pull-request-diffs.ts` (305) — Made-up acme pull requests for the diff cases, as file contents before and after. They are built
+  Files L6 · PullRequestFixture L7-15 · find$ L34-39 · list$ L41-47 · archive$ L49-64 · $ L68-101 · requestRefund L110-122 · RefundService L126-140 · Country L153-154 · shippingFee L156-161 · shippingFee L165-176 · Order L179 · amountDue L181-182 · taxFor L186-187 · total L196-207 · withRetry L213-225 · PULL_REQUEST_FIXTURES L243-304
+- `pull-request-machine.ts` (327) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, t3code/no-global-process-runtime -- r
+  MACHINE_CWD L16 · PullRequest L104 · PullRequestMachine L203 · codexCapped L207-213 · makePullRequestMachine L218-326
 - `regrade.ts` (62) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console
-- `run.test.ts` (918) — oxlint-disable effecttsgo/node-builtin-import -- reads the case ndjson files synchronously at module load
-- `run.ts` (3874) — oxlint-disable effecttsgo/node-builtin-import
-  Model L136-137 · PRICES L142-146 · PricedModel L147-148 · ShellModel L150 · EvalToolCallError L156-163 · Block L173 · ApiMessage L174 · ApiTool L175 · Usage L176 · Call L177-186 · SampleRun L187-199 · McpToolUseCall L231-233 · McpToolUseCase L383-460 · McpToolUseCase L461 · normalizeToolName L543-548 · normalizeToolInput L549-560 · savesPastedSecrets L623-630 · ARMS L643 · Arm L644 · t3SystemAppend L699-715 · t3SubagentContext L716-745 · buildBase L781-873 · Base L875-881 · ShellEntry L1031-1032 · Sample L1076-1115 · makeSample L1119-1181 · withDevices L1199-1215 · withBackgroundWait L1216-1231 · buildMessages L1281-1375 · t3Default L1524-1976 · +17 more
+- `run.test.ts` (933) — oxlint-disable effecttsgo/node-builtin-import -- reads the case ndjson files synchronously at module load
+- `run.ts` (4105) — oxlint-disable effecttsgo/node-builtin-import
+  Model L161-162 · PRICES L167-172 · PricedModel L173-174 · ShellModel L176 · EvalToolCallError L182-189 · Block L199 · ApiMessage L200 · ApiTool L201 · Usage L202 · Call L203-212 · SampleRun L213-225 · McpToolUseCall L257-259 · McpToolUseCase L417-494 · McpToolUseCase L495 · normalizeToolName L577-582 · normalizeToolInput L583-594 · savesPastedSecrets L657-664 · ARMS L677 · Arm L678 · t3SystemAppend L733-749 · t3SubagentContext L750-779 · buildBase L815-907 · Base L909-915 · ShellEntry L1065-1066 · Sample L1122-1163 · makeSample L1167-1229 · withDevices L1247-1263 · withBackgroundWait L1264-1282 · withPullRequestMachine L1283-1293 · DiffDesign L1295 · +19 more
 - `secret-grading.test.ts` (587)
   Run L88
 - `secret-grading.ts` (2288) — Secret handling checks. Values are fabricated fixtures, matched as exact bytes.
@@ -41,7 +45,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `grade.ts` (44)
   gradePrContent L3-8 · hasConventionalCommitPrefix L10-11 · gradeEmptyBodyPrContent L13-14 · gradePrAttribution L16-43
 - `run.test.ts` (82)
-- `run.ts` (286)
+- `run.ts` (287)
 
 ## evals/prompt-suggestions/
 - `README.md` (19) — Prompt suggestions
@@ -49,7 +53,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `cases.ts` (72) — A PR watcher reports checks for the previous head after the agent has pushed a fix.
   hasPassingMajority L29-31 · cases L33-71
 - `run.test.ts` (27)
-- `run.ts` (169)
+- `run.ts` (170)
 
 ## evals/shared/
 - `proxy.ts` (57) — Eval-only helper: it reads the local Codex config through python3 at startup.
@@ -63,8 +67,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `grade.ts` (52) — 1-based line range of the test whose title is `title`, up to the next test or describe.
   Comment L1 · testRange L6-16 · grade L23-51
 - `run.test.ts` (27)
-- `run.ts` (342) — An eval script, not server code: it shells out to git and reads files directly.
-  Row L279
+- `run.ts` (344) — An eval script, not server code: it shells out to git and reads files directly.
+  Row L281
 
 ## evals/thread-search/
 - `README.md` (22) — Thread search
@@ -72,17 +76,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `cases.ts` (246) — About what the command palette shows before it scrolls.
   VISIBLE_ROWS L2 · SearchThread L4-14 · SearchCase L16-31 · cases L45-245
 - `run.test.ts` (19) — Free and repeatable, so unlike the model evals every case runs in CI.
-- `run.ts` (94)
-  CasesFailed L30-36
+- `run.ts` (95)
+  CasesFailed L31-37
 - `search.ts` (387) — Runs one case through the real search: messages into the server's index, its search, then each
   PaletteItem L43-54 · PaletteSubmenu L56-90 · Surface L92-93 · SurfaceRows L94 · searchRows L198-363 · SurfaceResult L365-370 · grade L372-386
 
 ## evals/thread-titles/
 - `README.md` (21) — Thread titles
   Run L5-16 · Add a case L18-20
-- `cases.ts` (321)
-  threadTitleEvaluationCases L25-320
-- `run.ts` (174) — oxlint-disable effecttsgo/node-builtin-import
+- `cases.ts` (340)
+  threadTitleEvaluationCases L25-339
+- `run.ts` (177) — oxlint-disable effecttsgo/node-builtin-import
 
 ## evals/voice-cleanup/
 - `README.md` (16) — Dictation cleanup
@@ -90,17 +94,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   cases L2-56
 - `opencode.ts` (32)
   makeOpenCodeTextGeneration L10-31
-- `run.ts` (142)
+- `run.ts` (140)
 
 ## evals/workflow-authoring/
 - `README.md` (37) — Workflow authoring
   Run L12-29 · Add a case L31-36
 - `cases.ts` (271)
   cases L19-270
-- `grade.ts` (185) — Grades a workflow file the way the server would use it: loaded by the real loader, registered
-  AgentTurnInput L35-40 · World L41-59 · Case L61-75 · grade L183-184
+- `grade.ts` (187) — Grades a workflow file the way the server would use it: loaded by the real loader, registered
+  AgentTurnInput L36-41 · World L42-60 · Case L62-76 · grade L185-186
 - `run.test.ts` (38) — A test of an eval script, which works on plain file paths.
-- `run.ts` (181) — An eval script, not server code: it reads and writes files directly.
+- `run.ts` (183) — An eval script, not server code: it reads and writes files directly.
 
 ## evals/workflow-authoring/fixtures/
 - `globals.d.ts` (12) — What the server hands a workflow file as globals, for the fixtures here to be type-checked.

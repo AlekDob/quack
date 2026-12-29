@@ -15,10 +15,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `LocalPreviewRouteScreen.test.tsx` (59)
 - `LocalPreviewRouteScreen.tsx` (232)
   LocalPreviewRouteScreenProps L20-23 · LocalPreviewRouteScreen L25-39 · LocalPreviewScreen L40-201 · portOf L203-210 · hostOf L212-220 · forDevice L221-223 · normalizedOrNull L225-231
-- `PreviewStreamWebView.tsx` (677)
-  PreviewStreamRef L46-50 · PreviewPictureInPictureState L52-55 · NativeStreamBridge L57-72 · sendFilesToPage L74-108 · offerDownload L110-128 · PreviewStreamWebView L132-179 · AuthorizedPreviewStream L181-237 · PreviewStreamDocumentView L239-676
-- `ThreadBrowserFloat.tsx` (145)
-  ThreadBrowserFloat L22-79 · FloatingBrowserPlayer L81-144
+- `PreviewStreamWebView.tsx` (680)
+  PreviewStreamRef L47-51 · PreviewPictureInPictureState L53-56 · NativeStreamBridge L58-73 · sendFilesToPage L75-109 · offerDownload L111-129 · PreviewStreamWebView L133-180 · AuthorizedPreviewStream L182-238 · PreviewStreamDocumentView L240-679
+- `ThreadBrowserFloat.tsx` (146)
+  ThreadBrowserFloat L23-80 · FloatingBrowserPlayer L82-145
 - `TunnelWebView.tsx` (134)
   TunnelNavigation L14-22 · TunnelFailureCause L25 · TunnelWebViewRef L27-32 · TunnelWebView L60-133
 - `browser-preview-button.tsx` (49)
@@ -28,8 +28,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   latestBrowserTab L7-12 · browserTabUrl L14-16 · browserTabTitle L18-28 · loopbackUrlForDevice L29-42 · localPreviewUrlForDevice L43-52
 - `preview-stream-document.ts` (98)
   PreviewStreamConfiguration L10-23 · PreviewStreamMessage L25-47 · previewStreamDocument L49-89 · previewStreamMessage L91-97
-- `preview-stream.browser.ts` (718)
-  PresentationVideo L20-23 · WheelInput L25 · MouseInput L26 · Viewer L46-50 · stop L54-57 · command L59-61 · pictureInPicture L63-65 · start L67-717
+- `preview-stream.browser.ts` (723)
+  PresentationVideo L20-23 · WheelInput L25 · MouseInput L26 · Viewer L46-50 · stop L54-57 · command L59-61 · pictureInPicture L63-65 · start L67-722
 - `previewPromptText.ts` (17)
   Dialog L3 · previewPromptText L5-16
 - `useOpenLocalPreview.ts` (14) — Opens an environment's localhost page on this device: in the inspector pane where there is one.

@@ -20,16 +20,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `acp-sign-in-error-keeps-whole-characters.e2e.ts` (89) — The key emoji straddles the 500-unit limit on the agent's diagnostic.
 - `acp-title-uses-replacement-after-clear.e2e.ts` (117) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable.
 - `acp-titled-empty-choice-label.e2e.ts` (109) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local Replay recording.
-- `action-shortcut-error-retries-same-id.e2e.ts` (88) — <reference lib="dom" />
-  matchingActions L10-14
+- `action-shortcut-error-retries-same-id.e2e.ts` (89) — <reference lib="dom" />
+  matchingActions L11-15
 - `add-project-tab-reaches-submit.e2e.ts` (24)
 - `add-project-takes-the-draft.e2e.ts` (30) — The draft's project picker has no accessible name of its own.
 - `adding-folder-keeps-current-thread.e2e.ts` (108) — <reference lib="dom" />
-- `agent-browser-devtools-port-not-a-server.e2e.ts` (75) — Serves on the port its last argument ends in, and prints once it listens.
+- `agent-browser-devtools-port-not-a-server.e2e.ts` (76) — Serves on the port its last argument ends in, and prints once it listens.
 - `annotated-image-download-uses-new-format.e2e.ts` (77) — <reference lib="dom" />
 - `appearance-contrast-strengthens-pressed-toggle.e2e.ts` (47) — <reference lib="dom" />
 - `arabic-lines-in-markdown-fence-read-right-to-left.e2e.ts` (76) — <reference lib="dom" />
-- `archive-lists-thread-archived-elsewhere.e2e.ts` (113)
+- `archive-lists-thread-archived-elsewhere.e2e.ts` (115)
 - `archive-member-size-follows-app-language.e2e.ts` (31)
 - `attachment-paste-survives-thread-switch.e2e.ts` (103) — <reference lib="dom" />
 - `auto-machine-keeps-new-base.e2e.ts` (127)
@@ -61,7 +61,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `citation-skips-ambiguous-project-files.e2e.ts` (38)
 - `citation-skips-other-project-after-ambiguous-local-search.e2e.ts` (35)
 - `cited-file-tooltip-keeps-size-after-search.e2e.ts` (34)
-- `cleanup-retries-a-recovered-forge.e2e.ts` (151)
+- `cleanup-model-switch-uses-available-model.e2e.ts` (130) — A machine with Claude and no Codex. Codex stays enabled, as by default: once it is turned off,
+- `cleanup-retries-a-recovered-forge.e2e.ts` (152)
 - `cleanup-skips-dangling-log-symlink.e2e.ts` (74)
 - `cli-theme-publish-keeps-existing-directory.e2e.ts` (51) — <reference lib="dom" />
 - `clone-failure-after-dismissing-progress.e2e.ts` (114) — oxlint-disable-next-line effecttsgo/node-builtin-import -- The fixture holds Git's HTTP request open.
@@ -94,8 +95,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `create-mr-keeps-starting-branch.e2e.ts` (95)
 - `custom-model-edits-saved-before-echo-both-persist.e2e.ts` (160) — <reference lib="dom" />
   CodexInstance L15-17 · ConfigHold L19-29
-- `delete-keeps-new-worktree-owner.e2e.ts` (92)
-- `delete-keeps-worktree-of-archived-thread.e2e.ts` (122)
+- `delete-keeps-new-worktree-owner.e2e.ts` (93)
+- `delete-keeps-worktree-of-archived-thread.e2e.ts` (123)
 - `delete-worktree-of-bare-project.e2e.ts` (90)
 - `device-host-test-keeps-pending-status.e2e.ts` (98) — <reference lib="dom" />
 - `diagonal-hover-keeps-popups.e2e.ts` (92) — <reference lib="dom" />
@@ -116,6 +117,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   documentWithContents L7-109
 - `docx-follows-a-bookmark-chosen-during-layout.e2e.ts` (120) — <reference lib="dom" />
   documentWithContents L7-119
+- `dropped-remote-thread-stays-ahead-of-later-file.e2e.ts` (108) — <reference lib="dom" />
 - `edit-from-here-dialog-buttons-fit-in-portuguese.e2e.ts` (64) — <reference lib="dom" />
 - `edit-from-here-keeps-thread-mention.e2e.ts` (33)
 - `editing-default-shortcut-keeps-the-other.e2e.ts` (60)
@@ -132,8 +134,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `failed-pr-checkout-keeps-unsent-prompt.e2e.ts` (95) — <reference lib="dom" />
 - `feature-commit-keeps-its-starting-base.e2e.ts` (80)
 - `feature-commit-respects-running-checkout.e2e.ts` (70)
+- `file-comment-quote-keeps-typing-in-composer.e2e.ts` (57) — <reference lib="dom" />
 - `file-link-ignores-escaped-paragraph-break.e2e.ts` (51)
-- `file-picker-keeps-newer-file.e2e.ts` (145) — <reference lib="dom" />
+- `file-picker-keeps-newer-file.e2e.ts` (148) — <reference lib="dom" />
 - `find-reveals-clipped-table-cell.e2e.ts` (58) — <reference lib="dom" />
 - `finished-disconnect-keeps-current-thread.e2e.ts` (93) — <reference lib="dom" />
 - `finished-pr-checkout-keeps-new-dialog.e2e.ts` (135) — <reference lib="dom" />
@@ -147,8 +150,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `fork-title-follows-language.e2e.ts` (21)
 - `fork-title-regenerates-from-inherited-history.e2e.ts` (27) — Scenarios title with a Codex command that always fails, so reaching it is the fixed behavior;
 - `git-menu-branch-keeps-whole-characters.e2e.ts` (29) — The Git menu shows 12 units, "…" and the last 11; each emoji straddles one cut.
-- `github-closing-pr-after-first-page.e2e.ts` (225)
-  arg L53-59 · page L61-72 · startFixtureServer L103-224
+- `github-closing-pr-after-first-page.e2e.ts` (227)
+  arg L55-61 · page L63-74 · startFixtureServer L105-226
 - `handoff-picks-project-on-linked-machine.e2e.ts` (72)
 - `held-scheduled-occurrence.e2e.ts` (79)
 - `hermes-wrapper-keeps-background-reply.e2e.ts` (131) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable and its wake gate.
@@ -167,9 +170,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CompressionHold L7-23 · holdImageCompression L24-78 · pasteWideScreenshot L79-98 · finishImageCompression L99-114 · expectHeldImageCompressions L115-118 · finishNextImageCompression L119-134
 - `ime-typing-keeps-the-current-thread.e2e.ts` (62)
 - `indented-code-keeps-file-link-label-short.e2e.ts` (28)
-- `inside-repository-diff-opens-workspace-file.e2e.ts` (80)
+- `inside-repository-diff-opens-workspace-file.e2e.ts` (81)
 - `issue-and-pull-request-panel-shortcuts-respect-tab-menus.e2e.ts` (59) — <reference lib="dom" />
-- `issue-link-picker-explains-older-remote-thread.e2e.ts` (114)
+- `issue-link-picker-explains-older-remote-thread.e2e.ts` (115)
 - `issue-link-picker-finds-accented-thread.e2e.ts` (25)
 - `issue-link-picker-fixture.ts` (70) — <reference lib="dom" />
   stubIssueDetail L5-69
@@ -177,8 +180,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `issues-failed-next-page-waits-for-retry.e2e.ts` (154) — Stand in for the Azure CLI upstream: 60 open work items, so the list's first 50 have a next
 - `issues-failed-refresh-keeps-loaded-comments.e2e.ts` (156) — <reference lib="dom" />
 - `issues-invalid-host-keeps-page.e2e.ts` (12)
-- `issues-refresh-discards-pending-older-comments.e2e.ts` (176) — <reference lib="dom" />
-- `issues-refresh-ignores-stale-load-more.e2e.ts` (122) — <reference lib="dom" />
+- `issues-refresh-discards-pending-older-comments.e2e.ts` (181) — <reference lib="dom" />
+- `issues-refresh-ignores-stale-load-more.e2e.ts` (118) — <reference lib="dom" />
 - `issues-refresh-reads-new-azure-state.e2e.ts` (125) — Stand in for the Azure CLI upstream. The real tracker builds WIQL and decodes its rows.
 - `issues-retry-keeps-pending-environment.e2e.ts` (155) — <reference lib="dom" />
 - `issues-shortcut-toggles-right-panel.e2e.ts` (23)
@@ -193,12 +196,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `late-queued-edit-keeps-focus.e2e.ts` (112) — <reference lib="dom" />
 - `late-workflow-delete-keeps-current-file.e2e.ts` (125) — <reference lib="dom" />
 - `linear-settings-name-another-team.e2e.ts` (60) — oxlint-disable-next-line effecttsgo/node-builtin-import -- a fake Linear API for the server to call
-- `linked-items-unlink-keeps-scroll.e2e.ts` (118) — <reference lib="dom" />
-- `linked-pull-request-tab-shows-merged-state.e2e.ts` (181) — <reference lib="dom" />
+- `linked-items-unlink-keeps-scroll.e2e.ts` (119) — <reference lib="dom" />
+- `linked-pull-request-tab-shows-merged-state.e2e.ts` (176) — <reference lib="dom" />
 - `linked-thread-connects-before-fallback-timeout.e2e.ts` (85) — <reference lib="dom" />
 - `linked-thread-retry-reads-again.e2e.ts` (102) — <reference lib="dom" />
 - `live-thought-keeps-literal-double-asterisks.e2e.ts` (127) — oxlint-disable effecttsgo/node-builtin-import -- Seed a local recording for the dev Replay agent.
-- `long-pr-description-keeps-video-preview.e2e.ts` (116) — <reference lib="dom" />
+- `long-pr-description-keeps-video-preview.e2e.ts` (117) — <reference lib="dom" />
 - `long-search-keeps-whole-characters.e2e.ts` (37) — The emoji's two UTF-16 units straddle unit 200, where both pages cut the search.
 - `machine-switch-keeps-selected-models.e2e.ts` (89)
 - `machine-switch-reads-workspace-default.e2e.ts` (59)
@@ -257,7 +260,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `pending-terminal-input-follows-language-change.e2e.ts` (58)
 - `pi-catalog-gap-keeps-chosen-model.e2e.ts` (66) — oxlint-disable effecttsgo/node-builtin-import -- the scenario writes a fake Pi CLI and its settings.
 - `pr-checkout-keeps-moved-draft-branch.e2e.ts` (110) — <reference lib="dom" />
-- `pr-video-url-inside-inline-code.e2e.ts` (109) — <reference lib="dom" />
+- `pr-video-url-inside-inline-code.e2e.ts` (110) — <reference lib="dom" />
 - `pr-worktree-refresh-keeps-a-branch-switched-during-fetch.e2e.ts` (108)
 - `preview-copy-all.e2e.ts` (84) — <reference lib="dom" />
 - `project-action-draft-survives-failed-import.e2e.ts` (95) — <reference lib="dom" />
@@ -272,7 +275,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `pull-request-line-link-finishes-after-reconnect.e2e.ts` (225) — <reference lib="dom" />
 - `pull-request-search-keeps-whole-characters.e2e.ts` (31) — A space follows the kept text, and the emoji's two UTF-16 units straddle unit 48, where the shown search is cu
 - `pull-requests-continue-after-repository-error.e2e.ts` (98)
-- `pull-requests-keep-failed-continuation.e2e.ts` (159) — <reference lib="dom" />
+- `pull-requests-keep-failed-continuation.e2e.ts` (160) — <reference lib="dom" />
 - `queued-diff-comment-follows-quoted-line.e2e.ts` (81) — <reference lib="dom" />
 - `queued-edit-keeps-thread-mention.e2e.ts` (65)
 - `queued-edit-left-with-only-its-reply-stays-open.e2e.ts` (52) — The replay agent lists its recordings a moment after the server starts.
@@ -286,7 +289,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `quoted-thread-search-finds-decomposed-accent-inside-title-word.e2e.ts` (25)
 - `quoted-thread-search-finds-decomposed-accents.e2e.ts` (34)
 - `quoted-thread-search-finds-decomposed-acronym-title.e2e.ts` (26)
-- `read-unencoded-delegated-thread.e2e.ts` (94)
+- `read-unencoded-delegated-thread.e2e.ts` (97)
 - `reconnect-survives-config-stream-failing-while-interrupted.e2e.ts` (86)
   Fault L6-85
 - `rejected-theme-file-supersedes-earlier-read.e2e.ts` (65) — <reference lib="dom" />
@@ -304,6 +307,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReopenGate L6-103
 - `replay-turn-streams.e2e.ts` (27)
 - `repository-lookup-keeps-corrected-name.e2e.ts` (106) — <reference lib="dom" />
+- `restored-backup-drops-lost-turns.e2e.ts` (131)
 - `restored-settings-directory-stays-live.e2e.ts` (103)
 - `restored-theme-directory-stays-live.e2e.ts` (76)
 - `restored-worktree-keeps-push-remote-commits.e2e.ts` (123)
@@ -311,7 +315,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `restored-worktree-retries-interrupted-checkout-hook.e2e.ts` (149)
 - `restored-worktree-retries-interrupted-submodules.e2e.ts` (151)
 - `restored-worktree-setup-after-failed-hook.e2e.ts` (118)
-- `returning-to-diff-keeps-commit-repository.e2e.ts` (103)
+- `returning-to-diff-keeps-commit-repository.e2e.ts` (104)
 - `returning-to-draft-finds-new-tracked-repository.e2e.ts` (78) — <reference lib="dom" />
 - `review-comment-preserves-lines-across-hunks.e2e.ts` (77) — <reference lib="dom" />
 - `rtf-empty-page-break-group-keeps-paragraph.e2e.ts` (27)
@@ -327,16 +331,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `scheduled-worktree-keeps-many-tracked-repositories.e2e.ts` (77)
 - `scratch-folder-follows-language.e2e.ts` (91) — <reference lib="dom" />
 - `scroll-to-end-stays-with-its-thread.e2e.ts` (100) — <reference lib="dom" />
-- `second-server.ts` (87) — A second T3 server for scenarios that need another machine: its own T3 home, the replay
-  SECOND_HOME L17-20 · startSecondServer L72-86
-- `secret-check-keeps-new-attempt-pending.e2e.ts` (140) — <reference lib="dom" />
+- `second-server.ts` (88) — A second T3 server for scenarios that need another machine: its own T3 home, the replay
+  SECOND_HOME L18-21 · startSecondServer L73-87
+- `secret-check-keeps-new-attempt-pending.e2e.ts` (141) — <reference lib="dom" />
 - `semicolon-csv-after-blank-line.e2e.ts` (27)
 - `semicolon-csv-keeps-names-in-one-column.e2e.ts` (21)
 - `sent-file-mention-punctuated-name-opens-file.e2e.ts` (40) — <reference lib="dom" />
 - `sent-message-keeps-leading-spaces.e2e.ts` (36) — <reference lib="dom" />
 - `server-preview-app-link-stops-loading.e2e.ts` (54) — oxlint-disable-next-line effecttsgo/node-builtin-import -- one fixture page for the server's browser to load
-- `shell.ts` (65) — Replaces the inherited environment when given.
-  ScenarioError L7-9 · RunOptions L11-19 · run L33-64
+- `settings-access-try-again-rechecks-session.e2e.ts` (54) — <reference lib="dom" />
+- `shell.ts` (66) — Replaces the inherited environment when given.
+  ScenarioError L8-10 · RunOptions L12-20 · run L34-65
 - `short-window-file-suggestions-reach-last-file.e2e.ts` (30)
 - `shrunk-window-file-suggestions-reach-first-file.e2e.ts` (33)
 - `side-chat-lost-send-confirmation.e2e.ts` (117) — <reference lib="dom" />
@@ -347,9 +352,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `sidebar-drag-escape-announces-cancellation.e2e.ts` (60) — <reference lib="dom" />
 - `sidebar-drag-escape-keeps-pull-requests-open.e2e.ts` (39) — <reference lib="dom" />
 - `slow-added-project-takes-the-draft.e2e.ts` (110) — <reference lib="dom" />
-- `slower-pull-request-reference-keeps-newer-selection.e2e.ts` (176) — <reference lib="dom" />
-- `start-app.ts` (266) — The app command of e2e.config.ts: starts the dev stack of the checkout it runs in on a fresh
-  SCENARIO_LINEAR_PORT L35 · SCENARIO_MACHINE_ENV L37-41 · prepareHome L45-86 · start L87-114
+- `slower-pull-request-reference-keeps-newer-selection.e2e.ts` (179) — <reference lib="dom" />
+- `start-app.ts` (313) — The app command of e2e.config.ts: starts the dev stack of the checkout it runs in on a fresh
+  SCENARIO_LINEAR_PORT L46 · SCENARIO_MACHINE_ENV L48-52 · prepareHome L56-100 · start L113-157
 - `stash-enter-restores-highlighted-prompt.e2e.ts` (26)
 - `steered-compact-waits-for-turn.e2e.ts` (72)
 - `stopped-question-keeps-preparing-image.e2e.ts` (129) — oxlint-disable effecttsgo/node-builtin-import -- The scenario starts a local ACP fixture.
@@ -358,30 +363,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `symlinked-themes-follow-grandparent-restore.e2e.ts` (89)
 - `t3-mobile.ts` (94) — `test` for iOS scenarios: e2e's mobile test plus `t3`, which seeds state like the web one and
   MobileT3 L17-20 · test L47-92 · IOS L93
-- `t3.ts` (375) — <reference lib="dom" />
-  T3State L41-58 · T3Thread L60-62 · T3 L64-74 · runPromise L75-76 · ServerApi L86-95 · makeState L104-257 · environmentId L310-320 · rpcClient L321-345 · test L347-373 · WEB L374
+- `t3.ts` (371) — <reference lib="dom" />
+  T3State L37-54 · T3Thread L56-58 · T3 L60-70 · runPromise L71-72 · ServerApi L82-91 · makeState L100-253 · environmentId L306-316 · rpcClient L317-341 · test L343-369 · WEB L370
 - `task-folder-adds-repository-with-trailing-space.e2e.ts` (75)
-- `terminal-answers-query-after-output-backlog.e2e.ts` (175) — <reference lib="dom" />
-  flood L16-174
+- `terminal-answers-query-after-output-backlog.e2e.ts` (176) — <reference lib="dom" />
+  flood L17-175
 - `terminal-bare-filename-opens-its-location.e2e.ts` (73) — <reference lib="dom" />
 - `terminal-closed-behind-file-tab.e2e.ts` (61)
 - `terminal-closed-elsewhere-leaves-drawer.e2e.ts` (40)
 - `terminal-closed-while-loading-leaves-panel.e2e.ts` (86) — <reference lib="dom" />
   Observed L9-85
-- `terminal-ctrl-c-interrupts-split-startup-paste.e2e.ts` (132) — <reference lib="dom" />
+- `terminal-ctrl-c-interrupts-split-startup-paste.e2e.ts` (133) — <reference lib="dom" />
 - `terminal-drags-tmux-pane-divider.e2e.ts` (111) — <reference lib="dom" />
 - `terminal-excerpt-title-follows-language.e2e.ts` (40)
 - `terminal-file-uri-opens-its-exact-file.e2e.ts` (99) — <reference lib="dom" />
 - `terminal-font-size-follows-app-language.e2e.ts` (37) — A local simulator keeps the last run's language and pairing.
 - `terminal-git-init-updates-open-thread.e2e.ts` (64)
 - `terminal-hostname-file-link-opens-its-file.e2e.ts` (67) — <reference lib="dom" />
-- `terminal-keeps-enter-after-startup-paste.e2e.ts` (123) — <reference lib="dom" />
-- `terminal-keeps-long-paste-after-startup-answer.e2e.ts` (114)
+- `terminal-keeps-enter-after-startup-paste.e2e.ts` (124) — <reference lib="dom" />
+- `terminal-keeps-long-paste-after-startup-answer.e2e.ts` (115)
 - `terminal-large-paste-reaches-program.e2e.ts` (106) — <reference lib="dom" />
 - `terminal-latched-modifier-reads-selected.e2e.ts` (42)
 - `terminal-numlock-off-keypad-navigates.e2e.ts` (91) — <reference lib="dom" />
-- `terminal-paste-keeps-input-from-other-client-out.e2e.ts` (154) — <reference lib="dom" />
-  PasteGate L37-153
+- `terminal-paste-keeps-input-from-other-client-out.e2e.ts` (155) — <reference lib="dom" />
+  PasteGate L38-154
 - `terminal-program-background-repaints-screen.e2e.ts` (92) — <reference lib="dom" />
 - `terminal-query-after-viewer-closes.e2e.ts` (157) — <reference lib="dom" />
 - `terminal-reports-focus-while-enabled.e2e.ts` (95) — <reference lib="dom" />
@@ -392,7 +397,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `theme-keep-both-copy-keeps-css.e2e.ts` (51) — The scenario browser is in light mode, and a one-appearance theme only fills that half.
 - `theme-renders-escaped-quotation-marks.e2e.ts` (45) — <reference lib="dom" />
 - `thread-details-agent-tasks-follows-language.e2e.ts` (22)
-- `thread-details-expanded-links-persist.e2e.ts` (162) — <reference lib="dom" />
+- `thread-details-expanded-links-persist.e2e.ts` (163) — <reference lib="dom" />
 - `thread-find-large-row.e2e.ts` (40)
 - `thread-find-matches-dotted-capital-i.e2e.ts` (35)
 - `thread-find-matches-file-line-range.e2e.ts` (39)
@@ -419,7 +424,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `voice-language-filter-search-takes-keyboard-open.e2e.ts` (57)
 - `voice-setup-keeps-connected-microphone.e2e.ts` (151) — <reference lib="dom" />
 - `volta-script-shim-offers-volta-update.e2e.ts` (80) — Windows Volta 2 writes `bin/<tool>` scripts that run `volta run`, not links to `volta-shim`.
-- `webhook-log-keeps-whole-emoji.e2e.ts` (76)
+- `webhook-log-keeps-whole-emoji.e2e.ts` (80)
 - `workflow-definition-follows-disk-after-undo.e2e.ts` (93) — <reference lib="dom" />
 - `workflow-mixed-line-endings-undo-clears-unsaved-changes.e2e.ts` (84) — <reference lib="dom" />
 - `workflow-run-title-keeps-whole-characters.e2e.ts` (61) — The emoji's two UTF-16 units straddle unit 200, where the server cuts a run's title.

@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/assets/
-- `AssetAccess.test.ts` (2114)
-- `AssetAccess.ts` (1203)
-  ASSET_ROUTE_PREFIX L75 · AssetClaims L212 · ResolvedAsset L218-240 · decodeClaims L242-248 · decodeRelativePath L250-256 · readMcpAppHtml L258-272 · issueAssetUrl L626-1008 · resolveAsset L1010-1202
+- `AssetAccess.test.ts` (2118)
+- `AssetAccess.ts` (1204)
+  ASSET_ROUTE_PREFIX L74 · AssetClaims L211 · ResolvedAsset L217-239 · decodeClaims L241-247 · decodeRelativePath L249-255 · readMcpAppHtml L257-271 · issueAssetUrl L625-1009 · resolveAsset L1011-1203
 - `AssetSigner.ts` (14) — Signs asset and attachment-upload URLs; both share one key.
   AssetSigner L8-11 · layer L13
-- `AttachmentUpload.test.ts` (316)
+- `AttachmentUpload.test.ts` (319)
 - `AttachmentUpload.ts` (360) — oxlint-disable effecttsgo/node-builtin-import -- exclusive copy and streaming hashes are filesystem boundaries
   ATTACHMENT_UPLOAD_ROUTE_PREFIX L38 · AttachmentUploadClaims L55 · decodeClaims L61-67 · issueAttachmentUploadUrl L69-120 · validateAttachmentUploadToken L122-146 · FreeDiskBytes L150-164 · StoreAttachmentUploadResult L200-202 · storeAttachmentUpload L204-335 · deletePendingAttachment L337-359
 - `MediaFile.ts` (168) — oxlint-disable effecttsgo/node-builtin-import -- FileSystem does not expose no-follow
@@ -19,8 +19,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `MessageMediaSizes.test.ts` (48)
 - `MessageMediaSizes.ts` (78) — Later images in a reply that embeds more size themselves as their asset URLs arrive.
   readViewedImageSize L31-43 · readMessageMediaSizes L44-77
-- `NativeAppIconResolver.ts` (278)
-  NativeAppIconResolver L29-34 · appCacheKey L36-38 · appFromCacheKey L40-42 · escapeSpotlightString L83-85 · containsControlCharacter L87-92 · make L218-275 · layer L277
+- `NativeAppIconResolver.ts` (279)
+  NativeAppIconResolver L30-35 · appCacheKey L37-39 · appFromCacheKey L41-43 · escapeSpotlightString L84-86 · containsControlCharacter L88-93 · make L219-276 · layer L278
 - `PendingUploadOwners.ts` (31) — The 24-hour sweep starts at upload completion, possibly one upload-URL lifetime after issue.
   PendingUploadOwners L25-28 · layer L30
 - `WorkspacePreviewRevisions.ts` (130) — One opened HTML page: the canonical workspace root and the page's path below it.

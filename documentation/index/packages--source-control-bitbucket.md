@@ -6,20 +6,20 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-bitbucket/src/server/
-- `BitbucketApi.test.ts` (1108)
-  HostGit L21 · makeLayer L69-1107
-- `BitbucketApi.ts` (1334)
-  BitbucketServesHost L63-69 · BitbucketApiOperation L83 · BitbucketRepositoryLocatorError L85-104 · BitbucketRequestError L106-120 · BitbucketAuthenticationError L122-144 · responseDetail L146-150 · BitbucketResponseError L152-170 · BitbucketResponseBodyReadError L172-188 · BitbucketResponseDecodeError L190-205 · BitbucketRepositoryVcsResolveError L207-221 · BitbucketRepositoryRemotesListError L223-237 · BitbucketRepositoryRemoteNotFoundError L239-252 · BitbucketPullRequestBodyReadError L254-269 · BitbucketCheckoutError L271-288 · BitbucketUntrustedUrlError L289-303 · BitbucketApiError L305-320 · BitbucketApiError L321 · BitbucketRepositoryLocator L373-376 · BitbucketApi L378-433 · nonEmpty L435-438 · normalizeChangeRequestId L440-446 · sourceWorkspace L448-454 · toBitbucketStates L456-467 · bitbucketQueryString L469-471 · bitbucketStateFilter L473-477 · parseBitbucketRepositorySlug L479-486 · requireRepositoryLocator L488-499 · parseBitbucketRemoteUrl L501-513 · normalizeRepositoryCloneUrls L515-528 · defaultChangeRequestTargetBranch L530-545 · +11 more
-- `BitbucketPullRequestApi.test.ts` (544)
-  response L20-22 · page L24-40 · valuePage L42-44 · pullRequestJson L50-63 · callAt L65-69 · filterOfCall L71-543
-- `BitbucketPullRequestApi.ts` (1187)
-  BitbucketPullRequestReadError L58-72 · BitbucketViewerUnavailableError L74-85 · BitbucketRepositoryUnsupportedError L87-100 · BitbucketDiffCommitError L102-113 · BitbucketPullRequestApiError L115-120 · isRepositoryPermissionUnavailableError L122-129 · BitbucketPullRequestBatch L162-165 · BitbucketPullRequestApi L167-318 · repositorySegments L320-335 · repositoryPathOf L337-341 · stateParams L343-354 · searchFilter L356-359 · authorFilter L361-369 · filterLiteral L370-374 · updatedBeforeFilter L375-381 · mergeStrategy L383-392 · bitbucketReviewPosition L394-405 · PipelineRun L407-415 · pipelineRunOf L416-432 · noLog L434-438 · logNeedsCredential L439-451 · make L452-1184 · layer L1186
+- `BitbucketApi.test.ts` (1112)
+  HostGit L25 · makeLayer L73-1111
+- `BitbucketApi.ts` (1340)
+  BitbucketServesHost L69-75 · BitbucketApiOperation L89 · BitbucketRepositoryLocatorError L91-110 · BitbucketRequestError L112-126 · BitbucketAuthenticationError L128-150 · responseDetail L152-156 · BitbucketResponseError L158-176 · BitbucketResponseBodyReadError L178-194 · BitbucketResponseDecodeError L196-211 · BitbucketRepositoryVcsResolveError L213-227 · BitbucketRepositoryRemotesListError L229-243 · BitbucketRepositoryRemoteNotFoundError L245-258 · BitbucketPullRequestBodyReadError L260-275 · BitbucketCheckoutError L277-294 · BitbucketUntrustedUrlError L295-309 · BitbucketApiError L311-326 · BitbucketApiError L327 · BitbucketRepositoryLocator L379-382 · BitbucketApi L384-439 · nonEmpty L441-444 · normalizeChangeRequestId L446-452 · sourceWorkspace L454-460 · toBitbucketStates L462-473 · bitbucketQueryString L475-477 · bitbucketStateFilter L479-483 · parseBitbucketRepositorySlug L485-492 · requireRepositoryLocator L494-505 · parseBitbucketRemoteUrl L507-519 · normalizeRepositoryCloneUrls L521-534 · defaultChangeRequestTargetBranch L536-551 · +11 more
+- `BitbucketPullRequestApi.test.ts` (569)
+  response L21-23 · page L25-41 · valuePage L43-45 · pullRequestJson L51-64 · callAt L66-70 · filterOfCall L72-568
+- `BitbucketPullRequestApi.ts` (1193)
+  BitbucketPullRequestReadError L58-72 · BitbucketViewerUnavailableError L74-85 · BitbucketRepositoryUnsupportedError L87-100 · BitbucketDiffCommitError L102-113 · BitbucketPullRequestApiError L115-120 · isRepositoryPermissionUnavailableError L122-129 · BitbucketPullRequestBatch L162-165 · BitbucketPullRequestApi L167-318 · repositorySegments L320-335 · repositoryPathOf L337-341 · stateParams L343-354 · searchFilter L356-361 · viewerFilter L362-370 · filterLiteral L371-375 · updatedBeforeFilter L376-382 · mergeStrategy L384-393 · bitbucketReviewPosition L395-406 · PipelineRun L408-416 · pipelineRunOf L417-433 · noLog L435-439 · logNeedsCredential L440-452 · make L453-1190 · layer L1192
 - `BitbucketPullRequestProvider.listing.test.ts` (105) — Bitbucket stamps to the microsecond; 3 shares 1 and 2's millisecond but sorts after them.
 - `BitbucketPullRequestProvider.test.ts` (341)
-- `BitbucketPullRequestProvider.ts` (500)
-  PullRequestTarget L53-58 · CommitPair L59-68 · bitbucketViewerPermissions L69-79 · bitbucketProviderFailure L81-109 · toChangeRequest L111-135 · toActionSummary L136-149 · make L151-499
-- `BitbucketSourceControlProvider.ts` (227) — A repository named some other way than `workspace/repository` is the user's to fix.
-  toChangeRequest L18-40 · make L42-214 · makeDiscovery L216-226
+- `BitbucketPullRequestProvider.ts` (522)
+  PullRequestTarget L59-64 · CommitPair L65-74 · bitbucketViewerPermissions L75-85 · bitbucketProviderFailure L87-120 · viewerRole L121-134 · toChangeRequest L136-160 · toActionSummary L161-174 · make L176-521
+- `BitbucketSourceControlProvider.ts` (230)
+  toChangeRequest L21-43 · make L45-217 · makeDiscovery L219-229
 - `bitbucketPullRequestJson.test.ts` (264)
   pullRequest L13-32 · page L34-36 · expectSuccess L38-263
 - `bitbucketPullRequestJson.ts` (749)
@@ -31,7 +31,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-bitbucket/src/shared/
 - `definition.test.ts` (102)
-- `definition.ts` (196)
-  canonicalRepositoryKey L35-38 · repositoryKeyFromRemote L40-44 · withCanonicalKey L45-50 · isBitbucketHost L52-59 · settings L97-118 · BitbucketSettings L119 · definition L121-195
+- `definition.ts` (199)
+  canonicalRepositoryKey L36-39 · repositoryKeyFromRemote L41-45 · withCanonicalKey L46-51 · isBitbucketHost L53-60 · settings L98-119 · BitbucketSettings L120 · definition L122-198
 - `icon.ts` (30)
   icon L3-29
+
+## packages/source-control-bitbucket/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

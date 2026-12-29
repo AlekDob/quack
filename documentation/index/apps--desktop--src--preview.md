@@ -22,9 +22,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CdpRelay.test.ts` (466)
 - `CdpRelay.ts` (474) — Electron allows one debugger per webContents; share the manager's attachment.
   CdpRelayTarget L3-25 · CdpRelayConnection L27-30 · CdpCommand L43-48 · createCdpRelayConnection L97-473
-- `DesktopBrowserHost.test.ts` (1260)
-- `DesktopBrowserHost.ts` (1150) — oxlint-disable effecttsgo/node-builtin-import -- Names download files on the shared disk.
-  DesktopBrowserTabKey L56-59 · DesktopBrowserTabDebugger L61-70 · DownloadCopy L138 · AttachedTab L140-215 · DesktopBrowserHost L217-254 · make L256-1147 · layer L1149
+- `DesktopBrowserHost.test.ts` (1336)
+- `DesktopBrowserHost.ts` (1211) — oxlint-disable effecttsgo/node-builtin-import -- Names download files on the shared disk.
+  DesktopBrowserTabKey L69-72 · DesktopBrowserTabDebugger L74-83 · DownloadCopy L151 · AttachedTab L153-236 · DesktopBrowserHost L238-277 · make L279-1208 · layer L1210
 - `FaviconCapture.test.ts` (277)
   sourceGif L12-43 · sourceJpeg L45-67 · sourceJpegApp1Segment L69-76 · sourceJpegExifSegment L78-106 · sourceIco L108-116 · makeUnsafePng L118-123 · makeWebContents L125-276
 - `FaviconCapture.ts` (671)
@@ -36,14 +36,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   START_PICK_CHANNEL L1 · CANCEL_PICK_CHANNEL L2 · ELEMENT_PICKED_CHANNEL L3 · ANNOTATION_CAPTURED_CHANNEL L4 · ANNOTATION_THEME_CHANNEL L5 · ANNOTATION_SEND_ENABLED_CHANNEL L6 · HUMAN_INPUT_CHANNEL L7-9 · POINTER_DOWN_HOST_CHANNEL L10 · PAGE_UNHANDLED_SHORTCUT_CHANNEL L11 · RECORDING_CURSOR_CHANNEL L12 · RECORDING_POINTER_CHANNEL L13 · RECORDING_KEY_CHANNEL L14 · RECORDING_INPUT_CHANNEL L15 · RECORDING_CONTROLLER_CHANNEL L16 · THUMB_PRESS_CHANNEL L17 · PASSKEY_CREATE_CHANNEL L18 · PASSKEY_GET_CHANNEL L19 · PASSKEY_BRIDGE_ARGUMENT L20 · ANNOTATION_VOICE_EVENT_CHANNEL L21 · ANNOTATION_VOICE_STATE_CHANNEL L22 · PRIMARY_PASTE_DISABLED_ARGUMENT L23
 - `LoopbackTunnel.test.ts` (616)
   HostLayer L88-93
-- `LoopbackTunnel.ts` (710) — Renders another environment's localhost pages in a local webview: the partition's loopback
-  SocksRequest L81-83 · ConnectionEnd L232-241 · LoopbackTunnelRouteError L264-271 · LoopbackTunnelForwardError L273-280 · LoopbackTunnelUnavailableError L282-289 · LoopbackTunnelSameMachineError L291-298 · LoopbackTunnel L300-334 · layer L709
-- `Manager.test.ts` (2623)
-  TestCapturedPreviewImage L240-244 · TestDisplayMediaHandler L246-249 · TestHostWebContents L251-260 · TestPreviewWebContents L262-264 · ChangeSignal L525
-- `Manager.ts` (4393) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.copyFile cannot request an exclusive cop
-  PreviewNavStatus L103-113 · PreviewTabState L115-132 · PreviewOperationContext L218-223 · Listener L358 · PreviewInputSignal L360-362 · ManagedListeners L364-371 · FrameCaptureConsumer L372 · FrameCaptureSession L374-380 · PictureInPictureSession L382-387 · PendingRecording L389-394 · PickSession L396-399 · BrowserControlSession L405-416 · RecordingInputListener L420 · PointerEventListener L422 · OpenLinkListener L424 · FindResultListener L426 · previewWindowOpenAction L474-488 · PreviewTabNotFoundError L3967-3974 · PreviewWebContentsNotFoundError L3976-3983 · PreviewWebviewNotInitializedError L3985-3992 · PreviewMainWindowClosedError L3994-4001 · PreviewRecordingArmConflictError L4003-4014 · PreviewRecordingCaptureUnavailableError L4016-4026 · PreviewOperationError L4028-4046 · PreviewArtifactPathOutsideDirectoryError L4050-4060 · PreviewArtifactUnavailableError L4062-4069 · PreviewArtifactTooLargeError L4071-4078 · PreviewArtifactImageLoadError L4080-4087 · PreviewAutomationDevToolsOpenError L4089-4096 · PreviewAutomationDebuggerAttachedError L4098-4105 · +5 more
-- `PageWorld.ts` (37) — Absent when this guest has no passkey bridge.
-  PageWorldHost L5-15 · installPageWorld L16-36
+- `LoopbackTunnel.ts` (708) — Renders another environment's localhost pages in a local webview: the partition's loopback
+  SocksRequest L79-81 · ConnectionEnd L230-239 · LoopbackTunnelRouteError L262-269 · LoopbackTunnelForwardError L271-278 · LoopbackTunnelUnavailableError L280-287 · LoopbackTunnelSameMachineError L289-296 · LoopbackTunnel L298-332 · layer L707
+- `Manager.test.ts` (2709)
+  TestCapturedPreviewImage L240-244 · TestDisplayMediaHandler L246-249 · TestHostWebContents L251-265 · TestPreviewWebContents L267-269 · ChangeSignal L531
+- `Manager.ts` (4441) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.copyFile cannot request an exclusive cop
+  PreviewNavStatus L93-103 · PreviewTabState L105-122 · PreviewOperationContext L208-213 · Listener L348 · PreviewInputSignal L350-352 · ManagedListeners L354-361 · FrameCaptureConsumer L362 · FrameCaptureSession L364-370 · PictureInPictureSession L372-377 · PendingRecording L379-384 · PickSession L386-389 · BrowserControlSession L395-406 · RecordingInputListener L410 · PointerEventListener L412 · OpenLinkListener L414 · FindResultListener L416 · previewWindowOpenAction L475-489 · PreviewTabNotFoundError L4012-4019 · PreviewWebContentsNotFoundError L4021-4028 · PreviewWebviewNotInitializedError L4030-4037 · PreviewMainWindowClosedError L4039-4046 · PreviewRecordingArmConflictError L4048-4059 · PreviewRecordingCaptureUnavailableError L4061-4071 · PreviewOperationError L4073-4091 · PreviewArtifactPathOutsideDirectoryError L4095-4105 · PreviewArtifactUnavailableError L4107-4114 · PreviewArtifactTooLargeError L4116-4123 · PreviewArtifactImageLoadError L4125-4132 · PreviewAutomationDevToolsOpenError L4134-4141 · PreviewAutomationDebuggerAttachedError L4143-4150 · +5 more
+- `PageWorld.ts` (39) — Absent when this guest has no passkey bridge.
+  PageWorldHost L5-15 · installPageWorld L16-38
 - `PageWorldBridge.ts` (26) — Electron hands webPreferences.additionalArguments to sandboxed preloads in process.argv.
   pageWorld L22-25
 - `PasskeyAttestation.ts` (55)
@@ -95,7 +95,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `trackComposition.js` (17)
 
 ## apps/desktop/src/preview/BrowserImport/
-- `BrowserImport.test.ts` (292)
+- `BrowserImport.test.ts` (295)
 - `BrowserImport.ts` (356)
   BrowserImportFailedError L42-56 · BrowserImportPolicyError L57-76 · checkBrowserImportPolicy L77-93 · BrowserCookieFlushError L95-102 · BrowserCookieWriteError L104-115 · BrowserImport L117-128 · make L209-353 · layer L355
 - `ChromiumCookies.test.ts` (199) — oxlint-disable effecttsgo/node-builtin-import -- Encrypts fixtures with the same
@@ -103,8 +103,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ChromiumCookieReadReason L35-38 · ChromiumCookieReadReason L39 · ChromiumCookieReadError L41-52 · decryptChromiumValue L140-178 · readChromiumCookieDatabase L180-258 · ChromiumCookieSource L260-267 · readChromiumCookies L269-317
 - `ChromiumKeys.test.ts` (125)
   CapturedCommand L34-41
-- `ChromiumKeys.ts` (274) — oxlint-disable effecttsgo/node-builtin-import -- `node:crypto` implements the
-  ChromiumKeyFailure L22-28 · ChromiumKeyFailure L29 · ChromiumKeyError L31-38 · ChromiumKeyMaterial L40-47 · unwrapWindowsDpapiKey L161-216 · readWindowsKey L218-226 · ChromiumKeyRequest L228-233 · resolveChromiumKeys L235-273
+- `ChromiumKeys.ts` (275) — oxlint-disable effecttsgo/node-builtin-import -- `node:crypto` implements the
+  ChromiumKeyFailure L23-29 · ChromiumKeyFailure L30 · ChromiumKeyError L32-39 · ChromiumKeyMaterial L41-48 · unwrapWindowsDpapiKey L162-217 · readWindowsKey L219-227 · ChromiumKeyRequest L229-234 · resolveChromiumKeys L236-274
 - `CookieDatabase.test.ts` (44)
 - `CookieDatabase.ts` (61) — Leave host-only cookies undefined; Electron widens any supplied domain and rejects __Host- cookies with one.
   ImportedCookie L8-19 · CookieReadResult L21-25 · cookieScope L27-42 · bareHost L44-46 · snapshotCookieDatabase L47-60
@@ -121,5 +121,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SafariPermission.ts` (30)
   safariPermissionCheck L11-29
 - `Sources.test.ts` (294) — table with the same native bindings the source reads.
-- `Sources.ts` (781)
-  BrowserImportEngine L14 · BrowserImportPathContext L16-24 · BrowserImportSourceDefinition L26-36 · BROWSER_IMPORT_SOURCES L84-212 · resolveCookieDatabase L237-248 · parseFirefoxProfiles L249-306 · sourcePathContext L308-327 · listSourceProfiles L532-557 · ProcessLivenessProbe L567 · WindowsLockProbe L623-625 · isSourceRunning L731-768 · isSourceInstalled L769-780
+- `Sources.ts` (785)
+  BrowserImportEngine L18 · BrowserImportPathContext L20-28 · BrowserImportSourceDefinition L30-40 · BROWSER_IMPORT_SOURCES L88-216 · resolveCookieDatabase L241-252 · parseFirefoxProfiles L253-310 · sourcePathContext L312-331 · listSourceProfiles L536-561 · ProcessLivenessProbe L571 · WindowsLockProbe L627-629 · isSourceRunning L735-772 · isSourceInstalled L773-784

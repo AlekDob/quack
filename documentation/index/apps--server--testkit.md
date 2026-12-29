@@ -8,38 +8,38 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/testkit/
 - `AnalyticsFixtures.ts` (23) — Record events in tests without reading an install ID or starting a delivery loop.
   makeTestAnalytics L8-20 · layerTestAnalytics L22
-- `CapturingCodexAdapter.ts` (238)
-  CapturedTurn L24-28 · makeCapturingCodexAdapter L40-237
-- `CheckpointFixtures.ts` (239)
-  makeCheckpointScope L28-48 · makeCheckpoint L50-72 · checkpointScopeCreatedEvent L74-89 · checkpointCapturedEvent L91-107 · makeRootTurnNode L109-145 · checkpointStoreTestLayer L149-168 · workspaceFoldersTestLayer L170-180 · makeRollbackAdapter L182-238
+- `CapturingCodexAdapter.ts` (239)
+  CapturedTurn L25-29 · makeCapturingCodexAdapter L41-238
+- `CheckpointFixtures.ts` (242)
+  makeCheckpointScope L29-49 · makeCheckpoint L51-73 · checkpointScopeCreatedEvent L75-90 · checkpointCapturedEvent L92-108 · makeRootTurnNode L110-146 · checkpointStoreTestLayer L150-171 · workspaceFoldersTestLayer L173-183 · makeRollbackAdapter L185-241
 - `CommandOutputRecorder.ts` (60)
   RecordedCommandOutput L15-18 · CommandOutputRecorder L20-23 · layer L25-59
 - `DeterministicRuntime.ts` (14)
   provideDeterministicTestRuntime L5-13
 - `McpToolkitSupport.ts` (358)
-  layerMcpToolkitSupport L171-175 · makeMcpTestBaseLayer L190-270 · ScriptedStartedTurn L272-277 · makeScriptedProviderAdapter L278-357
+  layerMcpToolkitSupport L168-172 · makeMcpTestBaseLayer L190-270 · ScriptedStartedTurn L272-277 · makeScriptedProviderAdapter L278-357
 - `OrchestratorScenario.ts` (809)
   OrchestratorV2ScenarioStep L31-107 · OrchestratorV2Scenario L109-114 · OrchestratorV2ScenarioResult L116-124 · OrchestratorV2ScenarioStepError L126-136 · commandThreadIds L138-204 · scenarioSteps L206-217 · scenarioCommands L219-223 · collectProjectionThreadIds L254-266 · runOrchestratorV2Scenario L268-808
-- `PersistenceFixtures.ts` (352)
-  TEST_PROVIDER_INSTANCE_ID L26 · TEST_PROVIDER_DRIVER L27 · TEST_MODEL_SELECTION L28-31 · makeThread L33-66 · makeRun L68-94 · makeProviderSession L96-114 · makeProviderThread L116-140 · makeNode L142-167 · makeMessage L169-193 · BuiltTurnItem L194 · TurnItemOf L195 · TurnItemBaseKey L196 · TurnItemFields L197-201 · makeTurnItem L202-207 · makeTurnItem L208-232 · makeDynamicToolItem L234-247 · threadCreatedEvent L249-262 · runEvent L264-280 · providerThreadUpdatedEvent L282-303 · nodeUpdatedEvent L305-319 · messageUpdatedEvent L321-335 · turnItemUpdatedEvent L337-351
+- `PersistenceFixtures.ts` (353)
+  TEST_PROVIDER_INSTANCE_ID L27 · TEST_PROVIDER_DRIVER L28 · TEST_MODEL_SELECTION L29-32 · makeThread L34-67 · makeRun L69-95 · makeProviderSession L97-115 · makeProviderThread L117-141 · makeNode L143-168 · makeMessage L170-194 · BuiltTurnItem L195 · TurnItemOf L196 · TurnItemBaseKey L197 · TurnItemFields L198-202 · makeTurnItem L203-208 · makeTurnItem L209-233 · makeDynamicToolItem L235-248 · threadCreatedEvent L250-263 · runEvent L265-281 · providerThreadUpdatedEvent L283-304 · nodeUpdatedEvent L306-320 · messageUpdatedEvent L322-336 · turnItemUpdatedEvent L338-352
 - `PersistenceLayers.ts` (49)
   makePersistenceLayers L14-48
 - `ProjectionReplay.ts` (183)
   ProjectionReplayVerification L13-21 · ProjectionReplayError L23-31 · ProjectionReplay L32-38 · ProjectionMetadataRow L40-43 · layer L45-182
-- `ProviderReplayFixtures.ts` (233)
-  readReplayFixtureTranscript L51-55 · normalizeTestError L57-59 · transcriptEntriesThroughLabel L61-78 · isStreamingAssistantEvent L80-91 · ReplayFixtureCase L93-100 · ReplayFixtureRun L102-113 · runReplayFixture L203-209 · findReplayFixture L211-218 · itRunsReplayFixtures L219-232
-- `ProviderReplayHarness.ts` (484)
-  makeReplayServerConfig L70-158 · OrchestratorV2ProviderReplayScenario L160-165 · OrchestratorV2ProviderReplayHarness L167-185 · enabledInstanceSettings L186-193 · ProviderReplayLayerOptions L195-228 · runOrchestratorV2ProviderReplayScenario L230-264 · layerProviderReplay L266-283 · layerWithRegistry L285-483
+- `ProviderReplayFixtures.ts` (236)
+  readReplayFixtureTranscript L54-58 · normalizeTestError L60-62 · transcriptEntriesThroughLabel L64-81 · isStreamingAssistantEvent L83-94 · ReplayFixtureCase L96-103 · ReplayFixtureRun L105-116 · runReplayFixture L206-212 · findReplayFixture L214-221 · itRunsReplayFixtures L222-235
+- `ProviderReplayHarness.ts` (481)
+  makeReplayServerConfig L67-155 · OrchestratorV2ProviderReplayScenario L157-162 · OrchestratorV2ProviderReplayHarness L164-182 · enabledInstanceSettings L183-190 · ProviderReplayLayerOptions L192-225 · runOrchestratorV2ProviderReplayScenario L227-261 · layerProviderReplay L263-280 · layerWithRegistry L282-480
 - `ProviderTurnStartFixtures.ts` (258)
   layerRealGit L221-235 · layerNoTaskFolders L236-240 · layer L242-257
-- `PullRequestFixtures.ts` (192)
-  PullRequestTestThread L20-39 · v2PullRequestThread L41-82 · gitManagerTestLayer L86-111 · pullRequestServiceTestLayer L113-170 · repositoryIdentityResolverTestLayer L172-177 · backgroundPolicyTestLayer L179-191
-- `PullRequestServiceHarness.ts` (360)
-  PullRequestServiceHarnessOptions L51-61 · PullRequestServiceHarness L63-74 · defaultSourceControlRegistrations L78-103 · makePullRequestServiceHarness L104-359
-- `ReplayRuntimeInstructions.ts` (420)
-  materializeReplayTranscriptRuntimeInstructions L5-381 · promptPartText L391-400 · ReplayFrame L402-411 · isRecord L413-415 · asFrame L417-419
-- `ScheduledTaskHarness.ts` (451)
-  ScheduledTaskDepsOptions L75-101 · makeScheduledTaskDepsLayer L102-410 · makeStubLaunchResult L412-446 · makeScheduledTaskServiceLayer L448-450
+- `PullRequestFixtures.ts` (193)
+  PullRequestTestThread L19-38 · v2PullRequestThread L40-81 · gitManagerTestLayer L85-111 · pullRequestServiceTestLayer L113-171 · repositoryIdentityResolverTestLayer L173-178 · backgroundPolicyTestLayer L180-192
+- `PullRequestServiceHarness.ts` (357)
+  PullRequestServiceHarnessOptions L48-58 · PullRequestServiceHarness L60-71 · defaultSourceControlRegistrations L75-100 · makePullRequestServiceHarness L101-356
+- `ReplayRuntimeInstructions.ts` (421)
+  materializeReplayTranscriptRuntimeInstructions L6-382 · promptPartText L392-401 · ReplayFrame L403-412 · isRecord L414-416 · asFrame L418-420
+- `ScheduledTaskHarness.ts` (449)
+  ScheduledTaskDepsOptions L72-98 · makeScheduledTaskDepsLayer L99-408 · makeStubLaunchResult L410-444 · makeScheduledTaskServiceLayer L446-448
 - `docxFixture.ts` (48) — A Word file with the given body XML, stored uncompressed.
   docxParagraph L11-13 · docxFixture L14-47
 
@@ -55,11 +55,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `output.ts` (32) — Claude's init reports auto mode: it approves the write itself and the thread shows no notice.
   assertClaudeAutoModeOutput L16-31
 
+## apps/server/testkit/fixtures/claude_auto_mode_blocked/
+- `input.ts` (16) — Each prompt has Claude Code block one call: in a subagent, one Claude gets past, one that ends the turn.
+  CLAUDE_AUTO_MODE_BLOCKED_PROMPTS L4-8 · claudeAutoModeBlockedInput L10-15
+- `output.ts` (58)
+  assertClaudeAutoModeBlockedOutput L15-57
+
 ## apps/server/testkit/fixtures/claude_auto_mode_unavailable/
 - `input.ts` (19) — Project settings that turn Claude's auto mode off; seed them when recording and replaying.
   CLAUDE_AUTO_MODE_UNAVAILABLE_WORKSPACE_FILES L5-7 · claudeAutoModeUnavailableInput L9-18
 - `output.ts` (42)
   assertClaudeAutoModeUnavailableOutput L22-41
+
+## apps/server/testkit/fixtures/claude_background_mcp_task/
+- `input.ts` (26)
+  CLAUDE_BACKGROUND_MCP_TASK_PROMPT L4-9 · claudeBackgroundMcpTaskInput L11-25
+- `output.ts` (57)
+  assertClaudeBackgroundMcpTaskOutput L15-56
 
 ## apps/server/testkit/fixtures/claude_background_monitor_wake/
 - `input.ts` (28)
@@ -100,8 +112,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/testkit/fixtures/claude_background_wake_before_queued_prompt/
 - `input.ts` (30) — The stopped notification arrives during the stop turn; its queued CLI wake precedes the immediately offered re
   CLAUDE_BACKGROUND_WAKE_BEFORE_QUEUED_PROMPT_LAUNCH_PROMPT L9-17 · claudeBackgroundWakeBeforeQueuedPromptInput L19-29
-- `output.ts` (90)
-  frameField L21-25 · assertRecordedWakeBeforePrompt L26-47 · repliesByMessage L49-58 · assertClaudeBackgroundWakeBeforeQueuedPromptOutput L60-89
+- `output.ts` (93)
+  frameField L24-28 · assertRecordedWakeBeforePrompt L29-50 · repliesByMessage L52-61 · assertClaudeBackgroundWakeBeforeQueuedPromptOutput L63-92
 
 ## apps/server/testkit/fixtures/claude_background_wake_before_queued_prompt_no_echo/
 - `input.ts` (20)
@@ -112,8 +124,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/testkit/fixtures/claude_compact_after_peer_turn/
 - `input.ts` (27) — Held until the continuation run settles, as the CLI process outlives it.
   CLAUDE_COMPACT_FIRST_PROMPT L3-4 · claudeCompactAfterPeerTurnInput L8-17 · claudeCompactAfterPeerTurnNoEchoInput L19-26
-- `output.ts` (74)
-  claudeCompactRuns L8-22 · assertClaudeCompactAfterPeerTurnOutput L24-73
+- `output.ts` (77)
+  claudeCompactRuns L11-25 · assertClaudeCompactAfterPeerTurnOutput L27-76
 
 ## apps/server/testkit/fixtures/claude_compact_after_peer_turn_no_echo/
 - `output.ts` (33) — Before CLI 2.1.252, no prompt echo or ACK distinguishes peer results; settle rather than wait for a missing re
@@ -196,10 +208,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fxSubagentStopInput L7-15
 
 ## apps/server/testkit/fixtures/
-- `index.ts` (2028)
-  ORCHESTRATOR_REPLAY_FIXTURES L260-2027
-- `shared.ts` (1557)
-  SIMPLE_PROMPT L35 · MULTI_TURN_FIRST_PROMPT L36 · MULTI_TURN_SECOND_PROMPT L37 · PROVIDER_THREAD_RESUME_FIRST_PROMPT L38-39 · PROVIDER_THREAD_RESUME_SECOND_PROMPT L40-41 · TOOL_CALL_READ_ONLY_WORKSPACE_ROOT L42 · TOOL_CALL_READ_ONLY_PROMPT L43 · CLAUDE_LOCAL_BASH_TASK_PROMPT L44-45 · CLAUDE_RESULT_IS_ERROR_PROMPT L46 · CLAUDE_RESULT_IS_ERROR_FOLLOW_UP L47 · TOOL_CALL_WRITE_PROMPT L48-49 · MESSAGE_STEERING_INITIAL_PROMPT L50-51 · SUBAGENT_PROMPT L52-53 · SUBAGENT_V2_NESTED_PROMPT L54-55 · SUBAGENT_V2_PROMPT L56-57 · SUBAGENT_V2_APPROVAL_PROMPT L58-59 · SUBAGENT_V2_NESTED_APPROVAL_PROMPT L60-61 · OPENCODE_SUBAGENT_PROMPT L62-63 · OPENCODE_BACKGROUND_WAKE_PROMPT L64-65 · SUBAGENT_CONTINUE_PROMPT L66-67 · SUBAGENT_CONTINUE_PARENT_PROMPT L68-69 · SUBAGENT_CONTINUE_CHILD_PROMPT L70 · OPENCODE2_SIMPLE_PROMPT L71-72 · OPENCODE2_TOOL_CALL_PROMPT L73-74 · OPENCODE2_INTERRUPT_PROMPT L75-76 · OPENCODE2_PERMISSION_PROMPT L77-78 · OPENCODE2_STEER_PROMPT L79-80 · OPENCODE2_STEER_TEXT L81 · OPENCODE2_QUEUED_PROMPT L82 · OPENCODE2_CANCELLED_PROMPT L83 · +90 more
+- `index.ts` (2062)
+  ORCHESTRATOR_REPLAY_FIXTURES L264-2061
+- `shared.ts` (1555)
+  SIMPLE_PROMPT L33 · MULTI_TURN_FIRST_PROMPT L34 · MULTI_TURN_SECOND_PROMPT L35 · PROVIDER_THREAD_RESUME_FIRST_PROMPT L36-37 · PROVIDER_THREAD_RESUME_SECOND_PROMPT L38-39 · TOOL_CALL_READ_ONLY_WORKSPACE_ROOT L40 · TOOL_CALL_READ_ONLY_PROMPT L41 · CLAUDE_LOCAL_BASH_TASK_PROMPT L42-43 · CLAUDE_RESULT_IS_ERROR_PROMPT L44 · CLAUDE_RESULT_IS_ERROR_FOLLOW_UP L45 · TOOL_CALL_WRITE_PROMPT L46-47 · MESSAGE_STEERING_INITIAL_PROMPT L48-49 · SUBAGENT_PROMPT L50-51 · SUBAGENT_V2_NESTED_PROMPT L52-53 · SUBAGENT_V2_PROMPT L54-55 · SUBAGENT_V2_APPROVAL_PROMPT L56-57 · SUBAGENT_V2_NESTED_APPROVAL_PROMPT L58-59 · OPENCODE_SUBAGENT_PROMPT L60-61 · OPENCODE_BACKGROUND_WAKE_PROMPT L62-63 · SUBAGENT_CONTINUE_PROMPT L64-65 · SUBAGENT_CONTINUE_PARENT_PROMPT L66-67 · SUBAGENT_CONTINUE_CHILD_PROMPT L68 · OPENCODE2_SIMPLE_PROMPT L69-70 · OPENCODE2_TOOL_CALL_PROMPT L71-72 · OPENCODE2_INTERRUPT_PROMPT L73-74 · OPENCODE2_PERMISSION_PROMPT L75-76 · OPENCODE2_STEER_PROMPT L77-78 · OPENCODE2_STEER_TEXT L79 · OPENCODE2_QUEUED_PROMPT L80 · OPENCODE2_CANCELLED_PROMPT L81 · +90 more
 
 ## apps/server/testkit/fixtures/kiro_compaction/
 - `input.ts` (20)
@@ -252,8 +264,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   messageSteeringInput L7-18 · messageRestartInput L20-31
 - `pi_output.ts` (35) — Pi queues prompt streamingBehavior "steer" into the running turn without interruption or a second turn.
   frameField L8-12 · assertPiMessageSteeringOutput L13-34
-- `shared_output.ts` (86)
-  Attempt L19 · ProviderTurn L20 · assertSteeredRun L22-62 · assertNativeSteerOutput L63-73 · assertRestartSteerOutput L74-85
+- `shared_output.ts` (89)
+  Attempt L22 · ProviderTurn L23 · assertSteeredRun L25-65 · assertNativeSteerOutput L66-76 · assertRestartSteerOutput L77-88
 
 ## apps/server/testkit/fixtures/multi_turn/
 - `claude_output.ts` (54)
@@ -513,8 +525,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/testkit/fixtures/thread_rollback/
 - `claude_output.ts` (24)
   assertClaudeThreadRollbackOutput L12-23
-- `codex_output.ts` (71)
-  TurnItemTypes L20 · ROLLBACK_TURN L22 · ROLLBACK_REASONING_TURN L23-30 · assertThreadRollbackOutput L31-70
+- `codex_output.ts` (74)
+  TurnItemTypes L23 · ROLLBACK_TURN L25 · ROLLBACK_REASONING_TURN L26-33 · assertThreadRollbackOutput L34-73
 - `input.ts` (22)
   threadRollbackInput L8-21
 - `pi_output.ts` (44)
@@ -567,8 +579,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   assertToolCallReadOnlyOnRequestFxOutput L17-57
 - `input.ts` (25) — Kiro under an explicit approval policy runs Supervised, so after the write
   toolCallReadOnlyOnRequestInput L3-15 · toolCallReadOnlyOnRequestKiroInput L16-24
-- `output.ts` (109)
-  assertToolCallReadOnlyOnRequestOutput L18-62 · writtenContent L64-78 · assertToolCallReadOnlyOnRequestKiroOutput L79-108
+- `output.ts` (112)
+  assertToolCallReadOnlyOnRequestOutput L21-65 · writtenContent L67-81 · assertToolCallReadOnlyOnRequestKiroOutput L82-111
 
 ## apps/server/testkit/fixtures/tool_call_restricted_granular/
 - `claude_output.ts` (42)
@@ -631,23 +643,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   webSearchInput L3-7
 
 ## apps/server/testkit/story/
-- `Calls.ts` (176)
-  Matcher L17-23 · CallMatcher L25-27 · CallOutcome L29-31 · PendingCallOf L33-45 · PendingCall L47-49 · Buckets L51 · describeCall L56-57 · make L59-173 · Calls L175
+- `Calls.ts` (177)
+  Matcher L17-23 · CallMatcher L25-27 · CallOutcome L29-31 · PendingCallOf L33-45 · PendingCall L47-49 · Buckets L51 · describeCall L56-57 · make L59-174 · Calls L176
 - `Match.ts` (59) — Drops `raw` adapter inputs and renders dates as ISO strings so values compare and print stably.
   isRecord L3-6 · partial L27-38 · clip L40-41 · summarize L58
-- `ProviderEvents.ts` (1215)
-  EventContext L32-35 · BuiltProviderEvents L37-48 · ProviderEventBuilder L49-57 · WorkflowAgent L141 · DistributiveOmit L143-145 · StoryTurnItem L146-161 · ProviderEvents L180-1214
-- `ProviderOps.ts` (271)
-  CallViewBase L18-22 · OpenSessionCallView L24-28 · EnsureThreadCallView L30 · ResumeThreadCallView L32-35 · ResumeTurnCallView L37-39 · StartTurnCallView L41-52 · CompactThreadCallView L53-57 · SteerTurnCallView L59-66 · InterruptTurnCallView L68-73 · RespondToRuntimeRequestCallView L75-80 · RollbackThreadCallView L82-86 · ApplyModelSelectionCallView L88-92 · ApplyThreadTitleCallView L94-99 · ForkThreadCallView L100-104 · StopSubagentCallView L106-109 · UnloadThreadCallView L111-116 · ProviderOpSpec L117-148 · ProviderOpName L150 · CallView L151 · CallReply L152 · ProviderOp L154-169 · ProviderOps L171 · makeProviderOps L173-196 · describeOp L198-199 · steerError L201-209 · steerDeclined L211-220 · startError L221-233 · interruptError L235-243 · openSessionError L245-252 · ensureThreadError L254-261 · +1 more
-- `Report.ts` (117)
-  StepReport L8-13 · StepReport L14 · StoryFailure L16-24 · StepFailed L25-31 · describeStep L33-66 · renderReport L68-116
-- `Runner.ts` (567)
-  StoryOptions L50-60 · StoryRunner L62-66 · StepOutcome L68-70 · make L547-551 · make L552 · make L553-566
-- `Step.ts` (215)
-  RunStatusSpec L28 · RejectionTag L30 · Step L32-77 · Steps L78-80 · anyProvider L81 · when L83-88 · rejected L89 · rejected L90-93 · rejected L94-98 · call L99-104 · tag L105-108 · succeed L116-119 · fail L121-127 · emit L129 · projection L131-136 · ShellIndexView L137-139 · shell L140-143 · events L145-148 · runs L150-154 · absent L156 · browserFocus L158-162 · resumeQueuedRuns L164 · advance L166-168 · reconcile L169-178 · turnStarts L179-196 · turnInterrupts L197-209 · runningTurn L210-214
-- `Story.ts` (46)
-  Story L11-34 · Provider L35-45
-- `StubAdapter.ts` (360)
-  StoryProviderConfig L25-51 · StubTurn L52-73 · make L84-359
-- `ThreadCommands.ts` (878)
-  CommandContext L29-35 · Built L37 · CommandBuilderBase L39-52 · CommandBuilder L53-61 · projectionOf L63-69 · SendOptions L104-116 · Thread L151-841 · delegatedTaskCommand L843-877
+- `ProviderEvents.ts` (1244)
+  EventContext L34-37 · BuiltProviderEvents L39-50 · ProviderEventBuilder L51-59 · WorkflowAgent L144 · DistributiveOmit L146-148 · StoryTurnItem L149-164 · ProviderEvents L183-1243
+- `ProviderOps.ts` (290)
+  CallViewBase L19-23 · OpenSessionCallView L25-29 · EnsureThreadCallView L31 · NativeTurnKeptCallView L33-36 · ResumeThreadCallView L38-41 · ResumeTurnCallView L43-45 · StartTurnCallView L47-59 · CompactThreadCallView L60-64 · SteerTurnCallView L66-74 · InterruptTurnCallView L76-81 · RespondToRuntimeRequestCallView L83-88 · RollbackThreadCallView L90-94 · ApplyModelSelectionCallView L96-100 · ApplyThreadTitleCallView L102-107 · ForkThreadCallView L108-112 · StopSubagentCallView L114-117 · UnloadThreadCallView L119-124 · ProviderOpSpec L125-157 · ProviderOpName L159 · CallView L160 · CallReply L161 · ProviderOp L163-178 · ProviderOps L180 · makeProviderOps L182-206 · describeOp L208-209 · steerError L211-219 · rollbackError L221-228 · steerDeclined L230-239 · startError L240-252 · interruptError L254-262 · +3 more
+- `Report.ts` (119)
+  StepReport L8-13 · StepReport L14 · StoryFailure L16-24 · StepFailed L25-31 · describeStep L33-68 · renderReport L70-118
+- `Runner.ts` (604)
+  StoryOptions L48-60 · StoryRunner L62-66 · StepOutcome L68-70 · make L584-588 · make L589 · make L590-603
+- `Step.ts` (230)
+  RunStatusSpec L28 · RejectionTag L30 · Step L32-82 · Steps L83-85 · anyProvider L86 · when L88-93 · whenBeforeEffects L94-100 · rejected L101 · rejected L102-105 · rejected L106-110 · call L111-116 · tag L117-120 · succeed L128-131 · fail L133-139 · emit L141 · projection L143-148 · ShellIndexView L149-151 · shell L152-155 · events L157-160 · runs L162-166 · absent L168 · browserFocus L170-174 · resumeQueuedRuns L176-178 · failWrites L179 · advance L181-183 · reconcile L184-193 · turnStarts L194-211 · turnInterrupts L212-224 · runningTurn L225-229
+- `Story.ts` (49)
+  Story L11-36 · Provider L37-48
+- `StubAdapter.ts` (395)
+  StoryProviderConfig L26-57 · StubTurn L58-80 · make L91-394
+- `ThreadCommands.ts` (926)
+  CommandContext L37-43 · Built L45 · CommandBuilderBase L47-60 · CommandBuilder L61-69 · projectionOf L71-77 · SendOptions L112-125 · Thread L161-889 · delegatedTaskCommand L891-925

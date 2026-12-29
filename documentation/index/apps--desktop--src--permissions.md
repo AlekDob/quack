@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/desktop/src/permissions/
 - `MacPermission.ts` (18)
   MAC_PERMISSION_SETTINGS_URLS L3-9 · MacPermission L11 · MAC_PERMISSION_SETUP_TITLES L13-17
-- `MacPermissionHelper.ts` (191) — oxlint-disable effecttsgo/global-timers -- Poll TCC only while the native permission helper is open.
-  macAppBundlePath L26-28 · helperHtml L30-39 · MacPermissionHelper L41-190
+- `MacPermissionHelper.ts` (192) — oxlint-disable effecttsgo/global-timers -- Poll TCC only while the native permission helper is open.
+  macAppBundlePath L26-28 · helperHtml L30-40 · MacPermissionHelper L42-191
 - `MacPermissions.ts` (58)
   MacPermissions L11-20 · MacPermissionHelperError L22-29 · layer L31-57
 - `MacSettingsWindow.test.ts` (35)

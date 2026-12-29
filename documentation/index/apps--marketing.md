@@ -9,7 +9,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `astro.config.mjs` (27) — Astro loads env with an empty prefix, and under `vp run` Vite+'s loadEnv then reports every
 - `vercel.ts` (57) — Vercel's cached node_modules is linked to the workspace's .pnpm-store.
   config L3-56
-- `vite.config.ts` (23) — Astro reads astro.config.mjs. This file only configures `vp run` tasks.
+- `vite.config.ts` (38) — Astro reads astro.config.mjs. This file only configures `vp run` tasks.
 
 ## apps/marketing/scripts/
 - `copy-docs.mjs` (15) — apps/docs builds the user docs for t3.codes/docs; this deployment serves them.

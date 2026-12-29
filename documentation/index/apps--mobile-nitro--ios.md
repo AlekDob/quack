@@ -18,10 +18,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SharePayloadRecord L5-11 · ShareViewController L13-408
 
 ## apps/mobile-nitro/ios/ReactNitroWidgets/
-- `AgentActivityLiveActivity.swift` (388)
-  AgentActivityLiveActivity L5-76 · WidgetConfiguration L78-86 · AgentActivityLiveModel L88-196 · AgentActivityBannerContainer L198-225 · AgentActivityAdaptiveBanner L226-250 · AgentActivityMediumBanner L252-308 · AgentActivitySmallBanner L310-355 · AgentActivityCompactRow L357-387
-- `AgentActivityWidget.swift` (219)
-  AgentActivityEntry L6-9 · AgentActivityTimelineProvider L11-74 · AgentActivityWidget L76-87 · AgentActivityWidgetView L89-218
+- `AgentActivityLiveActivity.swift` (405)
+  AgentActivityLiveActivity L5-76 · WidgetConfiguration L78-86 · AgentActivityLiveModel L88-196 · AgentActivityBannerContainer L198-225 · AgentActivityAdaptiveBanner L226-250 · AgentActivityMediumBanner L252-308 · AgentActivitySmallBanner L310-357 · AgentActivityRowLink L358-370 · AgentActivityCompactRow L372-404
+- `AgentActivityWidget.swift` (221)
+  AgentActivityEntry L6-9 · AgentActivityTimelineProvider L11-74 · AgentActivityWidget L76-87 · AgentActivityWidgetView L89-220
 - `HomeWidget.swift` (658) — MARK: - Payload
   LossyArray L8-30 · HomeWidgetTextElement L32-36 · HomeWidgetGaugeElement L38-43 · HomeWidgetListItem L45-49 · HomeWidgetRowItem L51-70 · HomeWidgetElement L72-109 · HomeWidgetItem L111-126 · HomeWidgetText L128-133 · HomeWidgetPayload L135-139 · HomeWidgetDates L141-148 · HomeWidgetStore L150-162 · HomeWidgetEntity L164-181 · HomeWidgetQuery L183-195 · HomeWidgetConfigurationIntent L197-205 · HomeWidgetEntry L207-217 · HomeWidgetTimelineProvider L219-252 · HomeWidget L254-269 · HomeWidgetColors L271-294 · HomeWidgetView L296-365 · HomeWidgetBody L367-628 · TopFittingStack L629-657
 - `HomeWidgetInteractions.swift` (162) — MARK: - Interactive elements

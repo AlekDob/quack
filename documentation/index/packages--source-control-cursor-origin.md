@@ -6,17 +6,17 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-cursor-origin/src/server/
-- `OriginCli.ts` (551) — Requests borrow the `origin` CLI's session token and go straight to `api.cursor.com/v1/origin`
-  ORIGIN_COMMAND L36 · OriginCliError L38-61 · OriginAuthStatus L69 · parseOriginAuthStatus L71-76 · originAccount L77-80 · originRepositoryPath L93-95 · normalizeOriginRepositoryPath L99-119 · parseOriginRepository L120-142 · errorBodyMessage L143-155 · classifyOriginFailure L161-197 · classifyOriginResponse L198-234 · OriginApiInput L236-243 · OriginCli L245-269 · layer L550
+- `OriginCli.ts` (552) — Requests borrow the `origin` CLI's session token and go straight to `api.cursor.com/v1/origin`
+  ORIGIN_COMMAND L37 · OriginCliError L39-62 · OriginAuthStatus L70 · parseOriginAuthStatus L72-77 · originAccount L78-81 · originRepositoryPath L94-96 · normalizeOriginRepositoryPath L100-120 · parseOriginRepository L121-143 · errorBodyMessage L144-156 · classifyOriginFailure L162-198 · classifyOriginResponse L199-235 · OriginApiInput L237-244 · OriginCli L246-270 · layer L551
 - `OriginPullRequestProvider.ts` (1016)
   toProviderChangeRequest L99-124 · toThreads L130-166 · make L168-1015
-- `OriginSourceControlProvider.ts` (380)
-  makeDiscovery L58-75 · make L87-379
+- `OriginSourceControlProvider.ts` (383)
+  makeDiscovery L61-78 · make L90-382
 - `driver.ts` (30) — The Cursor Origin driver: repository operations, discovery, and pull requests through Origin's
   driver L25-29
 - `originPullRequests.test.ts` (39)
-- `originPullRequests.ts` (412) — Origin's REST shapes, read leniently: the API is in beta and int64 fields arrive as strings.
-  OriginActor L43-45 · OriginAvatars L46-48 · originActorId L49-55 · originAvatars L56-71 · OriginPullRequestSchema L75-118 · OriginPullRequest L119 · OriginPullRequestListSchema L121-124 · OriginRepositorySchema L126-134 · OriginRepository L135 · OriginComment L155 · OriginCommentListSchema L157-160 · OriginReviewListSchema L162-178 · OriginCommitListSchema L182-206 · OriginFileListSchema L208-223 · OriginCheckRunListSchema L225-240 · originActor L242-261 · preparedMergeability L262-272 · OriginMergeabilitySchema L274-278 · OriginGitRefSchema L280-282 · originState L284-289 · UNKNOWN_TIME L290 · originUpdatedAt L294-296 · toOriginChangeRequest L298-315 · originCheck L317-342 · checksState L344-361 · originFilesPatch L362-397 · originPullNumber L398-404 · pullReference L405-411
+- `originPullRequests.ts` (411) — Origin's REST shapes, read leniently: the API is in beta and int64 fields arrive as strings.
+  OriginActor L42-44 · OriginAvatars L45-47 · originActorId L48-54 · originAvatars L55-70 · OriginPullRequestSchema L74-117 · OriginPullRequest L118 · OriginPullRequestListSchema L120-123 · OriginRepositorySchema L125-133 · OriginRepository L134 · OriginComment L154 · OriginCommentListSchema L156-159 · OriginReviewListSchema L161-177 · OriginCommitListSchema L181-205 · OriginFileListSchema L207-222 · OriginCheckRunListSchema L224-239 · originActor L241-260 · preparedMergeability L261-271 · OriginMergeabilitySchema L273-277 · OriginGitRefSchema L279-281 · originState L283-288 · UNKNOWN_TIME L289 · originUpdatedAt L293-295 · toOriginChangeRequest L297-314 · originCheck L316-341 · checksState L343-360 · originFilesPatch L361-396 · originPullNumber L397-403 · pullReference L404-410
 - `originRepositoryLookup.test.ts` (111)
   HostService L11
 
@@ -25,3 +25,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CURSOR_ORIGIN_GIT_HOST L12 · CURSOR_ORIGIN_WEB_BASE_URL L13 · CURSOR_ORIGIN_REPOSITORY_PAGE_PATH L17-18 · parseChangeRequestUrl L23-38 · definition L40-94
 - `icon.ts` (13) — The Cursor mark, drawn in the text colour like GitHub's.
   icon L4-12
+
+## packages/source-control-cursor-origin/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

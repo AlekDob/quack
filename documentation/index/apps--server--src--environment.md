@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/environment/
-- `DirectEndpoints.test.ts` (543)
-- `DirectEndpoints.ts` (336)
-  NetworkInterfacesMap L42-44 · DirectEndpoints L47-56 · resolveBoundEndpoints L68-110 · probeCloudMetadata L163-187 · make L188-311 · layer L313-319 · startDiscovery L320-335
+- `DirectEndpoints.test.ts` (606)
+- `DirectEndpoints.ts` (359)
+  NetworkInterfacesMap L42-44 · DirectEndpoints L47-56 · resolveBoundEndpoints L68-110 · probeCloudMetadata L163-187 · make L188-334 · layer L336-342 · startDiscovery L343-358
 - `PrivateNetworkListener.test.ts` (56) — oxlint-disable effecttsgo/node-builtin-import -- Drives the listener with real sockets.
 - `PrivateNetworkListener.ts` (96) — Serves a loopback server on private addresses of this machine too.
   PrivateNetworkListener L11-17 · OpenListener L19-24 · make L25-89 · layer L91-95
@@ -17,8 +17,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `RemoteOpenTargets.ts` (141)
   RemoteOpenTargets L24-33 · make L34-138 · layer L140
 - `ServerEnvironment.test.ts` (372)
-- `ServerEnvironment.ts` (419)
-  ServerEnvironmentIdPersistenceError L37-51 · ServerEnvironment L53-59 · ServerEnvironmentIdentity L61-66 · platformOs L68-79 · platformArch L81-92 · make L190-411 · layerIdentity L413 · layer L415-418
+- `ServerEnvironment.ts` (425)
+  ServerEnvironmentIdPersistenceError L37-51 · ServerEnvironment L53-59 · ServerEnvironmentIdentity L61-66 · platformOs L68-79 · platformArch L81-92 · make L190-417 · layerIdentity L419 · layer L421-424
 - `ServerEnvironmentLabel.test.ts` (76)
 - `ServerEnvironmentLabel.ts` (228)
   ResolveServerEnvironmentLabelInput L10-12 · ServerEnvironmentLabelCommandProbe L18 · ServerEnvironmentLabelFileError L20-31 · ServerEnvironmentLabelCommandError L33-45 · normalizeLabel L47-50 · parseMachineInfoValue L52-69 · resolveServerEnvironmentLabel L203-227

@@ -6,5 +6,5 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/rpc/
-- `atomRegistry.ts` (32) — Calls `listener` with each value after the current one. A bare `subscribe` never computes a
-  appAtomRegistry L5 · AppAtomRegistryProvider L7-14 · subscribeAtomChanges L15-31
+- `atomRegistry.ts` (33) — Calls `listener` with each value after the current one. A bare `subscribe` never computes a
+  appAtomRegistry L6 · AppAtomRegistryProvider L8-15 · subscribeAtomChanges L16-32

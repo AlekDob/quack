@@ -10,27 +10,31 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   press L15-87
 - `AltMenuTap.ts` (48) — A hidden title bar also hides the menu bar Alt would reveal off macOS, so a lone Alt tap
   AltMenuKeyInput L1-12 · makeAltMenuTap L13-47
-- `ContextMenuImage.test.ts` (127)
-- `ContextMenuImage.ts` (94) — The clipboard is shared, so only the most recent Copy Image may write to it.
-  copyContextMenuImage L9-93
-- `DesktopApplicationMenu.test.ts` (434)
-  MenuServices L64-67
-- `DesktopApplicationMenu.ts` (515)
-  DesktopApplicationMenuActionError L27-37 · DesktopApplicationMenu L39-44 · DesktopApplicationMenuRuntimeServices L46-56 · make L203-512 · layer L514
+- `ContextMenuImage.test.ts` (118)
+- `ContextMenuImage.ts` (91) — The clipboard is shared, so only the most recent Copy Image may write to it.
+  copyContextMenuImage L9-90
+- `DesktopApplicationMenu.test.ts` (444)
+  MenuServices L65-68
+- `DesktopApplicationMenu.ts` (538)
+  DesktopApplicationMenuActionError L29-39 · DesktopApplicationMenu L41-48 · DesktopApplicationMenuRuntimeServices L50-60 · make L224-535 · layer L537
 - `DesktopFrontendPages.ts` (65)
   PICKER_ORIGIN L10 · GUIDE L11 · TERMS L12 · pickerHtml L14-47 · unavailableHtml L48-64
 - `DesktopFrontendPicker.ts` (171)
   pickCustomFrontend L19-170
-- `DesktopWindow.test.ts` (1270)
-  makeFakeBrowserWindow L72-184 · layerTest L244-402
-- `DesktopWindow.ts` (1586)
-  ContextMenuImageCopyError L69-77 · parseMailtoAddress L81-94 · syncMacosWindowButtons L96-105 · WindowTitleBarOptions L119-122 · DesktopWindowRuntimeServices L124-136 · DesktopWindowError L138-140 · MainWindowZoomDirection L142 · MainWindowContentsCommand L143 · DesktopWindow L145-178 · getIconOption L180-190 · getInitialWindowBackgroundColor L192-194 · DisplayBounds L196-198 · windowFitsWithinDisplay L201-212 · overlapArea L214-218 · displayMatching L220-236 · normalBoundsOnWindowDisplay L237-256 · readDisplayBoundsOrEmpty L258-264 · windowBoundsEqual L266-276 · WindowState L278-281 · resolveInitialMainWindowBounds L283-294 · restoredOnAnotherDisplay L296-309 · makeWindowStateReader L310-345 · returnToDisplayAfterRestore L346-374 · buildConnectingSplashDataUrl L376-389 · isSameOriginRendererNavigation L391-407 · isRetryableDevelopmentRendererLoadFailure L409-423 · concealPendingQuitWindow L425-437 · getWindowTitleBarOptions L439-461 · syncWindowAppearance L463-480 · RevealSubscription L482 · +3 more
+- `DesktopTray.ts` (190)
+  DesktopTray L22-32 · make L33-187 · layer L189
+- `DesktopWindow.test.ts` (1429)
+  makeFakeBrowserWindow L78-187 · layerTest L247-406
+- `DesktopWindow.ts` (1681)
+  ContextMenuImageCopyError L69-77 · parseMailtoAddress L81-94 · syncMacosWindowButtons L96-105 · WindowTitleBarOptions L119-122 · DesktopWindowRuntimeServices L124-136 · DesktopWindowError L138-140 · MainWindowZoomDirection L142 · MainWindowContentsCommand L143 · DesktopWindow L145-178 · getIconOption L180-190 · getInitialWindowBackgroundColor L192-194 · DisplayBounds L196-198 · windowFitsWithinDisplay L201-212 · overlapArea L214-218 · displayMatching L220-236 · normalBoundsOnWindowDisplay L237-256 · readDisplayBoundsOrEmpty L258-264 · windowBoundsEqual L266-276 · WindowState L278-283 · resolveInitialMainWindowBounds L285-296 · restoredOnAnotherDisplay L298-311 · makeWindowStateReader L312-347 · returnToDisplayAfterRestore L348-379 · fitUnmaximizedWindowAfterDisplayRemoval L380-402 · buildConnectingSplashDataUrl L404-417 · isSameOriginRendererNavigation L419-435 · isRetryableDevelopmentRendererLoadFailure L437-451 · concealPendingQuitWindow L453-465 · getWindowTitleBarOptions L467-489 · syncWindowAppearance L491-508 · +4 more
+- `LinuxTrayHost.ts` (77) — Runs a check on its own session bus connection. No bus, an error, or no answer in time is false.
+  linuxTrayHostAvailable L63-67 · linuxTrayIconRegistered L68-76
 - `MacKeyHold.ts` (59) — CGEventTypes.h: kCGEventSourceStateCombinedSessionState and kCGEventKeyUp.
   MacKeyboard L7-10 · watchMacKeyHold L42-58
-- `QuitHold.test.ts` (273)
-  makeInput L11-23 · makeHarness L25-272
-- `QuitHold.ts` (237) — oxlint-disable effecttsgo/global-timers -- Synchronous before-input-event handler; key events must be timed an
-  QUIT_HOLD_DURATION_MS L6 · QUIT_DOUBLE_PRESS_MS L7-10 · QuitHoldKeyInput L16-25 · QuitShortcutOptions L27-35 · makeQuitShortcutHandler L37-236
+- `QuitHold.test.ts` (274)
+  makeInput L12-24 · makeHarness L26-273
+- `QuitHold.ts` (238) — oxlint-disable effecttsgo/global-timers -- Synchronous before-input-event handler; key events must be timed an
+  QUIT_HOLD_DURATION_MS L7 · QUIT_DOUBLE_PRESS_MS L8-11 · QuitHoldKeyInput L17-26 · QuitShortcutOptions L28-36 · makeQuitShortcutHandler L38-237
 - `RemoteRequestHeaders.test.ts` (134)
 - `RemoteRequestHeaders.ts` (130) — `*://` matches only http and https, so WebSocket schemes are listed separately.
   MainWindowRequestHeaderPolicy L8-14 · MainWindowRequestHeaderDetails L16-21 · normalizeHostname L23-28 · isLoopbackHostname L30-39 · toHttpOrigin L41-49 · isSubframe L51-57 · hasExactDesktopOriginHeader L59-70 · shouldPreserveOriginHeader L72-90 · stripDesktopOriginHeaders L91-113 · installMainWindowRemoteRequestHeaderPolicy L115-129
@@ -39,6 +43,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   resolveSpellCheckerLanguages L24-54
 - `WslImagePaste.ts` (55) — oxlint-disable-next-line effecttsgo/node-builtin-import -- execFile bounds binary stdout from the native Windo
   trackWslImagePaste L20-37 · takeWslImagePaste L39-54
-- `backgroundThrottling.ts` (20) — Keeps a hidden page running while `reason` needs it. Chromium has one throttling switch per
-  holdBackgroundThrottlingOff L9-19
+- `backgroundThrottling.ts` (37) — Reading the state of a crashed page's frame throws.
+  holdBackgroundThrottlingOff L16-36
 - `decodeContextMenuImage.js` (19)

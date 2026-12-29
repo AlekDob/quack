@@ -10,12 +10,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TerminalOutputScreen L32-152
 - `TerminalSurface.tsx` (193)
   NativeProps L9-29 · TerminalAccessoryItem L75-82 · TerminalSurfaceHandle L84-88 · TerminalEvents L90-102 · TerminalSurface L103-192
-- `ThreadTerminalScreen.tsx` (847)
-  ToolbarAction L82-90 · inferHostPlatform L92-100 · pickRunningTerminalSessionForBootstrap L102-113 · useTerminalAccess L115-131 · useTerminalThread L132-146 · ThreadTerminalInspectorProps L148-157 · ThreadTerminalScreen L158-198 · readLiveTerminalSessions L200-217 · ThreadTerminal L219-803 · TerminalSpinner L805-820 · TerminalMessage L822-846
+- `ThreadTerminalScreen.tsx` (848)
+  ToolbarAction L80-88 · inferHostPlatform L90-98 · pickRunningTerminalSessionForBootstrap L100-111 · useTerminalAccess L113-129 · useTerminalThread L130-147 · ThreadTerminalInspectorProps L149-158 · ThreadTerminalScreen L159-199 · readLiveTerminalSessions L201-218 · ThreadTerminal L220-804 · TerminalSpinner L806-821 · TerminalMessage L823-847
 - `terminalLaunchContext.ts` (116)
   TerminalLocationLike L4-7 · PendingTerminalLaunchTarget L9-13 · PendingTerminalLaunch L15-21 · pendingTerminalLaunchKey L25-27 · stagePendingTerminalLaunch L29-40 · takePendingTerminalLaunch L42-52 · resolvePreferredThreadWorktreePath L54-59 · resolveTerminalOpenLocation L61-87 · useInitialTerminalLaunchLocation L88-115
-- `terminalMenu.ts` (168)
-  TerminalMenuSession L14-21 · basename L31-41 · getTerminalStatusLabel L43-68 · nextOpenTerminalId L69-82 · buildTerminalMenuSessions L84-124 · previousLiveTerminalId L125-146 · resolveProjectScriptTerminalId L148-158 · projectScriptMenuIcon L160-167
+- `terminalMenu.ts` (169)
+  TerminalMenuSession L15-22 · basename L32-42 · getTerminalStatusLabel L44-69 · nextOpenTerminalId L70-83 · buildTerminalMenuSessions L85-125 · previousLiveTerminalId L126-147 · resolveProjectScriptTerminalId L149-159 · projectScriptMenuIcon L161-168
 - `terminalOutputWriter.ts` (57) — One writer per mounted native view; intermediate snapshots can be coalesced safely.
   createTerminalOutputWriter L8-56
 - `terminalTheme.ts` (131)
@@ -24,5 +24,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TerminalGridSize L3-6 · TerminalUiStateTarget L8-12 · terminalUiStateKey L16-18 · getCachedTerminalGridSize L20-22 · cacheTerminalGridSize L24-34
 - `useTerminalExitNavigation.ts` (68) — apps/mobile's useTerminalExitNavigation: leaves a terminal screen whose shell exited, to another
   useTerminalExitNavigation L12-67
-- `useThreadTerminalMenu.ts` (165)
-  useThreadTerminalMenu L51-164
+- `useThreadTerminalMenu.ts` (162)
+  useThreadTerminalMenu L48-161

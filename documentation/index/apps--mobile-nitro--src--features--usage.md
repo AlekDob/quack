@@ -6,14 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/usage/
+- `UsageAccessCard.tsx` (161)
+  UsageAccessCard L29-116 · UsageAccessRow L118-160
 - `UsageAccountScreen.tsx` (307)
   Card L49-59 · PillButton L61-86 · ResetCredits L87-170 · UsageAccountScreen L172-306
 - `UsageDailyChart.tsx` (49)
   UsageDailyChartProps L9-20 · UsageDailyChart L21-48
-- `UsageLimits.tsx` (696)
-  useNowMinuteMs L65-68 · selectPresentations L70-79 · useRefreshLimits L80-113 · accountName L115-121 · AccountChip L123-135 · PaceTick L140-159 · CreditCount L161-173 · PoolWindowRow L175-392 · useUsageLimitBlocks L595-689 · ManageUsage L691-695
-- `UsageScreen.tsx` (958)
-  UsageView L59 · BlockItem L77 · Blocks L78 · useIsFocused L85-98 · UsageScreen L100-452 · SectionCard L454-471 · Hairline L473-476 · ColorKey L478-482 · ChatGptUsageSummary L484-511 · sessionLabel L513-518 · UsageSummary L520-540 · ChartCard L542-647 · UsageRows L649-716 · MetricCell L718-739 · TotalsSection L741-821 · UsageShareBar L823-871 · BreakdownSection L873-957
+- `UsageLimits.tsx` (714)
+  useNowMinuteMs L65-68 · selectPresentations L70-79 · useRefreshLimits L80-113 · accountName L115-121 · AccountChip L123-135 · PaceTick L140-176 · CreditCount L178-190 · PoolWindowRow L192-410 · useUsageLimitBlocks L613-707 · ManageUsage L709-713
+- `UsageScreen.tsx` (1024)
+  UsageView L67 · BlockItem L85 · Blocks L86 · useIsFocused L93-106 · UsageScreen L108-518 · SectionCard L520-537 · Hairline L539-542 · ColorKey L544-548 · ChatGptUsageSummary L550-577 · sessionLabel L579-584 · UsageSummary L586-606 · ChartCard L608-713 · UsageRows L715-782 · MetricCell L784-805 · TotalsSection L807-887 · UsageShareBar L889-937 · BreakdownSection L939-1023
 - `limitLabels.test.ts` (40)
 - `limitLabels.ts` (67)
   resetLabels L8-25 · refillLabel L27-48 · paceTickFraction L49-52 · emailInitials L54-59 · accountHue L60-66
@@ -21,14 +23,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   day L7-68
 - `usageChartData.ts` (59) — Bottom-first, empty providers left out.
   UsageChartMetric L6 · UsageChartDay L8-13 · UsageChartBar L15-22 · buildChartDays L23-40 · buildChartBars L41-58
-- `usageColors.ts` (33) — Same values as apps/mobile's providerColors, so both apps chart alike.
-  useProviderColors L6-18 · useUsageMixColors L20-32
+- `usageColors.ts` (34) — Same values as apps/mobile's providerColors, so both apps chart alike.
+  useProviderColors L6-19 · useUsageMixColors L21-33
 - `usageEnvironmentSelection.test.ts` (29)
 - `usageEnvironmentSelection.ts` (17) — Null follows all environments, including ones connected after the menu opened.
   toggleUsageEnvironment L4-16
-- `usageLimitsRefresh.test.ts` (108)
-  RefreshResult L7 · setup L40-107
-- `usageLimitsRefresh.ts` (70) — Whether the last finished limits refresh for an environment failed. Not kept
-  refreshEnvironmentLimits L16-39 · environmentIdsKey L46-48 · splitEnvironmentIds L50-54 · limitsAutoRefreshSetAtom L55-61 · limitsRefreshFailuresAtom L63-69
+- `usageLimitsRefresh.test.ts` (109)
+  RefreshResult L8 · setup L41-108
+- `usageLimitsRefresh.ts` (71) — Whether the last finished limits refresh for an environment failed. Not kept
+  refreshEnvironmentLimits L17-40 · environmentIdsKey L47-49 · splitEnvironmentIds L51-55 · limitsAutoRefreshSetAtom L56-62 · limitsRefreshFailuresAtom L64-70
 - `usageProviders.ts` (33)
-  PROVIDER_ORDER L7-16 · usageProviderKind L18-21 · PROVIDER_LABEL L23-32
+  PROVIDER_ORDER L5-15 · usageProviderKind L17-20 · PROVIDER_LABEL L22-32

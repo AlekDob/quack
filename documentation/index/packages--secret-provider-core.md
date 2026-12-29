@@ -6,13 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/secret-provider-core/src/server/
-- `SecretResolver.test.ts` (179)
-  fakeDriver L30-56
-- `SecretResolver.ts` (171) — Reads secrets that settings point at through a configured secret provider. Each read, including
-  SecretResolver L14-31 · CachedSecret L36-40 · ReadablePlan L44-48 · make L50-167 · layer L169-170
+- `SecretResolver.test.ts` (175)
+  fakeDriver L26-52
+- `SecretResolver.ts` (172) — Reads secrets that settings point at through a configured secret provider. Each read, including
+  SecretResolver L15-32 · CachedSecret L37-41 · ReadablePlan L45-49 · make L51-168 · layer L170-171
 - `driver.ts` (47) — What the server gives every driver. A driver builds anything else it needs itself.
   SecretProviderDriverServices L11-14 · SecretProviderDriver L16-27 · defineSecretProviderDriver L29-46
 
 ## packages/secret-provider-core/src/shared/
 - `definition.ts` (36) — What clients and the server both need to know about one kind of secret provider.
   SecretProviderDefinition L5-13 · defineSecretProvider L15-17 · SecretProviderDefinitionRegistry L19-22 · makeSecretProviderDefinitionRegistry L24-35
+
+## packages/secret-provider-core/
+- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.

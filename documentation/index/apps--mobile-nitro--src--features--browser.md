@@ -14,10 +14,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BrowserTabMenu L57-193
 - `LocalPreviewScreen.tsx` (240)
   LocalPreviewInspectorProps L24-34 · LocalPreviewScreen L35-209 · portOf L211-218 · hostOf L220-228 · forDevice L229-231 · normalizedOrNull L233-239
-- `PreviewStream.tsx` (541)
-  PreviewStreamRef L34-38 · PreviewPictureInPictureState L40-43 · StreamBridge L45-57 · StreamProps L59-66 · answerFileChooser L71-85 · offerDownload L87-93 · PreviewStream L95-132 · AuthorizedPreviewStream L134-192 · PreviewStreamDocumentView L194-540
-- `ThreadBrowserFloat.tsx` (144)
-  ThreadBrowserFloat L22-69 · FloatingBrowserPlayer L71-143
+- `PreviewStream.tsx` (559)
+  PreviewStreamRef L43-47 · PreviewPictureInPictureState L49-52 · StreamBridge L54-66 · StreamProps L68-75 · answerFileChooser L80-94 · offerDownload L96-102 · PreviewStream L104-141 · AuthorizedPreviewStream L143-201 · PreviewStreamDocumentView L203-558
+- `ThreadBrowserFloat.tsx` (145)
+  ThreadBrowserFloat L23-70 · FloatingBrowserPlayer L72-144
 - `browserTabs.ts` (53)
   latestBrowserTab L7-12 · browserTabUrl L14-16 · browserTabTitle L18-28 · loopbackUrlForDevice L29-42 · localPreviewUrlForDevice L43-52
 - `openLocalPreview.ts` (14) — apps/mobile's useOpenLocalPreview: an environment's localhost page in this device's webview.

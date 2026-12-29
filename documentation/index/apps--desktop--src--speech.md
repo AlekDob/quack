@@ -8,5 +8,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/desktop/src/speech/
 - `AppleSpeech.test.ts` (170)
   HelperOutput L17-22 · makeProcess L24-42 · setup L44-169
-- `AppleSpeech.ts` (210)
-  encodeSpeechWav L26-62 · AppleSpeech L64-74 · layer L79-209
+- `AppleSpeech.ts` (211)
+  encodeSpeechWav L27-63 · AppleSpeech L65-75 · layer L80-210

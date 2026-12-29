@@ -8,16 +8,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/desktop/
 - `DesktopAppActivationCoordinator.tsx` (41)
   DesktopAppActivationCoordinator L6-40
-- `DesktopWebLinkCoordinator.browser.test.tsx` (279)
-  setup L144-158 · mount L159-202
-- `DesktopWebLinkCoordinator.tsx` (285)
-  routeThreadRef L59-71 · threadShowingBrowser L72-83 · DesktopWebLinkCoordinator L85-284
+- `DesktopWebLinkCoordinator.browser.test.tsx` (280)
+  setup L145-159 · mount L160-203
+- `DesktopWebLinkCoordinator.tsx` (286)
+  routeThreadRef L60-72 · threadShowingBrowser L73-84 · DesktopWebLinkCoordinator L86-285
 - `RunningThreadKeepAlive.tsx` (9)
   RunningThreadKeepAlive L5-8
-- `SnapShotCoordinator.browser.test.ts` (468)
-  setup L71-467
-- `SnapShotCoordinator.tsx` (609)
-  CaptureTarget L54 · CaptureFailure L55 · isSameCaptureTarget L57-60 · resolveExistingSnapShotTarget L62-83 · resolveSnapShotAttachmentTarget L84-93 · beginSnapShotAnimationWhenReady L97-111 · dismissFailedSnapShot L113-127 · resolveSnapShotTargetOnce L129-139 · resolveSnapShotDeliveryTarget L141-154 · afterNextPaint L156-166 · deliverSnapShot L168-245 · useSnapShotCaptureState L247-272 · Active L274-559 · useRememberLastUsedProject L561-590 · SnapShotCoordinator L591-608
+- `SnapShotCoordinator.browser.test.ts` (466)
+  setup L69-465
+- `SnapShotCoordinator.tsx` (631)
+  CaptureTarget L61 · CaptureFailure L62 · isSameCaptureTarget L64-67 · resolveExistingSnapShotTarget L69-90 · resolveSnapShotAttachmentTarget L91-100 · beginSnapShotAnimationWhenReady L104-118 · dismissFailedSnapShot L120-134 · resolveSnapShotTargetOnce L136-146 · resolveSnapShotDeliveryTarget L148-161 · afterNextPaint L163-173 · deliverSnapShot L175-187 · deliverSnapShotAddition L189-267 · useSnapShotCaptureState L269-294 · Active L296-581 · useRememberLastUsedProject L583-612 · SnapShotCoordinator L613-630
 - `SnapShotShortcutKeys.tsx` (27)
   SnapShotShortcutKeys L5-26
 - `SshPasswordPromptDialog.browser.test.tsx` (60)

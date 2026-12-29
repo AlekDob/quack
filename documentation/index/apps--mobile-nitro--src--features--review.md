@@ -8,14 +8,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/review/
 - `ChangedFilesInspectorPane.tsx` (179)
   ChangedInspectorFile L29-34 · Rows L36-42 · ChangedFileRow L46-94 · ChangedFilesInspectorPane L104-178
-- `PendingReviewComments.tsx` (60) — apps/mobile's review comment chips in the draft: each opens review, or comes out of the draft.
-  PendingReviewComments L14-59
+- `PendingReviewComments.tsx` (64) — apps/mobile's review comment chips in the draft: each opens review, or comes out of the draft.
+  PendingReviewComments L16-63
 - `ReviewCommentScreen.tsx` (207)
   ReviewCommentScreen L36-206
-- `ReviewDiffView.tsx` (276)
-  NativeProps L19-41 · ReviewDiffHandle L92-94 · ReviewDiffEvents L96-109 · ReviewDiffView L110-275
-- `ThreadReviewScreen.tsx` (638)
-  useGitPreview L78-97 · ThreadReviewInspectorProps L99-109 · ThreadReviewScreen L110-631 · toggled L633-637
+- `ReviewDiffView.tsx` (278)
+  NativeProps L19-41 · ReviewDiffHandle L92-94 · ReviewDiffEvents L96-110 · ReviewDiffView L111-277
+- `ThreadReviewScreen.tsx` (641)
+  useGitPreview L80-99 · ThreadReviewInspectorProps L101-111 · ThreadReviewScreen L112-634 · toggled L636-640
 - `nativeReviewDiffAdapter.ts` (668)
   ReviewInlineComment L29-39 · NATIVE_REVIEW_DIFF_CONTENT_WIDTH L51 · opaqueNativeHexColor L53-72 · NativeReviewDiffTypography L74-81 · createNativeReviewDiffStyle L82-127 · NATIVE_REVIEW_DIFF_ROW_HEIGHT L129 · NativeReviewDiffData L131-138 · NativeReviewDiffCommentTarget L140-144 · NoticeText L146 · BuildNativeReviewDiffDataInput L148-153 · CachedNativeReviewDiffData L155-160 · PreparedNativeReviewFileRows L162-178 · PreparedNativeReviewDiffData L180-182 · buildReviewCommentsCacheKey L187-207 · createNativeReviewDiffTheme L208-229 · mapChangeType L231-243 · createNoticeRow L245-252 · noticeRowsForFile L254-289 · trimWordDiffRanges L291-311 · nonWhitespaceLength L313-315 · shouldUseWordDiffRanges L317-335 · addNativeWordDiffRanges L337-392 · mapLineRow L394-410 · prepareFileRows L412-489 · insertFileComments L491-544 · prepareNativeReviewDiffData L546-596 · pickCommentedFile L597-608 · buildCommentedNativeReviewDiffData L610-645 · getCachedNativeReviewDiffData L647-667
 - `nativeReviewDiffHighlighter.ts` (464) — Copied from apps/mobile's features/diffs/nativeReviewDiffHighlighter.ts, without its tracing.

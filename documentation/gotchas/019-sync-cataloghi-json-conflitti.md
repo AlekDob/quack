@@ -94,3 +94,5 @@ Il merge va fatto nella cartella principale: `sync-upstream.sh` fa `git checkout
 Per i tipi: `pnpm exec effect-tsgo tsrs --noEmit -p tsconfig.json` dentro il pacchetto (gli script `typecheck` non ci sono più). `vp run check apps/web` supera i 9 minuti sul VPS. Su desktop il comando diretto dà TS2367 in `shared/src/markdownLinks.ts` (file di T3), mentre `vp run check apps/desktop` passa.
 
 Il pre-commit (lint sulle centinaia di file del merge) dura circa 15 minuti: lancia il commit in background con almeno 1 ora di limite.
+
+**2026-12-29**: `pnpm install` in un worktree nuovo si è fermato per oltre 30 minuti senza output; con `CI=true` finisce in 25 secondi (probabile domanda interattiva). Dopo `translate-it.mjs` formatta anche `apps/desktop/src/i18n/translations`, se no `vp run check apps/desktop/src` fallisce.

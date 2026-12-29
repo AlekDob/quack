@@ -41,8 +41,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `managedRelayLayer.test.ts` (69) — <reference types="node" />
 - `managedRelayLayer.ts` (19)
   layer L13-18
-- `managedRelayState.ts` (100)
-  deregisterManagedRelayEnvironmentCommand L30-42 · useManagedRelayEnvironments L48-67 · refreshManagedRelayEnvironments L69-74 · decideManagedRelayHostRequestCommand L76-82 · useManagedRelayHostRequests L89-99
+- `managedRelayState.ts` (101)
+  deregisterManagedRelayEnvironmentCommand L31-43 · useManagedRelayEnvironments L49-68 · refreshManagedRelayEnvironments L70-75 · decideManagedRelayHostRequestCommand L77-83 · useManagedRelayHostRequests L90-100
 - `managedRelayTokenStore.ts` (134)
   ManagedRelayTokenStoreError L33-44 · logStoreFailure L46-53 · managedRelayAccessTokenStore L119-133
 - `publicConfig.ts` (106)

@@ -11,13 +11,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `BrowserTraceCollector.test.ts` (70)
 - `BrowserTraceCollector.ts` (41)
   BrowserTraceCollector L10-17 · make L18-37 · layer L39-40
-- `DefectReporter.test.ts` (84)
-  TestRpcs L16-19 · TestRpc L20
+- `DefectReporter.test.ts` (87)
+  TestRpcs L19-22 · TestRpc L23
 - `DefectReporter.ts` (48) — At Full, a defect is reported as its class and app frames. Its message and stack stay local.
   layer L47
 - `EventLoopMonitor.test.ts` (16) — A connecting client samples, then the loop blocks until the scheduled sample runs.
-- `EventLoopMonitor.ts` (286)
-  EventLoopMonitor L33-43 · EventLoopReadings L44-69 · makeLagTracker L70-86 · StallLogOptions L150-153 · layer L276-285
+- `EventLoopMonitor.ts` (266)
+  EventLoopMonitor L33-43 · EventLoopReadings L44-69 · makeLagTracker L70-86 · StallLogOptions L150-153 · layer L256-265
 - `HeapAttribution.ts` (108) — Smaller growth is noise from concurrent fibers; an attribute on every span would bloat exports.
   Growth L18-26 · make L27-107
 - `HeapSnapshot.ts` (50) — oxlint-disable effecttsgo/node-builtin-import -- v8.writeHeapSnapshot has no Effect equivalent.
@@ -26,11 +26,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   rpcRequestsTotal L10-13 · rpcRequestDuration L15-17 · orchestrationEffectClaimsTotal L28-34 · orchestrationEffectQueueWait L36-42 · otlpExportAttemptFailuresTotal L43-50 · providerSessionsTotal L52-55 · providerTurnsTotal L57-60 · providerTurnDuration L62-66 · serverResidentBytes L67-70 · serverHeapUsedBytes L72-75 · serverCpuUtilization L77-79 · serverEventLoopUtilization L81-83 · serverEventLoopDelayMax L85-88 · runsTotal L90-93 · runDuration L95-97 · runQueueWait L99-101 · gitCommandsTotal L103-106 · gitCommandDuration L108-110 · terminalSessionsTotal L112-115 · webhookDeliveriesTotal L117-120 · webhookDeliveryDuration L122-124 · webhookHeldDelay L126-129 · webhookRunsTotal L131-134 · secretRequestsTotal L136-139 · secretRefsConsumedTotal L141-144 · metricAttributes L146-148 · increment L150-154 · WithMetricsOptions L156-165 · withMetrics L210-217 · withCommandMetrics L218-226
 - `Observability.ts` (115)
   layer L22-114
-- `OtlpEndpointCheck.test.ts` (226)
-  PostedRequest L26-31
-- `OtlpEndpointCheck.ts` (114)
-  OtlpEndpointCheck L21-26 · layer L113
+- `OtlpEndpointCheck.test.ts` (224)
+  PostedRequest L24-29
+- `OtlpEndpointCheck.ts` (115)
+  OtlpEndpointCheck L22-27 · layer L114
 - `OtlpExportFailures.ts` (55) — Re-provides the HttpClient and OtlpSerialization one OTLP exporter uses, counting its failed
   layer L17-54
-- `RpcInstrumentation.ts` (380)
-  WsRpcMethod L17-19 · RPC_METHOD_NAMES L308-310 · STREAMING_RPC_METHODS L311-315 · RpcInstrumentation L330-332 · makeRpcInstrumentationLayer L337-379
+- `RpcInstrumentation.ts` (381)
+  WsRpcMethod L14-16 · RPC_METHOD_NAMES L307-309 · STREAMING_RPC_METHODS L310-314 · RpcInstrumentation L329-331 · makeRpcInstrumentationLayer L336-380

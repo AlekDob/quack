@@ -6,12 +6,14 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/cloud/
-- `CloudEnvironmentConnectList.tsx` (508)
-  discoveredCompatibilityError L53-58 · SavedCloudEnvironmentConnection L60-66 · RemoteEnvironmentRowsSkeleton L68-80 · CloudEnvironmentConnectRows L82-507
+- `CloudEnvironmentConnectList.tsx` (506)
+  discoveredCompatibilityError L51-56 · SavedCloudEnvironmentConnection L58-64 · RemoteEnvironmentRowsSkeleton L66-78 · CloudEnvironmentConnectRows L80-505
 - `ConnectCliAuthSurface.tsx` (106)
   ConnectCliAuthorizeSurface L24-105
-- `ConnectOnboardingDialog.tsx` (483)
-  ConnectOnboardingDialog L55-59 · OnboardingStep L61 · canPublishOnEnvironment L65-72 · ConfiguredConnectOnboardingDialog L74-337 · PublishStep L344-404 · OnboardingTunnelLimitAlert L406-419 · OnboardingToggleRow L421-448 · DevicesStep L450-482
+- `ConnectOnboardingDialog.tsx` (489)
+  ConnectOnboardingDialog L57-61 · OnboardingStep L63 · canPublishOnEnvironment L67-74 · ConfiguredConnectOnboardingDialog L76-343 · PublishStep L350-410 · OnboardingTunnelLimitAlert L412-425 · OnboardingToggleRow L427-454 · DevicesStep L456-488
+- `ConnectOnboardingDialogHost.tsx` (43)
+  loadConnectOnboardingDialog L8-22 · preloadConnectOnboardingDialog L23-25 · ConnectOnboardingDialogHost L29-42
 - `HostRequests.tsx` (279)
   useHostRequestDecision L41-63 · HostRequestDetails L65-85 · DesktopHostRequestNotice L87-94 · HostRequestWatcher L96-198 · T3ConnectHostRequests L199-278
 - `RelayClientInstallDialog.tsx` (132)

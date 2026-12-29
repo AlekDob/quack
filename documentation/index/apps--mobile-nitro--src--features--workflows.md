@@ -6,17 +6,17 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/workflows/
-- `WorkflowRunScreen.tsx` (494)
-  focusOnMount L59-63 · QuestionReason L64 · QuestionCard L66-189 · RunBody L191-416 · CenteredMessage L418-444 · WorkflowRunScreen L445-493
-- `WorkflowRunsAbout.tsx` (92)
-  WorkflowRunsAbout L27-91
-- `WorkflowStepCard.tsx` (340)
-  reportFailure L51-56 · workflowQueryError L57-67 · plain L68-70 · workflowToneColor L71-84 · WorkflowChip L85-106 · Card L108-127 · Facts L129-167 · useWorkflowSessionId L168-173 · WorkflowThreadOpen L178-191 · useWorkflowThreadTarget L192-220 · BeatCard L221-323 · workflowRunFeedOf L324-337 · workflowRunTitle L338-339
+- `WorkflowRunScreen.tsx` (495)
+  focusOnMount L57-61 · QuestionReason L62 · QuestionCard L64-190 · RunBody L192-417 · CenteredMessage L419-445 · WorkflowRunScreen L446-494
+- `WorkflowRunsAbout.tsx` (93)
+  WorkflowRunsAbout L28-92
+- `WorkflowStepCard.tsx` (339)
+  reportFailure L49-54 · workflowQueryError L55-65 · plain L66-68 · workflowToneColor L69-82 · WorkflowChip L83-104 · Card L106-125 · Facts L127-165 · useWorkflowSessionId L166-171 · WorkflowThreadOpen L176-189 · useWorkflowThreadTarget L190-218 · BeatCard L219-322 · workflowRunFeedOf L323-336 · workflowRunTitle L337-338
 - `WorkflowStepScreen.tsx` (136)
   WorkflowStepScreen L32-135
-- `WorkflowSubject.tsx` (84) — What a subject is called in one line: its label, then its title when that says more.
-  workflowSubjectLine L15-20 · useOpenWorkflowThread L21-42 · useWorkflowSubjectOpener L43-83
+- `WorkflowSubject.tsx` (85) — What a subject is called in one line: its label, then its title when that says more.
+  workflowSubjectLine L16-21 · useOpenWorkflowThread L22-43 · useWorkflowSubjectOpener L44-84
 - `WorkflowTimeline.tsx` (573)
   StepTone L25-28 · StepMark L43-82 · StepDot L83-101 · VerbTone L103-105 · TimelineRow L106-188 · Line L189-213 · Rail L214-224 · BranchOut L225-235 · BranchBack L236-246 · OpenEnd L247-260 · WorkflowTimeline L269-572
-- `WorkflowsScreen.tsx` (435)
-  FilterChip L73-105 · RunRow L107-180 · EnvironmentRuns L182-270 · WorkflowsScreen L271-434
+- `WorkflowsScreen.tsx` (434)
+  FilterChip L74-106 · RunRow L108-179 · EnvironmentRuns L181-269 · WorkflowsScreen L270-433

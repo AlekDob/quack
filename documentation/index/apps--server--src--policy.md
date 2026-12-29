@@ -6,18 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/policy/
-- `ManagedPolicy.test.ts` (645)
-- `ManagedPolicy.ts` (250) — ManagedPolicy - the administrator's machine-wide policy file, read once at startup. A file this
-  ManagedPolicy L35-46 · LimitsSummary L48 · loadedPolicy L53-72 · deniedBy L73-80 · fromDocument L95-144 · summarizeLimits L145-191 · load L196-201 · layer L240-247 · layerTest L248-249
+- `ManagedPolicy.test.ts` (646)
+- `ManagedPolicy.ts` (266) — ManagedPolicy - the administrator's machine-wide policy file, read once at startup. A file this
+  ManagedPolicy L35-46 · LimitsSummary L48 · loadedPolicy L53-72 · deniedBy L73-83 · fromDocument L109-158 · summarizeLimits L159-207 · load L212-217 · layer L256-263 · layerTest L264-265
 - `managedLimits.test.ts` (430)
-- `managedLimits.ts` (245) — managedLimits - what `limits.clients` and `limits.connect` in the managed policy allow, and the
-  PolicyDocument L29 · ManagedPolicyRefusedError L31-46 · allowsAuthPolicy L62-71 · allowsRemoteClients L72-75 · allowsConnect L76-77 · refuseConnect L86 · closeTailscaleServeTo L112-205 · refuseRemoteClients L207-214 · checkServerReachability L215-244
-- `managedProviders.ts` (632)
-  KnownDriver L27-31 · knownDriverLabels L79-80 · PinnedConfigField L83-89 · ProviderWriteVerdict L100-112 · ManagedProviders L113-128 · unmanagedProviders L130-135 · disallowedDriverReason L140-154 · providerHostEnvironment L158-190 · DriverRule L237-242 · makeManagedProviders L303-631
-- `managedSettings.ts` (581)
-  Segments L59-64 · ManagedSettings L161-199 · unmanagedSettings L201-208 · Entry L210-215 · Lock L217-224 · listManageableSettings L276-305 · makeManagedSettings L306-580
+- `managedLimits.ts` (242) — managedLimits - what `limits.clients` and `limits.connect` in the managed policy allow, and the
+  PolicyDocument L26 · ManagedPolicyRefusedError L28-43 · allowsAuthPolicy L59-68 · allowsRemoteClients L69-72 · allowsConnect L73-74 · refuseConnect L83 · closeTailscaleServeTo L109-202 · refuseRemoteClients L204-211 · checkServerReachability L212-241
+- `managedProviders.ts` (638)
+  KnownDriver L32-36 · knownDriverLabels L85-86 · PinnedConfigField L89-95 · ProviderWriteVerdict L106-118 · ManagedProviders L119-134 · unmanagedProviders L136-141 · disallowedDriverReason L146-160 · providerHostEnvironment L164-196 · DriverRule L243-248 · makeManagedProviders L309-637
+- `managedSettings.ts` (623)
+  Segments L60-65 · ManagedSettings L162-200 · unmanagedSettings L202-209 · Entry L211-216 · Lock L218-225 · listManageableSettings L312-341 · makeManagedSettings L342-622
 - `managedUpdates.ts` (36) — The update mirror the policy sends updates to, or `undefined` for the public releases. It wins
   managedUpdateMirror L12-23 · managedUpdateRefusal L24-35
 - `policyTemplates.test.ts` (49)
-- `policyTemplates.ts` (407)
-  ValueName L11 · ListKey L12 · Element L14-34 · Policy L36-43 · windowsAdmx L238-276 · windowsAdml L291-326 · macosProfile L361-406
+- `policyTemplates.ts` (413)
+  ValueName L11 · ListKey L12 · Element L14-34 · Policy L36-43 · windowsAdmx L244-282 · windowsAdml L297-332 · macosProfile L367-412

@@ -10,30 +10,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   readAppleSpeechLocales L13-15 · supportsAppleSpeechLocale L17-20 · resolveAppleSpeechLocale L22-29 · probeLocales L31-45 · subscribe L47-58 · useAppleSpeechLocales L59-61
 - `browserMicrophones.ts` (52)
   BrowserMicrophone L14-16 · listAudioInputs L17-22 · listBrowserMicrophones L24-32 · updateMicrophoneOrder L33-43 · chooseRecordingMicrophone L44-51
-- `browserPcmCapture.browser.test.ts` (202)
-  recordingMicrophone L55-201
-- `browserPcmCapture.ts` (273)
-  PreparedBrowserTranscription L24-26 · createBrowserPcmCapture L28-272
+- `browserPcmCapture.browser.test.ts` (221)
+  recordingMicrophone L55-220
+- `browserPcmCapture.ts` (298)
+  PreparedBrowserTranscription L24-26 · createBrowserPcmCapture L28-297
 - `browserVoiceInput.browser.test.ts` (314)
   capture L27-75
-- `browserVoiceInput.ts` (236)
-  createBrowserVoiceInputPlatform L35-165 · waitForAppleSpeech L167-179 · createAppleSpeechVoiceInputPlatform L180-235
+- `browserVoiceInput.ts` (237)
+  createBrowserVoiceInputPlatform L36-166 · waitForAppleSpeech L168-180 · createAppleSpeechVoiceInputPlatform L181-236
 - `microphoneOrder.ts` (129) — Chromium lists the current default and Windows communications device under these ids too.
   MicrophoneEntry L5 · isSystemDefaultDeviceId L13-15 · microphoneEntryKey L17-21 · microphoneOrder L22-40 · rememberMicrophones L41-74 · preferredMicrophone L75-88 · preferredMicrophoneId L89-95 · moveMicrophone L97-112 · preferMicrophone L113-122 · forgetMicrophone L123-128
 - `pcmResampler.test.ts` (45)
 - `pcmResampler.ts` (125) — Power-of-2 ring buffer lets the FIR inner loop mask with `& 63` instead of integer `%`.
   PcmResampler L15-124
-- `pcmWorklet.test.ts` (65)
-- `pcmWorklet.ts` (104) — 100 ms at 16 kHz: a shorter chunk reaches the recognizer sooner.
-  PcmCaptureProcessor L9-103
+- `pcmWorklet.test.ts` (71)
+- `pcmWorklet.ts` (119) — One 16-bit step. The browser's noise suppression fades for seconds after a microphone goes
+  PcmCaptureProcessor L14-118
 - `playbackLevels.ts` (79) — Whether `audio`'s output can be captured to measure; Safari's cannot.
   CapturableAudio L9-11 · canCapturePlayback L12-18 · playbackLevels L19-78
 - `preferredSpeechLanguages.ts` (11) — Packaged desktop pins `navigator.languages` to en-US, so the OS's own list leads.
   preferredSpeechLanguages L2-10
-- `readAloud.ts` (159)
-  systemPlayback L16-69 · warmReadAloud L77 · readAloudController L79-152 · seekable L154-158
-- `readAloudHighlight.ts` (595)
-  setAway L62-66 · measureAway L68-78 · readAloudAway L79 · subscribeReadAloudAway L80-87 · setReadAloudRevealer L88-95 · returnToReadAloud L96-105 · readAloudHighlightRoot L115-136 · tint L138-143 · addAroundMath L144-159 · formulaAt L160-168 · markReading L169-175 · paint L177-248 · blockElement L249-273 · blockElementByText L274-328 · readAloudSourceAt L329-350 · wordAtPoint L351-377 · caretAt L379-390 · hoverReadAloudWord L391-399 · clearReadAloudHover L401-411 · jumpReadAloudOnClick L412-437 · SpokenText L438-451 · spokenParts L452-465 · spokenText L467-502 · textOffset L503-514 · locate L515-521 · point L523-530 · range L532-540 · follow L542-565 · watchScroller L581-594
+- `readAloud.ts` (195) — Chromium starts loading the voices when they are first asked for, and returns none until then.
+  loadSystemVoices L17-31 · systemPlayback L33-87 · warmReadAloud L95-98 · primeAudio L103-108 · readAloudController L110-188 · seekable L190-194
+- `readAloudHighlight.ts` (601)
+  setAway L63-67 · measureAway L69-79 · readAloudAway L80 · subscribeReadAloudAway L81-88 · setReadAloudRevealer L89-96 · returnToReadAloud L97-106 · readAloudHighlightRoot L116-134 · tint L136-141 · addAroundMath L142-157 · formulaAt L158-166 · markReading L167-181 · paint L183-254 · blockElement L255-279 · blockElementByText L280-334 · readAloudSourceAt L335-356 · wordAtPoint L357-383 · caretAt L385-396 · hoverReadAloudWord L397-405 · clearReadAloudHover L407-417 · jumpReadAloudOnClick L418-443 · SpokenText L444-457 · spokenParts L458-471 · spokenText L473-508 · textOffset L509-520 · locate L521-527 · point L529-536 · range L538-546 · follow L548-571 · watchScroller L587-600
 - `readAloudMath.browser.test.ts` (84)
 - `readAloudMath.ts` (81) — Speech Rule Engine's rules for the app's languages it covers; the rest hear English. Bundled as
   resolveMathLocale L22-25 · loadEngine L27-50 · prepareReadAloudMath L51-55 · speakFormulas L57-80
@@ -51,10 +51,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   shouldFinishDictationOnRelease L20-22 · SpeechActions L24-31 · DictationKeyHandlers L33-37 · ShortcutInput L39-56 · ShortcutTargets L57 · ownsShortcut L60-72 · inOtherShortcutTarget L83-106 · openLayerOutside L107-129 · HoldPress L131-142 · releaseHold L146-158 · endHold L161-168 · cancelHold L169-174 · beginHold L176-181 · useDictationShortcut L183-297
 - `useDictationSubmissionShortcut.ts` (38) — The focused editor handles its own keys, including Enter in a mention menu.
   useDictationSubmissionShortcut L8-37
-- `useEnvironmentSpeechInput.browser.test.tsx` (819)
-  mockPlatform L209-245 · setup L249-283 · setDestination L285-289 · Probe L291-339 · expectNoAudioSent L341-483 · catalogModel L485-818
-- `useEnvironmentSpeechInput.ts` (829)
-  APPLE_SPEECH_LABEL L67 · probeSpeechStatus L85-96 · DraftInput L99-102 · VoiceInputPersistentDraft L104-108 · HookInput L110-158 · useVoiceTranscriptionDestination L159-219 · useEnvironmentSpeechInput L224-828
+- `useEnvironmentSpeechInput.browser.test.tsx` (817)
+  mockPlatform L207-243 · setup L247-281 · setDestination L283-287 · Probe L289-337 · expectNoAudioSent L339-481 · catalogModel L483-816
+- `useEnvironmentSpeechInput.ts` (841)
+  APPLE_SPEECH_LABEL L72 · probeSpeechStatus L90-101 · DraftInput L104-107 · VoiceInputPersistentDraft L109-113 · HookInput L115-165 · useVoiceTranscriptionDestination L166-226 · useEnvironmentSpeechInput L231-840
 - `useTextFieldSpeech.tsx` (176)
   useTextFieldSpeech L20-73 · TextFieldSpeech L75 · TextFieldSpeechControls L77-122 · TextFieldDictationCover L123-167 · SpeechTextField L168-175
 - `voiceConsent.ts` (124)

@@ -11,22 +11,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FirstRunDecision L3 · FirstRunGateState L5-8 · FirstRunGateEvent L10-12 · FirstRunWorkspaceInput L14-34 · FirstRunDecisionInput L36-49 · isFirstRunWorkspaceProvenanceAuthoritative L51-56 · transitionFirstRunGateState L58-71 · isFreshFirstRunWorkspace L73-107 · resolveFirstRunDecision L109-146 · resolveHostedFirstRunDecision L148-153
 - `firstRun.ts` (8)
   completeOnboarding L3-7
-- `projectImport.logic.test.ts` (143)
-  candidate L13-27
-- `projectImport.logic.ts` (166) — Treat candidates missing git as repositories for servers predating git scans.
-  partitionOnboardingProjects L11-27 · OnboardingProjectGroup L29-36 · latestActivity L38-42 · groupOnboardingProjects L44-90 · resolveOnboardingProjectId L91-110 · isNewOnboardingProject L111-131 · resolveOnboardingLandingProject L133-147 · splitOnboardingProjectPath L149-161 · onboardingProjectKey L163-165
-- `providerReadiness.logic.test.ts` (89)
-- `providerReadiness.logic.ts` (69)
-  quoteProviderBinary L16-35 · getOnboardingProviderState L37-47 · resolveOnboardingProviderLoginCommand L48-68
+- `projectImport.logic.test.ts` (144)
+  candidate L14-28
+- `projectImport.logic.ts` (167) — Treat candidates missing git as repositories for servers predating git scans.
+  partitionOnboardingProjects L12-28 · OnboardingProjectGroup L30-37 · latestActivity L39-43 · groupOnboardingProjects L45-91 · resolveOnboardingProjectId L92-111 · isNewOnboardingProject L112-132 · resolveOnboardingLandingProject L134-148 · splitOnboardingProjectPath L150-162 · onboardingProjectKey L164-166
+- `providerReadiness.logic.test.ts` (86)
+- `providerReadiness.logic.ts` (65)
+  quoteProviderBinary L12-31 · getOnboardingProviderState L33-43 · resolveOnboardingProviderLoginCommand L44-64
 - `useProjectScans.ts` (29)
   useProjectScans L14-28
-- `welcomePage.logic.test.ts` (80)
-  provider L6-22
-- `welcomePage.logic.ts` (150)
-  ComputerSettings L15-17 · FoundState L19 · welcomeAgentState L33-47 · FirstClassAgentDriver L49 · isFirstClassAgentDriver L50-51 · welcomeGuidesInstance L65-75 · groupWelcomeAgents L76-111 · turnedOnInstance L112-126 · isBrokenVersion L127-134 · welcomeOffersPhone L135-149
-- `welcomeSetup.logic.test.ts` (307)
-  codex L25-40 · install L45-58 · auth L60-70 · settingsWith L72-306
-- `welcomeSetup.logic.ts` (264)
-  ComputerSettings L14 · isInstallRunning L24-25 · isAuthRunning L26-34 · WelcomeSetupStep L35-42 · welcomeSetupStep L44-83 · setUpInstance L84-97 · ownInstallState L98-103 · installOutcome L104-113 · signInHost L114-121 · CredentialFields L123-128 · AgentSetupStep L129-162 · AgentSetupMarks L163-166 · NO_SETUP_MARKS L168-173 · agentSetupSteps L174-198 · signInSteps L200-252 · enqueueSetup L253-261 · openSetupAgent L262-263
+- `welcomePage.logic.test.ts` (81)
+  provider L7-23
+- `welcomePage.logic.ts` (147)
+  ComputerSettings L14-16 · FoundState L18 · welcomeAgentState L32-46 · FirstClassAgentDriver L48 · isFirstClassAgentDriver L49-50 · welcomeGuidesSignIn L63-73 · welcomeGuidesInstance L74-87 · groupWelcomeAgents L88-123 · isBrokenVersion L124-131 · welcomeOffersPhone L132-146
+- `welcomeSetup.logic.test.ts` (303)
+  codex L21-36 · install L41-54 · auth L56-66 · settingsWith L68-302
+- `welcomeSetup.logic.ts` (270)
+  ComputerSettings L16 · isInstallRunning L26-27 · isAuthRunning L28-36 · WelcomeSetupStep L37-44 · welcomeSetupStep L46-85 · setUpInstance L86-99 · ownInstallState L100-105 · installOutcome L106-115 · signInHost L116-123 · CredentialFields L125-130 · AgentSetupStep L131-166 · AgentSetupMarks L167-170 · NO_SETUP_MARKS L172-177 · agentSetupSteps L178-202 · signInSteps L204-258 · enqueueSetup L259-267 · openSetupAgent L268-269
 - `welcomeState.ts` (21) — A computer's project choices on the Welcome page. They are stored until setup finishes, so a
   WelcomeImportSelection L8-14 · WelcomeImportSelection L15 · StoredWelcomeImportSelection L17 · welcomeImportSelectionKey L19-20

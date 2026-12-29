@@ -14,10 +14,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueFilterSearchScreen L26-103
 - `IssuePickerScreens.tsx` (147)
   LabelDot L25-35 · IssueLabelsScreen L36-85 · IssueAssigneesScreen L86-146
-- `IssueScreen.tsx` (1069)
-  IssueAccess L70 · Rows L72-91 · useIssueContext L99-103 · Avatar L105-112 · SectionHeading L114-123 · SmallChip L124-149 · StateControl L151-192 · Identity L194-281 · ErrorRow L283-290 · Bar L292-309 · LoadingRow L310-334 · IssueSkeleton L335-346 · Reactions L348-379 · Description L381-400 · LinkCard L402-430 · LinkedPullRequests L432-470 · LinkedThreads L471-523 · LinkedThreadsRow L524-533 · WorkflowRunsRow L534-544 · Heading L546-552 · OlderRow L554-566 · EmptyRow L568-576 · CommentRow L578-615 · EventRow L617-678 · IssueDetailsInspectorPane L715-746 · IssueScreen L748-752 · IssueRoute L754-1068
-- `IssuesScreen.tsx` (693)
-  Rows L74-85 · IssueRow L109-160 · MoreRow L164-174 · issueListModel L190-276 · IssuesScreen L288-692
+- `IssueScreen.tsx` (1047)
+  IssueAccess L66 · Rows L68-86 · useIssueContext L94-98 · Avatar L100-107 · SectionHeading L109-118 · SmallChip L119-144 · StateControl L146-187 · Identity L189-275 · ErrorRow L277-284 · Bar L286-303 · LoadingRow L304-328 · IssueSkeleton L329-340 · Reactions L342-373 · Description L375-394 · LinkCard L396-424 · LinkedPullRequests L426-464 · LinkedThreads L465-517 · LinkedThreadsRow L518-527 · WorkflowRunsRow L528-538 · Heading L540-546 · OlderRow L548-560 · EmptyRow L562-570 · CommentRow L572-607 · EventRow L609-668 · IssueDetailsInspectorPane L696-726 · IssueScreen L728-732 · IssueRoute L734-1046
+- `IssuesScreen.tsx` (692)
+  Rows L74-84 · IssueRow L108-158 · MoreRow L162-172 · issueListModel L186-276 · IssuesScreen L288-691
 - `issueAccess.ts` (90)
   IssueParams L20 · issueTarget L22-33 · issueIdentity L34-38 · issueParamsKey L39-47 · useIssueConnected L49-57 · useIssueAccess L58-74 · refreshIssueLists L75-80 · issueLabelPicksFamily L83-85 · issueAssigneePicksFamily L87-89
 - `issueListFilters.ts` (9) — Shared by the issue list and the screens that search a tracker for a label or person.
@@ -27,5 +27,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   issueStatus L10-20 · IssueTimelineEntry L22-26 · issueTimeline L27-50
 - `issueSavedViews.ts` (23)
   IssueSavedViewScope L3 · issueViewMatches L5-22
-- `useIssuePicker.ts` (91)
-  useIssuePicker L24-90
+- `useIssuePicker.ts` (92)
+  useIssuePicker L25-91
