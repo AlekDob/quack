@@ -19,6 +19,7 @@ import {
   PROVIDER_SEND_TURN_MAX_ATTACHMENTS,
   PROVIDER_SEND_TURN_MAX_INPUT_CHARS,
 } from "@t3tools/contracts/chatAttachment";
+import type { ProviderOptionSelection } from "@t3tools/contracts/model";
 import type { ModelSelection } from "@t3tools/contracts/modelSelection";
 import type { UsageLimitsReport } from "@t3tools/contracts/providerUsageLimits";
 import type { ServerConfig as T3ServerConfig } from "@t3tools/contracts/server";
@@ -92,6 +93,10 @@ import { SymbolView } from "../../components/ui/AppSymbol";
 import { AppText as Text } from "../../components/ui/AppText";
 import { ComposerAttachmentButton } from "./ComposerAttachmentButton";
 import { ComposerContextBar } from "./ComposerContextBar";
+import { EffortScrubArea, EffortScrubBubble, useEffortScrub } from "../quack/effort/EffortScrub";
+import { resolveEffortLevels } from "../quack/effort/effortLevels";
+import { selectThreadModel } from "../../state/thread-model-selection";
+import { rememberModelOptions } from "../../state/use-model-option-memory";
 import { ComposerAddSecretSheet } from "./ComposerAddSecretSheet";
 import { useSecurePastedKeys } from "./useSecurePastedKeys";
 import { pastedSecretReferenceFiles } from "@t3tools/client-runtime/secret-request";
@@ -172,6 +177,10 @@ const NO_MACHINES: ReadonlyArray<ComposerEnvironmentCandidate> = [];
 
 export interface ThreadComposerProps {
   readonly isDraft?: boolean;
+  /** Quack: saves a new-task draft's model options; a thread saves its own. */
+  readonly onUpdateDraftModelOptions?:
+    | ((options: ReadonlyArray<ProviderOptionSelection>) => void)
+    | undefined;
   readonly canOperateThread: boolean;
   readonly placeholder: string;
   /** The provider's predicted next prompt; a space typed into the empty composer inserts it. */
@@ -874,6 +883,24 @@ export const ThreadComposer = function ThreadComposer(props: ThreadComposerProps
   const openSettings = () => {
     settingsSheetPresentation.open();
   };
+  // Quack: hold the model pill and slide to change effort.
+  const effortScrub = useEffortScrub(
+    resolveEffortLevels({
+      capabilities: currentModelOption?.capabilities,
+      selection: currentModelSelection,
+      reportedSelection: props.reportedModelSelection,
+      prompt: draftMessage,
+    }),
+    (options) => {
+      if (props.isDraft) {
+        props.onUpdateDraftModelOptions?.(options);
+        return;
+      }
+      const selection = { ...currentModelSelection, options };
+      rememberModelOptions(selection);
+      selectThreadModel({ ...contextThreadRef, draftKey: composerDraftKey }, selection, messages);
+    },
+  );
 
   useFocusEffect(() => {
     if (!settingsRoutePresentedRef.current) {
@@ -945,17 +972,19 @@ export const ThreadComposer = function ThreadComposer(props: ThreadComposerProps
   const modelControl = (
     // Only the expanded label can truncate; shrinking the icon-only control clips the icon.
     <View className={compactEditor.isExpanded ? "min-w-0 shrink" : "shrink-0"}>
-      <ComposerModelControl
-        size={usesLargeControls ? "large" : "regular"}
-        modelOption={currentModelOption}
-        selection={currentModelSelection}
-        provider={selectedProviderStatus?.driver}
-        reportedSelection={props.reportedModelSelection}
-        prompt={draftMessage}
-        surfaceColor={composerPanel}
-        iconOnly={!compactEditor.isExpanded}
-        onPress={openSettings}
-      />
+      <EffortScrubArea scrub={effortScrub}>
+        <ComposerModelControl
+          size={usesLargeControls ? "large" : "regular"}
+          modelOption={currentModelOption}
+          selection={currentModelSelection}
+          provider={selectedProviderStatus?.driver}
+          reportedSelection={props.reportedModelSelection}
+          prompt={draftMessage}
+          surfaceColor={composerPanel}
+          iconOnly={!compactEditor.isExpanded}
+          onPress={openSettings}
+        />
+      </EffortScrubArea>
     </View>
   );
 
@@ -1010,6 +1039,7 @@ export const ThreadComposer = function ThreadComposer(props: ThreadComposerProps
         style={{ maxWidth: props.contentMaxWidth }}
       >
         {props.draftControls}
+        <EffortScrubBubble scrub={effortScrub} />
         {showsCommandMenu || showDictationLevel ? (
           <ComposerPopoverAnchor passthrough={!showsCommandMenu}>
             <Animated.View
