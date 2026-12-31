@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sync T3 31/12/2026</title>
+<style>
+:root{color-scheme:light dark}
+html{padding:8px}
+body{margin:0;font:14px/1.45 var(--font-sans,system-ui,sans-serif);color:var(--foreground,CanvasText)}
+h2{font-size:15px;margin:16px 0 6px}
+p,ul{margin:0 0 6px}ul{padding-left:18px}
+.n{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:10px}
+.n div{border:1px solid var(--border,#8884);border-radius:var(--radius,8px);padding:8px 10px}
+.n b{display:block;font-size:20px}
+small{color:var(--muted-foreground,GrayText)}
+</style></head><body>
+<p><strong>Sync riuscito.</strong> Quack è allineato a T3 di stanotte.</p>
+<div class="n">
+<div><b>261</b><small>commit di T3 entrati</small></div>
+<div><b>112</b><small>chiavi italiane nuove (web 38, mobile 74, desktop 0)</small></div>
+<div><b>15</b><small>file in conflitto, tutti risolti</small></div>
+<div><b>ok</b><small>cataloghi, tipi e controllo desktop</small></div>
+</div>
+<h2>Novità da T3: nuove funzioni</h2>
+<ul>
+<li>Puoi fermare il turno in corso per mandare subito una skill in coda.</li>
+<li>Sul telefono puoi aggiungere, modificare e togliere temi personalizzati.</li>
+<li>Nell'app Nitro i modelli Codex salvati compaiono come schede con "Usa modello".</li>
+</ul>
+<h2>Più veloce</h2>
+<ul>
+<li>Le chat lunghe non ricalcolano i turni già finiti a ogni strumento.</li>
+<li>Server più leggero su database, messaggi in coda e ricerche ripetute nella chat.</li>
+<li>Telefono: collegamento diretto più rapido e terminale Android dal 30 al 50% più veloce.</li>
+</ul>
+<h2>Correzioni principali</h2>
+<ul>
+<li>Il telefono si ricollega in rete locale anche senza internet.</li>
+<li>Delegati e ripresa dopo i limiti d'uso non restano più bloccati.</li>
+<li>Selezionare una chat non manda più il titolo su due righe.</li>
+<li>Meno crash su iOS e Android con certi disegni SVG.</li>
+<li>Le scorciatoie non scattano più sotto menu e finestre aperte.</li>
+</ul>
+<h2>Cosa abbiamo toccato noi</h2>
+<ul>
+<li>11 cataloghi mobile uniti chiave per chiave.</li>
+<li>Claude: tenuti il nostro dettaglio del contesto e il nuovo controllo MCP di T3.</li>
+<li>Barra laterale: tenuti i nostri tasti Archivia/Elimina e il nuovo menu snooze di T3.</li>
+<li>Diff: tenuta la voce "Whole session" nella struttura nuova.</li>
+<li>Lista chat mobile: preso il lato T3 (titolo con un solo spessore).</li>
+</ul>
+<h2>Attenzione</h2>
+<ul>
+<li>Il disco del VPS era a 3,4 GB: pulito fino a 6,1 GB. I vecchi worktree di sync occupano ancora spazio e la cartella principale ha circa 300 file non committati, mai toccati.</li>
+<li>Niente prova a mano dell'app: solo controlli automatici.</li>
+</ul>
+</body></html>
