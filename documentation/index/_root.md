@@ -6,22 +6,23 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## (root)
-- `.coderabbit.config.ts` (160)
+- `.coderabbit.config.ts` (149)
 - `.pnpmfile.cjs` (50) — Our forks ship as tarballs in apps/mobile/deps and apps/web/deps. A pnpm patch on one is a
   forkTarballPatches L9-49
-- `AGENTS.md` (161) — T3 Code
-  What makes T3 Code special? L7-9 · 1. Open at the core L11-13 · 2. Performance without compromise L15-17 · 3. Remote ready L19-21 · 4. Multi-surface L23-31 · A note from Theo L33-41 · Terminology L43-46 · The four ways to hurt yourself L48-53 · Hit every surface L55-68 · Dev servers and test data L70-78 · Verifying L80-85 · Evals L87-89 · Pull requests L91-99 · Documentation L101-110 · Plans and work artifacts L112-115 · Where code lives L117-124 · Internal docs by area L126-147 · Taste L149-160
+- `AGENTS.md` (110) — T3 Code
+  What makes T3 Code special? L7-9 · 1. Open at the core L11-13 · 2. Performance without compromise L15-17 · 3. Remote ready L19-21 · 4. Multi-surface L23-31 · A note from Theo L33-41 · Before you propose or ship L43-52 · Protect the running app L54-61 · Working locally L63-67 · Hit every surface L69-78 · Taste L80-89 · Verifying L91-96 · Pull requests L98-102 · Documentation L104-109
 - `CLAUDE.md` (2)
 - `CONTRIBUTING.md` (148) — Contributing
   The best way to help L38-50 · Rules for a PR L52-58 · Fix a bug L60-78 · One problem per PR L80-85 · Show that it works L87-94 · Models we do not accept L96-105 · 3 open PRs per person L107-112 · Keep your PR mergeable L114-120 · Bans L122-131 · When your PR is closed L133-139 · Forks and branding L141-143 · Setup L145-147
-- `QUACK.md` (80) — Quack
-  What changes vs upstream L11-21 · Files we touch L23-64 · Nightly sync L66-74 · Still open L76-79
-- `README.md` (134) — Quack
-  What you get L40-48 · Install L50 · Desktop app L52-64 · Command line L66-80 · Phone L82-84 · Sign in to an agent L86-90 · "Wait, what are you selling me?" L92-96 · Documentation L98-107 · Contributing L109-116 · License L118-120 · Trademarks and forks L122-133
+- `QUACK.md` (81) — Quack
+  What changes vs upstream L11-21 · Files we touch L23-65 · Nightly sync L67-75 · Still open L77-80
+- `README.md` (99) — Quack
+  Install L40 · Desktop app L42-44 · Command line L46-60 · Phone L62-64 · Sign in to an agent L66-68 · Documentation L70-72 · Contributing L74-81 · License L83-85 · Trademarks and forks L87-98
 - `SECURITY.md` (188) — Security
   The model in one paragraph L14-22 · Principals L24-40 · A real finding crosses one of these L42-70 · Intended, not vulnerabilities L72-140 · Where enforcement lives L142-151 · How to audit and triage L153-187
 - `TRADEMARK.md` (39) — Trademark and Branding Policy
   Protected marks and brand assets L5-11 · Forks and derivative projects L13-19 · Prohibited uses and enforcement L21-25 · Official channels L27-34 · Contact L36-38
-- `vite.config.ts` (979)
-  lintIgnorePatterns L283-304 · untranslatedCopy L305-978
+- `vite.config.ts` (928) — Directories whose tests belong to a package's own test config. desktop also
+  lintIgnorePatterns L272-293 · untranslatedCopy L294-927
 - `vite.i18n-audit.config.ts` (14) — This counter needs an AST rule, not the full Effect-aware lint and type check.
+- `vite.package.config.ts` (69) — The whole vite.config.ts of every package without test settings of its own, and the base of the

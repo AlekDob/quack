@@ -17,8 +17,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   environmentCatalog L5
 - `environment-cache-store.test.ts` (665)
   cacheId L161-167 · threadSnapshotWithItems L169-222 · threadSnapshotWithManyItems L223-249 · makeDatabase L251-294 · storedServerConfig L296-664
-- `environment-cache-store.ts` (377)
-  EncodedProviders L51 · makeStoredServerConfigEncoder L66-86 · CacheOperation L88 · persistenceError L90-95 · mapDatabaseError L97-99 · loadDecodedCache L101-137 · make L139-374 · layer L376
+- `environment-cache-store.ts` (367)
+  EncodedProviders L45 · makeStoredServerConfigEncoder L60-80 · CacheOperation L82 · persistenceError L84-89 · mapDatabaseError L91-93 · loadDecodedCache L95-131 · make L133-364 · layer L366
 - `environment-owned-data-cleanup.ts` (54)
   EnvironmentOwnedDataClearError L15-18 · layer L20-53
 - `migration.test.ts` (56)
@@ -30,13 +30,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RemovableSubscription L8-10 · MobileNetworkAdapter L12-20 · PendingRead L22-25 · PendingForegroundBroadcast L27-30 · networkStatusFromState L32-40 · createMobileNetworkState L42-293
 - `onboarding.ts` (64)
   connectPairingUrl L13-29 · updateBearerConnection L31-42 · reachesEnvironment L44-50 · pairRouteDirectly L52-63
-- `platform.ts` (207)
-  ConnectionPlatformLayerSource L185-192 · layer L194-206
+- `platform.ts` (212)
+  ConnectionPlatformLayerSource L190-197 · layer L199-211
 - `pull-request-cache-store.ts` (23)
   layer L7-22
-- `runtime.ts` (91)
-  ConnectionLayerSource L48-55 · connectionAtomRuntime L82-90
+- `runtime.ts` (94)
+  ConnectionLayerSource L49-56 · connectionAtomRuntime L85-93
 - `storage.test.ts` (69)
   makeStorage L18-68
-- `storage.ts` (210)
-  targetPersistenceError L32-48 · layer L50-209
+- `storage.ts` (219)
+  targetPersistenceError L33-49 · layer L51-218

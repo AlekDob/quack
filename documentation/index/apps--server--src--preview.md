@@ -11,21 +11,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopTabKey L32-35 · DesktopBrowserChannel L39-68 · makeFromInput L70-268 · layer L322
 - `Manager.test.ts` (234)
   EventCollector L16-20
-- `Manager.ts` (494)
-  PreviewManager L32-72 · ManagerState L74-77 · PreviewEventDraft L81-85 · make L124-491 · layer L493
+- `Manager.ts` (524)
+  PreviewManager L34-76 · ManagerState L78-81 · PreviewEventDraft L85-89 · make L128-521 · layer L523
 - `PdfDocumentNavigation.ts` (97)
   isPdfAssetUrl L10-18 · installPdfDocumentNavigation L19-96
-- `PortScanner.test.ts` (1557)
-- `PortScanner.ts` (1815)
-  ProcessGroupSignaler L44-48 · PortDiscovery L50-100 · AGENT_THREAD_ENV L101-107 · AGENT_MCP_SERVER_ENV L108 · AgentCommandStopWatcher L110-118 · ProcFdWorkerStartError L157-164 · Listener L179 · ListenerSubscription L181-184 · ScannerState L186-196 · TerminalProcessOwner L198-201 · ServerOwner L203 · ProcessTableRow L210-214 · WebProbeCacheEntry L216-220 · WebProbeGroup L222-226 · WebProbeSnapshot L228-231 · AgentListener L469-472 · PsEnvironmentRow L497-508 · agentCommandsInGroup L589-601 · stoppableProcessGroup L645-671 · make L705-1800 · layer L1802-1804 · layerTestWith L1805-1812 · layerTest L1814
+- `PortScanner.test.ts` (1648)
+- `PortScanner.ts` (1916)
+  ProcessGroupSignaler L46-50 · PortDiscovery L52-105 · AGENT_THREAD_ENV L106-108 · ListenerScope L109-112 · AGENT_MCP_SERVER_ENV L129 · AgentCommandStopWatcher L131-139 · ProcFdWorkerStartError L179-186 · Listener L201 · ListenerSubscription L203-206 · ScannerState L208-218 · TerminalProcessOwner L220-223 · ServerOwner L225 · ProcessTableRow L232-236 · WebProbeCacheEntry L238-242 · WebProbeGroup L244-248 · WebProbeSnapshot L250-253 · AgentListener L491-495 · PsEnvironmentRow L524-536 · agentCommandsInGroup L619-631 · stoppableProcessGroup L675-701 · make L735-1901 · layer L1903-1905 · layerTestWith L1906-1913 · layerTest L1915
 - `PreviewAgentActivity.ts` (61) — Whether an agent turn runs on a thread, model thinking included, so its preview tab
   PreviewAgentTurnChange L8-16 · PreviewAgentActivity L17-30 · layer L60
 - `PreviewBrowser.test.ts` (194)
 - `PreviewBrowser.ts` (450) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest.
-  VERSION L30 · PreviewBrowserRelease L72-78 · PreviewBrowserInstallError L97-104 · PreviewBrowserInstallingError L107-117 · PreviewBrowserUnsupportedError L119-126 · PreviewBrowser L128-138 · PreviewBrowserOptions L140-145 · InstallState L153-160 · makePreviewBrowser L162-441 · layer L443-449
-- `PreviewBrowserHost.test.ts` (103) — What `ldd` printed for the pinned headless shell in a bare debian:trixie-slim container.
-- `PreviewBrowserHost.ts` (147) — What chrome-headless-shell prints itself when started sandboxed as root.
-  SETUP_SUBCOMMAND L8 · NO_SANDBOX_SIGNATURE L10-11 · sandboxDisabled L14-17 · APPARMOR_PROFILE_PATH L19-21 · APPARMOR_PROFILE L22-33 · DEBIAN_PACKAGES L34-52 · PreviewBrowserSandboxError L54-61 · PreviewBrowserLibrariesError L63-72 · PreviewBrowserRootError L73-80 · PreviewBrowserHostError L82-85 · diagnoseLaunchFailure L90-112 · missingLibraries L113-130 · usernsRestricted L132-141 · sandboxBlocked L142-146
+  VERSION L30 · PreviewBrowserRelease L72-78 · previewBrowserRelease L80-93 · PreviewBrowserInstallError L97-104 · PreviewBrowserInstallingError L107-117 · PreviewBrowserUnsupportedError L119-126 · PreviewBrowser L128-138 · PreviewBrowserOptions L140-145 · InstallState L153-160 · makePreviewBrowser L162-441 · layer L443-449
+- `PreviewBrowserHost.test.ts` (128) — What `ldd` printed for the pinned headless shell in a bare debian:trixie-slim container.
+- `PreviewBrowserHost.ts` (149) — What chrome-headless-shell prints itself when started sandboxed as root.
+  SETUP_SUBCOMMAND L8 · NO_SANDBOX_SIGNATURE L10-11 · sandboxDisabled L14-17 · APPARMOR_PROFILE_PATH L19-21 · APPARMOR_PROFILE L22-33 · DEBIAN_PACKAGES L34-52 · PreviewBrowserSandboxError L54-64 · PreviewBrowserLibrariesError L66-75 · PreviewBrowserRootError L76-83 · PreviewBrowserHostError L85-88 · diagnoseLaunchFailure L93-114 · missingLibraries L115-132 · usernsRestricted L134-143 · sandboxBlocked L144-148
 - `PreviewFrameWindow.test.ts` (107) — Every nth ack arrives this much later.
   Link L7-16
 - `PreviewFrameWindow.ts` (60) — Whether a viewer's link is fast: it carries a frame in less time than frames arrive, so
@@ -33,22 +33,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PreviewTunnel.test.ts` (271)
 - `PreviewTunnel.ts` (222) — Carries a remote desktop's preview traffic to this machine's loopback ports, one TCP
   PREVIEW_TUNNEL_PORT_REFUSED_HEADER L30-31 · PREVIEW_TUNNEL_DISABLED_HEADER L32 · PreviewTunnelPortRefusedError L36-43 · PreviewTunnelDisabledError L45-52 · PreviewTunnelConnectError L54-61 · PreviewTunnel L63-81 · layer L127 · routeLayer L221
-- `ServerBrowser.test.ts` (4722) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Playwright download mocks perform real file operati
-  makeSession L103-156 · fileChooserElement L158-168 · makeContext L170-297 · makeEncoderPage L298-368
-- `ServerBrowser.ts` (4473) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date, effecttsgo/global-timers -- Playwright 
-  ServerBrowserContextsLike L106-109 · ServerBrowserContextsFactory L111-117 · ServerBrowserContextsProvider L119-128 · ServerBrowserTabNotFoundError L206-213 · ServerBrowserDownloadsCleanupError L224-231 · ServerBrowserLaunchError L233-240 · ServerBrowserViewerOutput L242-304 · ServerBrowserViewer L306-312 · ProfileReporter L314 · ServerBrowser L316-353 · PageSize L355-360 · SentFrame L364-368 · ViewerState L370-390 · EncoderWindow L392-400 · Recording L402-410 · DialogResponse L418-426 · PendingDialog L428-436 · ServerTab L438-535 · ServerDownload L537-546 · layer L4472
+- `ServerBrowser.test.ts` (4999) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Playwright download mocks perform real file operati
+  makeSession L110-163 · fileChooserElement L165-175 · makeContext L177-305 · makeEncoderPage L306-376
+- `ServerBrowser.ts` (4600) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date, effecttsgo/global-timers -- Playwright 
+  ServerBrowserContextsLike L116-119 · ServerBrowserContextsFactory L121-127 · ServerBrowserContextsProvider L129-138 · ServerBrowserTabNotFoundError L217-224 · ServerBrowserDownloadsCleanupError L235-242 · ServerBrowserLaunchError L244-251 · ServerBrowserViewerOutput L253-315 · ServerBrowserViewer L317-323 · ProfileReporter L325 · ServerBrowser L327-364 · PageSize L366-371 · SentFrame L375-379 · ViewerState L381-401 · EncoderWindow L403-411 · Recording L413-421 · DialogResponse L429-437 · PendingDialog L439-447 · ServerTab L449-548 · ServerDownload L550-559 · layer L4599
 - `ServerBrowserContexts.test.ts` (287) — oxlint-disable effecttsgo/global-timers -- Hands a real file on disk to a real desktop browser; a fake timer h
 - `ServerBrowserContexts.ts` (478) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers -- Owns Playwright resources and their
   CdpSession L21-24 · Launcher L26-28 · Options L70-89 · presentAsChrome L145-152 · grantPreviewPermissions L161-169 · pagePainting L212-244 · ServerBrowserContexts L246-477
-- `ServerBrowserPage.test.ts` (793)
-- `ServerBrowserPage.ts` (1773) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date, effecttsgo/global-timers -- Playwright 
-  DIAGNOSTIC_BUFFER_LIMIT L42 · ServerBrowserOperationError L44-52 · toOperationError L56-94 · invalidateRefs L130-136 · PointerReporter L176-179 · withoutDataPayload L222-247 · consoleText L248-253 · SnapshotStage L278-283 · SnapshotStages L284-287 · FrameElement L477-485 · captureViewport L665-751 · catchUp L773-784 · captureFinalRecordingFrame L785-786 · SnapshotInput L799-810 · snapshot L972-973 · snapshotMetadata L975-978 · orDialog L979-992 · click L994-1010 · FocusCandidate L1056-1084 · FrameFocus L1149 · FrameSelection L1150-1160 · type L1329-1439 · hover L1441-1459 · select L1461-1504 · drag L1506-1526 · setInputFiles L1528-1533 · press L1535-1555 · scroll L1557-1566 · stopUnresponsiveScript L1574-1588 · evaluate L1589-1671 · +4 more
-- `ServerBrowserStream.test.ts` (682)
-- `ServerBrowserStream.ts` (425)
-  Frame L51 · routeLayer L414-424
+- `ServerBrowserPage.test.ts` (928)
+- `ServerBrowserPage.ts` (1911) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-date, effecttsgo/global-timers -- Playwright 
+  DIAGNOSTIC_BUFFER_LIMIT L45 · ServerBrowserOperationError L47-55 · isServerBrowserOperationError L57 · toOperationError L59-97 · invalidateRefs L133-139 · PointerReporter L179-185 · withoutDataPayload L241-266 · consoleText L267-272 · SnapshotStage L297-302 · SnapshotStages L303-306 · earlierRequests L345-394 · FrameElement L549-557 · captureViewport L737-823 · catchUp L845-856 · captureFinalRecordingFrame L857-858 · SnapshotInput L871-883 · ImageSize L900 · CapturedPng L901 · SnapshotParts L903 · snapshot L1082-1083 · snapshotMetadata L1085-1088 · snapshotPixels L1089-1092 · orDialog L1093-1106 · click L1123-1141 · FocusCandidate L1185-1213 · FrameFocus L1278 · FrameSelection L1279-1289 · type L1458-1569 · hover L1571-1590 · select L1592-1635 · +10 more
+- `ServerBrowserStream.test.ts` (696)
+- `ServerBrowserStream.ts` (427)
+  Frame L51 · routeLayer L416-426
 - `SessionControl.test.ts` (144)
-- `SessionControl.ts` (228)
-  BrowserControlInterrupted L5-17 · SessionControl L26-227
+- `SessionControl.ts` (248)
+  BrowserControlInterrupted L5-17 · SessionControl L26-247
 - `ThreadBrowser.test.ts` (63)
 - `ThreadBrowser.ts` (66)
   ThreadBrowser L17-31 · layer L65
@@ -66,8 +66,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `offerSelectMenu.raw.js` (47) — oxlint-disable-next-line no-unused-vars -- Chrome evaluates this function in the page.
   offerSelectMenu L2-46
 - `passkeys.raw.js` (40) — Headless Chromium has no prompt and can leave a request pending for hours. A page can't tell
-- `previewClipboard.raw.js` (54) — One entry per copy or cut key, oldest first, so a later key cannot overwrite an unread copy.
-- `procSocketOwners.raw.cjs` (41) — oxlint-disable unicorn/require-post-message-target-origin -- Worker thread messages have no target origin.
+- `previewClipboard.raw.js` (57) — One entry per copy or cut key, oldest first, so a later key cannot overwrite an unread copy.
+- `procSocketOwners.raw.cjs` (43) — oxlint-disable unicorn/require-post-message-target-origin -- Worker thread messages have no target origin.
 - `recordingEncoder.raw.js` (212)
 - `shrinkImage.raw.js` (18) — oxlint-disable-next-line no-unused-vars -- Chrome calls this function via Runtime.callFunctionOn.
   shrinkImage L2-17

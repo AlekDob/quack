@@ -17,5 +17,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `preview-stream.ts` (65) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
 - `provider-icons.ts` (116) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
   Icon L11-26 · svg L58-82
-- `source-control-icons.ts` (105) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
-  svg L36-68
+- `source-control-icons.ts` (107) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
+  svg L37-69

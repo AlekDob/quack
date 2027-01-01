@@ -7,10 +7,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/tailscale/src/
 - `index.ts` (2)
-- `tailscale.test.ts` (587)
-  assertCarriesNoSecret L30-57 · mockHandle L60-81 · layerSpawner L82-87 · layerMockSpawner L89-586
-- `tailscale.ts` (979)
-  DEFAULT_TAILSCALE_SERVE_PORT L17-23 · TailscaleStderrDiagnostic L49-56 · TailscaleStderrDiagnostic L57 · TailscaleCommandSpawnError L82-92 · TailscaleCommandOutputError L94-104 · TailscaleCommandExitError L106-119 · TailscaleCommandTimeoutError L121-132 · TailscaleCommandError L134-138 · TailscaleStatusParseError L140-147 · TailscaleStatusJson L160 · TailscaleStatus L162-178 · normalizeMagicDnsName L193-201 · isTailscaleIpv4Address L203-219 · parseTailscaleStatus L221-249 · readTailscaleStatus L315-317 · TailscaleExitNode L337-345 · readTailscaleExitNode L366-368 · readTailscaleSshEnabled L389-391 · buildTailscaleHttpsBaseUrl L393-404 · TailscaleServeHttpsDisabledError L465-472 · ensureTailscaleServe L474-495 · TailscaleServeRoute L496-511 · tailscaleServeOffArgs L512-526 · disableTailscaleServe L527-542 · disableTailscaleServeTcp L543-544 · parseTailscaleServeRoutesTo L636-684 · readTailscaleServeRoutesTo L685-698 · TailscaleServeRootHolder L699-706 · parseTailscaleServeRootHolders L707-737 · readTailscaleServeRootHolder L756-774 · +4 more
+- `tailscale.test.ts` (618)
+  assertCarriesNoSecret L30-57 · mockHandle L60-81 · layerSpawner L82-87 · layerMockSpawner L89-617
+- `tailscale.ts` (1003)
+  DEFAULT_TAILSCALE_SERVE_PORT L17-23 · TailscaleStderrDiagnostic L49-56 · TailscaleStderrDiagnostic L57 · TailscaleCommandSpawnError L82-92 · TailscaleCommandOutputError L94-104 · TailscaleCommandExitError L106-119 · TailscaleCommandTimeoutError L121-132 · TailscaleCommandError L134-138 · TailscaleStatusParseError L140-147 · TailscaleStatusJson L160 · TailscaleStatus L162-178 · normalizeMagicDnsName L193-201 · isTailscaleIpv4Address L203-219 · parseTailscaleStatus L221-249 · readTailscaleStatus L315-317 · TailscaleExitNode L337-345 · readTailscaleExitNode L366-368 · readTailscaleSshEnabled L389-391 · buildTailscaleHttpsBaseUrl L393-404 · TailscaleServeHttpsDisabledError L465-472 · ensureTailscaleServe L474-495 · TailscaleServeRoute L496-511 · tailscaleServeOffArgs L512-526 · disableTailscaleServe L527-542 · disableTailscaleServeTcp L543-544 · parseTailscaleServeRoutesTo L636-684 · readTailscaleServeRoutesTo L685-698 · TailscaleServeRootHolder L699-706 · parseTailscaleServeRootHolders L707-739 · readTailscaleServeRootHolder L769-792 · +5 more
 
 ## packages/tailscale/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

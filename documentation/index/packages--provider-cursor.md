@@ -42,9 +42,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DashboardRequest L21-26
 - `accountUsage.ts` (468)
   object L21-25 · tokens L27-31 · cursorRateModel L32-37 · CursorAccountUsageReadResult L39-44 · CursorAccountUsageInvalidError L46-53 · canonicalJson L87-96 · boundaryOverlap L98-110 · makeCursorAccountUsageReader L113-467
-- `adapter.test.ts` (2583) — oxlint-disable effecttsgo/node-builtin-import -- A loopback fake of Cursor's backend drives the real SDK.
-  ToolCallPayload L63-66 · CursorTaskUpdate L67-70 · protoVarint L2534-2542 · protoField L2544-2546 · protoGet L2548-2574 · protoPath L2576-2582
-- `adapter.ts` (4091)
+- `adapter.test.ts` (2587) — oxlint-disable effecttsgo/node-builtin-import -- A loopback fake of Cursor's backend drives the real SDK.
+  ToolCallPayload L63-66 · CursorTaskUpdate L67-70 · protoVarint L2538-2546 · protoField L2548-2550 · protoGet L2552-2578 · protoPath L2580-2586
+- `adapter.ts` (4097)
   CURSOR_DEFAULT_INSTANCE_ID L96 · CursorRuntimeAgentPolicy L98-101 · cursorRuntimeAgentPolicy L103-127 · cursorMcpServers L131-164 · providerSession L166-185 · makeProviderThread L187-223 · nativeThreadId L225-236 · cursorLoadsProjectConfig L246-254 · makeCursorAgentOptions L256-286 · CursorModelUnavailableError L288-298 · cursorBlockedMcpServersNotice L300-314 · CursorSandboxUnavailableError L316-330 · stableJson L343-349 · unknownRecord L351-355 · nestedString L357-363 · cursorToolFailed L365-376 · cursorToolOutput L378-395 · cursorErrorReason L400-411 · cursorToolOutputText L413-435 · cursorToolName L437-444 · cursorToolFileName L446-462 · cursorToolSearchPattern L464-479 · CursorLsDirectoryNode L481-484 · cursorLsSearchResults L486-494 · cursorToolSearchResults L496-559 · cursorTodoSteps L561-578 · assistantTextsFromConversationSteps L580-590 · nestedToolResult L592-614 · nestedGrepWorkspaceResults L616-665 · nestedArray L667-669 · +18 more
 - `adapterContract.test.ts` (148)
 - `apiKey.ts` (25) — Trades a user API key for the access token Cursor's RPCs accept, as `@cursor/sdk` does.
@@ -71,8 +71,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `sdkModel.ts` (125)
   cursorSdkProviderOptionId L20-22 · cursorSdkParameterId L24-26 · cursorSdkParameterPriority L28-42 · findCursorModel L44-52 · cursorContextWindowTokens L54-74 · cursorSdkMaxMode L75-89 · cursorSdkModelSelection L91-117 · cursorSdkReasoningEffort L122-124
 - `skills.test.ts` (230)
-- `skills.ts` (529) — Scan skills without opening an ACP session and starting its MCP servers.
-  CursorSkillFrontmatter L34-40 · CursorSkillScanBudget L42-48 · CursorSkillsProbeError L50-61 · parseFrontmatterBoolean L86-102 · ParseYamlDocument L104 · parseSkillFrontmatter L106-143 · ReadEnabledPlugins L354 · discoverCursorSkills L475-481 · probeCursorSkills L483-498 · hasCursorSkillMention L499-501 · rewriteCursorSkillMentions L503-512 · cursorSlashSkillNames L513-517 · appendCursorInvokedSkills L518-528
+- `skills.ts` (527) — Scan skills without opening an ACP session and starting its MCP servers.
+  CursorSkillFrontmatter L34-40 · CursorSkillScanBudget L42-48 · CursorSkillsProbeError L50-61 · parseFrontmatterBoolean L86-102 · ParseYamlDocument L104 · parseSkillFrontmatter L106-143 · ReadEnabledPlugins L354 · discoverCursorSkills L475-481 · probeCursorSkills L483-498 · hasCursorSkillMention L499-501 · rewriteCursorSkillMentions L503-510 · cursorSlashSkillNames L511-515 · appendCursorInvokedSkills L516-526
 - `status.test.ts` (315)
   selectDescriptor L20-34 · booleanDescriptor L36-43
 - `status.ts` (334)
@@ -91,4 +91,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   expand L47-59 · needsWorkspaceExpansion L60-76 · cursorProjectSlug L77-82 · cursorWorkspaceMcpServers L84-180
 
 ## packages/provider-cursor/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

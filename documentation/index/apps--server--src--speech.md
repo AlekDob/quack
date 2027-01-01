@@ -21,13 +21,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SpeechAligner.test.ts` (183)
 - `SpeechAligner.ts` (187) — A star before every word lets the alignment pass over speech the text does not spell, such as
   AlignmentAudio L30-37 · AlignmentSession L38-43 · SpeechAligner L45-59 · alignerSpelling L60-74 · timeSpanWords L75-104 · layer L186
-- `SpeechModelStore.test.ts` (393)
-- `SpeechModelStore.ts` (472) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest.
-  ModelFile L26-31 · SpeechModelDownloadError L33-44 · nodeErrorCode L49-67 · describeSpeechModelDownloadFailure L68-111 · SpeechModelDownloadProgress L113-116 · SpeechModelStore L118-146 · layer L471
-- `SpeechService.test.ts` (847)
+- `SpeechModelStore.test.ts` (420)
+- `SpeechModelStore.ts` (473) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest.
+  ModelFile L26-31 · SpeechModelDownloadError L33-44 · nodeErrorCode L49-67 · describeSpeechModelDownloadFailure L68-111 · SpeechModelDownloadProgress L113-116 · SpeechModelStore L118-146 · layer L472
+- `SpeechService.test.ts` (860)
   LoadedNativeModel L24
-- `SpeechService.ts` (1203)
-  SpeechInvalidAudioError L52-55 · decodeSpeechPcm L61-97 · SpeechOperationError L99-106 · SpeechUnsupportedPlatformError L108-111 · SpeechBusyError L113-115 · SpeechModelNotFoundError L117-120 · SpeechModelUnmatchedError L122-129 · SpeechDownloadCancelledError L131-134 · SpeechError L136-143 · LoadedModel L157 · SpeechModels L158 · SpeechStream L160-165 · SpeechStreamWire L167-170 · NativeSpeechRuntime L173-181 · SpeechService L183-214 · layer L1202
+- `SpeechService.ts` (1204)
+  SpeechInvalidAudioError L52-55 · decodeSpeechPcm L61-97 · SpeechOperationError L99-106 · SpeechUnsupportedPlatformError L108-111 · SpeechBusyError L113-115 · SpeechModelNotFoundError L117-120 · SpeechModelUnmatchedError L122-129 · SpeechDownloadCancelledError L131-134 · SpeechError L136-143 · LoadedModel L157 · SpeechModels L158 · SpeechStream L160-165 · SpeechStreamWire L167-170 · NativeSpeechRuntime L173-181 · SpeechService L183-214 · layer L1203
 - `audio.test.ts` (59)
 - `audio.ts` (199) — Self-contained because the native worker embeds this factory in Node, Electron and SEA.
   createSpeechAudio L2-198
@@ -45,8 +45,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `localSynthesisWorker.ts` (245) — oxlint-disable effecttsgo/node-builtin-import -- native inference and IPC cleanup need killable Promise bounda
   runLocalSynthesisWorker L30-36 · Reply L43-52 · SpeechSpan L53 · LocalSynthesisModel L55 · LocalAlignmentModel L56 · LocalSynthesisRequest L58-63 · WorkerOptions L65-76 · startWorker L77-186 · loadLocalSynthesisModel L187-224 · loadLocalAlignmentModel L225-244
 - `model.test.ts` (25)
-- `model.ts` (46)
-  SpeechModel L4-22 · SPEECH_MODELS L36-39 · DEFAULT_SPEECH_MODEL_ID L41 · getSpeechModel L42-45
+- `model.ts` (51)
+  SpeechModel L4-22 · SPEECH_MODELS L41-44 · DEFAULT_SPEECH_MODEL_ID L46 · getSpeechModel L47-50
 - `native.test.ts` (266)
 - `native.ts` (288) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers -- native inference and IPC cleanup ne
   Reply L13-29 · runNativeSpeechWorker L34-42 · speechWorkerArgs L44-59 · keepStderrTail L61-71 · listNativeSpeechGpuDevices L73-115 · loadNativeSpeechModel L116-129 · loadNativeSpeechModelOnce L131-279 · NativeSpeechOptions L281-287
@@ -93,8 +93,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Asr L5 · Decode L7-15 · Config L17-28 · OUTPUTS L30-36 · WIDTHS L37 · parseConfig L140-158
 - `crf.ts` (250) — Indexed `[from][to]`.
   Crf L1-6 · argmax L10-20 · lse L22-30 · Sparse L34 · compile L38-50 · logSum L52-61 · viterbi L63-92 · forward L94-102 · posteriors L104-122 · gated L123-152 · gatedBio L153-192 · actionAllowed L196-218 · actionCrf L219-234 · spanCrf L247-249
-- `decode.ts` (395)
-  Logits L25-31 · winner L45-55 · casing L56-63 · punctuation L67-84 · danglingNonseamTerminal L153-164 · preservesLowercaseSentenceStart L209-219 · render L229-356 · decodeLine L357-394
+- `decode.ts` (394)
+  Logits L25-31 · winner L45-55 · casing L56-63 · punctuation L67-84 · danglingNonseamTerminal L153-164 · preservesLowercaseSentenceStart L209-219 · render L229-356 · decodeLine L357-393
 - `inference.raw.cjs` (46) — oxlint-disable unicorn/require-post-message-target-origin -- Worker thread messages have no target origin.
 - `itn.ts` (677) — Closed, deterministic grammars for model-tagged spans. An unrecognised span gives
   Kind L8 · CODE_MARK L217 · IDENTIFIER L218 · bareCase L225-227 · norm L228 · isAmountWord L232 · parseInteger L240-244 · grouped L246-254 · Last L262-264 · intWords L265-320 · Parsed L322 · numberValue L324-345 · number L353-354 · numberInContext L356-438 · unit L439-463 · symbolJoin L465-484 · email L485-510 · url L511-528 · endsSentence L531 · TIME_LEADS L533-544 · MERIDIEMS L545-547 · isClockZone L554-558 · time L570-622 · formatInContext L624-647 · formatWithContext L648-676
@@ -102,7 +102,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Piece L340 · parsePieces L342-372 · symbolCode L375-431 · hasInternalUpper L435-438 · Word L440 · lowerCamel L449-462 · isUnprefixedCamelIdentifier L464-531 · code L532-556
 - `runtime.ts` (253) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, effecttsgo/global-date -- the ONNX wo
   TOKENIZER L14 · RUNTIME L15 · MODEL L16-18 · Head L29 · WorkerReply L30-34 · CleanupTagger L44-57 · LOADING_BUDGET_MS L60 · loadCleanupTagger L71-252
-- `safety.ts` (507)
-  Action L20 · bare L25-33 · ProtectedTerms L34-48 · surfaceLocked L53-65 · caseLocked L67 · isProtected L85-95 · startsUppercaseLetter L100-103 · quotative L115-164 · subordinateIMean L165-178 · grammaticalVerbLike L179-246 · clauseBoundaryRepeat L254-321 · clauseFinalActually L323-337 · pairedReplacementAllows L339-376 · repeatedMask L385-436 · enforce L437-506
+- `safety.test.ts` (51) — Replays the tagger's states, so CI needs no model download.
+  survivors L6-50
+- `safety.ts` (666)
+  Action L20 · bare L25-33 · ProtectedTerms L34-48 · surfaceLocked L53-65 · caseLocked L67 · isProtected L85-95 · startsUppercaseLetter L100-103 · quotative L115-164 · subordinateIMean L165-178 · grammaticalVerbLike L179-246 · clauseBoundaryRepeat L254-321 · clauseFinalActually L323-337 · pairedReplacementAllows L339-376 · substitution L406-428 · hasOtherAnswer L429-443 · correctedValue L444-501 · negatedWords L502-509 · repeatedMask L514-565 · enforce L566-665
 - `text.ts` (85) — Rust's char classes, which the reference decoder was written against. JS `\s` and
   isWhitespace L9 · isAlphabetic L10 · isNumeric L11 · isAlphanumeric L12 · isUppercase L13 · isLowercase L14 · isAsciiDigit L15 · chars L17 · firstChar L18-19 · lastChar L20 · utf8Length L22 · CharTest L24 · trimStartChars L28-36 · trimEndChars L38-44 · trimChars L46-47 · trimEndWhitespace L49 · endsWithAny L51-54 · startsWithAny L56-59 · containsAny L61-64 · whitespaceWords L65-82 · splitWhitespace L84

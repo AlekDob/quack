@@ -13,11 +13,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `nativeReviewDiffSource.test.ts` (28)
 - `nativeReviewDiffSource.ts` (193) — Bound retained UTF-16 text across files without discarding an already-fetched
   isWeakKey L9-11 · permanentSourceFailureReason L13-41 · waitForSource L43-66 · createNativeReviewDiffSourceLoader L68-192
-- `nativeReviewDiffSurface.test.tsx` (417)
-  RawView L31-151 · setup L153-416
+- `nativeReviewDiffSurface.test.tsx` (418)
+  RawView L31-152 · setup L154-417
 - `nativeReviewDiffSurface.ts` (502)
   ExpoGlobalWithViewConfig L23-27 · NativeReviewDiffRow L29-59 · NativeReviewDiffWordDiffRange L61-64 · NativeReviewDiffToken L66-70 · NativeReviewDiffTheme L72-88 · NativeReviewDiffStyle L90-124 · NativeReviewDiffViewProps L126-173 · NativeReviewDiffViewHandle L175-178 · isNativeReviewDiffDrawEvent L180-182 · NativeReviewDiffViewRef L184-190 · NativeReviewDiffRawViewProps L192-198 · NativeReviewDiffPayloadMethod L203 · isPendingNativeViewRegistration L205-212 · useNativeReviewDiffPayload L214-290 · getExpoViewConfig L292-296 · NativeReviewDiffView L298-332 · NativeReviewDiffContent L334-470 · resolveNativeReviewDiffView L472-501
 - `nativeReviewDiffTrace.ts` (71) — Opt in at bundle time for bounded Release diagnostics; never log source or RPC payloads.
   diffHighlightTraceHash L10-15 · appendTraceLine L17-35 · diffHighlightTraceId L37-53 · traceDiffHighlight L55-70
 - `nativeReviewDiffTypes.ts` (15) — A @pierre/highlights language name.
   NativeReviewDiffSource L1-4 · NativeReviewDiffFile L6-14
+- `useDiffColorOverrides.ts` (12) — What replaces the theme's red and green in diffs, or null while those are used.
+  useDiffColorOverrides L8-11

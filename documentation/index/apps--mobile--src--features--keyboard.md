@@ -6,21 +6,23 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/keyboard/
-- `CommandPalette.tsx` (892)
-  itemIcon L122-125 · PaletteRow L127-246 · CommandPalette L247-891
-- `HardwareKeyboardCommandProvider.tsx` (219)
-  HardwareKeyboardCommandOverlay L49-51 · HardwareKeyboardCommandProvider L53-218
+- `CommandPalette.tsx` (899)
+  itemIcon L122-125 · PaletteRow L127-246 · CommandPalette L247-898
+- `HardwareKeyboardCommandProvider.tsx` (234)
+  HardwareKeyboardCommandOverlay L53-55 · HardwareKeyboardCommandProvider L57-233
 - `ThreadJumpHintBadge.tsx` (20) — Covers the row's top trailing corner, where the time sits, without moving the row's contents.
   ThreadJumpHintBadge L6-19
 - `commandPaletteItems.test.ts` (48)
   item L7-21
 - `commandPaletteItems.ts` (148)
   CommandPaletteItem L18-30 · CommandPaletteResult L32-48 · filterCommandPaletteItems L49-143 · nextPaletteIndex L145-147
-- `hardwareKeyboardCommands.ts` (117)
-  HardwareKeyboardCommand L7-25 · CommandHandler L27 · notifyRegistrationChange L34-41 · useHardwareKeyboardCommand L43-71 · getRegisteredHardwareKeyboardCommands L72-74 · subscribeToHardwareKeyboardCommandRegistrations L76-79 · dispatchHardwareKeyboardCommand L81-91 · parseActiveThreadPath L93-107 · nextEnvironmentId L109-116
+- `hardwareKeyboardCommands.ts` (118)
+  HardwareKeyboardCommand L7-26 · CommandHandler L28 · notifyRegistrationChange L35-42 · useHardwareKeyboardCommand L44-72 · getRegisteredHardwareKeyboardCommands L73-75 · subscribeToHardwareKeyboardCommandRegistrations L77-80 · dispatchHardwareKeyboardCommand L82-92 · parseActiveThreadPath L94-108 · nextEnvironmentId L110-117
 - `keyboardControllerState.test.tsx` (91) — Exercises the patched library source with only its native bindings replaced.
   emit L30-42 · KeyboardState L44-47 · SoftKeyboardShowing L49-53 · setup L54-57 · render L59-90
 - `threadKeyboardShortcuts.ts` (73)
   ThreadShortcutListItem L16 · ThreadJumpListItem L17 · threadJumpHints L19 · threadJumpIndex L21-23 · threadJumpItems L25-30 · threadJumpTarget L32-46 · useThreadJumpShortcuts L47-72
+- `usePageKeyboardHeight.ts` (20) — The keyboard height a page has to clear. An alert's own keyboard, such as Rename's, leaves it as
+  selectPageHeight L7-16 · usePageKeyboardHeight L17-19
 - `useSoftKeyboardShowing.ts` (30) — Follows the will-events so a layout gives the keyboard's room back as soon as it starts hiding.
   subscribeKeyboardShowing L19-24 · useSoftKeyboardShowing L27-29

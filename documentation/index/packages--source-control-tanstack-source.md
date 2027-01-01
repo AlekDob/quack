@@ -46,11 +46,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   make L19-62
 
 ## packages/source-control-tanstack-source/src/shared/
-- `definition.test.ts` (143)
-- `definition.ts` (222)
-  TANSTACK_SOURCE_HOST L20-22 · pullRequestRepository L43 · parseChangeRequestUrl L45-61 · withoutOwnerMark L62-67 · canonicalRepositoryKey L68-73 · sameRepository L75-83 · repositoryKeyFromRemote L84-95 · tanStackSourceMediaUrl L96-117 · settings L119 · TanStackSourceSettings L120 · definition L122-213 · parsePullRequestUrl L215-221
+- `definition.test.ts` (147)
+- `definition.ts` (223)
+  TANSTACK_SOURCE_HOST L20-22 · pullRequestRepository L44 · parseChangeRequestUrl L46-62 · withoutOwnerMark L63-68 · canonicalRepositoryKey L69-74 · sameRepository L76-84 · repositoryKeyFromRemote L85-96 · tanStackSourceMediaUrl L97-118 · settings L120 · TanStackSourceSettings L121 · definition L123-214 · parsePullRequestUrl L216-222
 - `icon.ts` (13) — The TanStack Source favicon, drawn in the text colour as the site draws it per theme.
   icon L4-12
 
 ## packages/source-control-tanstack-source/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

@@ -19,7 +19,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   viewerFixture L17-126
 - `device-stream.browser.ts` (197)
   stop L21-24 · command L26-29 · start L31-196
-- `shakeDetector.ts` (26) — Acceleration per axis in g, gravity included.
-  AccelerationSample L1-7 · createShakeDetector L9-25
+- `shakeDetector.test.ts` (9)
+- `shakeDetector.ts` (45) — Acceleration per axis in g, gravity included.
+  AccelerationSample L1-7 · createShakeDetector L9-44
 - `threadDevicePreviews.ts` (31) — Host identity is part of the selection because Android serials repeat across hosts.
   threadDevicePreviews L5-21 · ThreadDevicePreview L23 · selectedThreadDevicePreview L25-30

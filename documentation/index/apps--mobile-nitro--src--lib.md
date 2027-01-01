@@ -16,6 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useIsFocused L11-42 · useAppForeground L43-45
 - `useAtomValueWhileVisible.ts` (41) — apps/mobile's useAtomValueWhileVisible: a screen that stays mounted under another holds the
   useAtomValueWhileVisible L12-25 · useSyncExternalStoreWhileVisible L26-40
+- `usePullRefresh.ts` (24) — The pull-to-refresh indicator for one `reload`, on until its promise settles. The native views
+  usePullRefresh L8-23
 - `useSecondClock.ts` (38) — The environment's clock while `startedAtMs`, stamped by its host, is set.
   useSecondClock L10-14 · useElapsedClock L15-21 · useClock L23-37
 - `useSlow.ts` (18) — True once `active` has lasted half a second, so quick work never flashes a spinner.

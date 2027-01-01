@@ -18,14 +18,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DeviceDuoViewport L14-186
 - `DeviceHostAvailability.tsx` (32)
   DeviceHostAvailability L6-31
-- `DeviceHostUpdates.tsx` (72)
-  DeviceHostUpdates L9-71
+- `DeviceHostUpdates.tsx` (81)
+  DeviceHostUpdates L9-80
 - `DeviceLoadingView.tsx` (55)
   DeviceLoadingView L7-54
 - `DevicePanel.browser.test.tsx` (250)
   CommandResult L14-16 · setup L166-249
-- `DevicePanel.tsx` (634)
-  DevicePanel L48-520 · DeviceNotice L522-546 · DeviceDiscoveryWarning L548-622 · groupDevices L624-633
+- `DevicePanel.tsx` (630)
+  DevicePanel L49-527 · DeviceNotice L529-553 · DeviceDiscoveryWarning L555-629
 - `DevicePhoneViewport.tsx` (134)
   DevicePhoneViewport L16-133
 - `DeviceSetup.test.ts` (76)

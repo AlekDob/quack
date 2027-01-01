@@ -17,8 +17,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Runner L19 · runDeviceAction L181-195 · readDeviceDetail L470-478
 - `DeviceDirectory.ts` (35) — The daemon checks every ancestor. mkdir mode leaves existing directories unchanged.
   ensureDeviceDirectory L8-34
-- `DeviceHost.ts` (221)
-  DeviceHostError L16-24 · DeviceHostTimeoutError L26-33 · AgentDeviceStartError L35-66 · DeviceHubEndpoint L68-72 · AgentDeviceEndpoint L74-78 · HostDevice L80-82 · DeviceOpenContext L83-85 · AgentDaemonEndpoint L87 · AgentDeviceBinding L89-100 · HubUpstream L101-107 · DeviceOperations L108-153 · DeviceHostReady L155-188 · DeviceHostAgentReady L190-193 · DeviceHost L195-220
+- `DeviceHost.ts` (222)
+  DeviceHostError L16-25 · DeviceHostTimeoutError L27-34 · AgentDeviceStartError L36-67 · DeviceHubEndpoint L69-73 · AgentDeviceEndpoint L75-79 · HostDevice L81-83 · DeviceOpenContext L84-86 · AgentDaemonEndpoint L88 · AgentDeviceBinding L90-101 · HubUpstream L102-108 · DeviceOperations L109-154 · DeviceHostReady L156-189 · DeviceHostAgentReady L191-194 · DeviceHost L196-221
 - `DeviceHubOperations.ts` (717)
   makeDeviceHubOperations L112-716
 - `DeviceHubProxy.stream.test.ts` (187)
@@ -26,9 +26,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DeviceHubProxy.ts` (272) — Loopback-only hubs expose shell execution or unauthenticated actions.
   upstreamWebSocketConstructor L87-97 · layer L271
 - `DeviceMultiHost.test.ts` (163)
-- `DeviceService.test.ts` (2322)
-- `DeviceService.ts` (2143)
-  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L142-145 · DeviceReadiness L147-149 · DeviceAgentReadiness L151-154 · DeviceHostAmbiguousError L159-166 · DeviceOnOtherHostError L168-175 · DeviceListFailedError L177-187 · isDeviceListFailedError L189 · DeviceService L191-304 · ServiceState L316-318 · BoundLauncher L320-324 · AgentDeviceLaunchers L326-335 · makeWithHosts L337-1700 · make L1701-2127 · layer L2129-2132 · stateStream L2134-2142
+- `DeviceService.test.ts` (2305)
+- `DeviceService.ts` (2148)
+  DEVICE_HUB_ROUTE_PREFIX L88 · DeviceScreenshot L143-146 · DeviceReadiness L148-150 · DeviceAgentReadiness L152-155 · DeviceHostAmbiguousError L160-167 · DeviceOnOtherHostError L169-176 · DeviceListFailedError L178-188 · isDeviceListFailedError L190 · DeviceService L192-305 · ServiceState L317-319 · BoundLauncher L321-325 · AgentDeviceLaunchers L327-336 · makeWithHosts L338-1705 · make L1706-2132 · layer L2134-2137 · stateStream L2139-2147
 - `DeviceToolchain.test.ts` (76)
 - `DeviceToolchain.ts` (284) — npm exposes entry files before extraction completes; their presence does not prove a usable tree.
   DEVICE_HUB_VERSION L17 · AGENT_DEVICE_VERSION L19 · DeviceToolPaths L24-28 · DeviceToolchainPaths L30-33 · DeviceToolchainInstallError L35-51 · ToolSpec L53-57 · agentDeviceStateDir L85-86 · ensureDeviceHub L206-207 · ensureAgentDevice L209-210 · isDeviceHubInstalled L223-224 · isAgentDeviceInstalled L226-229 · installedAgentDeviceEntry L230-240 · deviceToolVersions L242-283
@@ -43,12 +43,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `LocalDeviceHost.test.ts` (523)
 - `LocalDeviceHost.ts` (1055) — The hub runs at origin root; T3 strips its prefix and the Device panel derives stream URLs from it.
   HubProcess L96-105 · RunningHost L107-111 · make L272-1044 · layer L1046 · __testing L1048-1054
-- `SimlockDeviceHost.test.ts` (549)
+- `SimlockDeviceHost.test.ts` (550)
 - `SimlockDeviceHost.ts` (813) — Devices leased from a Simlock gateway the user runs. Opening a device
   Lease L125-139 · machineSimlockToken L168-180 · resolveSimlockToken L181-198 · describeGatewayFailure L199-212 · simlockIdentity L219-239 · AgentDeviceCli L240-243 · make L245-812
 - `SshDeviceHost.test.ts` (645)
-- `SshDeviceHost.ts` (723)
-  SshWindowsHostError L47-54 · isSshWindowsHostError L55-57 · SshConnectError L58-81 · isSshConnectError L82 · probe L228-255 · make L257-722
+- `SshDeviceHost.ts` (742)
+  SshWindowsHostError L47-54 · isSshWindowsHostError L55-57 · SshConnectError L58-81 · isSshConnectError L82 · probe L245-272 · make L274-741
 - `agentDeviceLauncher.raw.mjs` (156)
 - `deviceHubNodeArgs.ts` (15) — expo-device-hub detaches emulators without hiding their Windows console. Closing that
   deviceHubNodeArgs L7-14
@@ -65,8 +65,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isLocalSshDeviceHost L23-73 · remoteSshDeviceHosts L74-84
 - `mjpegStillFrame.ts` (122) — Browsers paint a multipart/x-mixed-replace part only once the next part begins, and the hub
   Part L21 · repeatStillFrame L98-121
-- `sshDevice.raw.cjs` (487) — oxlint-disable t3code/no-global-process-runtime -- The SSH host runs this script without T3 dependencies.
-  acquireLock L122-170 · install L171-486
+- `sshDevice.raw.cjs` (486) — oxlint-disable t3code/no-global-process-runtime -- The SSH host runs this script without T3 dependencies.
+  acquireLock L122-170 · install L171-485
 - `sshDeviceScript.test.ts` (313) — oxlint-disable effecttsgo/node-builtin-import -- verifies generated remote scripts using real shell and Node p
 - `sshDeviceScript.ts` (37)
   quoteRemoteArg L5 · remoteDeviceEnvironment L7-20 · remoteDeviceScript L25-29

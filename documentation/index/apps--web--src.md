@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AppNotifications L26-45 · FullscreenExitHint L47-92 · AppRoot L93-105
 - `advanceToNextThread.ts` (19) — Snapshots the thread after `threadRef` in the list; the returned function navigates there.
   PlanAdvanceToNextThread L4 · registerAdvanceToNextThread L8-15 · planAdvanceToNextThread L16-18
-- `appInit.tsx` (371)
-  startClientAppearance L86-148 · readOpenThreadRef L150-162 · startDocumentTitle L163-248 · startBrowserChromeThemeSync L249-258 · startThreadOverlayRetention L259-287 · startAppServices L288-370
+- `appInit.tsx` (393)
+  startClientAppearance L90-152 · readOpenThreadRef L154-163 · readMountedThreadRef L164-180 · startDocumentTitle L181-266 · startBrowserChromeThemeSync L267-276 · startThreadOverlayRetention L277-305 · startAppServices L306-392
 - `appearanceContrast.ts` (11)
   applyAppearanceContrast L3-10
 - `appearanceFonts.ts` (342)
@@ -43,8 +43,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   startup L44-99
 - `clientPersistenceStorage.test.ts` (58)
   createLocalStorageStub L3-21 · getTestWindow L23-57
-- `clientPersistenceStorage.ts` (41)
-  hasWindow L7-9 · readBrowserClientSettings L11-17 · writeBrowserClientSettings L19-27 · subscribeBrowserClientSettingsWrites L28-40
+- `clientPersistenceStorage.ts` (42)
+  hasWindow L8-10 · readBrowserClientSettings L12-18 · writeBrowserClientSettings L20-28 · subscribeBrowserClientSettingsWrites L29-41
 - `closedViewStore.test.ts` (92)
 - `closedViewStore.ts` (185)
   ClosedView L15-21 · ClosedViewEntry L23 · ClosedViewStoreState L25-31 · useClosedViewStore L133-184
@@ -52,32 +52,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CommandPaletteLinkedThreads L12-15 · CommandPaletteOpenDetail L17-23 · openCommandPalette L25-50 · isCommandPaletteOpen L51-56
 - `commandPaletteStore.ts` (103)
   useCommandPaletteStore L18 · dispatchCommandPalette L22-39 · getCommandPaletteReturnFocus L40-51 · getCommandPaletteOpener L52-56 · isCommandPalettePopupMounted L61-65 · useCommandPalettePopupMount L66-77 · isCommandPaletteMounted L80-87 · useCommandPaletteMount L88-102
-- `composer-block-shortcuts.test.ts` (233)
-  chord L19-34 · createEditor L36-64 · expectViewMatchesMarkdown L66-72 · press L74-232
+- `composer-block-shortcuts.test.ts` (246)
+  chord L19-34 · createEditor L36-64 · expectViewMatchesMarkdown L66-72 · press L74-245
 - `composer-code-block.test.ts` (174)
   codeEditor L35-50 · pressEnter L63-173
 - `composer-code-languages.test.ts` (20)
 - `composer-code-languages.ts` (118) — oxlint-disable-next-line t3code/no-untranslated-copy -- code language name
   CODE_BLOCK_LANGUAGES L6-52 · CodeBlockLanguage L54 · languageOfInfoString L78-82 · withInfoStringLanguage L83-88 · codeLanguageEntry L90-96 · filterCodeLanguages L97-112 · codeLanguageLabel L114-117
 - `composer-editor-mentions.test.ts` (165)
-- `composer-list-continuation.test.ts` (293)
-  applyEdit L10-292
-- `composer-list-split.browser.test.ts` (219)
-  makeEditor L20-43 · placeCaret L45-53 · storedDraft L55-218
-- `composer-logic.test.ts` (428)
+- `composer-list-continuation.test.ts` (294)
+  applyEdit L10-293
+- `composer-list-split.browser.test.ts` (230)
+  makeEditor L20-43 · placeCaret L45-53 · storedDraft L55-229
+- `composer-logic.test.ts` (309)
 - `composer-logic.ts` (309)
   ComposerSlashCommand L30-37 · ComposerSubmissionIntent L38-40 · isComposerMenuShown L41-45 · isPathSuggestionCurrent L47-60 · formatAssistantCitationForComposer L62-69 · sendAndNextChordMeanings L70-86 · composerSubmissionIntentForKey L88-151 · clampCursor L153-156 · expandCollapsedComposerCursor L158-193 · collapsedSegmentLength L195-200 · clampCollapsedComposerCursorForSegments L202-214 · clampCollapsedComposerCursor L216-226 · collapseExpandedComposerCursor L228-267 · pastedPathQueryLength L269-277 · composerStateAtPromptEnd L279-296 · extendReplacementRangeForTrailingSpace L297-308
 - `composer-markdown-math.ts` (6)
-- `composer-rich-text-doc.test.ts` (857)
-  stubAtom L34-42 · roundTrip L90-111 · roundTripPlain L157-856
+- `composer-rich-text-doc.test.ts` (897)
+  stubAtom L35-43 · roundTrip L91-112 · roundTripPlain L158-896
 - `composer-rich-text.test.ts` (158)
 - `composer-text-direction.test.ts` (51)
   directions L34-50
 - `composer-undo-grouping.test.ts` (118)
   composer L16-117
-- `composerDraftStore.test.ts` (2301)
-  toSelections L50-105 · makeImage L107-132 · makeFile L134-144 · makeTerminalContext L146-164 · resetComposerDraftStore L166-178 · modelSelection L180-186 · threadKeyFor L192-200 · draftFor L202-205 · draftByKey L207-585 · readSavedDrafts L586-1360 · modelReconciliationHarness L1362-1494 · PromotionShell L1496-1498 · draftPromotionHarness L1500-2128 · createMockStorage L2130-2300
-- `composerDraftStore.ts` (5440)
+- `composerDraftStore.test.ts` (2294)
+  toSelections L50-105 · makeImage L107-132 · makeFile L134-144 · makeTerminalContext L146-164 · resetComposerDraftStore L166-178 · modelSelection L180-186 · threadKeyFor L192-200 · draftFor L202-205 · draftByKey L207-585 · readSavedDrafts L586-1353 · modelReconciliationHarness L1355-1487 · PromotionShell L1489-1491 · draftPromotionHarness L1493-2121 · createMockStorage L2123-2293
+- `composerDraftStore.ts` (5441)
   COMPOSER_DRAFT_STORAGE_KEY L147 · DraftThreadEnvMode L150 · DraftId L152 · DraftId L153 · ComposerPersistState L157-159 · ComposerDraftWrite L165-172 · readStoredComposerDraftState L181-194 · readStoredComposerDrafts L195-199 · mergeComposerDraftStates L200-239 · serializeComposerDraftState L241-269 · PersistedComposerImageAttachment L338-345 · PersistedComposerImageAttachment L346 · ComposerImageAttachment L348-351 · ComposerFileAttachment L353-357 · composerFileNeedsReattach L359-363 · clearStaleFileUploadMetadata L364-385 · PersistedComposerFileAttachment L387-395 · PersistedComposerFileAttachment L396-398 · PersistedComposerDraftFileAttachment L399-407 · PersistedComposerDraftFileAttachment L408 · PersistedTerminalContextDraft L421 · PersistedComposerThreadDraftState L439 · ProviderOptionSelectionsByProvider L441-443 · LegacyCodexFields L445-449 · LegacyThreadModelFields L451-455 · LegacyV2ThreadDraftFields L457-460 · LegacyPersistedComposerThreadDraftState L462-465 · LegacyStickyModelFields L467-471 · LegacyV2StoreFields L473-484 · LegacyPersistedComposerDraftStoreState L486-488 · +113 more
 - `composerHandleContext.ts` (11)
   ComposerHandleRef L4 · ComposerHandleContext L6 · useComposerHandleContext L8-10
@@ -91,8 +91,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L24-36 · press L38-42
 - `contextMenuFallback.test.ts` (241)
   FakeListener L5 · FakeDomEvent L7-20 · FakeElement L22-132 · FakeBody L134-149 · FakeDocument L151-180 · findButton L182-240
-- `contextMenuFallback.ts` (822)
-  createIconElement L193-221 · clampMenuPosition L223-239 · isNodeWithinMenuStack L241-258 · resolveSubmenuSide L260-266 · SubmenuSafePolygon L268-272 · isContextMenuOpen L276-278 · dismissContextMenu L280-283 · showContextMenuFallback L285-821
+- `contextMenuFallback.ts` (828)
+  createIconElement L193-221 · clampMenuPosition L223-239 · isNodeWithinMenuStack L241-258 · resolveSubmenuSide L260-266 · SubmenuSafePolygon L268-272 · isContextMenuOpen L276-278 · dismissContextMenu L280-283 · showContextMenuFallback L285-827
 - `contextMenuSource.ts` (39) — Menus opened by openContextMenuFromKeyboard; a script-made event cannot keep button -1.
   contextMenuSourceOf L7-21 · openContextMenuFromKeyboard L22-38
 - `desktopAppActivation.test.ts` (62)
@@ -103,9 +103,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `diffFileActions.test.ts` (145)
 - `diffFileActions.ts` (142)
   OpenDiffFilePrimaryActionInput L14-21 · normalizedRelativePathSegments L23-45 · repositoryRelativeWorkspaceSegments L47-64 · resolveDiffPathForWorkspace L66-113 · joinDiffFilePath L115-117 · openDiffFilePrimaryAction L119-141
-- `diffPanelStore.test.ts` (219)
-- `diffPanelStore.ts` (359)
-  ToolCallDiffTarget L17-21 · DiffPanelSelection L23-42 · DiffPanelDefaultScope L43 · DiffPanelStoreState L51-70 · normalizeBaseRef L72-75 · branchBaseRef L77-85 · withGitRepositoryPath L87-94 · withScope L96-116 · useDiffPanelStore L118-281 · DiffPanelSessionStoreState L283-299 · useDiffPanelSessionStore L300-323 · selectThreadDiffPanelSelection L325-332 · selectThreadBranchBaseRef L334-339 · selectThreadGitRepositoryPath L341-346 · resolveToolCallDiffTarget L348-358
+- `diffPanelStore.test.ts` (306)
+- `diffPanelStore.ts` (410)
+  ToolCallDiffTarget L18-22 · DiffPanelSelection L24-44 · DiffPanelDefaultScope L45 · DiffPanelStoreState L53-81 · normalizeBaseRef L83-86 · branchBaseRef L88-96 · withGitRepositoryPath L98-105 · withScope L107-129 · setThread L134-140 · useDiffPanelStore L142-316 · DiffPanelSessionStoreState L318-337 · useDiffPanelSessionStore L338-374 · selectThreadDiffPanelSelection L376-383 · selectThreadBranchBaseRef L385-390 · selectThreadGitRepositoryPath L392-397 · resolveToolCallDiffTarget L399-409
 - `editorLabels.ts` (37) — Desktop uses the contract label to find Cursor.app and the Windows install directory.
   editorDisplayName L11-14 · editorLabelForPlatform L16-27 · openInEditorMenuLabel L29-36
 - `editorMenuIcons.tsx` (167) — Logos are styled by Tailwind and the theme, so render them in the document and inline the
@@ -133,8 +133,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HostedPairingRequest L5-9 · HostedAppChannel L11 · configuredHostedAppUrl L13-15 · configuredBackendUrl L17-19 · configuredHostedAppChannel L21-24 · originFromUrl L26-32 · isHostedStaticApp L34-49 · readHostedPairingRequest L51-65 · hasHostedPairingRequest L67-69 · buildHostedChannelSelectionUrl L71-77
 - `keybindings.test.ts` (784)
   event L32-60 · modShortcut L62-75 · whenIdentifier L77-79 · whenNot L81-83 · whenAnd L85-87 · TestBinding L89-93 · compile L95-101
-- `keybindings.ts` (744)
-  shortcutKeyFromEvent L33-45 · ShortcutEventLike L47-49 · ShortcutMatchContext L51-60 · ShortcutMatchOptions L62-66 · ShortcutResolveOptions L68-73 · ResolvedShortcutLabelOptions L75-77 · resolvePlatform L84-86 · resolveContext L88-100 · evaluateWhenNode L102-115 · matchesWhenClause L117-123 · shortcutConflictKey L125-139 · shortcutForContext L141-146 · effectiveShortcutsForCommand L148-196 · findEffectiveShortcutForCommand L198-204 · matchesCommandShortcut L206-218 · resolveShortcutCommand L220-230 · bindingIndexesByKey L237-251 · matchShortcutCommand L255-331 · resolveChatShortcutCommand L333-354 · formatShortcutKeyLabel L356-367 · formatShortcutKeyParts L369-385 · formatShortcutLabel L387-393 · shortcutContextForCommand L401-427 · shortcutLabelForCommand L429-442 · threadJumpCommandForIndex L444-446 · threadJumpIndexFromCommand L448-451 · threadTraversalDirectionFromCommand L453-459 · isThreadNavigationShortcut L461-471 · shouldShowThreadJumpHintsForModifiers L473-494 · modelPickerJumpCommandForIndex L496-500 · +18 more
+- `keybindings.ts` (754)
+  shortcutKeyFromEvent L33-45 · ShortcutEventLike L47-49 · ShortcutMatchContext L51-60 · ShortcutMatchOptions L62-66 · ShortcutResolveOptions L68-73 · ResolvedShortcutLabelOptions L75-77 · resolvePlatform L84-86 · resolveContext L88-100 · evaluateWhenNode L102-115 · matchesWhenClause L117-123 · shortcutConflictKey L125-139 · shortcutForContext L141-146 · effectiveShortcutsForCommand L148-196 · findEffectiveShortcutForCommand L198-204 · matchesCommandShortcut L206-218 · resolveShortcutCommand L220-230 · bindingIndexesByKey L237-251 · matchShortcutCommand L255-331 · resolveChatShortcutCommand L333-354 · formatShortcutKeyLabel L356-367 · formatShortcutKeyParts L369-385 · formatShortcutLabel L387-393 · shortcutContextForCommand L401-427 · shortcutLabelForCommand L429-442 · threadJumpCommandForIndex L444-446 · threadJumpIndexFromCommand L448-451 · threadTraversalDirectionFromCommand L453-459 · isThreadNavigationShortcut L461-471 · shouldShowThreadJumpHintsForModifiers L473-494 · modelPickerJumpCommandForIndex L496-500 · +19 more
 - `keybindingsFocus.test.ts` (67)
   setupFocus L7-22 · keydown L24-33 · bindings L35-66
 - `keyboardLayout.test.ts` (58)
@@ -151,7 +151,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   bootThenFailLazyChunk L9-37
 - `main.tsx` (70)
   startup L45-69
-- `markdown-clipboard.browser.test.ts` (229)
+- `markdown-clipboard.browser.test.ts` (244)
 - `markdown-clipboard.test.ts` (786) — Copied Markdown read back as the chat reads it, to check it says what was copied.
   FakeText L35-40 · FakeElement L42-142 · asNode L144-146 · shikiCodeLine L148-151 · renderedCodeBlock L153-419 · renderedFormula L421-427 · renderedTable L429-785
 - `markdown-links.test.ts` (108)
@@ -188,8 +188,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreviewEventDraft L33-37
 - `previewStateStore.ts` (590)
   DesktopPreviewOverlay L15-29 · ThreadPreviewState L31-45 · previewStateAtom L65-72 · ActivePreviewThreadIndex L73-75 · previewThreadRefsAtom L98-100 · syncActivePreviewThread L102-111 · updateThreadPreviewState L113-129 · useThreadPreviewState L170-173 · useActivePreviewSessions L175-177 · readActivePreviewSessions L179-181 · readThreadPreviewState L183-185 · applyPreviewServerEvent L187-255 · applyPreviewServerSnapshot L257-288 · updatePreviewServerSnapshot L289-310 · reconcilePreviewServerSessions L312-378 · haveSameValues L380-383 · sameDesktopNavStatus L385-398 · isPreviewStateEqual L400-427 · previewNavStatus L428-436 · applyPreviewDesktopState L438-456 · beginPreviewSessionClose L458-474 · markPreviewSessionClosing L475-480 · withoutTabId L482-487 · cancelPreviewSessionClose L489-518 · setActivePreviewTab L520-533 · whenPreviewTabKnown L534-556 · rememberPreviewUrl L558-564 · isPreviewSupportedInRuntime L566-571 · clearThreadPreviewState L572-576 · resetPreviewStateForTests L578-584 · +1 more
-- `projectIconColors.ts` (161)
-  PROJECT_ICON_COLORS L4-137 · projectIconColorClassName L143-145 · projectIconTintClassName L151-155 · groupIconColor L156-160
+- `projectIconColors.ts` (127)
+  PROJECT_ICON_COLORS L4-118 · projectIconColorClassName L124-126
 - `projectIconOptions.ts` (216)
   PROJECT_ICON_CATEGORIES L11-136 · PROJECT_EMOJI_CATEGORIES L140-189 · PROJECT_EMOJIS L191 · filterProjectIconNames L193-197 · isValidProjectMonogram L198-202 · firstEmoji L204-215
 - `projectIdentity.ts` (29)
@@ -218,7 +218,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeSkill L7-41
 - `providerSkillSearch.ts` (111)
   scoreProviderSkill L14-72 · searchProviderSkills L74-110
-- `questionAttachments.test.ts` (366)
+- `questionAttachments.test.ts` (412)
 - `questionAttachments.ts` (471)
   usePendingUserInputAnswers L41-43 · usePendingUserInputQuestionIndex L44-47 · trackPendingUserInputRequest L50-56 · pruneResolvedTrackedPendingRequests L58-72 · isPendingUserInputRequestLive L74-82 · hasActiveVoiceInputForQuestionRequest L83-103 · readStoredPendingUserInputCustomAnswer L104-120 · writeStoredPendingUserInputCustomAnswer L121-145 · createPendingUserInputVoicePersistentDraft L146-170 · questionAttachmentDraftPrefix L172-174 · questionAttachmentDraftId L176-185 · OpenQuestionAttachmentDraft L187-190 · openQuestionAttachmentDraft L194-198 · countQuestionRequestAttachments L200-205 · trackOpenQuestionAttachmentDraft L207-216 · useQuestionAttachmentPreparation L218-220 · countQuestionAttachments L222-232 · holdQuestionAttachmentPreparation L236-254 · endQuestionAttachmentPreparation L256-263 · changeQuestionAttachmentPreparation L265-275 · clearQuestionAttachmentDraft L276-300 · moveDraftAttachments L301-325 · countDraftAttachments L326-340 · setQuestionAttachmentsAside L341-364 · pruneResolvedQuestionAttachmentDrafts L365-386 · returnUnsentAnswersToThreadDraft L387-470
 - `reactCompilerCoverage.test.ts` (36) — oxlint-disable effecttsgo/node-builtin-import -- compiles real source files on disk.
@@ -228,15 +228,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `reopenClosedView.test.ts` (171)
 - `reopenClosedView.ts` (184)
   ReopenOwnerState L15-23 · planNextReopen L25-54 · pullRequestsSearchForRestore L56-71 · issuesSearchForRestore L73-91 · reopenClosedView L92-120 · reopenPanelTab L122-183
-- `reviewCommentContext.test.ts` (545)
-- `reviewCommentContext.ts` (627)
-  ReviewCommentSelection L27 · ReviewCommentContextSchema L29-42 · ReviewCommentContext L44-57 · formatReviewCommentFence L59-70 · fileLineRange L71-75 · fileReviewCommentMatches L76-81 · buildFileReviewComment L83-113 · stripTrailingNewline L115-117 · buildDiffReviewLines L119-230 · getDiffReviewSelectionPoint L232-245 · restoreDiffReviewCommentRange L247-278 · findDiffReviewLineIndex L280-362 · resolveDiffReviewPosition L364-404 · reviewHunkIndex L406-422 · resolveDiffReviewAnchor L423-444 · formatDiffReviewRangeLabel L446-466 · diffSelectionBottom L467-477 · diffReviewSelectionId L479-481 · buildDiffReviewComment L483-532 · RelocationRecord L534-542 · relocateDiffReviewComment L549-575 · relocateDiffReviewCommentUncached L577-607 · buildReviewCommentRenderablePatch L609-626
+- `reviewCommentContext.test.ts` (551)
+- `reviewCommentContext.ts` (649)
+  ReviewCommentSelection L28 · ReviewCommentContextSchema L30-43 · ReviewCommentContext L45-58 · formatReviewCommentFence L60-71 · fileLineRange L72-76 · fileReviewCommentMatches L77-82 · FileCommentDocument L84-89 · fileCommentDiff L90-104 · buildFileReviewComment L106-135 · stripTrailingNewline L137-139 · buildDiffReviewLines L141-252 · getDiffReviewSelectionPoint L254-267 · restoreDiffReviewCommentRange L269-300 · findDiffReviewLineIndex L302-384 · resolveDiffReviewPosition L386-426 · reviewHunkIndex L428-444 · resolveDiffReviewAnchor L445-466 · formatDiffReviewRangeLabel L468-488 · diffSelectionBottom L489-499 · diffReviewSelectionId L501-503 · buildDiffReviewComment L505-554 · RelocationRecord L556-564 · relocateDiffReviewComment L571-597 · relocateDiffReviewCommentUncached L599-629 · buildReviewCommentRenderablePatch L631-648
 - `rightPanelLayout.ts` (4)
   RIGHT_PANEL_INLINE_LAYOUT_MEDIA_QUERY L1 · ThreadPanelPresentation L3
-- `rightPanelStore.test.ts` (1159)
-  reloadRightPanelStore L38-1158
-- `rightPanelStore.ts` (1983)
-  RightPanelKind L39 · PullRequestDetailTab L41 · FileTabMode L43 · DeviceTabTarget L45-50 · RightPanelSurface L52-128 · ThreadSurface L130 · decodeThreadSurface L142-146 · PULL_REQUESTS_PANEL_REF L151-156 · ISSUES_PANEL_REF L157-165 · ThreadRightPanelState L171-180 · ThreadPanelVisibility L182-185 · RightPanelStoreState L187-327 · PanelTerminalObservation L329-332 · FileSurface L379 · isPreviewFileSurface L381-389 · normalizeWorkspaceFilePath L390-394 · PullRequestSurface L427 · pullRequestSurfaceId L429-440 · IssueSurface L442 · IssueSurfaceTarget L444-452 · issueSurfaceId L454-459 · issueSurface L461-478 · withPullRequestUrlHost L479-487 · pullRequestSurface L489-511 · RightPanelStoreData L574-577 · hostRightPanel L621-629 · rightPanelHostRef L630-634 · showPanelOnPage L644-653 · openPanelInPlace L654-668 · startPanelOpen L669-675 · +16 more
+- `rightPanelStore.test.ts` (1157)
+  reloadRightPanelStore L38-1156
+- `rightPanelStore.ts` (1984)
+  RightPanelKind L39 · PullRequestDetailTab L41 · FileTabMode L43 · DeviceTabTarget L45-50 · RightPanelSurface L52-128 · ThreadSurface L130 · decodeThreadSurface L142-146 · PULL_REQUESTS_PANEL_REF L151-156 · ISSUES_PANEL_REF L157-165 · ThreadRightPanelState L171-180 · ThreadPanelVisibility L182-185 · RightPanelStoreState L187-328 · PanelTerminalObservation L330-333 · FileSurface L380 · isPreviewFileSurface L382-390 · normalizeWorkspaceFilePath L391-395 · PullRequestSurface L428 · pullRequestSurfaceId L430-441 · IssueSurface L443 · IssueSurfaceTarget L445-453 · issueSurfaceId L455-460 · issueSurface L462-479 · withPullRequestUrlHost L480-488 · pullRequestSurface L490-512 · RightPanelStoreData L575-578 · hostRightPanel L622-630 · rightPanelHostRef L631-635 · showPanelOnPage L645-654 · openPanelInPlace L655-669 · startPanelOpen L670-676 · +16 more
 - `routeTree.gen.ts` (1158) — noinspection JSUnusedGlobalSymbols
   FileRoutesByFullPath L334-386 · FileRoutesByTo L387-439 · FileRoutesById L440-494 · FileRouteTypes L495-657 · RootRouteChildren L658-1038 · ChatSettingsRouteChildren L1040-1070 · ChatRouteChildren L1108-1122 · routeTree L1155-1157
 - `router.ts` (22)
@@ -286,8 +286,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   sourcePattern L15-28
 - `themePalette.test.ts` (377)
   asHex L27-31 · canonical L33-37 · contrastRatio L39-376
-- `themePalette.ts` (964)
-  CUSTOM_THEMES_STORAGE_KEY L106 · THEME_FOLLOW_SYSTEM_STORAGE_KEY L107 · THEME_APPEARANCE_MODE_STORAGE_KEY L108 · THEME_HALVES_STORAGE_KEY L109 · ThemePreference L114 · ThemePreference L115 · ThemePreferenceMode L118 · CustomThemeLibrarySnapshot L121-128 · getAppliedThemeSyntax L137-139 · subscribeToThemeSyntax L141-144 · notifyThemeSyntaxListeners L146-148 · setAppliedThemeSyntax L150-154 · getThemePreviewAppearance L156-158 · getThemePreviewSidebarArtwork L160-162 · subscribeToThemePreview L164-167 · setThemePreviewAppearance L169-173 · lenientThemeColorOverrides L175-186 · parseStoredThemeColors L188-191 · parseStoredThemeVariants L193-210 · parseStoredTheme L212-234 · parseStoredThemes L236-245 · readCustomThemeLibrarySnapshot L247-269 · getCustomThemeLibrarySnapshot L271-276 · notifyCustomThemeListeners L278-280 · invalidateCustomThemes L282-285 · getCustomThemes L289-292 · publishedThemeColors L294-307 · environmentThemeDefinition L309-345 · publishedThemeDefinitions L346-363 · readStoredEnvironmentThemes L370-385 · +43 more
+- `themePalette.ts` (958)
+  CUSTOM_THEMES_STORAGE_KEY L105 · THEME_FOLLOW_SYSTEM_STORAGE_KEY L106 · THEME_APPEARANCE_MODE_STORAGE_KEY L107 · THEME_HALVES_STORAGE_KEY L108 · ThemePreference L113 · ThemePreference L114 · ThemePreferenceMode L117 · CustomThemeLibrarySnapshot L120-127 · getAppliedThemeSyntax L136-138 · subscribeToThemeSyntax L140-143 · notifyThemeSyntaxListeners L145-147 · setAppliedThemeSyntax L149-153 · getThemePreviewAppearance L155-157 · getThemePreviewSidebarArtwork L159-161 · subscribeToThemePreview L163-166 · setThemePreviewAppearance L168-172 · lenientThemeColorOverrides L174-185 · parseStoredThemeColors L187-190 · parseStoredThemeVariants L192-209 · parseStoredTheme L211-233 · parseStoredThemes L235-244 · readCustomThemeLibrarySnapshot L246-268 · getCustomThemeLibrarySnapshot L270-275 · notifyCustomThemeListeners L277-279 · invalidateCustomThemes L281-284 · getCustomThemes L288-291 · publishedThemeColors L293-306 · environmentThemeDefinition L308-344 · publishedThemeDefinitions L345-362 · readStoredEnvironmentThemes L369-384 · +42 more
 - `threadDetailsExpandedStore.ts` (133)
   ThreadDetailsExpandableSection L7 · storageKey L16-18 · browserStorage L20-32 · readKey L34-44 · notifyKey L46-50 · writeKey L52-68 · subscribeKey L70-99 · useThreadDetailsExpanded L101-111 · readThreadDetailsExpanded L113-118 · setThreadDetailsExpanded L120-126 · removeThreadDetailsExpanded L128-132
 - `threadNotifications.test.ts` (62)
@@ -296,8 +296,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NotificationMode L8 · NOTIFICATION_MODE_LABELS L9-14 · hasNotificationSound L16-18 · hasDesktopNotifications L20-22 · threadNotificationTag L29-37 · setNotificationBadge L42-82 · loadNotificationBuffer L89-104 · unlockNotificationAudio L105-116 · playNotificationSound L118-138
 - `threadPopoutActions.ts` (41) — Opens the thread in its own window. A failure leaves the thread where it is and says so.
   popOutThread L11-27 · useReturnToMainWindow L28-40
-- `threadPopoutStore.ts` (367) — The window's name, which is how the desktop app finds it.
-  ThreadPopout L11-32 · useThreadPopoutStore L33-42 · ThreadPopoutCitation L44-48 · threadPopoutsSupported L50-53 · findThreadPopout L56-59 · useThreadPopout L61-69 · useWorkingThreadPopout L70-74 · watchMainWindowFocus L77-81 · isThreadPoppedOut L83-87 · threadPopoutWindow L88-92 · isThreadPopoutFocused L93-97 · showThreadPopoutCitation L98-107 · focusedThreadPopout L108-117 · focusedClipboard L118-125 · revealThreadPopout L126-130 · WindowControlsOverlay L132-134 · windowControlsOverlayOf L136-145 · mirrorDocumentStyles L146-203 · trackWindowButtons L204-220 · makeNodesWithThisDocument L221-229 · createPopoutContainer L231-240 · stylesLoaded L241-254 · openThreadPopout L265-346 · closeAllThreadPopouts L347-352 · closeThreadPopout L353-366
+- `threadPopoutStore.ts` (407) — The window's name, which is how the desktop app finds it.
+  ThreadPopout L11-32 · useThreadPopoutStore L33-42 · ThreadPopoutCitation L44-48 · threadPopoutsSupported L50-53 · findThreadPopout L56-59 · useThreadPopout L61-69 · useWorkingThreadPopout L70-76 · workingThreadPopout L77-80 · watchMainWindowFocus L83-87 · isThreadPoppedOut L89-93 · threadPopoutWindow L94-98 · isThreadPopoutFocused L99-103 · showThreadPopoutCitation L104-113 · focusedThreadPopout L114-118 · trackInputWindow L124-138 · onInputWindowChange L139-148 · lastInputThreadPopout L149-156 · focusedClipboard L157-164 · revealThreadPopout L165-169 · WindowControlsOverlay L171-173 · windowControlsOverlayOf L175-184 · mirrorDocumentStyles L185-242 · trackWindowButtons L243-259 · makeNodesWithThisDocument L260-268 · createPopoutContainer L270-279 · stylesLoaded L280-293 · openThreadPopout L304-386 · closeAllThreadPopouts L387-392 · closeThreadPopout L393-406
 - `threadRepositoryPinsStore.ts` (43) — Kept for the session only: a reload shows the repositories the thread changed.
   ThreadRepositoryPinsStore L13-18 · useThreadRepositoryPinsStore L20-36 · useThreadRepositoryPins L38-42
 - `threadRoutes.test.ts` (248)
@@ -317,14 +317,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeUiState L15-98 · createLocalStorageStub L100-227
 - `uiStateStore.ts` (488)
   PERSISTED_STATE_KEY L8 · PersistedUiState L24-36 · UiProjectState L38-43 · UiThreadState L45-47 · UiEndpointState L49-51 · UiPullRequestState L53-55 · UiState L57-58 · legacyProjectCwdPreferenceKey L74-76 · sanitizeStringArray L78-87 · sanitizeBooleanRecord L89-98 · sanitizeOptionalKey L100-102 · sanitizeTimestampRecord L106-119 · parsePersistedState L121-160 · decodePersistedState L162-168 · readPersistedState L170-190 · writeTabProjectScope L192-199 · readInitialState L200-210 · persistState L212-246 · advancesVisit L248-252 · markThreadVisited L254-265 · markThreadUnread L267-290 · setDefaultAdvertisedEndpointKey L292-301 · setSidebarProjectScopeKeys L303-315 · setPullRequestMergeMethod L317-321 · resolveProjectExpanded L323-334 · setProjectExpanded L336-354 · ProjectOrderGroup L356-361 · reorderProjects L363-388 · UiStateStore L390-401 · useUiStateStore L433-487
-- `useNativeFileDrag.ts` (52)
-  useNativeFileDrag L14-51
+- `useNativeFileDrag.ts` (62)
+  useNativeFileDrag L14-61
 - `versionSkew.test.ts` (63)
 - `versionSkew.ts` (173)
   VersionMismatch L16-20 · isServerUpdateFailureDismissed L26-28 · dismissServerUpdateFailure L30-32 · VersionMismatchDismissals L38 · normalizeVersion L40-43 · versionCore L45-47 · resolveVersionMismatch L49-83 · resolveServerConfigVersionMismatch L85-90 · resolveServerSelfUpdateCapability L92-96 · supportsDesktopAppUpdate L98-102 · manualServerUpdateCommand L104-119 · buildVersionMismatchDismissalKey L121-126 · readVersionMismatchDismissals L128-140 · writeVersionMismatchDismissals L142-152 · isVersionMismatchDismissed L154-159 · dismissVersionMismatch L161-172
 - `vite-env.d.ts` (37) — <reference types="vite-plus/client" />
   ImportMetaEnv L6-21 · ImportMeta L23-36
-- `workspaceBasenameLookup.test.ts` (301)
+- `workspaceBasenameLookup.test.ts` (302)
 - `workspaceTitlebar.ts` (5) — Match the sidebar gap during a drag, before pointer-up commits its visibility.
   COLLAPSED_SIDEBAR_TITLEBAR_INSET_CLASS L3-4
 - `worktreeCleanup.test.ts` (115)
@@ -334,8 +334,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `worktreeLayoutApproval.test.ts` (201)
 - `worktreeLayoutApproval.ts` (143) — Names this request, so an answer reaches only the request whose commands were on screen.
   WorktreeLayoutApprovalRequest L13-21 · WorktreeLayoutApprovalState L22-25 · publish L32-35 · readWorktreeLayoutApprovalState L37-41 · subscribeWorktreeLayoutApprovalHost L42-50 · respondToWorktreeLayoutApproval L51-57 · requestWorktreeLayoutApproval L59-70 · WorktreeLayoutApprovalOutcome L72-82 · ensureWorktreeLayoutApproved L83-142
-- `worktreeRepositoryChoiceStore.ts` (86) — Per project, the repositories last chosen for a new worktree thread.
-  WorktreeRepositoryChoiceStore L7-20 · useRememberedWorktreeRepositories L49-57 · useWorktreeBaseBranch L58-64 · readWorktreeBaseBranch L66-71 · setWorktreeBaseBranch L73-78 · rememberWorktreeRepositories L80-85
+- `worktreeRepositoryChoiceStore.ts` (94) — Per project, the repositories last chosen for a new worktree thread.
+  WorktreeRepositoryChoiceStore L7-20 · useRememberedWorktreeRepositories L57-65 · useWorktreeBaseBranch L66-72 · readWorktreeBaseBranch L74-79 · setWorktreeBaseBranch L81-86 · rememberWorktreeRepositories L88-93
 - `wslPaths.test.ts` (140)
 - `wslPaths.ts` (164)
   WslUncPath L1-4 · WslEnvironmentCandidate L6-10 · WslEnvironmentConfiguration L12-20 · WslProjectSelection L22-24 · parseWslUncPath L32-52 · resolveWslProjectSelection L54-77 · ConfiguredWslBackend L79-82 · resolveConfiguredWslBackend L84-105 · resolveProjectPickerTarget L107-127 · applyWslEnvironmentConfiguration L129-163

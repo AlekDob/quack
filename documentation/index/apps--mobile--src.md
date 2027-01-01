@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/
-- `App.tsx` (484)
-  getAppStateFromPath L161-172 · appLinkAction L220-224 · linkToAppPath L226-228 · handleNavigationStateChange L232-245 · handleNavigationReady L247-259 · installForegroundReturns L260-273 · ConnectLaunch L317-350 · SplashScreenCoordinator L352-392 · QuickActionsLanguage L394-404 · App L406-418 · AppContent L420-483
-- `Stack.tsx` (1125)
-  modelPickerDetent L268-273 · workspaceLocationFromState L560-573 · rootPathnameFromState L575-578 · RootStackLayout L580-629 · NotFoundScreen L631-670 · GuardedScreenLayout L1026-1041 · ScreenRenderFallback L1043-1069 · RootStack L1077-1114 · RootStackType L1116
+- `App.tsx` (490)
+  getAppStateFromPath L162-173 · appLinkAction L222-226 · linkToAppPath L228-230 · handleNavigationStateChange L234-247 · handleNavigationReady L249-261 · installForegroundReturns L262-275 · ConnectLaunch L319-352 · SplashScreenCoordinator L354-394 · QuickActionsLanguage L396-406 · App L408-420 · AppContent L422-489
+- `Stack.tsx` (1188)
+  modelPickerDetent L290-295 · workspaceLocationFromState L623-636 · rootPathnameFromState L638-641 · RootStackLayout L643-692 · NotFoundScreen L694-733 · GuardedScreenLayout L1089-1104 · ScreenRenderFallback L1106-1132 · RootStack L1140-1177 · RootStackType L1179
 - `dependency-graph.test.ts` (213) — Dynamic imports cannot create Metro initialization cycles: they resolve after both modules initialize.
   Platform L14 · isRelevantForPlatform L24-30 · collectSourceFiles L32-45 · resolveRelative L47-67 · ParsedImport L69-72 · parseImports L74-89 · Layer L91 · layerOf L93-99 · PlatformGraph L101-106 · buildPlatformGraph L108-142 · findCycles L144-202
 - `reactCompilerCoverage.test.ts` (214)

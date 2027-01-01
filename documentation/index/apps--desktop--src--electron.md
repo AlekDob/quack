@@ -18,8 +18,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ElectronDialogPickFolderError L9-22 · ElectronDialogPickFilesError L24-37 · ElectronDialogShowMessageBoxError L39-54 · ElectronDialogShowErrorBoxError L56-67 · ElectronDialogPickFolderInput L69-72 · ElectronDialogPickFilesInput L74-79 · ElectronDialog L81-102 · make L115-205 · layer L207
 - `ElectronHttpExecutor.test.ts` (226) — oxlint-disable effecttsgo/node-builtin-import -- Fake Electron net request and response emitters.
   DownloadOptions L12 · FakeRequest L13-15 · startRequest L31-42 · startDownload L43-116 · startResponse L118-126 · respond L128-225
-- `ElectronMenu.ts` (97)
-  ElectronMenuTemplateInput L10-15 · ElectronMenuOperationError L19-33 · ElectronMenu L35-46 · make L47-94 · layer L96
+- `ElectronMenu.ts` (98)
+  ElectronMenuTemplateInput L10-15 · ElectronMenuOperationError L19-33 · ElectronMenu L35-46 · make L47-95 · layer L97
+- `ElectronNotification.ts` (37) — Windows only. Also delivers the click that started the app.
+  ElectronNotification L8-20 · layer L22-36
 - `ElectronPowerMonitor.ts` (94)
   ElectronThermalState L8 · ElectronIdleState L9 · ElectronPowerMonitor L11-29 · make L79-91 · layer L93
 - `ElectronProtocol.test.ts` (340) — oxlint-disable effecttsgo/node-builtin-import -- Act as the Vite plugin with a real ML-DSA key.
@@ -37,7 +39,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ElectronUpdater.test.ts` (185) — oxlint-disable effecttsgo/node-builtin-import -- Intercepts the spawn electron-updater requires natively.
 - `ElectronUpdater.ts` (408) — oxlint-disable effecttsgo/node-builtin-import -- Runs the same shell command electron-updater would, without b
   AutoUpdater L22 · SpawnLog L23 · DebUpdaterInternals L37-57 · ElectronUpdaterFeedUrl L139 · ElectronUpdaterCheckForUpdatesError L141-151 · ElectronUpdaterDownloadUpdateError L153-163 · ElectronUpdaterQuitAndInstallError L165-177 · ElectronUpdater L179-205 · make L272-405 · layer L407
-- `ElectronUpdaterDeb.test.ts` (128) — oxlint-disable effecttsgo/node-builtin-import -- A synchronous fs watcher proves the main thread stays free.
+- `ElectronUpdaterDeb.test.ts` (134) — oxlint-disable effecttsgo/node-builtin-import -- A synchronous fs watcher proves the main thread stays free.
 - `ElectronWindow.test.ts` (144)
 - `ElectronWindow.ts` (428) — oxlint-disable effecttsgo/node-builtin-import -- This desktop-only service resolves its bundled helper beside 
   windowsForegroundFocusTarget L25-34 · isWindowsBrowserWindowForeground L36-44 · ElectronWindowCreateError L80-95 · ElectronWindowOperationError L97-112 · ElectronWindow L114-141 · make L142-425 · layer L427

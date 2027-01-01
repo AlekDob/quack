@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeTestAnalytics L8-20 · layerTestAnalytics L22
 - `CapturingCodexAdapter.ts` (239)
   CapturedTurn L25-29 · makeCapturingCodexAdapter L41-238
-- `CheckpointFixtures.ts` (242)
-  makeCheckpointScope L29-49 · makeCheckpoint L51-73 · checkpointScopeCreatedEvent L75-90 · checkpointCapturedEvent L92-108 · makeRootTurnNode L110-146 · checkpointStoreTestLayer L150-171 · workspaceFoldersTestLayer L173-183 · makeRollbackAdapter L185-241
+- `CheckpointFixtures.ts` (244)
+  makeCheckpointScope L29-49 · makeCheckpoint L51-73 · checkpointScopeCreatedEvent L75-90 · checkpointCapturedEvent L92-108 · makeRootTurnNode L110-146 · checkpointStoreTestLayer L150-173 · workspaceFoldersTestLayer L175-185 · makeRollbackAdapter L187-243
 - `CommandOutputRecorder.ts` (60)
   RecordedCommandOutput L15-18 · CommandOutputRecorder L20-23 · layer L25-59
 - `DeterministicRuntime.ts` (14)
@@ -82,8 +82,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/testkit/fixtures/claude_background_subagent_after_root/
 - `input.ts` (28)
   CLAUDE_BACKGROUND_SUBAGENT_AFTER_ROOT_PROMPT L4-11 · claudeBackgroundSubagentAfterRootInput L13-27
-- `output.ts` (166)
-  commandTexts L25-29 · assertClaudeBackgroundSubagentAfterRootOutput L31-165
+- `output.ts` (197)
+  commandTexts L25-29 · assertClaudeBackgroundSubagentAfterRootOutput L31-196
 
 ## apps/server/testkit/fixtures/claude_background_subagent_lifecycle/
 - `input.ts` (37)
@@ -123,7 +123,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/testkit/fixtures/claude_compact_after_peer_turn/
 - `input.ts` (27) — Held until the continuation run settles, as the CLI process outlives it.
-  CLAUDE_COMPACT_FIRST_PROMPT L3-4 · claudeCompactAfterPeerTurnInput L8-17 · claudeCompactAfterPeerTurnNoEchoInput L19-26
+  CLAUDE_COMPACT_FIRST_PROMPT L3-4 · CLAUDE_COMPACT_LAST_FRAME_LABEL L5-7 · claudeCompactAfterPeerTurnInput L8-17 · claudeCompactAfterPeerTurnNoEchoInput L19-26
 - `output.ts` (77)
   claudeCompactRuns L11-25 · assertClaudeCompactAfterPeerTurnOutput L27-76
 
@@ -136,6 +136,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   claudeCompactAfterResumeWakeInput L4-12
 - `output.ts` (34) — The acknowledged prompt uuid proves the unechoed wake result is foreign; it must not settle /compact.
   assertClaudeCompactAfterResumeWakeOutput L11-33
+
+## apps/server/testkit/fixtures/claude_compact_between_turns/
+- `input.ts` (17) — A plugin runs /compact once the turn has ended, with no prompt from T3.
+  claudeCompactBetweenTurnsInput L8-16
+- `output.ts` (26)
+  assertClaudeCompactBetweenTurnsOutput L8-25
 
 ## apps/server/testkit/fixtures/claude_idle_resume/
 - `input.ts` (15)
@@ -208,9 +214,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fxSubagentStopInput L7-15
 
 ## apps/server/testkit/fixtures/
-- `index.ts` (2062)
-  ORCHESTRATOR_REPLAY_FIXTURES L264-2061
-- `shared.ts` (1555)
+- `index.ts` (2079)
+  ORCHESTRATOR_REPLAY_FIXTURES L266-2078
+- `shared.ts` (1565)
   SIMPLE_PROMPT L33 · MULTI_TURN_FIRST_PROMPT L34 · MULTI_TURN_SECOND_PROMPT L35 · PROVIDER_THREAD_RESUME_FIRST_PROMPT L36-37 · PROVIDER_THREAD_RESUME_SECOND_PROMPT L38-39 · TOOL_CALL_READ_ONLY_WORKSPACE_ROOT L40 · TOOL_CALL_READ_ONLY_PROMPT L41 · CLAUDE_LOCAL_BASH_TASK_PROMPT L42-43 · CLAUDE_RESULT_IS_ERROR_PROMPT L44 · CLAUDE_RESULT_IS_ERROR_FOLLOW_UP L45 · TOOL_CALL_WRITE_PROMPT L46-47 · MESSAGE_STEERING_INITIAL_PROMPT L48-49 · SUBAGENT_PROMPT L50-51 · SUBAGENT_V2_NESTED_PROMPT L52-53 · SUBAGENT_V2_PROMPT L54-55 · SUBAGENT_V2_APPROVAL_PROMPT L56-57 · SUBAGENT_V2_NESTED_APPROVAL_PROMPT L58-59 · OPENCODE_SUBAGENT_PROMPT L60-61 · OPENCODE_BACKGROUND_WAKE_PROMPT L62-63 · SUBAGENT_CONTINUE_PROMPT L64-65 · SUBAGENT_CONTINUE_PARENT_PROMPT L66-67 · SUBAGENT_CONTINUE_CHILD_PROMPT L68 · OPENCODE2_SIMPLE_PROMPT L69-70 · OPENCODE2_TOOL_CALL_PROMPT L71-72 · OPENCODE2_INTERRUPT_PROMPT L73-74 · OPENCODE2_PERMISSION_PROMPT L75-76 · OPENCODE2_STEER_PROMPT L77-78 · OPENCODE2_STEER_TEXT L79 · OPENCODE2_QUEUED_PROMPT L80 · OPENCODE2_CANCELLED_PROMPT L81 · +90 more
 
 ## apps/server/testkit/fixtures/kiro_compaction/
@@ -480,8 +486,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   assertStopBackgroundWorkAfterFailedTurnOutput L13-41
 
 ## apps/server/testkit/fixtures/subagent/
-- `claude_output.ts` (123)
-  assertClaudeSubagentOutput L18-122
+- `claude_output.ts` (133)
+  assertClaudeSubagentOutput L18-132
 - `codex_output.ts` (124)
   assertSubagentOutput L17-123
 - `cursor_output.ts` (97)
@@ -647,8 +653,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Matcher L17-23 · CallMatcher L25-27 · CallOutcome L29-31 · PendingCallOf L33-45 · PendingCall L47-49 · Buckets L51 · describeCall L56-57 · make L59-174 · Calls L176
 - `Match.ts` (59) — Drops `raw` adapter inputs and renders dates as ISO strings so values compare and print stably.
   isRecord L3-6 · partial L27-38 · clip L40-41 · summarize L58
-- `ProviderEvents.ts` (1244)
-  EventContext L34-37 · BuiltProviderEvents L39-50 · ProviderEventBuilder L51-59 · WorkflowAgent L144 · DistributiveOmit L146-148 · StoryTurnItem L149-164 · ProviderEvents L183-1243
+- `ProviderEvents.ts` (1251)
+  EventContext L34-37 · BuiltProviderEvents L39-50 · ProviderEventBuilder L51-59 · WorkflowAgent L144 · DistributiveOmit L146-148 · StoryTurnItem L149-164 · ProviderEvents L183-1250
 - `ProviderOps.ts` (290)
   CallViewBase L19-23 · OpenSessionCallView L25-29 · EnsureThreadCallView L31 · NativeTurnKeptCallView L33-36 · ResumeThreadCallView L38-41 · ResumeTurnCallView L43-45 · StartTurnCallView L47-59 · CompactThreadCallView L60-64 · SteerTurnCallView L66-74 · InterruptTurnCallView L76-81 · RespondToRuntimeRequestCallView L83-88 · RollbackThreadCallView L90-94 · ApplyModelSelectionCallView L96-100 · ApplyThreadTitleCallView L102-107 · ForkThreadCallView L108-112 · StopSubagentCallView L114-117 · UnloadThreadCallView L119-124 · ProviderOpSpec L125-157 · ProviderOpName L159 · CallView L160 · CallReply L161 · ProviderOp L163-178 · ProviderOps L180 · makeProviderOps L182-206 · describeOp L208-209 · steerError L211-219 · rollbackError L221-228 · steerDeclined L230-239 · startError L240-252 · interruptError L254-262 · +3 more
 - `Report.ts` (119)
@@ -659,7 +665,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RunStatusSpec L28 · RejectionTag L30 · Step L32-82 · Steps L83-85 · anyProvider L86 · when L88-93 · whenBeforeEffects L94-100 · rejected L101 · rejected L102-105 · rejected L106-110 · call L111-116 · tag L117-120 · succeed L128-131 · fail L133-139 · emit L141 · projection L143-148 · ShellIndexView L149-151 · shell L152-155 · events L157-160 · runs L162-166 · absent L168 · browserFocus L170-174 · resumeQueuedRuns L176-178 · failWrites L179 · advance L181-183 · reconcile L184-193 · turnStarts L194-211 · turnInterrupts L212-224 · runningTurn L225-229
 - `Story.ts` (49)
   Story L11-36 · Provider L37-48
-- `StubAdapter.ts` (395)
-  StoryProviderConfig L26-57 · StubTurn L58-80 · make L91-394
-- `ThreadCommands.ts` (926)
-  CommandContext L37-43 · Built L45 · CommandBuilderBase L47-60 · CommandBuilder L61-69 · projectionOf L71-77 · SendOptions L112-125 · Thread L161-889 · delegatedTaskCommand L891-925
+- `StubAdapter.ts` (397)
+  StoryProviderConfig L26-58 · StubTurn L59-81 · make L92-396
+- `ThreadCommands.ts` (971)
+  CommandContext L38-44 · Built L46 · CommandBuilderBase L48-61 · CommandBuilder L62-70 · projectionOf L72-78 · SendOptions L113-127 · Thread L164-934 · delegatedTaskCommand L936-970

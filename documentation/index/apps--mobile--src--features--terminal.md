@@ -8,12 +8,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/terminal/
 - `NativeTerminalSurface.test.tsx` (172)
   RawView L21-57 · setup L59-171
-- `NativeTerminalSurface.tsx` (316)
+- `NativeTerminalSurface.tsx` (317)
   TerminalInputEvent L35-37 · TerminalResizeEvent L39-42 · TerminalSurfaceHandle L44-49 · TerminalSurfaceProps L51-68 · ReadyTerminalSurfaceProps L70-72 · estimateGridSize L74-85 · TerminalSurface L207-215
 - `TerminalContextSheet.tsx` (128)
   TerminalContextSheet L19-127
-- `ThreadTerminalRouteScreen.tsx` (1168)
-  TerminalHeader L95-220 · TerminalClipboardReadError L232-239 · TerminalToolbarAction L241-249 · firstRouteParam L251-254 · inferHostPlatform L256-275 · pickRunningTerminalSessionForBootstrap L277-291 · ThreadTerminalRouteScreenProps L293-297 · ThreadSelection L299 · useTerminalAccess L301-318 · ThreadTerminalRouteScreen L320-383 · readLiveTerminalSessions L385-403 · ThreadTerminal L405-1167
+- `ThreadTerminalRouteScreen.tsx` (1169)
+  TerminalHeader L95-220 · TerminalClipboardReadError L232-239 · TerminalToolbarAction L241-249 · firstRouteParam L251-254 · inferHostPlatform L256-275 · pickRunningTerminalSessionForBootstrap L277-291 · ThreadTerminalRouteScreenProps L293-297 · ThreadSelection L299 · useTerminalAccess L301-318 · ThreadTerminalRouteScreen L320-383 · readLiveTerminalSessions L385-403 · ThreadTerminal L405-1168
 - `nativeTerminalModule.ts` (113)
   ExpoGlobalWithViewConfig L9-13 · TerminalInputEvent L15-17 · TerminalPasteEvent L19-21 · TerminalResizeEvent L23-26 · NativeTerminalSurfaceProps L28-51 · NativeTerminalSurfaceHandle L53-57 · getExpoViewConfig L62-66 · resolveNativeTerminalSurfaceView L68-97 · hasNativeTerminalSurface L99-101 · supportsNativeTerminalOutput L103-112
 - `terminalKeyboardShowing.ts` (41) — The accessory leaves on willHide, before `useKeyboardState` sees didHide. Android
@@ -31,8 +31,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   createTerminalOutputWriter L8-56
 - `terminalPreferences.ts` (13)
   DEFAULT_TERMINAL_FONT_SIZE L1 · TERMINAL_FONT_SIZE_STEP L2 · MIN_TERMINAL_FONT_SIZE L3 · MAX_TERMINAL_FONT_SIZE L4 · normalizeTerminalFontSize L6-12
-- `terminalTheme.ts` (131)
-  TerminalAppearanceScheme L8 · TerminalTheme L10-18 · TerminalPalette L20-37 · getPierreTerminalTheme L93-95 · getMobileTerminalTheme L97-115 · buildGhosttyThemeConfig L117-130
+- `terminalTheme.ts` (141)
+  TerminalAppearanceScheme L10 · TerminalTheme L12-20 · TerminalPalette L22-39 · getPierreTerminalTheme L95-97 · getMobileTerminalTheme L99-125 · buildGhosttyThemeConfig L127-140
 - `terminalUiState.ts` (35)
   TerminalGridSize L3-6 · TerminalUiStateTarget L8-12 · terminalUiStateKey L16-18 · getCachedTerminalGridSize L20-22 · cacheTerminalGridSize L24-34
 - `useTerminalExitNavigation.test.tsx` (107)

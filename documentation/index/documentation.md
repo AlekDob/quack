@@ -17,6 +17,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Limiti noti L20-24
 - `005-stato-progetto.md` (25) — 005: Stato del progetto (stile Linear) nella chat nuova
   Limiti noti L20-24
+- `006-effort-col-dito.md` (23) — 006: cambiare effort col dito (app telefono)
+  Limiti noti L19-22
 
 ## documentation/gotchas/
 - `001-astronave-eredita-t3.md` (21) — 001: Astronave eredita cose da T3 installato
@@ -27,7 +29,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `006-conflitti-cataloghi-lingua-generati.md` (14) — 006: il sync va in conflitto sui cataloghi lingua (en, de, es...)
 - `007-gt-config-locales-e-test-upstream.md` (14) — 007: `gt.config.json` in conflitto e test di upstream che non compila
 - `008-conflitti-mobile-lista-thread-e-swipe.md` (14) — 008: il sync va in conflitto sulla lista thread mobile (swipe, riga, contesto tab)
-- `009-iphone-build-dev-vs-release-e-abbinamento.md` (17) — 009: su iPhone compare "Searching for development servers" e il QR non si può scansionare
+- `009-iphone-build-dev-vs-release-e-abbinamento.md` (24) — 009: su iPhone compare "Searching for development servers" e il QR non si può scansionare
 - `010-gt-v12-formato-cataloghi-e-gt-solo-template.md` (14) — 010: upstream passa a General Translation v12 (chiavi nuove, formato nuovo, `gt("...")` non più estratto)
 - `011-task-e-note-sincronizzati.md` (14) — 011: un task è una nota, e le due copie si tengono allineate
 - `012-marcatore-task-a-fine-riga.md` (14) — 012: il marcatore `^t-<id>` di un blocco #task resta a fine riga
@@ -38,5 +40,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `016-sync-mobile-selezione-thread-doppia.md` (18) — Sync notturno: selezione thread su mobile esiste due volte
 - `017-contesto-duck-turni-normali.md` (16) — Il contesto dei Duck si perde sui turni normali
 - `018-build-mac-pnpm-vecchio.md` (18) — Build desktop sul MacBook: "packages field missing or empty
-- `019-sync-cataloghi-json-conflitti.md` (97) — Sync T3: conflitti nei cataloghi `translations/*.json`
+- `019-sync-cataloghi-json-conflitti.md` (99) — Sync T3: conflitti nei cataloghi `translations/*.json`
 - `020-sync-desktop-typecheck-inlinemath.md` (16) — Sync T3: typecheck desktop si rompe su `inlineMath` in `markdownLinks.ts`

@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/environment/
-- `descriptor.ts` (27)
-  fetchRemoteEnvironmentDescriptor L12-26
+- `descriptor.ts` (38)
+  fetchRemoteEnvironmentDescriptor L14-37
 - `endpoint.test.ts` (13)
 - `endpoint.ts` (10)
   environmentEndpointUrl L3-9

@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/git/
-- `GitManager.test.ts` (6520) — large file, probably generated
-- `GitManager.ts` (5342)
-  GitActionProgressReporter L112-114 · GitRunStackedActionOptions L116-122 · GitLocalStatusOptions L124-127 · GitRemoteStatusOptions L129-133 · GitBranchPullRequest L135-141 · SourceControlTextGenerationSettings L143-149 · GitPushHooksUnapprovedError L150-164 · GitPullRequestNotOpenedError L165-184 · GitCreatePullRequestResult L188-203 · GitManager L205-332 · prLookupFailureTtl L357-361 · StripProgressContext L362 · GitActionProgressPayload L363 · GitActionProgressEmitter L364 · isNotGitRepositoryError L366-368 · RememberedPrLookupValue L370-376 · SharedPrLookupGitReads L377-385 · parseRemoteNames L392-399 · configuredFetchUrl L400-403 · OpenPrInfo L412-418 · PullRequestInfo L420-427 · ResolvedPullRequest L434-441 · PullRequestHeadRemoteInfo L443-447 · BranchHeadContext L449-460 · pullRequestRepositoryKey L462-467 · resolveHeadRepositoryNameWithOwner L468-472 · isPullRequestWorktreeLocalBranchName L473-475 · resolvePullRequestWorktreeLocalBranchName L483-511 · parseRepositoryNameWithOwnerFromRemoteUrl L513-526 · parseRepositoryOwnerLogin L528-538 · +29 more
+- `GitManager.test.ts` (6505) — large file, probably generated
+- `GitManager.ts` (5364)
+  GitActionProgressReporter L113-115 · GitRunStackedActionOptions L117-123 · GitLocalStatusOptions L125-128 · GitRemoteStatusOptions L130-134 · GitBranchPullRequest L136-142 · SourceControlTextGenerationSettings L144-150 · GitPushHooksUnapprovedError L151-165 · GitPullRequestNotOpenedError L166-185 · GitCreatePullRequestResult L189-204 · GitManager L206-333 · prLookupFailureTtl L358-362 · StripProgressContext L363 · GitActionProgressPayload L364 · GitActionProgressEmitter L365 · isNotGitRepositoryError L367-369 · RememberedPrLookupValue L371-377 · SharedPrLookupGitReads L378-386 · parseRemoteNames L393-400 · configuredFetchUrl L401-404 · OpenPrInfo L413-419 · PullRequestInfo L421-428 · ResolvedPullRequest L435-442 · PullRequestHeadRemoteInfo L444-448 · BranchHeadContext L450-461 · pullRequestRepositoryKey L463-468 · resolveHeadRepositoryNameWithOwner L469-473 · isPullRequestWorktreeLocalBranchName L474-476 · resolvePullRequestWorktreeLocalBranchName L484-512 · parseRepositoryNameWithOwnerFromRemoteUrl L514-527 · parseRepositoryOwnerLogin L529-539 · +29 more
 - `GitWorkflowService.test.ts` (191)
-- `GitWorkflowService.ts` (693)
-  GitWorkflowCheckoutOptions L38-41 · GitWorkflowService L43-176 · nonRepositoryLocalStatus L178-191 · nonRepositoryStatus L193-202 · nonRepositoryListRefs L204-212 · GitWorkflowManager L217-231 · make L661-664 · layer L666-671 · layerGitOnly L672-692
+- `GitWorkflowService.ts` (711)
+  GitWorkflowCheckoutOptions L38-41 · GitWorkflowService L43-179 · nonRepositoryLocalStatus L181-194 · nonRepositoryStatus L196-205 · nonRepositoryListRefs L207-215 · GitWorkflowManager L220-234 · make L679-682 · layer L684-689 · layerGitOnly L690-710
 - `detachStackFrame.ts` (23) — Wrap a `Cache.get` so its lookup fiber inherits a materialized stack. The lazy
   detachStackFrame L17-22
 - `linkCreatedPullRequest.test.ts` (247)

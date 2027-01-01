@@ -6,22 +6,22 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/testkit/
-- `FakeHost.ts` (1110)
-  FakeHostNetworkError L27-32 · SocketEventType L34 · FakeSocketEvent L36-41 · SocketListener L43 · FakeRpcRequestFrame L53 · FakeRpcAckFrame L58 · FakeWebSocket L79-221 · RecordedHostHttpRequest L223-231 · HostHttpHandler L233-239 · HostRpcHandler L241-246 · HostEndpointBehavior L248-271 · FakeHostOptions L287-307 · FakeSessionOverride L309-315 · FakeHost L317-396 · makeDefaultServerConfig L414-440 · makeFakeHost L500-1109
-- `FakePlatform.ts` (783)
-  InMemoryStorageLayer L46-54 · InMemoryStorage L56-128 · makeInMemoryStorage L135-539 · FakePlatform L541-591 · layerDeterministicRandom L592-595 · makeFakePlatform L597-782
-- `FakeRelay.ts` (357)
-  TEST_RELAY_URL L36 · RecordedDpopProof L38-43 · FakeDpopSigner L45-49 · makeFakeDpopSigner L51-73 · LinkedRelayEnvironment L75-93 · FakeRelay L95-123 · makeFakeRelay L163-356
+- `FakeHost.ts` (1113)
+  FakeHostNetworkError L27-32 · SocketEventType L34 · FakeSocketEvent L36-41 · SocketListener L43 · FakeRpcRequestFrame L53 · FakeRpcAckFrame L58 · FakeWebSocket L79-221 · RecordedHostHttpRequest L223-231 · HostHttpHandler L233-239 · HostRpcHandler L241-246 · HostEndpointBehavior L248-277 · FakeHostOptions L294-314 · FakeSessionOverride L316-322 · FakeHost L324-404 · makeDefaultServerConfig L422-448 · makeFakeHost L508-1112
+- `FakePlatform.ts` (838)
+  InMemoryStorageLayer L51-59 · InMemoryStorage L61-133 · makeInMemoryStorage L140-569 · FakePlatform L571-623 · fakeClerkToken L624-630 · layerDeterministicRandom L631-634 · makeFakePlatform L636-837
+- `FakeRelay.ts` (366)
+  TEST_RELAY_URL L36 · RecordedDpopProof L38-43 · FakeDpopSigner L45-51 · makeFakeDpopSigner L53-78 · LinkedRelayEnvironment L80-99 · FakeRelay L101-131 · makeFakeRelay L171-365
 
 ## packages/client-runtime/testkit/story/
 - `Actors.ts` (414)
   doStep L53-62 · expectStep L64-73 · Host L75-153 · Relay L155-208 · Network L210-222 · Client L224-413
-- `Auth.ts` (641)
-  CountSnapshot L25-32 · FailureExpectation L34-39 · AuthorizeOptions L41-66 · Auth L147-640
+- `Auth.ts` (653)
+  CountSnapshot L26-33 · FailureExpectation L35-40 · AuthorizeOptions L42-67 · Auth L151-652
 - `Commands.ts` (710)
   ProjectFileRef L63 · SessionUpdate L64 · SessionOptions L65-68 · SessionGate L69-73 · PeerLinksHost L74-78 · ProjectFilesHost L79-84 · RuntimeBundle L99 · CommandsState L116 · CommandsContext L117 · StepFn L118-121 · Commands L236-709
-- `Connection.ts` (735)
-  DiscoveryPayload L45-48 · OAuthTokenBehavior L50-53 · HostConnectionContext L55-63 · Connection L98-734
+- `Connection.ts` (738)
+  DiscoveryPayload L45-48 · OAuthTokenBehavior L50-53 · HostConnectionContext L55-63 · Connection L98-737
 - `HttpAuth.ts` (994)
   LoaderKind L123-129 · CallKind L130-135 · RuntimeAuthInput L136-140 · LoaderDef L141-155 · EndpointResponseMode L206-220 · FetchOptions L222-230 · TokenExchangeArg L231-233 · RelayConnectFaultArg L234-237 · ObservedFetchCall L238-241 · CallStarts L242-247 · RecordedCall L269 · PendingCall L270-274 · RequestGate L276-279 · HttpAuthContext L291 · StepFn L292-295 · ExpectLastCallOptions L539-558 · HttpAuth L560-993
 - `Onboarding.ts` (500)

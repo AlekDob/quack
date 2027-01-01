@@ -11,8 +11,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `git.ts` (12) — Toasts clamp to a line or a few, so a Git failure shows its detail and reason
   gitCommandErrorDetail L8-11
 - `index.ts` (7)
-- `network.ts` (9) — For a host that stopped answering on an open connection, so the network path was already working.
-  NETWORK_BLOCKING_HINT L3-7 · UNRESPONSIVE_HOST_HINT L8
+- `network.ts` (13) — For a host that stopped answering on an open connection, so the network path was already working.
+  NETWORK_BLOCKING_HINT L3-5 · RELAY_TIMEOUT_HINT L7-11 · UNRESPONSIVE_HOST_HINT L12
 - `orchestration.test.ts` (27)
 - `orchestration.ts` (23)
   wasBootstrapThreadDeleted L8-12 · wasBootstrapThreadNotCreated L14-18 · wasLaunchThreadIdTaken L20-22

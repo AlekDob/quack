@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TestProviderHostOptions L16-21 · TestProviderHostSettings L23-26 · layer L28-87
 - `adapterContract.ts` (804)
   ContractContext L27-31 · ContractFixture L33-42 · InterruptibleFixture L44-49 · RuntimeRequestFixture L51-60 · CrashFixture L62-67 · HungOpenFixture L69-78 · SteerFixture L80-86 · ContractScenario L88-92 · AdapterContractDriver L99-141 · suite L168-803
-- `adapterHarness.ts` (1173)
-  AdapterHarnessWaitError L41-53 · AdapterHarnessInvariantError L55-70 · testLayer L71-76 · TestServices L78 · TurnTerminalEvent L80-83 · turnMessage L94-110 · appThread L112-148 · summarizeAdapterEvents L150-180 · OpenHarnessOptions L182-198 · StartTurnOptions L200-221 · TurnHandle L223-258 · ThreadHandle L260-308 · AdapterHarness L310-370 · PendingWaiter L372-385 · open L386-1172
+- `adapterHarness.ts` (1175)
+  AdapterHarnessWaitError L41-53 · AdapterHarnessInvariantError L55-70 · testLayer L71-76 · TestServices L78 · TurnTerminalEvent L80-83 · turnMessage L94-110 · appThread L112-148 · summarizeAdapterEvents L150-180 · OpenHarnessOptions L182-198 · StartTurnOptions L200-223 · TurnHandle L225-260 · ThreadHandle L262-310 · AdapterHarness L312-372 · PendingWaiter L374-387 · open L388-1174
 - `fakeCli.ts` (53) — oxlint-disable effecttsgo/node-builtin-import -- synchronous fixture writer used from plain and Effect tests a
   FakeCliOptions L7-15 · writeFakeCli L16-52
 - `replayGate.ts` (115) — Replay scenarios must advance TestClock by the recorded debounce after finish is armed.
@@ -23,4 +23,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReplayFixtureGitCommandError L12-25 · runGit L28-53 · ReplayWorkspaceFiles L55 · checkpointWorkspace L87-90 · makeCheckpointWorkspace L92-99
 
 ## packages/provider-testing/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

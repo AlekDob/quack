@@ -13,10 +13,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `mobile-database.test.ts` (190)
 - `mobile-database.ts` (381)
   ClientCacheKind L15-22 · ClientCacheKind L23 · ClientCacheSummaryRow L25-30 · StoredPreferencesJson L32-35 · MobileDatabaseError L63-73 · databaseError L75-77 · MobileDatabase L79-126 · openSqliteDatabase L127-134 · DatabaseReady L136-138 · make L371-375 · layer L377-380
-- `mobile-preferences.ts` (850)
-  IssueSavedView L45-57 · IssueSavedView L58 · ThreadListFilters L67 · PullRequestListPreferences L73-78 · WorkspaceSelections L113 · PullRequestActivityVisibility L119 · Preferences L131-226 · MobilePreferencesLoadError L228-235 · MobilePreferencesSaveError L237-244 · PreferencesFallback L248-252 · MobilePreferencesStore L254-265 · sanitizePreferences L271-622 · layer L849
+- `mobile-preferences.ts` (864)
+  IssueSavedView L55-67 · IssueSavedView L68 · ThreadListFilters L77 · PullRequestListPreferences L83-88 · WorkspaceSelections L123 · PullRequestActivityVisibility L129 · Preferences L141-242 · MobilePreferencesLoadError L244-251 · MobilePreferencesSaveError L253-260 · PreferencesFallback L264-268 · MobilePreferencesStore L270-281 · sanitizePreferences L287-636 · layer L863
 - `mobile-secure-storage.ts` (53)
   MobileSecureStorageError L9-20 · MobileSecureStorage L22-29 · layer L52
 - `mobile-storage.test.ts` (70)
-- `mobile-storage.ts` (212)
-  MobileStorageDecodeError L17-27 · MobileStorageEncodeError L29-39 · MobileDeviceIdGenerationError L41-48 · AgentAwarenessRegistrationRecord L50-54 · RecentThreadShortcut L56-60 · MobileStorage L62-103 · make L105-209 · layer L211
+- `mobile-storage.ts` (221)
+  MobileStorageDecodeError L19-29 · MobileStorageEncodeError L31-41 · MobileDeviceIdGenerationError L43-50 · AgentAwarenessRegistrationRecord L52-56 · RecentThreadShortcut L58-62 · MobileStorage L64-105 · make L107-218 · layer L220

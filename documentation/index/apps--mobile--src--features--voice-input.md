@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/voice-input/
-- `ComposerDictationControl.tsx` (344)
-  CompactVoiceWaveform L74-94 · VoiceWaveform L96-135 · ComposerDictationLevelPill L140-160 · VoiceActionButton L162-222 · ComposerDictationError L223-280 · ComposerDictationButton L281-343
+- `ComposerDictationControl.tsx` (358)
+  CompactVoiceWaveform L74-94 · VoiceWaveform L96-135 · ComposerDictationLevelPill L140-160 · VoiceActionButton L162-235 · ComposerDictationError L236-293 · ComposerDictationButton L294-357
 - `GlobalVoiceInputControl.tsx` (174)
   GlobalVoiceInputControl L21-40 · EdgeDictationPill L41-173
-- `VoiceInputProvider.tsx` (272)
-  keepScreenAwake L61-66 · deviceMicrophoneOrder L68-74 · localVoiceTranscriberAtom L75-84 · rawAudioChoiceAtom L86-91 · voiceInputAvailableAtom L114-126 · voiceInputAtom L127-248 · useGlobalVoiceInput L250-271
+- `VoiceInputProvider.tsx` (275)
+  keepScreenAwake L62-67 · deviceMicrophoneOrder L69-75 · localVoiceTranscriberAtom L76-85 · rawAudioChoiceAtom L87-92 · voiceInputAvailableAtom L115-127 · voiceInputAtom L128-249 · useGlobalVoiceInput L251-274
 - `environmentTranscriber.test.ts` (79)
 - `environmentTranscriber.ts` (65)
   createEnvironmentTranscriber L11-64
@@ -23,19 +23,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   attachVoiceRecording L25-83 · createWavAttachment L85-109
 - `usePlaybackAudioPlayer.ts` (15) — Keep the native ref alive until any pending activation and release finish.
   usePlaybackAudioPlayer L5-14
-- `useVoiceInputController.ts` (170)
-  useVoiceInputController L20-169
-- `voiceDestination.test.ts` (233)
-- `voiceDestination.ts` (296)
-  voiceGrantAtom L46-50 · CloudDestination L54-55 · cloudVoiceDestination L56-64 · chooseVoiceDestination L66-83 · pendingCloudVoiceChoice L85-94 · hasEnvironmentVoiceCapture L99 · decodeRecording L101-108 · voiceConnectionAtom L127 · cloudVoiceConnectionAtom L128-130 · runSpeech L131-156 · voicePrewarmConnectionAtom L157-164 · prewarmVoiceDestination L165-171 · environmentTranscriber L173-236 · voiceSpeechStatusAtom L257-259 · cloudVoiceKeysAtom L260-262 · cloudVoiceModelsAtom L263-267 · voiceSpeechModelsAtom L268-271 · voiceSpeechBenchmarksAtom L272-276 · voiceRouteAtom L277-295
+- `useVoiceInputController.ts` (204)
+  useVoiceInputController L23-203
+- `voiceDestination.test.ts` (246)
+- `voiceDestination.ts` (313)
+  voiceGrantAtom L48-52 · CloudDestination L56-57 · cloudVoiceDestination L58-66 · chooseVoiceDestination L68-85 · pendingCloudVoiceChoice L87-96 · hasEnvironmentVoiceCapture L101 · decodeRecording L103-110 · voiceConnectionAtom L129 · cloudVoiceConnectionAtom L130-132 · runSpeech L133-158 · voicePrewarmConnectionAtom L159-166 · prewarmVoiceDestination L167-173 · environmentTranscriber L175-238 · voiceSpeechStatusAtom L259-261 · cloudVoiceKeysAtom L262-264 · cloudVoiceModelsAtom L265-269 · voiceSpeechModelsAtom L270-273 · voiceSpeechBenchmarksAtom L274-278 · disconnectedVoiceDestinationAtom L279-293 · voiceRouteAtom L294-312
 - `voiceGrantStorage.ts` (43) — Both stores must name the same grant; clearing either one revokes it on the next launch.
   VoiceGrant L15 · readVoiceGrant L18-27 · writeVoiceGrant L29-42
 - `voiceInputMetering.ts` (14)
   VOICE_WAVEFORM_SAMPLE_COUNT L1 · normalizeVoiceInputDecibels L6-13
 - `voiceInputPresentation.ts` (55)
   VoiceComposerPresentation L6-8 · resolveVoiceComposerPresentation L10-45 · resolvePendingDictationSend L46-54
-- `voiceInputSession.test.ts` (510)
-  createSession L29-509
+- `voiceInputSession.test.ts` (500)
+  createSession L29-499
 - `voiceInputSession.ts` (370)
   VoiceInputTarget L19-30 · VoiceInputSnapshot L32-43 · VoiceRecordingSample L45-48 · VoiceInputSessionDependencies L50-67 · createVoiceInputTarget L69-93 · VoiceInputSession L94-365 · capturesAudio L367-369
 - `voiceRecordingPermission.test.ts` (53)

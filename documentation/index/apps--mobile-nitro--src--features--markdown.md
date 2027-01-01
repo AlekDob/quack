@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/markdown/
-- `Markdown.tsx` (370)
-  NativeMarkdownProps L24-42 · preparedForRenderer L82-101 · prewarmMarkdown L106-141 · MarkdownProps L143-172 · CitationGroup L183-187 · Markdown L189-253
-- `markdownDocument.test.ts` (489)
-- `markdownDocument.ts` (1152)
-  MarkdownLinkEntry L32-48 · markdownLinkPill L49-53 · joinLinksJson L54-59 · cached L64-75 · androidFormulas L77-84 · androidMathJson L110-114 · markdownWithMultilineFileLinks L124-140 · multilineFileLinks L141-238 · linkTargets L239-252 · linkUrls L268-280 · markdownLinkUrls L281 · fileLinkEntryJson L287-305 · markdownLinksJson L306-334 · MarkdownImage L336-341 · MarkdownPart L342-349 · markdownCitationRange L351-371 · OpenFence L380-385 · columnWidth L386-392 · fenceSurvives L393-398 · fenceMarker L399-413 · normalizeRefLabel L415-417 · decodeHtmlAttr L419-454 · htmlImgTagAt L455-473 · parseHtmlImgTag L475-487 · unescapeMarkdownText L489-491 · imageDestination L495-497 · isEscapedAt L499-503 · ParsedImageToken L505-514 · parseMarkdownImageAt L515-660 · collectReferenceDefinitions L661-686 · +16 more
+- `Markdown.tsx` (393)
+  NativeMarkdownProps L26-44 · preparedForRenderer L84-103 · prewarmMarkdown L108-143 · MarkdownProps L145-176 · CitationGroup L189-193 · Markdown L195-276
+- `markdownDocument.test.ts` (529)
+- `markdownDocument.ts` (1269)
+  MarkdownLinkEntry L35-52 · markdownLinkPill L53-57 · joinLinksJson L58-63 · cached L68-79 · androidFormulas L81-88 · androidMathJson L114-118 · markdownWithMultilineFileLinks L128-144 · multilineFileLinks L145-242 · linkTargets L243-256 · linkUrls L272-284 · markdownLinkUrls L285 · markdownAppLink L290-300 · fileLinkEntryJson L301-320 · markdownLinksJson L321-349 · MarkdownImage L351-356 · MarkdownPart L357-369 · markdownCitationRange L371-391 · OpenFence L400-405 · columnWidth L406-412 · fenceSurvives L413-418 · fenceMarker L419-433 · normalizeRefLabel L435-437 · decodeHtmlAttr L439-474 · htmlImgTagAt L475-493 · parseHtmlImgTag L495-507 · unescapeMarkdownText L509-511 · imageDestination L515-517 · isEscapedAt L519-523 · ParsedImageToken L525-534 · parseMarkdownImageAt L535-680 · +21 more
 - `markdownStyle.ts` (321)
   hex L41-45 · chipAccent L46-59 · fileLinkColor L64-73 · hostLinkVariants L74-92 · MarkdownStyleVariant L93-95 · markdownStyleJson L103-128 · buildStyleJson L130-320

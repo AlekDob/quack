@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/browser/
-- `BrowserChrome.tsx` (203)
-  BrowserBarProps L19-36 · BrowserChrome L37-54 · BrowserBar L56-151 · RoundButton L152-187 · browserInk L188-194 · hostOf L196-202
+- `BrowserChrome.tsx` (204)
+  BrowserBarProps L20-37 · BrowserChrome L38-55 · BrowserBar L57-152 · RoundButton L153-188 · browserInk L189-195 · hostOf L197-203
 - `BrowserPreviewScreen.tsx` (210)
   BrowserPreviewInspectorProps L30-38 · BrowserPreviewScreen L39-191 · useOpenBrowserPreview L193-201 · normalizedOrNull L203-209
 - `BrowserTabMenu.tsx` (194)

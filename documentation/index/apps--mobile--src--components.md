@@ -24,12 +24,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerEditorProps L59-69 · ComposerEditor L71-405
 - `ComposerModelControl.tsx` (124)
   ComposerModelControl L14-123
-- `ComposerSurface.tsx` (306)
-  lowercaseMidline L35-37 · collapsedEditorInset L39-42 · useCompactComposerEditor L49-160 · COMPOSER_TRANSITION_DURATION_MS L162-163 · INLINE_EDITOR_MIN_WIDTH L187 · ComposerSurface L192-255 · COMPOSER_BOTTOM_GUTTER L256-258 · useComposerChrome L259-276 · useComposerBottomInset L277-302 · useComposerTextStyle L303-305
+- `ComposerSurface.tsx` (309)
+  lowercaseMidline L35-37 · collapsedEditorInset L39-42 · useCompactComposerEditor L49-163 · COMPOSER_TRANSITION_DURATION_MS L165-166 · INLINE_EDITOR_MIN_WIDTH L190 · ComposerSurface L195-258 · COMPOSER_BOTTOM_GUTTER L259-261 · useComposerChrome L262-279 · useComposerBottomInset L280-305 · useComposerTextStyle L306-308
 - `ComposerToolbar.tsx` (459)
   ComposerInlineControl L27-138 · ComposerToolbarRow L140-162 · ComposerToolbarScroller L164-285 · ComposerActionButton L287-347 · ComposerToolbarButton L349-458
-- `EnvironmentMachineSymbol.tsx` (36)
-  ENVIRONMENT_MACHINE_SYMBOLS L7-8 · EnvironmentMachineSymbol L20-35
+- `EnvironmentMachineSymbol.tsx` (27)
+  ENVIRONMENT_MACHINE_SYMBOLS L8-9 · EnvironmentMachineSymbol L11-26
 - `LoadingScreen.tsx` (37)
   LoadingScreen L9-36
 - `McpServerIcon.tsx` (32) — As on web: the MCP server's own icon, else a globe for an address or a terminal for a command.
@@ -40,8 +40,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MediaPreviewHeader L10-35
 - `MediaSourceCaption.tsx` (19)
   MediaSourceCaption L5-18
-- `MediaVideoPlayer.tsx` (483)
-  LoadedMediaVideo L27-145 · MediaVideoPlayerProps L147-167 · VideoActionBar L169-314 · MediaVideoPlayerContent L316-478 · MediaVideoPlayer L480-482
+- `MediaVideoPlayer.tsx` (500)
+  VideoPlayerRef L34 · LoadedMediaVideo L36-160 · MediaVideoPlayerProps L162-183 · VideoActionBar L185-330 · MediaVideoPlayerContent L332-495 · MediaVideoPlayer L497-499
 - `NewThreadButton.android.tsx` (22)
   NewThreadButton L7-21
 - `NewThreadButton.shared.tsx` (44)
@@ -89,13 +89,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   render L55-91
 - `AppBar.android.tsx` (351)
   listSearchMode L24 · selectMenuItem L26-29 · SearchState L31-36 · AppBar L38-54 · SearchableAppBar L55-82 · AppBarView L84-350
-- `AppBar.test.tsx` (82)
-- `AppBar.tsx` (375)
-  listSearchMode L33 · iosIcon L35-37 · titleMenu L39-51 · MailMenu L53 · mailMenuItems L54-66 · AppBar L68-374
+- `AppBar.test.tsx` (83)
+- `AppBar.tsx` (377)
+  listSearchMode L34 · iosIcon L36-38 · titleMenu L40-52 · MailMenu L54 · mailMenuItems L55-67 · AppBar L69-376
 - `AppBar.types.ts` (140) — Overflow menu: the row's second line.
   AppBarAction L5-22 · AppBarMenuItem L24-43 · AppBarMenu L45-51 · AppBarConfirm L53-60 · AppBarSearch L62-80 · AppBarProps L82-139
-- `AppSymbol.android.tsx` (448) — Package-root imports eagerly register the entire Tabler icon set in Metro.
-  AppSymbolName L407-412 · AppSymbolViewProps L414 · isAppSymbolName L416-418 · AppSymbolView L420-445 · SymbolView L447
+- `AppSymbol.android.tsx` (450) — Package-root imports eagerly register the entire Tabler icon set in Metro.
+  AppSymbolName L409-414 · AppSymbolViewProps L416 · isAppSymbolName L418-420 · AppSymbolView L422-447 · SymbolView L449
 - `AppSymbol.tabler.d.ts` (8) — Tabler 3.44 exports per-icon runtime modules but points their declarations at missing files.
 - `AppSymbol.tsx` (53)
   AppSymbolView L33-50 · SymbolView L52
@@ -111,6 +111,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CameraPanel L9-54
 - `Chip.tsx` (91)
   Chip L15-90
+- `ColorRow.android.tsx` (161)
+  ColorRow L24-83 · ColorSheet L85-160
+- `ColorRow.tsx` (120)
+  ColorRow L22-119
+- `ColorRow.types.ts` (15) — Undefined for the default color.
+  ColorRowProps L1-14
 - `ContentBand.android.tsx` (47) — A rounded card floating in the content's margin.
   ContentBand L10-24 · ContentStatus L25-44 · contentStatusContainerStyle L46
 - `ContentBand.tsx` (45) — A full-width band above or in place of content, ruled off from what follows.
@@ -123,8 +129,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   mountHost L53-95
 - `Dialog.android.tsx` (327)
   AlertRequest L26-32 · DialogRequest L34-37 · PresentedDialog L39-43 · setPresented L48-51 · submitRequest L53-58 · closeUnanswered L60-65 · dismiss L66-70 · subscribe L72-77 · getPresented L79-81 · alert L83-85 · choose L87-98 · confirm L100-102 · prompt L104-106 · Host L108-174 · DialogPresentation L176-310 · DialogPresentationProps L312-326
-- `Dialog.tsx` (46)
-  alert L8-10 · choose L12-15 · confirm L17-27 · prompt L29-41 · Host L43-45
+- `Dialog.tsx` (61)
+  alert L9-11 · choose L13-16 · confirm L18-28 · prompt L30-56 · Host L58-60
 - `Dialog.types.ts` (21)
   ConfirmDialogRequest L1-9 · TextInputDialogRequest L11-20
 - `EmptyState.tsx` (56)
@@ -171,6 +177,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GlassBackdrop L7-33
 - `GlassSurface.tsx` (103)
   GlassSurfaceProps L24-34 · GlassSurface L36-102
+- `HoldDragRow.tsx` (71) — Just before the drag takes over, so that a held row is never pressed as well.
+  HELD_ROW_PRESS L10-12 · HoldDragRow L13-70
 - `IconButton.android.tsx` (96)
   IconButton L15-95
 - `IconButton.tsx` (45)
@@ -193,10 +201,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ListChoiceRow L11-67
 - `ListInputRow.tsx` (152)
   ListInputRowProps L11-41 · ListInputRow L42-151
-- `ListRow.tsx` (70) — Marks the row as the chosen option while it still navigates.
-  ListRow L9-69
-- `ListRowLayout.tsx` (115) — Drawn in the icon column for marks a single symbol can't express.
-  ListRowContentProps L8-24 · ListRowLayout L26-114
+- `ListRow.tsx` (88) — A long-press Menu around the row injects the press handlers it needs.
+  ListRow L10-87
+- `ListRowLayout.tsx` (138)
+  RowTone L8 · ROW_TONE_CLASS_NAMES L10-15 · ListRowContentProps L17-40 · ListRowLayout L42-137
 - `ListSection.tsx` (86) — Explains the section, or why its rows are locked.
   LIST_SECTION_RADIUS L7-8 · ListSection L10-67 · SectionProblem L69-85
 - `ListToggleRow.tsx` (64) — A mixed row flips the value last picked on it, so a pick that some environments dropped can be
@@ -271,15 +279,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RoutedFormSheetContext L3
 - `RowPressable.tsx` (71) — iPhones do not emit pointer hover events; skipping Gesture.Hover() avoids mounting a native
   HoverableRowPressable L12-40 · RowPressable L42-70
-- `ScopedSwitchRow.tsx` (78) — One switch for every environment in scope. Off while they differ, with a line that says where.
-  ScopedSwitchRow L14-77
+- `ScopedSwitchRow.tsx` (77) — One switch for every environment in scope. Off while they differ, with a line that says where.
+  ScopedSwitchRow L13-76
 - `ScreenContent.tsx` (67) — The body below a screen's AppBar. On Android it is the rounded card every pane and sheet
   ScreenContent L18-66
 - `ScreenHeaderButton.android.tsx` (2)
 - `ScreenHeaderButton.tsx` (6)
   ScreenHeaderButton L3-5
-- `ScreenScrollView.tsx` (41) — The screen's surface class. UIKit's scroll-edge material under the header takes the scroll
-  ScreenScrollViewBottomInset L6-10 · ScreenScrollViewSurface L11 · ScreenScrollView L13-40
+- `ScreenScrollView.tsx` (47) — The screen's surface class. UIKit's scroll-edge material under the header takes the scroll
+  ScreenScrollViewBottomInset L6-10 · ScreenScrollViewSurface L11-13 · useScreenScrollBottomInset L14-17 · ScreenScrollView L19-46
 - `SearchField.test.tsx` (90) — Mirrors React Native's TextInput: a commit whose `value` differs from the last native text
 - `SearchField.tsx` (99)
   SearchFieldProps L7-17 · SearchField L19-98
@@ -306,8 +314,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Sheet L31-138 · ConfirmProgress L139-153
 - `Sheet.types.ts` (38) — A page pushed over a sheet's content, with its own title and a back button.
   SheetPage L6-13 · SheetProps L15-37
-- `SheetFormScrollView.tsx` (99) — A sheet's glass bar on iOS until it is measured; Android draws the bar above the content.
-  SheetFormHandle L16-25 · sheetScroll L26-62 · SheetFormScrollView L63-98
+- `SheetFormScrollView.tsx` (102) — A sheet's glass bar on iOS until it is measured; Android draws the bar above the content.
+  SheetFormHandle L16-25 · sheetScroll L26-62 · SheetFormScrollView L63-101
 - `SheetHeader.android.tsx` (67)
   SheetCloseButton L10-21 · SheetHeader L23-66
 - `SheetHeader.tsx` (202)
@@ -360,8 +368,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TreeRow L21-67 · CompactStopButton L69-92
 - `TreeRow.types.ts` (53)
   TreeRowStop L5-9 · TreeRowDelete L11-14 · TreeRowProps L16-42 · TreeBranchProps L44-52
-- `VideoPreviewModal.android.tsx` (223)
-  PlaybackState L27-34 · useMediaPlayback L36-60 · useLocalPlayback L62-78 · MediaPreviewModal L80-94 · LocalPreviewModal L96-108 · OpenVideoPreviewModal L110-195 · VideoPreviewModal L197-222
+- `VideoPreviewModal.android.tsx` (224)
+  PlaybackState L27-34 · useMediaPlayback L36-60 · useLocalPlayback L62-78 · MediaPreviewModal L80-94 · LocalPreviewModal L96-108 · OpenVideoPreviewModal L110-196 · VideoPreviewModal L198-223
 - `VideoPreviewModal.tsx` (176)
   NativeVideoPreview L39-161 · VideoPreviewModal L163-175
 - `WelcomeIntro.tsx` (222)
@@ -382,6 +390,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   appBarMenuItemsFromActions L5-31 · menuActionsFromAppBarItems L32-61 · findAppBarMenuItem L63-76
 - `nativeHeaderMenu.ios.tsx` (50)
   renderMenuItems L6-34 · createNativeHeaderMenu L36-49
+- `openPrompt.ts` (9) — Whether an iOS alert with a text field is over the page. React Native reports no such state.
+  isPromptOpen L4 · setPromptOpen L6-8
 - `segmentedControlColors.ts` (59)
   segmentedControlColors L12-58
 - `useAndroidControlSizing.ts` (13)

@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SidebarChromeHeader L59-111 · SidebarBrandWidthProbe L113-138 · HistoryNavigationButton L140-182 · SidebarBrand L184-205 · SidebarBrandMark L207-222 · SidebarUtilityItem L224-246 · SidebarChromeFooter L383-400
 - `SidebarDraftBlock.browser.test.tsx` (222)
   DraftBlock L14-221
-- `SidebarDraftBlock.tsx` (438)
-  draftCardHeightRem L48-69 · useDraftTerminalLabels L86-118 · draftTerminalLabel L120-125 · listedDraftComposer L299-312 · useSidebarDrafts L313-355 · SidebarDraftBlock L357-437
+- `SidebarDraftBlock.tsx` (430)
+  draftCardHeightRem L45-66 · useDraftTerminalLabels L83-115 · draftTerminalLabel L117-122 · listedDraftComposer L291-304 · useSidebarDrafts L305-347 · SidebarDraftBlock L349-429
 - `SidebarEnvironmentFilter.tsx` (102)
   SidebarEnvironmentFilter L10-101
 - `SidebarFolderDrop.tsx` (141)
@@ -22,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Machine L11-17 · setup L67-89
 - `SidebarHostPressureWarning.tsx` (305)
   GT L42 · Strained L43-49 · SidebarHostPressureWarning L53-152 · KindExplanations L154-172 · MachinesDetails L173-201 · AgentList L203-223 · hostPressureAgentUsage L224-238 · HostPressureAgentRow L240-304
-- `SidebarListMarkers.tsx` (162)
-  SortableSidebarMarker L14-47 · SidebarSectionPlaceholder L49-77 · SidebarDragBoundary L79-114 · SidebarSectionHeader L121-161
+- `SidebarListMarkers.tsx` (164)
+  SortableSidebarMarker L14-49 · SidebarSectionPlaceholder L51-79 · SidebarDragBoundary L81-116 · SidebarSectionHeader L123-163
 - `SidebarProjectFolderHeader.tsx` (226)
   folderSection L36-40 · sidebarFolderRowId L41-49 · SidebarProjectFolderHeader L50-225
 - `SidebarProjectScopeMenu.tsx` (499)
@@ -34,14 +34,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   latestProviderCheckedAt L39-47 · SidebarProviderUpdatePill L49-227
 - `SidebarSearchResults.tsx` (182)
   RowProps L14-16 · createSearchHighlight L17-23 · SearchHighlight L25-27 · activeSearchResultIndex L28-35 · searchResultElementId L37 · SidebarRecentSearches L43-95 · SidebarThreadSearchResults L99-181
-- `SidebarThreadGroup.tsx` (603)
-  Thread L79 · Outline L80-92 · resolveHeadingStatus L107-130 · outlineGroupId L131-132 · outlineSection L133-135 · collapseKey L142-146 · sidebarOutlines L147-186 · useSidebarOutlines L198-245 · SidebarThreadGroup L247-602
-- `SidebarThreadHeader.tsx` (202)
-  SidebarThreadHeaderProps L23-40 · SidebarThreadHeader L42-123 · SidebarSearchInput L124-164 · SidebarHeaderIconButton L166-201
+- `SidebarThreadGroup.tsx` (594)
+  Thread L77 · Outline L78-90 · resolveHeadingStatus L105-128 · outlineGroupId L129-130 · outlineSection L131-133 · collapseKey L140-144 · sidebarOutlines L145-184 · useSidebarOutlines L196-243 · SidebarThreadGroup L245-593
+- `SidebarThreadHeader.tsx` (204)
+  SidebarThreadHeaderProps L23-40 · SidebarThreadHeader L42-123 · SidebarSearchInput L124-166 · SidebarHeaderIconButton L168-203
 - `SidebarThreadHostPressure.tsx` (61) — Selects primitives and the server's own agent object, so only culprit rows re-render.
   useThreadHostPressureNote L11-31 · SidebarThreadHostPressureIcon L32-46 · SidebarThreadHostPressureLine L48-60
-- `SidebarThreadRow.tsx` (2681)
-  SidebarProviderEntry L182-192 · PendingSyncLabel L193-209 · RelativeTimeLabel L210-216 · SnoozeWakeLabel L218-222 · JumpHintBadge L224-233 · JUMP_HINT_SLOT_CLASS_NAME L234-235 · WorkingDuration L237-243 · WorkingDurationLabel L244-253 · terminalProcessLabel L255-268 · SidebarProviderStack L273-322 · SidebarThreadTooltip L324-498 · ThreadRowQuickActions L499-547 · SnoozeMenuButton L549-640 · SortableThreadRowBag L642-645 · draftSurfaceClassName L647-648 · draftPenClassName L650-652 · sidebarCardHeightRem L653-675 · SIDEBAR_GROUP_DRAG_OFFSET L676 · SIDEBAR_SORTABLE_DRAG_DISABLED L677 · SIDEBAR_SORTABLE_DRAG_ENABLED L678-682 · SortableThreadRow L683-727 · SidebarSweepAction L728 · TopStatusIcon L775-786 · resolveThreadStatusPresentation L787-868 · resolveSidebarThreadStatus L869-902 · ThreadTopStatusLabel L904-930 · SidebarThreadRowProps L932-1012 · ThreadRenameInput L1013-1058 · withoutStraySpacers L1059-1068 · SidebarThreadRow L1076-2444 · +1 more
+- `SidebarThreadRow.tsx` (2733)
+  SidebarProviderEntry L181-191 · PendingSyncLabel L192-208 · RelativeTimeLabel L209-215 · SnoozeWakeLabel L217-221 · JumpHintBadge L223-232 · JUMP_HINT_SLOT_CLASS_NAME L233-234 · WorkingDuration L236-242 · WorkingDurationLabel L243-252 · terminalProcessLabel L254-267 · SidebarProviderStack L272-321 · SidebarThreadTooltip L323-497 · ThreadRowQuickActions L498-546 · SnoozeMenuButton L548-678 · SortableThreadRowBag L680-683 · draftSurfaceClassName L685 · draftPenClassName L686-688 · sidebarCardHeightRem L689-711 · SIDEBAR_GROUP_DRAG_OFFSET L712 · SIDEBAR_SORTABLE_DRAG_DISABLED L713 · SIDEBAR_SORTABLE_DRAG_ENABLED L714-718 · SortableThreadRow L719-763 · SidebarSweepAction L764 · TopStatusIcon L811-822 · resolveThreadStatusPresentation L823-904 · resolveSidebarThreadStatus L905-938 · ThreadTopStatusLabel L940-966 · SidebarThreadRowProps L968-1046 · ThreadRenameInput L1047-1092 · withoutStraySpacers L1093-1102 · SidebarThreadRow L1110-2496 · +1 more
 - `SidebarThreadUndoNotice.tsx` (104)
   SidebarThreadUndoNotice L60-103
 - `SidebarUpdateCapsule.tsx` (249)
@@ -70,8 +70,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   sidebarRowItemFlexClassName L11-28
 - `updateEverything.logic.test.ts` (506)
   machine L21-54 · withoutDesktopControl L55-66 · refusing L68-505
-- `updateEverything.logic.ts` (1169)
-  UpdateEverythingMachine L29-46 · RestartingMachine L48-51 · collectRestartingMachines L53-75 · SkippedMachine L77-84 · resolveFleetTargetVersion L89-102 · collectServerUpdateTargets L103-178 · unavailableReason L180-201 · ChannelSwitchRelease L202-208 · channelSwitchLabel L209-218 · ChannelSwitchBlock L222 · channelSwitchBlock L224-234 · channelSwitchBlockReason L236-259 · localChannelSwitchBlockReason L261-289 · localSwitchBlockReason L290-324 · managedMachineUpdateDenial L325-343 · collectChannelSwitchTargets L344-436 · awaitsTrackSwitch L437-449 · isOnTrack L451-455 · trackSwitchMove L456-479 · UpdateEverythingSteps L481-502 · runUpdateEverything L503-575 · UpdateRunMachineStatus L577-583 · UpdateRunMachine L585-595 · UpdateEverythingRun L597-604 · machineProviderFailure L606-615 · finishMachineProviders L617-630 · resolveUpdateRunMachineStatus L632-645 · RestoredRetry L646-649 · resolveRestoredRetry L650-668 · isServerUpdateHandedOff L670-672 · +14 more
+- `updateEverything.logic.ts` (1099)
+  UpdateEverythingMachine L32-40 · RestartingMachine L42-45 · collectRestartingMachines L47-69 · SkippedMachine L71-78 · resolveFleetTargetVersion L79-92 · collectServerUpdateTargets L93-152 · ChannelSwitchRelease L153-159 · channelSwitchLabel L160-169 · ChannelSwitchBlock L173 · channelSwitchBlock L175-185 · channelSwitchBlockReason L187-210 · localChannelSwitchBlockReason L212-240 · localSwitchBlockReason L241-273 · collectChannelSwitchTargets L274-366 · awaitsTrackSwitch L367-379 · isOnTrack L381-385 · trackSwitchMove L386-409 · UpdateEverythingSteps L411-432 · runUpdateEverything L433-505 · UpdateRunMachineStatus L507-513 · UpdateRunMachine L515-525 · UpdateEverythingRun L527-534 · machineProviderFailure L536-545 · finishMachineProviders L547-560 · resolveUpdateRunMachineStatus L562-575 · RestoredRetry L576-579 · resolveRestoredRetry L580-598 · isServerUpdateHandedOff L600-602 · closeFinishedUpdateRun L604-610 · formatUpdateElapsed L614-619 · +12 more
 - `updateEverythingRun.test.ts` (193)
   relaunchWhileRestarting L17-192
 - `updateEverythingRun.tsx` (503)

@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/voice-input/
-- `controller.test.ts` (613)
-  deferred L16-24 · TestRecorder L26-31 · preparedTranscription L33-37 · preparedStreamingTranscription L39-43 · draft L45-52 · createHarness L54-612
-- `controller.ts` (916)
-  MICROPHONE_PERMISSION_ERROR L19-21 · isMicrophonePermissionError L23-30 · isMicrophoneNotFoundError L32-36 · VoiceInputPhase L38-46 · VoiceInputErrorCode L47-62 · VoiceInputState L64-70 · VoiceInputFailure L72-74 · resolveVoiceInputState L76-80 · voiceInputBlocksSubmission L82-89 · VoiceDraftSnapshot L91-95 · VoiceRecorderStatus L97-102 · VoiceRecorder L104-109 · VoiceRecordingHandler L111-114 · VoiceInputControllerDependencies L116-154 · TranscriptCommitResult L156-163 · mapPosition L171-189 · resolveTranscriptCommit L191-299 · VoiceInputSession L301-305 · acquireSession L310-319 · releaseSession L321-326 · runTranscriptionOperation L328-340 · errorCode L342-345 · preparationFailure L347-366 · transcriptionFailure L368-385 · VoiceInputController L389-910 · resetVoiceInputGlobalsForTests L912-915
-- `destination.ts` (48) — Where this device's microphone audio may go: the consent grant every web client stores.
-  VOICE_AUDIO_GRANT_STORAGE_KEY L5-7 · voiceAudioGrantSavedKey L8-11 · AudioDestination L12-15 · AudioDestination L16 · AudioGrant L18 · AudioGrant L19-21 · SavedAudioChoice L22 · SavedAudioChoice L23-25 · AudioChoice L26-29 · AudioChoice L30 · pendingAudioGrant L32-38 · activeAudioChoice L39-47
+- `controller.test.ts` (617)
+  deferred L16-24 · TestRecorder L26-31 · preparedTranscription L33-37 · preparedStreamingTranscription L39-43 · draft L45-52 · createHarness L54-616
+- `controller.ts` (921)
+  MICROPHONE_PERMISSION_ERROR L19-21 · isMicrophonePermissionError L23-30 · isMicrophoneNotFoundError L32-36 · VoiceInputPhase L38-46 · VoiceInputErrorCode L47-62 · VoiceInputState L64-70 · VoiceInputFailure L72-74 · resolveVoiceInputState L76-80 · voiceInputBlocksSubmission L82-89 · VoiceDraftSnapshot L91-95 · VoiceRecorderStatus L97-102 · VoiceRecorder L104-109 · VoiceRecordingHandler L111-114 · VoiceInputControllerDependencies L116-154 · TranscriptCommitResult L156-163 · mapPosition L171-189 · resolveTranscriptCommit L191-304 · VoiceInputSession L306-310 · acquireSession L315-324 · releaseSession L326-331 · runTranscriptionOperation L333-345 · errorCode L347-350 · preparationFailure L352-371 · transcriptionFailure L373-390 · VoiceInputController L394-915 · resetVoiceInputGlobalsForTests L917-920
+- `destination.ts` (57) — Where this device's microphone audio may go: the consent grant every web client stores.
+  VOICE_AUDIO_GRANT_STORAGE_KEY L7-9 · voiceAudioGrantSavedKey L10-13 · AudioDestination L14-17 · AudioDestination L18 · AudioGrant L20 · AudioGrant L21-23 · SavedAudioChoice L24 · SavedAudioChoice L25-27 · AudioChoice L28-31 · AudioChoice L32-37 · voiceDestinationDisconnected L38-39 · pendingAudioGrant L41-47 · activeAudioChoice L48-56
 - `environment.test.ts` (325)
 - `environment.ts` (634)
   EnvironmentApiClient L51-53 · getEnvironmentSpeechStatus L88-95 · getCloudSpeechKeys L108 · getCloudSpeechModels L110-117 · requireCloudSpeechKey L119-134 · setCloudSpeechKey L136-158 · startOpenRouterSignIn L159-178 · finishOpenRouterSignIn L179-195 · getOpenRouterSignInStatus L196-205 · transcribeCloudPcm L211-244 · getEnvironmentSpeechStreamUrl L246-265 · getEnvironmentSpeechModels L267-279 · downloadEnvironmentSpeechModel L281-289 · selectEnvironmentSpeechModel L291-301 · getSpeechModelDownloadOutcome L303-313 · installEnvironmentSpeechModel L314-320 · cancelEnvironmentSpeechModelDownload L322-332 · transcribeEnvironmentPcm L334-354 · postProcessEnvironmentTranscript L355-374 · updateEnvironmentSpeechAcceleration L376-386 · updateEnvironmentSpeechModelUnloadTimeout L388-401 · linkEnvironmentSpeechModels L403-422 · removeEnvironmentSpeechModel L424-434 · prewarmEnvironmentSpeech L459-479 · unloadEnvironmentSpeechModel L481-492 · getSpeechSynthesisModels L494-506 · startSpeechSynthesis L507-540 · getSpeechSynthesisTimings L541-557 · speakSpeechMath L558-575 · prepareSpeechSynthesis L576-586 · +6 more
-- `index.ts` (75)
+- `index.ts` (76)
 - `stream.test.ts` (150)
   TestSocket L8-21 · connect L23-149
 - `stream.ts` (203) — oxlint-disable effecttsgo/global-timers -- imperative WebSocket callbacks own and clear their response deadlin

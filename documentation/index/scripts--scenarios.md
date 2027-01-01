@@ -118,6 +118,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `docx-follows-a-bookmark-chosen-during-layout.e2e.ts` (120) — <reference lib="dom" />
   documentWithContents L7-119
 - `dropped-remote-thread-stays-ahead-of-later-file.e2e.ts` (108) — <reference lib="dom" />
+- `duplicated-theme-keeps-both-palettes.e2e.ts` (26) — The standard theme has no stored definition, so its copy takes its palettes another way.
 - `edit-from-here-dialog-buttons-fit-in-portuguese.e2e.ts` (64) — <reference lib="dom" />
 - `edit-from-here-keeps-thread-mention.e2e.ts` (33)
 - `editing-default-shortcut-keeps-the-other.e2e.ts` (60)
@@ -155,6 +156,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `handoff-picks-project-on-linked-machine.e2e.ts` (72)
 - `held-scheduled-occurrence.e2e.ts` (79)
 - `hermes-wrapper-keeps-background-reply.e2e.ts` (131) — oxlint-disable effecttsgo/node-builtin-import -- The scenario stages a local ACP executable and its wake gate.
+- `hide-accounts-covers-signed-in-name.e2e.ts` (60)
 - `history-reveals-thread-after-pull-requests.e2e.ts` (34)
 - `history-reveals-thread-after-unsent-draft.e2e.ts` (58)
 - `holding-stash-delete-keeps-other-prompts.e2e.ts` (48)
@@ -186,7 +188,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `issues-retry-keeps-pending-environment.e2e.ts` (155) — <reference lib="dom" />
 - `issues-shortcut-toggles-right-panel.e2e.ts` (23)
 - `issues-shows-failed-refresh.e2e.ts` (126) — <reference lib="dom" />
-- `labs-boring-sidebar-read-only-in-project.e2e.ts` (27)
+- `labs-device-setting-read-only-in-project.e2e.ts` (22)
 - `large-csv-keeps-position-at-wrapped-end.e2e.ts` (60) — <reference lib="dom" />
 - `large-gbk-draft-attachment-previews.e2e.ts` (47) — <reference lib="dom" />
 - `large-log-keeps-reading-position-after-line-link.e2e.ts` (62) — <reference lib="dom" />
@@ -265,10 +267,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `preview-copy-all.e2e.ts` (84) — <reference lib="dom" />
 - `project-action-draft-survives-failed-import.e2e.ts` (95) — <reference lib="dom" />
 - `project-monogram-keeps-tai-tham-stack.e2e.ts` (19) — The monogram tile is aria-hidden, so it has no accessible role or name.
-- `proposed-plan-omits-underlined-summary.e2e.ts` (112)
-- `proposed-plan-title-ignores-fenced-heading.e2e.ts` (116)
-- `proposed-plan-title-once-after-code.e2e.ts` (116)
-- `proposed-plan-title-once-after-comment.e2e.ts` (116)
+- `proposed-plan-fixture.ts` (116)
+  withProposedPlan L39-115
+- `proposed-plan-omits-underlined-summary.e2e.ts` (15)
+- `proposed-plan-title-ignores-fenced-heading.e2e.ts` (19)
+- `proposed-plan-title-once-after-code.e2e.ts` (19)
+- `proposed-plan-title-once-after-comment.e2e.ts` (19)
 - `pull-request-checkout-error-follows-reference.e2e.ts` (91) — <reference lib="dom" />
 - `pull-request-filters-keep-whole-graphemes.e2e.ts` (64) — <reference lib="dom" />
 - `pull-request-label-picker-affects-typed-search.e2e.ts` (147) — <reference lib="dom" />
@@ -298,6 +302,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `removed-environment-closes-its-toasts.e2e.ts` (78)
 - `removed-image-failure-keeps-send.e2e.ts` (72) — <reference lib="dom" />
 - `removing-environment-clears-permission-notice.e2e.ts` (48)
+- `removing-failed-clone-keeps-prompt.e2e.ts` (55) — oxlint-disable-next-line effecttsgo/node-builtin-import -- The fixture is a Git remote that has no repository.
 - `renamed-fork-keeps-its-name.e2e.ts` (37)
 - `renamed-gzip-tar-keeps-archive-entries.e2e.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- The scenario builds a real gzip-compressed TAR with the syste
 - `rendered-markdown-keeps-reading-position.e2e.ts` (89) — <reference lib="dom" />
@@ -318,6 +323,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `returning-to-diff-keeps-commit-repository.e2e.ts` (104)
 - `returning-to-draft-finds-new-tracked-repository.e2e.ts` (78) — <reference lib="dom" />
 - `review-comment-preserves-lines-across-hunks.e2e.ts` (77) — <reference lib="dom" />
+- `review-guide-model-switch-uses-shared-model.e2e.ts` (105)
 - `rtf-empty-page-break-group-keeps-paragraph.e2e.ts` (27)
 - `rtf-grouped-page-break-keeps-following-paragraph.e2e.ts` (29)
 - `rtf-page-break-before-persists.e2e.ts` (41)

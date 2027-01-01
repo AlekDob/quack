@@ -10,11 +10,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Manager.metadata.test.ts` (115)
 - `Manager.startup.test.ts` (129)
   fakePtyProcess L22-128
-- `Manager.test.ts` (3399)
-  FakePtyProcess L89-146 · FakePtyAdapter L148-178 · GatedPtyAdapter L197-214 · openInput L216-225 · CreateManagerOptions L232-258 · ManagerFixture L260-266 · retainedHistory L352-3398
-- `Manager.ts` (5323) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto digest is effectful; a sync hash ke
+- `Manager.test.ts` (3455)
+  FakePtyProcess L89-146 · FakePtyAdapter L148-178 · GatedPtyAdapter L197-214 · openInput L216-225 · CreateManagerOptions L232-258 · ManagerFixture L260-266 · retainedHistory L352-3454
+- `Manager.ts` (5337) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto digest is effectful; a sync hash ke
   TerminalSubprocessCheckError L163-183 · TerminalProcessSignalError L185-196 · TerminalCwdRecovery L198-200 · TerminalManager L202-294 · TerminalSubprocessInspectResult L296-300 · TerminalSubprocessInspector L302-307 · ShellCandidate L328-331 · TerminalStartInput L333-338 · TerminalOutputDeltaEntry L340-345 · TerminalSessionState L347-387 · TerminalGrid L389-394 · TerminalViewer L395-403 · PersistHistoryRequest L405-408 · PendingProcessEvent L410-412 · DrainProcessEventAction L414-432 · TerminalManagerState L434-437 · TerminalMetadataChange L439-443 · truncateTerminalWireLabel L445-448 · normalizeChildCommandName L450-465 · terminalWireLabel L467-475 · snapshot L477-501 · incrementalSnapshotHistory L503-553 · snapshotForAttach L555-593 · summary L595-609 · shouldPublishTerminalMetadataEvent L611-625 · terminalEventToAttachEvent L627-643 · isDuplicateAttachSnapshotEvent L645-655 · advanceEventSequence L657-665 · recordOmittedQueries L667-677 · DeliveredOutput L678-681 · +64 more
-- `NodePtyAdapter.test.ts` (258)
+- `NodePtyAdapter.test.ts` (256)
   makeNativeProcess L17-44 · preparePendingProcess L48-56
 - `NodePtyAdapter.ts` (390)
   NodePtyModuleLoadError L14-25 · NodePtyCancelError L27-34 · NodePtyModuleLoader L36-38 · NodePtyModuleLoaderRef L44-47 · createWindowsInitialClearRewriter L187-232 · NodePtyProcess L234-319 · layer L389

@@ -8,12 +8,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/issue/
 - `IssueCommentComposer.tsx` (210)
   IssueCommentComposer L34-209
-- `IssueDetailGhost.tsx` (135)
-  IssueDetailGhost L20-134
-- `IssueDetailPanel.browser.test.tsx` (290)
-  setComments L152-289
-- `IssueDetailPanel.tsx` (1123)
-  IssueReactionBar L95-127 · IssueLabelPicker L129-242 · IssueAssigneePicker L244-360 · TimelineItem L362-364 · LinkedPullRequestRow L366-414 · IssueEventText L415-445 · IssueDetailPanel L449-1122
+- `IssueDetailGhost.tsx` (146)
+  IssueDetailGhost L21-145
+- `IssueDetailPanel.browser.test.tsx` (302)
+  setComments L152-301
+- `IssueDetailPanel.tsx` (1150)
+  IssueReactionBar L96-128 · IssueLabelPicker L130-243 · IssueAssigneePicker L245-358 · TimelineItem L360-362 · LinkedPullRequestRow L364-423 · IssueEventText L424-459 · IssueDetailPanel L463-1149
 - `IssueLinkPreview.tsx` (119)
   IssueLinkPreviewTarget L17-20 · IssueLinkPreview L22-63 · IssueLinkPreviewFallback L64-77 · IssuePreviewCardBody L79-118
 - `IssueListFilterPickers.logic.test.ts` (30)

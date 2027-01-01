@@ -6,5 +6,5 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/deps/
-- `README.md` (22) — Mobile forked dependencies
-  `react-native-screens` L5-15 · `react-native-enriched-markdown` L17-21
+- `README.md` (29) — Mobile forked dependencies
+  Changing a fork L5-14 · `react-native-screens` L16-22 · `react-native-enriched-markdown` L24-28

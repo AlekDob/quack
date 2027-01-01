@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/assets/
-- `AssetAccess.test.ts` (2118)
+- `AssetAccess.test.ts` (2128)
 - `AssetAccess.ts` (1204)
   ASSET_ROUTE_PREFIX L74 · AssetClaims L211 · ResolvedAsset L217-239 · decodeClaims L241-247 · decodeRelativePath L249-255 · readMcpAppHtml L257-271 · issueAssetUrl L625-1009 · resolveAsset L1011-1203
 - `AssetSigner.ts` (14) — Signs asset and attachment-upload URLs; both share one key.

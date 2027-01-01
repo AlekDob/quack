@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/wrapped/
-- `WrappedPage.tsx` (348) — oxlint-disable shadcn/no-arbitrary-values, shadcn/no-unknown-classes -- the start page is a slide and shares t
-  Mark L50-63 · StartSlide L64-114 · Machine L116-132 · WrappedPage L134-161 · StartPage L163-347
-- `WrappedStory.tsx` (359) — oxlint-disable shadcn/no-unknown-classes -- the story's own stylesheet is in styles.ts
-  useShareCopy L68-103 · WrappedStory L105-358
+- `WrappedPage.tsx` (350) — oxlint-disable shadcn/no-arbitrary-values, shadcn/no-unknown-classes -- the start page is a slide and shares t
+  Mark L51-64 · StartSlide L65-115 · Machine L117-133 · WrappedPage L135-162 · StartPage L164-349
+- `WrappedStory.tsx` (362) — oxlint-disable shadcn/no-unknown-classes -- the story's own stylesheet is in styles.ts
+  useShareCopy L69-104 · WrappedStory L106-361
 - `city.ts` (252) — A short history still stands on a whole block of days.
   RECORD_AT L9 · CITY_DONE L11-13 · Point L26 · Tower L28-39 · City L41-53 · layCity L54-177 · paintCity L179-232 · towerAt L233-251
 - `families.tsx` (113) — Its colour on a dark slide and on a light one.
   Family L9-15 · provider L17-27 · FAMILIES L73 · Families L75 · Shares L76 · familyName L78 · familyLogo L79 · familyColor L80-83 · shownFamilies L84-85 · leadingFamily L87-90 · Logo L91-112
-- `format.ts` (59) — 8 hours"
-  count L1 · percent L3-6 · unit L7-13 · topPercent L14-21 · beatPercent L22-27 · dollars L29-34 · longDay L41-43 · longDays L44-48 · shortDay L49-50 · shortMonth L51 · longMonth L52-54 · nickname L55-58
+- `format.ts` (60) — 8 hours"
+  count L1 · percent L3-6 · unit L7-13 · topPercent L14-21 · beatPercent L22-27 · dollars L29-34 · longDay L41-43 · longDays L44-48 · shortDay L49-50 · shortMonth L51 · longMonth L52-54 · nickname L55-59
 - `laps.ts` (97) — The hole in the middle, as a part of the radius. The words in it need the same room always.
   Part L16-23 · layLaps L24-39 · ringsAt L40-47 · paintLaps L48-79 · partAt L80-90 · middleOf L91-96
 - `machineArt.tsx` (115) — oxlint-disable shadcn/no-unknown-classes -- the story's own stylesheet is in styles.ts

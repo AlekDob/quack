@@ -6,19 +6,19 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/shortcuts/
-- `chatRouteCommands.browser.test.ts` (189)
-  Match L17-23 · routerAt L25-38 · pressEscape L45-49 · pressMod L51-62 · selectThread L64-188
+- `chatRouteCommands.browser.test.ts` (194)
+  Match L18-24 · routerAt L26-39 · pressEscape L46-50 · pressMod L52-63 · selectThread L65-193
 - `chatRouteCommands.test.ts` (130)
   project L21-129
-- `chatRouteCommands.ts` (265)
-  installChatRouteCommands L56-264
+- `chatRouteCommands.ts` (272)
+  installChatRouteCommands L56-271
 - `commandPaletteCommands.browser.test.tsx` (54)
   MountedPalette L16-19 · setup L21-53
 - `commandPaletteCommands.ts` (152)
   consume L20-23 · isImeComposing L25-27 · isCommandPaletteShortcutEvent L29-31 · installCommandPaletteCommands L47-151
 - `dispatcher.browser.test.ts` (191)
   bindings L12-24 · press L32-190
-- `dispatcher.ts` (209) — Return `false` to let the next scope handle the event.
-  CommandHandler L13 · CommandHandlers L15 · CommandScopeOptions L17-41 · CommandScope L43-48 · readFocusContext L53-61 · blockConfirmationShortcut L63-72 · isInsideKeybindingCapture L74-76 · scopeCommandHandler L78-90 · runScope L92-105 · hasCommandForKeyDown L106-114 · runScopes L118-125 · dispatchCaptureKeyDown L127-130 · dispatchKeyDown L132-137 · ensureKeydownListener L140-147 · pushScope L149-158 · registerCommands L159-170 · runMainWindowCommand L171-179 · MenuActionHandler L181 · dispatchMenuAction L185-188 · ensureMenuActionListener L190-198 · registerMenuAction L199-208
+- `dispatcher.ts` (215) — Return `false` to let the next scope handle the event.
+  CommandHandler L13 · CommandHandlers L15 · CommandScopeOptions L17-46 · CommandScope L48-53 · readFocusContext L58-66 · blockConfirmationShortcut L68-77 · isInsideKeybindingCapture L79-81 · scopeCommandHandler L83-96 · runScope L98-111 · hasCommandForKeyDown L112-120 · runScopes L124-131 · dispatchCaptureKeyDown L133-136 · dispatchKeyDown L138-143 · ensureKeydownListener L146-153 · pushScope L155-164 · registerCommands L165-176 · runMainWindowCommand L177-185 · MenuActionHandler L187 · dispatchMenuAction L191-194 · ensureMenuActionListener L196-204 · registerMenuAction L205-214
 - `rightPanelShortcuts.ts` (8)
   isRightPanelShortcutBlockedByContextMenu L5-7

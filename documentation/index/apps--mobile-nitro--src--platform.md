@@ -10,6 +10,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layer L13-27
 - `deviceSignals.ts` (58) — T3Platform takes one native listener per signal; these fan each out to every subscriber.
   Listener L8 · currentAppState L13-15 · lastBackgroundDurationMs L17-19 · currentNetworkPath L21-25 · onAppStateChange L26-45 · onNetworkPathChange L46-57
+- `documentFile.test.ts` (36)
+  diskWithCached L5-35
+- `documentFile.ts` (25) — Reads a documents file, moving it once from the cache directory, where earlier builds kept it.
+  Files L3-8 · readDocumentFileMovedFromCache L9-24
 - `globals.ts` (93) — Must load before any module that touches these globals. Nitro UI's runtime has no `crypto`.
   platformFetch L15 · getRandomValues L17-25 · FormDataValue L53-55 · NitroFormData L56-92
 - `intlPolyfills.ts` (50) — Hermes has no Intl.Locale, Intl.DisplayNames or Intl.PluralRules; without them gt-i18n can't
@@ -18,9 +22,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `startupTrace.test.ts` (28)
 - `startupTrace.ts` (109)
   StartupTraceSink L1-4 · setStartupTraceSink L15-19 · onFirstThreadRowsLoaded L20-29 · whenLaunchSettled L37-47 · onLiveThreadShellDrawn L48-57 · markEnvironmentShellSubmitted L59-63 · markStartupPhase L65-67 · markFirstThreadRowsSubmitted L69-87 · markPerf L88-90 · markLiveThreadShellSubmitted L92-104 · startupTraceIsActive L106-108
-- `webSocket.ts` (75)
-  openHeaderSocket L10-32 · layer L42-74
-- `webSocketConnection.test.ts` (220) — onSent: ((count: number) => void) | undefined;
+- `webSocket.ts` (76)
+  openPlatformSocket L11-33 · layer L43-75
+- `webSocketConnection.test.ts` (227) — onSent: ((count: number) => void) | undefined;
   FakeNativeSocket L8-67
-- `webSocketConnection.ts` (260) — The part of `nitro-networking`'s WebSocket this adapter drives.
-  EventType L3 · Subscription L5-9 · NativeSocket L10-17 · Listener L19-22 · ConnectionOptions L31-36 · Connection L37-239 · makeConstructor L241-259
+- `webSocketConnection.ts` (270) — The part of `nitro-networking`'s WebSocket this adapter drives.
+  EventType L3 · Subscription L5-9 · NativeSocket L10-17 · Listener L19-22 · ConnectionOptions L31-36 · Connection L37-245 · usesNitroNetworking L246-249 · makeConstructor L251-269

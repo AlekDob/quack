@@ -11,7 +11,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `index.ts` (91)
 - `utils.ts` (59)
   ExpressionWrapper L4-9 · AstNode L11 · unwrapExpression L25-33 · getPropertyName L35-48 · isIdentifier L50-58
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)
 
 ## oxlint-plugin-t3code/rules/
 - `max-settings-description-length.test.ts` (44)

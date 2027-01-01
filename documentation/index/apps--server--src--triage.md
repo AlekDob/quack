@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/triage/
-- `TriageService.test.ts` (280)
+- `TriageService.test.ts` (281)
 - `TriageService.ts` (292)
   TriageService L33-42 · pickSourceRef L56-70 · layer L291
 - `triagePrompt.test.ts` (17) — oxlint-disable effecttsgo/node-builtin-import -- reads the repository playbook synchronously to compare it wit

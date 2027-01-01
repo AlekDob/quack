@@ -30,8 +30,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CapturableAudio L9-11 · canCapturePlayback L12-18 · playbackLevels L19-78
 - `preferredSpeechLanguages.ts` (11) — Packaged desktop pins `navigator.languages` to en-US, so the OS's own list leads.
   preferredSpeechLanguages L2-10
-- `readAloud.ts` (195) — Chromium starts loading the voices when they are first asked for, and returns none until then.
-  loadSystemVoices L17-31 · systemPlayback L33-87 · warmReadAloud L95-98 · primeAudio L103-108 · readAloudController L110-188 · seekable L190-194
+- `readAloud.ts` (210) — Chromium starts loading the voices when they are first asked for, and returns none until then.
+  loadSystemVoices L17-35 · systemPlayback L38-102 · warmReadAloud L110-113 · primeAudio L118-123 · readAloudController L125-203 · seekable L205-209
 - `readAloudHighlight.ts` (601)
   setAway L63-67 · measureAway L69-79 · readAloudAway L80 · subscribeReadAloudAway L81-88 · setReadAloudRevealer L89-96 · returnToReadAloud L97-106 · readAloudHighlightRoot L116-134 · tint L136-141 · addAroundMath L142-157 · formulaAt L158-166 · markReading L167-181 · paint L183-254 · blockElement L255-279 · blockElementByText L280-334 · readAloudSourceAt L335-356 · wordAtPoint L357-383 · caretAt L385-396 · hoverReadAloudWord L397-405 · clearReadAloudHover L407-417 · jumpReadAloudOnClick L418-443 · SpokenText L444-457 · spokenParts L458-471 · spokenText L473-508 · textOffset L509-520 · locate L521-527 · point L529-536 · range L538-546 · follow L548-571 · watchScroller L587-600
 - `readAloudMath.browser.test.ts` (84)
@@ -45,19 +45,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   requestMicrophone L1-38
 - `runEnvironmentSpeech.ts` (23) — Relay (DPoP) environments authorize through services only the connection runtime provides.
   inEnvironmentSpeechRuntime L9-15 · runEnvironmentSpeech L17-22
-- `useDictationShortcut.browser.test.tsx` (295)
-  ShortcutInput L14 · Probe L16-41 · actions L56-148 · StashComposer L187-294
+- `useDictationShortcut.browser.test.tsx` (294)
+  ShortcutInput L14 · Probe L16-40 · actions L55-147 · StashComposer L186-293
 - `useDictationShortcut.ts` (298)
   shouldFinishDictationOnRelease L20-22 · SpeechActions L24-31 · DictationKeyHandlers L33-37 · ShortcutInput L39-56 · ShortcutTargets L57 · ownsShortcut L60-72 · inOtherShortcutTarget L83-106 · openLayerOutside L107-129 · HoldPress L131-142 · releaseHold L146-158 · endHold L161-168 · cancelHold L169-174 · beginHold L176-181 · useDictationShortcut L183-297
 - `useDictationSubmissionShortcut.ts` (38) — The focused editor handles its own keys, including Enter in a mention menu.
   useDictationSubmissionShortcut L8-37
-- `useEnvironmentSpeechInput.browser.test.tsx` (817)
-  mockPlatform L207-243 · setup L247-281 · setDestination L283-287 · Probe L289-337 · expectNoAudioSent L339-481 · catalogModel L483-816
-- `useEnvironmentSpeechInput.ts` (841)
-  APPLE_SPEECH_LABEL L72 · probeSpeechStatus L90-101 · DraftInput L104-107 · VoiceInputPersistentDraft L109-113 · HookInput L115-165 · useVoiceTranscriptionDestination L166-226 · useEnvironmentSpeechInput L231-840
-- `useTextFieldSpeech.tsx` (176)
-  useTextFieldSpeech L20-73 · TextFieldSpeech L75 · TextFieldSpeechControls L77-122 · TextFieldDictationCover L123-167 · SpeechTextField L168-175
+- `useEnvironmentSpeechInput.browser.test.tsx` (940)
+  mockPlatform L225-261 · setup L265-300 · setDestination L302-306 · Probe L308-360 · expectNoAudioSent L362-515 · catalogModel L517-939
+- `useEnvironmentSpeechInput.ts` (867)
+  APPLE_SPEECH_LABEL L69 · probeSpeechStatus L87-98 · DraftInput L101-104 · VoiceInputPersistentDraft L106-113 · HookInput L115-165 · useVoiceTranscriptionDestination L166-231 · useEnvironmentSpeechInput L236-866
+- `useTextFieldSpeech.tsx` (175)
+  useTextFieldSpeech L20-72 · TextFieldSpeech L74 · TextFieldSpeechControls L76-121 · TextFieldDictationCover L122-166 · SpeechTextField L167-174
 - `voiceConsent.ts` (124)
   useRawAudioChoice L31-33 · readRawAudioChoice L34-36 · readSaveMarker L41-47 · useAudioChoice L49-58 · replaceChoice L60-65 · chooseAudioDestination L67-69 · pendingCloudAudioChoice L71-87 · bindAudioGrant L88-113 · useCleanupGrant L115-117 · readCleanupGrant L118-120 · chooseTranscriptCleanup L121-123
-- `voiceInputSession.ts` (640)
-  IDLE_VOICE_STATE L47 · DraftInput L49-54 · VoiceRecordingContext L55-64 · VoiceInputTarget L66-79 · VoiceInputSessionSnapshot L81-89 · VoiceInputSessionActivity L91-96 · SessionKey L98-104 · SILENT_LEVEL_HISTORY L109 · cleanupContext L111-126 · VoiceInputSession L127-453 · hasActiveVoiceInput L458-463 · hasActiveVoiceInputMatching L465-476 · sameKey L478-485 · findSession L487-492 · retainVoiceInputSession L493-510 · subscribeRegistry L512-517 · activeRecording L518-524 · useRetainedVoiceInputSession L526-550 · useVoiceInputSessionSnapshot L561-571 · useVoiceInputSessionActivity L573-589 · presentVoiceOwner L593-602 · subscribePresentation L604-607 · useVoiceOwnerPresented L609-614 · backgroundVoiceInput L616-626 · hasPresentedActiveVoiceInput L628-639
+- `voiceInputSession.ts` (663)
+  IDLE_VOICE_STATE L51 · DraftInput L53-58 · VoiceRecordingContext L59-68 · VoiceInputTarget L70-85 · VoiceInputSessionSnapshot L87-95 · VoiceInputSessionActivity L97-102 · SessionKey L104-110 · SILENT_LEVEL_HISTORY L115 · cleanupContext L117-132 · VoiceInputSession L133-471 · hasActiveVoiceInput L476-481 · hasActiveVoiceInputMatching L483-494 · sameKey L496-503 · findSession L505-510 · retainVoiceInputSession L511-528 · subscribeRegistry L530-535 · activeRecording L536-542 · cancelRawRecordingMatching L544-547 · useRetainedVoiceInputSession L549-573 · useVoiceInputSessionSnapshot L584-594 · useVoiceInputSessionActivity L596-612 · presentVoiceOwner L616-625 · subscribePresentation L627-630 · useVoiceOwnerPresented L632-637 · backgroundVoiceInput L639-649 · hasPresentedActiveVoiceInput L651-662

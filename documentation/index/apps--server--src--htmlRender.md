@@ -7,10 +7,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/htmlRender/
 - `HtmlRender.test.ts` (696) — oxlint-disable effecttsgo/node-builtin-import -- plain local servers stand in for LAN services.
-- `HtmlRender.ts` (851)
-  HtmlRenderFileError L55-62 · HtmlRenderFileNotFoundError L64-71 · HtmlRenderFileTooLargeError L73-80 · HtmlRenderImagesNotFoundError L82-89 · HtmlRenderLocalImagesDeniedError L91-98 · HtmlRenderImageTooLargeError L100-107 · HtmlRenderPageTooLargeError L109-116 · HtmlRenderViewportHeightError L118-129 · HtmlRenderStoreError L197-204 · HtmlRenderPrepareError L206-211 · HtmlRenderSource L213 · HtmlPreview L215-222 · HtmlRender L224-267 · layer L850
-- `headlessChrome.ts` (703)
-  HtmlRenderBrowserError L19-38 · BrowserFailure L40 · ConsoleMessage L42-45 · PageEvents L203-211 · captureHtmlScreenshot L630-669 · measureHtmlRender L670-702
+- `HtmlRender.ts` (852)
+  HtmlRenderFileError L55-62 · HtmlRenderFileNotFoundError L64-71 · HtmlRenderFileTooLargeError L73-80 · HtmlRenderImagesNotFoundError L82-89 · HtmlRenderLocalImagesDeniedError L91-98 · HtmlRenderImageTooLargeError L100-107 · HtmlRenderPageTooLargeError L109-116 · HtmlRenderViewportHeightError L118-129 · HtmlRenderStoreError L197-204 · HtmlRenderPrepareError L206-211 · HtmlRenderSource L213 · HtmlPreview L215-222 · HtmlRender L224-267 · layer L851
+- `headlessChrome.ts` (748)
+  HtmlRenderBrowserError L19-48 · BrowserFailure L50 · ConsoleMessage L63-66 · PageEvents L224-232 · captureHtmlScreenshot L674-714 · measureHtmlRender L715-747
 - `publicProxy.test.ts` (126)
 - `publicProxy.ts` (243)
   publicProxy L144-242

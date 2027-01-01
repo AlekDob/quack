@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AndroidHingeObserver L3-7
 - `CodeBlockFrame.tsx` (99) — The native code block's border and header, for a fence drawn in React once it closes.
   CodeBlockFrame L12-53 · CodeBlockHeaderButton L54-80
-- `EnrichedMarkdownText.tsx` (551)
-  enrichedStyle L40-179 · codeBlockElement L180-230 · MobileEnrichedMarkdownText L232-543 · MarkdownMenuAnchor L545-550
+- `EnrichedMarkdownText.tsx` (559)
+  enrichedStyle L42-181 · codeBlockElement L182-232 · MobileEnrichedMarkdownText L234-551 · MarkdownMenuAnchor L553-558
 - `HighlightedCodeBlock.tsx` (145)
   HighlightedCodeBlock L45-144
 - `MermaidCodeBlock.tsx` (306)
@@ -40,8 +40,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TileSource L28-30 · TileContent L31 · PendingTile L33-37 · rasterize L43-65 · notify L67-69 · subscribe L71-74 · ProjectIconRasterizeError L76-79 · svgTile L83-98 · readProjectChipImage L108-118 · ProjectChipIconRasterizer L120-130 · TileErrorBoundary L131-148 · captureTile L150-159 · GlyphCapture L161-185 · GlyphTile L187-195 · MonogramTile L197-223
 - `SelectableMarkdownText.tsx` (82)
   SelectableMarkdownText L25-81
-- `SelectableMarkdownText.types.ts` (124)
-  NativeMarkdownTextStyle L1-23 · SelectableMarkdownSkill L25-29 · SelectableMarkdownModel L31-37 · MarkdownImageRequest L39-45 · MarkdownImageRenderer L46 · MarkdownImageSourceResolver L48-53 · MarkdownFileContextMenuAction L55-59 · MarkdownFileContextMenu L61-64 · MarkdownLinkCustomization L66-72 · SelectableMarkdownTextProps L74-123
+- `SelectableMarkdownText.types.ts` (127)
+  NativeMarkdownTextStyle L3-25 · SelectableMarkdownSkill L27-31 · SelectableMarkdownModel L33-39 · MarkdownImageRequest L41-47 · MarkdownImageRenderer L48 · MarkdownImageSourceResolver L50-55 · MarkdownFileContextMenuAction L57-61 · MarkdownFileContextMenu L63-66 · MarkdownLinkCustomization L68-74 · SelectableMarkdownTextProps L76-126
 - `StackHeader.tsx` (263)
   AppNativeStackNavigationOptions L24-40 · useNativeStackNavigation L42-45 · normalizeScreenOptions L47-71 · isReactObject L72-74 · identitySignature L79-89 · optionsSignature L91-131 · stabilizeOptionFunctions L133-169 · ScreenOptions L171-178 · useScreenOptionsWriter L179-188 · NativeStackScreenOptions L190-262
 - `T3ComposerEditor.android.tsx` (7)
@@ -59,6 +59,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3KeyboardCommands L6-13
 - `ThemedScreenStack.tsx` (9)
   NativeScreen L4 · NativeHeader L5-8
+- `TitleMenuTapArea.ios.tsx` (23)
+  resolveTitleMenuTapArea L4-14 · TitleMenuTapArea L18-22
 - `V5StackHeader.ios.test.tsx` (77)
 - `V5StackHeader.ios.tsx` (384)
   HeaderItem L31 · ToolbarItem L32-35 · Options L36-45 · MenuElementInput L47-49 · MenuInput L50 · convertIcon L52-63 · convertMenu L65-102 · convertItems L104-152 · V5StackHeader L154-383
@@ -79,6 +81,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AppScreenOptions L7-12 · GLASS_HEADER_OPTIONS L13-26
 - `header-items-width.ts` (5) — Width a header's own buttons and margins take beside a custom title, which RN sizes itself.
   HeaderItemsWidthContext L4
+- `iosLaunchURL.ts` (15) — Marks the URL iOS launched the app with as handled for the rest of the process. False when an
+  IosLaunchURLControls L3-10 · consumeIosLaunchURL L11-14
 - `native-glass.ts` (10)
   NATIVE_LIQUID_GLASS_SUPPORTED L6-9
 - `native-layout-metrics.tsx` (93) — Separate from the metrics so device checks skip every resize and safe-area update.
@@ -87,10 +91,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeViewResolutionError L3-13
 - `nativeWebSocket.ios.test.ts` (100)
   setup L10-99
-- `nativeWebSocket.ios.ts` (194)
-  EventType L6 · NativeEvents L8-18 · NativeModule L20-29 · Listener L31-36 · Connection L37-138 · Sockets L139-169 · layerFromModule L171-187 · layer L192-193
-- `nativeWebSocket.ts` (4)
-  layer L3
+- `nativeWebSocket.ios.ts` (212)
+  EventType L6 · NativeEvents L8-18 · NativeModule L20-34 · Listener L36-41 · Connection L42-154 · Sockets L155-185 · layerFromModule L187-203 · supportsHeaders L207-209 · layer L210-211
+- `nativeWebSocket.ts` (39) — Android uses React Native's own WebSocket, which ignores a close before the socket opens and still
+  supportsHeaders L11 · ReactNativeWebSocket L13 · ReactNativeWebSocketCtor L14-18 · layerFromModule L20-35 · layer L37-38
 - `scrollEdgeEffects.ts` (22) — Avoid RN/navigation imports so node checks do not load their untranspiled Flow.
   NativeTopScrollEdgeEffect L3 · NativeHeaderScrollEdgeEffects L4-9 · nativeHeaderScrollEdgeEffects L11-21
 - `selectionCopyComposerContext.test.ts` (43)
@@ -104,8 +108,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useNativeMailSearchToolbar L4-12
 - `useComposerModelTokens.ts` (27) — Render-phase state, like the editors' inline tokens, so an abandoned render leaves no chip behind.
   useComposerModelTokens L7-26
-- `useEnrichedLinkVariants.ts` (233)
-  chipCustomization L32-41 · enrichedContextLinkCustomization L43-50 · enrichedThreadLinkCustomization L52-54 · withChipIcon L56-67 · presentation L69-121 · useEnrichedLinkVariants L123-232
+- `useEnrichedLinkVariants.ts` (255)
+  chipCustomization L35-44 · enrichedContextLinkCustomization L46-53 · enrichedThreadLinkCustomization L55-57 · withChipIcon L59-70 · presentation L72-133 · useEnrichedLinkVariants L135-254
 - `useMarkdownImageSource.ts` (79)
   useMarkdownImageSource L18-78
 - `useOpenPullRequest.ts` (148)
@@ -123,8 +127,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `voiceTranscription.android.test.ts` (96)
 - `voiceTranscription.android.ts` (115)
   PreparedGoogleTranscription L14 · GoogleTranscriptionModule L16-23 · createLiveVoiceRecorder L45-49 · getLocalVoiceTranscriber L51-77 · runOperation L79-114
-- `voiceTranscription.ios.test.ts` (186)
-  useLanguages L28-37 · transcribeOnce L38-49 · createDictation L50-185
+- `voiceTranscription.ios.test.ts` (171)
+  useLanguages L28-37 · transcribeOnce L38-49 · createDictation L50-170
 - `voiceTranscription.ios.ts` (152)
   AppleSpeechModule L14-18 · wrapError L23-33 · getLocalVoiceTranscriber L35-42 · prepareVoiceTranscription L44-90 · prepareLocales L92-108 · prepareLocale L110-134 · transcribeVoiceRecording L136-151
 - `voiceTranscription.ts` (6)

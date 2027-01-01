@@ -10,8 +10,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   discoveredCompatibilityError L51-56 · SavedCloudEnvironmentConnection L58-64 · RemoteEnvironmentRowsSkeleton L66-78 · CloudEnvironmentConnectRows L80-505
 - `ConnectCliAuthSurface.tsx` (106)
   ConnectCliAuthorizeSurface L24-105
-- `ConnectOnboardingDialog.tsx` (489)
-  ConnectOnboardingDialog L57-61 · OnboardingStep L63 · canPublishOnEnvironment L67-74 · ConfiguredConnectOnboardingDialog L76-343 · PublishStep L350-410 · OnboardingTunnelLimitAlert L412-425 · OnboardingToggleRow L427-454 · DevicesStep L456-488
+- `ConnectOnboardingDialog.tsx` (493)
+  ConnectOnboardingDialog L57-61 · OnboardingStep L63 · canPublishOnEnvironment L67-74 · ConfiguredConnectOnboardingDialog L76-343 · PublishStep L350-414 · OnboardingTunnelLimitAlert L416-429 · OnboardingToggleRow L431-458 · DevicesStep L460-492
 - `ConnectOnboardingDialogHost.tsx` (43)
   loadConnectOnboardingDialog L8-22 · preloadConnectOnboardingDialog L23-25 · ConnectOnboardingDialogHost L29-42
 - `HostRequests.tsx` (279)

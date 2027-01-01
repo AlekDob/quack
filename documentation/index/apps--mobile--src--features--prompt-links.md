@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/prompt-links/
 - `newTaskPromptLink.ts` (455)
   LinkedDraftRequest L68-76 · takeNewTaskPromptLink L99-114 · resolvePendingNewTaskPromptLink L115-131 · dropPendingLink L133-139 · dispatchFromNewTask L140-149 · runQuery L151-156 · writeDraft L158-171 · openThread L173-189 · findServerPullRequestThread L190-225 · openProjectDraft L227-297 · openScratchDraft L299-341 · cloneRepository L343-383 · resolveLink L385-454
-- `prompt-link-actions.ts` (60)
-  showPromptLinkNotice L14-16 · replaceDraftWithPrompt L18-21 · applyLinkedPromptToThreadDraft L23-52 · copyPromptLink L54-59
+- `prompt-link-actions.ts` (67)
+  showPromptLinkNotice L16-18 · replaceDraftWithPrompt L20-23 · applyLinkedPromptToThreadDraft L25-59 · copyPromptLink L61-66
 - `prompt-link-model.test.ts` (59)
 - `prompt-link-model.ts` (107)
   RouteParams L7 · promptLinkSearchFromParams L9-20 · withoutPromptLinkParams L22-28 · promptLinkNotice L30-57 · linkedThreadDraftAction L59-67 · promptLinkScratchEnvironmentId L69-78 · latestThreadEnvironmentIds L80-98 · stepPendingPromptLink L99-106

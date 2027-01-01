@@ -12,18 +12,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   alertChildSlot L36-53 · Alert L55-134 · AlertTitle L136-138 · AlertDescription L140-148 · AlertAction L150-158
 - `anchoredCopyToast.ts` (23)
   ANCHORED_COPY_TOAST_TIMEOUT_MS L6 · showAnchoredCopyErrorToast L8-22
-- `autocomplete.tsx` (280) — The cast keeps Base UI's overloads, which infer an item from flat or grouped `items`.
-  AutocompleteInput L20-84 · AutocompletePopup L86-132 · AutocompleteItem L134-147 · AutocompleteGroup L149-157 · AutocompleteGroupLabel L161-169 · AutocompleteListHeading L171-180 · AutocompleteListVirtualized L182-190 · AutocompleteEmpty L192-203 · AutocompleteList L205-228 · AutocompleteClear L230-243 · AutocompleteCollection L245-247 · AutocompleteTrigger L249-279
+- `autocomplete.tsx` (286) — The cast keeps Base UI's overloads, which infer an item from flat or grouped `items`.
+  AutocompleteInput L21-90 · AutocompletePopup L92-138 · AutocompleteItem L140-153 · AutocompleteGroup L155-163 · AutocompleteGroupLabel L167-175 · AutocompleteListHeading L177-186 · AutocompleteListVirtualized L188-196 · AutocompleteEmpty L198-209 · AutocompleteList L211-234 · AutocompleteClear L236-249 · AutocompleteCollection L251-253 · AutocompleteTrigger L255-285
 - `badge.tsx` (60)
   BadgeProps L41-44 · Badge L46-59
-- `button.tsx` (155)
-  ButtonVariant L90 · ButtonSize L91 · ButtonProps L93-96 · Button L98-116 · InlineButton L137-154
+- `button.tsx` (156)
+  ButtonVariant L91 · ButtonSize L92 · ButtonProps L94-97 · Button L99-117 · InlineButton L138-155
 - `calendar.tsx` (180)
   resolvedLocale L11-13 · languageOf L15-17 · localizedFormatters L57-75 · Calendar L77-179
 - `checkbox.tsx` (88)
   Checkbox L11-62 · CheckboxMark L63-87
-- `closing-positioner.tsx` (31)
-  Placement L7 · ClosingPositioner L9-26 · renderClosingPositioner L28-30
+- `closing-positioner.tsx` (38)
+  Placement L7 · ClosingPositioner L9-29 · renderClosingPositioner L31-37
 - `collapsible-section-header.tsx` (70)
   CollapsibleSectionHeader L14-63 · SectionHeaderStatus L65-69
 - `collapsible.tsx` (44)
@@ -32,14 +32,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   clamp L15-17 · useColorDrag L19-83 · ColorControlProps L85-91 · ColorSaturationValuePlane L93-205 · ColorHueSlider L207-262
 - `combobox.test.tsx` (48)
   matchingLabels L9-47
-- `combobox.tsx` (367)
-  Combobox L25-38 · ComboboxInput L40-116 · ComboboxSearchInput L118-149 · ComboboxTrigger L151-157 · ComboboxPopup L159-228 · ComboboxItem L230-260 · ComboboxEmpty L262-273 · ComboboxList L275-294 · ComboboxListVirtualized L295-310 · ComboboxClear L312-314 · ComboboxStatus L316-327 · ComboboxFilter L329-332 · composeAccents L333-340 · useComboboxFilter L342-366
-- `command.tsx` (368)
-  CommandDialog L34-41 · CommandDialogPortal L43-45 · CommandDialogTrigger L47-49 · CommandDialogBackdrop L51-59 · useCommandViewportStyle L67-70 · CommandDialogViewport L72-82 · CloseOpenPopups L90-100 · CommandDialogPopup L102-166 · CommandOverlayPopup L167-184 · Command L186-200 · CommandInput L202-222 · CommandList L224-232 · CommandListVirtualized L234-245 · CommandListHeading L247-254 · CommandPanel L256-266 · CommandGroup L268-270 · CommandGroupLabel L272-279 · CommandCollection L281-285 · CommandItem L286-308 · CommandShortcut L310-320 · CommandFooter L322-333 · CommandFooterAction L335-367
+- `combobox.tsx` (387)
+  Combobox L25-40 · preventBaseUIModifiedNavKey L42-53 · ComboboxInput L55-136 · ComboboxSearchInput L138-169 · ComboboxTrigger L171-177 · ComboboxPopup L179-248 · ComboboxItem L250-280 · ComboboxEmpty L282-293 · ComboboxList L295-314 · ComboboxListVirtualized L315-330 · ComboboxClear L332-334 · ComboboxStatus L336-347 · ComboboxFilter L349-352 · composeAccents L353-360 · useComboboxFilter L362-386
+- `command.tsx` (378)
+  CommandDialog L34-41 · CommandDialogPortal L43-45 · CommandDialogTrigger L47-49 · CommandDialogBackdrop L51-59 · useCommandViewportStyle L67-70 · CommandDialogViewport L72-82 · CloseOpenPopups L90-109 · CommandDialogPopup L111-176 · CommandOverlayPopup L177-194 · Command L196-210 · CommandInput L212-232 · CommandList L234-242 · CommandListVirtualized L244-255 · CommandListHeading L257-264 · CommandPanel L266-276 · CommandGroup L278-280 · CommandGroupLabel L282-289 · CommandCollection L291-295 · CommandItem L296-318 · CommandShortcut L320-330 · CommandFooter L332-343 · CommandFooterAction L345-377
 - `dialog-styles.ts` (29) — Placement only, without the open and close motion.
 - `dialog.browser.test.tsx` (33)
-- `dialog.tsx` (335)
-  captureDialogOpener L31-34 · RetainedWhileClosed L36-44 · renderRetainedPopup L46-53 · Dialog L55-81 · useDialogActionInitialFocus L83-95 · DialogPortal L97-99 · DialogTrigger L101-103 · DialogClose L105-107 · DialogBackdrop L109-125 · DialogViewport L127-139 · DialogPopup L141-232 · DialogActionProps L234-236 · DialogAction L238-240 · DialogHeader L242-253 · DialogFooter L255-274 · DialogTitle L276-284 · DialogDescription L286-294 · DialogPanel L296-334
+- `dialog.tsx` (353)
+  captureDialogOpener L31-34 · RetainedWhileClosed L36-44 · renderRetainedPopup L46-53 · ignoreHeldEscape L55-66 · Dialog L68-98 · useDialogActionInitialFocus L100-112 · DialogPortal L114-116 · DialogTrigger L118-120 · DialogClose L122-124 · DialogBackdrop L126-142 · DialogViewport L144-156 · DialogPopup L158-249 · DialogActionProps L251-253 · DialogAction L255-257 · DialogHeader L259-270 · DialogFooter L272-291 · DialogTitle L293-301 · DialogDescription L303-311 · DialogPanel L313-352
 - `discovery-list.tsx` (42)
   DiscoveryList L3-9 · DiscoveryListRow L11-41
 - `draft-input.tsx` (15) — Commit drafts without settings-wide rerenders or server round trips per keystroke.
@@ -69,8 +69,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PanelTabCloseButtonProps L5-10 · PanelTabCloseButton L12-36
 - `picker-row-content.tsx` (42)
   PickerRowContent L5-41
-- `popover.tsx` (170)
-  Popover L11-18 · PopoverTrigger L20-26 · PopoverPopup L41-145 · PopoverClose L147-149 · PopoverTitle L151-169
+- `popover.tsx` (222)
+  Popover L14-21 · PopoverTrigger L23-29 · PopoverPopup L44-197 · PopoverClose L199-201 · PopoverTitle L203-221
 - `portal-container.ts` (10) — Where popups mount. Unset means this document's body. A thread pop-out sets its own window's
   PortalContainerContext L7 · usePortalContainer L9
 - `preview-card.tsx` (46)
@@ -81,16 +81,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RadioGroup L6-14 · Radio L16-34
 - `refresh-icon.tsx` (39) — No default size: inside a Button the parent's svg rule sizes the glyph.
   RefreshIcon L19-38
-- `scroll-area.tsx` (132)
-  getVirtualizedScrollFadeClassName L5-20 · ScrollArea L22-106 · ScrollBar L108-131
+- `scroll-area.tsx` (143)
+  getVirtualizedScrollFadeClassName L5-20 · ScrollArea L22-117 · ScrollBar L119-142
 - `select.tsx` (249)
   Select L17-26 · SelectTrigger L54-75 · SelectButton L77-102 · SelectValue L104-112 · SelectPopup L114-183 · SelectItem L185-211 · SelectGroup L213-215 · SelectGroupLabel L217-225 · SelectSeparator L227-248
 - `separator.tsx` (20)
   Separator L5-19
 - `shared-tooltip.tsx` (629)
   SharedTooltipContent L41-54 · SharedTooltipState L56-62 · HoveredTrigger L64-67 · SafePolygonGuard L69-73 · SharedTooltipApi L75-88 · resolvePopupSide L90-99 · isLikePlacement L100-102 · createPositionAnchor L104-120 · SharedTooltipProvider L128-428 · SharedTooltipTriggerProps L430-442 · useSharedTooltip L443-532 · Handlers L534-536 · withSharedTooltip L537-561 · renderedDisabled L562-568 · SharedTooltipTrigger L569-628
-- `sheet.tsx` (196)
-  Sheet L11-20 · SheetPortal L22-26 · SheetLayer L27 · SheetBackdrop L29-45 · SheetViewport L47-74 · SheetPopup L76-150 · SheetHeader L152-163 · SheetTitle L165-173 · SheetDescription L175-195
+- `sheet.tsx` (204)
+  Sheet L15-28 · SheetPortal L30-34 · SheetLayer L35 · SheetBackdrop L37-53 · SheetViewport L55-82 · SheetPopup L84-158 · SheetHeader L160-171 · SheetTitle L173-181 · SheetDescription L183-203
 - `sidebar.browser.test.tsx` (62)
   SidebarLayoutProbe L9-61
 - `sidebar.tsx` (1066)

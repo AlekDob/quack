@@ -14,4 +14,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   pixelsOffBackground L23-32 · scaledContext L33-41
 - `runtimeAbi.test.ts` (36)
   WasmFunction L6 · decodeWasmDataUrl L8-35
-- `surface.test.ts` (1478)
+- `surface.test.ts` (1479)

@@ -12,17 +12,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AttachmentImageProps L4-11 · AttachmentImage L14-37 · DecodeAttempt L39 · DecodedImage L41-92
 - `MediaActions.test.tsx` (202)
   hostSource L79-88 · openMenu L90-201
-- `MediaActions.tsx` (327)
-  MediaActionSource L40-48 · mediaFileName L50-54 · allowsHostMedia L56-58 · canReadHostMedia L60-64 · useMediaActions L66-155 · MediaActions L157-326
+- `MediaActions.tsx` (345)
+  MediaActionSource L46-54 · mediaFileName L56-60 · allowsHostMedia L62-64 · canReadHostMedia L66-70 · useMediaActions L72-166 · MediaActions L168-344
 - `MediaVideoPlayer.browser.test.tsx` (111) — The observer never reports the video as visible, so it keeps preload="none" and never
   HiddenIntersectionObserver L10-13 · expectVideoSrc L15-17 · loadMetadata L19-110
-- `MediaVideoPlayer.tsx` (251)
-  MediaVideoPlayerProps L15-35 · MediaVideoPlayer L37-250
+- `MediaVideoPlayer.tsx` (264)
+  MediaVideoPlayerProps L16-36 · MediaVideoPlayer L38-263
 - `OpenMediaLink.tsx` (47)
   OpenMediaLink L8-46
 - `cancelDetachedImage.ts` (12) — Removing an img from the DOM leaves its download running. React also detaches refs
   cancelDetachedImage L3-11
 - `mediaContent.browser.test.ts` (22)
 - `mediaContent.test.ts` (45) — The desktop renderer's connect-src rejects data: URLs the way fetch rejects a CORS failure.
-- `mediaContent.ts` (154) — Resolves web references without inheriting the desktop renderer's custom app scheme.
-  AttachPreviewFile L6-8 · resolveProtocolRelativeMediaUrl L9-16 · decodePercentBytes L17-37 · readDataUrlBlob L38-56 · fetchMediaBlob L58-82 · readMediaBlob L84-96 · downloadMedia L98-108 · readMediaPng L110-153
+- `mediaContent.ts` (171) — Resolves web references without inheriting the desktop renderer's custom app scheme.
+  AttachPreviewFile L6-8 · resolveProtocolRelativeMediaUrl L9-16 · decodePercentBytes L17-37 · readDataUrlBlob L38-56 · fetchMediaBlob L58-82 · readMediaBlob L84-96 · downloadMedia L98-108 · readMediaPng L110-132 · canCopyVideoFrame L134-145 · mediaPng L147-170

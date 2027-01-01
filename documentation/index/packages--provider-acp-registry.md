@@ -21,8 +21,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeAgent L33-43 · makeRegistry L45-47 · settings L49-54 · layerResolver L56-72
 - `AcpRegistrySupport.ts` (2682)
   AcpRegistryAgent L165 · AcpRegistryPackageInstallReceipt L184 · AcpRegistryIndex L190-193 · AcpRegistryErrorReason L211 · AcpRegistryErrorReason L212 · AcpRegistryError L214-222 · toAcpRegistryOperationError L224-230 · AcpRegistryPlatformTarget L234-241 · resolveAcpRegistryPlatformTarget L243-259 · resolveAcpRegistryPlatformTargetCandidates L261-270 · ExactPackageSpec L272-275 · parseNpxPackageSpec L277-283 · parseUvxPackageSpec L285-293 · packageManagerFor L295-297 · packageCommandCandidates L299-311 · readEnvironmentPath L313-324 · withoutNpmPrefix L325-333 · withPreferredPath L335-347 · acpRegistryManagedBinaryDirectories L353-475 · ResolvedAcpRegistryDistribution L477-483 · resolveAcpRegistryDistribution L485-526 · ResolvedAcpRegistryAgent L528-534 · AcpRegistryInspection L536-569 · AcpRegistryCatalog L571-598 · layerFromHost L603-619 · AcpRegistryCatalogOptions L621-631 · registryLaunchIdentity L639-662 · isAlreadyExists L664-666 · normalizeRegistryCommandPath L668-680 · validateArchiveEntries L682-688 · +6 more
-- `adapter.ts` (512)
-  ACP_REGISTRY_PROVIDER L72 · ACP_REGISTRY_DEFAULT_INSTANCE_ID L73 · AcpRegistryAdapterOptions L77-94 · registerMistralVibeAcpExtensions L119-138 · acpRegistryPromptFailure L140-154 · makeAcpRegistryRuntime L156-201 · makeAcpRegistryAdapter L207-461 · AcpRegistryAdapterDriverEnv L463-472 · AcpRegistryAdapterDriver L474-511
+- `adapter.ts` (514)
+  ACP_REGISTRY_PROVIDER L72 · ACP_REGISTRY_DEFAULT_INSTANCE_ID L73 · AcpRegistryAdapterOptions L77-94 · registerMistralVibeAcpExtensions L119-138 · acpRegistryPromptFailure L140-154 · makeAcpRegistryRuntime L156-201 · makeAcpRegistryAdapter L207-463 · AcpRegistryAdapterDriverEnv L465-474 · AcpRegistryAdapterDriver L476-513
 - `adapterContract.test.ts` (49)
 - `auth.test.ts` (455)
 - `auth.ts` (441)
@@ -34,8 +34,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isClaudeProvisionalSubagentTool L20-27 · extractClaudeSubagentUpdate L29-53
 - `copilotAcp.ts` (265) — The opt-in raw feed identifies each chunk by the preceding assistant.*_delta task call id.
   copilotClientCapabilitiesMeta L16-30 · isCopilotLostSessionError L40-50 · record L59-63 · CopilotToolIdentity L68-70 · CopilotSessionAttribution L74-78 · copilotToolIdentity L80-87 · makeCopilotSubagentRouting L89-240 · extractCopilotSubagentUpdate L242-264
-- `devinAcp.ts` (72)
-  record L6-10 · normalizeDevinSessionUpdate L12-31 · normalizeDevinToolCall L33-38 · extractDevinSubagentUpdate L40-59 · rewriteDevinSkillMentions L60-66 · devinAnswerablePermissionOptions L67-71
+- `devinAcp.ts` (70)
+  record L6-10 · normalizeDevinSessionUpdate L12-31 · normalizeDevinToolCall L33-38 · extractDevinSubagentUpdate L40-59 · rewriteDevinSkillMentions L60-64 · devinAnswerablePermissionOptions L65-69
 - `driver.test.ts` (1266)
   catalogWithInspection L52-64 · providerWithModels L66-576
 - `driver.ts` (1502)
@@ -71,4 +71,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AcpRegistrySupport.uv.fixture.sh` (23)
 
 ## packages/provider-acp-registry/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

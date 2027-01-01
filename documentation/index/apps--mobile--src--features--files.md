@@ -12,12 +12,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AttachmentFileRouteParams L40-50 · AttachmentFileScreenProps L52 · AttachmentFileScreen L54-327
 - `AudioFilePreview.tsx` (118)
   timestamp L13-16 · AudioFilePreview L18-117
-- `DelimitedFilePreview.tsx` (45) — oxlint-disable react/no-array-index-key -- Captured table cells have stable positions and may contain identica
-  DelimitedFilePreview L9-44
-- `EpubFilePreview.tsx` (81)
-  EpubFilePreview L11-80
-- `FileMarkdownPreview.tsx` (347)
-  MarkdownPreviewStyles L48-50 · useMarkdownPreviewStyles L52-88 · useMarkdownSplit L93-116 · FileMarkdownPreview L118-342 · PieceSeparator L344-346
+- `DelimitedFilePreview.tsx` (51) — oxlint-disable react/no-array-index-key -- Captured table cells have stable positions and may contain identica
+  DelimitedFilePreview L10-50
+- `EpubFilePreview.tsx` (85)
+  EpubFilePreview L15-84
+- `FileMarkdownPreview.tsx` (350)
+  MarkdownPreviewStyles L53-55 · useMarkdownPreviewStyles L57-93 · useMarkdownSplit L98-121 · FileMarkdownPreview L123-345 · PieceSeparator L347-349
 - `FilePasswordPrompt.tsx` (46)
   FilePasswordPrompt L9-45
 - `FilePreviewFeedback.tsx` (36)
@@ -25,23 +25,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `FileTreeBrowser.tsx` (330)
   cachedFileTree L26-34 · FileTreeRowHandlers L36-43 · FileTreeBrowser L112-329
 - `SourceFileSurface.tsx` (492)
-  SourceFileSurfaceProps L49-62 · SourceHighlightStatus L64 · useSourceFileModel L164-186 · SourceHighlightStatusView L188-203 · useSourceFileRefresh L205-217 · NativeSourceFileSurface L219-278 · JavaScriptSourceFileSurface L280-479 · SourceFileSurface L481-491
-- `ThreadFilesRouteScreen.tsx` (1295)
-  FilesBrowserHeader L97-122 · FileHeader L124-196 · FileViewMode L200 · firstRouteParam L202-205 · normalizeRoutePath L207-213 · normalizeRouteLine L215-221 · defaultViewMode L223-233 · FileContent L235-395 · ThreadFilesRouteScreenProps L397-402 · ThreadFileRouteScreenProps L404-411 · useThreadFilesWorkspace L413-444 · FilesUnavailable L446-474 · FilesToolbarBottomFade L476-502 · ThreadFilesTreeScreen L504-667 · ThreadFileScreen L669-1294
-- `WorkspaceFileImagePreview.tsx` (93)
-  ResolvedWorkspaceFileImagePreview L14-73 · WorkspaceFileImagePreview L75-92
+  SourceFileSurfaceProps L50-63 · SourceHighlightStatus L65 · useSourceFileModel L165-187 · SourceHighlightStatusView L189-204 · useSourceFileRefresh L206-218 · NativeSourceFileSurface L220-279 · JavaScriptSourceFileSurface L281-479 · SourceFileSurface L481-491
+- `ThreadFilesRouteScreen.tsx` (1299)
+  FilesBrowserHeader L98-123 · FileHeader L125-197 · FileViewMode L201 · firstRouteParam L203-206 · normalizeRoutePath L208-214 · normalizeRouteLine L216-222 · defaultViewMode L224-234 · FileContent L236-398 · ThreadFilesRouteScreenProps L400-405 · ThreadFileRouteScreenProps L407-414 · useThreadFilesWorkspace L416-447 · FilesUnavailable L449-477 · FilesToolbarBottomFade L479-505 · ThreadFilesTreeScreen L507-670 · ThreadFileScreen L672-1298
+- `WorkspaceFileImagePreview.tsx` (97)
+  ResolvedWorkspaceFileImagePreview L14-77 · WorkspaceFileImagePreview L79-96
 - `WorkspaceFilePreviewError.tsx` (58)
   WorkspaceFilePreviewError L11-57
-- `WorkspaceFileVideoPreview.tsx` (36)
-  WorkspaceFileVideoPreview L8-35
-- `WorkspaceFileWebPreview.test.tsx` (113)
+- `WorkspaceFileVideoPreview.tsx` (38)
+  WorkspaceFileVideoPreview L8-37
+- `WorkspaceFileWebPreview.test.tsx` (116)
   ShouldStartLoad L5 · LoadHandlers L7-11
-- `WorkspaceFileWebPreview.tsx` (180)
-  LoadHandlers L26-31 · WorkspaceFileWebPreview L38-48 · LocalHtmlPreview L50-57 · isOtherSiteWebLink L59-66 · DocumentWebPreview L68-179
-- `ZipArchiveView.test.tsx` (272)
-  setup L164-271
-- `ZipArchiveView.tsx` (1038)
-  isZipFile L89-96 · ZipArchive L98-103 · ZipFailure L111 · ZipFailureError L129-139 · errorMessage L143-145 · readArchiveBody L147-174 · openArchive L176-222 · ArchiveState L224-227 · useZipArchive L229-344 · ZipTreeRowView L346-405 · ZipArchiveHeader L407-438 · ZipArchiveProgress L440-477 · ZipArchiveFailure L479-517 · ZipArchiveList L519-618 · ZipArchiveView L620-727 · addZipEntryToDraft L729-737 · addZipEntry L739-779 · EntryContent L781-789 · ZipEntryView L791-1037
+- `WorkspaceFileWebPreview.tsx` (186)
+  LoadHandlers L26-31 · WorkspaceFileWebPreview L38-48 · LocalHtmlPreview L50-57 · isOtherSiteWebLink L59-66 · DocumentWebPreview L68-185
+- `ZipArchiveView.test.tsx` (273)
+  setup L165-272
+- `ZipArchiveView.tsx` (1050)
+  isZipFile L93-100 · ZipArchive L102-107 · ZipFailure L115 · ZipFailureError L133-143 · errorMessage L147-149 · readArchiveBody L151-178 · openArchive L180-226 · ArchiveState L228-236 · useZipArchive L238-355 · ZipTreeRowView L357-416 · ZipArchiveHeader L418-449 · ZipArchiveProgress L451-488 · ZipArchiveFailure L490-528 · ZipArchiveList L530-630 · ZipArchiveView L632-739 · addZipEntryToDraft L741-749 · addZipEntry L751-791 · EntryContent L793-801 · ZipEntryView L803-1049
 - `filePath.test.ts` (58)
 - `filePath.ts` (164)
   isWindowsAbsolutePath L13-15 · isAbsolutePath L17-19 · fileRoutePathSegments L21-24 · isWindowsPathStyle L26-28 · basename L30-33 · resolveWorkspaceFilePath L35-42 · normalizeRelativePath L44-60 · resolveFileLinkPath L62-80 · resolveMarkdownFileLinkPath L82-92 · resolveWorkspaceRelativeFilePath L94-120 · isVideoPreviewFile L122-124 · isAudioPreviewFile L126-128 · isSvgImagePreviewFile L130-132 · isMarkdownPreviewFile L134-136 · needsWorkspaceFileContents L138-153 · fileHeaderSubtitle L155-163

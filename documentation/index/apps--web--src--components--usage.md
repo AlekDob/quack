@@ -17,8 +17,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   accountInitials L57-60 · accountHue L62-68 · AccountChip L70-83 · LimitPresentations L85-87 · pickerInitials L88-96 · AccountAvatar L98-126 · AccountName L128-148 · Row L150-157 · SegmentPopover L159-284 · SegmentPayload L285 · ActiveSegmentPopover L290-343 · PoolSegment L344-362 · RedeemableSegment L364-391 · SegmentTriggers L393-570 · LegendRow L572-638 · PoolBar L640-687 · PoolWindowCard L689-743 · ExternalUsageLink L745 · ExternalUsageMessage L747-756 · ManageUsageButton L758-772 · ExternalUsageInfo L773-801 · PoolSection L803-849 · UsageLimitsPooled L851-958 · LimitNotices L960-972
 - `UsageModelDialog.tsx` (182)
   UsageChartWindow L31-38 · UsageModelDialog L40-167 · SpeedPremium L169-181
-- `UsagePage.tsx` (1544)
-  isUsageMetric L125-127 · isUsageWindowDays L129-131 · usageLoading L135-153 · selectUsageModel L159-161 · UsageModelDialogHost L163-190 · UsagePage L192-628 · UsageOverview L630-1124 · ProviderMark L1126-1141 · figureClass L1143-1145 · Metric L1147-1166 · UsageCoverageNotice L1168-1210 · UsageEnvironmentFilter L1212-1394 · UsageProviderFilter L1396-1460 · UsageSkeleton L1462-1530 · MetricSkeletons L1532-1543
+- `UsagePage.tsx` (1546)
+  isUsageMetric L126-128 · isUsageWindowDays L130-132 · usageLoading L136-154 · selectUsageModel L160-162 · UsageModelDialogHost L164-191 · UsagePage L193-630 · UsageOverview L632-1126 · ProviderMark L1128-1143 · figureClass L1145-1147 · Metric L1149-1168 · UsageCoverageNotice L1170-1212 · UsageEnvironmentFilter L1214-1396 · UsageProviderFilter L1398-1462 · UsageSkeleton L1464-1532 · MetricSkeletons L1534-1545
 - `UsagePriceOverrides.tsx` (706)
   SaveAttempt L97-107 · UsagePriceOverrides L109-705
 - `UsageProviderChart.tsx` (595)
@@ -40,5 +40,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UsagePriceTarget L5-13 · UsagePriceChange L14-16 · UsagePriceWriteResult L18-22 · writeUsagePrices L23-76
 - `usageProviders.ts` (92)
   UsageProviderPresentation L7-11 · PROVIDER_PRESENTATION L13-59 · PROVIDER_ORDER L61 · providersWithUsage L63-76 · rankProvidersByMetric L78-91
-- `usageShortcuts.ts` (42)
-  UsageMetric L6 · METRIC_OPTIONS L7-11 · WINDOW_OPTIONS L13-18 · resolveUsageShortcut L20-41
+- `usageShortcuts.ts` (63)
+  UsageMetric L7 · METRIC_OPTIONS L8-12 · WINDOW_OPTIONS L14-21 · isUsageCovered L30-38 · resolveUsageShortcut L40-62

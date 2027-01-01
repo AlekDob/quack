@@ -9,31 +9,30 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AboutSettingsPanel.browser.test.tsx` (46)
 - `AboutVersionTitle.tsx` (69) — Quack: MIT attribution to the upstream project, kept out of the i18n catalog on purpose.
   AboutVersionTitle L14-68
-- `AccessClientsSettings.tsx` (753)
-  ALL_CLIENTS_SECTION_ID L96 · useAccessClients L106-133 · AccessClientsSettings L134-288 · ClientsTable L290-384 · StickyCell L385-395 · ClientName L397-433 · AccessState L435-475 · LinkTimeLeft L476-487 · PairingLinkSharing L489-498 · LinkDetails L502-561 · ClientDetails L563-704 · PlaceRow L706-752
+- `AccessClientsSettings.tsx` (755)
+  ALL_CLIENTS_SECTION_ID L96 · useAccessClients L106-133 · AccessClientsSettings L134-288 · ClientsTable L290-384 · StickyCell L385-395 · ClientName L397-433 · AccessState L435-475 · LinkTimeLeft L476-487 · PairingLinkSharing L489-499 · LinkDetails L503-563 · ClientDetails L565-706 · PlaceRow L708-754
 - `AccessRevokeDialog.tsx` (310)
   RevokeStep L44-56 · offerApproval L70-106 · deviceRevokeRun L108-138 · RevokeEnvironment L140 · sessionRevokeRun L172-189 · otherClientsRevokeRun L190-231 · AccessRevokeDialog L232-309
 - `AccessSettingsSection.tsx` (354)
   ACCESS_SETTINGS_SECTION_ID L62 · useAccessSettingsEnvironment L88-92 · AccessSettingsSection L103-223 · SignInButton L224-231 · Permissions L233-266 · AccessSwitch L268-353
-- `AcpRegistryIcon.test.ts` (49)
 - `AcpRegistryIcon.tsx` (165)
   checkedIconBlob L20-31 · loadCachedAcpRegistryIcon L33-76 · AcpRegistryAgentIcon L100-164
 - `AcpRegistrySearchStep.tsx` (400)
   errorMessage L38-42 · applyAcpRegistryPrepareResult L46-63 · useAcpRegistrySearch L64-133 · AcpRegistrySearch L135 · AcpRegistrySearchStepProps L137-145 · AcpRegistrySearchStep L147-302 · AcpRegistryAgentRow L304-399
-- `AcpSessionManagementSection.browser.test.tsx` (306)
-  Projects L85 · renderSection L87-113 · setup L115-305
+- `AcpSessionManagementSection.browser.test.tsx` (301)
+  Projects L85 · renderSection L87-113 · setup L115-300
 - `AcpSessionManagementSection.tsx` (665)
   AcpSessionProject L40-44 · reportFailure L46-57 · parseProviderHeaders L59-87 · AcpSessionManagementProps L92-98 · AcpSessionManagementSection L100-116 · InstanceSessionManagement L118-664
 - `AddCodexAccountDialog.tsx` (191)
   AddCodexAccountDialog L26-190
 - `AddEnvironmentDialog.browser.test.tsx` (143)
   Owner L52-68 · setup L70-74 · openDialogOnSsh L79-83 · expectDefaultModeAfterReopen L85-142
-- `AddEnvironmentDialog.tsx` (731)
-  AddEnvironmentDialog L75-730
+- `AddEnvironmentDialog.tsx` (736)
+  AddEnvironmentDialog L75-735
 - `AddProviderInstanceDialog.environment.browser.test.tsx` (289)
   deferred L95-101 · button L111-117 · type L124-127 · setup L136-288
-- `AddProviderInstanceDialog.tsx` (878)
-  Choice L88-92 · Draft L101-109 · ProviderOptionGrid L124-182 · CodexAccountChoice L184-227 · AgentLinks L229-269 · AddProviderInstanceDialogProps L271-283 · AddProviderInstanceDialog L285-877
+- `AddProviderInstanceDialog.tsx` (876)
+  Choice L88-92 · Draft L101-109 · ProviderOptionGrid L124-184 · CodexAccountChoice L185-225 · AgentLinks L227-267 · AddProviderInstanceDialogProps L269-281 · AddProviderInstanceDialog L283-875
 - `AddUsageLimitSourceDialog.tsx` (242)
   UsageSourceTarget L38-49 · UsageLimitSourceDialog L50-241
 - `AdvancedSettings.tsx` (54) — False inside a collapsed fold that keeps its rows mounted, so a row can pause background work.
@@ -44,12 +43,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ArchiveAction L63 · ArchivedThreadChunk L70-100 · ArchivedThreadsPanel L102-523
 - `ArgumentRows.tsx` (121)
   ArgumentRows L17-120
-- `AuthorizedClientsSettings.browser.test.tsx` (184)
+- `AuthorizedClientsSettings.browser.test.tsx` (185)
   setup L62-68
-- `AuthorizedClientsSettings.tsx` (876)
-  useServerNowSecond L74-77 · AccessScopeSummary L79-125 · endpointRowClassName L127-132 · PairingLinkListRowProps L134-149 · PairingLinkListRow L151-501 · CreatePairingLinkProps L503-510 · CreatePairingLink L512-735 · AdvertisedEndpointListRowProps L737-744 · AdvertisedEndpointListRow L746-825 · NetworkAccessDescription L827-875
+- `AuthorizedClientsSettings.tsx` (886)
+  useServerNowSecond L74-77 · AccessScopeSummary L79-125 · endpointRowClassName L127-132 · PairingLinkListRowProps L134-150 · PairingLinkListRow L152-511 · CreatePairingLinkProps L513-520 · CreatePairingLink L522-745 · AdvertisedEndpointListRowProps L747-754 · AdvertisedEndpointListRow L756-835 · NetworkAccessDescription L837-885
 - `BackgroundActivitySettings.tsx` (499)
   BackgroundActivityProfileOption L48 · resetBackgroundActivitySettings L80-84 · backgroundActivityProfileSettings L86-94 · BackgroundActivityAdvancedDialog L96-375 · BackgroundActivitySettingsRow L377-498
+- `BoringSidebarSettings.tsx` (58)
+  BoringSidebarRow L8-33 · BoringSidebarMultilineRow L35-57
 - `BranchNamingSettings.tsx` (173)
   BranchNamingSettings L23-172
 - `BrowserImportWizard.tsx` (672)
@@ -74,11 +75,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   withVoicePanel L51-356
 - `CloudVoiceConfiguration.tsx` (510)
   useCloudRead L70-83 · CloudDestination L85-87 · ModelPicker L88-131 · OpenRouterDictationModel L132-170 · CloudVoiceConfiguration L172-509
+- `CodexCliSwitch.tsx` (116)
+  useCodexCliSwitch L25-115
 - `CodexSetupSection.logic.test.ts` (85)
 - `CodexSetupSection.logic.ts` (52) — Whether the `started` install left a usable runtime; `undefined` until settled.
   settleProviderInstall L13-31 · settleAuthorizationPage L32-44 · settleHandoffAuthorizationPage L46-51
-- `CodexSetupSection.tsx` (993)
-  CodexAction L77-84 · CodexSetupSectionProps L86-97 · CodexSetupSection L99-116 · AddManagedCodexAccountDialog L118-153 · ManagedCodexSetup L155-919 · CodexManagedRuntimeFields L921-965 · ManagedPathRow L966-992
+- `CodexSetupSection.tsx` (971)
+  CodexAction L77-84 · CodexSetupSectionProps L86-95 · CodexSetupSection L97-112 · AddManagedCodexAccountDialog L114-146 · ManagedCodexSetup L148-897 · CodexManagedRuntimeFields L899-943 · ManagedPathRow L944-970
 - `ConnectDeviceApprovalSettings.tsx` (124)
   reportFailure L19-36 · ConnectDeviceApprovalSettings L38-123
 - `ConnectionDiagnosisDetails.tsx` (244)
@@ -86,25 +89,25 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ConnectionsSettings.logic.test.ts` (55)
 - `ConnectionsSettings.logic.ts` (280)
   WslEnableBridge L24-27 · isTailscaleDetectionSkipped L28-32 · resolveTailscaleServeBaseUrl L34-48 · isWslSettingsRowVisible L50-61 · resolveLocalVersionStatusLabel L62-94 · applyWslEnableSelection L96-110 · formatAccessTimestamp L112-114 · decodeSshUriUsername L116-122 · parseManualDesktopSshTarget L124-185 · parsePairingUrlFields L187-216 · parseRemotePairingFields L218-240 · formatDesktopSshConnectionError L242-257 · isServerNetworkAccessible L258-266 · describeConnectDeviceClient L267-279
-- `ConnectionsSettings.tsx` (1770)
-  LocalVersionStatusLabel L167-177 · ConnectionsSettings L178-186 · AccessSettings L200-295 · ConnectionsSettingsContent L297-1769
+- `ConnectionsSettings.tsx` (1794)
+  LocalVersionStatusLabel L169-179 · ConnectionsSettings L180-188 · AccessSettings L202-297 · ConnectionsSettingsContent L299-1793
 - `CustomModelEditor.tsx` (377)
   CustomModelEditorProps L37-46 · CustomModelEditor L48-376
 - `DatabaseStorageNotice.tsx` (187)
   DatabaseStorageNotice L33-92 · ReclaimRow L94-186
-- `DeviceHostEditor.tsx` (331)
-  DeviceHostEditor L29-68 · DeviceHostEditorForm L70-330
+- `DeviceHostEditor.tsx` (336)
+  DeviceHostEditor L29-68 · DeviceHostEditorForm L70-335
 - `DeviceSourcesSettings.tsx` (945)
   SourceStatus L75-82 · SourceEnvironment L83-90 · SourceRow L92-104 · PopoverActionsRef L106-108 · OpenPlatformCard L109 · Editing L111-128 · hostStatus L129-160 · DeviceSourcesSettings L169-696 · SourcePlatforms L704-720 · PlatformIcon L722-870 · DeviceSourceRow L872-944
 - `DiagnosticsSettings.logic.test.ts` (33)
 - `DiagnosticsSettings.logic.ts` (34)
   formatDiagnosticsDuration L4-10 · formatProcessName L12-25 · formatShortProcessName L27-33
-- `DiagnosticsSettings.tsx` (1418)
-  RelativeTimeNoWrap L66-70 · shortenTraceId L72-75 · isStaleProcessSignalMessage L77-79 · StatBlock L81-123 · StatsGrid L125-147 · EmptyRows L149-151 · DiagnosticsTable L153-201 · TraceIdCell L203-240 · formatProcessType L242-250 · ProcessNameCell L252-298 · visibleProcessTree L300-320 · ProcessDiagnosticsTable L322-449 · ResourceHistoryProcessNameCell L458-494 · ProcessResourceHistoryChart L496-541 · ResourceHistoryWindowSelector L543-571 · ProcessResourceHistoryTable L573-689 · DiagnosticsLastChecked L691-726 · DiagnosticsRefreshButton L728-753 · DiagnosticsSettingsPanel L755-759 · DiagnosticsSettingsBody L761-1417
+- `DiagnosticsSettings.tsx` (1415)
+  RelativeTimeNoWrap L67-71 · shortenTraceId L73-76 · StatBlock L78-120 · StatsGrid L122-144 · EmptyRows L146-148 · DiagnosticsTable L150-198 · TraceIdCell L200-237 · formatProcessType L239-247 · ProcessNameCell L249-295 · visibleProcessTree L297-317 · ProcessDiagnosticsTable L319-446 · ResourceHistoryProcessNameCell L455-491 · ProcessResourceHistoryChart L493-538 · ResourceHistoryWindowSelector L540-568 · ProcessResourceHistoryTable L570-686 · DiagnosticsLastChecked L688-723 · DiagnosticsRefreshButton L725-750 · DiagnosticsSettingsPanel L752-756 · DiagnosticsSettingsBody L758-1414
 - `EasDeviceHostEditor.tsx` (385)
   AccountCheck L52-56 · EasDeviceHostEditor L58-384
-- `EnvironmentIconPicker.tsx` (101)
-  resolveEnvironmentIconPickerLock L24-38 · EnvironmentIconMenu L40-100
+- `EnvironmentIconPicker.tsx` (89)
+  EnvironmentIconMenu L27-88
 - `EnvironmentRoutesList.browser.test.tsx` (89)
   direct L28-45 · routesList L49-88
 - `EnvironmentRoutesList.tsx` (312)
@@ -114,8 +117,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `EnvironmentsMap.browser.test.tsx` (124)
 - `EnvironmentsMap.tsx` (2324)
   GT L143 · Messages L144-146 · healthDash L167-173 · healthBorder L178-185 · routeKindLabel L208-225 · routeStateLabel L227-246 · useConnectMachines L247-270 · useFleetGraph L272-361 · useFleetLayout L362-375 · LinkRequest L377-382 · BatchRequest L384-393 · CodeOnlyDrop L394-399 · EnvironmentsMap L400-585 · FleetSceneProps L587-599 · FleetCanvasProps L601-611 · FleetCanvas L613-1110 · FleetLegend L1111-1159 · connectionStateText L1160-1188 · environmentStatusText L1190-1217 · connectAvailabilityText L1219-1233 · linkSummary L1235-1239 · linkName L1240-1257 · CodeOnlyNotice L1258-1304 · actionText L1315-1338 · foldGroupLabel L1340-1353 · LinkDrag L1361-1366 · DragHint L2313-2323
-- `EnvironmentsMapDetails.tsx` (953)
-  GT L45 · accessLevel L48-50 · healthTone L51-55 · healthLabel L57-78 · AccessMeter L79-103 · HealthGlyph L105-119 · FleetDetailsProps L121-141 · FleetDetails L146-241 · Heading L243-250 · FleetSummary L252-309 · LinkButton L310-359 · StackMember L364-377 · StackDetails L378-554 · MemberButton L556-595 · LinkAnother L597-614 · Reconnect L616-635 · linksNote L637-653 · LinkList L655-683 · NodeDetails L685-840 · LinkDetails L842-952
+- `EnvironmentsMapDetails.tsx` (954)
+  GT L46 · accessLevel L49-51 · healthTone L52-56 · healthLabel L58-79 · AccessMeter L80-104 · HealthGlyph L106-120 · FleetDetailsProps L122-142 · FleetDetails L147-242 · Heading L244-251 · FleetSummary L253-310 · LinkButton L311-360 · StackMember L365-378 · StackDetails L379-555 · MemberButton L557-596 · LinkAnother L598-615 · Reconnect L617-636 · linksNote L638-654 · LinkList L656-684 · NodeDetails L686-841 · LinkDetails L843-953
 - `ExpandableText.tsx` (51)
   ExpandableText L8-50
 - `FoldedSettingsSection.browser.test.tsx` (52)
@@ -137,10 +140,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `KeybindingsSettings.logic.test.ts` (396)
 - `KeybindingsSettings.logic.ts` (784)
   compareCommands L45-56 · KeybindingSource L58 · KeybindingRow L60-73 · WhenVariableOption L75 · KeybindingCommandOption L76 · DEFAULT_WHEN_VARIABLE L94-97 · shortcutToKeybindingParts L100-109 · shortcutToKeybindingInput L111-113 · whenAstToExpression L115-127 · whenNodeRemoveLabel L129-139 · wrapWhenExpression L141-144 · parseWhenExpressionDraft L146-162 · KEYBINDING_SOURCE_LABELS L164-167 · sourceForBinding L169-186 · defaultBindingForBinding L188-227 · keybindingRowId L229-231 · conflictsWithWhen L233-238 · keybindingConflictLabels L240-263 · KeybindingGroup L265-269 · keybindingGroupFor L301-307 · groupKeybindingRows L309-323 · buildKeybindingRows L325-420 · matchesSearchQuery L421-423 · commandMatchesQuery L425-431 · shortcutSearchToken L445-448 · shortcutMatchesQuery L450-461 · filterKeybindingRows L463-503 · collectWhenIdentifiersFromNode L505-523 · isKnownWhenVariable L525-527 · unknownWhenVariables L529-533 · +7 more
-- `KeybindingsSettings.tsx` (1796)
-  KeybindingPill L115-124 · KeybindingsSearchInput L126-164 · BooleanOperator L166 · flattenWhenChildren L168-177 · buildWhenExpressionGroup L179-193 · conditionParts L195-201 · setConditionIdentifier L203-208 · setConditionNegated L210-215 · defaultWhenCondition L217-219 · defaultWhenGroup L221-227 · WarningTooltipIcon L229-257 · UnknownWhenVariableWarning L259-281 · KeybindingConflictWarning L283-298 · WhenVariableSelect L300-331 · WhenExpressionRemoveButton L333-362 · WhenExpressionNodeEditor L364-588 · WhenExpressionBuilder L590-731 · KeybindingRowDraftState L733-738 · createKeybindingRowDraft L740-747 · keybindingRowDraftReducer L749-754 · rowKeybindingTarget L756-764 · isBareEscape L765-769 · useKeybindingRowEditor L771-858 · KeybindingRowEditor L860 · KeybindingRowActions L862-869 · KeybindingRowProps L871-875 · KeybindingKeyControl L877-956 · WhenClauseControl L958-1006 · KeybindingRowMenu L1008-1063 · KeybindingSourceBadge L1065-1073 · +18 more
-- `LabsSettingsPanel.tsx` (539)
-  LabsSettingsPanel L47-69 · LabsNotice L71-97 · BoringSidebarRow L99-124 · ThreadGroupsRow L126-147 · ThreadGroupTintRow L149-170 · BoringSidebarMultilineRow L172-194 · BroadcastModeRow L196-215 · KeepRunningInTrayRow L217-258 · ThreadPopoutWindowsRow L260-281 · FoldBackgroundUpdatesRow L283-304 · GuestLinksRowWithSignIn L305-323 · GuestLinksRow L325-367 · WorkflowsRow L369-390 · WorkflowSkippedRunsRow L394-443 · BackgroundCompactionRow L445-471 · FastWorktreeCheckoutRow L472-504 · DeleteOldToolCallsRow L506-538
+- `KeybindingsSettings.tsx` (1913)
+  KeybindingPill L122-131 · KeybindingsSearchInput L133-171 · BooleanOperator L173 · flattenWhenChildren L175-184 · buildWhenExpressionGroup L186-200 · conditionParts L202-208 · setConditionIdentifier L210-215 · setConditionNegated L217-222 · defaultWhenCondition L224-226 · defaultWhenGroup L228-234 · WarningTooltipIcon L236-264 · UnknownWhenVariableWarning L266-288 · KeybindingConflictWarning L290-305 · WhenVariableSelect L307-338 · WhenExpressionRemoveButton L340-369 · WhenExpressionNodeEditor L371-600 · WhenExpressionBuilder L602-743 · KeybindingRowDraftState L745-750 · createKeybindingRowDraft L752-759 · keybindingRowDraftReducer L761-766 · rowKeybindingTarget L768-776 · isBareEscape L777-781 · useKeybindingRowEditor L783-870 · KeybindingRowEditor L872 · KeybindingRowActions L874-881 · KeybindingRowProps L883-887 · KeybindingKeyControl L889-968 · WhenClauseControl L970-1018 · KeybindingRowMenu L1020-1075 · KeybindingSourceBadge L1077-1085 · +20 more
+- `LabsSettingsPanel.tsx` (374)
+  LabsSettingsPanel L32-50 · HiddenSettingsSection L52-75 · LabsNotice L77-103 · ThreadGroupsRow L105-126 · BroadcastModeRow L128-147 · KeepRunningInTrayRow L149-190 · ThreadPopoutWindowsRow L192-213 · FoldBackgroundUpdatesRow L215-236 · GuestLinksRowWithSignIn L237-255 · GuestLinksRow L257-290 · WorkflowsRow L292-313 · BackgroundCompactionRow L315-339 · DeleteOldToolCallsRow L341-373
 - `LinkAccessPicker.tsx` (76) — What agents here may do in an environment being linked, with what that does not allow.
   LinkAccessPicker L9-75
 - `LinkEnvironmentDialog.browser.test.tsx` (196)
@@ -149,8 +152,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LinkAddressWarning L27-47 · LinkPairingWait L48-106 · LinkMachineBadge L107-122 · MachineName L124-135 · LinkMachineSelect L136-190
 - `LinkSeveralEnvironments.tsx` (443)
   LinkSeveralEnvironmentsAction L41-65 · LinkSeveralEnvironmentsDialog L66-442
-- `LinkedEnvironmentsSettings.tsx` (790)
-  LinkedEnvironmentsSettings L101-178 · LinkedEnvironmentRow L180-236 · LinkEnvironmentAction L238-260 · LinkEnvironmentPrefill L261-285 · LinkEnvironmentDialog L286-740 · peerLinkStatusText L741-759 · useForgetPeerLink L760-789
+- `LinkedEnvironmentsSettings.tsx` (804)
+  LinkedEnvironmentsSettings L107-210 · LinkedEnvironmentRow L212-268 · LinkEnvironmentAction L270-292 · LinkEnvironmentPrefill L293-317 · LinkEnvironmentDialog L318-773 · useForgetPeerLink L774-803
 - `LoadBalancingSettings.tsx` (137)
   LoadPreference L30 · loadPreferenceForWeight L32-36 · summarizeLoadPreferences L38-50 · LoadBalancingSettings L52-136
 - `LocalEnvironmentSetting.tsx` (113)
@@ -183,32 +186,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProjectActionsSettings L49-261
 - `ProjectDefaultsSettings.logic.test.ts` (91)
   provider L13-40 · present L47-62
-- `ProjectDefaultsSettings.logic.ts` (66)
-  DefaultModelSettingsPresentation L15-19 · resolveDefaultModelSettingsPresentation L21-59 · providerNote L61-65
-- `ProjectDefaultsSettings.tsx` (647)
-  isWorktreeSubmodules L50-52 · ProjectDefaultsSettings L54-582 · WorktreeSubmodulesRow L584-646
+- `ProjectDefaultsSettings.logic.ts` (64)
+  DefaultModelSettingsPresentation L16-20 · resolveDefaultModelSettingsPresentation L22-63
+- `ProjectDefaultsSettings.tsx` (648)
+  isWorktreeSubmodules L50-52 · ProjectDefaultsSettings L54-583 · WorktreeSubmodulesRow L585-647
 - `ProjectFaviconPickerDialog.tsx` (176)
   emptyMessage L26-40 · canPickExternalProjectFavicon L41-43 · ProjectFaviconPickerDialog L45-175
 - `ProjectFaviconThumbnail.tsx` (57)
   ProjectFaviconThumbnail L7-56
-- `ProjectIconPickerDialog.tsx` (539)
-  ProjectIconDraft L41-47 · initialProjectIconDraft L49-63 · projectIconFromDraft L64-72 · PickerIcon L74-77 · iconLabel L79-84 · PickerSectionLabel L86-88 · IconGrid L90-120 · LucideIconPane L122-217 · EmojiPane L219-301 · ProjectIconPicker L302-433 · ProjectIconPickerDialog L435-461 · ProjectIconPickerBody L463-538
-- `ProjectRepositoriesSettings.tsx` (396)
-  ProjectRepositoriesSettings L56-71 · CheckoutRepositories L73-261 · AddTrackedFolderDialog L263-395
+- `ProjectIconPickerDialog.tsx` (544)
+  ProjectIconDraft L41-47 · initialProjectIconDraft L49-63 · projectIconFromDraft L64-72 · PickerIcon L74-77 · iconLabel L79-84 · PickerSectionLabel L86-88 · IconGrid L90-120 · LucideIconPane L122-222 · EmojiPane L224-306 · ProjectIconPicker L307-438 · ProjectIconPickerDialog L440-466 · ProjectIconPickerBody L468-543
+- `ProjectRepositoriesSettings.tsx` (409)
+  ProjectRepositoriesSettings L57-72 · CheckoutRepositories L74-262 · AddTrackedFolderDialog L264-408
 - `ProjectSettingsPanel.browser.test.tsx` (648)
   SessionResult L32 · deferred L184-190 · setup L192-230 · projectKey L232-239 · mountPanel L241-283 · mountSettings L285-315 · grant L326-328 · rename L330-335 · expectProjectAccessDeniedToast L336-647
 - `ProjectSettingsPanel.logic.test.ts` (176)
   makeProject L14-40 · projectGroup L42-175
 - `ProjectSettingsPanel.logic.ts` (58)
   scopeProjectSettingsGroup L16-29 · projectGroupTitleNeedsUpdate L31-40 · defaultProjectIcon L42-44 · hasDefaultProjectIcon L46-57
-- `ProjectSettingsPanel.tsx` (693)
-  isGroupingSelection L64-73 · CheckoutGroupingSelect L74-139 · ProjectSettingsCategory L141 · ProjectSelection L143-148 · sameProjectSelection L150-159 · ProjectSettingsPanel L161-248 · ProjectDetail L250-692
+- `ProjectSettingsPanel.tsx` (696)
+  isGroupingSelection L64-73 · CheckoutGroupingSelect L74-139 · ProjectSettingsCategory L141 · ProjectSelection L143-148 · sameProjectSelection L150-159 · ProjectSettingsPanel L161-248 · ProjectDetail L250-695
 - `ProjectWorktreeLayoutSettings.tsx` (195)
   ProjectWorktreeLayoutSettings L30-43 · CheckoutWorktreeLayout L45-194
 - `ProjectsSettings.tsx` (164)
   ProjectsSettings L26-94 · ProjectList L96-140 · ImportProjectsSection L141-163
-- `ProviderAccentColorPicker.tsx` (245)
-  ProviderCustomColorPanel L15-107 · ProviderCustomColorPicker L109-182 · ProviderAccentColorPicker L184-244
+- `ProviderAccentColorPicker.tsx` (277)
+  ProviderCustomColorPanel L16-139 · ProviderCustomColorPicker L141-214 · ProviderAccentColorPicker L216-276
 - `ProviderAuthTerminal.tsx` (85)
   ProviderAuthTerminal L10-84
 - `ProviderAuthenticationSection.tsx` (884)
@@ -216,8 +219,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProviderEnvironmentSection.browser.test.tsx` (206)
 - `ProviderEnvironmentSection.tsx` (391)
   readProviderEnvironmentVariable L30-37 · ProviderSignInKeyRow L38-108 · EnvironmentVariableRow L110-279 · ProviderEnvironmentSectionProps L281-291 · ProviderEnvironmentSection L293-390
-- `ProviderInstanceDetail.tsx` (771)
-  ManualCommand L103-164 · useCustomModelSaves L165-188 · ProviderInstanceDetail L189-770
+- `ProviderInstanceDetail.tsx` (777)
+  ManualCommand L103-164 · useCustomModelSaves L165-188 · ProviderInstanceDetail L189-776
 - `ProviderInstanceParts.tsx` (282)
   ProjectOverrideControl L37-48 · providerInstanceView L49-78 · ProviderTitleIcon L80-102 · ProviderUpdateButton L104-134 · ProjectOverrideInheritance L136-224 · ProviderEnableControl L225-281
 - `ProviderInstanceRow.tsx` (122) — A link can open a provider whose row is scrolled out of the list. Leaves the page where it is.
@@ -228,49 +231,49 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProviderModelsSectionProps L38-58 · ProviderModelsSection L60-524 · slugRepeatsName L525-528
 - `ProviderSettingsForm.tsx` (475)
   WIDE_SETTINGS_CONTROL_CLASSNAME L34-37 · ClearFieldButton L38-63 · ProviderCommandArguments L65-120 · ProviderSettingsFormProps L122-134 · SecretSettingsControl L136-183 · ProviderSettingsSelect L185-224 · ProviderSettingsTextInput L226-270 · ProviderSettingsFieldRowProps L272-279 · ProviderSettingsFieldRow L281-428 · ProviderSettingsForm L430-474
-- `ProviderSettingsPanel.environment.browser.test.tsx` (519)
-  provider L176-199 · panel L204-221 · setup L223-518
-- `ProviderSettingsPanel.tsx` (1210)
-  confirmProviderInstanceRemoval L142-148 · modelListChanges L150-156 · configuredBinaryPath L158-163 · ProviderLastChecked L164-194 · ProviderSettingsPlaceholder L196-222 · EnvironmentUnavailablePlaceholder L224-251 · ProviderSettingsPanel L253-299 · AccessGatedProviderSettings L301-335 · EnvironmentProviderSettings L340-926 · ProviderInstanceRowActions L928-948 · ProviderInstanceEntry L953-1209
+- `ProviderSettingsPanel.environment.browser.test.tsx` (527)
+  provider L176-199 · panel L204-221 · setup L223-526
+- `ProviderSettingsPanel.tsx` (1225)
+  confirmProviderInstanceRemoval L142-148 · modelListChanges L150-156 · configuredBinaryPath L158-163 · ProviderLastChecked L164-194 · ProviderSettingsPlaceholder L196-222 · EnvironmentUnavailablePlaceholder L224-251 · ProviderSettingsPanel L253-299 · AccessGatedProviderSettings L301-335 · EnvironmentProviderSettings L340-932 · ProviderInstanceRowActions L934-954 · ProviderInstanceEntry L959-1224
 - `ProviderSetupSection.browser.test.tsx` (207)
   authState L96-106 · SectionOptions L108-113 · section L115-129 · renderSetup L131-150 · resetSetup L152-206
 - `ProviderSetupSection.tsx` (437)
   ProviderSetupSectionProps L40-57 · ProviderSetupSection L58-108 · useProviderRuntime L109-166 · ProviderMenuAction L168-175 · useProviderProgramActions L176-249 · InstallAction L251-253 · ProviderInstallationRow L254-415 · DownloadProgress L417-436
 - `ProviderWizardAuthenticationStep.tsx` (120)
   ProviderWizardAuthenticationStep L24-119
-- `PullRequestRoutingSettings.tsx` (142)
-  summarizePullRequestRouting L32-52 · PullRequestRoutingSettings L54-141
+- `PullRequestRoutingSettings.tsx` (140)
+  summarizePullRequestRouting L27-47 · PullRequestRoutingSettings L49-139
 - `QuackServerSettings.tsx` (72) — Select value for "no choice": Quack follows the primary environment.
   QuackServerSettingsRow L13-71
 - `ReadAloudKeyDialog.tsx` (314)
   ReadAloudKeyDialog L43-313
 - `ReadAloudSettingsSection.tsx` (1042)
   LocalSpeechModel L83-278 · WordTimingRow L279-391 · LocalSpeechModelLink L392-450 · LocalModelSort L452 · LocalModelEntry L453-455 · LocalSpeechModelBrowser L456-571 · DeviceSelectionLock L572-576 · ReadAloudSettingsSection L578-1041
-- `RedactedSensitiveText.tsx` (77)
-  redactedPlaceholder L9-26 · RedactedSensitiveText L28-76
-- `RenameEnvironmentDialog.tsx` (153)
-  RenameEnvironmentTarget L23-31 · RenameEnvironmentForm L32-121 · RenameEnvironmentDialog L122-152
+- `RedactedSensitiveText.tsx` (92)
+  redactedPlaceholder L9-28 · RevealControl L29-32 · RedactedSensitiveText L34-91
+- `RenameEnvironmentDialog.tsx` (178)
+  RenameEnvironmentTarget L27-35 · RenameEnvironmentForm L36-146 · RenameEnvironmentDialog L147-177
 - `ResourceTelemetryDiagnostics.logic.test.ts` (81)
 - `ResourceTelemetryDiagnostics.logic.ts` (156)
   processIdentityKey L11-13 · visibleResourceTelemetryProcesses L15-43 · shouldShowResourceMonitorRetry L45-55 · resourceHistoryBarHeight L57-64 · resourceHistoryCpuScaleMax L66-70 · formatCpuPercent L72-75 · formatDurationSeconds L77-80 · formatDurationMicros L82-88 · formatCpuTime L90-114 · formatHistoryWindowLabel L116-133 · formatSamplingStatus L135-155
-- `ResourceTelemetryDiagnostics.tsx` (1446)
-  formatRate L80-82 · formatProcessName L84-89 · categoryLabel L91-117 · categoryDotClass L119-124 · ioSemanticsLabel L126-140 · booleanStateLabel L142-150 · sourceStatusTone L152-156 · SourceStatusBadge L158-195 · LastSampleLabel L197-226 · IconStat L228-263 · AggregateCard L265-300 · MetricPair L302-313 · HealthSource L315-347 · DetailRow L349-371 · HistoryWindowSelector L373-399 · ResourceHistoryChart L401-476 · ProcessTreeName L478-523 · canSignalProcess L525-531 · ProcessActions L533-554 · ProcessTable L556-704 · HistoryProcessTable L706-815 · AttributionTable L817-885 · ResourceTelemetryDiagnostics L887-896 · ResourceTelemetryDiagnosticsBody L898-1445
+- `ResourceTelemetryDiagnostics.tsx` (1456)
+  formatRate L81-83 · formatProcessName L85-90 · categoryLabel L92-118 · categoryDotClass L120-125 · ioSemanticsLabel L127-141 · booleanStateLabel L143-151 · sourceStatusTone L153-157 · SourceStatusBadge L159-196 · LastSampleLabel L198-227 · IconStat L229-264 · AggregateCard L266-301 · MetricPair L303-314 · HealthSource L316-348 · DetailRow L350-372 · HistoryWindowSelector L374-400 · ResourceHistoryChart L402-477 · ProcessTreeName L479-524 · canSignalProcess L526-532 · ProcessActions L534-555 · ProcessTable L557-705 · HistoryProcessTable L707-816 · AttributionTable L818-886 · ResourceTelemetryDiagnostics L888-897 · ResourceTelemetryDiagnosticsBody L899-1455
 - `SaveFeedback.tsx` (90) — What a settings field's change handler returns: `true` once saved, nothing when it saves nothing.
   SaveResult L10 · SaveStatus L11 · useSaveFeedback L16-39 · SaveMark L40-89
 - `SavedEnvironmentRows.tsx` (1070)
   SavedBackendListRowProps L89-98 · savedBackendStatus L100-138 · useCopyMcpUrl L140-166 · SavedBackendListRow L168-551 · LocalEnvironmentMcpUrlRow L552-588 · CloudLinkSwitch L590-622 · T3ConnectTunnelUsage L623-678 · ConfiguredCloudLinkRow L680-985 · ConnectDeviceApprovalControl L986-989 · CloudLinkRow L991-1019 · EmptyRemoteEnvironments L1021-1040 · CloudRemoteEnvironmentRows L1042-1069
 - `ScheduledRelativeLabel.tsx` (12) — Use the label's minute tick because the compiler caches render-time Date.now() on the timestamp.
   ScheduledRelativeLabel L7-11
-- `ScheduledTasksSettings.browser.test.tsx` (406)
-  TaskList L76-77 · taskList L79-85 · setup L87-102 · secondaryEnvironment L104-111 · environment L113-200 · setupEffortTask L202-248 · fillTitleAndPrompt L250-405
-- `ScheduledTasksSettings.tsx` (2680)
-  templateDraft L272-280 · WebhookFiltersField L282-381 · Field L383-405 · deliveryOutcomeVariant L407-420 · statusVariant L429-434 · ScheduledTasksSettings L436-599 · ScheduledTaskEnvironmentList L610-757 · ScheduledTaskEnvironmentSubtitle L759-775 · ScheduledTaskEnvironmentSection L777-872 · ScheduledTaskTemplates L874-909 · ScheduledTaskRunTiles L911-932 · ScheduledTaskRowsSkeleton L936-963 · taskActionsId L965-967 · ScheduledTaskRow L969-1146 · ScheduledTaskThreadLink L1151-1179 · WebhookDeliveriesDialog L1181-1365 · DeliveryBlock L1367-1376 · WebhookEndpointField L1378-1466 · WebhookDeliveryMode L1468-1482 · ScheduledTaskEditorDialog L1484-1520 · useScheduledTaskThreadTitle L1528-1543 · ScheduledTaskDestination L1545-1687 · ScheduledTaskEditorForm L1689-2679
+- `ScheduledTasksSettings.browser.test.tsx` (493)
+  TaskList L87-88 · taskList L90-96 · setup L98-114 · secondaryEnvironment L116-123 · environment L125-193 · subscribeToTasks L194-230 · setupEffortTask L232-278 · fillTitleAndPrompt L280-492
+- `ScheduledTasksSettings.tsx` (2688)
+  templateDraft L272-280 · WebhookFiltersField L282-381 · Field L383-405 · deliveryOutcomeVariant L407-420 · statusVariant L429-434 · ScheduledTasksSettings L436-599 · ScheduledTaskEnvironmentList L610-757 · ScheduledTaskEnvironmentSubtitle L759-775 · ScheduledTaskEnvironmentSection L777-872 · ScheduledTaskTemplates L874-909 · ScheduledTaskRunTiles L911-932 · ScheduledTaskRowsSkeleton L936-963 · taskActionsId L965-967 · ScheduledTaskRow L969-1146 · ScheduledTaskThreadLink L1151-1179 · WebhookDeliveriesDialog L1181-1365 · DeliveryBlock L1367-1376 · WebhookEndpointField L1378-1466 · WebhookDeliveryMode L1468-1482 · ScheduledTaskEditorDialog L1484-1520 · useScheduledTaskThreadTitle L1528-1543 · ScheduledTaskDestination L1545-1687 · ScheduledTaskEditorForm L1689-2687
 - `ScopedSwitch.tsx` (15)
   ScopedSwitch L7-14
 - `SecretInput.browser.test.tsx` (32)
   edit L9-31
-- `SecretInput.tsx` (53) — Pass only the replacement draft as `value`.
-  SecretInputProps L8-13 · SecretInput L15-52
+- `SecretInput.tsx` (57) — Pass only the replacement draft as `value`.
+  SecretInputProps L8-15 · SecretInput L17-56
 - `SecretProviderDialog.logic.test.ts` (34)
 - `SecretProviderDialog.logic.ts` (132)
   ClassifiedSecretProvider L21-25 · classifySecretProvider L26-34 · secretProviderIdFromName L35-45 · fallbackSecretProviderId L46-51 · SecretProviderDraft L53-56 · draftFromSecretProvider L58-64 · SecretProviderTarget L66-68 · SecretProviderDraftIssues L70-72 · decodeField L74-84 · secretProviderFromDraft L85-131
@@ -300,8 +303,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SettingsPanels.logic.test.ts` (32)
 - `SettingsPanels.logic.ts` (300)
   isProjectGroupingEnabled L23-25 · projectGroupingModeFromToggle L27-33 · readLastEnabledProjectGroupingMode L37-45 · rememberEnabledProjectGroupingMode L47-52 · hasChangedBackgroundActivitySettings L54-75 · TypographySettings L77-88 · getChangedTypographySettingLabels L90-115 · BrowserDefaultSettings L117-130 · isSamePreviewViewport L132-142 · getChangedBrowserSettingLabels L144-181 · resolveBackgroundActivityProfileOption L183-203 · backgroundActivitySharedPolicySettings L205-216 · PROVIDER_HEALTH_INTERVAL_STEP_SECONDS L218 · durationToSeconds L220-222 · normalizeIntervalSeconds L224-234 · AutoSettleDaysField L235-241 · autoSettleDaysField L243-245 · syncAutoSettleDaysField L247-260 · editAutoSettleDaysField L262-267 · cancelAutoSettleDaysField L269-271 · commitAutoSettleDaysField L273-291 · failAutoSettleDaysField L293-299
-- `SettingsPanels.tsx` (2895)
-  AboutVersionSection L185-468 · useSettingsRestore L470-824 · AutoSettleDaysInput L828-877 · GeneralSettingsPanel L879-1335 · ChatSettingsPanel L1337-1669 · ToolCallVisibilityRow L1680-1723 · ScreenReaderAnnouncementsRow L1733-1785 · ScreenReaderWindowTitleRow L1787-1817 · DiffColorsSettingsRow L1819-1876 · DiffsSettingsPanel L1878-2024 · PromptSuggestionsRow L2026-2065 · CompactIdleThreadsRow L2066-2068 · ScopedCompactIdleThreadsRow L2076-2138 · ThreadsSettingsPanel L2140-2582 · AgentFeedbackRow L2600-2654 · MaintenanceSettingsPanel L2656-2797 · AboutSettingsPanel L2799-2894
+- `SettingsPanels.tsx` (2906)
+  AboutVersionSection L186-469 · useSettingsRestore L471-833 · AutoSettleDaysInput L837-886 · GeneralSettingsPanel L888-1345 · ChatSettingsPanel L1347-1679 · ToolCallVisibilityRow L1690-1733 · ScreenReaderAnnouncementsRow L1743-1795 · ScreenReaderWindowTitleRow L1797-1827 · DiffColorsSettingsRow L1829-1886 · DiffsSettingsPanel L1888-2034 · PromptSuggestionsRow L2036-2075 · CompactIdleThreadsRow L2076-2078 · ScopedCompactIdleThreadsRow L2086-2148 · ThreadsSettingsPanel L2150-2593 · AgentFeedbackRow L2611-2665 · MaintenanceSettingsPanel L2667-2808 · AboutSettingsPanel L2810-2905
 - `SettingsScopeContext.tsx` (151)
   ProjectFileMember L24-28 · useMemberProjectFiles L53-66 · useResolvedSettingsScope L68-111 · SettingsScopeProvider L123-140 · useOptionalSettingsScope L142-144 · useSettingsScope L146-150
 - `SettingsScopeNotice.tsx` (223)
@@ -310,14 +313,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SETTINGS_DEVICE_ONLY_PATHS L66-76 · SettingsScopeMenuProps L78-84 · SettingsScopeSentence L86-164 · AccessScopeSentence L165-184 · ScopeOption L186-197 · getScopeOptionValue L202-204 · findPinnedSectionBreakIndex L206-209 · ScopeOptionLabel L211-250 · ScopeMenu L252-511 · EnvironmentScopeMenu L513-600 · CheckoutScopeMenu L602-640 · ProjectScopeMenu L642-696
 - `SettingsSidebarNav.composition.browser.test.tsx` (169)
   setup L13-168
-- `SettingsSidebarNav.tsx` (575)
-  scrollResultIntoView L137-139 · SettingsSectionIcon L141-144 · SettingsSidebarNav L146-574
-- `SharedThreadsSettings.tsx` (61) — The environment's threads with a guest link that still works, each with the way to end it.
-  SharedThreadsSettings L15-60
-- `SidebarNavigationSettings.browser.test.tsx` (49)
-  withCleanHiddenEntries L10-48
-- `SidebarNavigationSettings.tsx` (92)
-  SidebarNavigationSettings L21-91
+- `SettingsSidebarNav.tsx` (592)
+  scrollResultIntoView L141-143 · SettingsSectionIcon L145-148 · SettingsSidebarNav L150-591
+- `SharedThreadsSettings.tsx` (71)
+  SharedThreadsSettings L17-70
+- `SidebarNavigationSettings.browser.test.tsx` (53)
+  withCleanHiddenEntries L10-52
+- `SidebarNavigationSettings.tsx` (95)
+  SidebarNavigationSettings L21-94
 - `SidebarRowLayoutRow.tsx` (1007)
   saveLayout L111-116 · useItemLabel L118-122 · SidebarRowLayoutRow L124-191 · SidebarRowLayoutEditor L195-442 · Lane L447-500 · DraggableChip L502-552 · useFormLabel L553-565 · ItemFormMenu L566-609 · ItemChip L610-633 · readSidebarWidth L640-651 · PreviewWidthHandle L652-697 · PreviewSidebar L698-849 · ItemFace L865-881 · RowHeightChoice L882-918 · HeightSketch L927-955 · DropTarget L961 · Drag L962 · DragGeometry L964-968 · measureGeometry L970-986 · dropTargetAt L987-1006
 - `SimlockDeviceHostEditor.tsx` (387)
@@ -336,21 +339,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   reconcileSnoozeDraft L9-22 · sortSnoozeRows L23-45 · carrySnoozeRowKeys L46-65
 - `SnoozePresetsSettings.tsx` (514)
   DurationUnit L47 · whenLabel L75-87 · splitMinutes L98-105 · nextCandidate L107-117 · sameSnoozePresets L118-125 · KindMemory L129-132 · withWhen L134-149 · SnoozePresetsRow L150-248 · SnoozePresetList L250-366 · SnoozePresetFields L368-436 · DurationFields L438-513
-- `SourceControlAccountSettings.logic.test.ts` (77)
-- `SourceControlAccountSettings.logic.ts` (181)
-  DiscoveredAccount L12 · HostAccountGroup L14-20 · groupHostAccounts L22-41 · emptyHostAccountGroup L42-46 · withSavedRuleHosts L47-60 · AccountRules L62 · nextHostAccountChoices L67-97 · nextAccountRules L98-108 · projectRepositoryOn L109-120 · accountRuleCandidates L126-146 · accountOverrides L147-159 · newOverrideAccount L160-170 · effectiveHostAccount L171-180
-- `SourceControlAccountSettings.tsx` (715)
-  RedactedLogin L43-79 · HostAccountSelect L80-128 · DefaultAccountLabel L130-145 · AccountOverrideRow L147-197 · AddAccountOverrideMenu L199-246 · SourceControlAccountSettings L248-575 · ProjectSourceControlAccountRow L576-714
-- `SourceControlAppSignInSettings.tsx` (296)
-  SignInState L27-31 · ExternalLink L38-45 · AppMark L47-60 · DeviceCode L61-82 · SourceControlAppSignInSettings L84-295
+- `SourceControlAccountSettings.tsx` (655)
+  RedactedLogin L39-75 · HostAccountSelect L76-124 · DefaultAccountLabel L126-141 · AccountOverrideRow L143-193 · AddAccountOverrideMenu L195-242 · SourceControlAccountSettings L244-553 · ProjectSourceControlAccountRow L554-654
+- `SourceControlAppSignInSettings.tsx` (299)
+  SignInState L27-31 · ExternalLink L38-45 · AppMark L47-60 · DeviceCode L61-82 · SourceControlAppSignInSettings L84-298
 - `SourceControlHostSettings.tsx` (78)
   SourceControlHostSettings L13-77
-- `SourceControlSettings.tsx` (684)
-  optionLabel L71-73 · isProviderDiscoveryItem L75-79 · isVcsNotReady L81-83 · authPresentation L85-99 · RedactedAccount L101-111 · itemStatusDot L113-122 · sourceControlItemIcon L124-132 · SourceControlItemMark L134-158 · itemSummary L160-267 · DiscoveryItemRow L269-378 · SourceControlSectionSkeleton L380-418 · EmptySourceControlDiscovery L420-458 · SourceControlSettingsPanel L460-683
+- `SourceControlSettings.tsx` (706)
+  optionLabel L74-76 · isProviderDiscoveryItem L78-82 · isVcsNotReady L84-86 · authPresentation L88-102 · RedactedAccount L104-118 · itemStatusDot L120-129 · sourceControlItemIcon L131-139 · SourceControlItemMark L141-165 · itemSummary L167-277 · DiscoveryItemRow L279-396 · SourceControlSectionSkeleton L398-436 · EmptySourceControlDiscovery L438-476 · SourceControlSettingsPanel L478-705
 - `SourceControlTokenSettings.tsx` (187)
   SourceControlTokenSettings L27-186
-- `SourceControlWritingSettings.tsx` (680)
-  SourceControlWritingSettingsSection L71-679
+- `SourceControlWritingSettings.tsx` (647)
+  SourceControlWritingSettingsSection L54-646
 - `SpeechLanguageSelect.tsx` (81)
   compareLanguageLabels L8-13 · ModelLanguages L15-18 · SpeechLanguageSelect L20-80
 - `SpeechModelComparison.tsx` (127)
@@ -359,27 +359,27 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SpeechProviderIcon L9-30
 - `StorageSettings.browser.test.tsx` (284)
   setup L104-126
-- `StorageSettings.tsx` (1054)
-  WorktreesDirectoryRow L66-125 · SaveOptions L127 · RetentionControl L129-312 · lastRunSummary L320-332 · CleanupThread L334-356 · CleanupResults L358-490 · CleanupSection L501-658 · supportsStorageCleanup L660-672 · StorageCleanupScopeNotice L673-690 · WorktreeCleanupSection L692-958 · StorageCleanupSections L959-1053
+- `StorageSettings.tsx` (1046)
+  WorktreesDirectoryRow L67-126 · SaveOptions L128 · RetentionControl L130-313 · lastRunSummary L315-327 · CleanupThread L329-351 · CleanupResults L353-485 · CleanupSection L496-654 · supportsStorageCleanup L656-668 · StorageCleanupScopeNotice L669-686 · WorktreeCleanupSection L688-950 · StorageCleanupSections L951-1045
 - `TelemetryExportSettings.browser.test.tsx` (79)
 - `TelemetryExportSettings.tsx` (334)
   SignalDescriptor L46 · SignalKey L47 · runningOverride L54-63 · EndpointCheck L65 · endpointStatus L69-102 · TelemetryExportSettings L104-117 · TelemetryExportForm L119-333
 - `TelemetrySettings.tsx` (322)
   useLocalTelemetryTier L37-45 · useHostNote L46-69 · useTelemetryLockedOffMessage L70-77 · HostList L79-97 · useFailedNames L98-111 · TelemetryChangeDialog L112-208 · TelemetrySettings L209-321
-- `TextGeneratorsSettings.tsx` (811)
-  Saved L75 · Editing L76-78 · TextGeneratorsSettings L79-202 · TextGeneratorWizard L221-553 · TextGenerationTaskPicker L554-662 · TextGeneratorModelList L663-728 · TextGeneratorModelsDialog L729-810
-- `ThemeColorPicker.tsx` (431)
-  getThemeRoleLabel L28-35 · themePickerAlphaSuffix L37-41 · normalizeThemePickerColor L43-45 · themeHexToRgb L47-50 · themeRgbToHex L52-69 · isShortHexColor L71-73 · themeRgbValue L75-82 · createFrameCommitter L83-106 · FrameCommitter L108 · ThemeColorPickerPanel L110-250 · ThemeColorPicker L252-335 · ThemeColorField L337-430
+- `TextGeneratorsSettings.tsx` (812)
+  Saved L75 · Editing L76-78 · TextGeneratorsSettings L79-202 · TextGeneratorWizard L221-553 · TextGenerationTaskPicker L554-663 · TextGeneratorModelList L664-729 · TextGeneratorModelsDialog L730-811
+- `ThemeColorPicker.tsx` (459)
+  getThemeRoleLabel L29-36 · themePickerAlphaSuffix L38-42 · normalizeThemePickerColor L44-46 · themeHexToRgb L48-51 · themeRgbToHex L53-70 · isShortHexColor L72-74 · themeRgbValue L76-83 · createFrameCommitter L84-107 · FrameCommitter L109 · ThemeColorPickerPanel L111-278 · ThemeColorPicker L280-363 · ThemeColorField L365-458
 - `ThemeCssEditor.tsx` (132)
   ThemeCssEditor L6-131
-- `ThemeEditorHost.tsx` (95)
-  useThemeDefinition L19-25 · ThemeEditorHost L27-94
-- `ThemeEditorPanel.tsx` (1408)
-  ThemeEditorColorFamily L59-64 · getThemeEditorColorFamily L258-260 · themeEditorRoleLabel L262-265 · ThemeEditorColors L267 · ThemeEditorColorsByAppearance L268 · getThemeEditorDefaults L270-272 · getThemeEditorColorsByAppearance L274-279 · isThemeEditorColor L281-283 · hasValidSimpleEditorColors L285-287 · getManagedEditorColors L289-299 · clampPanelPosition L307-319 · retireMergedTheme L324-334 · ThemeEditorPanel L336-1407
+- `ThemeEditorHost.tsx` (105)
+  useThemeDefinition L19-25 · ThemeEditorHost L27-104
+- `ThemeEditorPanel.tsx` (1215)
+  getThemeEditorColorFamily L64-66 · themeEditorRoleLabel L68-71 · ThemeEditorColors L73 · ThemeEditorColorsByAppearance L74 · getThemeEditorDefaults L76-78 · getThemeEditorColorsByAppearance L80-85 · clampPanelPosition L93-105 · retireMergedTheme L110-120 · ThemeEditorPanel L122-1214
 - `ThemeImportDialog.browser.test.tsx` (140)
   isolateThemes L25-36 · themeJsonc L38-87 · themeFile L89-95
-- `ThemeImportDialog.tsx` (599)
-  describeOversizedThemeFile L43-48 · isThemeIdTaken L50-54 · isCopyNameTaken L55-57 · escapeJsonHtml L59-71 · highlightJson L73-102 · ThemeJsonEditor L104-157 · ImportableThemeFile L159 · ThemeImportCallbacks L161-164 · ThemeImportDialog L166-230 · ThemeImportBody L232-598
+- `ThemeImportDialog.tsx` (556)
+  describeOversizedThemeFile L31-36 · isThemeIdTaken L38-40 · escapeJsonHtml L42-54 · highlightJson L56-85 · ThemeJsonEditor L87-140 · ImportableThemeFile L142 · ThemeImportCallbacks L144-147 · ThemeImportDialog L149-213 · ThemeImportBody L215-555
 - `ThemePreviewCircles.tsx` (219)
   ThemePreviewRole L26 · ThemeCardPreview L27-30 · ThemeCardDefinition L31-35 · ThemeMode L36 · ThemeCardPreviewColors L37 · STANDARD_THEME_CARDS L59-68 · previewColorsOf L70-75 · getThemeCardDefinition L77-97 · getThemePreviewStyle L99-114 · themePreviewEdgeShadow L116-120 · ThemePreviewCircle L122-150 · ThemePreviewCircles L152-218
 - `ThemeSearchSection.test.ts` (71)
@@ -390,8 +390,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   collectionVariantLabels L67-80 · downloadThemeFile L82-90 · ThemeVariantTooltip L92-104 · ThemeLibraryCard L106-463 · CustomThemeCollectionCard L465-542 · ThemeLibrary L544-1054
 - `ThemeWireframe.tsx` (129)
   ThemeWireframePane L4-106 · ThemeWireframe L108-128
-- `ThreadDetailsItemsRow.tsx` (63)
-  ThreadDetailsItemsRow L19-62
+- `ThreadDetailsItemsRow.tsx` (61)
+  ThreadDetailsItemsRow L19-60
 - `ThreadTitleInstructionsSettings.tsx` (64)
   ThreadTitleInstructionsSettings L14-63
 - `ToolsSettingsPanel.tsx` (1369)
@@ -406,15 +406,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UsageProviderSettings L29-144
 - `VoiceSettingsPanel.browser.test.tsx` (720)
   deferred L71-719
-- `VoiceSettingsPanel.tsx` (2127)
-  ModelCardProps L186-201 · ModelBadge L203-210 · ModelCard L212-372 · DictionaryEditor L374-526 · DeviceEditorLock L527-537 · ProjectDictionaryRow L538-570 · CleanupModelRow L571-708 · useVoiceModels L710-827 · VoiceModels L829 · SpeechModelMemoryRow L831-895 · SpeechEngineRows L896-1013 · SpeechModelSummaryRow L1014-1122 · AdvancedGroup L1123-1132 · SpeechModelBrowser L1134-1309 · TranscriptionTest L1311-1440 · VoiceSettingsPanel L1442-2126
-- `WorktreesSettings.tsx` (82)
-  StartFromRemoteRow L19-55 · WorktreesSettingsPanel L57-81
+- `VoiceSettingsPanel.tsx` (2132)
+  ModelCardProps L186-201 · ModelBadge L203-210 · ModelCard L212-372 · DictionaryEditor L374-526 · DeviceEditorLock L527-537 · ProjectDictionaryRow L538-570 · CleanupModelRow L571-709 · useVoiceModels L711-828 · VoiceModels L830 · SpeechModelMemoryRow L832-896 · SpeechEngineRows L897-1014 · SpeechModelSummaryRow L1015-1123 · AdvancedGroup L1124-1133 · SpeechModelBrowser L1135-1310 · TranscriptionTest L1312-1441 · VoiceSettingsPanel L1443-2131
+- `WorktreesSettings.tsx` (123)
+  StartFromRemoteRow L19-57 · FastWorktreeCheckoutRow L58-90 · WorktreesSettingsPanel L92-122
 - `accessEnvironments.ts` (25)
   accessEnvironmentsAtom L18-21 · refreshAccess L23-24
 - `browserImportWizard.logic.test.ts` (25)
 - `browserImportWizard.logic.ts` (171)
   WizardTargetProfile L9-12 · WizardTarget L14-16 · WizardTargetSelection L18-20 · initialTargetSelection L22-29 · resolveWizardTarget L31-44 · ImportOutcome L46-59 · WizardStep L61-82 · canCloseWizard L84-86 · initialWizardStep L88-96 · outcomeToStep L98-115 · refreshedSourceStep L117-120 · fullDiskAccessRecheckStep L122-125 · refreshedSourceProfileDirectory L127-135 · isRetryableReason L137-149 · formatSkippedDomains L151-170
+- `codexCliSwitchCopy.ts` (52)
+  CODEX_CLI_SWITCH L5-11 · CHATGPT_SWITCH_BACK L13-17 · codexCliSwitchPrompt L24-45 · chatGptSwitchBackPrompt L47-51
 - `colorPickers.browser.test.tsx` (62) — Synthetic pointer ids are not active pointers, so the browser would reject capture.
   renderPicker L11-20 · byLabel L22-26 · open L30-33 · press L35-61
 - `commitNumberFieldOnEnter.ts` (10) — Base UI commits on blur but not on Enter; refocus so keyboard users stay put.
@@ -437,14 +439,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `providerDriverMeta.ts` (2)
 - `providerSignInRouting.ts` (60) — Whether the server runs on this client's machine. An SSH tunnel also gives a loopback URL, but
   isLocalConnection L14-17 · readProviderAuthCallbackMode L28-33 · prefersClientCallback L34-40 · readChatGptSignInRouting L41-59
-- `scheduledTasksSettings.logic.test.ts` (280)
-  member L30-45 · group L52-73
-- `scheduledTasksSettings.logic.ts` (443)
-  weekdayShortLabel L38-40 · scheduleLabel L42-81 · matchesScheduledTaskScope L83-95 · validateScheduledTasksSearch L100-114 · ScheduleMode L116 · WorkspaceMode L117 · DraftState L119-156 · WEBHOOK_SIGNATURE_DEFAULTS L158-164 · toDateTimeLocalValue L165-168 · scheduleDraftErrors L170-212 · webhookDeliveryLabel L225-239 · scheduleFromDraft L241-312 · workspaceDraft L314-321 · taskToDraft L323-372 · unbindDraftFromThread L373-384 · changeDraftProject L385-406 · defaultScheduledTaskProjectId L407-425 · scheduledRelativeLabel L426-442
+- `scheduledTasksSettings.logic.test.ts` (296)
+  member L31-46 · group L53-74
+- `scheduledTasksSettings.logic.ts` (495)
+  weekdayShortLabel L48-50 · scheduleLabel L52-92 · matchesScheduledTaskScope L94-106 · validateScheduledTasksSearch L111-125 · ScheduleMode L127 · WorkspaceMode L128 · DraftState L130-164 · WEBHOOK_SIGNATURE_DEFAULTS L166-170 · scheduleDraftErrors L172-215 · webhookDeliveryLabel L228-242 · scheduleFromDraft L244-316 · workspaceDraft L318-325 · taskToDraft L327-376 · rebaseTaskDraft L377-424 · unbindDraftFromThread L425-436 · changeDraftProject L437-458 · defaultScheduledTaskProjectId L459-477 · scheduledRelativeLabel L478-494
 - `scopedSettings.test.ts` (944)
   environment L60-81
-- `scopedSettings.ts` (832)
-  ScopedSettingsPatch L34 · ScopedSettingsEnvironment L36-44 · isProjectScopedSettingKey L50-52 · isPlainObject L54-56 · isConnectedWithConfig L58-67 · PendingScopedWrite L68-77 · pendingScopedWritesAtom L79-82 · settlePendingScopedWrites L88-102 · applyPendingScopedWrites L104-137 · selectScopedSettingsEnvironments L138-154 · ScopedSettingsTarget L156-162 · resolveScopedSettingsTargets L164-206 · scopedSettingsTargetMember L208-218 · narrowSettingsScope L219-232 · scopedSettingsAreMixed L234-245 · ScopedSettingSource L247 · scopedSettingsSource L249-263 · ScopedServerWrite L265-271 · projectOverrideWrites L273-308 · forDestination L309-313 · planScopedSettingsPatch L315-452 · SettingField L453-455 · pickSettingField L456-464 · clearProjectOverrideField L465-496 · planScopedSettingsClear L498-524 · ProjectOverrideEntry L526-531 · overrideChangesField L532-539 · listProjectOverrides L541-560 · planProjectOverridesClear L562-597 · writeWasDropped L599-615 · +7 more
+- `scopedSettings.ts` (660)
+  ScopedSettingsPatch L37 · ScopedSettingsEnvironment L39-47 · isProjectScopedSettingKey L53-55 · isConnectedWithConfig L57-66 · PendingScopedWrite L67-76 · pendingScopedWritesAtom L78-81 · settlePendingScopedWrites L87-101 · applyPendingScopedWrites L103-136 · selectScopedSettingsEnvironments L137-153 · ScopedSettingsTarget L155-161 · resolveScopedSettingsTargets L163-205 · scopedSettingsTargetMember L207-217 · narrowSettingsScope L218-231 · ScopedSettingSource L233 · scopedSettingsSource L235-249 · ScopedServerWrite L251-257 · projectOverrideWrites L259-290 · forDestination L291-295 · planScopedSettingsPatch L297-372 · SettingField L373-375 · pickSettingField L376-384 · clearProjectOverrideField L385-416 · planScopedSettingsClear L418-444 · ProjectOverrideEntry L446-451 · overrideChangesField L452-459 · listProjectOverrides L461-480 · planProjectOverridesClear L482-517 · ScopedSettingsPlan L519 · ScopedSettingsPersistServer L521-528 · persistScopedSettingsPatch L530-548 · +3 more
 - `settingsLayout.tsx` (816)
   SettingsSearchTargetContextValue L59-63 · SettingsSearchTargetProvider L72-85 · scrollAndFocusSettingsTarget L89-164 · useSettingsSearchTargetId L166-168 · useSettingsSearchTarget L170-181 · SettingsSearchTarget L183-197 · SETTINGS_PICKER_TRIGGER_CLASSNAME L198-199 · PolicyTooltip L201-220 · SettingsSection L222-282 · SettingsUnavailableGroup L284-304 · projectOverrides L306-331 · SettingsRow L333-572 · useSettingsControlLock L573-671 · SettingsInertControl L672-705 · SettingResetButton L707-747 · SettingsLoadingNotice L748-755 · SettingsPageContainer L757-805 · scrollToSettingsTarget L807-815
 - `settingsScope.test.ts` (104)
@@ -458,9 +460,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   createSettingsRouter L27-229
 - `settingsScopeNavigation.ts` (43)
   validateSettingsRouteSearch L6-17 · retainSettingsScope L26-33 · redirectSettingsEntry L35-42
-- `settingsSearch.test.ts` (216)
-- `settingsSearch.ts` (2321)
-  SettingsPath L22-48 · SettingsSearchScope L50-56 · SettingsSearchItem L58-87 · SettingsSearchAvailability L89-106 · SETTINGS_SECTION_LABELS L108-138 · SETTINGS_NAV_LABELS L139-143 · SettingsNavGroup L145-151 · settingsNavGroups L200-202 · keybindingSearchAnchorId L204-206 · sourceControlHostSettingsSearchId L226-230 · sourceControlHostSearchItems L231-259 · SettingsSearchItemId L1835-1837 · useSettingsSubsection L2046-2052 · movedSettingsPath L2115-2124 · getSettingsSearchTargetScope L2126-2139 · AutoSettlementSearchEnvironment L2141-2145 · getThreadAutoSettlementSearchAvailability L2147-2167 · isSettingsSearchScopeAvailable L2169-2192 · searchableSetting L2194-2202 · useSearchableSetting L2203-2209 · filterAvailableSettingsSearchItems L2211-2236 · settingsForThisPlatform L2237-2249 · titleMatchRank L2251-2256 · searchSettings L2258-2301 · isAdvancedTypographyTarget L2307-2315 · revealSettingsSearchTarget L2316-2320
+- `settingsSearch.test.ts` (253)
+- `settingsSearch.ts` (2338)
+  SettingsPath L24-50 · SettingsSearchScope L52-58 · SettingsSearchItem L60-91 · SettingsSearchAvailability L93-111 · SETTINGS_SECTION_LABELS L113-143 · SETTINGS_NAV_LABELS L144-148 · SettingsNavGroup L150-156 · settingsNavGroups L205-207 · keybindingSearchAnchorId L209-211 · sourceControlHostSettingsSearchId L231-235 · sourceControlHostSearchItems L236-267 · SettingsSearchItemId L1847-1849 · useSettingsSubsection L2061-2067 · movedSettingsPath L2131-2140 · getSettingsSearchTargetScope L2142-2155 · AutoSettlementSearchEnvironment L2157-2161 · getThreadAutoSettlementSearchAvailability L2163-2183 · isSettingsSearchScopeAvailable L2185-2208 · searchableSetting L2210-2218 · useSearchableSetting L2219-2225 · filterAvailableSettingsSearchItems L2227-2253 · settingsForThisPlatform L2254-2266 · titleMatchRank L2268-2273 · searchSettings L2275-2318 · isAdvancedTypographyTarget L2324-2332 · revealSettingsSearchTarget L2333-2337
 - `settingsSectionNavigation.ts` (34) — Arrow keys move focus between settings sections without opening them.
   handleSettingsSectionKeyDown L6-33
 - `simlockDeviceHostsSettings.logic.test.ts` (62)
@@ -469,23 +471,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `speechModelBrowser.test.ts` (121)
 - `speechModelBrowser.ts` (53)
   SpeechModelSort L5 · filterSpeechModels L14-52
-- `themeEditorStore.ts` (56)
-  ThemeEditorSessionInput L10-15 · ThemeEditorSession L17-19 · ThemeEditorStore L21-25 · useThemeEditorStore L29-33 · toggleThemeEditorForTheme L35-55
+- `themeEditorStore.ts` (64)
+  ThemeEditorSessionInput L10-15 · ThemeEditorSession L17-20 · ThemeEditorStore L22-26 · useThemeEditorStore L30-41 · toggleThemeEditorForTheme L43-63
 - `themeInspector.browser.test.ts` (159)
   mount L9-16 · setRootThemeVars L18-158
 - `themeInspector.ts` (560)
   ThemePaintKind L3 · ThemePaintSnapshot L5 · ThemeElementInspection L6-9 · clearThemeInspectorAttribute L83-87 · clearThemeInspectorHighlights L89-92 · clearThemeInspectorHover L94-96 · svgElement L98-102 · spotlightRect L104-135 · showThemeInspectorHover L137-163 · renderThemeInspectorSpotlight L165-243 · refreshThemeInspectorSpotlight L245-249 · elementHasVisibleText L251-256 · getThemePaintSnapshot L258-294 · changedThemePaintKinds L296-301 · withThemeTokenProbeSession L303-314 · applyThemeTokenProbe L316-336 · applyThemeTokenProbes L338-346 · themeInspectorCandidates L348-356 · isColorUtility L365-372 · activeVariantUtilities L374-397 · themeRoleFromUtilities L399-426 · themeInspectionCandidates L428-436 · inspectThemeRoleFromUtilitiesAtElement L438-448 · highlightThemeRoleUsage L450-484 · inspectThemeRoleAtElement L486-559
-- `trackedFolders.logic.test.ts` (30)
-- `trackedFolders.logic.ts` (42) — Relative to the project folder when inside it, absolute otherwise.
-  trackedFolderDisplayPath L10-18 · resolveTrackedFolderInput L19-41
+- `trackedFolders.logic.test.ts` (37)
+- `trackedFolders.logic.ts` (55) — Relative to the project folder when inside it, absolute otherwise.
+  trackedFolderDisplayPath L11-20 · resolveTrackedFolderInput L21-54
 - `updateTrackSwitch.logic.test.ts` (64) — Like the desktop app, saving a track re-checks the feed and reports what it offers.
   fakeBridge L9-44
 - `updateTrackSwitch.logic.ts` (115) — Saves the track, then, when this app must reinstall, finds a build the database check covers.
   TrackSwitchBridge L12-17 · prepareLocalTrackSwitch L18-68 · nothingToMove L69-106 · localUpdaterStaysPut L107-114
 - `useAccessEnvironment.ts` (37) — The environments Sharing & access manages, the one `requested` resolves to, and its name.
   useAccessEnvironment L12-36
-- `useAvailableSettingsSearchItems.ts` (105)
-  useHasSecretProvidersEnvironment L22-27 · useAvailableSettingsSearchItems L29-104
+- `useAvailableSettingsSearchItems.ts` (109)
+  useHasSecretProvidersEnvironment L24-29 · useAvailableSettingsSearchItems L31-108
 - `useHostConnectionChecks.ts` (51)
   useHostConnectionChecks L16-50
 - `useNotificationMode.ts` (55) — The thread notification setting for any row that edits it. `setMode` asks for permission first

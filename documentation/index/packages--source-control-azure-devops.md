@@ -7,8 +7,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-azure-devops/src/server/
 - `AzureDevOpsCli.test.ts` (537)
-- `AzureDevOpsCli.ts` (953)
-  AZ_TIMEOUT_MS L28 · AzureDevOpsCliUnavailableError L38-49 · AzureDevOpsCliAuthenticationError L51-62 · AzureDevOpsCliRateLimitError L64-75 · AzureDevOpsPullRequestNotFoundError L77-89 · AzureDevOpsCommandFailedError L91-138 · AzureDevOpsPullRequestListDecodeError L147-161 · AzureDevOpsPullRequestDecodeError L163-177 · AzureDevOpsRepositoryDecodeError L185-199 · AzureDevOpsCliError L201-210 · AzureDevOpsCliError L211 · AzureDevOpsRepositoryCloneUrls L213-217 · AzureDevOpsCli L219-296 · normalizeChangeRequestId L297-302 · toAzureStatus L304-315 · normalizeDefaultBranch L334-337 · normalizeRepositoryCloneUrls L339-348 · parseRepositorySpecifier L350-365 · decodeAzureDevOpsJson L367-387 · primaryRemoteUrl L388-405 · scopeFromRemoteUrl L407-453 · scopeAzureCliArgs L473-494 · AzureCliInvocation L509-522 · batchSegments L547-566 · azureCliInvocation L567-591 · textOption L592-597 · make L598-950 · layer L952
+- `AzureDevOpsCli.ts` (958)
+  AZ_TIMEOUT_MS L29 · AzureDevOpsCliUnavailableError L39-50 · AzureDevOpsCliAuthenticationError L52-63 · AzureDevOpsCliRateLimitError L65-76 · AzureDevOpsPullRequestNotFoundError L78-90 · AzureDevOpsCommandFailedError L92-139 · AzureDevOpsPullRequestListDecodeError L148-162 · AzureDevOpsPullRequestDecodeError L164-178 · AzureDevOpsRepositoryDecodeError L186-200 · AzureDevOpsCliError L202-211 · AzureDevOpsCliError L212 · AzureDevOpsRepositoryCloneUrls L214-218 · AzureDevOpsCli L220-297 · normalizeChangeRequestId L298-303 · toAzureStatus L305-316 · normalizeDefaultBranch L335-338 · normalizeRepositoryCloneUrls L340-349 · parseRepositorySpecifier L351-366 · decodeAzureDevOpsJson L368-388 · primaryRemoteUrl L389-406 · scopeFromRemoteUrl L408-458 · scopeAzureCliArgs L478-499 · AzureCliInvocation L514-527 · batchSegments L552-571 · azureCliInvocation L572-596 · textOption L597-602 · make L603-955 · layer L957
 - `AzureDevOpsIssueTracker.test.ts` (593)
   answer L54-131 · cli L132-138 · tracker L140-592
 - `AzureDevOpsIssueTracker.ts` (1126) — Azure DevOps work items as an issue tracker, over `az`. Work items belong to a project, so the
@@ -48,11 +48,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   driver L25-29
 
 ## packages/source-control-azure-devops/src/shared/
-- `definition.test.ts` (235)
-- `definition.ts` (223)
-  isAzureHostname L30-43 · repositoryKeyFromRemote L44-57 · canonicalRepositoryKey L58-71 · decodeUrlPathSegment L73-79 · checkoutCommandId L81-88 · definition L92-222
+- `definition.test.ts` (244)
+- `definition.ts` (225)
+  isAzureHostname L30-43 · repositoryKeyFromRemote L44-57 · canonicalRepositoryKey L58-73 · decodeUrlPathSegment L75-81 · checkoutCommandId L83-90 · definition L94-224
 - `icon.ts` (163) — Microsoft Azure DevOps mark via selfhst/icons (CC BY 4.0): https://github.com/selfhst/icons/blob/main/svg/azur
   icon L4-162
 
 ## packages/source-control-azure-devops/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

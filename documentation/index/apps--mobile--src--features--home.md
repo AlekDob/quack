@@ -25,8 +25,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadListFilters L13-123
 - `ThreadSelectionToolbar.tsx` (152)
   ThreadSelectionToolbar L43-151
-- `ThreadUndoNotice.tsx` (187)
-  ThreadUndoNotice L34-186
+- `ThreadUndoNotice.tsx` (190)
+  ThreadUndoNotice L34-189
 - `WorkspaceConnectionTitle.tsx` (181)
   ConnectionStatus L23-26 · WorkspaceConnectionStatusProvider L36-68 · StatusFadeIn L69-105 · WorkspaceConnectionTitle L107-180
 - `fab-scroll.ts` (17)
@@ -64,14 +64,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-selection.test.ts` (90)
 - `thread-selection.ts` (76) — Quack: the thread list's Mail-style Edit mode. `visible` is the list's rows, for Select All.
   ThreadSelection L7-10 · ThreadBulkAction L12 · threadSelectionKey L14-16 · toggleThreadSelection L18-22 · allThreadsSelected L24-31 · toggleAllThreads L32-41 · syncThreadSelection L42-49 · selectedThreads L51-55 · threadAllowsBulkAction L56-67 · planThreadBulkAction L69-75
-- `thread-swipe-actions.tsx` (1093)
-  ThreadSwipeAction L74-87 · ThreadSwipeSecondaryAction L89-93 · ThreadSwipeAccessibility L94-97 · swipeActionsWidth L99-101 · fullActionStackHeight L103-109 · closingMenu L111-124 · resolveSecondaryAction L126-158 · SwipeableScrollGateProvider L164-178 · useSwipeableScrollGate L179-278 · ThreadSwipeableProps L280-305 · ThreadSwipeable L309-707 · SwipeActionSlot L709-733 · SwipeActionButton L735-967 · ThreadSwipeActions L969-1048 · ThreadLeadingSwipeAction L1050-1092
+- `thread-swipe-actions.tsx` (1131)
+  ThreadSwipeAction L73-86 · ThreadSwipeSecondaryAction L88-92 · ThreadSwipeAccessibility L93-96 · swipeActionsWidth L98-100 · fullActionStackHeight L102-108 · closingMenu L110-123 · resolveSecondaryAction L125-157 · SwipeableScrollGateProvider L163-177 · useSwipeableScrollGate L178-277 · ThreadSwipeableProps L279-306 · ThreadSwipeable L310-722 · SwipeActionSlot L724-748 · SwipeActionButton L750-982 · ThreadSwipeActions L984-1086 · ThreadLeadingSwipeAction L1088-1130
 - `thread-undo-notice.ts` (71)
   ThreadUndoClaim L4-7 · UndoNotice L9-15 · notify L22-24 · readThreadUndoNotice L26-28 · dismissThreadUndoNotice L30-40 · showThreadUndoNotice L42-61 · useThreadUndoNotice L63-70
 - `threadArchive.ts` (9)
   threadCanArchive L6-8
-- `usePendingTaskListActions.ts` (123)
-  usePendingTaskListActions L20-122
+- `usePendingTaskListActions.ts` (125)
+  usePendingTaskListActions L21-124
 - `useThreadListActions.test.ts` (855)
   makeThread L213-222
 - `useThreadListActions.ts` (1816)

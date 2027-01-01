@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/components/recentThreads/
-- `RecentThreadSwitcher.browser.test.tsx` (350)
-  threadShell L61-95 · createTestRouter L106-161 · createTestRegistry L163-197 · renderAfterVisitingThreeThreads L198-230
-- `RecentThreadSwitcher.tsx` (459)
-  SwitcherView L71-75 · Dispatch L77 · takeEvent L88-91 · createRecentThreadSwitcher L93-248 · RecentThreadSwitcher L249-266 · RecentThreadList L270-343 · RecentThreadRow L345-458
+- `RecentThreadSwitcher.browser.test.tsx` (405)
+  threadShell L66-100 · createTestRouter L111-177 · createTestRegistry L179-213 · renderAfterVisitingThreeThreads L214-246
+- `RecentThreadSwitcher.tsx` (518)
+  SwitcherView L78-82 · Dispatch L84 · takeEvent L108-111 · createRecentThreadSwitcher L113-286 · RecentThreadSwitcher L287-304 · RecentThreadList L308-381 · RecentThreadRow L383-517
 - `recentThreadSwitcher.logic.test.ts` (59)
   opened L14-58
 - `recentThreadSwitcher.logic.ts` (92)

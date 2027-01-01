@@ -7,18 +7,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-forgejo/src/server/
 - `ForgejoCheckout.test.ts` (206)
-- `ForgejoCli.ts` (967) — oxlint-disable-next-line effecttsgo/node-builtin-import -- fj storage paths use explicit Windows and POSIX lay
-  nodeErrorCode L39-54 · describeFjRequestFailure L55-65 · ForgejoCliError L70-89 · ForgejoLoginSchema L91-99 · GT_ACCOUNT_FIELDS L100 · parseGtAccounts L113-116 · parseForgejoLogins L118-125 · ForgejoKeysSchema L127-136 · forgejoKeysPaths L140-175 · ForgejoRepositoryInput L177-183 · ForgejoRepository L185-190 · ForgejoApiInput L192-196 · ForgejoCli L198-226 · NO_DEFAULT_GT_SERVER L228-234 · defaultGtLogin L235-247 · gtAccountArgs L248-252 · parseForgejoRemote L254-278 · matchForgejoLogin L280-318 · make L325-964 · layer L966
+- `ForgejoCli.ts` (970) — oxlint-disable-next-line effecttsgo/node-builtin-import -- fj storage paths use explicit Windows and POSIX lay
+  nodeErrorCode L40-55 · describeFjRequestFailure L56-66 · ForgejoCliError L71-90 · ForgejoLoginSchema L92-100 · GT_ACCOUNT_FIELDS L101 · parseGtAccounts L114-117 · parseForgejoLogins L119-126 · ForgejoKeysSchema L128-137 · forgejoKeysPaths L141-176 · ForgejoRepositoryInput L178-184 · ForgejoRepository L186-191 · ForgejoApiInput L193-197 · ForgejoCli L199-227 · NO_DEFAULT_GT_SERVER L229-235 · defaultGtLogin L236-248 · gtAccountArgs L249-253 · parseForgejoRemote L255-279 · matchForgejoLogin L281-319 · make L326-967 · layer L969
 - `ForgejoIssueTracker.test.ts` (707)
   answer L32-141 · tracker L143-169 · forgejoComment L170-181 · forge L197-706
 - `ForgejoIssueTracker.ts` (792) — Forgejo's issue tracker over `ForgejoCli.api`, which resolves the server and login from the
   parseNumber L86-93 · CommentKey L94-97 · parseCommentsCursor L99-104 · parseIssuesCursor L117-129 · reasonFor L131-151 · permissions L152-167 · make L169-791
-- `ForgejoPullRequestProvider.test.ts` (507) — Forgejo answers a `state=closed` query with merged and closed-unmerged rows alike.
-- `ForgejoPullRequestProvider.ts` (1007)
-  forgejoActionSummaryFromPullRequest L117-131 · forgejoActionSummary L132-136 · make L138-1006
-- `ForgejoSourceControlProvider.test.ts` (1862)
-- `ForgejoSourceControlProvider.ts` (747)
-  gtAuth L47-81 · discovery L83-119 · makeDiscovery L121-291 · repositoryNameFromRemoteUrl L293-300 · ForgejoPull L373 · UnfilteredPulls L379-385 · make L387-746
+- `ForgejoPullRequestProvider.test.ts` (527) — Forgejo answers a `state=closed` query with merged and closed-unmerged rows alike.
+- `ForgejoPullRequestProvider.ts` (1008)
+  forgejoActionSummaryFromPullRequest L118-132 · forgejoActionSummary L133-137 · make L139-1007
+- `ForgejoSourceControlProvider.test.ts` (1922)
+- `ForgejoSourceControlProvider.ts` (749)
+  gtAuth L47-81 · discovery L83-119 · makeDiscovery L121-291 · repositoryNameFromRemoteUrl L293-300 · ForgejoPull L373 · UnfilteredPulls L379-385 · make L387-748
 - `driver.ts` (28)
   driver L23-27
 - `forgejoChangeRequestTemplate.test.ts` (63)
@@ -27,8 +27,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `forgejoIssueJson.ts` (190) — Forgejo's issue shapes, beside the pull request ones they share users, labels and comments
   ForgejoIssue L21-37 · ForgejoIssueRepository L39-45 · ForgejoTimelineEntry L46-79 · ForgejoLinkedPull L80-87 · ForgejoIssueTemplate L89-97 · ForgejoIssueConfig L99-101 · toIsoUtc L103-105 · ISSUE_STATES L111 · forgejoIssue L113-128 · forgejoIssueComment L130-140 · forgejoIssueEvent L141-174 · forgejoIssueTemplate L175-189
 - `forgejoPullRequestJson.test.ts` (57)
-- `forgejoPullRequestJson.ts` (323)
-  ForgejoUser L17-21 · ForgejoLabel L22-27 · ForgejoRepository L28-38 · ForgejoPullRequest L45-73 · ForgejoTimelineEvent L74-79 · forgejoAutoMergeScheduled L80-89 · ForgejoComment L90-97 · ForgejoReview L98-107 · ForgejoReviewComment L108-118 · ForgejoCommit L119-133 · ForgejoStatus L134-141 · ForgejoReaction L142-145 · forgejoActor L147-153 · forgejoChangeRequest L155-183 · forgejoComment L185-199 · forgejoReview L201-219 · forgejoReviewThread L221-235 · forgejoCommit L237-255 · forgejoCheckStatus L256-270 · forgejoChecks L272-291 · FORGEJO_REACTIONS L293-302 · forgejoReactions L303-322
+- `forgejoPullRequestJson.ts` (347)
+  ForgejoUser L17-21 · ForgejoLabel L22-27 · ForgejoRepository L28-38 · ForgejoPullRequest L56-87 · ForgejoTimelineEvent L88-93 · forgejoAutoMergeScheduled L94-103 · ForgejoComment L104-111 · ForgejoReview L112-121 · ForgejoReviewComment L122-132 · ForgejoCommit L133-147 · ForgejoStatus L148-155 · ForgejoReaction L156-159 · forgejoActor L161-167 · forgejoTeamActor L169-177 · forgejoChangeRequest L179-207 · forgejoComment L209-223 · forgejoReview L225-243 · forgejoReviewThread L245-259 · forgejoCommit L261-279 · forgejoCheckStatus L280-294 · forgejoChecks L296-315 · FORGEJO_REACTIONS L317-326 · forgejoReactions L327-346
 - `forgejoPullRequests.test.ts` (51)
 - `forgejoPullRequests.ts` (83) — Forgejo marks a draft by its title; these are its default `WORK_IN_PROGRESS_PREFIXES`.
   FORGEJO_TITLE_MAX_BYTES L9 · isForgejoWipTitle L11 · addForgejoWipPrefix L13-14 · stripForgejoWipPrefix L16-17 · exceedsForgejoTitleByteLimit L19-20 · forgejoHeadBranch L36-46 · ForgejoPullRequestSchema L47-60 · toForgejoChangeRequest L61-82
@@ -37,10 +37,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-forgejo/src/shared/
 - `definition.test.ts` (113)
-- `definition.ts` (191)
-  isForgejoHost L41-48 · resolvedWebUrl L56-66 · changeRequestHost L67-79 · definition L81-190
+- `definition.ts` (192)
+  isForgejoHost L42-49 · resolvedWebUrl L57-67 · changeRequestHost L68-80 · definition L82-191
 - `icon.ts` (14) — The view box starts at -6 to move the mark 6 units in, as the published artwork's group does.
   icon L4-13
 
 ## packages/source-control-forgejo/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

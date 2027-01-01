@@ -11,8 +11,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CodexUsageHistory.ts` (162)
   CodexUsageHistoryReadError L13-20 · CodexUsageHistoryRequest L25-29 · CodexUsageHistory L31-41 · layer L161
 - `UsageLimitSources.test.ts` (885)
-- `UsageLimitSources.ts` (486)
-  UsageLimitSources L69-79 · sourceLabel L81-94 · keepLastGoodReadings L95-126 · samePlainValue L128-155 · watchedUsageLimitSettings L157-167 · missingManagementKey L169-175 · make L179-422 · layer L424-428 · hubPoolResetAt L429-451 · UsageLimitResetFallback L453-461 · layerResetFallback L463-485
+- `UsageLimitSources.ts` (520)
+  UsageLimitSources L69-79 · sourceLabel L81-94 · keepLastGoodReadings L95-126 · samePlainValue L128-155 · watchedUsageLimitSettings L157-167 · missingManagementKey L169-175 · make L179-422 · layer L424-428 · hubPoolResetAt L429-453 · hubRouteOpen L454-485 · UsageLimitResetFallback L487-495 · layerResetFallback L497-519
 - `UsageService.test.ts` (4333) — oxlint-disable effecttsgo/node-builtin-import -- the suite seeds and grows real
   claudeLine L72-91 · claudeCopy L92-102 · seedOldTranscript L146-149 · checkScanDelta L151-156 · totalOutputTokens L372-374 · makeFakeCursor L379-417 · cursorSource L419-421
 - `UsageService.ts` (2785) — oxlint-disable-next-line effecttsgo/node-builtin-import -- A synchronous digest inside the pure usage summary 
@@ -31,15 +31,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `usagePricing.test.ts` (461)
 - `usagePricing.ts` (607) — Null when unpublished; cost estimation falls back to input pricing while savings stay unknown.
   TokenRates L10-18 · SpeedRates L20-25 · ContextTier L26-31 · ModelRate L32-35 · RateTable L37 · createOverrideRateTable L39-62 · LiteLlmEntry L64 · finiteNumber L66-70 · readTokenRates L71-111 · scaleTokenRates L113-122 · fastMultiplier L124-129 · readSpeedRates L131-141 · readContextTiers L147-165 · parseRateTable L180-216 · isFirstParty L218-221 · aliasChainEnd L223-241 · correctResellerNames L242-289 · addBareNames L290-311 · sameTokenRates L313-322 · sameSpeedRates L324-330 · sameModelRate L332-345 · sameRateTable L346-356 · mergeTokenRates L357-380 · mergeSpeedRates L381-395 · mergeContextTiers L397-412 · mergeAliasRate L414-418 · promptTokens L420-424 · ratesAt L425-436 · normalizeRateKey L438-440 · bareModelName L442-447 · +12 more
-- `usageScanCache.test.ts` (478)
-  record L19-37 · position L39-47 · cacheWith L49-477
+- `usageScanCache.test.ts` (473)
+  record L19-37 · position L39-47 · cacheWith L49-472
 - `usageScanCache.ts` (648)
-  SCAN_CACHE_FILE_NAME L22-23 · LEGACY_SCAN_CACHE_FILE_NAMES_WITH_CHANGES L24-28 · LEGACY_SCAN_CACHE_FILE_NAMES L29-47 · CachedFile L51-63 · ScanCache L65 · singleSession L67-75 · shareClaudeRecords L76-113 · ownRecords L115-118 · CopyRange L120 · SerializedRecord L122-138 · SerializedFile L140-154 · SerializedCache L156-163 · InternTables L165-170 · makeInternTables L172-174 · intern L176-183 · serializeFile L185-263 · makeScanCacheWriter L264-290 · PathRange L292 · rowCount L295-302 · scanCacheBase L303-356 · isRecordArray L358-360 · decodeScanCache L362-615 · makeStateValidators L617-631 · dedupeWithinFile L632-647
+  SCAN_CACHE_FILE_NAME L22-23 · LEGACY_SCAN_CACHE_FILE_NAMES_WITH_CHANGES L24-28 · LEGACY_SCAN_CACHE_FILE_NAMES L29-47 · CachedFile L51-63 · ScanCache L65 · singleSession L67-75 · shareClaudeRecords L76-113 · ownRecords L115-118 · CopyRange L120 · SerializedRecord L122-138 · SerializedFile L140-154 · SerializedCache L156-164 · InternTables L166-171 · makeInternTables L173-175 · intern L177-184 · serializeFile L186-264 · makeScanCacheWriter L265-292 · PathRange L294 · rowCount L297-304 · scanCacheBase L305-358 · isRecordArray L360-362 · decodeScanCache L364-615 · makeStateValidators L617-631 · dedupeWithinFile L632-647
 - `usageTestFormats.ts` (24)
   TEST_FORMATS L10-19 · TEST_FORMAT_MAP L21-23
-- `usageTranscriptReader.test.ts` (441) — oxlint-disable effecttsgo/node-builtin-import -- resume coverage writes, appends
-  claudeLine L30-42 · codexMetaLine L44-50 · codexModelLine L52-58 · codexTierLine L60-66 · codexUsageLine L68-440
-- `usageTranscriptReader.ts` (654) — oxlint-disable effecttsgo/node-builtin-import -- node:fs buffer streaming over ~1.4 GB of transcripts is ~10x 
-  hashCacheDiscriminator L23-25 · TranscriptFile L27-33 · TranscriptParsePosition L34-41 · TranscriptParseResult L43-51 · GUARD_LENGTH L53 · selectUsageFields L63-73 · fnv1a L75-87 · listTranscriptFiles L88-190 · readDirectoryVolumeId L192-205 · DESKTOP_HOST_SCOPE_ENV L206-212 · onDiskNames L213-235 · physicalSourceIdOf L237-248 · readPhysicalSourceId L249-274 · guardMatches L276-293 · ZstdFrame L299-309 · readZstdFrames L310-359 · readZstdFrame L360-378 · decodeZstdChunks L379-396 · readChunks L397-405 · underscoreWords L418-428 · exactLineGate L430-443 · transcriptLineGate L444-468 · CompiledFormatHelpers L470-475 · formatHelpersFor L479-496 · readTranscriptRecords L497-653
+- `usageTranscriptReader.test.ts` (473) — oxlint-disable effecttsgo/node-builtin-import -- resume coverage writes, appends
+  claudeLine L30-42 · codexMetaLine L44-50 · codexModelLine L52-58 · codexTierLine L60-66 · codexUsageLine L68-472
+- `usageTranscriptReader.ts` (693) — oxlint-disable effecttsgo/node-builtin-import -- node:fs buffer streaming over ~1.4 GB of transcripts is ~10x 
+  hashCacheDiscriminator L23-25 · TranscriptFile L27-33 · TranscriptParsePosition L34-41 · TranscriptParseResult L43-51 · GUARD_LENGTH L53 · selectUsageFields L63-73 · fnv1a L75-87 · listTranscriptFiles L88-190 · readDirectoryVolumeId L192-205 · DESKTOP_HOST_SCOPE_ENV L206-212 · onDiskNames L213-235 · physicalSourceIdOf L237-248 · readPhysicalSourceId L249-274 · guardMatches L276-293 · ZstdFrame L301-310 · skipEmptyZstdBlocks L311-336 · readZstdFrames L337-398 · readZstdFrame L399-417 · decodeZstdChunks L418-435 · readChunks L436-444 · underscoreWords L457-467 · exactLineGate L469-482 · transcriptLineGate L483-507 · CompiledFormatHelpers L509-514 · formatHelpersFor L518-535 · readTranscriptRecords L536-692
 - `usageTranscriptStreaming.test.ts` (212) — oxlint-disable effecttsgo/node-builtin-import -- exercise the real byte reader.
   scan L99-211

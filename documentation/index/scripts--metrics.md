@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## scripts/metrics/core/
 - `fixture.ts` (59) — The weight client-metrics and mobile-metrics seed: a branch changing many files, and its pull
   DIFF_FILES L6 · sourceFile L8-17 · pullRequestDetail L19-58
-- `forge.ts` (748) — A fake GitHub Enterprise host for the server-metrics soak: the GitHub API the server polls for a
-  ForgeRequest L40-47 · Failure L67-69 · FakePullRequest L71-75 · FakePullRequestFile L77-85 · FakePullRequestDetail L86-93 · serveFakeGitHub L94-745 · FakeGitHub L747
+- `forge.ts` (749) — A fake GitHub Enterprise host for the server-metrics soak: the GitHub API the server polls for a
+  ForgeRequest L40-47 · Failure L67-69 · FakePullRequest L71-75 · FakePullRequestFile L77-85 · FakePullRequestDetail L86-93 · serveFakeGitHub L94-746 · FakeGitHub L748
 - `report.ts` (312) — The pure half the benchmarks share: summary statistics, how two series of runs compare, the
   round L5 · percentile L10-16 · median L17-24 · slope L25-34 · bootstrapMedianDifference L42-62 · Count L64-66 · topCounts L67-76 · MachineState L78-84 · MachineState L85-87 · competingBetween L88-99 · HEAVY_LOAD_PER_CPU L100 · HEAVY_OTHER_CPU_SHARE L101-103 · loadWarnings L104-129 · describeFailure L130-148 · Floors L149-155 · Floors L156-158 · SOAK_LEAK L159-161 · floorFor L162-179 · cell L181-188 · compareSeries L189-244 · NOISY_SHARE L252-258 · noiseOfSeries L259-311
 - `run.ts` (254) — The effectful half the benchmarks share: alternating A/B rounds, the machine watcher that

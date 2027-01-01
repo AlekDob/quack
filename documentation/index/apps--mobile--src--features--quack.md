@@ -11,6 +11,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `QuackSkeleton.tsx` (19) — Rows the shape of the list on its way. Still, not pulsing: a repainting animation would keep
   QuackSkeleton L7-18
 
+## apps/mobile/src/features/quack/effort/
+- `EffortScrub.tsx` (125)
+  ActiveScrub L14-22 · useEffortScrub L23-76 · EffortScrub L78 · EffortScrubArea L80-91 · EffortScrubBubble L92-124
+- `effortLevels.test.ts` (56)
+- `effortLevels.ts` (54) — Finger travel per level. Small because the model pill sits near the right screen edge.
+  EFFORT_STEP_PX L14-16 · resolveEffortLevels L17-46 · EffortLevels L48-50 · effortIndexAt L51-53
+
 ## apps/mobile/src/features/quack/notes/
 - `QuackNotes.tsx` (90) — Quack's Notes: the environment's own Notes page in a WebView, so the phone gets the same
   QuackNotes L17-21 · NotesLoader L23-49 · NotesWebView L51-77 · NotesError L79-89

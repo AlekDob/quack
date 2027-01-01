@@ -6,18 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/desktop/src/wsl/
-- `DesktopWslBackend.test.ts` (218)
+- `DesktopWslBackend.test.ts` (219)
   makeStubInstance L20-35
 - `DesktopWslBackend.ts` (222)
   WSL_INSTANCE_ID_PREFIX L18 · DesktopWslBackend L22-31 · layer L59-221
-- `DesktopWslEnvironment.test.ts` (552) — oxlint-disable effecttsgo/node-builtin-import -- the executed suite runs the generated install script through 
-- `DesktopWslEnvironment.ts` (1464)
-  EnsureWslNodePtyOptions L39-42 · WslRuntimeArchive L44-48 · WslRuntimeFailure L50-54 · PrepareWslRuntimeResult L56-61 · EnsureWslNodePtyResult L63-75 · ProbeWslRuntimeResult L77-83 · DesktopWslDistroListError L85-92 · DesktopWslEnvironment L96-133 · ShellResult L152-157 · WSL_RUNTIME_CURRENT_LINK L278 · buildWslRuntimeInstallScript L288-396 · buildWslRuntimePruneScript L399-447 · parseWslRuntimeRoot L457-458 · buildWslRuntimeProbeScript L505-506 · ToolchainReport L528-531 · parseResolvedPath L569-577 · WslRuntimeInstallOutcome L814 · windowsToWslPathImpl L1041-1070 · KoffiModule L1158 · WslServiceRegistryReader L1160 · makeWslServiceRegistryReader L1162-1206 · WslServiceRegistry L1207-1210 · makeIsAvailable L1259-1284 · DesktopWslEnvironmentTestStub L1286-1311 · layerTest L1313-1376 · layer L1378-1463
+- `DesktopWslEnvironment.test.ts` (566) — oxlint-disable effecttsgo/node-builtin-import -- the executed suite runs the generated install script through 
+- `DesktopWslEnvironment.ts` (1467)
+  EnsureWslNodePtyOptions L39-42 · WslRuntimeArchive L44-48 · WslRuntimeFailure L50-54 · PrepareWslRuntimeResult L56-61 · EnsureWslNodePtyResult L63-75 · ProbeWslRuntimeResult L77-83 · DesktopWslDistroListError L85-92 · DesktopWslEnvironment L96-133 · ShellResult L152-157 · WSL_RUNTIME_CURRENT_LINK L278 · buildWslRuntimeInstallScript L288-396 · buildWslRuntimePruneScript L399-447 · parseWslRuntimeRoot L457-458 · EXPAND_T3_HOME_LINE L470-471 · buildWslRuntimeProbeScript L508-509 · ToolchainReport L531-534 · parseResolvedPath L572-580 · WslRuntimeInstallOutcome L817 · windowsToWslPathImpl L1044-1073 · KoffiModule L1161 · WslServiceRegistryReader L1163 · makeWslServiceRegistryReader L1165-1209 · WslServiceRegistry L1210-1213 · makeIsAvailable L1262-1287 · DesktopWslEnvironmentTestStub L1289-1314 · layerTest L1316-1379 · layer L1381-1466
 - `DesktopWslServerTree.test.ts` (141) — Electron's asar-aware fs accepts a plain server.asar directory under Node for extraction checks.
 - `DesktopWslServerTree.ts` (222) — WSL's plain Node cannot read server.asar. Electron's patched fs also reads its unpacked native siblings.
   WslServerTreeResult L14-16 · DesktopWslServerTreeExtractError L25-35 · DesktopWslServerTree L37-43 · CopyTreeEntry L65-69 · make L100-202 · layer L204 · DesktopWslServerTreeTestStub L206-209 · layerTest L211-221
-- `wslCliCommand.ts` (157)
-  WslCliCommandAction L4 · WslCliCommandReport L6-12 · buildWslCliCommandScript L37-136 · parseWslCliCommandReport L138-156
+- `wslCliCommand.ts` (158)
+  WslCliCommandAction L4 · WslCliCommandReport L6-12 · buildWslCliCommandScript L38-137 · parseWslCliCommandReport L139-157
 - `wslPathParsing.test.ts` (55)
   makeUtf16LeBuffer L5-54
 - `wslPathParsing.ts` (124) — Literal spaces only; \s would accept controls and corrupt UNC distro paths.

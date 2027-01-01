@@ -16,9 +16,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/provider-muse/src/server/
 - `MuseUsageHome.ts` (198)
   MuseUsageHome L29-39 · layer L197
-- `adapter.test.ts` (1270)
-- `adapter.ts` (2519)
-  MuseAdapterOptions L109-124 · ActiveTurn L129-148 · MuseRetryRow L150-157 · PendingRequest L159-170 · ChildContext L171-179 · makeMuseAdapter L203-2518
+- `adapter.test.ts` (1323)
+- `adapter.ts` (2551)
+  MuseAdapterOptions L110-125 · ActiveTurn L130-149 · MuseRetryRow L151-158 · PendingRequest L160-171 · ChildContext L172-180 · makeMuseAdapter L204-2550
 - `adapterContract.test.ts` (149)
 - `capabilities.ts` (108)
   makeMuseEnvironment L3-14 · MuseProviderCapabilities L16-107
@@ -59,4 +59,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   museUsageToLimits L10-34 · isMuseUsageLimitFailure L35-37 · museUsageLimitResetAt L43-63
 
 ## packages/provider-muse/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

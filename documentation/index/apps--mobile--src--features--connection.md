@@ -12,29 +12,29 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectDeviceApprovalCoordinator L36-68 · NewDeviceNotice L70-76 · NewConnectDeviceWatcher L190-238 · ApprovalAnswer L239 · QueuedApprovalPrompt L241-246 · reviewWaitingConnectDevice L327-341 · EnvironmentApprovalWatcher L343-382
 - `ConnectionDiagnosisDetails.tsx` (113)
   useConnectionDiagnosis L27-52 · ConnectionDiagnosisDetails L54-112
-- `ConnectionEnvironmentRow.tsx` (357)
-  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-356
+- `ConnectionEnvironmentRow.tsx` (351)
+  connectionStatusLabel L31-49 · ConnectionEnvironmentRow L51-350
 - `ConnectionFormField.tsx` (29)
   ConnectionFormFieldProps L6-9 · ConnectionFormField L11-28
 - `ConnectionStatusDot.tsx` (88)
   ConnectionStatusDotState L7 · statusDotTone L9-42 · ConnectionStatusDot L44-87
 - `ConnectionTraceId.tsx` (54)
   ConnectionTraceId L6-53
-- `ConnectionsNewRouteScreen.test.tsx` (171) — The app-wide error slot other features (composer sends, branch refreshes) write to.
-- `ConnectionsNewRouteScreen.tsx` (494)
-  ConnectionsNewRouteParams L44-51 · ConnectionsNewRouteScreen L53-71 · PairingFormProps L73-77 · CloudPairingForm L79-87 · PairingForm L89-335 · PairingScanCard L342-442 · T3ConnectSection L444-465 · PairingInputRow L467-493
-- `ConnectionsRouteScreen.tsx` (143)
-  ConnectionsRouteScreen L18-142
+- `ConnectionsNewRouteScreen.test.tsx` (175) — The app-wide error slot other features (composer sends, branch refreshes) write to.
+- `ConnectionsNewRouteScreen.tsx` (506)
+  ConnectionsNewRouteParams L44-51 · ConnectionsNewRouteScreen L53-71 · PairingFormProps L73-77 · CloudPairingForm L79-87 · PairingForm L89-347 · PairingScanCard L354-454 · T3ConnectSection L456-477 · PairingInputRow L479-505
+- `ConnectionsRouteScreen.tsx` (141)
+  ConnectionsRouteScreen L17-140
 - `EnvironmentConnectionNotice.tsx` (151)
   noticeTitle L16-40 · ConnectionNoticeResource L42 · noticeDetail L66-94 · EnvironmentConnectionNotice L96-150
 - `LinkSeveralEnvironments.tsx` (341)
   LinkSeveralEnvironmentsAction L41-68 · LinkSeveralSheet L69-340
-- `LinkedEnvironmentsSection.tsx` (107)
-  LinkedEnvironmentsSection L19-106
-- `LocalEnvironmentList.tsx` (74)
-  EnvironmentRowProps L10 · LocalEnvironmentList L12-73
-- `PullRequestRoutingSettings.tsx` (120)
-  PullRequestRoutingSettings L44-119
+- `LinkedEnvironmentsList.tsx` (244)
+  ListItem L40-45 · LinkedEnvironmentsList L46-243
+- `LocalEnvironmentList.tsx` (68)
+  EnvironmentRowProps L10 · LocalEnvironmentList L12-67
+- `PullRequestRoutingSettings.tsx` (74)
+  PullRequestRoutingSettings L19-73
 - `WelcomeRouteScreen.tsx` (241)
   WelcomeRouteScreen L41-166 · WelcomeAfterSignOut L181-240
 - `connectDeviceApproval.test.ts` (80)

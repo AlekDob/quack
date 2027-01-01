@@ -118,8 +118,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WorkspaceTabsContext L25-35 · useWorkspaceTabControls L39-43 · useWorkspaceTabsSelector L44-53 · useWorkspaceTabs L54-58 · MobilePreferencesResult L60-62 · resolveWorkspaceTabsSelection L63-81 · createWorkspaceTabsModel L82-103 · WorkspaceTabsProvider L105-134
 - `WorkspaceThreadSidebar.tsx` (115)
   Route L22 · selectedThreadKey L24-47 · WorkspaceThreadSidebar L48-114
-- `WorkspaceToolbar.tsx` (267)
-  WorkspaceToolbar L35-266
+- `WorkspaceToolbar.tsx` (277)
+  WorkspaceToolbar L36-276
 - `android-workspace-navigation-colors.ts` (57) — A dark page swallows the native shadow, so the fill alone has to lift the pill off the page
   floatingContainerColor L11-20 · androidWorkspaceNavigationColors L22-56
 - `android-workspace-tabs.ts` (39) — Settings joins the two list tabs as a top-level Android destination.
@@ -147,8 +147,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useWorkspaceCompose L6-12
 - `workspace-detail-selection.test.ts` (162)
   State L39 · RouterAction L40 · apply L49-54 · select L56-62 · push L64-66
-- `workspace-detail-selection.ts` (142) — A page the workspace's detail column shows on its own: what a list row selects.
-  RootParams L11-13 · WorkspaceDetail L14-19 · WorkspaceDetailSheet L20-23 · SelectWorkspaceDetailAction L27-35 · selectWorkspaceDetail L36-41 · RouteLike L49 · showsDetail L51-59 · setNativelyPoppingWorkspaceRoute L62-70 · workspaceDetailState L71-95 · pushOntoShownDetail L96-112 · workspaceDetailRouter L113-131 · workspaceDetailLinkAction L132-141
+- `workspace-detail-selection.ts` (138) — A page the workspace's detail column shows on its own: what a list row selects.
+  RootParams L12-14 · WorkspaceDetail L15-20 · WorkspaceDetailSheet L21-24 · SelectWorkspaceDetailAction L28-36 · selectWorkspaceDetail L37-42 · RouteLike L44 · showsDetail L46-55 · setNativelyPoppingWorkspaceRoute L58-66 · workspaceDetailState L67-91 · pushOntoShownDetail L92-108 · workspaceDetailRouter L109-127 · workspaceDetailLinkAction L128-137
 - `workspace-list-header-items.ts` (75)
   NativeHeaderMenuItems L11 · NativeHeaderIcon L12 · sfSymbolIcon L14-16 · toNativeHeaderMenuItems L18-37 · createWorkspaceListHeaderItems L38-74
 - `workspace-list-insets.ts` (10) — How far an empty workspace list keeps its message below a glass bar and its search.
@@ -157,8 +157,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `workspace-selection-store.ts` (220)
   save L44-56 · withoutRouteKeys L57-76 · hydrateWorkspaceSelections L77-89 · currentWorkspaceSelections L91-98 · recordWorkspaceSelections L99-110 · sameThread L112-119 · markWorkspaceThreadReopened L120-130 · workspaceThreadReopening L131-135 · environmentRemoved L137-147 · workspaceSelectionCheck L148-166 · forgetWorkspaceThread L167-173 · workspaceHasColumns L174-185 · settingsLinkPage L186-194 · launchWorkspaceURL L195-212 · firstWorkspaceDetailOpen L213-219
 - `workspace-tab-navigation.test.ts` (176)
-- `workspace-tab-navigation.ts` (348)
-  RouteLike L9-13 · ThreadSelection L14 · PullRequestSelection L15 · IssueSelection L16-18 · DEFAULT_SETTINGS_PAGE L19 · workspaceTabColumns L21-30 · rememberedSettingsPage L35-46 · rememberedThreadReopens L47-52 · showsThread L54-65 · threadReopenedByTab L66-79 · threadHasPageOpened L80-86 · WorkspaceSelectionCheck L87-91 · stringParam L93-96 · pullRequestSelection L98-117 · samePullRequest L119-130 · issueSelection L134-146 · sameIssue L148-159 · workspaceSelectionsIn L160-209 · identityOf L211-216 · keyed L221-227 · keyedPage L228-232 · detailRoute L234-292 · workspaceTabNavigationState L293-332 · workspaceTabPage L333-347
+- `workspace-tab-navigation.ts` (331)
+  RouteLike L10-14 · ThreadSelection L15 · PullRequestSelection L16 · IssueSelection L17-19 · DEFAULT_SETTINGS_PAGE L20 · workspaceTabColumns L22-31 · rememberedSettingsPage L36-47 · rememberedThreadReopens L48-53 · showsThread L55-66 · threadReopenedByTab L67-80 · threadHasPageOpened L81-87 · WorkspaceSelectionCheck L88-92 · stringParam L94-97 · pullRequestSelection L99-118 · issueSelection L122-139 · workspaceSelectionsIn L140-192 · identityOf L194-199 · keyed L204-210 · keyedPage L211-215 · detailRoute L217-275 · workspaceTabNavigationState L276-315 · workspaceTabPage L316-330
 - `workspace-tabs-state.test.ts` (375)
   flattenStyle L72-219 · setup L221-246 · selected L248-252 · pressBack L253-374
 - `workspace-tabs-state.ts` (190)

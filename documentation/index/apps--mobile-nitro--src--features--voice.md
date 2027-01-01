@@ -18,5 +18,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   VoiceGrant L14 · readVoiceGrant L17-28 · writeVoiceGrant L30-45
 - `voiceInputPresentation.ts` (94)
   VoiceComposerPresentation L6-13 · formatVoiceElapsed L15-18 · resolveVoiceComposerPresentation L20-77 · resolvePendingVoiceSend L78-93
-- `voiceSession.ts` (543)
-  deviceMicrophoneOrder L45-51 · normalizeDecibels L52-59 · prepareAppleLocale L60-81 · VoiceInputTarget L127-133 · VoiceInputSnapshot L135-145 · capturesAudio L158-160 · canStartVoice L167-174 · GlobalVoiceSession L175-451 · globalVoiceSession L453-456 · probeLocalSpeech L462-476 · subscribeLocalSpeech L480-495 · isLocalAppleSpeechAvailable L497-510 · useLocalSpeechAvailable L512-518 · useGlobalVoiceInput L520-542
+- `voiceSession.ts` (550)
+  deviceMicrophoneOrder L50-56 · normalizeDecibels L57-64 · prepareAppleLocale L65-86 · VoiceInputTarget L132-138 · VoiceInputSnapshot L140-150 · capturesAudio L163-165 · canStartVoice L172-179 · GlobalVoiceSession L180-456 · globalVoiceSession L458-461 · probeLocalSpeech L467-481 · subscribeLocalSpeech L485-500 · isLocalAppleSpeechAvailable L502-515 · useLocalSpeechAvailable L517-523 · useGlobalVoiceInput L525-549

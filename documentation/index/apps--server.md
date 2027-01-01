@@ -8,4 +8,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/
 - `README.md` (4) — Server
 - `graphql.config.ts` (10) — `schema/expo.graphql` is api.expo.dev's schema, read by introspection
-- `vite.config.ts` (237) — oxlint-disable-next-line effecttsgo/node-builtin-import -- tsdown embeds the server assets and Pi extension as
+- `vite.config.ts` (244) — oxlint-disable-next-line effecttsgo/node-builtin-import -- tsdown embeds the server assets and Pi extension as

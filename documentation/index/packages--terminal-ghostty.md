@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/terminal-ghostty/src/
-- `README.md` (26) — Ghostty web terminal
+- `README.md` (12) — Ghostty web terminal
 - `assets.d.ts` (11) — Vite asset imports; the consuming app's bundler resolves them to URLs.
 - `core.ts` (1819) — Match Ghostty's default scrollback-limit.
   GHOSTTY_CELL_WIDE L122-127 · GhosttyColor L129-133 · GhosttyTheme L135-141 · GhosttyCell L143-157 · GhosttyRow L159-164 · GhosttySnapshot L166-179 · GhosttySelectionRange L181-190 · GhosttyScrollbar L192-196 · GhosttyPointInput L198-202 · GhosttyMouseInput L204-225 · CellReader L239-247 · GhosttyMouseReport L248-251 · mouseReport L258-266 · encoderAxis L267-293 · blend L295-302 · sameColor L304-308 · ghosttyCellText L309-326 · nextSynchronizedBoundary L327-341 · GhosttyTerminalCore L343-1814 · ghosttyColorsEqual L1816-1818

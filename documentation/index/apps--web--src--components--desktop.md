@@ -14,13 +14,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   routeThreadRef L60-72 · threadShowingBrowser L73-84 · DesktopWebLinkCoordinator L86-285
 - `RunningThreadKeepAlive.tsx` (9)
   RunningThreadKeepAlive L5-8
-- `SnapShotCoordinator.browser.test.ts` (466)
-  setup L69-465
-- `SnapShotCoordinator.tsx` (631)
-  CaptureTarget L61 · CaptureFailure L62 · isSameCaptureTarget L64-67 · resolveExistingSnapShotTarget L69-90 · resolveSnapShotAttachmentTarget L91-100 · beginSnapShotAnimationWhenReady L104-118 · dismissFailedSnapShot L120-134 · resolveSnapShotTargetOnce L136-146 · resolveSnapShotDeliveryTarget L148-161 · afterNextPaint L163-173 · deliverSnapShot L175-187 · deliverSnapShotAddition L189-267 · useSnapShotCaptureState L269-294 · Active L296-581 · useRememberLastUsedProject L583-612 · SnapShotCoordinator L613-630
+- `SnapShotCoordinator.browser.test.ts` (555)
+  setup L74-554
+- `SnapShotCoordinator.tsx` (647)
+  CaptureTarget L62 · CaptureFailure L63 · isSameCaptureTarget L65-68 · resolveExistingSnapShotTarget L70-91 · resolveSnapShotAttachmentTarget L92-101 · beginSnapShotAnimationWhenReady L105-119 · dismissFailedSnapShot L121-135 · resolveSnapShotTargetOnce L137-147 · resolveSnapShotDeliveryTarget L149-162 · afterNextPaint L164-174 · deliverSnapShot L176-188 · deliverSnapShotAddition L190-268 · useSnapShotCaptureState L270-295 · Active L297-597 · useRememberLastUsedProject L599-628 · SnapShotCoordinator L629-646
 - `SnapShotShortcutKeys.tsx` (27)
   SnapShotShortcutKeys L5-26
 - `SshPasswordPromptDialog.browser.test.tsx` (60)
   stubPromptBridge L7-59
-- `SshPasswordPromptDialog.tsx` (242)
-  describeSshTarget L24-26 · formatRemainingSeconds L28-30 · getPromptErrorMessage L32-37 · setPromptQueue L42-50 · startSshPasswordPromptQueue L51-63 · subscribePromptQueue L65-70 · removeSshPasswordPrompt L74-77 · SshPasswordPromptDialog L79-88 · ActiveSshPasswordPrompt L90-241
+- `SshPasswordPromptDialog.tsx` (249)
+  describeSshTarget L24-26 · formatRemainingSeconds L28-30 · getPromptErrorMessage L32-37 · setPromptQueue L42-50 · startSshPasswordPromptQueue L51-63 · subscribePromptQueue L65-70 · removeSshPasswordPrompt L74-77 · SshPasswordPromptDialog L79-88 · ActiveSshPasswordPrompt L90-248

@@ -7,7 +7,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/issue-tracker-linear/
 - `graphql.config.ts` (22) — `schema/linear.graphql` is the public schema Linear publishes with its SDK
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)
 
 ## packages/issue-tracker-linear/schema/
 - `linear.graphql.ts` (5434) — large file, probably generated

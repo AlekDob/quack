@@ -20,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestDescription L28-158
 - `PullRequestDiscussionScreen.tsx` (356)
   PullRequestDiscussionScreen L45-54 · Discussion L56-355
-- `PullRequestEditScreen.tsx` (214)
-  PullRequestEditParams L22-32 · PullRequestEditScreen L34-213
+- `PullRequestEditScreen.tsx` (215)
+  PullRequestEditParams L23-33 · PullRequestEditScreen L35-214
 - `PullRequestEntryRow.tsx` (18)
   PullRequestEntryRow L4-17
 - `PullRequestFiles.tsx` (617)
@@ -48,16 +48,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PullRequestMergeControls L44-417
 - `PullRequestOverviewLoading.tsx` (121)
   PullRequestOverviewLoading L13-120
-- `PullRequestPresentation.tsx` (102)
-  PullRequestReadStatus L15-41 · PullRequestConflictBadge L43-54 · PullRequestAvatar L56-79 · PullRequestDiffStats L81-101
+- `PullRequestPresentation.tsx` (110)
+  PullRequestReadStatus L16-42 · PullRequestConflictBadge L44-55 · PullRequestAvatar L57-80 · PullRequestDiffStats L82-109
 - `PullRequestReactions.tsx` (208)
   ReactionPills L35-105 · usePullRequestReact L107-124 · PullRequestReactions L125-143 · PullRequestCommentFooter L145-207
 - `PullRequestReviewSheet.tsx` (307)
   useActionSubmission L28-60 · PullRequestReviewSheet L71-306
 - `PullRequestReviewersScreen.tsx` (414)
   PullRequestReviewersScreen L64-413
-- `PullRequestRouteScreen.tsx` (1892)
-  usePullRequestActivityRows L171-237 · PullRequestIdentity L239-320 · PullRequestLabels L322-371 · PullRequestOverview L373-426 · HtmlArtifact L428-481 · PullRequestArtifacts L483-572 · usePullRequestToolbarHeight L576-579 · PullRequestRouteScreen L581-1243 · PullRequestFileRouteProps L1245-1251 · PullRequestFileRouteScreen L1253-1268 · PullRequestFileRouteContent L1270-1891
+- `PullRequestRouteScreen.tsx` (1903)
+  usePullRequestActivityRows L172-238 · PullRequestIdentity L240-321 · PullRequestLabels L323-372 · PullRequestOverview L374-427 · HtmlArtifact L429-482 · PullRequestArtifacts L484-573 · usePullRequestToolbarHeight L577-580 · PullRequestRouteScreen L582-1243 · PullRequestFileRouteProps L1245-1251 · PullRequestFileRouteScreen L1253-1268 · PullRequestFileRouteContent L1270-1902
 - `PullRequestSearchSheet.tsx` (51) — A searchable picker over a pull request list or a pull request.
   PullRequestSearchSheet L11-50
 - `PullRequestSectionHeading.tsx` (7)
@@ -107,8 +107,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FetchContents L20-23 · SourceRequest L25 · SourceSnapshot L27-35 · createPullRequestDiffHighlightCache L37-39 · createPullRequestDiffHighlightFiles L41-113
 - `pullRequestDiffPages.test.ts` (116)
   diff L14-20 · withheldDiff L22-115
-- `pullRequestDiffPages.ts` (224)
-  PullRequestDiffPage L14-17 · CachedPullRequestDiffPages L19-25 · getCachedPullRequestDiffPages L31-61 · retainPullRequestDiffPage L62-81 · combinePullRequestDiffPages L83-148 · WithheldFileLoad L150-152 · parseWithheldFile L159-172 · withheldFileNotice L174-192 · withWithheldFiles L193-223
+- `pullRequestDiffPages.ts` (251)
+  PullRequestDiffPage L15-18 · CachedPullRequestDiffPages L20-26 · getCachedPullRequestDiffPages L32-70 · retainPullRequestDiffPage L71-90 · combinePullRequestDiffPages L92-159 · WithheldFileLoad L161-163 · parseWithheldFiles L174-188 · withheldFileNotice L190-208 · withWithheldFiles L209-250
 - `pullRequestEnvironmentFallback.test.ts` (51)
 - `pullRequestEnvironmentFallback.ts` (50)
   PullRequestEnvironmentTarget L4-9 · pullRequestFallbackEnvironment L11-49
@@ -165,10 +165,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   usePullRequestConnected L3-8
 - `usePullRequestDescription.ts` (70)
   usePullRequestDescription L21-69
-- `usePullRequestDiff.test.tsx` (280)
-  patch L21-31 · setup L33-114 · setupEntry L116-279
-- `usePullRequestDiff.ts` (275)
-  PullRequestParams L21-30 · PullRequestDiffParams L32-34 · pullRequestParams L35-46 · pullRequestTarget L48-58 · PullRequestDiffTarget L63-65 · usePullRequestDiffEntry L82-121 · usePullRequestDiff L123-274
+- `usePullRequestDiff.test.tsx` (284)
+  patch L25-35 · setup L37-118 · setupEntry L120-283
+- `usePullRequestDiff.ts` (279)
+  PullRequestParams L22-31 · PullRequestDiffParams L33-35 · pullRequestParams L36-47 · pullRequestTarget L49-59 · PullRequestDiffTarget L64-66 · usePullRequestDiffEntry L83-122 · usePullRequestDiff L124-278
 - `usePullRequestDiffHighlightFiles.ts` (79)
   traceSourceEndpoint L18-29 · usePullRequestDiffHighlightFiles L31-78
 - `usePullRequestEnvironmentFallback.test.tsx` (113)

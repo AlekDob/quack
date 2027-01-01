@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/sharing/
-- `incomingShareModel.test.ts` (96)
-- `incomingShareModel.ts` (71) — Deduplicated text & URL payloads joined by blank lines, matching apps/mobile's sharedText.
-  ParsedIncomingShare L4-11 · sharedTextFromPayloads L12-25 · incomingShareFingerprint L26-35 · parseIncomingSharePayloads L37-63 · mergeSharedText L64-70
-- `incomingShareRuntime.ts` (202)
-  resolveNewChatEnvironmentId L36-44 · applyShareToTarget L46-66 · cleanupShareFiles L68-71 · presentShare L73-109 · ingestOnce L111-149 · triggerIngest L151-169 · installIncomingShareRuntime L170-201
+- `incomingShareModel.test.ts` (110)
+- `incomingShareModel.ts` (77) — Files over the attachment limit, which native code did not keep.
+  ParsedIncomingShare L4-13 · sharedTextFromPayloads L14-27 · incomingShareFingerprint L28-37 · parseIncomingSharePayloads L39-69 · mergeSharedText L70-76
+- `incomingShareRuntime.ts` (210)
+  resolveNewChatEnvironmentId L38-46 · applyShareToTarget L48-74 · cleanupShareFiles L76-79 · presentShare L81-117 · ingestOnce L119-157 · triggerIngest L159-177 · installIncomingShareRuntime L178-209

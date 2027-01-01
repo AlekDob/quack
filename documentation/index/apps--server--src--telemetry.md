@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/telemetry/
-- `AnalyticsService.test.ts` (518)
+- `AnalyticsService.test.ts` (572)
   SentBatch L43 · Harness L46-56
-- `AnalyticsService.ts` (662) — T3 ingest retains events and deduplicates retries by UUID.
-  SendingTier L46 · BufferedAnalyticsEvent L48-62 · AnalyticsErrorReport L63-70 · DeliveryState L72-80 · retryDelayMs L111-114 · AnalyticsService L152-202 · serverOsFromNodePlatform L204-219 · make L220-659 · layer L661
+- `AnalyticsService.ts` (691) — T3 ingest retains events and deduplicates retries by UUID.
+  SendingTier L46 · BufferedAnalyticsEvent L48-62 · AnalyticsErrorReport L63-70 · DeliveryState L72-80 · retryDelayMs L111-114 · AnalyticsService L152-202 · serverOsFromNodePlatform L204-219 · make L220-688 · layer L690
 - `DelegatedTaskAnalytics.ts` (90) — Record one `mcp.delegated_task.finished` event per app-owned task reaching final status.
   SubagentEvent L19 · layer L89
 - `FeatureUsage.ts` (94)
@@ -27,7 +27,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProviderUsageAnalytics.test.ts` (229)
 - `ProviderUsageAnalytics.ts` (488) — Provider token reporting: one `provider.turn.completed` per provider turn and one
   ProviderTurnOrigin L41-48 · ProviderTurnSegment L49-52 · ProviderTurnAnalyticsContext L54-62 · ProviderTurnReport L64-74 · RunSettledReport L76-86 · Properties L88-89 · ModelLabeler L90 · selectedEffort L116-124 · selectedServiceTier L133-143 · modelObservation L144-159 · selectionProperties L161-176 · childKind L178-181 · counters L183-191 · providerTurnProperties L193-230 · requestKind L231-238 · sumOf L240-256 · combinedStatus L257-266 · RequestTurn L268-272 · RequestEntry L274-279 · RequestUsageLedger L288-403 · evictOldest L405-409 · ProviderTurnAnalytics L411-425 · layer L427-487
-- `eventProjection.ts` (391) — What each analytics event may carry at each tier. Every other property is dropped here, on the
-  TOOL_COUNT_FIELDS L12-19 · ToolCountField L20 · Check L24 · Fields L25 · EventSpec L27-38 · OPERATION_NAME L72 · ProjectedEvent L359-367 · projectEvent L368-390
+- `eventProjection.ts` (403) — What each analytics event may carry at each tier. Every other property is dropped here, on the
+  TOOL_COUNT_FIELDS L12-19 · ToolCountField L20 · Check L24 · Fields L25 · EventSpec L27-38 · OPERATION_NAME L72 · ProjectedEvent L359-367 · projectEvent L368-402
 - `toolNames.ts` (67) — Provider tools that reach T3 Code as a generic tool call. A tool with its own kind, such as a
   TOOL_NAME_KEYS L44-50 · toolNameKey L51-57 · countToolNames L58-66

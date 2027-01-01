@@ -11,8 +11,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `build-target-arch.ts` (58)
   BuildArch L6 · BuildPlatform L7 · PlatformConfig L9-11 · normalizeWindowsArch L18-24 · getDefaultBuildArch L47-57
 - `cached-tests.test.ts` (106) — oxlint-disable effecttsgo/node-builtin-import -- verifies native task caching in isolated subprocesses.
-- `cached-tests.ts` (231) — oxlint-disable effecttsgo/node-builtin-import -- Vite loads this before dependency installation and service in
-  CachedTestTask L6-17 · TaskRunSummary L19-29 · cachedTestInclude L33-50 · readRunSummary L54-70 · matchesTestPath L72-79 · cachedTestTasks L119-230
+- `cached-tests.ts` (194) — oxlint-disable effecttsgo/node-builtin-import -- Vite loads this before dependency installation and service in
+  CachedTestTask L6-17 · TaskRunSummary L19-29 · cachedTestInclude L33-50 · readRunSummary L54-70 · matchesTestPath L72-80 · cachedTestTasks L81-193
 - `cli-assets.ts` (13) — oxlint-disable effecttsgo/node-builtin-import -- Build configs read this before any Effect runtime.
   cliAssets L6-12
 - `cli-executable-imports.ts` (37) — Node single-executable imports resolve only builtins; use createRequire for file-backed external packages.

@@ -27,4 +27,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   buildInitialKiroProviderSnapshot L93-106 · kiroAuthFromWhoami L137-157 · kiroModelCapabilities L195-211 · kiroModelsFromList L232-268 · kiroDefaultModelId L269-274 · kiroAgentDescriptor L301-339 · checkKiroProviderStatus L355-467
 
 ## packages/provider-kiro/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

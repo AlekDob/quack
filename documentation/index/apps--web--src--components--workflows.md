@@ -11,8 +11,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   diskChange L7-18 · DiskChange L19-23 · staleAfterSave L24-27 · isSaveChord L28-35
 - `WorkflowDefinitionEditor.tsx` (602)
   DefinitionEditor L38 · ProblemList L64-90 · Surface L92-360 · WorkflowDefinitionEditor L361-601
-- `WorkflowInbox.browser.test.tsx` (312)
-  desktop L187-192 · setup L197-311
+- `WorkflowInbox.browser.test.tsx` (319)
+  desktop L187-192 · setup L197-318
 - `WorkflowInbox.tsx` (2291)
   scrollReading L113-140 · FocusArea L154-173 · Answered L183-187 · WorkflowsScope L189-191 · WorkflowInbox L207-1434 · ItemGlyph L1436-1445 · InboxList L1446-1490 · InboxRowItem L1491-1574 · RunPhase L1576-1586 · RowAge L1588-1598 · InboxPreview L1600-1888 · RunContext L1889-1931 · LinkActions L1932-1958 · RunLayer L1959-1995 · LinkedViewer L1996-2090 · Evidence L2091-2125 · QueueClear L2127-2162 · Hint L2164-2181 · ShortcutLegend L2182-2290
 - `WorkflowReferences.tsx` (217)

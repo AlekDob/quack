@@ -20,18 +20,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/modules/t3-composer-editor/android/src/main/java/expo/modules/t3composereditor/
 - `T3ChipIcons.kt` (61)
   T3ChipIcons L12-60
-- `T3ComposerEditorModule.kt` (248) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
-  T3ComposerClipboard L11-133 · T3ComposerEditorModule L135-247
-- `T3ComposerEditorView.kt` (1141)
-  T3ComposerEditorView L52-584 · singleLineContentWidth L585-586 · Int L588 · Context L590-593 · ComposerToken L595-605 · ComposerChipSpan L607-645 · parseTokens L647-665 · SelectionAwareEditText L667-1092 · HintPillSpan L1093-1140
+- `T3ComposerEditorModule.kt` (277) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
+  T3ComposerClipboard L14-156 · T3ComposerEditorModule L158-276
+- `T3ComposerEditorView.kt` (1157)
+  T3ComposerEditorView L52-584 · singleLineContentWidth L585-586 · Int L588 · Context L590-593 · ComposerToken L595-605 · ComposerChipSpan L607-645 · parseTokens L647-665 · SelectionAwareEditText L667-1108 · HintPillSpan L1109-1156
 - `T3ContextChip.kt` (117)
   T3ContextChip L16-116
 
 ## apps/mobile/modules/t3-composer-editor/android/src/test/java/expo/modules/t3composereditor/
 - `ComposerContentWidthTest.kt` (50)
   ComposerContentWidthTest L19-49
-- `ComposerPasteTest.kt` (531)
-  ComposerPasteTest L34-530
+- `ComposerPasteTest.kt` (562)
+  ComposerPasteTest L36-561
 - `ComposerPlaceholderTest.kt` (69)
   ComposerPlaceholderTest L17-68
 - `ComposerSubmitTest.kt` (112)
@@ -42,12 +42,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/modules/t3-composer-editor/ios/
 - `T3ComposerEditorModule.swift` (202) — Pasted thread links become chips in JS; packages/shared/src/threadLinks.ts parses them.
   T3ComposerClipboard L4-95 · T3ComposerEditorModule L96-201
-- `T3ComposerEditorView.swift` (1686)
-  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-38 · ComposerThemePayload L40-43 · ComposerEnterBehavior L45-48 · ComposerTextAttachment L50-65 · ComposerContextAccessibilityElement L67-76 · ComposerBackGestureBlocker L77-108 · ComposerTextView L110-636 · T3ComposerEditorView L638-1635 · UIColor L1637-1667 · composerHintPill L1668-1685
+- `T3ComposerEditorView.swift` (1687)
+  ComposerTokenPayload L5-23 · ComposerSelectionPayload L25-28 · ComposerControlledDocumentPayload L30-38 · ComposerThemePayload L40-43 · ComposerEnterBehavior L45-48 · ComposerTextAttachment L50-86 · ComposerContextAccessibilityElement L88-97 · ComposerBackGestureBlocker L98-129 · ComposerTextView L131-657 · T3ComposerEditorView L659-1636 · UIColor L1638-1668 · composerHintPill L1669-1686
 
 ## apps/mobile/modules/t3-composer-editor/tests/ios/
-- `main.swift` (377)
-  check L4-9 · T3ComposerEditorView L11-17 · document L19-30 · replace L32-38 · mention L40-42 · makeEditor L44-237 · ImmediateImageProvider L267-285 · interceptedPaste L303-313
+- `main.swift` (392)
+  check L4-9 · T3ComposerEditorView L11-17 · document L19-30 · replace L32-38 · mention L40-42 · makeEditor L44-252 · ImmediateImageProvider L282-300 · interceptedPaste L318-328
 
 ## apps/mobile/modules/t3-composer-editor/tests/
 - `run-ios.sh` (38) — Compile the real editor view; only the Expo bridge and clipboard are stubbed.
@@ -116,15 +116,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `utf16-to-utf8.cpp` (95)
 - `utf16-to-utf8.test.ts` (15) — The converter is C++, so its test compiles and runs on the host.
 
+## apps/mobile/modules/t3-native-controls/android/src/main/java/com/t3tools/media/
+- `BackgroundDownloadJob.kt` (110)
+  BackgroundDownloadJob L27-97 · beginBackgroundDownload L98-103 · endBackgroundDownload L105-109
+
 ## apps/mobile/modules/t3-native-controls/android/src/main/java/expo/modules/t3nativecontrols/
+- `T3BackgroundDownloadsModule.kt` (24) — Keeps the app's network while a download runs in the app. See BackgroundDownloadJob.
+  T3BackgroundDownloadsModule L9-23
 - `T3DpopKeys.kt` (116)
   T3DpopKeys L18-115
 - `T3FoldPostureModule.kt` (130)
   T3FoldPostureModule L21-34 · T3FoldPostureView L35-129
-- `T3KeyboardCommandsModule.kt` (150)
-  T3KeyboardCommandsModule L12-23 · T3KeyboardCommandsView L25-100 · JumpModifierTracker L101-135 · KeyCaptureCallback L136-149
-- `T3NativeControlsModule.kt` (240)
-  T3NativeControlsModule L28-176 · isConsumableLaunchIntent L180-204 · saveToMediaLibrary L205-239
+- `T3KeyboardCommandsModule.kt` (165)
+  T3KeyboardCommandsModule L12-23 · T3KeyboardCommandsView L25-115 · JumpModifierTracker L116-150 · KeyCaptureCallback L151-164
+- `T3NativeControlsModule.kt` (304)
+  T3NativeControlsModule L31-213 · isConsumableLaunchIntent L217-238 · copyContentWithinLimit L240-268 · saveToMediaLibrary L269-303
+- `T3ScrollViewPackage.kt` (50)
+  T3ScrollViewPackage L18-31 · T3ScrollViewManager L33-36 · T3ScrollView L38-49
 - `T3SecretInputModule.kt` (180)
   T3SecretInputModule L25-63 · T3SecretInputView L64-179
 - `T3StoreUpdateModule.kt` (27) — The newer version code Google Play offers, or null. Rejects when Play did not install the app.
@@ -143,14 +151,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3DpopKeys L5-20
 - `T3FrostedCutoutView.swift` (50) — One continuous blur with a rounded-rect hole, horizontally centered. A
   T3FrostedCutoutView L6-49
-- `T3KeyboardCommandsModule.swift` (274)
-  T3KeyboardCommandsModule L4-15 · T3KeyboardCommandsView L17-186 · UIView L188-199 · T3JumpModifierMonitor L200-265 · UIApplication L267-273
+- `T3KeyboardCommandsModule.swift` (276)
+  T3KeyboardCommandsModule L4-15 · T3KeyboardCommandsView L17-188 · UIView L190-201 · T3JumpModifierMonitor L202-267 · UIApplication L269-275
 - `T3LayoutMetricsView.swift` (114) — Reports geometry in the observing view's coordinate space, including system
   T3LayoutMetricsView L6-113
 - `T3MenuDismissTouchGate.swift` (76) — UIKit menu-dismiss taps still reach RN's surface handler (react-native#58983).
   T3MenuDismissTouchGate L7-59 · T3MenuDismissTouchGateSubscriber L61-75
-- `T3NativeControlsModule.swift` (414) — The last file preview that closed. Written on main, read synchronously from JS.
-  T3NativeControlsModule L10-413
+- `T3NativeControlsModule.swift` (429) — The last file preview that closed. Written on main, read synchronously from JS.
+  T3NativeControlsModule L10-428
 - `T3NativeFilePresentation.swift` (304)
   FilePreviewItem L6-9 · FilePreviewController L11-28 · T3NativeFilePresentation L32-303
 - `T3NativeImageViewer.swift` (953) — Full-screen image gallery modelled on Messages. It opens at once from the tapped thumbnail's
@@ -163,8 +171,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   T3ScrollEdgeBleedView L10-194
 - `T3SegmentedControlView.swift` (62)
   T3SegmentedControlView L4-61
-- `T3SidebarTabBarView.swift` (181) — iOS 26.6 doesn't copy item identifiers onto its tab buttons; the bar holds no other controls.
-  WorkspaceTabBar L4-34 · T3SidebarTabBarView L36-180
+- `T3SidebarTabBarView.swift` (230)
+  WorkspaceTabBar L4-42 · T3SidebarTabBarView L44-229
+- `T3TitleMenuTapArea.swift` (58) — UIKit opens a title menu only from the title line, about 22 pt tall. This invisible view over the
+  T3TitleMenuTapArea L7-47 · T3TitleMenuTapAreaInstaller L48-57
 - `T3WorkspaceOrientationSubscriber.swift` (21)
   T3WorkspaceOrientationSubscriber L4-20
 
@@ -179,22 +189,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/modules/t3-preview-tunnel/ios/
 - `T3PreviewTunnelModule.swift` (73)
   T3PreviewTunnelModule L4-47 · T3TunnelAccess L48-72
-- `T3SocksListener.swift` (387) — A SOCKS5 listener on 127.0.0.1 that carries each loopback CONNECT over one WebSocket to the
-  T3SocksListener L7-71 · T3TunnelFailure L73-77 · T3TunnelFailure L79-87 · socksReply L95-97 · isLoopbackName L98-105 · SocksRequest L107-112 · parseConnect L113-135 · T3SocksConnection L137-332 · T3HostSwap L333-365 · T3TunnelDiagnostics L366-386
-- `T3TunnelWebView.swift` (385) — A webview whose loopback is another environment's: `localhost` requests go to a SOCKS
-  T3TunnelWebView L7-247 · T3EnvironmentProxy L248-346 · WeakView L348-355 · T3Loopback L356-384
+- `T3SocksListener.swift` (400) — A SOCKS5 listener on 127.0.0.1 that carries each loopback CONNECT over one WebSocket to the
+  T3SocksListener L7-84 · T3TunnelFailure L86-90 · T3TunnelFailure L92-100 · socksReply L108-110 · isLoopbackName L111-118 · SocksRequest L120-125 · parseConnect L126-148 · T3SocksConnection L150-345 · T3HostSwap L346-378 · T3TunnelDiagnostics L379-399
+- `T3TunnelWebView.swift` (389) — A webview whose loopback is another environment's: `localhost` requests go to a SOCKS
+  T3TunnelWebView L7-254 · T3EnvironmentProxy L255-350 · WeakView L352-359 · T3Loopback L360-388
 
 ## apps/mobile/modules/t3-review-diff/android/src/main/java/expo/modules/t3reviewdiff/
+- `CommentLayoutCache.kt` (31) — Comment cards draw every frame while scrolling, so each row's text is laid out once per width and style.
+  CommentLayoutCache L13-30
 - `FileHeaderCounts.kt` (41) — Header counts depend only on the row and header style, and draw every frame, so each row is measured once.
   FileHeaderCounts L6-14 · FileHeaderCountCache L15-38 · formatDiffCount L40
-- `ReviewDiffCanvasDrawing.kt` (640)
-  ReviewDiffCanvasDrawing L19-612 · ReviewDiffTypefaces L613-639
-- `ReviewDiffCodeLayout.kt` (203)
-  CodeLines L18-33 · CodeWrapLayout L35-68 · createCodeLines L69-88 · CodeLayoutCache L90-202
+- `ReviewDiffCanvasDrawing.kt` (652)
+  ReviewDiffCanvasDrawing L19-624 · ReviewDiffTypefaces L625-651
+- `ReviewDiffCodeLayout.kt` (260)
+  CodeLines L18-33 · CodeWrapLayout L35-76 · Paint L77-84 · createCodeLines L85-104 · CodeLayoutCache L106-259
 - `T3ReviewDiffModule.kt` (96)
   T3ReviewDiffModule L17-95
-- `T3ReviewDiffView.kt` (1626)
-  T3ReviewDiffView L26-514 · class L516-519 · class L521-524 · HorizontalPanTarget L526-529 · DiffRow L531-558 · DiffWordDiffRange L560-563 · DiffToken L565-569 · DiffTheme L571-653 · DiffStyle L655-767 · DiffCanvasView L769-1468 · centeredBaseline L1470-1475 · ellipsize L1479-1488 · surrogateSafeEnd L1490-1494 · indexFileHeaders L1496-1502 · withAlpha L1504-1505 · parseRows L1507 · parseRows L1509-1541 · parseWordDiffRanges L1543-1552 · parseTokensObject L1554-1558 · parseTokensObject L1560-1576 · parseStringSet L1578-1585 · parseColor L1587-1591 · parseColorOrNull L1593-1597 · JSONObject L1599-1600 · JSONObject L1602-1603 · JSONObject L1605-1606 · JSONObject L1608-1611 · rowIndexAtOffset L1612-1625
+- `T3ReviewDiffView.kt` (1635)
+  T3ReviewDiffView L26-524 · class L526-529 · class L531-534 · HorizontalPanTarget L536-539 · DiffRow L541-568 · DiffWordDiffRange L570-573 · DiffToken L575-579 · DiffTheme L581-663 · DiffStyle L665-777 · DiffCanvasView L779-1477 · centeredBaseline L1479-1484 · ellipsize L1488-1497 · surrogateSafeEnd L1499-1503 · indexFileHeaders L1505-1511 · withAlpha L1513-1514 · parseRows L1516 · parseRows L1518-1550 · parseWordDiffRanges L1552-1561 · parseTokensObject L1563-1567 · parseTokensObject L1569-1585 · parseStringSet L1587-1594 · parseColor L1596-1600 · parseColorOrNull L1602-1606 · JSONObject L1608-1609 · JSONObject L1611-1612 · JSONObject L1614-1615 · JSONObject L1617-1620 · rowIndexAtOffset L1621-1634
 
 ## apps/mobile/modules/t3-review-diff/android/src/test/java/expo/modules/t3reviewdiff/
 - `ReviewDiffCodeLayoutTest.kt` (230)
@@ -374,22 +386,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `event.h` (231) — @file event.h
 
 ## apps/mobile/modules/t3-terminal/android/src/main/cpp/
-- `t3_terminal_jni.cpp` (526) — Match Ghostty's default scrollback-limit.
-  CellFlag L18-28 · Session L30-37 · ByteWriter L39-525
+- `t3_terminal_jni.cpp` (528) — Match Ghostty's default scrollback-limit.
+  CellFlag L18-28 · Session L30-37 · ByteWriter L39-527
 
 ## apps/mobile/modules/t3-terminal/android/src/main/java/expo/modules/t3terminal/
 - `GhosttyBridge.kt` (65)
   GhosttyBridge L3-64
 - `T3TerminalModule.kt` (92) — Bumped when native hardware-keyboard handling changes; surfaced in the JS debug
   T3TerminalModule L6-91
-- `T3TerminalView.kt` (561)
-  T3TerminalView L22-560
-- `TerminalCanvasView.kt` (617)
-  TerminalTypefaces L24-35 · TerminalSelectionDelegate L36-46 · TerminalCanvasView L48-616
+- `T3TerminalView.kt` (564)
+  T3TerminalView L22-563
+- `TerminalCanvasView.kt` (619)
+  TerminalTypefaces L24-35 · TerminalSelectionDelegate L36-46 · TerminalCanvasView L48-618
 - `TerminalEnterListener.kt` (23)
   TerminalEnterListener L7-22
-- `TerminalFrame.kt` (83)
-  TerminalFrame L6-82
+- `TerminalFrame.kt` (90)
+  TerminalFrame L6-89
 - `TerminalInputConnection.kt` (71) — Text the terminal already received from the hidden input. The input is empty
   TerminalSentText L10-46 · TerminalInputConnection L47-70
 - `TerminalNavigationKeyListener.kt` (38) — Unconsumed arrow and Tab key events move focus off the terminal input.
@@ -414,40 +426,40 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TerminalOutputBuffer L4-28
 - `TerminalTextSelectionViewController.swift` (60)
   TerminalTextSelectionViewController L3-59
-- `VTTerminalViewport.swift` (638) — Swift's C importer omits the casted flag macros declared in ghostty/vt/style.h.
-  VTTerminalViewport L5-637
+- `VTTerminalViewport.swift` (660) — Swift's C importer omits the casted flag macros declared in ghostty/vt/style.h.
+  VTTerminalViewport L5-659
 
 ## apps/mobile/modules/t3-terminal/scripts/
-- `build-libghostty-android.sh` (153)
+- `build-libghostty-android.sh` (164)
 - `vendor-libghostty-vt-ios.sh` (20)
 
 ## apps/mobile/modules/t3-voice-transcription/android/src/main/java/expo/modules/t3voicetranscription/
-- `GoogleVoiceTranscriber.kt` (185)
-  VoiceTranscriptionException L19-26 · speechLocale L27-98 · isModelUnavailable L100-130 · GoogleSpeechClient L132-136 · MlKitSpeechClient L138-184
-- `LivePcmCapture.kt` (225)
-  PcmCaptureSource L22-32 · LivePcmCapture L34-218 · mergeFailure L220-224
-- `LiveVoiceRecorder.kt` (203)
-  LiveVoiceRecorder L24-202
-- `PcmOutput.kt` (118)
-  PcmOutput L17-45 · pacedRecordedResponses L47-84 · livePcmResponses L86-117
+- `GoogleVoiceTranscriber.kt` (272)
+  VoiceTranscriptionException L21-28 · speechLocale L29-42 · fallbackSpeechLocale L43-124 · isModelUnavailable L126-135 · shouldFallbackToBasicMode L136-184 · Char L186-190 · StringBuilder L191-219 · GoogleSpeechClient L221-225 · MlKitSpeechClient L227-271
+- `LivePcmCapture.kt` (214)
+  PcmCaptureSource L20-30 · CaptureProgress L32 · LivePcmCapture L34-207 · mergeFailure L209-213
+- `LiveVoiceRecorder.kt` (190)
+  LiveVoiceRecorder L24-189
+- `PcmOutput.kt` (196)
+  PcmOutput L23-91 · readExact L93-101 · pacedRecordedResponses L103-140 · livePcmResponses L142-195
 - `PcmPipe.kt` (112)
   PcmPipe L15-111
 - `RecordedPcm.kt` (180)
   pcmFormat L111-132 · createConverter L134-146 · queueDecoderInput L148-161 · consumeDecodedBuffer L163-179
 - `RecordingPcmConverter.kt` (69)
   RecordingPcmConverter L15-68
-- `T3VoiceTranscriptionModule.kt` (177)
-  T3VoiceTranscriptionModule L23-176
+- `T3VoiceTranscriptionModule.kt` (185)
+  T3VoiceTranscriptionModule L23-184
 - `VoiceTranscriptionFailure.kt` (25)
   voiceTranscriptionErrorCode L6-24
 
 ## apps/mobile/modules/t3-voice-transcription/android/src/test/java/expo/modules/t3voicetranscription/
-- `GoogleVoiceTranscriberTest.kt` (228)
-  GoogleVoiceTranscriberTest L17-227
-- `LivePcmCaptureTest.kt` (193)
-  LivePcmCaptureTest L19-192
-- `LiveVoiceRecorderTest.kt` (128)
-  LiveVoiceRecorderTest L28-127
+- `GoogleVoiceTranscriberTest.kt` (291)
+  GoogleVoiceTranscriberTest L23-290
+- `LivePcmCaptureTest.kt` (360)
+  LivePcmCaptureTest L25-359
+- `LiveVoiceRecorderTest.kt` (124)
+  LiveVoiceRecorderTest L27-123
 - `PcmReplayTest.kt` (130)
   PcmReplayTest L18-129
 - `RecordingPcmConverterTest.kt` (52)
@@ -459,9 +471,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `T3VoiceTranscriptionModule.swift` (63)
   T3VoiceTranscriptionModule L5-58 · check L60-62
 
+## apps/mobile/modules/t3-web-socket/android/src/main/java/expo/modules/t3websocket/
+- `T3WebSocketModule.kt` (53) — Past the 15 s JS waits for a socket to open, for when Android has stopped the timers of JS.
+  T3WebSocketModule L18-52
+
 ## apps/mobile/modules/t3-web-socket/ios/
-- `T3WebSocketModule.swift` (189)
-  Connection L4-18 · T3WebSocketModule L19-168 · SessionDelegate L170-188
+- `T3WebSocketModule.swift` (208)
+  Connection L4-18 · T3WebSocketModule L19-187 · SessionDelegate L189-207
 
 ## apps/mobile/modules/t3-widget-expiry/android/src/main/java/expo/modules/t3widgetexpiry/
 - `T3WidgetExpiryModule.kt` (19)

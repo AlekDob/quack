@@ -13,9 +13,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CopilotSettings L7-28 · CopilotSettings L29
 
 ## packages/provider-copilot/src/server/
-- `adapter.test.ts` (1183)
-- `adapter.ts` (3398)
-  RequestItem L135-146 · CopilotRequest L147-160 · PendingRequest L162-170 · ThreadInput L171-173 · RuntimeInput L175-202 · SentMessage L204 · ActiveTurn L206-243 · ModelRetry L245-251 · CopilotWake L252-255 · BackgroundShell L257-262 · ThreadState L264-304 · SideProblem L346-351 · sideProblem L352-384 · turnFailure L406-434 · McpServers L447 · mcpServers L449-478 · SessionConfig L480-487 · compactInstructions L510-517 · knownCommand L518-526 · CopilotAdapterOptions L619-631 · workspaceEnvironment L632-638 · makeCopilotAdapter L640-3389 · CopilotAdapterDriverEnv L3391-3397
+- `adapter.test.ts` (1295)
+- `adapter.ts` (3440)
+  RequestItem L136-147 · CopilotRequest L148-161 · PendingRequest L163-171 · ThreadInput L172-174 · RuntimeInput L176-203 · SentMessage L205 · ActiveTurn L207-244 · ModelRetry L246-252 · CopilotWake L253-256 · BackgroundShell L258-263 · ThreadState L265-308 · SideProblem L350-355 · sideProblem L356-388 · turnFailure L410-438 · McpServers L451 · mcpServers L453-482 · SessionConfig L484-491 · compactInstructions L514-521 · knownCommand L522-530 · CopilotAdapterOptions L620-632 · workspaceEnvironment L633-639 · makeCopilotAdapter L641-3431 · CopilotAdapterDriverEnv L3433-3439
 - `adapterContract.test.ts` (110)
 - `auth.test.ts` (173)
 - `auth.ts` (295)
@@ -34,8 +34,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PendingSignIns L12 · makeMcpSignIn L17-93
 - `models.ts` (291)
   COPILOT_AUTO_MODEL L14 · COPILOT_FALLBACK_CAPABILITIES L19 · COPILOT_FALLBACK_MODELS L21-29 · copilotModel L31-32 · copilotInference L38-54 · CompanyModelSettings L62 · decodeCompanyModelSettings L63-65 · withCompanyOptions L66-83 · copilotAutoTier L84-87 · companyAutoTier L96-101 · copilotAgent L102-107 · withCopilotAgents L108-144 · promptBudgets L162-174 · copilotContextWindow L176-189 · optionDescriptors L215-254 · modelNotice L255-263 · copilotProviderModels L265-290
-- `projection.ts` (843)
-  Status L33 · TextSegment L35-44 · ActiveTool L46-55 · CopilotLane L56-73 · CopilotSubagent L75-88 · makeLane L91-110 · laneOrdinal L112-118 · nativeRef L120-124 · makeCopilotProjection L126-840 · CopilotProjection L842
+- `projection.ts` (851)
+  Status L33 · TextSegment L35-44 · ActiveTool L46-55 · CopilotLane L56-73 · CopilotSubagent L75-88 · makeLane L91-110 · laneOrdinal L112-118 · nativeRef L120-124 · makeCopilotProjection L126-848 · CopilotProjection L850
 - `requests.ts` (273)
   T3_MCP_SERVER L18 · PromptRequest L20 · SessionGrant L21-24 · CopilotApproval L26-35 · USER_ANSWER L39-46 · copilotPermissionMode L47-57 · copilotAgentMode L59-60 · describeRequest L71-187 · sandboxEscalation L189-201 · describeCopilotApproval L203-222 · copilotPermissionResult L224-240 · UserInputQuestion L242-245 · copilotQuestion L249-258 · copilotQuestionAnswer L260-272
 - `sdk.ts` (1125)
@@ -54,4 +54,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Sandbox L6-11 · CopilotUserSettings L12-23 · copilotUserSettings L28-61
 
 ## packages/provider-copilot/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

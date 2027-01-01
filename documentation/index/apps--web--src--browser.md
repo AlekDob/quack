@@ -28,8 +28,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ScreenRotationIcon L1-19
 - `ServerBrowserSurface.browser.test.tsx` (545)
   setup L40-52 · renderSurface L54-81 · growPanel L495-544
-- `ServerBrowserSurface.tsx` (1314)
-  ServerBrowserHandle L49-56 · MouseInput L87 · WheelInput L88 · PagePoint L90-94 · TouchGesture L96-104 · TouchProbe L106-112 · DialogIdentity L114-119 · sameDialogIdentity L121-129 · sameUnidentifiedDialog L131-145 · copyPageText L158-175 · offerDownload L177-192 · ServerBrowserSurface L194-1266 · selectMenuAnchor L1268-1288 · AgentCursorPlacement L1290-1295 · placeAgentCursor L1297-1313
+- `ServerBrowserSurface.tsx` (1327)
+  ServerBrowserHandle L52-59 · MouseInput L90 · WheelInput L91 · PagePoint L93-97 · TouchGesture L99-107 · TouchProbe L109-115 · DialogIdentity L117-122 · sameDialogIdentity L124-132 · sameUnidentifiedDialog L134-148 · copyPageText L161-178 · offerDownload L180-195 · ServerBrowserSurface L197-1279 · selectMenuAnchor L1281-1301 · AgentCursorPlacement L1303-1308 · placeAgentCursor L1310-1326
 - `annotationTheme.ts` (29)
   readPreviewAnnotationTheme L6-28
 - `browserDefaults.ts` (85)
@@ -40,10 +40,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ResolveLinkTargetInput L12-23 · resolveLinkTarget L25-40 · resolveBrowserLinkTargetPreference L41-44 · canOpenLinksInApp L46-52
 - `browserPointerStore.ts` (26)
   BrowserPointerStoreState L4-8 · useBrowserPointerStore L10-25
-- `browserRecording.test.ts` (202)
-  FakeMediaRecorder L91-201
-- `browserRecording.ts` (854)
-  BrowserRecordingUnavailableError L22-31 · BrowserRecordingConflictError L33-43 · BrowserRecordingStartCancelledError L45-54 · BrowserRecordingFormatUnavailableError L56-63 · BrowserRecordingCaptureTimeoutError L65-75 · BrowserRecordingOperationError L77-114 · isBrowserRecordingStartCancelledError L118 · StartingBrowserRecordingLifecycle L120-134 · SavedBrowserRecording L135 · BrowserRecordingLifecycle L137-143 · ActiveRecording L145-157 · ActiveBrowserRecordingTarget L159-162 · ActiveBrowserRecordingIndex L164-166 · useActiveBrowserRecordingTabIds L172-174 · readActiveBrowserRecordingTabIds L232-244 · readActiveBrowserRecordingTargets L246-255 · findActiveBrowserRecordingRuntimeTabId L257-266 · PendingTabMediaCapture L312-314 · startBrowserRecording L509-696 · stopBrowserRecording L832-853
+- `browserRecording.test.ts` (407)
+  FakeMediaRecorder L98-406
+- `browserRecording.ts` (903)
+  BrowserRecordingUnavailableError L22-31 · BrowserRecordingConflictError L33-43 · BrowserRecordingStartCancelledError L45-54 · BrowserRecordingFormatUnavailableError L56-63 · BrowserRecordingCaptureTimeoutError L65-75 · BrowserRecordingOperationError L77-114 · isBrowserRecordingStartCancelledError L118 · StartingBrowserRecordingLifecycle L120-132 · SavedBrowserRecording L133 · BrowserRecordingLifecycle L135-141 · ActiveRecording L143-156 · ActiveBrowserRecordingTarget L158-161 · ActiveBrowserRecordingIndex L163-165 · useActiveBrowserRecordingTabIds L171-173 · readActiveBrowserRecordingTabIds L220-232 · readActiveBrowserRecordingTargets L234-243 · findActiveBrowserRecordingRuntimeTabId L245-254 · PendingTabMediaCapture L312-314 · startBrowserRecording L530-740 · stopBrowserRecording L875-902
 - `browserSurfaceFocus.ts` (101) — 1 follows Tab, -1 follows Shift+Tab.
   TabDirection L6 · isTabStop L18-28 · adjacentTabStop L29-46 · enterBrowserSurfaceOnTab L47-69 · connectBrowserSurfaceFocus L70-83 · leaveBrowserSurface L84-100
 - `browserSurfaceStore.test.ts` (28)
@@ -55,9 +55,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `browserViewportActions.test.ts` (58)
 - `browserViewportActions.ts` (118) — One browser tab as both the server (thread + tab id) and this window's runtime know it.
   BrowserViewportTarget L15-19 · BrowserViewportCommitTimeoutError L23-30 · resizeBrowserViewport L71-101 · queueBrowserViewportCommit L102-108 · commitBrowserViewportChange L110-117
-- `browserViewportLayout.test.ts` (50)
-- `browserViewportLayout.ts` (367)
-  BrowserViewportLayout L9-18 · BROWSER_DEVICE_TOOLBAR_HEIGHT L20 · BROWSER_VIEWPORT_RESIZE_RAIL_SIZE L21 · BrowserViewportResizeDirection L23-31 · browserViewportSettingKey L33-36 · resolveBrowserLayoutZoomFactor L42-45 · resolveFittedBrowserViewport L47-72 · resolveHiddenBrowserViewportSize L74-96 · resolveHiddenBrowserViewportFitScale L98-105 · resolveBrowserDeviceViewportArea L107-118 · resolveBrowserViewportLayout L120-165 · resolveBrowserViewportTransform L166-175 · resolveBrowserDeviceViewportLayout L177-194 · resizeAtAspectRatio L202-244 · resizeFreeformViewport L246-299 · resizeBrowserViewportFromRail L318-351 · resolveResponsiveBrowserViewportSize L353-366
+- `browserViewportLayout.test.ts` (58)
+- `browserViewportLayout.ts` (377)
+  BrowserViewportLayout L9-18 · BROWSER_DEVICE_TOOLBAR_HEIGHT L20 · BROWSER_VIEWPORT_RESIZE_RAIL_SIZE L21 · BrowserViewportResizeDirection L23-31 · browserViewportSettingKey L33-36 · resolveBrowserLayoutZoomFactor L42-45 · resolveFittedBrowserViewport L47-72 · resolveHiddenBrowserViewportSize L74-96 · resolveHiddenBrowserViewportFitScale L98-105 · resolveBrowserDeviceViewportArea L107-118 · resolveBrowserViewportLayout L120-165 · resolveBrowserViewportTransform L166-175 · resolveBrowserDeviceViewportLayout L177-194 · resizeAtAspectRatio L218-260 · resizeFreeformViewport L262-315 · resizeBrowserViewportFromRail L334-367 · resolveResponsiveBrowserViewportSize L369-376
 - `desktopTabLifetime.test.ts` (82)
 - `desktopTabLifetime.ts` (136)
   DesktopTabLease L13-17 · withDesktopTab L42-46 · forgetDevTools L49-52 · closeDevTools L54-59 · toggleDesktopTabDevTools L69-80 · closeThreadDevTools L82-87 · AcquiredDesktopTab L89-92 · acquireDesktopTab L94-135
@@ -72,9 +72,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   previewRuntimeTabId L4-10
 - `previewWebviewConfigState.ts` (106)
   PreviewWebviewBridgeUnavailableError L17-24 · PreviewWebviewConfigLoadError L26-36 · PreviewWebviewConfigError L38-41 · PreviewWebviewConfigError L42 · PreviewConfigBridge L44 · usePreviewWebviewConfig L99-105
-- `recordingCompositor.browser.test.ts` (61)
-- `recordingCompositor.ts` (207)
-  RecordingDecorationOptions L5-9 · createRecordingCompositor L11-92 · RecordingDecorations L94-206
+- `recordingCompositor.browser.test.ts` (62)
+- `recordingCompositor.ts` (205)
+  RecordingDecorationOptions L5-9 · createRecordingCompositor L11-90 · RecordingDecorations L92-204
 - `serverPictureInPicture.ts` (206)
   WebKitVideo L16-19 · ActivePictureInPicture L21-26 · serverPictureInPictureKey L39-40 · supportsServerPictureInPicture L42-50 · useServerPictureInPictureKey L52-58 · closeServerPictureInPicture L60-67 · openServerPictureInPicture L68-205
 - `useBrowserLayoutZoomFactor.ts` (16) — App zoom changes the CSS viewport, so resize also signals zoom changes.

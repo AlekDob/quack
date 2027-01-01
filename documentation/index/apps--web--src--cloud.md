@@ -18,12 +18,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `linkEnvironmentAtoms.ts` (29)
   cloudLinkCommands L9-28
 - `managedAuth.test.ts` (48)
-- `managedAuth.tsx` (165)
-  deactivateManagedRelayAuthentication L25-27 · activateManagedRelayAuthentication L29-37 · ClerkInstance L39 · clerkTokenReader L41-44 · isRestoredAccount L49-51 · cleanUpManagedRelayAccount L52-67 · restoreClerkSignIn L85-128 · restoreSignInWhenOnline L130-153 · ManagedRelayAuthProvider L155-164
+- `managedAuth.tsx` (176)
+  deactivateManagedRelayAuthentication L26-28 · activateManagedRelayAuthentication L30-40 · ClerkInstance L42 · clerkTokenReader L44-49 · isRestoredAccount L60-62 · cleanUpManagedRelayAccount L63-78 · restoreClerkSignIn L96-139 · restoreSignInWhenOnline L141-164 · ManagedRelayAuthProvider L166-175
 - `managedRelayLayer.ts` (16)
   layer L12-15
-- `managedRelayState.ts` (311)
-  deregisterManagedRelayEnvironmentCommand L63-75 · createManagedRelayT3ChatLinkRequestCommand L82-91 · unlinkManagedRelayT3ChatCommand L93-99 · updateNotice L110-112 · mute L114-122 · useHostRequestNotice L130-149 · decideManagedRelayHostRequestCommand L151-171 · useManagedRelayHostRequests L178-188 · useManagedRelayT3ChatLink L194-208 · useManagedRelayEnvironments L218-237 · useManagedRelayDevices L239-258 · ManagedTunnelUpgrade L259-261 · managedTunnelCap L262-282 · refreshManagedTunnelUsage L283-290 · useManagedTunnelUsage L291-310
+- `managedRelayState.ts` (309)
+  deregisterManagedRelayEnvironmentCommand L62-73 · createManagedRelayT3ChatLinkRequestCommand L80-89 · unlinkManagedRelayT3ChatCommand L91-97 · updateNotice L108-110 · mute L112-120 · useHostRequestNotice L128-147 · decideManagedRelayHostRequestCommand L149-169 · useManagedRelayHostRequests L176-186 · useManagedRelayT3ChatLink L192-206 · useManagedRelayEnvironments L216-235 · useManagedRelayDevices L237-256 · ManagedTunnelUpgrade L257-259 · managedTunnelCap L260-280 · refreshManagedTunnelUsage L281-288 · useManagedTunnelUsage L289-308
 - `publicConfig.test.ts` (80)
 - `publicConfig.ts` (174)
   CloudPublicConfigMissingError L12-21 · CloudPublicConfig L23-32 · trimNonEmpty L34-36 · normalizeSecureUrl L38-45 · resolveConnectConfig L47-58 · resolveCloudPublicConfig L60-76 · relayTracingConsent L85-90 · setServerRelayTelemetry L92-95 · setClientTelemetryTier L97-100 · getClientTelemetryTier L102-104 · setClientLabsReader L106-109 · getClientLabs L110 · relayTelemetryEnabled L112-119 · resolveRelayTracingConfig L121-134 · hasCloudPublicConfig L136-165 · resolveRelayClerkTokenOptions L167-173

@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/forge/
 - `ForgeListRow.tsx` (399)
   themeRowStyles L87-100 · labelStyles L111-125 · avatarFallbackLayout L137-146 · PullRequestAvatar L147-165 · ForgeListRow L204-297 · Bar L299-309 · ForgeListRowSkeleton L310-338 · FORGE_LIST_SKELETON_ROWS L340-346 · ForgeListNotice L347-371 · ForgeListMoreRow L372-398
-- `ForgeMarkdown.tsx` (427)
-  findMarkdownReferenceDefinitions L56-75 · ForgeMediaContext L77 · ForgeChangeRequest L85-100 · useForgeMediaLocation L102-124 · useForgeMediaUrl L126-136 · ForgeInlineImage L138-215 · ForgeMediaAttachment L217-264 · collectGalleryItems L266-303 · ForgeMarkdown L304-426
+- `ForgeMarkdown.tsx` (406)
+  ForgeMediaContext L56 · ForgeChangeRequest L64-79 · useForgeMediaLocation L81-103 · useForgeMediaUrl L105-115 · ForgeInlineImage L117-194 · ForgeMediaAttachment L196-243 · collectGalleryItems L245-282 · ForgeMarkdown L283-405
 - `ForgeUI.tsx` (277) — Label names on a tinted pill; colors are the host's six-digit hex when it sends one.
   LabelPills L15-57 · labelColor L59-64 · ListMessage L65-93 · TextButton L94-119 · CommentComposer L128-276
 - `ReactionPills.tsx` (115)

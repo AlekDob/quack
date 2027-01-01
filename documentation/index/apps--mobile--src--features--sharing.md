@@ -12,9 +12,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   draft L13-22 · deferred L24-30 · createHarness L32-178
 - `incoming-share-inbox.ts` (211)
   IncomingShareInboxDependencies L11-31 · sortAndDedupeIncomingShares L33-48 · IncomingShareInbox L49-210
-- `incoming-share-model.test.ts` (467)
-- `incoming-share-model.ts` (528)
-  IncomingShareDraft L21-29 · IncomingShareDestination L31-34 · IncomingShareDraftSchema L41-49 · decodeIncomingShareDraft L53-57 · normalizedFileUriPath L58-75 · isShareFileUriUnderOwnedRoots L76-97 · isOwnedShareFileUri L98-120 · IncomingShareFileReader L122-127 · selectIncomingShareAttachments L129-164 · selectIncomingShareAttachmentsForServer L166-201 · sharedText L203-218 · resolvedImageFor L220-246 · releaseOwnedFiles L248-257 · nonBlankName L259-261 · fallbackName L263-276 · buildIncomingShareDraft L278-523 · hasIncomingShareContent L525-527
+- `incoming-share-model.test.ts` (480)
+- `incoming-share-model.ts` (531)
+  IncomingShareDraft L21-29 · IncomingShareDestination L31-34 · IncomingShareDraftSchema L41-49 · decodeIncomingShareDraft L53-57 · normalizedFileUriPath L58-75 · isShareFileUriUnderOwnedRoots L76-97 · isOwnedShareFileUri L98-120 · IncomingShareFileReader L122-127 · selectIncomingShareAttachments L129-164 · selectIncomingShareAttachmentsForServer L166-201 · sharedText L203-218 · resolvedImageFor L220-246 · releaseOwnedFiles L248-257 · nonBlankName L259-261 · fallbackName L263-276 · buildIncomingShareDraft L278-526 · hasIncomingShareContent L528-530
 - `incoming-share-native.ts` (35) — Personal Teams cannot include expo-sharing's App Group.
   errorCode L5-12 · createIncomingSharePayloadReader L13-34
 - `incoming-share-presentation.test.ts` (36)

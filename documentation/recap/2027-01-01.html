@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sync T3 01/01/2027</title>
+<style>
+:root{color-scheme:light dark}
+html{padding:8px}
+body{margin:0;font:14px/1.45 var(--font-sans,system-ui,sans-serif);color:var(--foreground,CanvasText)}
+h2{font-size:15px;margin:16px 0 6px}
+p,ul{margin:0 0 6px}ul{padding-left:18px}
+.n{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:10px}
+.n div{border:1px solid var(--border,#8884);border-radius:var(--radius,8px);padding:8px 10px}
+.n b{display:block;font-size:20px}
+small{color:var(--muted-foreground,GrayText)}
+</style></head><body>
+<p><strong>Sync riuscito.</strong> Quack è allineato a T3 di stanotte.</p>
+<div class="n">
+<div><b>306</b><small>commit di T3 entrati</small></div>
+<div><b>21</b><small>chiavi italiane nuove (web 10, mobile 11, desktop 0)</small></div>
+<div><b>2</b><small>file in conflitto, tutti risolti</small></div>
+<div><b>ok</b><small>cataloghi, tipi e controllo desktop</small></div>
+</div>
+<h2>Novità da T3: nuove funzioni</h2>
+<ul>
+<li>Puoi copiare la chat evidenziata dalla barra dei comandi.</li>
+<li>La versione nelle Impostazioni apre la pagina del rilascio su GitHub.</li>
+<li>Sul telefono, in Informazioni, vedi quale commit sta girando.</li>
+</ul>
+<h2>Più veloce</h2>
+<ul>
+<li>Sul telefono le chat si caricano circa 3 volte più in fretta se hai molte macchine.</li>
+<li>Nei progetti grandi i salvataggi di sicurezza finiscono prima e l'inizio di un turno non aspetta più la scansione delle cartelle.</li>
+<li>Meno ridisegni inutili in ricerca progetti, scelta del modello e pagine delle pull request.</li>
+</ul>
+<h2>Correzioni principali</h2>
+<ul>
+<li>Su Android inviare un messaggio o lasciare una registrazione vocale non svuota più l'app.</li>
+<li>Su iPad le domande lunghe dell'agente non sono più tagliate.</li>
+<li>Claude non segna più come falliti comandi riusciti che citano errori.</li>
+<li>Cambiare account Claude non perde più la sessione.</li>
+<li>Archiviare e poi ripristinare una vecchia chat non fa più ripartire l'agente.</li>
+<li>La barra spaziatrice ed Esc non finiscono più nel posto sbagliato.</li>
+</ul>
+<h2>Cosa abbiamo toccato noi</h2>
+<ul>
+<li>Scorrimento chat sul telefono: tenuto il nostro tasto a sinistra (letto/non letto) con la correzione di T3 per le righe basse.</li>
+<li>Schermata della chat sul telefono: uniti gli import.</li>
+</ul>
+<h2>Attenzione</h2>
+<ul>
+<li>Disco del VPS al 95% (circa 5,5 GB liberi). Ho tolto le dipendenze del worktree di ieri. Sotto 5 GB il sync si ferma.</li>
+<li>Niente prova a mano dell'app: solo controlli automatici.</li>
+</ul>
+</body></html>

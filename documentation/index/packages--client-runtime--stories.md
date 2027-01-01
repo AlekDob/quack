@@ -6,12 +6,12 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/stories/
-- `Authorization.story.ts` (656)
+- `Authorization.story.ts` (1133)
 - `BackgroundActivity.story.ts` (396)
 - `CommandPermissions.story.ts` (441)
-- `ConnectionLifecycle.story.ts` (1139)
+- `ConnectionLifecycle.story.ts` (1547)
 - `EnvironmentHttpAuth.story.ts` (581)
-- `Onboarding.story.ts` (455)
+- `Onboarding.story.ts` (498)
 - `ProjectCommands.story.ts` (108)
 - `PullRequests.story.ts` (2022)
 - `RpcSession.story.ts` (1023)

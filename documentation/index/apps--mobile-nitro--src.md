@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/
 - `App.tsx` (395)
   ChatsTab L84-101 · PullRequestsTab L103-120 · IssuesTab L122-139 · UsageTab L141-162 · App L171-225 · NativeChromeSync L227-249 · TabsScreen L251-394
-- `index.tsx` (246) — Must stay first: installs the globals the shared runtime expects.
-  FailureScreen L21-40 · Boundary L42-59 · AppLoad L61-66 · Root L220-245
+- `index.tsx` (250) — Must stay first: installs the globals the shared runtime expects.
+  FailureScreen L22-41 · Boundary L43-63 · AppLoad L65-70 · Root L224-249
 - `nitro-modules.d.ts` (4) — Nitrogen generates #nitro/<Name> runtime shims during `prepare:native`;
-- `routes.ts` (463)
-  RootRoutes L24-38 · AddProjectRoutes L39-63 · DetailRoutes L64-322 · ServerSettingsPage L324 · SettingsRoutes L326-436 · UsageRoutes L438-449 · TabStackRoutes L450-454 · TabRoutes L456-462
+- `routes.ts` (502)
+  RootRoutes L25-39 · AddProjectRoutes L40-64 · DetailRoutes L65-323 · ServerSettingsPage L325 · WritingInstructions L327 · SettingsRoutes L329-475 · UsageRoutes L477-488 · TabStackRoutes L489-493 · TabRoutes L495-501

@@ -24,18 +24,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `driver.ts` (30)
   driver L25-29
 - `gitCafeHosts.test.ts` (33)
-- `gitCafeHosts.ts` (44)
-  GITCAFE_HOSTS L3 · GitCafeHost L4 · gitCafeHost L6-9 · isGitCafeHost L11-13 · gitCafeRepositoryPath L22-28 · parseGitCafeRemote L30-43
-- `gitCafePullRequestJson.test.ts` (286)
-- `gitCafePullRequestJson.ts` (733)
-  Actor L29-51 · Actor L52 · GitCafePull L56-75 · GitCafePull L76 · GitCafePulls L78-81 · GitCafePullDetail L83-111 · GitCafePullDetail L112 · GitCafeComment L138 · GitCafeComments L140-143 · GitCafeReviews L145-157 · GitCafeCommits L159-166 · GitCafeLabels L168-180 · GitCafeActorEntries L181-184 · GitCafeReactions L186-203 · GitCafeStack L222 · GitCafeStackEnvelope L224 · GitCafeDiffFile L261 · GitCafeDiffFiles L262 · GitCafeDiff L264-267 · GitCafeChecks L269-285 · GitCafePeople L286-295 · toPeople L297-306 · RepositoryOnHost L308-311 · toActor L313-326 · toReviewers L328-336 · toReviewerCandidates L338-352 · reviewerLogins L354-360 · toChangeRequest L362-385 · isViewerAuthor L387-395 · toViewerPermissions L397-424 · +12 more
+- `gitCafeHosts.ts` (46)
+  GITCAFE_HOSTS L4 · GitCafeHost L5 · gitCafeHost L7-10 · isGitCafeHost L12-14 · gitCafeRepositoryPath L23-29 · parseGitCafeRemote L31-45
+- `gitCafePullRequestJson.test.ts` (309)
+- `gitCafePullRequestJson.ts` (735)
+  Actor L29-51 · Actor L52 · GitCafePull L56-75 · GitCafePull L76 · GitCafePulls L78-81 · GitCafePullDetail L83-111 · GitCafePullDetail L112 · GitCafeComment L139 · GitCafeComments L141-144 · GitCafeReviews L146-158 · GitCafeCommits L160-167 · GitCafeLabels L169-181 · GitCafeActorEntries L182-185 · GitCafeReactions L187-204 · GitCafeStack L223 · GitCafeStackEnvelope L225 · GitCafeDiffFile L262 · GitCafeDiffFiles L263 · GitCafeDiff L265-268 · GitCafeChecks L270-286 · GitCafePeople L287-296 · toPeople L298-307 · RepositoryOnHost L309-312 · toActor L314-327 · toReviewers L329-337 · toReviewerCandidates L339-353 · reviewerLogins L355-361 · toChangeRequest L363-386 · isViewerAuthor L388-396 · toViewerPermissions L398-425 · +12 more
 
 ## packages/source-control-gitcafe/src/shared/
-- `definition.test.ts` (100)
-- `definition.ts` (148)
-  parseChangeRequestUrl L33-37 · decodeGitCafePath L41-48 · settings L50-60 · GitCafeSettings L61 · definition L63-134 · parsePullRequestUrl L136-142 · canonicalizePullRequestUrl L144-147
+- `definition.test.ts` (101)
+- `definition.ts` (149)
+  parseChangeRequestUrl L34-38 · decodeGitCafePath L42-49 · settings L51-61 · GitCafeSettings L62 · definition L64-135 · parsePullRequestUrl L137-143 · canonicalizePullRequestUrl L145-148
 - `icon.ts` (7)
   icon L3-6
 
 ## packages/source-control-gitcafe/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

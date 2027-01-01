@@ -10,7 +10,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   VOID L3-9 · TAG L10-13 · CLOSES_PARAGRAPH L14-18 · hastSize L47-58 · HtmlBlock L60-68 · mayImplyEndTag L69-85 · htmlBlocks L86-165
 - `markdownText.ts` (88)
   replaceDirectives L17-49 · inlineDirectiveMarkdown L50-61 · renderCodexInlineDirectivesAsMarkdown L63-67 · renderCodexDirectivesForCopy L68-78 · decodeMarkdownLinkEscapes L79-87
-- `wordsHast.test.ts` (747)
-- `wordsHast.ts` (2473)
-  MarkdownExtensions L41-80 · WordsHastOptions L82-97 · RenderOptions L137 · renderToHtml L144-160 · properties L164-186 · Tokenized L188-196 · isMarkdownHardBreak L201-203 · isEscapedAlertQuote L208-210 · blockquotes L215-226 · opensWithAlertMarker L228-238 · tokenize L239-476 · hasRawHeading L485-503 · parse L504-506 · MarkdownHtml L508-515 · markdownHtml L517-533 · parseHtml L540-580 · verifyPositions L582-599 · openParagraph L600-609 · normalizeRawTables L610-617 · normalizeRawTable L619-641 · sanitizeMath L718-740 · StashedMath L742-745 · Walk L747-764 · utf16Offsets L769-800 · directiveAttributes L813-828 · codexDirective L829-868 · stripPositions L872-881 · recoverIndentedCode L882-944 · isLooseList L945-960 · keepListNumbers L964-977 · +38 more
+- `wordsHast.test.ts` (774)
+- `wordsHast.ts` (2508)
+  MarkdownExtensions L46-85 · WordsHastOptions L87-102 · RenderOptions L142 · renderToHtml L149-165 · properties L169-191 · Tokenized L193-201 · isMarkdownHardBreak L206-208 · isEscapedAlertQuote L213-215 · blockquotes L220-231 · opensWithAlertMarker L233-243 · tokenize L244-481 · hasRawHeading L490-508 · parse L509-511 · MarkdownHtml L513-520 · markdownHtml L522-542 · parseHtml L549-589 · verifyPositions L591-608 · openParagraph L609-618 · normalizeRawTables L619-626 · normalizeRawTable L628-650 · sanitizeMath L727-749 · StashedMath L751-754 · Walk L756-773 · utf16Offsets L778-810 · directiveAttributes L823-838 · codexDirective L839-878 · stripPositions L882-891 · recoverIndentedCode L892-954 · isLooseList L955-970 · keepListNumbers L974-987 · +39 more
 - `wordsWasm.d.ts` (5)

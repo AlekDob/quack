@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/source-control-gitlab/src/server/
 - `GitLabCli.test.ts` (376)
   processOutput L22-375
-- `GitLabCli.ts` (995)
-  GitLabCliUnavailableError L49-60 · GitLabCliAuthenticationError L62-73 · GitLabCliRateLimitError L75-90 · GitLabMergeRequestNotFoundError L92-129 · GitLabCliTimeoutError L131-142 · GitLabCliCommandError L144-194 · GitLabMergeRequestListDecodeError L196-210 · GitLabMergeRequestDecodeError L212-227 · GitLabRepositoryDecodeError L229-249 · GitLabNamespaceDecodeError L251-266 · GitLabMergeRequestBodyReadError L268-284 · GitLabCliError L286-298 · GitLabCliError L299 · GitLabMergeRequestSummary L301-316 · GitLabRepositoryCloneUrls L318-322 · GitLabCli L324-390 · normalizeRepositoryCloneUrls L425-433 · stateArgs L435-446 · normalizeHeadSelector L448-452 · sourceRefName L454-459 · toSummaryWithOptionalUpdatedAt L461-468 · parseRepositoryPath L470-484 · parseRepositoryLookup L486-506 · WITHOUT_ENVIRONMENT_TOKEN L537-539 · hasEnvironmentToken L541-542 · defaultHost L544-545 · hostOf L547-554 · make L555-992 · layer L994
+- `GitLabCli.ts` (1004)
+  GitLabCliUnavailableError L53-64 · GitLabCliAuthenticationError L66-77 · GitLabCliRateLimitError L79-94 · GitLabMergeRequestNotFoundError L96-133 · GitLabCliTimeoutError L135-146 · GitLabCliCommandError L148-198 · GitLabMergeRequestListDecodeError L200-214 · GitLabMergeRequestDecodeError L216-231 · GitLabRepositoryDecodeError L233-253 · GitLabNamespaceDecodeError L255-270 · GitLabMergeRequestBodyReadError L272-288 · GitLabCliError L290-302 · GitLabCliError L303 · GitLabMergeRequestSummary L305-320 · GitLabRepositoryCloneUrls L322-326 · GitLabCli L328-394 · normalizeRepositoryCloneUrls L429-437 · stateArgs L439-452 · mergeRequestArgument L453-455 · normalizeHeadSelector L457-461 · sourceRefName L463-468 · toSummaryWithOptionalUpdatedAt L470-477 · parseRepositoryPath L479-493 · parseRepositoryLookup L495-515 · WITHOUT_ENVIRONMENT_TOKEN L546-548 · hasEnvironmentToken L550-551 · defaultHost L553-554 · hostOf L556-563 · make L564-1001 · layer L1003
 - `GitLabCredentials.test.ts` (105) — A scripted glab: `config get <key> --host <host>` reads `config`, falling back to its `""` entry
   harness L15-36
 - `GitLabCredentials.ts` (113) — How long a token is reused before `glab` is asked again.
@@ -26,7 +26,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `GitLabPullRequestProvider.test.ts` (1088)
 - `GitLabPullRequestProvider.ts` (882)
   gitLabViewerPermissions L76-102 · gitLabProviderFailure L112-135 · make L146-859 · sameLogin L861-863 · withListState L865-881
-- `GitLabSourceControlProvider.git.test.ts` (215) — oxlint-disable effecttsgo/node-builtin-import -- writes template files into a real temp git checkout synchrono
+- `GitLabSourceControlProvider.git.test.ts` (218) — oxlint-disable effecttsgo/node-builtin-import -- writes template files into a real temp git checkout synchrono
 - `GitLabSourceControlProvider.test.ts` (348)
   makeProvider L19-347
 - `GitLabSourceControlProvider.ts` (505)
@@ -61,8 +61,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `icon.ts` (24)
   icon L3-23
 - `referenceAutolinks.test.ts` (49)
-- `referenceAutolinks.ts` (86) — GitLab's autolinked references: `#12` issues and `!12` merge requests, qualified by
-  gitLabReferenceAutolinks L16-85
+- `referenceAutolinks.ts` (88) — GitLab's autolinked references: `#12` issues and `!12` merge requests, qualified by
+  gitLabReferenceAutolinks L16-87
 
 ## packages/source-control-gitlab/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

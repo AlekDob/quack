@@ -26,16 +26,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AcpAgentOptions L26-30 · AcpRequestHandler L32 · AcpAgent L34-161 · AcpCoreAgentRequestHandlers L163-194 · make L199-557 · layerStdio L559-565
 - `client.test.ts` (1486)
   concatBytes L98-1439
-- `client.ts` (1472)
-  AcpClientOptions L46-61 · AcpClientRaw L63-72 · AcpRequestHandler L74 · AcpClient L76-234 · AcpCoreRequestHandlers L236-276 · AcpNotificationHandlers L278-281 · BufferedNotificationHandler L283-286 · normalizeContentBlock L290-301 · normalizeToolCallContent L303-316 · normalizeToolCallUpdate L318-335 · normalizeConfigOption L337-366 · normalizeConfigOptions L368-375 · normalizeSessionUpdate L377-541 · normalizeV1SessionUpdate L543-585 · toV2McpServer L587-597 · toV2ResumeRequest L599-609 · toV2ForkRequest L611-617 · normalizeInitializeResponse L619-720 · toV2InitializeRequest L722-740 · toNegotiatingInitializeRequest L742-750 · isV2InitializeResponse L752-756 · normalizeV2SessionSetupResponse L758-770 · normalizePermissionRequest L772-799 · make L802-1459 · layerChildProcess L1461-1471
+- `client.ts` (1475)
+  AcpClientOptions L46-63 · AcpClientRaw L65-74 · AcpRequestHandler L76 · AcpClient L78-236 · AcpCoreRequestHandlers L238-278 · AcpNotificationHandlers L280-283 · BufferedNotificationHandler L285-288 · normalizeContentBlock L292-303 · normalizeToolCallContent L305-318 · normalizeToolCallUpdate L320-337 · normalizeConfigOption L339-368 · normalizeConfigOptions L370-377 · normalizeSessionUpdate L379-543 · normalizeV1SessionUpdate L545-587 · toV2McpServer L589-599 · toV2ResumeRequest L601-611 · toV2ForkRequest L613-619 · normalizeInitializeResponse L621-722 · toV2InitializeRequest L724-742 · toNegotiatingInitializeRequest L744-752 · isV2InitializeResponse L754-758 · normalizeV2SessionSetupResponse L760-772 · normalizePermissionRequest L774-801 · make L804-1462 · layerChildProcess L1464-1474
 - `compat.ts` (475)
   Meta L4 · AcpMeta L5 · KnownContentBlock L6-9 · ContentBlock L11-21 · AbsolutePath L23 · AvailableCommand L24-26 · CloseSessionRequest L27 · CloseSessionResponse L28 · DeleteSessionRequest L29 · DeleteSessionResponse L30 · ListProvidersRequest L31 · ListProvidersResponse L32 · SetProviderRequest L33 · SetProviderResponse L34 · DisableProviderRequest L35 · DisableProviderResponse L36 · ConnectMcpRequest L37 · ConnectMcpResponse L38 · MessageMcpRequest L39 · MessageMcpNotification L40 · MessageMcpResponse L41 · DisconnectMcpRequest L42 · DisconnectMcpResponse L43 · CompleteElicitationNotification L44 · CreateElicitationRequest L45 · CreateElicitationResponse L46 · ElicitationContentValue L47 · ForkSessionRequest L48-50 · ListSessionsRequest L51 · ListSessionsResponse L52 · +69 more
 - `errors.test.ts` (52)
 - `errors.ts` (462)
   AcpRequestOperation L22 · AcpRequestId L24 · AcpRequestId L25 · AcpSchemaIssueKind L40 · AcpSchemaIssueDiagnostics L42-46 · AcpRequestDiagnostics L144-152 · AcpSpawnError L154-163 · AcpProcessExitedError L165-185 · AcpProtocolParseOperation L187-191 · AcpProtocolParseOperation L192 · AcpProtocolParseError L194-239 · AcpTransportError L241-260 · AcpInputStreamEndedError L262-269 · AcpRequestError L271-450 · AcpError L452-459 · AcpError L461
 - `protocol.test.ts` (811)
-- `protocol.ts` (1258)
-  AcpProtocolLogEvent L29-33 · AcpRequestContext L35-38 · acpRequestIdentity L40-44 · AcpRequestHandler L46-49 · AcpIncomingNotification L51-69 · AcpStdio L71-73 · AcpPatchedProtocolOptions L75-130 · AcpOutgoingQueued L131-134 · AcpPatchedProtocol L136-142 · AcpPendingRequest L144-149 · AcpDecodedWireMessage L150-153 · AcpBufferedRawNotification L155-158 · AcpOutgoingWrite L160-163 · AcpOutgoingWriterState L165-172 · DecodeSessionUpdate L230-232 · normalizeOutgoingFrame L342-363 · RPC_REQUEST_ID_START L391 · normalizeAcpJsonRpcError L400-419 · makeAcpPatchedProtocol L421-1255
+- `protocol.ts` (1259)
+  AcpProtocolLogEvent L29-33 · AcpRequestContext L35-38 · acpRequestIdentity L40-44 · AcpRequestHandler L46-49 · AcpIncomingNotification L51-69 · AcpStdio L71-73 · AcpPatchedProtocolOptions L75-131 · AcpOutgoingQueued L132-135 · AcpPatchedProtocol L137-143 · AcpPendingRequest L145-150 · AcpDecodedWireMessage L151-154 · AcpBufferedRawNotification L156-159 · AcpOutgoingWrite L161-164 · AcpOutgoingWriterState L166-173 · DecodeSessionUpdate L231-233 · normalizeOutgoingFrame L343-364 · RPC_REQUEST_ID_START L392 · normalizeAcpJsonRpcError L401-420 · makeAcpPatchedProtocol L422-1256
 - `rpc.ts` (416)
   V1_AGENT_METHODS L10-16 · V1_CLIENT_METHODS L18-29 · AgentRpcs L127-142 · CompatAgentRpcs L281-301 · ClientRpcs L350-356 · CompatClientRpcs L400-415
 - `schema.test.ts` (60)
@@ -45,4 +45,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `acp-mock-peer.ts` (245)
 
 ## packages/effect-acp/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/issues/
-- `IssueAssigneesScreen.tsx` (125)
-  IssueAssigneesScreen L28-124
+- `IssueAssigneesScreen.tsx` (124)
+  IssueAssigneesScreen L27-123
 - `IssueCandidatesSheet.tsx` (132)
   Candidate L14-22 · IssueCandidatesSheet L23-131
 - `IssueCommentComposer.tsx` (359)
@@ -22,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueListRow L20-119
 - `IssueRouteScreen.tsx` (829)
   IssueAccess L74 · IssueReactions L76-107 · IssueStateControl L109-149 · IssueIdentity L151-236 · LinkedPullRequests L238-294 · LinkedThreads L295-356 · IssueCommentCard L358-398 · IssueEventRow L400-470 · IssueLoadingBody L472-501 · IssueRouteScreen L502-504 · IssueRoute L506-828
-- `IssuesScreen.tsx` (656)
-  choices L90-102 · IssuesScreen L113-655
+- `IssuesScreen.tsx` (663)
+  choices L90-102 · IssuesScreen L113-662
 - `issueListFilters.ts` (17) — Shared by the list and the sheets that search a tracker for a label or person.
   issueListFiltersAtom L7-12 · issueProjectFilterAtom L13-16
 - `issueParams.ts` (86) — Route params that name one issue. Plain strings, so a link can carry them.

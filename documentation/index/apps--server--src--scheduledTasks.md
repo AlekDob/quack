@@ -9,13 +9,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `RelayDeliveryProof.ts` (100) — Trust relay headers only with a mint-key-signed proof; otherwise handle the webhook as a direct request.
   RelayDelivery L32-35 · RelayDeliveryProof L40-48 · layer L97-99
 - `Schedule.test.ts` (174)
-- `Schedule.ts` (244)
-  parseTimeOfDay L10-14 · effectiveIntervalMs L16-18 · nextScheduledRunAt L20-62 · rezonedFixedTimeSlot L74-92 · weekdayKey L94-98 · isSameSchedule L100-119 · isMissedFixedTimeRun L123-136 · slotSavedAhead L137-163 · makeSlotCorrections L171-231 · currentFixedTimeSlot L232-243
+- `Schedule.ts` (241)
+  parseTimeOfDay L10-14 · nextScheduledRunAt L16-58 · rezonedFixedTimeSlot L70-88 · weekdayKey L90-94 · isSameSchedule L96-116 · isMissedFixedTimeRun L120-133 · slotSavedAhead L134-160 · makeSlotCorrections L168-228 · currentFixedTimeSlot L229-240
 - `ScheduledTaskService.interval.test.ts` (511)
 - `ScheduledTaskService.schedule.test.ts` (790)
-- `ScheduledTaskService.test.ts` (1935)
-- `ScheduledTaskService.ts` (3692)
-  WEBHOOK_ROUTE_PREFIX L117-119 · scheduledTaskIdForCommand L120-121 · WebhookOrigin L160-162 · relayHookBaseUrl L166-176 · ScheduledTaskWebhookOrigin L178-183 · WebhookDeliverySkipped L185-188 · RateWindow L190-193 · WebhookTriggerRequest L195-201 · WebhookDeliveryOutcome L203-216 · WebhookTriggerResult L218-232 · resolveThreadMode L262-269 · ScheduledTaskRow L271-300 · WebhookDeliverySummaryRow L302-314 · WebhookDeliveryRow L316-321 · ScheduledTaskService L323-373 · taskError L375-381 · iso L383-385 · nextRunAt L398-423 · nextRunAfterRun L424-440 · requireFutureOnce L441-449 · errorMessage L451-454 · dispatchErrorMessage L456-470 · threadMovedAway L471-474 · webhookPath L476-478 · webhookEndpoint L480-493 · listDueTasks L546-579 · layer L581-3691
+- `ScheduledTaskService.test.ts` (2208)
+- `ScheduledTaskService.ts` (3840)
+  WEBHOOK_ROUTE_PREFIX L118-120 · scheduledTaskIdForCommand L121-122 · WebhookOrigin L161-163 · relayHookBaseUrl L167-177 · ScheduledTaskWebhookOrigin L179-184 · WebhookDeliverySkipped L186-189 · RateWindow L191-194 · WebhookTriggerRequest L196-202 · WebhookDeliveryOutcome L204-217 · WebhookTriggerResult L219-233 · resolveThreadMode L263-270 · ScheduledTaskRow L272-301 · WebhookDeliverySummaryRow L303-315 · WebhookDeliveryRow L317-322 · ScheduledTaskService L324-374 · taskError L376-382 · iso L384-386 · nextRunAt L402-427 · nextRunAfterRun L428-444 · requireFutureOnce L445-453 · errorMessage L455-458 · dispatchErrorMessage L460-474 · threadMovedAway L475-478 · webhookPath L480-482 · webhookEndpoint L484-497 · listDueTasks L550-583 · layer L585-3839
 - `ScheduledTaskService.webhook.test.ts` (852) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no createHmac.
   LaunchInput L47
 - `webhookDedupe.ts` (129) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Keys need a deterministic digest, not random bytes.
@@ -27,9 +27,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WebhookTestApi L44
 - `webhookRoute.ts` (205)
   WEBHOOK_MAX_BODY_BYTES L21-23 · layer L37-204
-- `webhookTemplate.test.ts` (243)
-- `webhookTemplate.ts` (219) — Frame untrusted values with unpredictable per-request tags and break their mentions, preserving template menti
-  WebhookRequest L4-10 · RenderedWebhookPrompt L12-15 · redactHeaders L21-28 · redactQuery L30-47 · paramsObject L58-62 · isWebhookRawNumber L73-77 · parseBody L86-94 · hasWebhookWildcard L99-107 · lookup L108-130 · stringify L132-136 · formatWebhookRequest L138-154 · webhookExpressionResolver L155-187 · renderWebhookPrompt L189-218
+- `webhookTemplate.test.ts` (254)
+- `webhookTemplate.ts` (221) — Frame untrusted values with unpredictable per-request tags and break their mentions, preserving template menti
+  WebhookRequest L4-10 · RenderedWebhookPrompt L12-15 · redactHeaders L21-28 · redactQuery L30-47 · paramsObject L58-62 · isWebhookRawNumber L73-77 · parseBody L86-94 · hasWebhookWildcard L99-107 · lookup L108-130 · stringify L132-136 · formatWebhookRequest L138-154 · webhookExpressionResolver L155-187 · renderWebhookPrompt L189-220
 - `webhookUrlToken.ts` (11) — Shows a webhook URL with its last segment withheld, as Settings is where the full URL lives.
   WITHHELD L1 · withoutWebhookUrlToken L9-10
 - `webhookVerification.test.ts` (72) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Node's HMAC is an independent oracle for the Effect

@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/modelPicker/
-- `ModelPicker.tsx` (1205)
-  ThreadRef L91 · DraftModelPickerTarget L92-100 · PickerTarget L101 · Rail L102 · isDraftTarget L104-108 · RUNTIME_MODE_CHOICES L109-119 · useThreadPicks L127-165 · useModelSummary L172-183 · RailRowMap L185-194 · MainRowMap L201-226 · PickerActions L228-235 · OptionsState L237-244 · RailItemView L258-305 · SectionHeaderView L311-340 · ModelRowView L342-465 · LegacyToggleView L466-485 · OptionMenuRow L487-533 · OptionToggleRow L535-574 · OptionsCardView L576-689 · ListOptionsView L699-702 · EmptyView L704-711 · ModelPickerContent L713-1167 · presentModelSheet L1173-1196 · openModelPicker L1197-1201 · openModelPickerForDraft L1202-1204
+- `ModelPicker.tsx` (1301)
+  ThreadRef L99 · DraftModelPickerTarget L100-119 · PickerTarget L120 · Rail L121 · isDraftTarget L123-127 · RUNTIME_MODE_CHOICES L128-138 · useThreadPicks L149-190 · useModelSummary L197-207 · RailRowMap L209-218 · MainRowMap L225-254 · PickerActions L256-264 · OptionsState L266-273 · RailItemView L287-334 · SectionHeaderView L340-369 · ModelRowView L371-492 · NoModelRowView L494-531 · LegacyToggleView L532-551 · OptionMenuRow L553-599 · OptionToggleRow L601-640 · OptionsCardView L642-757 · ListOptionsView L768-771 · EmptyView L773-780 · ModelPickerContent L782-1261 · presentModelSheet L1267-1292 · openModelPicker L1293-1297 · openModelPickerForDraft L1298-1300
 - `ProviderIcon.tsx` (176)
   boxLayout L17-24 · isSvgIconUrl L30-36 · acpImageStyle L38-52 · ProviderIcon L53-102 · ProviderInstanceIcon L103-175
 - `modelOptions.test.ts` (95)

@@ -13,7 +13,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Cursor.replay.test.ts` (42)
 - `Fx.replay.test.ts` (30) — Recorded where fx's snapshot offers no Full access (0.0.13), so a thread
 - `Kiro.replay.test.ts` (15)
-- `Muse.replay.test.ts` (20)
+- `Muse.replay.test.ts` (150)
 - `OpenCode.replay.test.ts` (505)
   runOpenCodeReplayFixture L34-43 · undecodableEvent L500-504
 - `Pi.replay.test.ts` (15)

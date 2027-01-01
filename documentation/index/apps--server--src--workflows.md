@@ -6,41 +6,41 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/workflows/
-- `WorkflowAgentLinks.test.ts` (567)
+- `WorkflowAgentLinks.test.ts` (589)
   Call L26-31
-- `WorkflowAgentLinks.ts` (387) — Agent steps in a linked environment: the same three operations, as that environment's T3 tools.
-  Service L55 · make L57-386
-- `WorkflowAgentThreads.ts` (406) — Agent steps as threads: a step's turn is an ordinary thread turn that was asked for a result.
-  layer L405
-- `WorkflowAgents.ts` (138) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Digest is effectful; a sync hash keeps age
-  WorkflowAgentError L15-27 · AgentModel L29-36 · AgentLaunch L37-42 · AgentTurn L44-53 · AgentTurn L54 · AgentResult L56-69 · AgentResult L70-72 · launchOnContinue L73-78 · isProjectPath L79-86 · agentMessageId L87-88 · WorkflowAgents L90-137
-- `WorkflowEngine.ts` (1779) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
-  Sent L104-107 · layer L1749-1778
+- `WorkflowAgentLinks.ts` (393) — Agent steps in a linked environment: the same three operations, as that environment's T3 tools.
+  Service L55 · make L57-392
+- `WorkflowAgentThreads.ts` (436) — Agent steps as threads: a step's turn is an ordinary thread turn that was asked for a result.
+  layer L435
+- `WorkflowAgents.ts` (140) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Digest is effectful; a sync hash keeps age
+  WorkflowAgentError L15-27 · AgentModel L29-36 · AgentLaunch L37-42 · AgentTurn L44-53 · AgentTurn L54 · AgentResult L56-71 · AgentResult L72-74 · launchOnContinue L75-80 · isProjectPath L81-88 · agentMessageId L89-90 · WorkflowAgents L92-139
+- `WorkflowEngine.ts` (1814) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
+  Sent L104-107 · layer L1783-1813
 - `WorkflowForge.test.ts` (301)
 - `WorkflowForge.ts` (685) — Issues and pull requests for workflows: the same trackers and hosts the app's own Issues and
   WorkflowForgeError L42-54 · Issue L55 · Issue L56-57 · PullRequest L58 · PullRequest L59-62 · IssueAddress L63-66 · PullRequestAddress L67-71 · PullRequestStanding L72-78 · PullRequestStanding L79 · PullRequestUntil L80-81 · PullRequestWatch L82-95 · standingOf L99-123 · isSettled L124-133 · IssueQuery L135-146 · PullRequestQuery L147-155 · IssuePage L156-161 · PullRequestPage L162-170 · answersPullRequestQuery L171-174 · PullRequestSeen L176-177 · pullRequestReferenceOf L178-195 · linkedPullRequestReferences L196-223 · SubjectInput L224-234 · subjectReference L258-307 · WorkflowForge L309-353 · unavailable L362-380 · plain L381-386 · plainForge L387-404 · layer L406-684
-- `WorkflowRuntime.test.ts` (775)
-- `WorkflowRuntime.ts` (1103) — Workflows in the running server: every file in one folder defines some, and the folder can
-  WorkflowDefinitionsLoadError L59-68 · WorkflowDefinitions L69-82 · Evaluation L104-107 · loadDefinitions L227-265 · make L337-896 · gate L897-1063 · layer L1064-1102
-- `WorkflowStore.test.ts` (1099)
-- `WorkflowStore.ts` (2091)
-  SignalAddress L29-36 · SignalSender L37-43 · RunParent L44-49 · RunSummaryRow L50-72 · RunRow L73-75 · RunningThread L78-85 · StepRow L87-101 · WaitRow L102-115 · ReferenceInput L116-124 · ReferenceRow L125-136 · jsonText L137 · jsonValue L138-140 · subjectOf L173 · WorkflowMilestone L177-178 · WorkflowMilestoneNews L179-197 · WAITING_LISTED L204 · detailCut L206 · prefixUpperBound L231-244 · WorkflowStore L246-586 · PlaceRow L587-599 · adoptStepTurn L600-615 · make L617-2088 · layer L2090
-- `Workflows.test.ts` (4499)
+- `WorkflowRuntime.test.ts` (969)
+- `WorkflowRuntime.ts` (1154) — Workflows in the running server: every file in one folder defines some, and the folder can
+  WorkflowDefinitionsLoadError L60-69 · WorkflowDefinitions L70-83 · Evaluation L105-108 · HelperSource L118-119 · loadDefinitions L247-285 · make L358-943 · gate L944-1114 · layer L1115-1153
+- `WorkflowStore.test.ts` (1134)
+- `WorkflowStore.ts` (2138)
+  SignalAddress L29-36 · SignalCopy L37-44 · KeptSignal L45-52 · SignalSender L53-59 · RunParent L60-65 · RunSummaryRow L66-88 · RunRow L89-91 · RunningThread L94-101 · StepRow L103-117 · WaitRow L118-131 · ReferenceInput L132-140 · ReferenceRow L141-152 · jsonText L153 · jsonValue L154-156 · subjectOf L189 · WorkflowMilestone L193-194 · WorkflowMilestoneNews L195-213 · WAITING_LISTED L220 · detailCut L222 · MailRow L239-245 · sameAddress L264-266 · prefixUpperBound L267-280 · WorkflowStore L282-616 · PlaceRow L617-629 · adoptStepTurn L630-645 · make L647-2135 · layer L2137
+- `Workflows.test.ts` (4772)
   Latch L73-81 · Started L639-641
-- `Workflows.ts` (299)
-  HOOK_PREFIX L22-24 · hookId L27-28 · WorkflowNotRegisteredError L30-39 · WorkflowRunNotFoundError L41-48 · WorkflowInputError L50-59 · WorkflowHookBusyError L60-69 · WorkflowError L71-75 · Workflows L77-214 · disabled L224-259 · wholeLists L260-269 · OFF L271-272 · off L282-298
+- `Workflows.ts` (305)
+  HOOK_PREFIX L22-24 · hookId L27-28 · WorkflowNotRegisteredError L30-39 · WorkflowRunNotFoundError L41-48 · WorkflowInputError L50-59 · WorkflowHookBusyError L60-69 · WorkflowError L71-75 · Workflows L77-220 · disabled L230-265 · wholeLists L266-275 · OFF L277-278 · off L288-304
 - `api.ts` (28) — Everything a definitions module is handed. A workflow file imports nothing: an installed server
 - `forgeApi.ts` (110) — Issues and pull requests as a workflow file sees them: triggers, calls for inside a step, and a
   issues L28-57 · pullRequests L58-109
-- `options.ts` (32) — The duration `input` is, or an error that names `what` and shows one that reads.
-  durationOf L5-17 · checkOptions L18-31
+- `options.ts` (48) — The duration `input` is, or an error that names `what` and shows one that reads.
+  durationOf L16-33 · checkOptions L34-47
 - `runReferences.ts` (96) — What a run touched, for a person reading the run: the issue that started it, the pull request a
   StepReferences L15-20 · noteFor L21-39 · noteReference L40-45 · subjectSet L46-51 · stepReferences L53-60 · issueReference L61-79 · pullRequestReference L80-95
-- `stepServices.ts` (557) — What a step's own code may use besides plain Effect: state shared between runs, and a way to
-  KeyValues L29-40 · SendSignal L42-48 · EveryoneAt L49-52 · SendSignalToAll L53-55 · RunSummary L56-68 · RunFilter L69-82 · Signals L83-93 · StartRun L95-105 · CancelRun L107 · WithdrawQuestion L108-112 · ListRuns L113-115 · Runs L116-128 · InStep L130-135 · EngineLink L136-167 · InFlight L168-179 · layerEngineLink L208-211 · forStep L223-290 · layerKeyValues L292-332 · StoreValueError L333-346 · store L409-411 · WorkflowName L412 · signal L420-447 · start L448-469 · signalAll L470-489 · cancel L490-497 · withdraw L498-512 · runs L513-556
+- `stepServices.ts` (558) — What a step's own code may use besides plain Effect: state shared between runs, and a way to
+  KeyValues L29-40 · SendSignal L42-48 · EveryoneAt L49-52 · SendSignalToAll L53-55 · RunSummary L56-68 · RunFilter L69-82 · Signals L83-93 · StartRun L95-105 · CancelRun L107 · WithdrawQuestion L108-112 · ListRuns L113-115 · Runs L116-128 · InStep L130-135 · EngineLink L136-167 · InFlight L168-179 · layerEngineLink L208-211 · forStep L223-290 · layerKeyValues L292-332 · StoreValueError L333-346 · store L409-411 · WorkflowName L412 · signal L420-448 · start L449-470 · signalAll L471-490 · cancel L491-498 · withdraw L499-513 · runs L514-557
 - `triggers.ts` (199) — What starts a run by itself. A trigger hands its workflow one value, so a workflow that lists
   Tick L11 · Tick L12-14 · WebhookRequest L15-20 · WebhookRequest L21 · ScheduleTrigger L23-34 · WebhookTrigger L35-40 · OpenedTrigger L41-49 · Trigger L50-54 · every L55-66 · currentScheduleId L82-94 · daily L95-128 · webhook L129-137 · checkTriggers L138-160 · issuesOpened L175-191 · pullRequestsOpened L192-198
-- `workflow.ts` (1247) — The author-facing primitives. A workflow body is replayed after a restart, so anything that
-  StepFailed L50-59 · WorkflowStop L60-70 · RunContext L71-93 · InRun L94-100 · claim L101-130 · text L131-151 · journaled L200-244 · ChildEnd L245-249 · StepRetry L251-256 · StepAttempt L265-267 · step L282-321 · sleep L381-415 · Woke L417-424 · wakeOf L432 · jsonSchemaOf L489-497 · waitAs L498-504 · WaitOptions L506-522 · answerStamped L523-547 · wait L687-699 · within L764-785 · stop L786-793 · skip L794-797 · title L798-820 · tags L821-850 · subject L851-870 · AskKinds L871-873 · WorkflowDefinition L891-916 · RunEnd L917-927 · invoke L928-949 · END_STEP L993 · +5 more
-- `workflowAgent.ts` (722) — The steps that involve someone else: an agent that returns data, and a person who answers.
-  AgentThread L37-41 · AgentOptions L48-71 · Attempt L73-75 · TurnWatch L105-115 · TurnWatch L116-118 · TurnEnd L119-122 · TurnEnd L123-125 · settleTurn L126-222 · agent L554-568 · AskChoice L569-575 · AskLink L576-579 · ChoiceValue L581-583 · AskAnswer L584-592 · ask L647-707 · answerProblem L708-721
+- `workflow.ts` (1246) — The author-facing primitives. A workflow body is replayed after a restart, so anything that
+  StepFailed L50-59 · WorkflowStop L60-70 · RunContext L71-93 · InRun L94-100 · claim L101-130 · text L131-151 · journaled L200-244 · ChildEnd L245-249 · StepRetry L251-256 · StepAttempt L265-267 · step L282-321 · sleep L381-415 · Woke L417-424 · wakeOf L432 · jsonSchemaOf L489-497 · waitAs L498-504 · WaitOptions L506-522 · answerStamped L523-547 · wait L684-696 · within L761-782 · stop L783-790 · skip L791-794 · title L795-817 · tags L818-847 · subject L848-867 · AskKinds L868-870 · WorkflowDefinition L888-913 · RunEnd L914-924 · invoke L925-946 · END_STEP L990 · +5 more
+- `workflowAgent.ts` (725) — The steps that involve someone else: an agent that returns data, and a person who answers.
+  AgentThread L37-41 · AgentOptions L48-71 · Attempt L73-75 · TurnWatch L105-115 · TurnWatch L116-118 · TurnEnd L119-122 · TurnEnd L123-125 · settleTurn L126-222 · agent L557-571 · AskChoice L572-578 · AskLink L579-582 · ChoiceValue L584-586 · AskAnswer L587-595 · ask L650-710 · answerProblem L711-724

@@ -19,6 +19,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HOST_CONTEXT_CHANGED_METHOD L1 · OPEN_LINK_METHOD L2 · SIZE_CHANGED_METHOD L3-4 · SHORTCUTS_METHOD L5 · KEY_DOWN_METHOD L6 · OPEN_IMAGE_METHOD L7 · THEME_FRAGMENT_KEY L9 · CONTAIN_SCROLL_FRAGMENT_KEY L11 · INERT_LINKS_FRAGMENT_KEY L13 · FILE_PREVIEW_SCROLL_METHOD L15 · FILE_PREVIEW_RESTORE_SCROLL_METHOD L16 · FILE_PREVIEW_SCROLL_RESTORED_METHOD L17 · SELECTION_METHOD L18
 - `scrollIntoView.js` (78) — Native scrollIntoView also scrolls the chat outside the iframe. Walk from the innermost
   alignmentDelta L1-10 · containedScrollIntoView L16-77
-- `selection.js` (55)
+- `selection.js` (56)
 - `shortcuts.js` (82)
   candidateKeys L8-24 · listenForShortcuts L26-81

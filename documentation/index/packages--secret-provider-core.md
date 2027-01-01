@@ -18,4 +18,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SecretProviderDefinition L5-13 · defineSecretProvider L15-17 · SecretProviderDefinitionRegistry L19-22 · makeSecretProviderDefinitionRegistry L24-35
 
 ## packages/secret-provider-core/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

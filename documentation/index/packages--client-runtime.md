@@ -6,6 +6,5 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/
-- `README.md` (38) — Client Runtime
-  Public subpaths L6-20 · Dependency direction L22-37
+- `README.md` (11) — Client runtime
 - `vite.config.ts` (32) — Vitest reads and rewrites these caches while running otherwise unchanged tests.

@@ -36,4 +36,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FxListedModel L67-74 · FxBackendProbe L75-88 · buildInitialFxProviderSnapshot L151-164 · fxAuth L272-278 · checkFxProviderStatus L357-470 · readFxDefaultChoice L471-486
 
 ## packages/provider-fx/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

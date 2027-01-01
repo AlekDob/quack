@@ -13,11 +13,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ThreadLinkPrompt.tsx` (56)
   ThreadLinkPrompt L16-55
 - `copyPromptLink.test.ts` (60)
-- `copyPromptLink.ts` (94)
-  promptLinkFor L29-41 · promptLinkRepositoryOf L43-50 · composerPromptLink L52-78 · copyPromptLink L80-93
-- `linkedPrompt.test.ts` (88)
-  preparingImage L26-29 · attachDraft L31-37 · seedPendingKey L39-48 · expectReplaceDraft L50-87
-- `linkedPrompt.ts` (84)
-  warnAboutHiddenCharacters L17-33 · placeLinkedPrompt L35-83
+- `copyPromptLink.ts` (83)
+  promptLinkFor L27-39 · composerPromptLink L41-67 · copyPromptLink L69-82
+- `linkedPrompt.test.ts` (101)
+  preparingImage L32-35 · attachDraft L37-43 · seedPendingKey L45-54 · expectReplaceDraft L56-100
+- `linkedPrompt.ts` (89)
+  warnAboutHiddenCharacters L17-33 · placeLinkedPrompt L35-88
 - `useRawLocationSearch.ts` (23) — The router's searchStr and href have already parsed and reserialized JSON values (`prompt=123`,
   useRawLocation L6-14 · useRawLocationSearch L16-18 · useRawLocationHref L20-22

@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/relay/
-- `AgentAwarenessRelay.test.ts` (1328)
+- `AgentAwarenessRelay.test.ts` (1361)
   shell L53-96 · waitingChild L100-121
-- `AgentAwarenessRelay.ts` (1278)
-  AgentAwarenessRelay L61-71 · eventThreadId L73-75 · shouldPublishAgentAwarenessEvent L77-144 · makeAgentAwarenessPublishWorker L146-161 · agentAwarenessPublishIdentity L163-176 · hasLivePublishedState L181-187 · resolveAgentActivityPublishingStartupState L189-200 · isHeartbeatPhase L204-206 · isWaitingPhase L208-212 · waitIdentity L213-215 · sanitizeRelayAgentActivityState L228-240 · relayEnvironmentClient L242-244 · deliveryStats L246-283 · describeThreadShellForAwareness L309-325 · WaitingChild L327-330 · SubagentWait L332-334 · resolveAgentAwarenessRelayPublishSnapshot L344-403 · snoozedCompletion L404-414 · terminalWorkSinceStart L416-421 · resolveAgentAwarenessRelayActiveThreadIds L423-451 · AgentAwarenessSource L453-461 · makeWithSource L462-1270 · make L1271-1275 · layer L1277
+- `AgentAwarenessRelay.ts` (1280)
+  AgentAwarenessRelay L61-71 · eventThreadId L73-75 · shouldPublishAgentAwarenessEvent L77-144 · makeAgentAwarenessPublishWorker L146-161 · agentAwarenessPublishIdentity L163-178 · hasLivePublishedState L183-189 · resolveAgentActivityPublishingStartupState L191-202 · isHeartbeatPhase L206-208 · isWaitingPhase L210-214 · waitIdentity L215-217 · sanitizeRelayAgentActivityState L230-242 · relayEnvironmentClient L244-246 · deliveryStats L248-285 · describeThreadShellForAwareness L311-327 · WaitingChild L329-332 · SubagentWait L334-336 · resolveAgentAwarenessRelayPublishSnapshot L346-405 · snoozedCompletion L406-416 · terminalWorkSinceStart L418-423 · resolveAgentAwarenessRelayActiveThreadIds L425-453 · AgentAwarenessSource L455-463 · makeWithSource L464-1272 · make L1273-1277 · layer L1279
 - `HeldHooksWaker.ts` (43)
   layer L22-42
 - `relayEnvironmentClient.ts` (16)

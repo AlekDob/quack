@@ -13,8 +13,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `attachmentStore.test.ts` (129) — oxlint-disable effecttsgo/node-builtin-import -- builds temp attachment directories and backdates file mtimes 
 - `attachmentStore.ts` (357) — oxlint-disable effecttsgo/node-builtin-import -- attachment ids and lookups are synchronous helpers: sha256 an
   ATTACHMENT_ID_THREAD_SEGMENT_MAX_CHARS L23 · PENDING_ATTACHMENT_THREAD_SEGMENT L34 · toSafeThreadAttachmentSegment L38-51 · attachmentFileExtension L53-60 · attachmentIdExtensionSuffix L62-70 · createPendingAttachmentId L72-74 · parseAttachmentUuid L76-82 · parseAttachmentFileExtension L84-90 · createAttachmentId L92-98 · createDeterministicAttachmentId L100-114 · chatAttachmentStableKey L115-122 · parseThreadSegmentFromAttachmentId L124-136 · canReadThreadAttachment L137-155 · threadHtmlRenderAttachmentIds L156-172 · attachmentRelativePath L174-188 · resolveAttachmentPath L190-202 · removeAttachmentFiles L204-213 · resolveAttachmentPathById L215-241 · AttachmentClaimPlan L243-250 · planAttachmentClaim L252-296 · sweepStalePendingAttachments L298-343 · parseAttachmentIdFromRelativePath L345-356
-- `bin.ts` (87) — oxlint-disable effecttsgo/node-builtin-import -- The service launcher starts before the CLI runtime.
-  loadCliMain L10-44 · ignoreOutputError L46-86
+- `bin.ts` (79) — oxlint-disable effecttsgo/node-builtin-import -- The service launcher starts before the CLI runtime.
+  loadCliMain L8-42 · ignoreOutputError L44-78
 - `binCli.test.ts` (61)
 - `binCli.ts` (488)
   ConnectPublicConfigMissingError L64-68 · makeSubcommandStub L105-119 · LoadedCliSubcommand L121-155 · CliSubcommand L157 · LazySubcommandDescriptor L159-165 · makeSubcommandEntries L167-345 · isLazyDescriptor L347-353 · subcommandsToLoad L354-359 · buildCli L361-399 · makeCli L401-404 · runCliWith L406-417 · runCli L419-487
@@ -41,9 +41,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CompileCacheFlushError L5-14 · flushCompileCache L15-22
 - `config.ts` (310)
   telemetryChannel L27-28 · DEFAULT_PORT L30 · RuntimeMode L32 · RuntimeMode L33 · StartupPresentation L35 · StartupPresentation L36 · ServerDerivedPaths L38-60 · DeriveServerPathsOptions L62-64 · ServerConfig L66-126 · sampleRoutineSpans L128-129 · make L131 · otlpResource L133-148 · layer L150 · deriveServerPaths L152-189 · ensureServerDirectories L191-232 · layerTest L287-288 · resolveStaticDir L290-309
-- `entrypoint.test.ts` (176) — oxlint-disable effecttsgo/node-builtin-import -- entrypoint detection is a Node filesystem boundary.
-- `entrypoint.ts` (27) — oxlint-disable effecttsgo/node-builtin-import -- main-module detection compares realpathSync of argv[1] at imp
-  isEntrypoint L6-26
+- `entrypoint.test.ts` (125) — oxlint-disable effecttsgo/node-builtin-import -- entrypoint detection is a Node filesystem boundary.
 - `environmentTheme.test.ts` (307)
 - `environmentTheme.ts` (598) — oxlint-disable effecttsgo/node-builtin-import -- the guarded file read needs open
   MAX_THEME_FILE_BYTES L60-61 · PublishedThemes L68-71 · CSS_LOADS_FILES L76-79 · EnvironmentThemeRefusedError L80-98 · acquireThemePublishLock L99-138 · EnvironmentThemeNotSelectedError L139-151 · EnvironmentThemeService L153-194 · readThemeFileGuarded L206-248 · findThemeBackground L249-272 · readPublishedThemes L274-347 · layer L597
@@ -70,9 +68,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `imageMime.test.ts` (40)
 - `imageMime.ts` (164)
   SAFE_IMAGE_FILE_EXTENSIONS L18-31 · isBase64Char L33-42 · isBase64Whitespace L44-46 · isPlainBase64 L53-76 · parseBase64DataUrl L77-139 · inferImageExtension L141-163
-- `keybindings.test.ts` (637)
-- `keybindings.ts` (898)
-  ResolvedKeybindingFromConfig L52-90 · keybindingRuleIdentity L91-97 · isSameKeybindingRule L99-101 · defaultKeybinding L103-107 · keybindingShortcutContext L167-175 · hasSameShortcutContext L177-182 · keybindingRuleFromInput L184-188 · replaceTargetFromUpsertInput L190-195 · encodeShortcut L197-208 · encodeWhenAst L210-221 · KeybindingsConfigState L231-234 · KeybindingsChangeEvent L243-246 · trimIssueMessage L248-251 · malformedConfigIssue L253-258 · invalidEntryIssue L260-266 · Keybindings L268-304 · layer L897
+- `keybindings.test.ts` (693)
+- `keybindings.ts` (959)
+  ResolvedKeybindingFromConfig L54-92 · keybindingRuleIdentity L93-99 · isSameKeybindingRule L101-103 · defaultKeybinding L105-109 · keybindingShortcutContext L169-177 · hasSameShortcutContext L179-184 · keybindingRuleFromInput L186-190 · replaceTargetFromUpsertInput L192-197 · encodeShortcut L199-210 · encodeWhenAst L212-223 · KeybindingsConfigState L233-236 · KeybindingsChangeEvent L245-248 · trimIssueMessage L250-253 · malformedConfigIssue L255-260 · rawEntryFields L264-274 · invalidEntryIssue L275-309 · Keybindings L311-347 · layer L958
 - `launcherWatch.test.ts` (36) — Orphans are adopted by init or a subreaper, so the new parent is not always 1.
 - `launcherWatch.ts` (69) — The desktop's SIGTERM grace before it escalates to SIGKILL; a lost launcher cannot escalate.
   LauncherWatchOptions L12-22 · stopOnLauncherLoss L47-68
@@ -87,10 +85,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `os-jank.test.ts` (218)
 - `os-jank.ts` (353)
   logPathHydrationWarning L38-46 · PosixShellProbe L57-59 · PosixAccountShell L61-64 · applyLoginShellEnvironment L66-107 · hydratePosixHome L161-171 · hydratePosixShell L173-181 · fixPath L183-237 · refreshPathFromLoginShell L269-300 · readLoginShellVariables L301-319 · refreshWindowsPath L320-332 · expandHomePath L334-344 · resolveBaseDir L346-352
-- `outboundHttp.test.ts` (176)
-- `outboundHttp.ts` (121) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect Crypto has no X.509 parser.
-  loadUndici L11-13 · builtinFetchUsesHttp2 L14-20 · makeHttp1Dispatcher L21-42 · installHttp1FetchDispatcher L43-48 · keepOutboundFetchOnHttp1 L49-53 · TypeOfServiceSocket L54-59 · ignoreMacosTypeOfServiceEinval L60-76 · CaStore L78-83 · trustSystemCertificates L84-115 · extendConnectionAttemptTimeout L116-120
-- `processRunner.test.ts` (679) — oxlint-disable effecttsgo/node-builtin-import -- Tests kill the server or its helper and watch commands throug
+- `outboundHttp.test.ts` (172)
+- `outboundHttp.ts` (111) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect Crypto has no X.509 parser.
+  loadUndici L11-13 · builtinFetchUsesHttp2 L14-20 · makeHttp1Dispatcher L21-41 · installHttp1FetchDispatcher L42-47 · keepOutboundFetchOnHttp1 L48-52 · TypeOfServiceSocket L53-58 · ignoreMacosTypeOfServiceEinval L59-75 · CaStore L77-82 · trustSystemCertificates L83-105 · extendConnectionAttemptTimeout L106-110
+- `processRunner.test.ts` (703) — oxlint-disable effecttsgo/node-builtin-import -- Tests kill the server or its helper and watch commands throug
   ChildProcessCommand L29-35 · asChildProcessCommand L37-39 · makeHandle L41-69 · makeSpawner L71-77
 - `processRunner.ts` (462)
   ProcessRunInput L23-47 · ProcessRunOutput L49-58 · ProcessSpawnError L78-91 · ProcessStdinError L93-104 · ProcessOutputLimitError L106-118 · ProcessReadError L120-128 · ProcessTimeoutError L130-140 · ProcessRunError L142-148 · ProcessRunError L149 · ProcessRunner L151-156 · finalizeRunProcess L240-293 · make L450-459 · layer L461
@@ -100,8 +98,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   requestUrl L9-14
 - `rpcInitialItems.ts` (15) — concat retains the initial stream during live tailing; release delivered snapshots and rows.
   rpcInitialItems L4-14
-- `server.ts` (1578) — Effect wraps this raw Node HTTP server after its startup and write-error guards attach.
-  layerApplication L1190-1577
+- `server.ts` (1584) — Effect wraps this raw Node HTTP server after its startup and write-error guards attach.
+  layerApplication L1196-1583
 - `serverActivation.ts` (42) — Background work outlives its caller's span; parenting to it puts every run in one endless trace.
   ServerActivation L8-13 · withoutParentSpan L14-21 · forkParkedFiber L23-37 · forkParked L39-41
 - `serverLifecycleEvents.ts` (67)
@@ -112,43 +110,43 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `serverOwnerMachine.test.ts` (35) — oxlint-disable effecttsgo/node-builtin-import -- The claim is a real SQLite lock on a real directory.
 - `serverOwnerMachine.ts` (89) — oxlint-disable effecttsgo/node-builtin-import -- The machine lock is a native SQLite handle held for the serve
   lockOwnerMachine L29-58 · ownerElsewhere L59-88
-- `serverOwnership.ts` (389) — oxlint-disable effecttsgo/node-builtin-import -- The ownership lock is a native SQLite handle held for the ser
-  ServerAlreadyRunningError L46-56 · OlderBootServiceError L58-67 · BootServiceUpdatingError L69-78 · ServerOwnershipError L80-87 · isServerOwnershipHeld L261-277 · isOtherServerOnBaseDir L278-287 · holdServerOwnershipLock L288-296 · claimServerOwnerMachine L297-305 · ServerOwnership L307-312 · acquireServerOwnership L313-388
-- `serverRuntimeStartup.test.ts` (942)
+- `serverOwnership.ts` (402) — oxlint-disable effecttsgo/node-builtin-import -- The ownership lock is a native SQLite handle held for the ser
+  ServerAlreadyRunningError L47-61 · OlderBootServiceError L63-76 · BootServiceUpdatingError L78-91 · ServerOwnershipError L93-100 · isServerOwnershipHeld L274-290 · isOtherServerOnBaseDir L291-300 · holdServerOwnershipLock L301-309 · claimServerOwnerMachine L310-318 · ServerOwnership L320-325 · acquireServerOwnership L326-401
+- `serverRuntimeStartup.test.ts` (944)
 - `serverRuntimeStartup.ts` (861)
   ServerRuntimeStartupError L69-81 · ServerRuntimeStartup L83-92 · QueuedCommand L94-96 · CommandReadinessState L98 · CommandGate L100-107 · makeCommandGate L114-158 · AutoBootstrapWelcomeTargets L228-238 · AutoPullPacing L242-245 · autoPullProjects L247-334 · announceStartupPairingUrl L436-441 · logBrowserAutoOpenUnavailable L442-444 · maybeOpenBrowser L446-460 · openStartupBrowser L472-481 · StartupOptions L483-488 · layerWithOptions L859-860
-- `serverRuntimeState.test.ts` (365)
+- `serverRuntimeState.test.ts` (402)
 - `serverRuntimeState.ts` (215)
   RuntimeConnectTunnel L12-16 · PersistedServerRuntimeState L18-42 · PersistedServerRuntimeState L43 · ServerRuntimeStateError L45-56 · makePersistedServerRuntimeState L71-92 · persistServerRuntimeState L94-110 · clearPersistedServerRuntimeState L112-138 · isProcessAlive L139-147 · readPersistedServerRuntimeState L149-207 · readLiveServerRuntimeState L208-214
-- `serverSettings.test.ts` (2859)
-  strictSecretReferencePaths L85-2858
+- `serverSettings.test.ts` (2860)
+  strictSecretReferencePaths L85-2859
 - `serverSettings.ts` (2074)
   migrateProviderDisplayNames L145-160 · SettingsClient L180-183 · redactServerSettingsForClient L185-213 · withEchoedObservabilityUrls L225-238 · withEchoedSecretReferences L239-251 · withoutUnknownSecretProviderConfigs L252-262 · applyProviderInstanceMutation L264-313 · ensureSecretProviderWritesAllowed L338-362 · ensureProviderInstanceMutationAllowed L364-384 · applyProjectSettingsOverridesUpdate L385-397 · ServerSettingsService L399-449 · layerTest L529-534 · readServerSettingsFromDisk L573-586 · ServerSettingsFileReport L588-597 · readServerSettingsFileReport L598-625 · readMcpServerSnippet L641-679 · readMcpServerSnippets L684-707 · ProviderInstanceMapKey L714 · SkippedRawEntries L715 · SkippedProviderInstances L717-721 · filterValidProviderInstanceKeys L732-752 · skipInvalidProviderInstances L753-786 · mergeSkippedEntries L788-799 · restoreSkippedProviderInstances L800-828 · readInstanceBinaryPaths L829-847 · decodeSettingsFile L869-899 · migrateLegacySourceControlSettings L908-941 · migrateLegacyProviderSettings L947-1016 · DriverAllowed L1018 · resolveTextGenerationProvider L1021-1033 · +6 more
-- `serverStartup.ts` (54)
-  runServer L48-53
-- `serviceLauncher.test.ts` (2303) — oxlint-disable-next-line effecttsgo/node-builtin-import -- the free-space probe is a plain Promise callback.
-- `serviceLauncher.ts` (2419) — oxlint-disable effecttsgo/node-builtin-import -- the launcher must survive unloadable server versions, so it u
-  TerminalStatus L74 · ChildRole L75 · ManagedChild L77-81 · isRegularFile L99-105 · appendOutput L114-140 · ServiceUnit L141-145 · registerServiceTask L159-180 · readSystemdUnitDirectory L181-203 · serviceUnitFromEnvironment L205-264 · repointServiceUnit L278-295 · launcherCopyServiceUnit L296-308 · SERVICE_LOG_MAX_BYTES L310 · SERVICE_LOG_CHECK_INTERVAL_MS L311-316 · boundServiceLog L317-329 · serviceLogPath L331-341 · pathExists L352-360 · readServiceEnvironment L369-394 · syncFile L395-404 · syncDirectory L405-414 · runCp L416-422 · copyDatabaseFile L423-447 · statDatabaseFiles L459-473 · backupCanClone L474-518 · readBtrfsMetadataFreeBytes L519-574 · countExtents L575-586 · readCloneMetadataSpace L588-604 · BackupSpaceProbe L606-615 · removeAbandonedBackupCopies L630-642 · cloneBlocksReads L648-657 · databaseBackupBlocker L658-699 · +41 more
+- `serverStartup.ts` (71)
+  runServer L51-70
+- `serviceLauncher.test.ts` (2309) — oxlint-disable-next-line effecttsgo/node-builtin-import -- the free-space probe is a plain Promise callback.
+- `serviceLauncher.ts` (2439) — oxlint-disable effecttsgo/node-builtin-import -- the launcher must survive unloadable server versions, so it u
+  TerminalStatus L74 · ChildRole L75 · ManagedChild L77-81 · isRegularFile L99-105 · appendOutput L114-140 · ServiceUnit L141-145 · registerServiceTask L159-180 · readSystemdUnitDirectory L181-203 · serviceUnitFromEnvironment L205-264 · repointServiceUnit L278-295 · launcherCopyServiceUnit L296-308 · SERVICE_LOG_MAX_BYTES L310 · SERVICE_LOG_CHECK_INTERVAL_MS L311-316 · boundServiceLog L317-329 · serviceLogPath L331-341 · pathExists L352-360 · readServiceEnvironment L369-394 · syncFile L395-404 · syncDirectory L405-414 · runCp L416-422 · copyDatabaseFile L423-447 · statDatabaseFiles L461-475 · backupCanClone L476-520 · readBtrfsMetadataFreeBytes L521-576 · countExtents L577-589 · readCloneMetadataSpace L591-615 · BackupSpaceProbe L617-627 · removeAbandonedBackupCopies L642-654 · cloneBlocksReads L660-669 · databaseBackupBlocker L670-716 · +41 more
 - `settingsSecrets.ts` (374)
   SECRET_REDACTED L35 · SettingsSecret L53-61 · SecretValue L63 · SecretSlotName L64 · SecretFieldsMapper L65-69 · ProviderEnvironment L70 · mapSettingsSecrets L72-124 · mapSettingsSecretValues L125-151 · mapSecretFieldGroups L153-266 · withoutRemovedSecretProviderReferences L267-293 · withoutRedirectedSecrets L310-373
 - `socketHeartbeat.test.ts` (117)
 - `socketHeartbeat.ts` (61) — Reverse proxies close a socket after 60 seconds without upstream bytes
   SOCKET_HEARTBEAT_INTERVAL L8-10 · SOCKET_HEARTBEAT_FRAME L11 · withSocketHeartbeat L16-60
-- `startupAccess.test.ts` (416) — oxlint-disable effecttsgo/node-builtin-import -- occupies ports with a real node:http server and a raw socket;
-- `startupAccess.ts` (373) — oxlint-disable effecttsgo/node-builtin-import -- The private-network gate guards the node:http server.
-  HeadlessServeAccessInfo L28-32 · NetworkInterfacesMap L34 · isLoopbackHost L36-54 · WINDOWS_HOST_ADAPTER_MAC L59-65 · isVirtualInterface L68-74 · isPrivateNetworkAddress L75-85 · acceptsPrivateNetworkConnection L86-92 · closeNonPrivateNetworkConnections L102-130 · loopbackUrlHostForAddress L132-135 · resolveLocalOrigin L150-151 · resolveHeadlessConnectionString L208-224 · buildPairingUrl L238-244 · renderTerminalQrCode L246-266 · headlessServeOutput L349-372
-- `storageCleanup.test.ts` (4364)
+- `startupAccess.test.ts` (439) — oxlint-disable effecttsgo/node-builtin-import -- occupies ports with a real node:http server and a raw socket;
+- `startupAccess.ts` (381) — oxlint-disable effecttsgo/node-builtin-import -- The private-network gate guards the node:http server.
+  HeadlessServeAccessInfo L28-32 · NetworkInterfacesMap L34 · isLoopbackHost L36-54 · WINDOWS_HOST_ADAPTER_MAC L59-65 · isVirtualInterface L68-74 · isPrivateNetworkAddress L75-85 · acceptsPrivateNetworkConnection L86-92 · closeNonPrivateNetworkConnections L102-130 · loopbackUrlHostForAddress L132-135 · resolveLocalOrigin L153-154 · resolveHeadlessConnectionString L216-232 · buildPairingUrl L246-252 · renderTerminalQrCode L254-274 · headlessServeOutput L357-380
+- `storageCleanup.test.ts` (4394)
   at L73-75 · shell L77-343
-- `storageCleanup.ts` (3522) — oxlint-disable effecttsgo/node-builtin-import -- readdir withFileTypes returns Dirents, which Effect's readDir
-  PnpmModulesManifestParseError L109-116 · WorktreeDirectoryReadError L118-125 · cleanupFailureReason L148-152 · reclaimableFileBytes L154-161 · anyWorktreePolicy L170-180 · sameProjectWorktreePolicies L182-194 · LimitRecoverySettings L196-199 · storageCleanupThreadIdle L201-207 · threadIdle L209-230 · heldForLimitRecovery L231-269 · storageCleanupActivityAt L270-282 · worktreeOwner L283-309 · worktreeSettlementChain L311-341 · storageCleanupPullRequestMerged L342-363 · StorageCleanup L365-373 · layer L3521
+- `storageCleanup.ts` (3533) — oxlint-disable effecttsgo/node-builtin-import -- readdir withFileTypes returns Dirents, which Effect's readDir
+  PnpmModulesManifestParseError L109-116 · WorktreeDirectoryReadError L118-125 · cleanupFailureReason L148-152 · reclaimableFileBytes L154-161 · anyWorktreePolicy L170-180 · sameProjectWorktreePolicies L182-194 · LimitRecoverySettings L196-199 · storageCleanupThreadIdle L201-207 · threadIdle L209-230 · heldForLimitRecovery L231-269 · storageCleanupActivityAt L270-282 · worktreeOwner L283-309 · worktreeSettlementChain L311-341 · storageCleanupPullRequestMerged L342-363 · StorageCleanup L365-373 · layer L3532
 - `watchDirectoryReplacements.test.ts` (232)
 - `watchDirectoryReplacements.ts` (280) — oxlint-disable effecttsgo/node-builtin-import -- parent watches need native filename filtering and path resolu
   DirectoryWatchHandle L17-23 · DirectoryWatchBackendService L25-32 · DirectoryWatchBackend L50-61 · watchDirectoryReplacements L75-96 · watchDirectoryEntry L97-151 · watchDirectoryPath L174-279
 - `worktreesDirectory.ts` (98) — Null for filesystem roots or settings not absolute on this host, including synced foreign-platform paths.
   resolveWorktreesDirectory L12-25 · isFilesystemRoot L26-28 · managedWorktreesDirectories L30-47 · makeIsManagedWorktreePath L48-97
-- `ws.test.ts` (5051) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Bind an isolated WebSocket negotiation fixture.
-  CompactConfigRpcError L4002 · CompactConfigRpcSuccess L4003
-- `ws.ts` (5407)
+- `ws.test.ts` (5054) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Bind an isolated WebSocket negotiation fixture.
+  CompactConfigRpcError L4005 · CompactConfigRpcSuccess L4006
+- `ws.ts` (5405)
   EditorDiscovery L412-415 · workspaceSnapshotOrCatalog L650-669 · machineCatalogNames L670-678 · machineCatalogDigest L683-703 · withoutWorkspaceSnapshots L704-727 · sameJsonValue L982-1017 · sameUsageLimitSourcesIgnoringCheckedAt L1019-1024 · sameProviderObjectIgnoringCheckedAt L1029-1063 · sameProvidersIgnoringCheckedAt L1065-1077 · unexpectedCompatibilityError L1079-1081 · projectEntriesFailureContext L1153-1208 · filesystemBrowseFailureContext L1210-1230 · projectFileFailureContext L1232-1271 · ServerWsRpc L1278 · ServerConfigWsRpcGroup L1302 · ServerLifecycleAndTelemetryWsRpcGroup L1313-1315 · AuthAccessWsRpcGroup L1318 · OrchestrationReadWsRpcGroup L1327 · OrchestrationDispatchWsRpcGroup L1330-1332 · VcsStatusAndWorkspaceWsRpcGroup L1339-1341 · TerminalWsRpcGroup L1353 · ExtractedWsRpcTag L1364-1371 · RemainingWsRpc L1372-1376 · SplitWsRpc L1385-1388 · toAuthAccessStreamEvent L1399-1441 · hasCompatibleOrchestrationProtocol L1453-1458 · readSettingsClient L1460-1466 · shouldUseBoundedThreadSnapshot L1468-1475 · readClientAnalyticsProps L1476-1528 · readClientOwners L1529-1545 · +18 more
 - `zipArchive.ts` (113) — oxlint-disable-next-line effecttsgo/node-builtin-import -- type-only, to adapt a Node Readable into Effect.
   openZipArchive L7-112

@@ -8,5 +8,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/triage/
 - `usePrepareTriage.ts` (20) — Asks a machine to prepare a triage session. The result carries the prompt
   usePrepareTriage L12-19
-- `useStartTriage.ts` (118)
-  useStartTriage L29-117
+- `useStartTriage.ts` (121)
+  useStartTriage L29-120

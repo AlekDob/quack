@@ -18,15 +18,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HarnessOptions L95-116
 - `AntigravityInstallation.ts` (2093) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest or free-space query.
   InstalledRelease L88 · AntigravityInstallationError L94-105 · AntigravityExecutable L109-114 · AntigravityInstallationService L116-150 · AntigravityInstallation L152-170 · AntigravityInstallationOptions L172-180 · isAntigravityCli L192-196 · parseAntigravityCliVersion L198-203 · hashProbeEnvironment L204-219 · ProbedExternalAntigravity L221-225 · isRunning L227-231 · makeAntigravityInstallation L233-2092
-- `AntigravityProvider.test.ts` (1172)
+- `AntigravityProvider.test.ts` (1198)
   ProbeError L147
-- `AntigravityProvider.ts` (892)
-  SessionSetupResult L74-77 · RawThinkingConfig L79-80 · ThinkingConfig L81-85 · AntigravityThinkingLevels L86 · thinkingCapabilities L88-94 · selectOptionValues L96-100 · mergeLiveThinkingConfig L102-115 · sessionModelSlug L117-122 · buildAntigravityModelsFromSession L124-185 · nativeCommands L187-206 · offeredSkills L207-216 · isMissingInstallation L218-232 · AntigravityProviderState L234-238 · AntigravityProbeIncompatibility L240-243 · AntigravityUsageResult L245-248 · AntigravityProviderOptions L250-274 · antigravityRuntimeModes L283-291 · makeAntigravityProvider L293-891
+- `AntigravityProvider.ts` (925)
+  SessionSetupResult L74-77 · RawThinkingConfig L79-80 · ThinkingConfig L81-85 · AntigravityThinkingLevels L86 · thinkingCapabilities L88-96 · rememberedThinkingLevels L97-121 · selectOptionValues L123-127 · mergeLiveThinkingConfig L129-142 · sessionModelSlug L144-149 · buildAntigravityModelsFromSession L151-212 · nativeCommands L214-233 · offeredSkills L234-243 · isMissingInstallation L245-259 · AntigravityProviderState L261-265 · AntigravityProbeIncompatibility L267-270 · AntigravityUsageResult L272-275 · AntigravityProviderOptions L277-301 · antigravityRuntimeModes L310-318 · makeAntigravityProvider L320-924
 - `ClaudeAuth.test.ts` (268)
 - `ClaudeAuth.ts` (385)
   claudeSignInUrl L61-73 · extractClaudeSignInUrl L74-80 · claudeSignInUsesLoopbackCallback L85-96 · quoteShellArgument L98-100 · makeClaudeAuth L102-384
-- `ClaudeCapabilitiesProbe.test.ts` (357)
-  makeMachineSnapshot L25-39 · makeFakeClaudeCliSource L54-356
+- `ClaudeCapabilitiesProbe.test.ts` (360)
+  makeMachineSnapshot L26-40 · makeFakeClaudeCliSource L55-359
 - `ClaudeCodeModelRoutes.test.ts` (69)
 - `ClaudeCodeModelRoutes.ts` (121) — Env names that pick the backend, its region, or the model a family alias resolves to.
   claudeModelSettingsKey L25-35 · ClaudeModelSettingsReadError L39-42 · resolveClaudeModelSettingsKey L44-76 · ReportedModel L78-83 · makeClaudeCodeModelRoutes L84-120
@@ -37,8 +37,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ClaudeCatalogModel L30-36 · ClaudeModelCatalog L38-40 · tryResolveClaudeModelCatalog L42-65 · withUltracodeToggle L66-110 · resolveClaudeModelCatalog L111-122 · BUNDLED_CLAUDE_MODEL_CATALOG L124 · scopeClaudeModelCatalog L126-163 · stripClaudeContextWindowSuffix L173-175 · claudeReportedModels L177-259 · resolveClaudeCatalogModel L261-276 · stripClaudeBackendDecoration L277-289 · withClaudeCodeModelRoutes L290-311 · resolveClaudeModelSlug L313-317 · resolveClaudeReportedModelSlug L318-328 · getClaudeCatalogModelCapabilities L330-335 · isVersionSupported L337-350 · resolveClaudeModelsForVersion L352-359 · resolveClaudeUpdateRequiredModels L361-382 · formatClaudeVersionUpgradeMessage L387-415 · scopeClaudeUpgradeMessageToChannel L416-437 · CLAUDE_EFFORT_LEVELS L438 · ClaudeEffortLevel L439 · claudeEffortRank L441-445 · ClaudeEffortCapSource L446-449 · resolveClaudeModelSettingsKey L465-486 · resolveClaudeModelMaxEffortLevels L487-505 · capClaudeCatalogEffort L506-566 · resolveClaudeCatalogEffort L568-588 · normalizeClaudeCatalogEffort L590-599 · resolveClaudeCatalogContextWindow L601-614 · +2 more
 - `ClaudeModelManifest.ts` (83)
   ClaudeCodeProfileSchema L6-18 · ClaudeProfileAdapterSchema L20-22 · ClaudeModelAdapterSchema L47-49 · ClaudeCodeProfile L51 · ClaudeCodeCompatibility L52 · decodeClaudeProfileAdapter L54 · decodeClaudeModelAdapter L55 · ClaudeManifestAdapterInput L57-70 · hasValidClaudeManifestAdapters L72-82
-- `ClaudeProvider.ts` (1158)
-  claudeProviderModels L92-103 · toTitleCaseWords L110-118 · claudeSubscriptionLabel L120-155 · normalizeClaudeAuthMethod L157-168 · formatClaudeSubscriptionAuthLabel L170-185 · hasApiKey L187-189 · claudeAuthMetadata L191-211 · apiProviderAuthMetadata L213-223 · claudeAuthStatus L224-240 · spawnClaudeProbeThroughLauncher L256-278 · spawnClaudeProbeOffThread L279-284 · buildClaudeCapabilitiesProbeQueryOptions L288-334 · nonEmptyProbeString L335-339 · ClaudeCapabilitiesProbe L341-358 · claudeEffectiveBaseUrl L360-373 · ClaudeSettingsQuery L374-379 · parseClaudeMaxEffortLevel L381-383 · parseClaudeModelMaxEffortLevels L385-399 · parseClaudeEffortCapSource L401-418 · parseClaudeEffortCapSources L419-433 · parseClaudeInitializationCommands L435-457 · dedupeSlashCommands L459-496 · waitForAbortSignal L498-510 · claudeGatewayDiscoveryGraceMs L511-519 · ClaudeCapabilitiesProbeSdkError L521-528 · ClaudeCapabilitiesProbeError L771 · probeClaudeWorkspaceSnapshot L791-822 · checkClaudeProviderStatus L829-1110 · makePendingClaudeProvider L1114-1157
+- `ClaudeProvider.ts` (1155)
+  claudeProviderModels L91-102 · toTitleCaseWords L109-117 · claudeSubscriptionLabel L119-154 · normalizeClaudeAuthMethod L156-167 · formatClaudeSubscriptionAuthLabel L169-184 · hasApiKey L186-188 · claudeAuthMetadata L190-210 · apiProviderAuthMetadata L212-222 · claudeAuthStatus L223-239 · spawnClaudeProbeThroughLauncher L249-271 · spawnClaudeProbeOffThread L272-277 · buildClaudeCapabilitiesProbeQueryOptions L281-328 · nonEmptyProbeString L329-333 · ClaudeCapabilitiesProbe L335-354 · usesOauthToken L355-356 · claudeEffectiveBaseUrl L358-371 · ClaudeSettingsQuery L372-377 · parseClaudeMaxEffortLevel L379-381 · parseClaudeModelMaxEffortLevels L383-397 · parseClaudeEffortCapSource L399-416 · parseClaudeEffortCapSources L417-431 · parseClaudeInitializationCommands L433-455 · dedupeSlashCommands L457-494 · waitForAbortSignal L496-508 · claudeGatewayDiscoveryGraceMs L509-517 · ClaudeCapabilitiesProbeSdkError L519-526 · ClaudeCapabilitiesProbeError L767 · probeClaudeWorkspaceSnapshot L787-818 · checkClaudeProviderStatus L825-1107 · makePendingClaudeProvider L1111-1154
 - `ClaudeTurnTokenUsage.ts` (258)
   finiteNonNegativeInteger L4-8 · addKnownCount L17-24 · withEarlierSegmentUsage L25-52 · ClaudeModelLedger L53-56 · ClaudeLedgerUsage L58-63 · claudeModelLedger L64-80 · claudeReportedContextWindows L81-91 · claudeReportedContextWindow L100-109 · claudeLedgerDelta L110-129 · addClaudeLedgerUsage L131-141 · ClaudeTurnObservations L143-148 · normalizeClaudeTurnTokenUsage L150-257
 - `CodexAudio.ts` (229) — Codex chooses the audio MIME type from the saved path, even for files with no declared type.
@@ -71,9 +71,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   unwrapError L61-70 · isManagedCode L72-74 · sharingCode L76-82 · isCodexRejectedAudioInput L83-91 · classifyCodexManagedError L93-137
 - `CodexManagedHome.ts` (22)
   resolveManagedCodexHomeLayout L7-21
-- `CodexManagedRuntime.test.ts` (288)
-- `CodexManagedRuntime.ts` (146)
-  CodexEffectiveRuntime L19-23 · makeCodexManagedRuntime L39-145
+- `CodexManagedRuntime.test.ts` (317)
+- `CodexManagedRuntime.ts` (224)
+  CodexEffectiveRuntime L26-30 · makeCodexManagedRuntime L101-223
 - `CodexManagedTokenBroker.ts` (227) — oxlint-disable effecttsgo/node-builtin-import -- Server-owned private pipe/Unix socket, never a public listene
   BrokerStartError L26-35 · CodexManagedTokenBroker L36-42 · layer L226
 - `CodexManagedTokenProtocol.ts` (76) — Selectors are small; tokens can be larger JWTs. Never truncate either frame
@@ -111,10 +111,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `OpenCode2Client.events.test.ts` (82)
 - `ProjectSettingsOverrideSweep.ts` (46) — Keep cleanup policy for deleted threads; omitting providerInstances would preserve obsolete references in the 
   deletedProjectOverridePatch L9-14 · sweep L16-45
-- `ProviderAuthService.test.ts` (683)
-  makeProvider L59-73 · makeInstance L75-106 · makeAuthThread L116-130 · makeSession L132-145 · sessionThreads L147-152
-- `ProviderAuthService.ts` (390)
-  ProviderAuthTarget L26-28 · ProviderAuthService L30-74 · makeWithRelease L76-382 · layer L389
+- `ProviderAuthService.test.ts` (716)
+  makeProvider L61-75 · makeInstance L77-108 · makeAuthThread L118-132 · makeSession L134-147 · sessionThreads L149-154
+- `ProviderAuthService.ts` (393)
+  ProviderAuthTarget L27-29 · ProviderAuthService L31-75 · makeWithRelease L77-385 · layer L392
 - `ProviderAutoUpdate.ts` (132)
   sweep L15-102 · layer L104-131
 - `ProviderCredentialStore.test.ts` (44)
@@ -127,9 +127,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProviderInstallationGate.test.ts` (195)
 - `ProviderInstallationGate.ts` (207)
   RunningSession L15-22 · InstanceGate L23-27 · Installation L32-37 · LocatedInstallation L38-40 · InstallingMarker L41-44 · ProviderInstallationGate L46-73 · MaintenanceIdentity L75-80 · installingIdentity L87-95 · launchedInstallation L96-108 · make L110-204 · layer L206
-- `ProviderInstanceRegistry.test.ts` (1138)
-- `ProviderInstanceRegistry.ts` (945)
-  ProviderInstanceRegistry L39-51 · InstanceSecrets L53-56 · LiveEntry L58-65 · RegistryState L67-74 · catalogOnly L92-107 · CheckedSecret L176-179 · BlockedReason L271-273 · makeProviderInstanceRegistry L709-908 · layerEmpty L910-921 · layer L923-944
+- `ProviderInstanceRegistry.test.ts` (1416)
+- `ProviderInstanceRegistry.ts` (948)
+  ProviderInstanceRegistry L39-51 · InstanceSecrets L53-56 · LiveEntry L58-65 · RegistryState L67-74 · catalogOnly L92-107 · CheckedSecret L179-182 · BlockedReason L274-276 · makeProviderInstanceRegistry L712-911 · layerEmpty L913-924 · layer L926-947
 - `ProviderInstanceRegistryHydration.test.ts` (111)
   settingsWith L25-110
 - `ProviderInstanceRegistryHydration.ts` (227)
@@ -139,19 +139,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ProviderOrchestrationAdapterInfrastructure.test.ts` (85)
 - `ProviderOrchestrationAdapterInfrastructure.ts` (77)
   ProviderOrchestrationAdapterInfrastructure L16-23 · layerIdAllocator L24-39 · layer L62-76
-- `ProviderRegistry.test.ts` (4040)
-  selectDescriptor L304-318 · booleanDescriptor L320-326 · TestClaudeCapabilities L328-336 · claudeCapabilities L338-349 · mockHandle L351-366 · layerMockSpawner L368-387 · makeCodexProbeSnapshot L411-435 · makeMutableServerSettingsService L437-482
-- `ProviderRegistry.ts` (1865)
-  ProviderMaintenanceActionKind L68 · ProviderRegistry L70-177 · dropProviderWorkspaceSnapshot L229-236 · upsertProviderWorkspaceSnapshot L238-272 · mergeProviderSnapshot L443-504 · layer L549-1830 · layerEmpty L1832-1864
+- `ProviderRegistry.test.ts` (4243)
+  selectDescriptor L305-319 · booleanDescriptor L321-327 · TestClaudeCapabilities L329-337 · claudeCapabilities L339-350 · mockHandle L352-367 · layerMockSpawner L369-388 · makeCodexProbeSnapshot L412-436 · makeMutableServerSettingsService L438-483
+- `ProviderRegistry.ts` (1891)
+  ProviderMaintenanceActionKind L68 · ProviderRegistry L70-177 · dropProviderWorkspaceSnapshot L229-236 · upsertProviderWorkspaceSnapshot L238-272 · mergeProviderSnapshot L443-504 · layer L549-1856 · layerEmpty L1858-1890
 - `ProviderUsageLimitsIngestion.ts` (4)
   layer L3
 - `TurnTokenUsage.test.ts` (172)
 - `VendorCliInstallation.test.ts` (269)
 - `VendorCliInstallation.ts` (493)
   VendorCliInstallationError L31-45 · VendorCliExecutable L46-51 · VendorCliFallback L52-57 · VendorCliInstallInput L59-66 · VendorCliInstallation L68-81 · VendorCliInstallationOptions L107-113 · defaultScriptCommand L115-133 · make L135-490 · layer L492
-- `antigravityAuthSupport.test.ts` (789)
-- `antigravityAuthSupport.ts` (993) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's symlink has no type argument, and Windows 
-  ANTIGRAVITY_AUTH_STDOUT_PREFIX L29-30 · ANTIGRAVITY_AUTH_BROWSER_MARKER L31 · ANTIGRAVITY_SIGN_IN_REQUIRED_MESSAGE L32-33 · AntigravityProfile L87-94 · AntigravityAuthConfig L96-101 · antigravityAuthUsesBrowser L110-112 · antigravityAuthLabel L114-125 · antigravityAuthConfigIssue L127-147 · antigravityProfileSettings L148-157 · AntigravityAuthorizationUrl L159-163 · authSupportError L165-167 · ANTIGRAVITY_HELPER_RESOURCE_MESSAGE L172-175 · AntigravityHelperResourceError L176-185 · isAntigravitySignInRequiredError L188-195 · AntigravityInstanceDirectories L197-203 · resolveAntigravityInstanceDirectories L204-214 · quoteBrowserArgument L216-218 · antigravityEnvironment L220-264 · resolveAntigravityCaBundle L265-294 · miseDirectories L295-309 · antigravityUsageEnvironment L310-336 · AntigravitySkillLinkError L338-345 · prepareAntigravityProfile L637-788 · buildAntigravityAcpSpawnInput L790-819 · parseAntigravityAuthorizationUrl L822-866 · antigravityLoginResponse L867-888 · makeAntigravityStdoutTransform L890-954 · makeAntigravityStderrHandler L956-992
+- `antigravityAuthSupport.test.ts` (818)
+- `antigravityAuthSupport.ts` (1014) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's symlink has no type argument, and Windows 
+  ANTIGRAVITY_AUTH_STDOUT_PREFIX L29-30 · ANTIGRAVITY_AUTH_BROWSER_MARKER L31 · ANTIGRAVITY_SIGN_IN_REQUIRED_MESSAGE L32-33 · AntigravityProfile L87-94 · AntigravityAuthConfig L96-101 · antigravityAuthUsesBrowser L110-112 · antigravityAuthLabel L114-125 · antigravityAuthConfigIssue L127-147 · antigravityProfileSettings L148-157 · AntigravityAuthorizationUrl L159-163 · authSupportError L165-167 · ANTIGRAVITY_HELPER_RESOURCE_MESSAGE L172-175 · AntigravityHelperResourceError L176-185 · isAntigravitySignInRequiredError L188-195 · AntigravityInstanceDirectories L197-205 · resolveAntigravityInstanceDirectories L206-217 · quoteBrowserArgument L219-221 · antigravityEnvironment L223-270 · splitSessionEnvironment L271-285 · resolveAntigravityCaBundle L286-315 · miseDirectories L316-330 · antigravityUsageEnvironment L331-357 · AntigravitySkillLinkError L359-366 · prepareAntigravityProfile L658-809 · buildAntigravityAcpSpawnInput L811-840 · parseAntigravityAuthorizationUrl L843-887 · antigravityLoginResponse L888-909 · makeAntigravityStdoutTransform L911-975 · makeAntigravityStderrHandler L977-1013
 - `antigravityCallback.test.ts` (49)
 - `antigravityCallback.ts` (113) — oxlint-disable effecttsgo/node-builtin-import -- node:http sends the one-shot loopback callback with no proxy,
   AntigravityPendingCallback L8-11 · validateAntigravityCallbackUrl L13-61 · forwardAntigravityCallback L63-112
@@ -184,8 +184,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isLauncherExecutable L19-54 · localBinaryFingerprint L56-62 · LocalBinaryProbeCache L64-73 · makeLocalBinaryProbeCache L78-162
 - `managedRelease.ts` (29) — A non-semver installed version counts any other release as an update.
   selectManagedRelease L15-28
-- `officeText.ts` (72) — oxlint-disable effecttsgo/node-builtin-import -- Runs in the isolated parser process.
-  isOfficeExtension L35-37 · assertExpandedSize L39-50 · extractOfficeText L52-71
+- `officeText.ts` (63) — oxlint-disable effecttsgo/node-builtin-import -- Runs in the isolated parser process.
+  isOfficeExtension L37-39 · assertExpandedSize L41-52 · extractOfficeText L54-62
 - `providerCompatibility.test.ts` (152)
 - `providerCompatibility.ts` (156)
   ProviderCompatibilityPolicy L53-69 · ProviderCompatibilityPolicy L70 · resolveProviderCompatibility L72-110 · brokenRuntimeError L111-122 · applyProviderCompatibility L124-155
@@ -212,10 +212,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UserInputAttachmentError L10-17 · appendUserInputAttachmentPaths L22-72
 
 ## apps/server/src/provider/Drivers/
-- `AntigravityDriver.test.ts` (1604)
-  shellQuote L77-79
-- `AntigravityDriver.ts` (1382)
-  antigravityPathUpdateEnv L138-144 · antigravityPathMaintenanceCapabilities L146-169 · isAntigravityOfficialStandalonePath L171-204 · AntigravityActiveObservation L292-301 · antigravityManagedMaintenanceCapabilities L302-316 · withVersionAdvisory L317-365 · refreshFailureDetail L366-373 · AntigravityDriverEnv L375-386 · AntigravityDriver L388-1381
+- `AntigravityDriver.test.ts` (1659)
+  shellQuote L84-86
+- `AntigravityDriver.ts` (1499)
+  antigravityPathUpdateEnv L168-174 · antigravityPathMaintenanceCapabilities L176-199 · isAntigravityOfficialStandalonePath L201-234 · AntigravityActiveObservation L322-331 · antigravityManagedMaintenanceCapabilities L332-346 · withVersionAdvisory L347-395 · refreshFailureDetail L396-403 · AntigravityDriverEnv L405-416 · AntigravityDriver L418-1498
 - `AntigravityRuntimeHealth.test.ts` (180)
 - `AntigravitySkills.test.ts` (592)
 - `AntigravitySkills.ts` (618) — Match Python os.path.expanduser: USERPROFILE, then HOMEDRIVE+HOMEPATH on Windows; HOME elsewhere.
@@ -224,24 +224,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AntigravityUsage L42-56 · layer L317 · antigravityUsageReader L319-345
 - `ClaudeChrome.ts` (139) — The Chrome Web Store id of Claude in Chrome, the extension Claude Code connects to.
   hasClaudeInChromeExtension L87-110 · readClaudeInChromeDefaultEnabled L124-138
-- `ClaudeDriver.ts` (591)
-  ClaudeDriverEnv L89-101 · ClaudeDriver L103-590
+- `ClaudeDriver.ts` (761)
+  ClaudeDriverEnv L103-116 · ClaudeDriver L118-760
 - `ClaudeExecutable.test.ts` (249) — oxlint-disable effecttsgo/node-builtin-import -- lays out fake launcher scripts and symlinks synchronously for
   withWindowsResolution L27-248
 - `ClaudeExecutable.ts` (156) — oxlint-disable effecttsgo/node-builtin-import -- resolves Windows launcher shims with win32 path rules and syn
   isWindowsClaudeLauncherShimPath L13-19 · readLauncherTarget L46-64 · ExecutableFileCheck L66 · isExistingFile L68-74 · ClaudeExecutableFileCheck L76-83 · resolveClaudeSdkExecutablePath L84-128 · claudeProgramReader L129-151 · claudeProgramWasReplaced L152-155
 - `ClaudeHome.test.ts` (117)
-- `ClaudeHome.ts` (196)
-  resolveClaudeHomePath L20-36 · makeClaudeEnvironment L38-54 · mergeClaudeProcessEnvironment L74-102 · hasClaudeManagedMcpConfig L103-117 · claudeLocalSettingsDirectory L140-156 · makeClaudeContinuationGroupKey L158-172 · makeClaudeCapabilitiesCacheKey L174-185 · claudeSignedOutMessage L186-195
+- `ClaudeHome.ts` (263)
+  resolveClaudeHomePath L22-38 · makeClaudeEnvironment L40-56 · mergeClaudeProcessEnvironment L76-104 · hasClaudeManagedMcpConfig L105-119 · claudeLocalSettingsDirectory L141-172 · decodeClaudeEnvSettings L174-183 · claudeProjectSettingsPaths L184-207 · readClaudeProjectOAuthToken L208-223 · makeClaudeContinuationGroupKey L225-239 · makeClaudeCapabilitiesCacheKey L241-252 · claudeSignedOutMessage L253-262
 - `ClaudeMaintenance.test.ts` (256)
 - `ClaudeMaintenance.ts` (119)
   makeClaudeMaintenanceResolution L101-118
-- `ClaudeSkillDispatch.test.ts` (66) — regression: #9128 skills picked from the composer did not run
-- `ClaudeSkillDispatch.ts` (77) — Claude expands one skill per message only when `/name` starts the text block.
-  hasClaudeSkillMention L11-13 · ClaudeSkillTarget L15 · ClaudeSkillDispatch L17-24 · steerInvokesClaudeSkill L25-33 · planClaudeSkillDispatch L35-76
-- `ClaudeSkills.test.ts` (981) — Windows makes the managed directory fixture-controlled without reading host policy or skills.
-- `ClaudeSkills.ts` (1237)
-  ClaudeSkillScope L21 · ClaudeSkillRoot L23-28 · SkillFrontmatter L32-44 · parseFrontmatterBoolean L45-65 · ParseYamlDocument L67 · parseSkillFrontmatter L69-116 · windowsEnvironmentValue L117-122 · claudeManagedDirectory L124-137 · claudeManagedSettingsPaths L139-153 · claudeSettingsPaths L154-176 · SkillOverrides L243-246 · blocksSkillsDirPlugins L263-274 · SkillOverride L276-279 · parseSkillOverride L281-291 · MarketplaceEntry L422 · pluginNameKey L438-442 · syncedPluginDirectoryName L443-448 · isInsideDirectory L450-453 · readClaudeSettingsEnv L919-944 · readClaudeUserSettings L951-965 · customClaudeApiEndpointHost L966-976 · claudeLaunchArgDirectories L977-996 · claudeLaunchArgParseOptions L997 · ClaudeSettingsLaunchArgError L999-1009 · readClaudeLaunchArgSettings L1021-1052 · claudeLaunchArgPluginDirectories L1053-1071 · ClaudeSkill L1073-1078 · discoverClaudeSkills L1079-1236
+- `ClaudeSkillDispatch.test.ts` (75) — regression: #9128 skills picked from the composer did not run
+- `ClaudeSkillDispatch.ts` (76) — Claude expands one skill per message only when `/name` starts the text block.
+  hasClaudeSkillMention L11-13 · ClaudeSkillTarget L15 · ClaudeSkillDispatch L17-24 · steerInvokesClaudeSkill L25-33 · planClaudeSkillDispatch L35-75
+- `ClaudeSkills.test.ts` (984) — Windows makes the managed directory fixture-controlled without reading host policy or skills.
+- `ClaudeSkills.ts` (1320)
+  ClaudeSkillScope L22 · ClaudeSkillRoot L24-29 · SkillFrontmatter L33-45 · parseFrontmatterBoolean L46-66 · ParseYamlDocument L68 · parseSkillFrontmatter L70-117 · windowsEnvironmentValue L118-123 · claudeManagedDirectory L125-138 · claudeManagedSettingsPaths L140-154 · claudeSettingsPaths L155-178 · SkillOverrides L256-259 · blocksSkillsDirPlugins L276-287 · SkillOverride L289-292 · parseSkillOverride L294-304 · MarketplaceEntry L442 · pluginNameKey L458-462 · syncedPluginDirectoryName L463-468 · isInsideDirectory L470-473 · readClaudeSettingsEnv L957-988 · readClaudeUserSettings L995-1009 · customClaudeApiEndpointHost L1010-1020 · claudeLaunchArgDirectories L1021-1040 · claudeLaunchArgParseOptions L1041-1043 · claudeSettingSources L1044-1051 · ClaudeSettingsLaunchArgError L1053-1063 · claudeLaunchArgSettingsScope L1070-1088 · readClaudeLaunchArgSettings L1089-1120 · claudeLaunchArgPluginDirectories L1121-1139 · ClaudeSkill L1141-1146 · discoverClaudeSkills L1147-1319
 - `CodexDriver.test.ts` (1079)
 - `CodexDriver.ts` (612)
   codexStandaloneHome L98-111 · makeCodexMaintenanceResolver L112-146 · withCodexNativeLatestVersion L150-167 · CodexDriverEnv L169-187 · CodexHomeParentWatcher L189-193 · CodexDriver L195-611
@@ -250,18 +250,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CodexHomeLayout L16-21 · isPrivateEntryName L43-48 · resolveHomePath L60-64 · resolveCodexHomeLayout L66-92 · codexHomeLaunchArgs L97-105 · withCodexSqliteHome L107-114 · CodexShadowHomeFileSystemError L121-136 · CodexShadowHomePathConflictError L138-145 · CodexShadowHomeEntryConflictError L147-159 · CodexShadowHomePrivateEntrySymlinkError L161-172 · CodexShadowHomeError L174-179 · CodexShadowHomeError L180 · LinkState L182-192 · isNotSymlinkError L194-203 · materializeCodexShadowHome L409-534 · codexSharedConfigChanges L535-545 · codexContinuationIdentity L547-552
 - `CodexManagedProvider.ts` (480)
   makeManagedCodexProvider L61-479
-- `antigravityUsageReader.test.ts` (716)
+- `antigravityUsageReader.test.ts` (800)
   protoNumber L49-60 · protoBytes L62-66 · protoText L68-70
-- `antigravityUsageReader.ts` (1265) — oxlint-disable effecttsgo/node-builtin-import -- Uses node:fs stats (ctime), dirent walks, and direct readonly
-  FieldValue L14 · Fields L15 · fields L32-80 · antigravityRateModel L166-187 · withRateModel L189-192 · modelName L194-208 · isConcreteModel L210-215 · rememberModel L217-227 · Metadata L229-234 · metadata L236-264 · blob L266-269 · UsageCandidate L271-277 · AntigravityDatabaseDecodeError L279-288 · usageCandidates L458-524 · AntigravityDatabaseData L526 · CachedDatabase L528-531 · AntigravityUsageFile L533-537 · AntigravityResolvedSnapshot L539-545 · AntigravityProvisionalResolution L547-550 · AntigravityUsageCache L552-561 · makeAntigravityUsageCache L562-568 · ANTIGRAVITY_CACHE_FILE_NAME L570 · SerializedCandidate L573-587 · SerializedDatabaseEntry L589-594 · encodeAntigravityUsageCache L596-639 · decodeAntigravityUsageCache L644-760 · reuseProvisionalResolution L872-889 · filterFilesBySinceMs L891-901 · DiscoveredDb L903-907 · StattedDb L909-912 · +3 more
+- `antigravityUsageReader.ts` (1424) — oxlint-disable effecttsgo/node-builtin-import -- Uses node:fs stats (ctime), dirent walks, and direct readonly
+  FieldValue L15 · Fields L16 · fields L35-83 · antigravityRateModel L169-190 · withRateModel L192-195 · modelName L197-211 · isConcreteModel L213-218 · rememberModel L220-230 · Metadata L232-237 · extractUsages L239-250 · maxUsageTotals L252-260 · AntigravityStepUsageEntry L262-265 · parseUsageEntry L267-292 · decodeAntigravityStepMetadataUsage L293-305 · sumAntigravityUsageEntries L306-338 · metadata L340-360 · blob L362-365 · UsageCandidate L367-373 · AntigravityDatabaseDecodeError L375-384 · usageCandidates L548-599 · mergeCandidates L600-618 · foldDatabase L625-653 · AntigravityDatabaseData L655 · CachedDatabase L657-660 · AntigravityUsageFile L662-666 · AntigravityResolvedSnapshot L668-674 · AntigravityProvisionalResolution L676-679 · AntigravityUsageCache L681-690 · makeAntigravityUsageCache L691-697 · ANTIGRAVITY_CACHE_FILE_NAME L699 · +14 more
 - `claudeUsage.test.ts` (181)
   claudeLine L6-180
 - `claudeUsage.ts` (156)
   CLAUDE_SYNTHETIC_MODEL L17-23 · parseClaudeLine L24-32 · cacheCreation1h L34-39 · tokenTotals L43-57 · parseClaudeRecord L59-125 · claudeUsageFormat L127-139 · claudeUsageReader L141-155
-- `codexUsage.test.ts` (384)
-  parseCodexLine L11-383
-- `codexUsage.ts` (588)
-  CodexTokenUsage L36 · readCodexTokenUsage L40-59 · dateCodexBaseline L60-64 · rebaseCodexUsage L65-70 · advanceCodexUsage L72-76 · CodexUnreportedRequest L89 · CodexRequestAttribution L90-94 · unreportedRequests L95-123 · discardedRequests L124-137 · CodexScanState L138-162 · CodexScanState L163 · initialCodexScanState L165-182 · isForkedSessionMeta L185-196 · isForkCopy L197-211 · parseCodexLine L212-220 · parseCodexRecord L222-430 · noteMalformedRecord L432-436 · codexAttribution L438-446 · codexRequestRecord L448-486 · codexSpeed L487-491 · codexUsageFormat L493-526 · codexUsageReader L528-587
+- `codexUsage.test.ts` (386)
+  parseCodexLine L11-385
+- `codexUsage.ts` (592)
+  CodexTokenUsage L36 · readCodexTokenUsage L40-59 · dateCodexBaseline L60-64 · rebaseCodexUsage L65-70 · advanceCodexUsage L72-76 · CodexUnreportedRequest L89 · CodexRequestAttribution L90-94 · unreportedRequests L95-123 · discardedRequests L124-137 · CodexScanState L138-162 · CodexScanState L163 · initialCodexScanState L165-182 · isForkedSessionMeta L185-196 · isForkCopy L197-211 · parseCodexLine L212-220 · parseCodexRecord L222-434 · noteMalformedRecord L436-440 · codexAttribution L442-450 · codexRequestRecord L452-490 · codexSpeed L491-495 · codexUsageFormat L497-530 · codexUsageReader L532-591
 - `skillFrontmatter.ts` (44) — Quotes plain `key: value` scalars that contain `': '`, which Claude and agy accept but YAML rejects.
   quoteColonPlainScalars L5-27 · quoteSpecialValues L28-43
 
@@ -270,18 +270,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AcpSessionRuntime.processTree.test.ts` (51)
 - `AntigravityAcpSupport.test.ts` (736)
   makeModelRuntime L40-358
-- `AntigravityAcpSupport.ts` (767)
-  AntigravityAcpRuntimeInput L64-91 · antigravitySteersWithPrompt L95-100 · antigravityAppendsSystemPrompt L102-111 · antigravitySessionMeta L113-132 · antigravityAuthMethodId L133-141 · makeAntigravityAcpRuntime L143-220 · antigravityPermissionMode L222-241 · isAntigravityT3McpRequest L263-277 · antigravityPermissionDisposition L279-297 · antigravityRuntimeModeForSessionMode L298-311 · resolveAntigravityModel L313-327 · applyAntigravityAcpModelSelection L328-359 · buildAntigravityPrompt L440-593 · readAntigravityProfileMcpNames L653-683 · antigravityProfileMcpPollSchedule L714-723 · waitForAntigravityProfileMcpServers L724-766
-- `AntigravityChildWork.test.ts` (2183) — oxlint-disable effecttsgo/node-builtin-import -- counts real inbox file opens to verify batch lookup sharing.
+- `AntigravityAcpSupport.ts` (824)
+  AntigravityAcpRuntimeInput L69-98 · antigravitySteersWithPrompt L102-107 · antigravityAppendsSystemPrompt L109-118 · antigravitySessionMeta L120-139 · antigravityAuthMethodId L140-148 · makeAntigravityAcpRuntime L150-235 · antigravityPermissionMode L237-256 · isAntigravityT3McpRequest L278-292 · antigravityPermissionDisposition L294-312 · antigravityRuntimeModeForSessionMode L313-326 · resolveAntigravityModel L328-342 · applyAntigravityAcpModelSelection L343-376 · applyAntigravityThinkingLevel L377-416 · buildAntigravityPrompt L497-650 · readAntigravityProfileMcpNames L710-740 · antigravityProfileMcpPollSchedule L771-780 · waitForAntigravityProfileMcpServers L781-823
+- `AntigravityChildWork.test.ts` (2297) — oxlint-disable effecttsgo/node-builtin-import -- counts real inbox file opens to verify batch lookup sharing.
   StoppedCase L84-91
 - `AntigravityChildWork.testkit.ts` (111) — Mirrors the 1.4.5 runtime: Step{5: metadata{4: tool call{1 id, 2 name}}, 20: planner{7: calls},
   ROOT L8 · CHILD L9 · LAUNCH L10-13 · invokeStep L29-48 · transcriptLines L52-69 · makeProfile L71-100 · autoApproved L102-110
-- `AntigravityChildWork.ts` (2502) — oxlint-disable effecttsgo/node-builtin-import -- node:sqlite reads the native session database read-only.
-  ANTIGRAVITY_SUBAGENT_BATCH_TITLE L58 · AntigravityChildLaunch L60-63 · swarmAddLaunches L83-119 · antigravitySubagentLaunches L120-134 · describeAntigravitySubagentLaunches L135-147 · InvokeRecord L158-165 · antigravityPlannerStepReply L199-210 · BatchLaunch L229-232 · findInvokeRecord L250-349 · TranscriptStep L371 · parseTranscriptTimestamp L405-407 · stringField L409-419 · rawStringField L421-433 · deliveredSystemMessageBody L434-454 · extractDeliveredSystemMessage L455-468 · cleanToolResultContent L469-478 · transcriptStepToolStatus L480-507 · transcriptToolCallToAcpState L509-726 · isCutLaunchEnvelope L737-761 · openingEnvelopeEnd L762-784 · transcriptToSubagentEntries L785-942 · transcriptSteps L958-991 · readChildTranscriptRaw L992-1045 · readChildTranscript L1047-1059 · AntigravityChildWorkReadError L1061-1068 · DetachedInvokeLookup L1070-1074 · resolveAntigravityInvokeRecord L1076-1114 · SubagentTranscript L1116-1121 · latestPlannerModel L1122-1135 · readAntigravitySubagentTranscript L1136-1209 · +36 more
+- `AntigravityChildWork.ts` (2623) — oxlint-disable effecttsgo/node-builtin-import -- node:sqlite reads the native session database read-only.
+  ANTIGRAVITY_SUBAGENT_BATCH_TITLE L61 · AntigravityChildLaunch L63-66 · swarmAddLaunches L86-122 · antigravitySubagentLaunches L123-137 · describeAntigravitySubagentLaunches L138-150 · InvokeRecord L161-168 · antigravityIsCompactInput L202-206 · antigravityPlannerStepReply L207-218 · BatchLaunch L237-240 · findInvokeRecord L258-357 · TranscriptStep L379 · parseTranscriptTimestamp L413-415 · stringField L417-427 · rawStringField L429-441 · deliveredSystemMessageBody L442-462 · extractDeliveredSystemMessage L463-476 · cleanToolResultContent L477-486 · transcriptStepToolStatus L488-515 · transcriptToolCallToAcpState L517-734 · isCutLaunchEnvelope L745-769 · openingEnvelopeEnd L770-792 · transcriptToSubagentEntries L793-950 · transcriptSteps L966-999 · readChildTranscriptRaw L1000-1053 · readChildTranscript L1055-1067 · AntigravityChildWorkReadError L1069-1076 · DetachedInvokeLookup L1078-1082 · resolveAntigravityInvokeRecord L1084-1122 · readAntigravityBackgroundTaskToolCallId L1130-1167 · SubagentTranscript L1169-1174 · +41 more
 - `AntigravityClientFiles.ts` (124)
   isInsideRoot L10-18 · readAntigravityClientTextFile L70-123
-- `AntigravityConfig.ts` (174)
-  parseAntigravityVersion L10-13 · compareAntigravityVersions L15-26 · OPEN_MODEL_ACCESS_RELEASE L27-29 · antigravityServesT3Code L30-33 · antigravitySessionMode L35-45 · antigravityModelOptions L47-55 · antigravityThinkingConfig L56-67 · legacyAntigravityFamily L68-72 · AntigravityProviderCapabilities L74-90 · isAntigravityTextGenerationAvailable L97-132 · protoFields L133-164 · antigravityExpandsSkillsConfigHome L168-173
+- `AntigravityConfig.ts` (204)
+  parseAntigravityVersion L11-14 · compareAntigravityVersions L16-27 · OPEN_MODEL_ACCESS_RELEASE L28-30 · antigravityServesT3Code L31-37 · antigravitySharesProcess L42-63 · antigravitySessionMode L65-75 · antigravityModelOptions L77-85 · antigravityThinkingConfig L86-97 · legacyAntigravityFamily L98-102 · AntigravityProviderCapabilities L104-120 · isAntigravityTextGenerationAvailable L127-162 · protoFields L163-194 · antigravityExpandsSkillsConfigHome L198-203
 - `AntigravityEditLocation.test.ts` (148)
 - `AntigravityEditLocation.ts` (227) — oxlint-disable effecttsgo/node-builtin-import -- the tool-call normalizer is synchronous
   ANTIGRAVITY_EDIT_DIFF_OMITTED L16 · isAntigravitySnippetPatch L20-24 · readAntigravityPreEditFile L65-76 · uniqueStartLine L77-104 · snippetHunks L106-118 · antigravityEditPatch L132-226
@@ -297,9 +297,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   encodeTrajectoryMetadata L32-41 · writeNativeSessionDb L43-55
 - `AntigravitySessionFiles.ts` (234)
   decodeTrajectoryOwnership L26-54 · readDatabaseWorkspacePaths L56-104 · antigravitySessionBelongsToOtherWorkspace L157-169 · removeAntigravitySessionFiles L170-200 · retireAntigravityRuntimeTempDirs L210-233
-- `AntigravityTurnOutcome.test.ts` (743)
-- `AntigravityTurnOutcome.ts` (558) — oxlint-disable effecttsgo/node-builtin-import -- node:sqlite and lstat read the native session log.
-  LastStep L120-127 · AntigravitySessionLogError L129-136 · resetAtFrom L227-241 · statusError L242-245 · balancedJsonObject L247-273 · errorJsonBodies L275-280 · verificationErrorInfo L282-292 · isInvalidMedia L294-303 · turnFailure L305-423 · PromptOutcomeCheck L440-443 · PromptBaseline L445-452 · watchAntigravityPromptOutcome L461-557
+- `AntigravitySessionShell.test.ts` (45) — oxlint-disable-next-line t3code/no-global-process-runtime -- The shim only exists on POSIX hosts.
+- `AntigravitySessionShell.ts` (91)
+  makeAntigravitySessionShell L43-90
+- `AntigravityTurnOutcome.test.ts` (826)
+- `AntigravityTurnOutcome.ts` (700) — oxlint-disable effecttsgo/node-builtin-import -- node:sqlite and lstat read the native session log.
+  LastStep L131-138 · AntigravitySessionLogError L140-147 · resetAtFrom L256-270 · statusError L271-274 · balancedJsonObject L276-302 · errorJsonBodies L304-309 · verificationErrorInfo L311-321 · isInvalidMedia L323-332 · turnFailure L334-452 · PromptOutcomeCheck L469-472 · PromptBaseline L474-482 · readAntigravityTurnUsage L550-572 · antigravitySteerWasRead L573-609 · watchAntigravityPromptOutcome L610-699
 
 ## apps/server/src/provider/testFixtures/
 - `codexCollabMockPeer.mjs` (231)
@@ -311,4 +314,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layer L32-33
 
 ## apps/server/src/provider/testing/
-- `ProviderInstanceRegistryLive.fixture.mjs` (132)
+- `ProviderInstanceRegistryLive.fixture.mjs` (139)

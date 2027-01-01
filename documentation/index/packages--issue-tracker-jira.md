@@ -12,11 +12,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Seen L53-62 · fakeJira L63-116
 - `JiraIssueTracker.ts` (574) — Jira Cloud as an issue tracker. A scope is a project key (`ENG`) and an issue key its own
   parseJiraIssueUrl L45-54 · iso L81-87 · toActor L100-107 · toSummary L112-135 · toStates L136-150 · toComment L152-161 · toEvents L167-216 · involvementClause L219-231 · make L241-573
-- `adf.test.ts` (118)
-- `adf.ts` (460) — Jira Cloud's rich text (Atlassian Document Format) to and from the markdown every client edits.
-  AdfNode L12-21 · isNode L23-25 · codeSpan L47-52 · linked L57-62 · inline L64-105 · list L115-135 · table L137-153 · block L155-202 · adfToMarkdown L211-216 · hasUnwritableContent L244-268 · Mdast L270-283 · Mark L285-287 · text L288-297 · toInline L299-326 · isChecklist L337-351 · toBlocks L352-428 · inlineReferences L429-448 · markdownToAdf L452-459
+- `adf.test.ts` (124)
+- `adf.ts` (461) — Jira Cloud's rich text (Atlassian Document Format) to and from the markdown every client edits.
+  AdfNode L12-21 · isNode L23-25 · codeSpan L47-52 · linked L57-62 · inline L64-105 · list L115-135 · table L137-153 · block L155-202 · adfToMarkdown L211-216 · hasUnwritableContent L244-268 · Mdast L270-283 · Mark L285-287 · text L288-297 · toInline L299-326 · isChecklist L338-352 · toBlocks L353-429 · inlineReferences L430-449 · markdownToAdf L453-460
 - `driver.ts` (13) — The Jira Cloud tracker over its own REST client. Needs the platform HttpClient, and the
   make L10-12
 
 ## packages/issue-tracker-jira/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `backgroundActivity.ts` (39) — Same key as apps/mobile's agent-awareness device id; the keychain is per app, so it never shares.
   loadDeviceId L11-16 · loadOrCreateDeviceId L17-23 · layerObserver L37 · layerReporter L38
 - `cache.test.ts` (155)
-- `cache.ts` (494)
-  Operation L48 · CachedShellSnapshot L66 · reviveUtc L92-96 · reviveThreadRow L98-148 · tryFastDecodeStoredShell L149-203 · tryFastDecodeStoredServerConfig L204-232 · EncodedProviders L234 · makeStoredServerConfigEncoder L247-269 · queryStoreLayer L285 · imageStore L287-298 · environmentCacheSize L299-302 · layer L347-493
+- `cache.ts` (482)
+  Operation L50 · CachedShellSnapshot L60 · reviveUtc L86-90 · reviveThreadRow L92-142 · tryFastDecodeStoredShell L143-197 · tryFastDecodeStoredServerConfig L198-226 · EncodedProviders L228 · makeStoredServerConfigEncoder L241-263 · queryStoreLayer L279 · imageStore L281-292 · environmentCacheSize L293-296 · layer L341-481
 - `environmentOwnedData.ts` (47) — The state these clear imports the connection runtime, so it registers here instead.
   Clear L8 · EnvironmentOwnedDataClearError L10-15 · clearWhenEnvironmentRemoved L19-21 · layer L23-46
 - `imageStore.ts` (97) — Not so for the page of a proxy, or a file that lost its content when the phone lost power.
@@ -26,5 +26,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layer L16-19
 - `runtime.ts` (194)
   makePrefetchedResponse L37-78 · serverConfigOptions L151-161 · connectionAtomRuntime L190-192 · relayAtomRuntime L193
-- `storage.ts` (312)
-  NitroCatalog L51 · TargetOperation L112-120 · OutboxPairings L125-128 · layer L130-311
+- `storage.ts` (332)
+  NitroCatalog L52 · TargetOperation L113-121 · OutboxPairings L126-129 · layer L131-331

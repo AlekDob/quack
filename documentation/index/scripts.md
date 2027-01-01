@@ -13,9 +13,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NotaryReply L22-24 · stubSpawner L25-54
 - `build-cli-archive.ts` (841) — Runtime archives must run without host Node, npm, or compilers.
   BuildPlatform L44 · BuildArch L45 · CliArchiveLinuxArm64PageError L73-80 · CliArchiveCommandFailedError L82-89 · CliArchiveInputMissingError L91-98 · cliArchivePlatformKey L100-103 · cliArchiveStem L105-107 · cliArchiveFileName L109-112 · CliArchiveNotarizationRejectedError L353-360 · signMacArchiveContents L434-502 · awaitCliNotarization L503-527 · writeLinuxCliArchive L619-673
-- `build-desktop-artifact.test.ts` (1200) — oxlint-disable effecttsgo/node-builtin-import -- Tests use Node's glob matcher and module resolution to inspec
-- `build-desktop-artifact.ts` (4607) — oxlint-disable effecttsgo/node-builtin-import -- Node's typed junction API avoids Windows symlink privileges w
-  WorkspaceConfig L82 · StageWorkspaceConfig L108-110 · readWorkspaceConfig L126-132 · DesktopBuildIconAssets L134-138 · PlatformConfig L140-144 · resolveResourceMonitorRustTargets L146-160 · resourceMonitorExecutableName L162-164 · BuildCliInput L184-197 · detectHostBuildPlatform L199-204 · MacPasskeySigningConfigurationResolutionError L215-232 · StagePackageMutationOutsideStageError L234-246 · KeyringNativePackageMissingError L248-262 · ClerkPasskeyNativePackageMissingError L264-278 · UnsupportedHostBuildPlatformError L280-289 · UnsupportedDesktopBuildArchitectureError L291-302 · InvalidMockUpdateServerPortError L310-329 · DesktopBuildManifestRestoreError L331-338 · BuildCommandFailedError L340-358 · LINUX_DESKTOP_BUILD_PREREQUISITES L360-371 · LinuxDesktopBuildPrerequisitesMissingError L373-409 · MacDesktopBuildPrerequisitesMissingError L420-445 · WindowsDesktopBuildPrerequisitesMissingError L457-482 · ResourceMonitorBuildOutputMissingError L484-496 · LinuxBrowserSecretHostError L504-511 · DesktopIconSourceMissingError L513-523 · DesktopDmgBackgroundSourceMissingError L525-535 · BundledClientAssetsMissingError L537-549 · UnsupportedDesktopBuildPlatformError L551-560 · DesktopBuildDependencyResolutionError L573-584 · MissingServerProductionDependenciesError L586-595 · +120 more
+- `build-desktop-artifact.test.ts` (1252) — oxlint-disable effecttsgo/node-builtin-import -- Tests use Node's glob matcher and module resolution to inspec
+- `build-desktop-artifact.ts` (4826) — oxlint-disable effecttsgo/node-builtin-import -- Node's typed junction API avoids Windows symlink privileges w
+  WorkspaceConfig L83 · StageWorkspaceConfig L109-111 · readWorkspaceConfig L127-133 · DesktopBuildIconAssets L135-139 · PlatformConfig L141-145 · resolveResourceMonitorRustTargets L147-161 · resourceMonitorExecutableName L163-165 · BuildCliInput L185-198 · detectHostBuildPlatform L200-205 · MacPasskeySigningConfigurationResolutionError L216-233 · StagePackageMutationOutsideStageError L235-247 · KeyringNativePackageMissingError L249-263 · ClerkPasskeyNativePackageMissingError L265-279 · UnsupportedHostBuildPlatformError L281-290 · UnsupportedDesktopBuildArchitectureError L292-303 · InvalidMockUpdateServerPortError L311-330 · DesktopBuildManifestRestoreError L332-339 · BuildCommandFailedError L341-359 · LINUX_DESKTOP_BUILD_PREREQUISITES L361-372 · LinuxDesktopBuildPrerequisitesMissingError L374-410 · MacDesktopBuildPrerequisitesMissingError L421-446 · WindowsDesktopBuildPrerequisitesMissingError L458-483 · ResourceMonitorBuildOutputMissingError L485-497 · LinuxBrowserSecretHostError L505-512 · DesktopIconSourceMissingError L514-524 · DesktopDmgBackgroundSourceMissingError L526-536 · BundledClientAssetsMissingError L538-550 · UnsupportedDesktopBuildPlatformError L552-561 · DesktopBuildDependencyResolutionError L574-585 · MissingServerProductionDependenciesError L587-596 · +123 more
 - `build-npm-launcher.test.ts` (369) — oxlint-disable effecttsgo/node-builtin-import -- Serves a fake GitHub Release over real HTTP to the published 
 - `build-npm-launcher.ts` (134) — GitHub archives avoid npm scanning delays; output <output-dir>/t3/ and publishable t3.tgz.
   NPM_LAUNCHER_PACKAGE_NAME L22 · NpmLauncherCommandFailedError L26-35 · npmLauncherPackageManifest L36-51 · buildNpmLauncher L65-115
@@ -28,10 +28,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `convert-device-model.py` (109) — Run with Blender 4.5.9:
 - `dev-fake-github.ts` (81) — Development only: serves client-metrics' fake GitHub Enterprise host until Ctrl-C, so pull
   serveFakeGitHubProject L19-63
-- `dev-runner.test.ts` (431) — oxlint-disable effecttsgo/node-builtin-import -- builds real worktree layouts on disk.
+- `dev-runner.test.ts` (432) — oxlint-disable effecttsgo/node-builtin-import -- builds real worktree layouts on disk.
   mockProcess L30-51
-- `dev-runner.ts` (1122)
-  isProxiableBindHost L55-72 · backendLoopbackHost L73-77 · DEFAULT_T3_HOME L79-81 · DevMode L107-108 · PortAvailabilityCheck L109-112 · isBrowserAllowedPort L116-118 · DevRunnerConfigurationError L120-130 · DevRunnerInvalidPortOffsetError L132-143 · DevRunnerPortExhaustedError L145-159 · DevRunnerProcessError L161-175 · DevRunnerProcessExitError L177-190 · DevRunnerHostNotProxiableError L192-202 · DevRunnerBuiltNeedsShareError L204-213 · resolveOffset L235-279 · CreateDevRunnerEnvInput L300-312 · createDevRunnerEnv L314-436 · portPairForOffset L438-446 · checkPortAvailabilityOnHosts L448-462 · devPortProbeHosts L464-473 · FindFirstAvailableOffsetInput L504-509 · findFirstAvailableOffset L511-569 · ResolveModePortOffsetsInput L571-577 · resolveModePortOffsets L579-635 · DevRunnerCliInput L755-770 · runDevRunnerWithInput L772-1010
+- `dev-runner.ts` (1123)
+  isProxiableBindHost L55-72 · backendLoopbackHost L73-77 · DEFAULT_T3_HOME L79-81 · DevMode L107-108 · PortAvailabilityCheck L109-112 · isBrowserAllowedPort L116-118 · DevRunnerConfigurationError L120-130 · DevRunnerInvalidPortOffsetError L132-143 · DevRunnerPortExhaustedError L145-159 · DevRunnerProcessError L161-175 · DevRunnerProcessExitError L177-190 · DevRunnerHostNotProxiableError L192-202 · DevRunnerBuiltNeedsShareError L204-213 · resolveOffset L235-279 · CreateDevRunnerEnvInput L300-312 · createDevRunnerEnv L314-437 · portPairForOffset L439-447 · checkPortAvailabilityOnHosts L449-463 · devPortProbeHosts L465-474 · FindFirstAvailableOffsetInput L505-510 · findFirstAvailableOffset L512-570 · ResolveModePortOffsetsInput L572-578 · resolveModePortOffsets L580-636 · DevRunnerCliInput L756-771 · runDevRunnerWithInput L773-1011
 - `e2e.config.ts` (209) — Scenarios: e2e tests that run against the real dev stack. See docs/internals/15_testing.md#scenarios.
   APP_DIR L49-50 · T3_HOME L51 · MOBILE_T3_HOME L52 · MOBILE L53
 - `export-android-icons.ts` (177) — Android masks a 72dp safe area inside 108dp; full-bleed backgrounds and a separate wordmark avoid double silho
@@ -48,9 +48,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `i18n-check.ts` (90) — Fails when a committed GT catalog drifts from the source: `gt generate --check` would write a
   checkCatalogs L18-71
 - `i18n-untranslated.ts` (59) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- a synchronous wrapper around one l
-- `install.sh` (437) — Installs the T3 Code CLI from a GitHub Release archive. Needs only sh, tar,
-- `install.test.ts` (515) — oxlint-disable effecttsgo/node-builtin-import -- Drives the real shell installer against a local GitHub fixtur
-  installOver L92-514
+- `install.sh` (439) — Installs the T3 Code CLI from a GitHub Release archive. Needs only sh, tar,
+- `install.test.ts` (564) — oxlint-disable effecttsgo/node-builtin-import -- Drives the real shell installer against a local GitHub fixtur
+  installOver L92-563
 - `knip-check.ts` (192) — Runs CI's unused-code check as one cached Knip pass: files and dependencies
   knipCheck L121-173
 - `knip-schemas.ts` (508) — oxlint-disable effecttsgo/node-builtin-import -- Knip and the TypeScript compiler host use synchronous Node pa
@@ -120,5 +120,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `update-release-package-versions.ts` (180)
   ReleasePackageManifestError L19-30 · ReleaseGitHubOutputConfigurationError L32-39 · ReleaseGitHubOutputWriteError L41-53 · UpdateReleasePackageVersionsOptions L55-57 · updateReleasePackageVersions L64-123 · updateReleasePackageVersionsCommand L146-179
 - `verify-windows-desktop-artifact.ts` (50) — Runs the native-load probes a cross-built Windows desktop artifact skipped,
+- `vite.config.ts` (7) — These tests stay uncached: package.json owns the `test` script instead of the shared task.
 - `whats-new-clip.ts` (333) — Turns one agent preview recording into a short, small clip for PRs and "what's new" posts.
   ClipToolMissingError L22-29 · ClipCommandFailedError L31-38 · ClipOverBudgetError L40-53 · ClipInputMissingError L55-62 · keptSegments L97-111 · makeClip L149-283

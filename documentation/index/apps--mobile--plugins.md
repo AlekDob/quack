@@ -10,10 +10,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   stripComments L19-26 · findByName L28-36 · addWidgetAssetCatalog L37-64
 
 ## apps/mobile/plugins/
+- `withAndroidBaselineProfile.cjs` (54) — ProfileInstaller writes the APK's baseline profile on sideloads and non-Play installs.
+  withBaselineProfileSource L9-28 · withProfileInstallerDependency L30-53
+- `withAndroidEdgeToEdgeBars.cjs` (73)
+  assignStyleItem L15-72
 - `withAndroidFreshLaunchIntent.cjs` (116) — Android replays the task's initial deep-link, notification, or shortcut intent when reopening
   escapeRegExp L47-49 · insertAfter L51-60 · addImport L62-72 · applyAndroidFreshLaunchIntent L74-103 · withAndroidFreshLaunchIntent L105-115
 - `withAndroidGradleHeap.cjs` (22) — Expo's 2GB heap exhausts memory during :app:mergeExtDexDebug.
+- `withAndroidHardwareKeyboard.cjs` (15) — Android can also report a keyboard's arrow keys as a D-pad, changing navigation on disconnect.
 - `withAndroidInputBackground.cjs` (26) — Set both attributes for AppCompat and framework EditText implementations.
+- `withAndroidLayoutDirection.cjs` (16) — All mobile UI locales are LTR. Expo's default lets the device locale mirror the app before JS loads.
 - `withAndroidModernAlertDialog.cjs` (167) — Preserve AppCompat's default 16dp dialog inset.
   assignStyleItem L38-46 · withAlertDialogStyles L48-107 · assignColors L109-128 · withAlertDialogColors L130-140 · withAlertDialogBackgroundDrawable L142-166
 - `withAndroidModernPopupMenu.cjs` (230)
@@ -23,8 +29,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `withAndroidOptionalHardwareFeatures.cjs` (27) — Google Play treats hardware implied by a permission (CAMERA, RECORD_AUDIO, the Wi-Fi permissions
 - `withAndroidPredictiveBackCompat.cjs` (93) — RN 0.85 registers back dispatch only on Android 16 with targetSdk 36; Android 13-15 otherwise bypass JS.
   insertAfter L35-92
-- `withAndroidTabletOrientation.cjs` (78) — FULL_USER respects rotation lock. Foldables change smallestScreenWidthDp without recreating the activity.
-  insertAfter L25-77
+- `withAndroidScrollView.cjs` (18) — React Native uses the first package that offers a view, so this one goes before its own.
+- `withAndroidTabletOrientation.cjs` (81) — FULL_USER respects rotation lock. Foldables change smallestScreenWidthDp without recreating the activity.
+  insertAfter L28-80
 - `withAndroidWindowDisplayMetrics.cjs` (115) — React Native converts touches and measures text at the display's density, which can differ
   insertAfter L36-45 · addImport L47-114
 - `withIosCocoaPodsUuidCache.cjs` (53)

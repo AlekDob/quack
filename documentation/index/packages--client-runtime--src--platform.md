@@ -6,19 +6,22 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/src/platform/
-- `capabilities.ts` (111)
-  PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-25 · CloudSessionIdentity L26-28 · CloudSession L30-36 · RelayDeviceIdentity L38-49 · AnalyticsDevice L50-63 · TimelineHistoryGaps L64-67 · ClientPresentation L69-74 · PrimaryEnvironmentAuth L76-81 · SshEnvironmentGateway L83-110
+- `capabilities.ts` (123)
+  PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-25 · CloudSessionIdentity L26-30 · AccountSignIn L31-38 · CloudSession L40-48 · RelayDeviceIdentity L50-61 · AnalyticsDevice L62-75 · TimelineHistoryGaps L76-79 · ClientPresentation L81-86 · PrimaryEnvironmentAuth L88-93 · SshEnvironmentGateway L95-122
 - `hostYield.ts` (12) — Effect's own yield resumes through `setImmediate` where the host defines it and a
   yieldToHostTimer L7-11
-- `index.ts` (14) — Flat so consumers' inferred types can name it.
-- `jsonRowReader.ts` (191) — Returns the decoded JSON value, or undefined when only the codec can tell.
-  Read L14 · structReader L67-101 · arrayReader L103-119 · unionReader L120-147 · readerFor L149-152 · buildReader L154-181 · makeJsonRowReader L182-190
+- `index.ts` (15) — Flat so consumers' inferred types can name it.
+- `jsonRowReader.ts` (194) — Returns the decoded JSON value, or undefined when only the codec can tell.
+  Read L15 · structReader L70-104 · arrayReader L106-122 · unionReader L123-150 · readerFor L152-155 · buildReader L157-184 · makeJsonRowReader L185-193
 - `orchestrationCache.test.ts` (93)
   TestCacheDecodeError L18-92
 - `orchestrationCache.ts` (55) — 3 can hold rows whose thread `group` an older decoder dropped; replay never resends it.
   ORCHESTRATION_CACHE_SCHEMA_VERSION L12-14 · ORCHESTRATION_THREAD_CACHE_SCHEMA_VERSION L15-20 · ShellCacheOrigin L21-28 · ShellCacheOrigin L29 · StoredOrchestrationShellSnapshot L31-36 · StoredOrchestrationThreadSnapshot L38-47 · decodeOrDiscardOrchestrationCache L49-54
-- `persistence.ts` (189)
-  CachedShellSnapshot L21-23 · ConnectionPersistenceError L25-53 · ConnectionTargetStore L55-68 · ConnectionRegistrationStore L70-106 · EnvironmentCacheStore L108-180 · EnvironmentOwnedDataCleanup L182-188
+- `persistence.ts` (197)
+  CachedShellSnapshot L21-23 · ConnectionPersistenceError L25-53 · ConnectionTargetStore L55-71 · ConnectionRegistrationStore L73-114 · EnvironmentCacheStore L116-188 · EnvironmentOwnedDataCleanup L190-196
+- `serverConfigDecoding.test.ts` (82)
+- `serverConfigDecoding.ts` (40) — ServerProviders also drops unreadable providers, but validates every readable one a second time.
+  StoredServerConfig L7-13 · decodeStoredServerConfig L29-39
 - `serverConfigReuse.ts` (42) — App start and every connect load the same stored config, so its last decode is reused while the
   makeServerConfigReuse L12-41
 - `shellCacheDecoding.ts` (62)
@@ -28,9 +31,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeStoredShellSnapshotEncoder L32-81
 - `source.ts` (15) — Each emission is the full current set of platform-managed environments
   PlatformConnectionSource L6-14
-- `storageDocument.test.ts` (422)
-- `storageDocument.ts` (323)
-  StoredConnectionCredential L15-18 · StoredConnectionCredential L19 · StoredLastConnectedRoute L21-24 · StoredLastConnectedRoute L25 · ConnectionCatalogDocument L27-45 · ConnectionCatalogDocument L46 · EMPTY_CONNECTION_CATALOG_DOCUMENT L48-56 · replaceCatalogValue L58-65 · removeCatalogValue L67-73 · connectionIdOf L75-84 · routeKey L86-88 · removeRouteMetadata L90-105 · catalogRoutes L107-118 · setRoutesInCatalog L119-147 · registerConnectionInCatalog L149-184 · removeConnectionFromCatalog L185-218 · setConnectionEnabledInCatalog L220-235 · forgetRemovedConnectionsInCatalog L237-242 · setConnectionPinnedInCatalog L244-262 · lastConnectedRoutesFromCatalog L264-270 · setLastConnectedRouteInCatalog L272-301 · putRemoteDpopTokenInCatalog L303-322
+- `storageDocument.test.ts` (469)
+- `storageDocument.ts` (371)
+  StoredConnectionCredential L16-19 · StoredConnectionCredential L20 · StoredLastConnectedRoute L22-25 · StoredLastConnectedRoute L26 · ConnectionCatalogDocument L28-49 · ConnectionCatalogDocument L50 · EMPTY_CONNECTION_CATALOG_DOCUMENT L52-60 · replaceCatalogValue L62-69 · removeCatalogValue L71-77 · connectionIdOf L79-88 · routeKey L90-92 · removeRouteMetadata L94-109 · catalogRoutes L111-122 · setRoutesInCatalog L123-151 · registerConnectionInCatalog L153-186 · routesWithoutConnect L187-201 · removeConnectionFromCatalog L202-251 · setConnectionEnabledInCatalog L253-268 · forgetRemovedConnectionsInCatalog L270-275 · setConnectionPinnedInCatalog L277-295 · lastConnectedRoutesFromCatalog L297-303 · setLastConnectedRouteInCatalog L305-334 · markDpopTunnelFailedInCatalog L336-349 · putRemoteDpopTokenInCatalog L351-370
 - `threadCacheEncoding.test.ts` (456)
   projectionWith L126-157
 - `threadCacheEncoding.ts` (482)

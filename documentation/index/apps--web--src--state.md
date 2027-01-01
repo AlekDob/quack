@@ -49,8 +49,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   gitEnvironment L5
 - `issueTrackers.ts` (6)
   issueTrackerEnvironment L5
-- `issues.ts` (97)
-  issueEnvironment L22 · useLinkedIssueReadMode L24-31 · useLinkedIssueDetail L33-42 · useSidebarLinkedIssueState L46-56 · useIssueList L61-84 · refreshIssueLists L85-87 · useIssueFilterCandidates L92-96
+- `issues.ts` (96)
+  issueEnvironment L23 · useLinkedIssueSummaryTrackers L25-30 · useLinkedIssueDetail L32-41 · useSidebarLinkedIssueState L45-55 · useIssueList L60-83 · refreshIssueLists L84-86 · useIssueFilterCandidates L91-95
 - `linkedThreadView.test.ts` (104)
 - `linkedThreadView.ts` (344)
   useLinkedThreadOpen L36-58 · useLinkedThreadOpener L59-108 · readLinkedThreadOpen L109-133 · TabKey L135-143 · useLinkedThreadView L181-205 · AddEnvironmentPrefill L206-210 · addEnvironmentPrefillAtom L212-214 · LinkedEnvironmentConnectState L216-222 · useConnectLinkedEnvironment L236-334 · linkedThreadItemSource L335-343
@@ -92,13 +92,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   environmentProjectClonesAtom L18-24 · useProjectClone L35-37 · useEnvironmentProjectClones L39-43 · useProjectCloneToastHolds L46-48 · holdProjectCloneToasts L49-63 · silenceProjectCloneToasts L64-66 · unsilenceProjectCloneToasts L68-70 · isProjectCloneToastSilenced L72-74
 - `projects.ts` (115)
   environmentProjects L25-31 · projectIconFallbacksByKeyAtom L32-59 · useProjectIconFallbacks L66-76 · projectEnvironment L78-80 · projectContentSearch L81-86 · defaultProjectFallbackReadyAtom L88-114
-- `pullRequests.test.ts` (518)
+- `pullRequests.test.ts` (645)
   summary L73-91
-- `pullRequests.ts` (1204)
-  ObservedPullRequestSummary L71-77 · newestDisplayedPullRequestSummary L78-93 · pullRequestListEntryToSummary L95-114 · projectRepositoryIdentity L116-123 · pullRequestObservationReference L125-147 · pullRequestSummaryKey L149-157 · checkoutObservationKey L159-171 · newestPullRequestObservation L173-205 · ObservedPullRequestChecks L207-219 · PullRequestObservations L220-223 · withObservedMergeability L245-270 · observePullRequestChecks L272-283 · observePullRequestMetadata L285-299 · observedPullRequestSummary L307-318 · recordObservation L320-329 · observePullRequestSummary L331-342 · snapshotStorage L343-350 · ListAnswerStorage L352 · readListScope L383-391 · sweepLegacySnapshots L392-408 · rememberPullRequestListAnswer L409-457 · restorePullRequestList L458-482 · restoredPullRequestList L484-488 · filesViewedAnswerKey L495-505 · subscribePullRequestFilesViewedAnswers L507-521 · pullRequestEnvironment L522-599 · linkedPullRequestDetailAtom L601-613 · threadPullRequestLinkToSummary L615-632 · savedPullRequestKey L634-641 · SavedPullRequestThreadSource L643-647 · +25 more
+- `pullRequests.ts` (1241)
+  ObservedPullRequestSummary L72-79 · newestDisplayedPullRequestSummary L80-95 · pullRequestListEntryToSummary L97-116 · projectRepositoryIdentity L118-125 · pullRequestObservationReference L127-149 · pullRequestSummaryKey L151-159 · checkoutObservationKey L161-173 · newestPullRequestObservation L175-207 · ObservedPullRequestChecks L209-223 · PullRequestObservations L224-229 · withObservedMergeability L251-276 · isNewerChecksRead L278-288 · observePullRequestChecks L290-304 · observedChecksState L305-311 · observePullRequestMetadata L313-328 · observedPullRequestSummary L336-348 · recordObservation L350-359 · observePullRequestSummary L361-373 · snapshotStorage L374-381 · ListAnswerStorage L383 · readListScope L414-422 · sweepLegacySnapshots L423-439 · rememberPullRequestListAnswer L440-488 · restorePullRequestList L489-513 · restoredPullRequestList L515-519 · filesViewedAnswerKey L526-536 · subscribePullRequestFilesViewedAnswers L538-552 · pullRequestEnvironment L553-634 · linkedPullRequestDetailAtom L636-650 · threadPullRequestLinkToSummary L652-669 · +27 more
 - `queries.filesystem.test.ts` (174)
-- `queries.ts` (652)
-  useDebouncedValue L97-117 · useThreadSearch L118-230 · vcsRefPageAtom L232-245 · readInitialBranchRefs L246-255 · usePaginatedBranches L269-360 · ProjectPathSearchTarget L362-365 · areProjectPathSearchTargetsEqual L367-378 · useProjectPathSearch L380-462 · useComposerPathSearch L464-476 · ProjectContentSearchTarget L478-485 · useProjectContentSearch L487-580 · useCheckpointDiff L582-624 · TurnItemDetailSource L625-629 · useTurnItemDetail L631-651
+- `queries.ts` (670)
+  useDebouncedValue L98-123 · useThreadSearch L124-236 · vcsRefPageAtom L238-251 · readInitialBranchRefs L252-261 · usePaginatedBranches L275-366 · ProjectPathSearchTarget L368-371 · areProjectPathSearchTargetsEqual L373-384 · useProjectPathSearch L386-474 · useComposerPathSearch L476-488 · ProjectContentSearchTarget L490-497 · useProjectContentSearch L499-598 · useCheckpointDiff L600-642 · TurnItemDetailSource L643-647 · useTurnItemDetail L649-669
 - `query.test.ts` (41)
   Metadata L8-40
 - `query.ts` (139)

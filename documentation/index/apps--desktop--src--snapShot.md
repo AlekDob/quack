@@ -13,10 +13,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CaptureShortcutConfig.test.ts` (127) — oxlint-disable effecttsgo/node-builtin-import -- Isolated config fixtures, never the user's desktop.
 - `CaptureShortcutConfig.ts` (316) — oxlint-disable effecttsgo/node-builtin-import -- Native, consent-gated compositor config I/O.
   Target L26 · Snapshot L27 · niriCaptureConfigPath L41-46 · readSnapshot L48-66 · CaptureShortcutConfig L96-315
-- `DesktopSnapShot.test.ts` (1599)
-  concurrentCaptureFixture L529-1598
-- `DesktopSnapShot.ts` (1822) — oxlint-disable effecttsgo/global-timers -- Capture timeouts and Electron overlay animation timers run at nativ
-  DesktopSnapShotError L141-171 · SnapShotShortcutError L175-182 · captureFailure L186-190 · DesktopSnapShot L192-226 · DesktopSnapShotSetupError L228-293 · macCommandFailure L295-305 · SnapShotSystemAnimationSettings L307-310 · captureMode L312-316 · shouldAnimateSnapShot L318-320 · snapShotThumbnailSize L322-328 · snapShotIconDataUrl L330-338 · appFileIcon L340-351 · iconDataUrl L353-366 · snapShotAppName L368-377 · requestMacScreenCapturePermission L379-397 · currentMacPermissions L399-404 · macPermissionMessage L406-418 · currentMacSnapShotPermissionMessage L420-429 · requestMacSnapShotPermissions L431-444 · snapShotImageSize L446-455 · captureSource L457-616 · createSnapShotFlashWindow L618-634 · SnapShotFlash L636-690 · snapShotFlashBounds L692-700 · showCaptureFeedback L702-736 · observedPairMessage L738-752 · probeGlobalShortcut L754-767 · make L769-1819 · layer L1821
+- `DesktopSnapShot.test.ts` (1612)
+  concurrentCaptureFixture L532-1611
+- `DesktopSnapShot.ts` (1842) — oxlint-disable effecttsgo/global-timers -- Capture timeouts and Electron overlay animation timers run at nativ
+  DesktopSnapShotError L141-171 · SnapShotShortcutError L175-182 · captureFailure L186-190 · DesktopSnapShot L192-226 · DesktopSnapShotSetupError L228-293 · macCommandFailure L295-305 · SnapShotSystemAnimationSettings L307-310 · captureMode L312-316 · shouldAnimateSnapShot L318-320 · snapShotThumbnailSize L322-328 · snapShotIconDataUrl L330-338 · appFileIcon L340-351 · iconDataUrl L353-366 · snapShotAppName L368-377 · requestMacScreenCapturePermission L379-397 · currentMacPermissions L399-404 · macPermissionMessage L406-418 · currentMacSnapShotPermissionMessage L420-429 · requestMacSnapShotPermissions L431-444 · snapShotImageSize L446-455 · captureSource L457-619 · createSnapShotFlashWindow L621-637 · SnapShotFlash L639-693 · snapShotFlashBounds L695-703 · showCaptureFeedback L705-739 · observedPairMessage L741-755 · probeGlobalShortcut L757-770 · make L772-1839 · layer L1841
 - `GlobalShiftShortcutProcess.ts` (70) — oxlint-disable effecttsgo/global-timers -- The child-process ready deadline and shutdown watchdog run at a wor
   startGlobalShiftShortcutProcess L10-69
 - `GlobalShiftShortcutWorker.ts` (147) — oxlint-disable effecttsgo/global-timers -- A plain Node child; the poll runs outside any Effect fiber.
@@ -35,8 +35,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FakeBus L48-146
 - `LinuxSnapShot.ts` (420) — oxlint-disable effecttsgo/global-timers -- D-Bus deadlines run at a native async boundary.
   LinuxWindowMetadata L49-52 · LinuxCaptureBackend L63-69 · LinuxWindowSnapshot L70-74 · LinuxCaptureFeedback L76-87 · FeedbackOptions L88 · unavailable L90-99 · LinuxCaptureConnection L100-362 · getLinuxCaptureSupport L364-382 · captureLinuxWindow L383-419
-- `MacModifierPairShortcutProcess.ts` (84) — oxlint-disable effecttsgo/global-timers -- The child-process ready deadline runs at a callback boundary outsid
-  startMacModifierPairShortcutProcess L19-83
+- `MacModifierPairShortcutProcess.ts` (99) — oxlint-disable effecttsgo/global-timers -- The child-process ready deadline runs at a callback boundary outsid
+  startMacModifierPairShortcutProcess L19-39 · waitForHelper L41-98
 - `MacSnapShot.ts` (84) — oxlint-disable effecttsgo/node-builtin-import -- This macOS platform boundary spawns native capture tools and 
   MacSnapShotSource L13-16 · macSnapShotArguments L18-20 · runMacSnapShot L22-34 · captureMacWindowSnapshot L36-83
 - `NativeCaptureFeedback.test.ts` (71) — oxlint-disable effecttsgo/node-builtin-import -- Isolated child-process streams; no desktop session is touched
@@ -70,19 +70,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SnapShotAnimationDetails L13-17 · SnapShotAnimationDestination L19-28 · snapShotAnimationDurationMs L30-42 · ActiveTransition L44-57 · SnapShotTransitionOptions L59-66 · snapShotAnimationOverlayBounds L68-85 · snapShotAnimationDisplayBounds L87-102 · createWindow L104-130 · transitionHtml L132-147 · SnapShotTransition L149-399
 - `WindowsCaptureFeedback.ts` (16) — Show capture feedback without Aura's extra 200 ms fade/scale on transparent windows.
   showWindowsCaptureOverlay L6-15
-- `activeWindow.jxa.js` (41) — oxlint-disable-next-line no-unused-vars -- osascript calls run as the script entry point.
-  run L4-40
+- `activeWindow.jxa.js` (46) — oxlint-disable-next-line no-unused-vars -- osascript calls run as the script entry point.
+  run L4-45
 - `captureConfigEdit.test.ts` (95)
-- `captureConfigEdit.ts` (222)
-  CaptureConfigFormat L5 · captureConfigKeys L7-32 · sameKeys L34-40 · captureConfigBinding L42-50 · niriBinds L52-57 · niriCaptureNode L59-69 · hyprlandBinds L71-108 · niriConfigIncludes L110-126 · niriConfigConflict L128-134 · removeNodes L136-155 · luaTopLevelReturn L156-165 · editCaptureConfig L167-221
+- `captureConfigEdit.ts` (241)
+  CaptureConfigFormat L5 · captureConfigKeys L7-32 · sameKeys L34-40 · captureConfigBinding L42-50 · niriBinds L52-57 · niriCaptureNode L59-69 · normalizeHyprlandKeys L79-88 · hyprlandBinds L90-127 · niriConfigIncludes L129-145 · niriConfigConflict L147-153 · removeNodes L155-174 · luaTopLevelReturn L175-184 · editCaptureConfig L186-240
 - `captureConfigKdl.ts` (211)
   Token L10 · KdlNode L11-19 · readKdlNodes L21-210
 - `gnomeCaptureBundle.ts` (5)
   GNOME_CAPTURE_UUID L3 · GNOME_CAPTURE_FILES L4
 - `linuxCaptureSession.ts` (160) — oxlint-disable effecttsgo/node-builtin-import -- Reads portal-owned screenshot files at the native boundary.
   HYPRLAND_CAPTURE_ACTION L10 · CaptureSetupRequiredError L12-19 · NIRI_CAPTURE_PATH L20 · NIRI_CAPTURE_INTERFACE L21 · isDesktopSession L23-29 · isGnomeCaptureSession L31-33 · isKdeCaptureSession L35-37 · isHyprlandCaptureSession L39-41 · niriCaptureBinding L43-45 · portalShortcutTrigger L102-118 · resizeLinuxCapture L123-140 · readPortalPng L142-159
-- `modifierPair.jxa.js` (27) — CoreGraphics registers osascript as a foreground app; go background-only first to avoid a Dock tile.
-  run L9-26
+- `modifierPair.jxa.js` (58) — CoreGraphics registers osascript as a foreground app. Go background-only first to avoid a Dock tile.
+  monitorModifiers L9-22 · run L23-57
 - `snapShot.test.ts` (283)
 - `snapShot.ts` (657) — oxlint-disable effecttsgo/node-builtin-import -- This desktop-only platform check reads procfs and resolves Wa
   AccessibilityTreeNode L20-24 · MAX_ACCESSIBILITY_TREE_DEPTH L29 · SHORTCUT_HELPER_READY_TIMEOUT_MS L30 · WINDOWS_MODIFIER_PAIR_VIRTUAL_KEYS L32-40 · snapShotShortcutRegistrationFailureMessage L42-52 · snapShotShortcutSystemConflict L70-95 · accessibleWindowText L97-126 · AccessibilityElement L128-145 · MutableAccessibilityNode L147-150 · EdgeSliver L152-160 · edgeSliverLines L161-173 · CapturedImageSize L175 · safeProperty L177-183 · boundedSnapShotString L185-197 · capturedImageBounds L199-230 · accessibilityNode L232-296 · isAnonymousGroup L298-307 · compactAccessibilityNodes L309-327 · compactAccessibilityTree L329-370 · AccessibleWindowElementTreeOptions L372-381 · accessibleWindowElementTree L383-490 · WindowBounds L492-497 · findAccessibleWindow L499-563 · findBrowserTitleMatch L564-594 · sameSnapShotShortcut L605-614 · toElectronAccelerator L616-625 · isWaylandSession L627-656

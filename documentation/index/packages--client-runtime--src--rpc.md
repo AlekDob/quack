@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/src/rpc/
 - `backgroundActivity.ts` (651)
   ReportStateKey L36-42 · LastSentReport L44-46 · ReportAttempt L48-51 · PendingStateLookup L53-58 · PendingRetry L60-64 · reportFingerprint L66-78 · AppStateSource L79-82 · normalizeAppState L84-91 · isForeground L92-94 · stableScopeKey L96-109 · scopeForSubscription L111-127 · makeBackgroundActivity L128-650
-- `client.test.ts` (508)
-  session L49-60
+- `client.test.ts` (509)
+  session L49-61
 - `client.ts` (666)
   EnvironmentRpcUnavailableError L37-45 · EnvironmentRpcRequestObservation L47-51 · EnvironmentRpcRequestObserver L53-61 · EnvironmentRpcTag L63 · RpcMethod L64 · EnvironmentSubscriptionRpcTag L66-98 · EnvironmentStreamCommandRpcTag L100-104 · EnvironmentStreamRpcTag L106-108 · EnvironmentUnaryRpcTag L110 · EnvironmentRpcSubscriptionObservation L112-116 · EnvironmentRpcSubscriptionObserver L118-126 · isRpcClientError L128-130 · isLostTransportCause L131-134 · scopeRequiredError L138-149 · isAuthorizationFailure L150-153 · subscriptionRetryDelay L158-161 · EnvironmentRpcInput L163 · EnvironmentRpcSuccess L165-168 · EnvironmentRpcFailure L170-173 · EnvironmentRpcStreamValue L175-178 · EnvironmentRpcStreamFailure L180-183 · currentSession L185-203 · getInitialServerConfig L205-212 · RpcPermissionGuard L213-226 · UnaryRpcMethods L240-244 · requestInSession L246-270 · requestGuarded L271-276 · runStreamGuarded L278-291 · runStreamInSession L293-310 · SubscriptionOptions L312-326 · +9 more
 - `clientGroup.test.ts` (143)
@@ -17,10 +17,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `clientGroup.ts` (79)
   WsRpcClientGroup L72-78
 - `http.test.ts` (44)
-- `http.ts` (270)
-  RemoteEnvironmentAuthFetchError L28-35 · RemoteEnvironmentAuthInvalidJsonError L37-44 · RemoteEnvironmentAuthUndeclaredStatusError L46-62 · RemoteEnvironmentAuthTimeoutError L64-80 · environmentRequestFailure L94-102 · RemoteEnvironmentRequestError L104-115 · layerRemoteHttpClient L117-123 · makeEnvironmentHttpApiClient L133-136 · EnvironmentHttpApiGroup L138 · makeEnvironmentHttpApiGroupClient L152-174 · makeEnvironmentHttpApiUrlBuilder L176-184 · hedgeIdempotentRequest L239-253 · executeEnvironmentHttpRequest L255-269
+- `http.ts` (271)
+  RemoteEnvironmentAuthFetchError L28-35 · RemoteEnvironmentAuthInvalidJsonError L37-44 · RemoteEnvironmentAuthUndeclaredStatusError L46-62 · RemoteEnvironmentAuthTimeoutError L64-80 · environmentRequestFailure L94-102 · RemoteEnvironmentRequestError L104-115 · layerRemoteHttpClient L117-123 · makeEnvironmentHttpApiClient L133-136 · EnvironmentHttpApiGroup L138 · makeEnvironmentHttpApiGroupClient L152-174 · makeEnvironmentHttpApiUrlBuilder L176-184 · hedgeIdempotentRequest L239-254 · executeEnvironmentHttpRequest L256-270
 - `index.ts` (6)
 - `protocol.ts` (14) — A server busy for a few seconds stops answering pings. Allow 15 seconds
   makeWsRpcProtocolClient L6 · RpcClientFactory L7 · WsRpcProtocolClient L8-12 · PING_TIMEOUT L13
-- `session.ts` (1136)
-  PingCohort L80 · resolveAckWindow L82-85 · withIdleOnlyClientPings L87-297 · RpcSession L299-314 · RpcSessionOptions L316-332 · ServerConfigSubscriptionDefaults L334-339 · ServerConfigSubscription L340-343 · RpcSessionFactory L345-352 · InitialConfigError L354-356 · ProbeError L357 · ServerConfigSubscriptionError L358-360 · ServerConfigSubscription L361-364 · ServerConfigSubscriptionInput L365-367 · EnvironmentThemesUpdatedEvent L368-371 · UsageLimitSourcesUpdatedEvent L372-375 · HostPressureUpdatedEvent L376-379 · ServerConfigReplayState L381-387 · BufferedServerConfigEvent L389-393 · serverConfigReplayEvents L395-409 · mapSessionRpcError L413-448 · socketFailureLocation L449-453 · make L454-1133 · layer L1135
+- `session.ts` (1141)
+  PingCohort L80 · resolveAckWindow L82-85 · withIdleOnlyClientPings L87-297 · RpcSession L299-316 · RpcSessionOptions L318-334 · ServerConfigSubscriptionDefaults L336-341 · ServerConfigSubscription L342-345 · RpcSessionFactory L347-354 · InitialConfigError L356-358 · ProbeError L359 · ServerConfigSubscriptionError L360-362 · ServerConfigSubscription L363-366 · ServerConfigSubscriptionInput L367-369 · EnvironmentThemesUpdatedEvent L370-373 · UsageLimitSourcesUpdatedEvent L374-377 · HostPressureUpdatedEvent L378-381 · ServerConfigReplayState L383-389 · BufferedServerConfigEvent L391-395 · serverConfigReplayEvents L397-411 · mapSessionRpcError L415-450 · socketFailureLocation L451-455 · make L456-1138 · layer L1140

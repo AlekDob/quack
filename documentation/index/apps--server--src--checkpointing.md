@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   batchFilePaths L43-60 · CheckpointDiffQuery L62-73 · buildTurnDiffResult L77-93 · ContextCheckpoint L95-101 · repositoryDiffRange L102-119 · make L120-605 · layer L607
 - `CheckpointStore.test.ts` (720) — oxlint-disable effecttsgo/node-builtin-import -- joins fixture repo paths inline where yielding Path would onl
   checkpointRefForThreadTurn L24-26 · makeTmpDir L46-53 · writeTextFile L55-63 · git L65-87 · initRepoWithCommit L89-104 · buildLargeText L106-719
-- `CheckpointStore.ts` (294)
-  CaptureCheckpointInput L20 · CheckpointRange L22 · CaptureHeadCheckpointInput L24-34 · RestoreCheckpointInput L36-46 · DiffCheckpointsInput L48-63 · ListAuthoredPathsInput L65-71 · DeleteCheckpointRefsInput L73-76 · CheckpointStore L78-138 · make L139-291 · layer L293
+- `CheckpointStore.ts` (319)
+  CaptureCheckpointInput L20 · CheckpointRange L22 · CaptureHeadCheckpointInput L24-34 · RestoreCheckpointInput L36-46 · DiffCheckpointsInput L48-63 · ListAuthoredPathsInput L65-71 · DeleteCheckpointRefsInput L73-76 · CheckpointStore L78-142 · make L143-316 · layer L318
 - `Diffs.test.ts` (33)
 - `Diffs.ts` (50)
   TurnDiffFileSummary L3-8 · parseTurnDiffFilesFromNumstat L10-38 · isGitImport L40-49

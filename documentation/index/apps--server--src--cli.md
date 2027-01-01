@@ -20,17 +20,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Scenario L29-33
 - `automaticPort.ts` (72)
   make L20-71
-- `browser.test.ts` (257)
-- `browser.ts` (403)
-  BrowserSetupStepError L39-46 · openBrowserUrl L314-344 · browserCommand L399-402
+- `browser.test.ts` (304)
+- `browser.ts` (436)
+  BrowserSetupStepError L41-48 · openBrowserUrl L347-377 · browserCommand L432-435
 - `claudeHistory.ts` (27) — Single-executable builds lack Node, so they use this subcommand instead of claudeHistoryWorker.mjs.
   claudeHistoryCommand L6-26
 - `config.test.ts` (746) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real live process and opens raw file descriptors for
-- `config.ts` (632)
-  traceFileConfig L37-40 · traceMaxFilesConfig L41-45 · CliServerFlags L165-179 · CliAuthLocationFlags L181-184 · authLocationFlags L186-189 · projectLocationFlags L191-193 · normalizeServerCwdArgument L210-218 · resolveServerConfig L220-515 · resolveCliAuthConfig L517-546 · DurationFromString L597-613 · TtlFromString L614-631
+- `config.ts` (648)
+  traceFileConfig L39-42 · traceMaxFilesConfig L43-47 · CliServerFlags L167-181 · CliAuthLocationFlags L183-186 · authLocationFlags L188-191 · projectLocationFlags L193-195 · normalizeServerCwdArgument L212-220 · resolveServerConfig L222-531 · resolveCliAuthConfig L533-562 · DurationFromString L613-629 · TtlFromString L630-647
 - `connect.test.ts` (170) — oxlint-disable effecttsgo/node-builtin-import -- CLI integration exercises the Node HTTP boundary.
-- `connect.ts` (934)
-  headlessFlag L80-91 · formatDeviceAuthorizationPrompt L102-112 · bytesToString L151-153 · stringToBytes L155-157 · CloudCliStatus L159-171 · formatRelayClientStatus L173-196 · formatCloudStatus L198-257 · relayClientInstallProgressMessage L269-286 · acquireRelayClientForLink L293-311 · LiveCloudActionResult L313-317 · formatAlertBox L361-378 · waitForReachability L379-403 · RelayUnlinkResult L405-408 · CloudDisconnectOperation L410 · disconnectCloud L502-536 · runCloudCommand L538-582 · requireConnectAllowed L583-588 · formatRelayClientReady L592-594 · mcpCommand L765-768 · connectSubcommands L926-933
+- `connect.ts` (935)
+  headlessFlag L80-91 · formatDeviceAuthorizationPrompt L102-112 · bytesToString L151-153 · stringToBytes L155-157 · CloudCliStatus L159-171 · formatRelayClientStatus L173-196 · formatCloudStatus L198-257 · relayClientInstallProgressMessage L269-286 · acquireRelayClientForLink L293-311 · LiveCloudActionResult L313-317 · formatAlertBox L361-378 · waitForReachability L379-403 · RelayUnlinkResult L405-408 · CloudDisconnectOperation L410 · disconnectCloud L502-536 · runCloudCommand L538-582 · requireConnectAllowed L583-588 · formatRelayClientReady L592-594 · mcpCommand L766-769 · connectSubcommands L927-934
 - `connectRequest.ts` (270)
   hostRequestFlags L33-41 · requestHostEnrollment L103-156 · connectRequestCommand L266-269
 - `consoleStdin.test.ts` (65)
@@ -54,15 +54,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   followLauncherSymlinks L22-43 · CliRunner L55-57 · detectCliRunner L58-74 · resolveEntryPath L87-105 · resolveServerInstallation L107-158 · suggestedPackageSpec L159-162 · formatCliCommand L164-174 · resolveCliCommand L176-179 · hostShellWord L191-194 · resolveHostCliCommand L210-269 · resolveHostCliHint L270-285 · resolveRootCliCommand L286-296
 - `managedChatGptToken.ts` (48)
   runManagedChatGptTokenCli L21-47
-- `pair.test.ts` (901) — oxlint-disable effecttsgo/node-builtin-import -- CLI integration exercises Node HTTP and filesystem boundaries
+- `pair.test.ts` (903) — oxlint-disable effecttsgo/node-builtin-import -- CLI integration exercises Node HTTP and filesystem boundaries
 - `pair.ts` (707)
   PairStateVariant L64-66 · NoRunningServerError L69-92 · IncompatibleServerProtocolError L94-112 · TailscaleUnavailableError L114-121 · TailscaleStoppedError L123-134 · MagicDnsNameMissingError L136-147 · TailscaleServeNotEnabledError L149-160 · ServesOtherEnvironmentError L162-173 · TailscaleServeFailedError L175-182 · TailscaleOperatorRequiredError L184-195 · TailscaleServeTargetRefusedError L197-208 · ServePortOccupiedError L210-221 · DevServerNotProxiableError L233-244 · EnvironmentProbeResult L289-295 · DiscoveredPairTarget L332-337 · pairCommand L611-706
 - `policy.test.ts` (57)
 - `policy.ts` (245)
   describeRunningServer L52-75 · policyCommand L234-244
-- `project.test.ts` (593) — oxlint-disable effecttsgo/node-builtin-import -- CLI integration uses temporary Node paths.
-- `project.ts` (727)
-  ProjectMutationTarget L42-46 · ProjectCliDispatchCommand L48 · ProjectCommandIdGenerationError L53-63 · ProjectLiveServerDeclaredResponseError L65-77 · ProjectLiveServerUndeclaredStatusError L79-90 · ProjectTitleEmptyError L92-106 · ProjectIdentifierEmptyError L108-122 · ProjectNotFoundError L124-141 · ProjectAmbiguousError L143-158 · ProjectAlreadyExistsError L160-175 · ProjectTooManyTrackedFoldersError L177-192 · ProjectTrackedFolderEmptyError L194-205 · ProjectNotEmptyError L207-223 · ProjectPathEmptyError L225-236 · ProjectPathTrailingWhitespaceError L238-249 · ProjectCommandError L251-265 · ProjectCommandError L266-268 · projectCommandErrorFromServerAnswer L269-286 · projectCommand L723-726
+- `project.test.ts` (595) — oxlint-disable effecttsgo/node-builtin-import -- CLI integration uses temporary Node paths.
+- `project.ts` (754)
+  ProjectMutationTarget L42-46 · ProjectCliDispatchCommand L48 · ProjectCommandIdGenerationError L53-63 · ProjectLiveServerDeclaredResponseError L65-77 · ProjectLiveServerRefusedError L79-94 · ProjectLiveServerUndeclaredStatusError L96-107 · ProjectTitleEmptyError L109-123 · ProjectIdentifierEmptyError L125-139 · ProjectNotFoundError L141-158 · ProjectAmbiguousError L160-175 · ProjectAlreadyExistsError L177-192 · ProjectTooManyTrackedFoldersError L194-209 · ProjectTrackedFolderEmptyError L211-222 · ProjectNotEmptyError L224-240 · ProjectPathEmptyError L242-253 · ProjectPathTrailingWhitespaceError L255-266 · ProjectCommandError L268-283 · ProjectCommandError L284-286 · projectCommandErrorFromServerAnswer L287-311 · projectCommand L750-753
 - `projectOffline.ts` (37)
   layerProjectOffline L17-34 · projectService L36
 - `runningServer.ts` (130)
@@ -86,7 +86,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `sshHelper.test.ts` (40) — oxlint-disable effecttsgo/node-builtin-import -- the probe under test speaks raw node:http, so the test serves
 - `sshHelper.ts` (232) — oxlint-disable effecttsgo/node-builtin-import -- port probes are Promise helpers over raw node:net sockets and
   probe L67-87 · keepsRunningServer L155-164 · sshHelperCommand L220-231
-- `theme.test.ts` (241) — oxlint-disable effecttsgo/node-builtin-import -- CLI integration exercises the filesystem boundary.
+- `theme.test.ts` (243) — oxlint-disable effecttsgo/node-builtin-import -- CLI integration exercises the filesystem boundary.
 - `theme.ts` (683) — oxlint-disable effecttsgo/node-builtin-import -- publish commits and rollbacks
   ThemeSettingsUnreadableError L55-62 · ThemeSettingsMalformedError L64-71 · ThemeSettingsBusyError L73-80 · ThemeSettingsWriteError L82-89 · ThemeFileUnreadableError L91-98 · ThemeFileInvalidError L100-107 · ThemeFileTooLargeError L109-116 · ThemeFileColorlessError L118-125 · ThemePublishError L127-134 · ThemeDestinationDirectoryError L136-143 · ThemeIdUnknownError L150-157 · ThemeIdInvalidError L159-166 · ThemeFileIdInvalidError L168-175 · ThemeIdFlagUnusedError L177-184 · ThemeTargetMissingError L186-193 · resolveSettingsPaths L204-227 · readSettingsObject L228-246 · updateSettingsFile L260-338 · themeCommand L679-682
 - `thread.test.ts` (1304) — oxlint-disable effecttsgo/node-builtin-import -- Junction fixtures work without symlink privileges on Windows.
@@ -96,23 +96,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   span L6-87
 - `trace.ts` (268)
   parseTraceSpanLine L24-61 · makeTraceSpanSummary L63-154 · formatTraceSummary L162-207 · traceCommand L264-267
-- `triage.test.ts` (160) — oxlint-disable effecttsgo/node-builtin-import -- Exercise the CLI with isolated executable fixtures.
-  fixture L18-159
-- `triage.ts` (325) — oxlint-disable effecttsgo/node-builtin-import -- hands the user's terminal to a spawned agent CLI and prompts 
-  TriageAgent L27-34 · TriageAgentUnavailableError L64-71 · TriageAgentSpawnError L73-80 · matchAgentAnswer L82-91 · pickAgent L93-125 · triageCommand L195-324
+- `triage.test.ts` (162) — oxlint-disable effecttsgo/node-builtin-import -- Exercise the CLI with isolated executable fixtures.
+  fixture L18-161
+- `triage.ts` (330) — oxlint-disable effecttsgo/node-builtin-import -- hands the user's terminal to a spawned agent CLI and prompts 
+  TriageAgent L28-35 · TriageAgentUnavailableError L65-76 · TriageAgentSpawnError L78-85 · matchAgentAnswer L87-96 · pickAgent L98-130 · triageCommand L200-329
 - `uninstall.test.ts` (337)
-- `uninstall.ts` (365) — oxlint-disable effecttsgo/node-builtin-import -- the Windows cleanup child must outlive this process, and scop
-  CliUninstallError L33-40 · UninstallPlan L42-53 · findOwnedLauncher L54-68 · findRecordedLaunchers L116-134 · spawnWindowsRemoval L163-189 · uninstallCommand L228-250
+- `uninstall.ts` (373) — oxlint-disable effecttsgo/node-builtin-import -- the Windows cleanup child must outlive this process, and scop
+  CliUninstallError L34-41 · UninstallPlan L43-54 · findOwnedLauncher L55-69 · findRecordedLaunchers L117-135 · spawnWindowsRemoval L164-190 · uninstallCommand L229-257
 - `up.connect.test.ts` (100)
 - `up.test.ts` (365)
 - `up.ts` (632)
   UpConnectHooks L44-54 · Route L56 · Routes L57-59 · Setup L60-75 · connectEnabled L76-83 · planRoutes L121-141 · Hints L169 · upCommand L492-527 · connectCommand L529-575 · statusCommand L597-631
 - `update.test.ts` (783)
-- `update.ts` (782)
-  CliUpdateError L63-70 · resolveNewestVersion L112-178 · resolveMirrorVersion L179-222 · repointLauncher L223-301 · findWindowsShim L348-349 · updateCommand L385-413 · runUpdate L458-781
+- `update.ts` (797)
+  CliUpdateError L65-72 · resolveNewestVersion L114-186 · resolveMirrorVersion L187-230 · repointLauncher L231-309 · findWindowsShim L356-357 · updateCommand L393-427 · runUpdate L472-796
 - `updateProgress.ts` (72)
   createUpdateProgress L3-71
-- `usage.test.ts` (499)
+- `usage.test.ts` (490)
 - `usage.ts` (315)
   UsageCommandError L42-47 · limitsReport L66-110 · usageReport L112-148 · usageCommand L280-314
 - `workflow.test.ts` (137)

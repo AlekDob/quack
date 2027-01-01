@@ -16,14 +16,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ConnectOnboardingRouteScreen L28-30 · ConfiguredConnectOnboardingRouteScreen L32-123
 - `HostRequestsSection.tsx` (148)
   HostRequestsSection L27-147
-- `T3ConnectProfilePage.tsx` (302)
-  linkedAtLabel L31-38 · endpointLabel L40-47 · confirmDeregister L49-65 · T3ConnectProfilePage L67-258 · ClerkSectionHeader L260-266 · ClerkRow L268-289 · ClerkButtonRow L291-301
-- `cloud-drafts.ts` (63)
-  CloudDraftArchiveError L12-34 · removeCloudEnvironments L36-62
-- `cloudAccountService.ts` (109)
-  ClerkInstance L30 · deactivateCloudRelayAccount L32-35 · activateCloudRelayAccount L37-46 · clerkTokenReader L48-51 · cloudAccountService L84-108
-- `cloudEnvironmentPresentation.ts` (81)
-  AvailableCloudEnvironmentPresentation L12-17 · availableCloudEnvironmentPresentation L19-80
+- `T3ConnectProfilePage.tsx` (304)
+  linkedAtLabel L31-38 · endpointLabel L40-47 · confirmDeregister L49-65 · T3ConnectProfilePage L67-260 · ClerkSectionHeader L262-268 · ClerkRow L270-291 · ClerkButtonRow L293-303
+- `cloud-drafts.ts` (61)
+  CloudDraftArchiveError L12-34 · removeCloudEnvironments L36-60
+- `cloudAccountService.ts` (120)
+  ClerkInstance L31 · deactivateCloudRelayAccount L33-36 · activateCloudRelayAccount L38-49 · clerkTokenReader L51-56 · cloudAccountService L95-119
 - `connectOnboarding.test.ts` (49)
 - `connectOnboarding.ts` (47) — Sign-in happens in its own modal; give its session-state transition a beat to
   PendingRequest L8-13 · requestConnectOnboarding L16-40 · clearConnectOnboardingRequest L42-46
@@ -38,11 +36,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layerCloudClient L82-104 · validLinkProof L154-156 · validLinkResponse L158-173 · linkStateResponse L175-183 · validLinkChallengeResponse L185-190 · requestBodyText L192-313
 - `linkEnvironment.ts` (350)
   readRelayUrl L29-31 · CloudEnvironmentLinkError L33-41 · cloudEnvironmentLinkError L57-75 · isDevRuntime L77-79 · causeMessage L81-93 · withDevCause L95-101 · decodedRelayClientError L103-114 · findEnvironmentCloudApiError L116-124 · requireRelayUrl L126-133 · endpointOrigin L135-141 · ensureLinkedEnvironmentMatches L143-162 · updateLinkedEnvironmentLiveActivityPreference L166-218 · linkEnvironmentToCloudWithPreference L222-349
-- `managedRelayLayer.test.ts` (69) — <reference types="node" />
+- `managedRelayLayer.test.ts` (68) — <reference types="node" />
 - `managedRelayLayer.ts` (19)
   layer L13-18
-- `managedRelayState.ts` (101)
-  deregisterManagedRelayEnvironmentCommand L31-43 · useManagedRelayEnvironments L49-68 · refreshManagedRelayEnvironments L70-75 · decideManagedRelayHostRequestCommand L77-83 · useManagedRelayHostRequests L90-100
+- `managedRelayState.ts` (99)
+  deregisterManagedRelayEnvironmentCommand L30-41 · useManagedRelayEnvironments L47-66 · refreshManagedRelayEnvironments L68-73 · decideManagedRelayHostRequestCommand L75-81 · useManagedRelayHostRequests L88-98
 - `managedRelayTokenStore.ts` (134)
   ManagedRelayTokenStoreError L33-44 · logStoreFailure L46-53 · managedRelayAccessTokenStore L119-133
 - `publicConfig.ts` (106)

@@ -8,9 +8,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/desktop/src/preview/
 - `AnnotationIds.ts` (12) — Per-load nonces avoid draft ID collisions; getRandomValues works on plain HTTP.
   createAnnotationIdSource L2-11
-- `AnnotationKeyboard.test.ts` (27)
-- `AnnotationKeyboard.ts` (19)
-  AnnotationKeyboardEvent L3-10 · resolveAnnotationSubmission L12-18
+- `AnnotationKeyboard.test.ts` (33)
+- `AnnotationKeyboard.ts` (30)
+  AnnotationKeyboardEvent L3-12 · resolveAnnotationSubmission L14-29
 - `AnnotationStroke.test.ts` (65) — The Draw tool used to rebuild the whole path and rescan every point on each move.
 - `AnnotationStroke.ts` (70) — Setting a path's `d` makes Chromium parse the whole string again, so a long
   STROKE_SEGMENTS_PER_PATH L5 · StrokeGeometry L7-17 · startStroke L19-31 · addStrokePoint L32-55 · openStrokePath L57-60 · strokeBounds L62-69
@@ -23,13 +23,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CdpRelay.ts` (474) — Electron allows one debugger per webContents; share the manager's attachment.
   CdpRelayTarget L3-25 · CdpRelayConnection L27-30 · CdpCommand L43-48 · createCdpRelayConnection L97-473
 - `DesktopBrowserHost.test.ts` (1336)
-- `DesktopBrowserHost.ts` (1211) — oxlint-disable effecttsgo/node-builtin-import -- Names download files on the shared disk.
-  DesktopBrowserTabKey L69-72 · DesktopBrowserTabDebugger L74-83 · DownloadCopy L151 · AttachedTab L153-236 · DesktopBrowserHost L238-277 · make L279-1208 · layer L1210
-- `FaviconCapture.test.ts` (277)
-  sourceGif L12-43 · sourceJpeg L45-67 · sourceJpegApp1Segment L69-76 · sourceJpegExifSegment L78-106 · sourceIco L108-116 · makeUnsafePng L118-123 · makeWebContents L125-276
-- `FaviconCapture.ts` (671)
-  MAX_FAVICON_RESPONSE_BYTES L4 · RasterizationGate L17-20 · waitForRasterLaunch L24-34 · FaviconCaptureResult L36-39 · RasterizationResult L41-43 · safeHttpOrigin L45-52 · selectFaviconCandidates L54-68 · captureFavicon L70-98 · captureCandidate L100-135 · readFaviconResponse L137-174 · isSupportedFaviconUrl L176-187 · decodeInlineFaviconPayload L189-205 · trimAsciiSpaces L207-213 · parseInlineFavicon L215-261 · ImageDimensions L263-266 · safeDimensions L268-280 · pngDimensions L282-287 · skipGifSubBlocks L289-299 · gifDimensions L301-351 · JpegExifMetadata L353-356 · jpegExifMetadata L358-426 · jpegDimensions L428-468 · webpDimensions L470-498 · dibDimensions L500-514 · icoDimensions L516-547 · sourceDimensions L549-560 · normalizeFaviconBuffer L562-598 · rasterizeFavicon L600-670
-- `GuestInput.test.ts` (421) — No frame holds the page's focus.
+- `DesktopBrowserHost.ts` (1224) — oxlint-disable effecttsgo/node-builtin-import -- Names download files on the shared disk.
+  DesktopBrowserTabKey L71-74 · DesktopBrowserTabDebugger L76-85 · DownloadCopy L153 · AttachedTab L155-240 · DesktopBrowserHost L242-281 · make L283-1221 · layer L1223
+- `FaviconCapture.test.ts` (294)
+  sourceGif L13-44 · sourceJpeg L46-68 · sourceJpegApp1Segment L70-77 · sourceJpegExifSegment L79-107 · sourceIco L109-117 · sourceIcoDib L119-125 · makeUnsafePng L127-132 · makeWebContents L134-293
+- `FaviconCapture.ts` (677)
+  MAX_FAVICON_RESPONSE_BYTES L4 · RasterizationGate L17-20 · waitForRasterLaunch L24-34 · FaviconCaptureResult L36-39 · RasterizationResult L41-43 · safeHttpOrigin L45-52 · selectFaviconCandidates L54-68 · captureFavicon L70-98 · captureCandidate L100-135 · readFaviconResponse L137-174 · isSupportedFaviconUrl L176-187 · decodeInlineFaviconPayload L189-205 · trimAsciiSpaces L207-213 · parseInlineFavicon L215-261 · ImageDimensions L263-266 · safeDimensions L268-280 · pngDimensions L282-291 · skipGifSubBlocks L293-303 · gifDimensions L305-355 · JpegExifMetadata L357-360 · jpegExifMetadata L362-430 · jpegDimensions L432-472 · webpDimensions L474-505 · icoDibDimensions L506-520 · icoDimensions L522-553 · sourceDimensions L555-566 · normalizeFaviconBuffer L568-604 · rasterizeFavicon L606-676
+- `GuestInput.test.ts` (422) — No frame holds the page's focus.
 - `GuestInput.ts` (580) — CDP input follows shared window focus; send directly to unfocused guests to avoid typing into the app.
   toKeyboardInputEvents L92-116 · trackHostComposition L148-151 · FrameDetachWatch L175 · FrameRoute L177-183 · PointerRoute L184 · routeMouseToFrame L197-220 · KeyRoute L221-229 · routeKeysToFrame L230-252 · FocusEnd L253-261 · sendPageCommand L513-579
 - `GuestProtocol.ts` (24) — Sent to the hosting <webview> element (ipc-message). The web app mirrors this
@@ -38,7 +38,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HostLayer L88-93
 - `LoopbackTunnel.ts` (708) — Renders another environment's localhost pages in a local webview: the partition's loopback
   SocksRequest L79-81 · ConnectionEnd L230-239 · LoopbackTunnelRouteError L262-269 · LoopbackTunnelForwardError L271-278 · LoopbackTunnelUnavailableError L280-287 · LoopbackTunnelSameMachineError L289-296 · LoopbackTunnel L298-332 · layer L707
-- `Manager.test.ts` (2709)
+- `Manager.test.ts` (2716)
   TestCapturedPreviewImage L240-244 · TestDisplayMediaHandler L246-249 · TestHostWebContents L251-265 · TestPreviewWebContents L267-269 · ChangeSignal L531
 - `Manager.ts` (4441) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.copyFile cannot request an exclusive cop
   PreviewNavStatus L93-103 · PreviewTabState L105-122 · PreviewOperationContext L208-213 · Listener L348 · PreviewInputSignal L350-352 · ManagedListeners L354-361 · FrameCaptureConsumer L362 · FrameCaptureSession L364-370 · PictureInPictureSession L372-377 · PendingRecording L379-384 · PickSession L386-389 · BrowserControlSession L395-406 · RecordingInputListener L410 · PointerEventListener L412 · OpenLinkListener L414 · FindResultListener L416 · previewWindowOpenAction L475-489 · PreviewTabNotFoundError L4012-4019 · PreviewWebContentsNotFoundError L4021-4028 · PreviewWebviewNotInitializedError L4030-4037 · PreviewMainWindowClosedError L4039-4046 · PreviewRecordingArmConflictError L4048-4059 · PreviewRecordingCaptureUnavailableError L4061-4071 · PreviewOperationError L4073-4091 · PreviewArtifactPathOutsideDirectoryError L4095-4105 · PreviewArtifactUnavailableError L4107-4114 · PreviewArtifactTooLargeError L4116-4123 · PreviewArtifactImageLoadError L4125-4132 · PreviewAutomationDevToolsOpenError L4134-4141 · PreviewAutomationDebuggerAttachedError L4143-4150 · +5 more
@@ -59,11 +59,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Handler L47
 - `Passkeys.ts` (216) — oxlint-disable effecttsgo/global-timers -- Ceremonies settle inside IPC handlers, outside an Effect runtime.
   PreviewPasskeysConfigureError L30-40 · PreviewPasskeys L42-51 · layer L215
-- `PickPreload.test.ts` (344)
-- `PickPreload.ts` (2064) — oxlint-disable effecttsgo/global-date, effecttsgo/global-timers -- This isolated Electron preload does not run
-  AnnotationTool L149 · SelectedElement L151-161 · AnnotationSession L163-168 · unionRects L305-321 · isAnnotationNode L323-325 · pickFromPoint L327-338 · describeRawElement L340-354 · createBox L356-370 · positionBox L372-384 · visibleElementRect L388-416 · createLabel L418-431 · updateSelectedVisual L433-451 · withCaptureTimeout L476-484 · captureElement L489-528 · createButton L530-538 · styleControl L540-544 · createUnitControl L546-555 · createField L557-572 · createStyleSection L574-578 · createUnitInput L580-587 · startAnnotation L589-2063
-- `PickTarget.test.ts` (102) — Models the DOM contract the picker relies on: hit-testing covers the whole page, and each
-  FakeElement L7-17 · FakeScope L19-55 · FakePage L57-101
+- `PickPreload.test.ts` (429)
+- `PickPreload.ts` (2074) — oxlint-disable effecttsgo/global-date, effecttsgo/global-timers -- This isolated Electron preload does not run
+  AnnotationTool L149 · SelectedElement L151-161 · AnnotationSession L163-168 · unionRects L305-321 · isAnnotationNode L323-325 · pickFromPoint L327-338 · describeRawElement L340-354 · createBox L356-370 · positionBox L372-384 · visibleElementRect L388-416 · createLabel L418-431 · updateSelectedVisual L433-451 · withCaptureTimeout L476-484 · captureElement L489-528 · createButton L530-538 · styleControl L540-544 · createUnitControl L546-555 · createField L557-572 · createStyleSection L574-578 · createUnitInput L580-587 · startAnnotation L589-2073
+- `PickTarget.test.ts` (103) — Models the DOM contract the picker relies on: hit-testing covers the whole page, and each
+  FakeElement L7-17 · FakeScope L19-56 · FakePage L58-102
 - `PickTarget.ts` (23) — Document hit-testing retargets shadow content to its host, so descend into open roots.
   PickScope L1-8 · pickElementAtPoint L9-22
 - `PickedElementPayload.test.ts` (81)
@@ -90,8 +90,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `flattenOntoWhite.ts` (24) — Composites a premultiplied 4-channel bitmap, such as `NativeImage.toBitmap()`, onto
   flattenBitmapOntoWhite L5-23
 - `rasterizeFavicon.js` (34)
-- `restoreHostFocus.js` (17)
-- `saveHostFocus.js` (35)
+- `restoreHostFocus.js` (26)
+- `saveHostFocus.js` (59)
 - `trackComposition.js` (17)
 
 ## apps/desktop/src/preview/BrowserImport/

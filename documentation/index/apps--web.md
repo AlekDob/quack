@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/
-- `vercel.ts` (75)
-  channelCookie L15-24 · config L26-74
+- `vercel.ts` (82)
+  channelCookie L15-24 · config L26-81
 - `vite.config.ts` (587)
   pendingResponsePlugin L121-128 · resolveDevProxyTarget L197-230 · devCompressionPlugin L239-254 · chunkCycleGuardPlugin L255-279 · dropUnreferencedAssetsPlugin L280-354 · wholeCjkFontsOnlyPlugin L356-369 · bundledDevStableNamesPlugin L370-384 · bootstrapTitlePlugin L385-404

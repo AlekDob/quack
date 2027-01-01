@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/textGeneration/
-- `AntigravityTextGeneration.test.ts` (525)
+- `AntigravityTextGeneration.test.ts` (556)
   TextRuntime L27 · PromptContext L39-48
-- `AntigravityTextGeneration.ts` (347)
-  AntigravityTextRuntime L37-57 · AntigravityTextGenerationOptions L59-69 · makeAntigravityTextGeneration L71-346
+- `AntigravityTextGeneration.ts` (331)
+  AntigravityTextRuntime L37-57 · AntigravityTextGenerationOptions L59-70 · makeAntigravityTextGeneration L72-330
 - `ClaudeTextGeneration.test.ts` (409)
   makeFakeClaudeBinary L35-53 · withFakeClaudeEnv L55-113
 - `ClaudeTextGeneration.ts` (505)
@@ -20,7 +20,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CodexTextGenerationSnapshot L70-71 · makeCodexTextGeneration L93-489
 - `OpenCode2TextGeneration.fixture.ts` (366) — The free tier refuses deny-all sessions.
   OPENCODE2_TITLE_GENERATION L4-365
-- `OpenCode2TextGeneration.test.ts` (200)
+- `OpenCode2TextGeneration.test.ts` (279)
 - `TextGeneration.test.ts` (430)
 - `TextGeneration.ts` (262)
   TextGeneration L40-42 · TextGenerationOp L44-50 · make L71-257 · layer L259-261

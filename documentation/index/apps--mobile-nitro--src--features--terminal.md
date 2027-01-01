@@ -6,23 +6,23 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/terminal/
-- `TerminalOutputScreen.tsx` (153)
-  TerminalOutputScreen L32-152
+- `TerminalOutputScreen.tsx` (155)
+  TerminalOutputScreen L32-154
 - `TerminalSurface.tsx` (193)
   NativeProps L9-29 · TerminalAccessoryItem L75-82 · TerminalSurfaceHandle L84-88 · TerminalEvents L90-102 · TerminalSurface L103-192
-- `ThreadTerminalScreen.tsx` (848)
-  ToolbarAction L80-88 · inferHostPlatform L90-98 · pickRunningTerminalSessionForBootstrap L100-111 · useTerminalAccess L113-129 · useTerminalThread L130-147 · ThreadTerminalInspectorProps L149-158 · ThreadTerminalScreen L159-199 · readLiveTerminalSessions L201-218 · ThreadTerminal L220-804 · TerminalSpinner L806-821 · TerminalMessage L823-847
+- `ThreadTerminalScreen.tsx` (849)
+  ToolbarAction L80-88 · inferHostPlatform L90-98 · pickRunningTerminalSessionForBootstrap L100-111 · useTerminalAccess L113-129 · useTerminalThread L130-147 · ThreadTerminalInspectorProps L149-158 · ThreadTerminalScreen L159-199 · readLiveTerminalSessions L201-218 · ThreadTerminal L220-805 · TerminalSpinner L807-822 · TerminalMessage L824-848
 - `terminalLaunchContext.ts` (116)
   TerminalLocationLike L4-7 · PendingTerminalLaunchTarget L9-13 · PendingTerminalLaunch L15-21 · pendingTerminalLaunchKey L25-27 · stagePendingTerminalLaunch L29-40 · takePendingTerminalLaunch L42-52 · resolvePreferredThreadWorktreePath L54-59 · resolveTerminalOpenLocation L61-87 · useInitialTerminalLaunchLocation L88-115
 - `terminalMenu.ts` (169)
   TerminalMenuSession L15-22 · basename L32-42 · getTerminalStatusLabel L44-69 · nextOpenTerminalId L70-83 · buildTerminalMenuSessions L85-125 · previousLiveTerminalId L126-147 · resolveProjectScriptTerminalId L149-159 · projectScriptMenuIcon L161-168
 - `terminalOutputWriter.ts` (57) — One writer per mounted native view; intermediate snapshots can be coalesced safely.
   createTerminalOutputWriter L8-56
-- `terminalTheme.ts` (131)
-  TerminalAppearanceScheme L8 · TerminalTheme L10-18 · TerminalPalette L20-37 · getPierreTerminalTheme L93-95 · getMobileTerminalTheme L97-115 · buildGhosttyThemeConfig L117-130
+- `terminalTheme.ts` (141)
+  TerminalAppearanceScheme L10 · TerminalTheme L12-20 · TerminalPalette L22-39 · getPierreTerminalTheme L95-97 · getMobileTerminalTheme L99-125 · buildGhosttyThemeConfig L127-140
 - `terminalUiState.ts` (35)
   TerminalGridSize L3-6 · TerminalUiStateTarget L8-12 · terminalUiStateKey L16-18 · getCachedTerminalGridSize L20-22 · cacheTerminalGridSize L24-34
 - `useTerminalExitNavigation.ts` (68) — apps/mobile's useTerminalExitNavigation: leaves a terminal screen whose shell exited, to another
   useTerminalExitNavigation L12-67
-- `useThreadTerminalMenu.ts` (162)
-  useThreadTerminalMenu L48-161
+- `useThreadTerminalMenu.ts` (230)
+  useThreadTerminalMenu L68-229

@@ -17,14 +17,21 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isFirstClassAcpAgent L28-29 · isConfiguredAcpRegistryAgent L31-40 · acpRegistryAgentConfig L42-51 · acpRegistrySearchInput L53-58 · acpAgentToPrepare L59-65 · AcpAgentSearch L67-74 · createAcpAgentSearchAtom L75-95 · acpAgentSearchKey L97-100 · AcpAgentChoice L102-110 · acpAgentChoices L114-163
 - `acpSessions.ts` (209)
   canSignOutOfAcpAgent L25-30 · canImportAcpSession L32-37 · needsAcpSessionImport L38-42 · acpSessionText L43-55 · acpSessionFailure L56-68 · AcpSessionListState L70-79 · EMPTY_ACP_SESSION_LIST L81-89 · SessionOwnership L91 · Command L93-96 · createAcpSessionList L101-208
+- `appLinks.ts` (36)
+  appLinkIcon L9-12 · AppLinkContext L14-17 · mayContainNativeAppLink L19-22 · nativeAppLinkTargets L24-35
 - `appStore.test.ts` (110)
 - `appStore.ts` (160) — oxlint-disable effecttsgo/global-date, effecttsgo/global-fetch, effecttsgo/global-timers -- plain callbacks bo
   StorePlatform L7 · storePageUrl L12-13 · storeReviewUrl L15-18 · isNewerVersion L39-49 · appStoreUpdate L50-69 · fetchAppStoreUpdate L70-84 · createHourlyCheck L85-95 · ReviewPromptHistory L97-102 · ReviewPromptHistory L103 · isReviewDue L111-122 · createReviewPrompt L123-159
 - `argumentRows.ts` (40) — One command argument in a form's list. Its ID stays while the text or the order changes.
   ArgumentRow L2-5 · newArgumentRow L8 · addsArgumentLines L13-19 · editArgumentRow L20-36 · commandArgumentsEqual L38-39
+- `browserAddressEdit.ts` (16) — Decides an edit of a multiline browser address field: Return submits the address as it was,
+  resolveBrowserAddressEdit L5-15
 - `changeRequestLinks.test.ts` (237)
 - `changeRequestLinks.ts` (238)
   ChangeRequestProject L10-16 · findProjectForChangeRequest L17-30 · findProjectOnChangeRequestHost L31-51 · resolveChangeRequestLinkTarget L52-104 · resolvePullRequestPreviewTarget L106-146 · trimmedRepositoryPath L148-150 · webUrlRepositoryPath L152-162 · projectChangeRequestUrl L163-189 · pullRequestReferenceHostTarget L190-219 · projectCommitUrl L221-237
+- `changeRequestRoutes.test.ts` (43)
+- `changeRequestRoutes.ts` (16) — Whether two routes' params name the same pull request or issue, so its open page can be reused.
+  RouteParams L6-8 · sameChangeRequestRoute L9-15
 - `chatGptAccounts.ts` (58) — The ChatGPT accounts an environment has signed in with before, the current one first.
   CHATGPT_METHOD L4 · OTHER_CHATGPT_ACCOUNT_METHOD L5-7 · savedChatGptAccounts L8-11 · signInChoices L20-34 · chatGptSignInHint L35-48 · CHATGPT_SIGN_OUT_HINT L49-51 · chatGptSignOutWarning L52-55 · CHATGPT_ACCOUNT_HINT L57
 - `checkoutBranch.test.ts` (15)
@@ -33,20 +40,27 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `clock.test.ts` (116)
 - `clock.ts` (265) — oxlint-disable effecttsgo/global-timers, effecttsgo/global-date -- Render clocks for React hooks, outside an E
   ClockStore L9-14 · makeTickStore L17-63 · secondTick L67-75 · durationClock L76-108 · minuteTick L109-115 · recordServerClock L123-151 · observeServerTime L152-169 · toServerClock L170-172 · DeadlineStore L174-181 · DeadlineEntry L195-203 · passDeadline L206-211 · armDeadline L213-222 · deadlineAfter L223-232 · deadlineStore L233-264
-- `cloudLink.test.ts` (238)
-  layerRelay L49-58 · layerRegistry L60-146 · layerServices L148-150 · withServices L152-237
+- `cloudEnvironmentPresentation.ts` (85) — The same in a few words, for a list that has the full text behind a tap.
+  AvailableCloudEnvironmentPresentation L9-16 · availableCloudEnvironmentPresentation L18-84
+- `cloudLink.test.ts` (239)
+  layerRelay L49-58 · layerRegistry L60-147 · layerServices L149-151 · withServices L153-238
 - `cloudLink.ts` (720)
   CloudEnvironmentLinkError L43-51 · findEnvironmentCloudApiError L64-74 · EnvironmentFailureCopy L75-78 · CloudLinkTarget L90-94 · ConnectedEnvironmentHttpRequest L98-102 · readCloudLinkState L120-138 · CloudLinkHost L139-146 · decodedRelayClientError L148-159 · endpointOrigin L161-167 · ensureLinkedEnvironmentMatches L172-191 · unlinkEnvironmentFromCloud L269-326 · CloudLinkMode L328 · CloudLinkRuntime L449-457 · createCloudLinkStateAtom L458-469 · createCloudLinkCommands L470-511 · CloudLinkDesiredState L513-517 · CloudLinkChange L519-528 · tunnelLimitFromLinkFailure L535-542 · CloudLinkCommands L544 · CommandRun L545-552 · reconcileCloudLink L553-675 · cloudLinkChangeFailure L676-694 · requireRelayClient L695-719
-- `composerModelMentions.test.ts` (129)
-  rank L34-128
-- `composerModelMentions.ts` (136) — Mentions can't contain spaces, so `:`, `/` and `-` split words, as in `@gpt:traex`.
-  mentionSearchQueries L11-19 · everyWordMatcher L20-27 · composerModelMentionMatcher L28-33 · rankComposerModelMentions L34-63 · formatComposerModelMention L64-66 · ComposerModelMentionOccurrence L68-76 · trimModelSlug L82-95 · collectComposerModelMentions L96-112 · collectModelMentionsOutsideCodeBlocks L113-121 · composerModelMentionsToPlainText L122-135
+- `codexCliSwitch.test.ts` (83)
+- `codexCliSwitch.ts` (160)
+  withCodexCli L36-56 · withChatGptConnection L58-61 · SwitchInput L63-68 · policyRefuses L72-87 · codexCliSwitch L88-103 · chatGptSwitchBack L104-111 · CodexCliNoticeDismissals L112 · CodexCliNoticeDismissals L113 · hideCodexCliNotice L120-130 · showsCodexCliNotice L131-159
+- `colorPicker.ts` (19) — The colors to offer where the system has no color picker.
+  COLOR_SWATCH_ROWS L15-18
+- `composerModelMentions.test.ts` (218)
+  rank L37-217
+- `composerModelMentions.ts` (214) — Mentions can't contain spaces, so `:`, `/` and `-` split words, as in `@gpt:traex`.
+  mentionSearchQueries L11-19 · everyWordMatcher L20-27 · composerModelMentionMatcher L28-33 · rankComposerModelMentions L34-63 · formatComposerModelMention L64-66 · ComposerModelMentionOccurrence L68-76 · trimModelSlug L93-106 · collectComposerModelMentions L107-126 · modelMentionSlugCandidates L127-137 · composerModelMentionCandidates L138-149 · composerModelMentionSources L150-158 · modelMentionLinkPattern L166-185 · collectModelMentionsOutsideCodeBlocks L186-194 · composerModelMentionsToPlainText L195-213
 - `composerShortcutContext.ts` (47) — What the composer adds to a keybinding `when` context: `composerEmpty`, which a binding that
   ComposerShortcutState L8-24 · composerShortcutEmpty L25-37 · composerRequiresModifier L38-46
-- `composerThreadItems.test.ts` (221)
-  shell L61-220
-- `composerThreadItems.ts` (179)
-  ComposerProjectCandidate L14-17 · matchComposerProjectItems L19-47 · ComposerThreadCandidate L49-51 · ComposerThreadItem L53-66 · matchComposerThreadItems L67-124 · ComposerEnvironmentCandidate L126-130 · ComposerEnvironmentItem L132-145 · matchComposerEnvironmentItems L146-178
+- `composerThreadItems.test.ts` (247)
+  shell L62-246
+- `composerThreadItems.ts` (186)
+  ComposerProjectCandidate L18-21 · matchComposerProjectItems L23-51 · ComposerThreadCandidate L53-55 · ComposerThreadItem L57-72 · matchComposerThreadItems L73-131 · ComposerEnvironmentCandidate L133-137 · ComposerEnvironmentItem L139-152 · matchComposerEnvironmentItems L153-185
 - `connectDeviceNotices.test.ts` (46)
 - `connectDeviceNotices.ts` (45) — T3 Connect device keys first seen on a host after `seenThrough`, a host-clock watermark each
   unseenConnectDevices L8-23 · mergeUnseenConnectDevices L24-44
@@ -62,6 +76,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   step L9-47
 - `delayedStatus.ts` (77) — A status shows only after it has stayed set for a moment, then stays shown
   DelayedStatusState L9-17 · DelayedStatusInput L19-31 · stepDelayedStatus L32-61 · delayedStatusDeadline L63-72 · shownDelayedStatus L74-76
+- `diffColors.ts` (38) — The colors blue and orange diffs use in place of a client's own, opaque because the native diff
+  DIFF_COLOR_SCHEMES L4-15 · diffColorOverrides L36-37
 - `diffCount.ts` (6)
   formatDiffCount L3-5
 - `diffFileOrder.test.ts` (59)
@@ -70,12 +86,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `environmentAccess.test.ts` (177)
 - `environmentAccess.ts` (676)
   AccessPairingLink L48-56 · AccessClientSession L58-73 · sortPairingLinks L74-80 · sortClientSessions L82-93 · toAccessPairingLink L95-102 · toAccessClientSession L104-115 · EnvironmentAccessLists L117-126 · environmentAccessLists L127-140 · createdPairingLinkEnded L141-156 · accessScopeCountLabel L158-171 · clientSessionName L173-178 · isClientSessionLive L180-188 · canRevokeOtherClients L189-197 · isConnectClientSession L199-205 · revokesConnectDevices L206-220 · revokeClientConsequence L221-248 · accessUnavailableMessage L249-275 · pairingLinkUnavailableMessage L276-293 · revokedOtherClientsMessage L295-303 · delegatableScopes L304-310 · pairingScopePreset L311-330 · selectedPairingScopes L331-340 · matchingPairingScopePreset L341-356 · togglePairingScopeSelection L357-376 · pairingScopeHint L377-387 · pairingScopeWarning L389-404 · isQrShareableEndpoint L405-407 · isTailscaleHttpsEndpoint L409-411 · endpointDefaultPreferenceKey L413-436 · selectPairingEndpoint L438-457 · +12 more
+- `environmentEditing.ts` (88) — A name or address being typed, or null, kept while the app runs so going back loses nothing.
+  environmentDraftAtom L13-18 · IconPickerAnchor L19-23 · WindowFrame L25-30 · iconPickerAnchor L32-38 · iconPickerAtom L39-43 · savingNameAtom L45-49 · renamingAtom L50-56 · ICON_PICKER L63-76 · iconPickerFrame L77-87
 - `environmentForm.ts` (224) — A form that saves one thing to several environments, each with its own write. Some can fail, and
   EnvironmentFormChoice L14-25 · environmentFormChoice L27-35 · toggleFormEnvironment L37-44 · startFormSave L46-54 · settleFormSave L55-88 · FormEnvironment L92-100 · environmentFormTargets L101-169 · EnvironmentFormTargets L171-173 · environmentFormFixedNote L174-191 · environmentFormProblem L192-223
-- `environmentMatrix.ts` (348) — Settings that list one thing per row (an MCP server, a provider account) and its state on every
-  MatrixEnvironment L13-18 · MatrixState L20-36 · MatrixRow L38-53 · MatrixAside L54-64 · matrixEnvironmentIds L65-71 · matrixState L76-80 · needsAttention L82-85 · sortMatrixRows L86-96 · MatrixPage L97-103 · matrixPage L105-110 · followMatrixRow L111-136 · sortMatrixEnvironments L137-144 · matrixStateLabel L146-171 · matrixRowLabel L172-187 · matrixColumnWidth L196-211 · matrixColumnLabels L212-221 · matrixCount L222-247 · matrixSignInNote L248-261 · EnvironmentWriteOutcome L262-274 · RefusedWrite L275-279 · writeToEnvironments L280-316 · environmentWriteFailure L317-347
-- `environmentsMap.test.ts` (409)
-  expectNoOverlap L132-408
+- `environmentIdentity.test.ts` (47)
+- `environmentIdentity.ts` (105)
+  ENVIRONMENT_MACHINE_KIND_LABELS L9-17 · EnvironmentIdentityAccess L19-23 · environmentRenameLock L28-38 · environmentIconLock L39-52 · resolveEnvironmentNameEdit L53-98 · environmentNameToSave L99-104
+- `environmentMatrix.ts` (380) — Settings that list one thing per row (an MCP server, a provider account) and its state on every
+  MatrixEnvironment L13-18 · MatrixState L20-37 · MatrixRow L39-54 · MatrixAside L55-65 · matrixEnvironmentIds L66-72 · matrixState L77-81 · needsAttention L83-86 · sortMatrixRows L87-97 · MatrixPage L98-104 · matrixPage L106-111 · followMatrixRow L112-137 · sortMatrixEnvironments L138-145 · matrixStateLabel L147-172 · matrixRowLabel L173-188 · matrixColumnWidth L197-212 · matrixColumnLabels L213-222 · reportedMatrixRow L223-239 · matrixCount L240-265 · matrixSignInNote L266-279 · oddCellOut L280-289 · WrittenEnvironment L291-293 · EnvironmentWriteOutcome L294-306 · RefusedWrite L307-311 · writeToEnvironments L312-348 · environmentWriteFailure L349-379
+- `environmentPage.test.ts` (65)
+- `environmentPage.ts` (404)
+  EnvironmentTone L23 · EnvironmentStatusLine L25-28 · CONNECTION_ROUTE_ICONS L30-40 · activeConnectionRoute L41-49 · EnvironmentStatusInput L51-56 · environmentListLine L61-81 · environmentPageLine L82-112 · connectionRouteStatus L113-153 · EnvironmentAction L155-164 · ENVIRONMENT_ACTIONS L166-179 · EnvironmentActionState L181-186 · environmentSwipeActions L194-198 · environmentRowActions L199-209 · environmentPageActions L210-219 · EnvironmentUpdateCheck L221-226 · EnvironmentNote L227-231 · EnvironmentUpdateView L233-249 · environmentUpdateView L250-394 · groupEnvironments L395-403
+- `environmentsMap.test.ts` (411)
+  expectNoOverlap L132-410
 - `environmentsMap.ts` (2005) — What this client knows of the links an environment holds to others.
   FLEET_CLIENT_NODE_ID L11-13 · FleetOutgoingLinks L14-21 · FleetRouteInput L23-28 · FleetEnvironmentInput L30-51 · FleetConnectMachineInput L52-62 · FleetRouteState L63-75 · FleetLinking L76 · FleetNode L78-113 · FleetEnvironmentNode L115 · FleetEdge L117-136 · FleetRouteEdge L138 · FleetLinkEdge L139 · FleetGraph L141-144 · fleetEnvironmentNodeId L146 · routeState L148-164 · linking L166-176 · buildFleetGraph L177-276 · isLinkEdge L278 · isRouteEdge L279-281 · FleetTwoWayLink L282-291 · fleetTwoWayLinks L292-306 · fleetDrawnLinkId L307-310 · linkTroubleRank L311-322 · worseLinkHealth L323-329 · fleetLinkBackOffered L330-360 · fleetSummary L361-381 · linkNeedsAttention L382-383 · FleetFoldGroup L394-401 · FleetStack L402-423 · FLEET_STACK_SHOWN_MAX L430 · +47 more
 - `feedbackRequest.ts` (166) — Inherited by a fork: only the thread that asked can answer it.
@@ -93,6 +117,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HandoffTimelineRun L20-23 · HandoffEndpoints L25 · resolvePendingHandoff L27-67 · canContinueConversation L68-81 · resolveHandoffEndpoints L83-107 · latestRunModelBefore L109-121 · ModelSwitchChange L123-132 · resolveModelSwitchChange L133-152 · resolveModelSwitchLabel L153-173 · resolveEffort L174-196
 - `handoffRequest.ts` (79)
   HandoffRequestItem L9-12 · HandoffRequestDisplay L14-18 · handoffRequestDisplay L20-46 · HANDOFF_LINK_DEFAULT_ACCESS L47-53 · handoffLinkCandidates L54-63 · handoffRequestTarget L64-78
+- `hexColor.ts` (15) — What was typed as `#rrggbb`, with or without the `#`. Null while it is not a color.
+  typedHexColor L2-7 · shortHexColor L8-13 · canBecomeHexColor L14
+- `hiddenSettings.ts` (26) — Settings search opens the hidden Labs section when the whole query is its phrase.
+  hiddenSettingsTitle L6-8 · isHiddenSettingsPhrase L9-11 · HiddenSettingsState L13-18 · hiddenSettingInUse L19-21 · hiddenSettingsVisible L23-25
 - `highlightingExtensions.ts` (58) — The default .s mapping is riscv, which the Highlights backend does not support.
 - `hostPressureDismissals.test.ts` (61) — oxlint-disable effecttsgo/global-date -- Tests exercise the local calendar's DST boundary.
 - `hostPressureDismissals.ts` (181)
@@ -113,25 +141,31 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LinkProject L17 · projectIssueBindings L25-35 · linkAuthority L37-45 · parseIssueLink L46-62 · parseStandaloneIssueLink L64-73 · isStandaloneIssueLink L74-76 · mayContainStandaloneIssueLink L84-92 · resolveStandaloneIssueLink L93-145 · resolveIssueLinkTarget L146-194
 - `issueList.test.ts` (305)
   entry L23-43 · answer L45-47 · hold L49-304
-- `issueList.ts` (448)
-  EnvironmentIssueEntry L19-23 · HeldIssuePage L24-46 · issueTrackerKey L48-50 · freshIssuePage L52-66 · IssueListKeys L68-74 · holdIssuePages L75-98 · applyIssueContinuations L99-137 · rereadIssuePage L138-158 · createIssuePageRereader L159-183 · issueCursorsForHost L184-186 · issueMoreFailureForHost L188-196 · continueIssuePage L197-233 · issueOrder L234-238 · groupIssues L243-319 · issueFilterScopes L320-386 · IssueListFilters L387-393 · unofferedIssueFilters L394-408 · IssueProjectFilter L409-412 · IssueFilterProject L414 · issueProjectChoiceKey L416-423 · issueProjectChoices L424-443 · issueSearchQuery L444-447
+- `issueList.ts` (449)
+  EnvironmentIssueEntry L20-24 · HeldIssuePage L25-47 · issueTrackerKey L49-51 · freshIssuePage L53-67 · IssueListKeys L69-75 · holdIssuePages L76-99 · applyIssueContinuations L100-138 · rereadIssuePage L139-159 · createIssuePageRereader L160-184 · issueCursorsForHost L185-187 · issueMoreFailureForHost L189-197 · continueIssuePage L198-234 · issueOrder L235-239 · groupIssues L244-320 · issueFilterScopes L321-387 · IssueListFilters L388-394 · unofferedIssueFilters L395-409 · IssueProjectFilter L410-413 · IssueFilterProject L415 · issueProjectChoiceKey L417-424 · issueProjectChoices L425-444 · issueSearchQuery L445-448
 - `issueListFilters.test.ts` (96)
 - `issuePresentation.test.ts` (33)
   issue L15-32
 - `issuePresentation.ts` (96) — A team key already includes its scope, while an issue number needs its repository.
   IssueKeyFields L5-7 · issueKeyIncludesScope L8-10 · issueDisplayKey L12-16 · issueChoiceLabels L17-24 · issueCloseReasonLabel L25-28 · issueEventSentence L30-74 · issueWriteAccess L75-95
-- `issueSelection.test.ts` (109)
-- `issueSelection.ts` (159) — The loaded people a query matches by name or by the tracker's own search, which also reads
-  Labelled L11 · Assigned L12-17 · mergeIssueAssigneeCandidates L18-36 · issueAssigneeSearchView L37-62 · matchingIssueLabels L63-77 · issueLabelsAfterPicks L78-87 · issueAssigneeHeld L89-92 · issueAssigneesAfterPicks L93-110 · IssuePicks L111-115 · noIssuePicks L117-126 · issuePicksFor L127-139 · issuePicksAfterFailedWrite L140-148 · issueWriteAfterPicks L149-158
+- `issueSelection.test.ts` (142)
+- `issueSelection.ts` (218)
+  Labelled L17 · Assigned L18 · singleAssignee L20-22 · matchingIssueAssignees L32-60 · issueAssigneeSearchView L61-89 · matchingIssueLabels L90-104 · issueLabelsAfterPicks L105-114 · issueAssigneeSelection L120-150 · issueAssigneesAfterPicks L151-169 · IssuePicks L170-174 · noIssuePicks L176-185 · issuePicksFor L186-198 · issuePicksAfterFailedWrite L199-207 · issueWriteAfterPicks L208-217
+- `issueTrackerHosts.ts` (240)
+  Connections L18 · TrackerState L20 · IssueTrackerCell L22-31 · IssueTrackerRow L32-38 · issueTrackerEnvironmentIds L39-44 · trackerCell L46-74 · issueTrackerRows L75-102 · issueTrackerState L114-118 · issueTrackerAccountState L120-133 · issueTrackerMatrixRow L134-159 · issueTrackerStatus L160-191 · issueTrackerConnectTargets L192-208 · issueTrackerCheckFailure L209-223 · issueTrackerSaveFailure L224-239
+- `keybindingIssues.ts` (35) — What is wrong with a keybinding issue, as a message to resolve where it renders.
+  keybindingIssueReason L5-24 · removableKeybindingIssueTarget L25-34
 - `keybindingWhen.test.ts` (34)
 - `keybindingWhen.ts` (71)
   KnownWhenContext L3 · evaluatePartialWhenNode L5-35 · canWhenClauseMatch L36-46 · unsetWhenCondition L47-51 · omitUnsetWhenConditions L52-70
 - `linkBatch.test.ts` (243)
 - `linkBatch.ts` (312) — Pairings a batch opens at once, so a fleet is not signed in to all at the same moment.
-  LinkBatchBlock L22-29 · LinkListState L30 · linkListState L32-35 · LinkBatchCandidate L37-46 · linkBatchCandidates L47-66 · linkBatchBlockLabel L68-83 · LinkBackBlock L84-93 · LinkBackOffer L94-103 · linkBackOffer L104-140 · linkBackBlockLabel L142-165 · LinkBatchFailure L167 · LinkAttemptOutcome L169-173 · LinkBatchOutcome L174-176 · linkBatchFailureLabel L178-196 · BatchMachine L213 · MintPairingCode L215-223 · linkWithMintedCode L224-255 · runLinkBatch L256-305 · linkBatchSummary L306-311
+  LinkBatchBlock L22-29 · LinkListState L30 · linkListState L32-35 · LinkBatchCandidate L37-46 · linkBatchCandidates L47-66 · linkBatchBlockLabel L68-83 · LinkBackBlock L84-93 · LinkBackOffer L94-103 · linkBackOffer L104-140 · linkBackBlockLabel L142-165 · LinkBatchFailure L167 · LinkAttemptOutcome L169-173 · LinkBatchOutcome L174-176 · linkBatchFailureLabel L178-196 · linkFailure L197-211 · BatchMachine L213 · MintPairingCode L215-223 · linkWithMintedCode L224-255 · runLinkBatch L256-305 · linkBatchSummary L306-311
+- `linkForm.ts` (132) — What someone filled in to link a machine. The pairing code is a credential and is not kept here.
+  LinkDraft L11-22 · EMPTY_LINK_DRAFT L24-30 · linkFormTarget L31-51 · linkFormInput L52-73 · linkFailureMessage L74-79 · peerLinkStatusText L80-103 · linkableMachineStatus L104-113 · renewLinkDraft L114-131
 - `linkRequest.test.ts` (444)
-- `linkRequest.ts` (568)
-  LinkRequestItem L25-27 · offersLinkedEnvironments L28-37 · linkedEnvironmentNames L38-55 · linkedEnvironmentName L56-63 · linkRequestDefaultAccess L69-71 · linkDestination L88-90 · linkRequestTargetName L91-96 · LinkableMachine L97-120 · linkableMachines L132-195 · rankMachinesByHint L224-235 · linkRequestInitialMachine L236-248 · ANOTHER_ADDRESS L249-255 · LinkRequestTarget L256-271 · linkRequestTarget L272-302 · LinkMintAccess L303-309 · LinkPairing L310-319 · LinkPairingInput L320-338 · linkPairing L339-351 · staleLinkChoices L352-364 · linkPairingNotice L390-435 · LinkRequestDisplay L436-449 · linkRequestDisplay L450-500 · linkRequestAnswerInput L501-541 · linkRequestFailureMessage L553-567
+- `linkRequest.ts` (589)
+  LinkRequestItem L25-27 · offersLinkedEnvironments L28-34 · linkedEnvironmentsUnavailable L35-58 · linkedEnvironmentNames L59-76 · linkedEnvironmentName L77-84 · linkRequestDefaultAccess L90-92 · linkDestination L109-111 · linkRequestTargetName L112-117 · LinkableMachine L118-141 · linkableMachines L153-216 · rankMachinesByHint L245-256 · linkRequestInitialMachine L257-269 · ANOTHER_ADDRESS L270-276 · LinkRequestTarget L277-292 · linkRequestTarget L293-323 · LinkMintAccess L324-330 · LinkPairing L331-340 · LinkPairingInput L341-359 · linkPairing L360-372 · staleLinkChoices L373-385 · linkPairingNotice L411-456 · LinkRequestDisplay L457-470 · linkRequestDisplay L471-521 · linkRequestAnswerInput L522-562 · linkRequestFailureMessage L574-588
 - `linkedThread.test.ts` (398)
 - `linkedThread.ts` (558)
   LinkedThreadTarget L40-49 · LinkedThreadOpen L51-58 · resolveLinkedThreadOpen L59-71 · LinkedEnvironmentConnection L73-85 · connectLinkedEnvironment L86-120 · LinkedThreadFailure L134-144 · linkedThreadFailure L145-218 · isLinkedThreadWorking L223-230 · LINKED_THREAD_RETRY_MS L231 · HistoryAnchor L233 · LinkedHistoryWindow L235-238 · LinkedHistoryRequest L240-245 · includesHistoryAnchor L247-254 · LinkedThreadView L255-277 · keepLinkedThreadView L278-296 · followLinkedThread L297-557
@@ -153,8 +187,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `mcpServerForm.test.ts` (223)
 - `mcpServerForm.ts` (440)
   McpServerFormMode L24-37 · McpVariableDraft L38-45 · McpServerDraft L47-62 · McpOAuthDraft L64-76 · newVariableDraft L79-86 · siblingServers L87-90 · EVERY_AGENT_NOTE L92 · PROJECT_AGENTS_NOTE L93 · initialDraft L95-120 · transportHasStoredSecrets L121-125 · STARTUP_LABEL L127 · STARTUP_HINT L128-132 · takenServerNames L133-138 · draftOf L140-161 · oauthDraftOf L163-177 · keepsSavedValue L178-181 · isBlankVariable L182-183 · McpServerDraftProblem L185-196 · draftProblemCopy L198-226 · VARIABLE_REFERENCE_HINT L227-229 · draftProblemSection L230-246 · isHttpUrl L254-263 · draftProblem L264-305 · variableOf L307-323 · oauthOf L324-343 · argumentsOf L344-351 · draftConfig L352-383 · saveServerDraft L384-439
-- `mediaActions.ts` (17) — The file host can use a different path style from the client.
-  formatFilePathForClipboard L4-6 · MediaActionId L8-16
+- `mediaActions.ts` (18) — The file host can use a different path style from the client.
+  formatFilePathForClipboard L4-6 · MediaActionId L8-17
 - `mediaReference.test.ts` (25)
 - `mediaReference.ts` (91)
   MediaReference L5-11 · absolutePathParts L13-31 · mediaFileReference L33-60 · mediaUrlReference L61-75 · mediaReferenceFileName L76-90
@@ -176,15 +210,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `modelSearch.ts` (153)
   ModelPickerSearchableModel L6-14 · getModelPickerSearchFields L23-38 · scoreNonFuzzyQueryMatch L40-50 · buildModelPickerSearchText L54-60 · scoreModelPickerSearch L62-68 · parseModelPickerQuery L70-75 · scoreParsedModelPickerSearch L77-120 · rankModelPickerSearch L122-152
 - `modelTraits.test.ts` (57)
-- `modelTraits.ts` (184) — The model's reasoning control: a known effort id, or a select its agent marked as reasoning.
-  isReasoningControl L16-21 · isReasoningSelect L23-27 · replaceDescriptorCurrentValue L29-47 · getDescriptorStringValue L49-59 · getPromptControlledTraits L61-75 · getTraitSelectChange L77-99 · serviceTierSpeed L100-107 · buildTraitsTriggerDisplay L109-183
+- `modelTraits.ts` (175)
+  isReasoningControl L17-22 · isReasoningSelect L24-28 · replaceDescriptorCurrentValue L30-48 · getDescriptorStringValue L50-60 · getPromptControlledTraits L62-76 · getTraitSelectChange L78-98 · buildTraitsTriggerDisplay L100-174
 - `navigationEntries.ts` (10)
   OPTIONAL_NAVIGATION_ENTRIES L3 · NAVIGATION_ENTRY_LABELS L5-9
 - `newProvider.test.ts` (278)
-- `newProvider.ts` (1188)
+- `newProvider.ts` (1184)
   NewProviderOption L80-89 · NEW_PROVIDER_DEFINITIONS L102-103 · NewProviderDraft L125-138 · takenProviderInstanceIds L162-171 · newProviderInstanceId L172-191 · defaultNewProviderName L192-199 · newProviderInstanceIdProblem L203-216 · newChatGptAccountId L220 · newChatGptAccount L222-229 · newProviderInstance L230-244 · ReadyEnvironment L246-248 · newProviderEnvironments L254-263 · newProviderOptions L264-283 · newProviderDenial L284-297 · newProviderLock L304-317 · providerProgramFound L318-334 · SentProvider L344-347 · NewProviderChoice L349 · sameSentProvider L351-353 · holdsSentProvider L359-394 · newProviderTargets L395-471 · addProviderTo L492-524 · missingProviderPrograms L530-554 · missingProviderProgramsNote L555-580 · describeNewProvider L581-614 · MULTIPLE_ACCOUNTS_FAQ_URL L616-619 · hasSignedInAccount L620-631 · NewProviderForm L632-638 · NewProviderVariable L640-643 · newProviderVariable L648-651 · +28 more
-- `notebookImages.ts` (49) — Jupyter saves text as one string or as a list of its lines.
-  notebookRecord L4-10 · joinNotebookText L11-16 · notebookImage L17-37 · notebookAttachedImages L38-48
+- `notebookImages.ts` (62) — Jupyter saves text as one string or as a list of its lines.
+  notebookRecord L4-10 · joinNotebookText L11-19 · notebookJsonText L20-29 · notebookImage L30-50 · notebookAttachedImages L51-61
+- `processSignal.ts` (8) — Matches the refusal text of `ProcessDiagnostics.signal` on the server; older servers send the first form.
+  isStaleProcessSignalMessage L2-7
 - `projectContentSearch.test.ts` (25)
 - `projectContentSearch.ts` (82) — A file path as content search shows it: the file name, then the folder it sits in.
   splitSearchPath L2-10 · ContentSearchGroup L12-20 · groupContentMatches L21-37 · contentSearchFileCount L38-44 · splitMatchedLine L45-81
@@ -195,9 +231,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fixture L19-137
 - `projectFaviconCache.ts` (262)
   PROJECT_FAVICON_THUMBNAIL_SIZE L12 · PROJECT_FAVICON_MAX_DATA_URL_LENGTH L13 · PROJECT_FAVICON_CACHE_MAX_BYTES L15 · PROJECT_FAVICON_CACHE_MAX_ENTRIES L16 · ProjectFaviconTarget L18-22 · ProjectFaviconEntry L37 · keyFor L41-43 · ProjectFaviconStorage L45-49 · readBounded L51-88 · createProjectFaviconImageLoader L89-119 · createProjectFaviconCache L121-259 · ProjectFaviconCache L261
-- `promptLinks.test.ts` (383)
-- `promptLinks.ts` (269)
-  gitHostUrlOf L34-41 · repositoryUrlOf L42-58 · isRepositoryRoot L59-71 · readRepository L73-102 · withCloneUrl L103-110 · promptLinkSourceControl L111-130 · parseNewThreadLink L132-141 · findPromptLinkProjects L153-167 · findPromptLinkPullRequestThread L169-199 · pickPromptLinkPullRequestThread L200-215 · resolvePromptLinkModelSelection L227-268
+- `promptLinks.test.ts` (529)
+- `promptLinks.ts` (360)
+  gitHostUrlOf L36-43 · repositoryUrlOf L44-60 · isRepositoryRoot L61-73 · readRepository L75-104 · withCloneUrl L105-112 · remoteAuthorityOf L138-150 · mountedRepositoryOf L151-174 · promptLinkRepositoryOf L175-186 · parseNewThreadLink L188-197 · findPromptLinkProjects L209-255 · findPromptLinkPullRequestThread L257-290 · pickPromptLinkPullRequestThread L291-306 · resolvePromptLinkModelSelection L318-359
 - `providerAdvanced.ts` (203)
   BackgroundActivityOverridePatch L23-27 · backgroundActivityOverrideSettings L29-64 · scopedIdleCompaction L65-75 · settingLock L76-86 · autoUpdateTargets L88-102 · statusCheckTargets L114-130 · statusCheckOptions L131-136 · statusCheckLabel L138-157 · statusCheckPatch L159-166 · idleCompactionTargets L168-186 · idleCompactionOptions L187-198 · idleCompactionShortLabel L199-202
 - `providerClients.ts` (91) — OpenRouter's Ink and Cloud glyphs from https://openrouter.ai/brand.
@@ -209,17 +245,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `providerInstall.ts` (378)
   isProviderInstallActive L10-15 · providerInstallProgress L20-39 · providerNeedsInstall L50-52 · vendorInstallerNote L65-77 · ProviderInstallStep L79-95 · providerInstallStep L96-139 · ProviderRuntimeState L140-156 · providerRuntimeState L157-241 · managedCodexUpdateAvailable L242-248 · managedCodexStatus L249-279 · hasManagedProgram L280-286 · ProviderProgram L288-303 · providerProgram L304-377
 - `providerInstanceDraft.test.ts` (67)
-- `providerInstanceDraft.ts` (145)
-  ProviderTextId L20-25 · ProviderInstanceDraft L26-31 · EMPTY_PROVIDER_DRAFT L33 · hasProviderDraft L35-36 · clearedProviderDraft L38-41 · savedProviderText L43-47 · withProviderDraftText L49-62 · withoutProviderDraftText L63-69 · providerArgumentRows L77-80 · withProviderDraftArguments L82-94 · providerDraftProblems L95-112 · applyProviderDraft L113-144
+- `providerInstanceDraft.ts` (128) — A text setting of the instance page: one of its own, or a driver field by key.
+  ProviderTextId L16-21 · ProviderInstanceDraft L22-27 · EMPTY_PROVIDER_DRAFT L29 · hasProviderDraft L31-32 · clearedProviderDraft L34-37 · savedProviderText L39-42 · withProviderDraftText L44-55 · providerArgumentRows L63-66 · withProviderDraftArguments L68-80 · providerDraftProblems L81-96 · applyProviderDraft L97-127
 - `providerInstanceIds.test.ts` (18)
 - `providerInstanceIds.ts` (30) — Limit the slug to 48 chars so the composed ProviderInstanceId fits its 64-char cap.
   slugifyLabel L2-9 · deriveInstanceId L11-14 · deriveAvailableInstanceId L16-29
 - `providerInstanceSaves.test.ts` (85)
 - `providerInstanceSaves.ts` (153) — Undefined is an instance with no saved entry, such as a default one after a reset.
   Version L7-12 · ProviderInstanceSaves L13-23 · trackProviderInstance L28-35 · observeProviderInstance L36-54 · startProviderInstanceSave L56-64 · finishProviderInstanceSave L65-80 · savedProviderInstanceRow L81-90 · Fields L92 · rebaseFields L97-113 · Environment L115 · rebaseEnvironment L117-132 · rebaseProviderInstance L133-152
-- `providerInstanceSettings.test.ts` (169)
-- `providerInstanceSettings.ts` (732)
-  isProviderSettingsEnvironmentAvailable L53-58 · ProviderEnvironmentAccess L60-65 · ProviderOperateAccess L67 · resolveRemoteOperateAccess L69-79 · providerInstanceFieldsDropped L80-93 · buildProviderInstanceOverridePatch L94-116 · classifyProviderEnvironmentAccess L118-139 · providerEnvironmentUnavailableText L141-164 · ManagedInstanceLocks L166-176 · managedInstanceLocks L177-194 · managedProviderEnableDenial L195-205 · ProviderInstanceEnablement L207-223 · selectedProjectIds L224-240 · resolveProviderInstanceEnablement L241-280 · canWriteProviderOverride L281-300 · canManageProviderAccount L301-305 · ProviderInstanceRow L311-320 · deriveProviderInstanceRows L321-371 · providerInstanceName L373-379 · readProviderConfigText L381-385 · readCodexSetupMode L387-389 · withCodexSetupMode L391-404 · withProviderEnabled L405-422 · isProviderSwitchFixed L423 · withProviderDisplayName L425-432 · withProviderAccentColor L434-441 · withProviderConfig L443-449 · withProviderEnvironment L451-463 · withGenericProviderEnvironment L464-478 · resolveTextGenerationProvider L479-495 · +12 more
+- `providerInstanceSettings.test.ts` (207)
+- `providerInstanceSettings.ts` (734)
+  isProviderSettingsEnvironmentAvailable L54-59 · ProviderEnvironmentAccess L61-66 · ProviderOperateAccess L68 · resolveRemoteOperateAccess L70-80 · providerInstanceFieldsDropped L81-94 · buildProviderInstanceOverridePatch L95-117 · classifyProviderEnvironmentAccess L119-140 · providerEnvironmentUnavailableText L142-165 · ManagedInstanceLocks L167-177 · managedInstanceLocks L178-195 · managedProviderEnableDenial L196-206 · ProviderInstanceEnablement L208-224 · selectedProjectIds L225-241 · resolveProviderInstanceEnablement L242-281 · canWriteProviderOverride L282-301 · canManageProviderAccount L302-306 · ProviderInstanceRow L312-321 · deriveProviderInstanceRows L322-372 · providerInstanceName L374-380 · readProviderConfigText L382-386 · readCodexSetupMode L388-390 · withCodexSetupMode L392-405 · withProviderEnabled L406-423 · isProviderSwitchFixed L424 · withProviderDisplayName L426-433 · withProviderAccentColor L435-442 · withProviderConfig L444-450 · withProviderEnvironment L452-464 · withGenericProviderEnvironment L465-479 · resolveTextGenerationProvider L480-496 · +12 more
 - `providerModels.test.ts` (122)
 - `providerModels.ts` (446)
   describeModelCapabilities L37-64 · providerModelsForDisplay L65-85 · ProviderModelGroup L87 · ListedModel L89-94 · ProviderModelLists L96-103 · listProviderModels L104-154 · ProviderModelListing L156-158 · foldProviderModels L159-170 · bulkHideModels L171-179 · moveProviderModel L180-195 · providerModelCounts L202-232 · SavedModelLists L234-236 · ModelPreferenceWrite L237-243 · outstandingModelWrites L244-257 · settleModelWrite L258-265 · ProviderModelsInput L267-276 · providerModelLists L277-312 · shownModelsLabel L313-322 · hideModelsPatch L324-332 · hideAllQuestion L333-344 · orderModelsPatch L346-349 · favoriteModelPatch L351-364 · forgetModelPatch L365-391 · providerModelLocks L392-422 · ProviderModelLocks L424-426 · providerModelsNote L427-445
@@ -233,8 +269,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `providerSignIn.ts` (148)
   isProviderSignInActive L11-16 · isProviderSignedIn L17-24 · providerNames L25-34 · isDiscoveringSignInMethods L35-44 · signsInOutsideApp L45-57 · providerAccountHasContent L58-66 · providerUsesCredentials L67-73 · providerAccountStatus L74-117 · providerSignOutNote L118-130 · providerSignOutBlocked L131-145 · plaintextStorageQuestion L146-147
 - `providerSkills.test.ts` (349)
-- `providerSkills.ts` (481)
-  providerSkillInstructions L20-27 · providerSkillHasFile L28-30 · ProviderSkillSourceKind L32 · normalizePathSeparators L34-38 · providerSkillSearchText L39-41 · skillNameKey L43-45 · dedupeProviderSkillsByName L47-64 · isProviderSkillUserInvocable L65-69 · getProviderSkillsForSlashMenu L71-84 · getProviderSlashCommandsForSlashMenu L85-103 · dedupeSlashMenuItems L105-119 · resolveProviderSkillSourceKind L121-149 · resolveProviderWorkspaceSnapshot L151-157 · hasCompleteProviderWorkspaceSnapshot L159-165 · hasCurrentProviderWorkspaceSnapshot L167-180 · isSkillReloadCommand L183-185 · resolveProviderSkillsForCwd L187-194 · ProviderMentionSkill L195-202 · resolveProviderMentionSkillsForCwd L203-214 · resolveProviderSlashCommandsForCwd L216-223 · resolveProviderModelsForCwd L224-231 · resolveProvidersForCwd L232-241 · ProviderWorkspaceSnapshotRefreshState L247-261 · planProviderWorkspaceSnapshotRefresh L276-328 · failProviderWorkspaceSnapshotRefresh L329-352 · isProviderWorkspaceSnapshotScanning L353-362 · WorkspaceSnapshotStatus L364 · resolveWorkspaceSnapshotStatus L366-373 · ProviderWorkspaceSnapshotRefreshTarget L375-386 · createProviderWorkspaceSnapshotRefreshAtomFamily L387-480
+- `providerSkills.ts` (491)
+  providerSkillInstructions L20-27 · providerSkillHasFile L28-30 · ProviderSkillSourceKind L32 · normalizePathSeparators L34-38 · providerSkillSearchText L39-41 · skillNameKey L43-45 · dedupeProviderSkillsByName L47-64 · isProviderSkillUserInvocable L65-69 · getProviderSkillsForSlashMenu L71-84 · getProviderSlashCommandsForSlashMenu L85-103 · dedupeSlashMenuItems L105-119 · resolveProviderSkillSourceKind L121-149 · resolveProviderWorkspaceSnapshot L151-157 · hasCompleteProviderWorkspaceSnapshot L159-165 · hasCurrentProviderWorkspaceSnapshot L167-180 · skillReloadRefresh L184-195 · resolveProviderSkillsForCwd L197-204 · ProviderMentionSkill L205-212 · resolveProviderMentionSkillsForCwd L213-224 · resolveProviderSlashCommandsForCwd L226-233 · resolveProviderModelsForCwd L234-241 · resolveProvidersForCwd L242-251 · ProviderWorkspaceSnapshotRefreshState L257-271 · planProviderWorkspaceSnapshotRefresh L286-338 · failProviderWorkspaceSnapshotRefresh L339-362 · isProviderWorkspaceSnapshotScanning L363-372 · WorkspaceSnapshotStatus L374 · resolveWorkspaceSnapshotStatus L376-383 · ProviderWorkspaceSnapshotRefreshTarget L385-396 · createProviderWorkspaceSnapshotRefreshAtomFamily L397-490
 - `providerStatus.test.ts` (49)
 - `providerStatus.ts` (182) — The server names a custom endpoint in English; other auth labels are product or plan names.
   ProviderStatusKey L7-9 · providerAuthLabel L10-22 · isAntigravitySignInUnchecked L23-33 · getProviderStatusKey L35-42 · providerStatusTone L43-69 · getProviderSummary L71-158 · getProviderInstanceSummary L159-169 · installedProviderVersion L170-171 · getProviderVersionLabel L173-181
@@ -269,15 +305,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DiffFoldOverride L1-3 · FileDiffFoldChoices L4 · isFileDiffCollapsed L6-13 · withFileDiffFold L15-25 · DiffFoldGroup L27-32 · PullRequestDiffFolds L33-36 · EMPTY_PULL_REQUEST_DIFF_FOLDS L40-43 · withPullRequestDiffFold L45-59 · foldAllPullRequestDiffs L60-77
 - `pullRequestEditing.test.ts` (185)
   Subject L19 · actor L21-23 · capabilities L25-37 · permissions L39-50 · subject L52-60 · comment L62-184
-- `pullRequestEditing.ts` (121)
-  EditingSubject L7-10 · sameLogin L12-15 · canEditPullRequestChangeRequest L17-26 · canEditPullRequestMaintainerEdits L28-40 · MaintainerEditsChoice L42-51 · maintainerEditsChoiceInForce L52-65 · DescriptionDraft L66-75 · descriptionDraftInForce L76-82 · startDescriptionSave L84-93 · settleDescriptionSave L94-104 · canEditPullRequestComment L105-113 · canResolvePullRequestThread L115-120
-- `pullRequestLinkInput.test.ts` (162)
-- `pullRequestLinkInput.ts` (139)
-  parsePullRequestReference L10-42 · pullRequestLinkProject L43-64 · ResolvedLink L66-71 · resolveLinkPullRequestInput L73-138
-- `pullRequestList.test.ts` (69)
+- `pullRequestEditing.ts` (128)
+  EditingSubject L7-10 · sameLogin L12-15 · canEditPullRequestChangeRequest L17-26 · canEditPullRequestMaintainerEdits L28-40 · MaintainerEditsChoice L42-51 · maintainerEditsChoiceInForce L52-65 · DescriptionDraft L66-75 · descriptionDraftInForce L76-82 · startDescriptionSave L84-93 · settleDescriptionSave L94-104 · canEditPullRequestComment L105-113 · isPullRequestEditValueValid L115-120 · canResolvePullRequestThread L122-127
+- `pullRequestLinkInput.test.ts` (176)
+- `pullRequestLinkInput.ts` (140)
+  parsePullRequestReference L10-42 · pullRequestLinkProject L43-64 · ResolvedLink L66-71 · resolveLinkPullRequestInput L73-139
+- `pullRequestList.test.ts` (89)
   entry L12-40
-- `pullRequestList.ts` (436)
-  sortByUpdatedAtDesc L19-28 · PullRequestListControls L29-36 · PullRequestListControls L37 · PullRequestSavedView L39-44 · PullRequestSavedView L45 · DEFAULT_PR_LIST_CONTROLS L47-52 · withoutScratchProjectScope L56-68 · FilterProject L70 · pullRequestProjectChoices L72-96 · pullRequestListKey L98-102 · pullRequestFilterChoices L111-133 · distinctIgnoringCase L134-142 · includesIgnoringCase L144-147 · toggledPullRequestLabels L148-152 · pullRequestListFacets L154-166 · pullRequestLabelColors L167-177 · pullRequestLabelColor L179-182 · PullRequestListAnsweredHead L184-195 · pullRequestListCoveredRepositories L196-259 · pullRequestListEntryRepositoryKey L261-278 · filterPullRequestList L280-368 · PullRequestSavedViewScope L370-373 · pullRequestViewMatches L375-400 · pullRequestListRowsAreEqual L401-435
+- `pullRequestList.ts` (447)
+  sortByUpdatedAtDesc L19-31 · nextPullRequestStatsRows L32-41 · PullRequestListControls L42-49 · PullRequestListControls L50 · PullRequestSavedView L52-57 · PullRequestSavedView L58 · DEFAULT_PR_LIST_CONTROLS L60-65 · withoutScratchProjectScope L69-81 · FilterProject L83 · pullRequestProjectChoices L85-109 · pullRequestListKey L111-115 · pullRequestFilterChoices L124-146 · distinctIgnoringCase L147-155 · includesIgnoringCase L157-160 · toggledPullRequestLabels L161-165 · pullRequestListFacets L167-179 · pullRequestLabelColors L180-190 · pullRequestLabelColor L192-195 · PullRequestListAnsweredHead L197-208 · pullRequestListCoveredRepositories L209-272 · pullRequestListEntryRepositoryKey L274-291 · filterPullRequestList L293-379 · PullRequestSavedViewScope L381-384 · pullRequestViewMatches L386-411 · pullRequestListRowsAreEqual L412-446
 - `pullRequestListMerge.ts` (357)
   EnvironmentPullRequestEntry L16-18 · EnvironmentPullRequestError L20-22 · pullRequestProjectRefKey L24-27 · comparePullRequestsByRecency L28-38 · compareUpdateTimestamps L39-44 · sortPullRequestsByRecency L45-52 · MergedPullRequestList L54-71 · mergePullRequestLists L72-142 · AssignableProject L144-151 · PullRequestHostRead L153-164 · PullRequestHostAvailability L166-171 · resetPullRequestHosts L172-183 · rememberPullRequestHosts L184-251 · pullRequestRepositoryKey L253-260 · assignProjectsToEnvironments L261-322 · pullRequestProjectQueries L323-356
 - `pullRequestMarkdown.test.ts` (598)
@@ -296,12 +332,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReferenceAutolinker L5-13 · changeRequestReferenceAutolinker L14-27 · pageRepositoryUrl L28-45 · resolveChangeRequestMediaUrl L46-63 · resolveRelativeArtifactLink L65-76 · withHttpsScheme L77-79
 - `pullRequestReply.ts` (21) — Older than what is shown by host update time, then server read time, or a merge undone.
   ObservedPullRequest L3-9 · isStalePullRequestReply L10-20
-- `pullRequestReviewDrafts.test.ts` (91)
+- `pullRequestReviewDrafts.test.ts` (92)
 - `pullRequestReviewDrafts.ts` (111)
   PendingReviewComment L7-11 · ReviewDraft L12-16 · EMPTY_REVIEW_DRAFT L17 · reviewDraftReplacement L19-26 · pullRequestReviewKey L27-45 · decodeReviewDrafts L67-70 · mergeRestoredReviewDrafts L71-76 · clearSubmittedReview L77-95 · samePosition L97-110
 - `pullRequestReviewers.test.ts` (111)
 - `pullRequestReviewers.ts` (180) — A host's current approver list takes precedence over commit dates in reviewer summaries.
   pullRequestReviewFreshness L11-16 · ReviewSummaryEntry L18-23 · newestPullRequestCommitTime L25-32 · pullRequestReviewerEntries L34-84 · mergeReviewerCandidates L85-105 · ReviewerSearchInput L107-115 · hostReviewerQuery L116-126 · ReviewerTruncation L127-131 · reviewerCandidateView L133-179
+- `pullRequestRoutingOptions.ts` (64) — What a machine may be trusted with when pull requests are read through other machines.
+  PULL_REQUEST_ROUTING_OPTIONS L11-35 · pullRequestRoutingSummary L36-52 · routingEnvironmentLabel L53-63
 - `pullRequestSelection.test.ts` (57)
   pick L15-56
 - `pullRequestSelection.ts` (70) — Picks that differ from the host, keyed by candidate. Nothing is sent until the picker closes.
@@ -313,15 +351,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   QrCodeLevel L10-12 · qrCodePath L13-46
 - `queuedRunEdit.test.ts` (151)
   setup L16-150
-- `queuedRunEdit.ts` (252) — A queued-message edit ends on save, cancel, or when its run leaves the queue.
-  QueuedRunStatus L14-19 · QueuedRunsAtom L20 · ShellThreadPresence L22-32 · makeQueuedRunsAtom L33-47 · runLeftQueue L49-59 · resolveQueuedEditExit L60-72 · queuedRunEditBlockedReason L73-84 · withoutRemovedScreenshots L85-101 · ExitWatch L103-114 · FinishQueuedRunEditSave L115 · makeQueuedRunEditStore L117-251
-- `readAloud.test.ts` (789)
-  deferred L16-788
-- `readAloud.ts` (875)
-  appleSystemSpeechRate L46-50 · isAppleWebKit L51-62 · createReadAloudWarmup L63-78 · SpokenWord L79 · SpeechPlayback L81-98 · createSystemSpeech L106-174 · ReadAloudHighlight L175-178 · wordIndexAt L181-195 · estimateWordTimings L196-214 · PlaybackClock L216-222 · levelAt L223-245 · createTimedWords L246-356 · RunEnvironmentSpeech L357-365 · createEnvironmentReadAloud L366-450 · spokenWordStart L451-459 · ReadAloudHost L460-467 · ReadAloudState L468-477 · readAloudButtonAction L478-483 · createReadAloudController L485-874
+- `queuedRunEdit.ts` (265) — A queued-message edit ends on save, cancel, or when its run leaves the queue.
+  QueuedRunStatus L15-20 · QueuedRunsAtom L21 · ShellThreadPresence L23-33 · makeQueuedRunsAtom L34-48 · runLeftQueue L50-60 · resolveQueuedEditExit L61-72 · pinnedQueuedEditModel L73-85 · queuedRunEditBlockedReason L86-97 · withoutRemovedScreenshots L98-114 · ExitWatch L116-127 · FinishQueuedRunEditSave L128 · makeQueuedRunEditStore L130-264
+- `readAloud.test.ts` (792)
+  deferred L16-791
+- `readAloud.ts` (879)
+  appleSystemSpeechRate L46-50 · isAppleWebKit L51-62 · createReadAloudWarmup L63-78 · SpokenWord L79 · SpeechPlayback L81-98 · createSystemSpeech L106-174 · ReadAloudHighlight L175-178 · wordIndexAt L181-195 · estimateWordTimings L196-214 · PlaybackClock L216-222 · levelAt L223-245 · createTimedWords L246-356 · RunEnvironmentSpeech L357-365 · createEnvironmentReadAloud L366-450 · spokenWordStart L451-459 · ReadAloudHost L460-467 · ReadAloudState L468-477 · readAloudButtonAction L478-483 · createReadAloudController L485-878
 - `readAloudEmoji.test.ts` (24)
 - `readAloudEmoji.ts` (40) — Presentation selectors and skin tones do not change an emoji's name.
   prepareReadAloudEmoji L16-39
+- `refreshProviders.ts` (35) — Checks every provider again on these machines, with its models and secrets. Resolves what went
+  refreshProvidersOn L14-34
 - `relativeTime.ts` (293) — oxlint-disable effecttsgo/global-date -- relative labels default to the wall clock.
   RelativeTimeParts L5 · relativeTimeUnitMs L11-17 · relativeTimeElapsedMs L18-29 · msUntilRelativeTimeChange L30-41 · ElapsedUnit L43-46 · elapsedUnit L48-55 · compactValue L57-68 · phraseLabel L70-81 · formatRelativeElapsed L83-94 · formatRelativeTimeLabel L95-104 · formatCompactRelativeElapsed L105-109 · formatCompactRelativeTime L110-119 · RelativeTimeSentence L120-122 · formatRelativeTimeSentence L123-131 · openedAgo L133-142 · closedAgo L144-153 · updatedAgo L155-164 · requestedAgo L166-175 · askedAgo L177-186 · answeredAgo L188-197 · answeredByYouAgo L199-208 · answeredByAgo L210-221 · workflowStartedAgo L223-234 · formatExpiresInLabel L246-292
 - `reviewDiffReuse.test.ts` (32)
@@ -338,16 +378,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   shell L12-67
 - `scheduledTaskDestination.ts` (32) — Picker rows for a task's destination: the current thread first, then the rest newest first.
   scheduledTaskDestinationRows L7-31
+- `scheduledTaskDraftRebase.ts` (179) — `base` holds, per field, what the server last sent while the draft still matched it.
+  FieldGroup L7-9 · RebasedDraft L10 · takeRemote L17-31 · rebaseFields L32-55 · rebaseScheduledTaskFields L56-74 · rebaseScheduledTaskSchedule L75-101 · MobileScheduleDraft L103-113 · MobileTaskDraft L115-135 · rebaseMobileScheduledTaskDraft L136-178
 - `scheduledTaskModel.test.ts` (134)
 - `scheduledTaskModel.ts` (48)
   ScheduledTaskModelSource L16-22 · scheduledTaskDefaultModel L23-47
 - `scheduledTaskSendMode.ts` (21)
   SCHEDULED_TASK_SEND_MODES L4 · SCHEDULED_TASK_SEND_MODE_COPY L6-20
-- `scheduledTaskTemplates.ts` (37) — Shown translated; sent to the agent untranslated as the prompt.
-  ScheduledTaskTemplate L4-13 · SCHEDULED_TASK_TEMPLATES L14-36
+- `scheduledTaskTemplates.ts` (44) — Shown translated; sent to the agent untranslated as the prompt.
+  ScheduledTaskTemplate L5-14 · SCHEDULED_TASK_TEMPLATES L15-37 · scheduledTaskGateScriptExample L39-43
 - `scheduledTaskTimeZone.test.ts` (38) — 10:10 IST; rounding to the UTC hour would suggest 10:30.
-- `scheduledTaskTimeZone.ts` (43) — A repeated local hour can resolve to its earlier, already past occurrence.
-  nextLocalHour L3-14 · scheduleTimeZoneLabel L22-42
+- `scheduledTaskTimeZone.ts` (55) — The device's time zone can change between showing the local input and saving it.
+  toDateTimeLocalValue L3-8 · scheduledRunAtDraft L9-13 · nextLocalHour L15-26 · scheduleTimeZoneLabel L34-54
 - `scheduledTaskWebhook.ts` (191)
   DEFAULT_WEBHOOK_PROMPT L14-16 · parseMaxDeliveryAge L17-23 · WebhookDedupeDraft L25-32 · webhookDedupeDraft L34-48 · webhookDedupeDraftChanged L50-61 · WebhookFilterDraft L62-68 · WEBHOOK_FILTER_OPS L70-79 · emptyWebhookFilterDraft L84-88 · removeWebhookFilterDraft L89-94 · webhookFilterDrafts L96-106 · parseWebhookFilterDrafts L114-163 · webhookFilterDraftsChanged L164-184 · cannotInheritWebhookSettings L185-190
 - `scheduledTaskWorktree.test.ts` (32)
@@ -355,22 +397,48 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   scheduledTaskWorktreeBaseRef L6-21 · scheduledTaskBaseBranches L22-28
 - `scopedChoice.ts` (48) — A setting's value on one environment, and why this client can't change it there.
   ChoiceTarget L6-12 · ScopedChoice L13-20 · scopedChoice L22-47
-- `scopedSwitch.ts` (92) — A switch's value on one environment, and why this client can't change it there.
-  SwitchTarget L6-16 · ScopedSwitch L17-32 · scopedSwitch L33-80 · mixedSwitchNote L81-91
+- `scopedSettings.ts` (110)
+  patchProjectOverrides L28-60 · scopedSettingsAreMixed L62-73 · ScopedWrite L75-80 · replanScopedWrite L81-109
+- `scopedSwitch.ts` (111) — A switch's value on one environment, and why this client can't change it there.
+  SwitchEnvironment L3-5 · SwitchTarget L6-16 · ScopedSwitch L17-32 · scopedSwitch L33-80 · settingSwitch L81-99 · mixedSwitchNote L100-110
 - `searchQueryHistory.ts` (19)
   rememberSearchQuery L1-6 · readSearchQueryHistory L8-18
-- `secretRequest.test.ts` (408)
-- `secretRequest.ts` (702)
-  SecretRequestItem L26-29 · secretRequestPrivacyLabel L31-39 · secretRequestPrivacyNote L40-52 · SecretRequestInput L55-66 · secretRequestInputs L68-98 · trimPunctuation L102-119 · trimEmphasis L120-131 · reasonLinks L133-152 · requestLink L154-159 · secretRequestLink L161-165 · secretRequestReasonParts L166-188 · SecretRequestDisplay L190-197 · secretRequestDisplay L205-231 · SecretRequestSource L232-240 · invalidSecretReferenceText L249-252 · configuredSecretSources L261-289 · secretRequestReference L294-304 · supportsSecretReferences L305-309 · settingSecretSources L310-334 · SecretSettingDraft L335-339 · secretSettingDraft L341-348 · isBlankSecretDraft L349-352 · secretSettingDraftValue L353-360 · SavedSecret L362-367 · SecretForUrl L368-382 · secretForUrl L383-407 · secretForUrlOrSaved L408-415 · secretRequestValue L416-417 · SecretRequestReply L419-426 · secretRequestAnswerInput L427-452 · +14 more
+- `secretRequest.test.ts` (420)
+- `secretRequest.ts` (707)
+  SecretRequestItem L26-29 · secretRequestPrivacyLabel L31-39 · secretRequestPrivacyNote L40-52 · SecretRequestInput L55-66 · secretRequestInputs L68-98 · trimPunctuation L102-119 · trimEmphasis L120-131 · reasonLinks L133-152 · requestLink L154-159 · secretRequestLink L161-165 · secretRequestReasonLinks L166-170 · secretRequestReasonParts L171-193 · SecretRequestDisplay L195-202 · secretRequestDisplay L210-236 · SecretRequestSource L237-245 · invalidSecretReferenceText L254-257 · configuredSecretSources L266-294 · secretRequestReference L299-309 · supportsSecretReferences L310-314 · settingSecretSources L315-339 · SecretSettingDraft L340-344 · secretSettingDraft L346-353 · isBlankSecretDraft L354-357 · secretSettingDraftValue L358-365 · SavedSecret L367-372 · SecretForUrl L373-387 · secretForUrl L388-412 · secretForUrlOrSaved L413-420 · secretRequestValue L421-422 · SecretRequestReply L424-431 · +15 more
+- `settingSwitch.ts` (124) — An environment, or a project's checkout on one, that a settings page reads and writes.
+  SettingTarget L14-24 · SettingAccess L25-35 · blockedReason L36-56 · settingAvailability L57-92 · targetLabel L93-109 · settingSwitchTargets L110-123
+- `settingsModels.test.ts` (88)
+- `settingsModels.ts` (263)
+  ModelSettingKey L18-21 · ModelSettingTarget L23-32 · UNSET_MODEL_LABELS L33-42 · unsetModelSetting L43-44 · modelProviderNote L57-70 · describeModelSetting L71-115 · savedModelNote L116-148 · offersModel L149-199 · offersPickedModel L200-210 · skipTargetsWithoutModel L211-238 · textGenerationConfig L243-262
+- `settingsSaveQueue.ts` (182)
+  createSettingsSaveQueue L24-82 · writeWasDropped L87-103 · droppedSettingKeys L104-138 · saveScopedWrites L139-181
+- `settingsText.ts` (57) — Text settings mobile edits on a form of their own, saved to every selected environment.
+  TextSettingKey L5 · TEXT_SETTINGS L7-31 · TextSettingTarget L33-35 · savedTextSetting L36-44 · textSettingValue L45-56
+- `settingsTextDrafts.test.ts` (45)
+- `settingsTextDrafts.ts` (83) — Text typed into the fields of a settings page and not saved yet.
+  SettingsTextDrafts L2-17 · readSettingsTextDrafts L18-37 · withSettingsTextDraft L39-54 · withSentTexts L55-70 · forgetSavedTextDrafts L71-82
+- `sharedThreads.ts` (153)
+  GuestShare L18-20 · SharedThread L21-28 · UnreadSharedThreads L29-34 · SharedThreads L36-41 · createSharedThreadsAtom L49-108 · guestLinkStatus L109-114 · guestLinkEnd L115-128 · sharedThreadLine L129-142 · sharedThreadDetails L143-152
 - `sideThread.test.ts` (71)
 - `sideThread.ts` (96) — A thread that opens beside the one you are in. `linked` lives on a linked environment this client
   SideThreadKind L8-13 · sideThreadKindOf L14-27 · SideThreadComposer L29-37 · sideThreadComposer L38-53 · SideThreadOpenIntent L54-59 · resolveSideThreadOpenTarget L60-76 · sideThreadOpenIntentOf L77-90 · resolveMobileSideThreadPresentation L91-95
 - `signedNumber.test.ts` (37)
 - `signedNumber.ts` (20) — Whether a numeric cell's signed text can skip TSV formula escaping: one number with an optional
   isSignedNumberDisplay L5-14 · isSignedNumberText L15-19
+- `sourceControlAccounts.test.ts` (77)
+- `sourceControlAccounts.ts` (319)
+  DiscoveredAccount L21 · HostAccountGroup L23-29 · groupHostAccounts L31-50 · emptyHostAccountGroup L51-55 · withSavedRuleHosts L56-69 · AccountRules L71 · nextHostAccountChoices L76-106 · nextAccountRules L107-115 · accountRuleCandidates L121-133 · accountOverrides L134-158 · newOverrideAccount L159-169 · effectiveHostAccount L170-179 · HostAccountSettings L181-195 · hostAccountSettings L196-221 · hostAccountsNote L222-235 · hostAccountsPatch L237-246 · hostAccountsUpdate L247-259 · accountRuleChange L260-270 · ruledForge L271-281 · projectAccountChoice L282-318
 - `sourceControlClients.test.ts` (248)
-- `sourceControlClients.ts` (153)
-  sourceControlClients L38 · pullRequestAuthenticationSettingsProvider L42-55 · readHostCredentialSettings L56-63 · capitalizeTerm L64-68 · appSignInTargetForRemote L69-93 · sourceControlProviderReady L95-98 · sourceControlProviderSummary L99-126 · SourceControlHostSettings L128-130 · sourceControlHostSettingsFields L131-152
+- `sourceControlClients.ts` (184)
+  sourceControlClients L39-44 · sourceControlProviderName L45-52 · projectRepositoryOn L53-67 · AccountRuleLabels L68-73 · accountRuleLabels L74-94 · pullRequestAuthenticationSettingsProvider L98-111 · readHostCredentialSettings L112-119 · capitalizeTerm L120-124 · appSignInTargetForRemote L125-150 · sourceControlProviderSummary L151-183
+- `sourceControlCredentials.ts` (152)
+  Settings L19 · CredentialPatch L20-22 · SourceControlCredential L23-35 · hostTokenCredential L46-74 · sourceControlCredentials L75-106 · isCredentialSet L108-111 · credentialSummary L112-121 · credentialDraft L123-128 · settleCredential L129-151
+- `sourceControlHosts.test.ts` (90)
+- `sourceControlHosts.ts` (269)
+  SourceControlEnvironment L30-32 · HostSettings L34 · Discovery L35 · HostState L37 · SourceControlHostCell L39-47 · SourceControlHostRow L48-54 · isTurnedOff L55-63 · hostState L65-83 · hostCell L85-102 · sourceControlHostRows L103-131 · sourceControlHostState L144-150 · sourceControlItemStatus L151-178 · sourceControlHostMatrixRow L179-209 · sourceControlHostStatus L210-244 · sourceControlOfferTargets L245-264 · hasSourceControlHostSettings L265-268
+- `sourceControlWriting.ts` (142)
+  SOURCE_CONTROL_WRITING_STYLES L17-38 · CUSTOM_WRITING_PLACEHOLDER L40-42 · REVIEW_GUIDE_INSTRUCTIONS_PLACEHOLDER L43-45 · Target L47-49 · uniformWritingStyle L50-67 · SourceControlModelSetting L69-73 · providerFitsModelSetting L74-79 · ModelTarget L81-85 · modelSettingName L91-99 · targetsWithoutModel L100-128 · modelKeptNote L129-141
 - `speechModelSearch.ts` (32) — Hermes builds without Intl.DisplayNames fall back to the code.
   speechLanguageLabel L6-15 · speechModelMatchesSearch L17-31
 - `t3ConnectState.test.ts` (65)
@@ -386,6 +454,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TextGenerators L52 · TextGeneratorPreset L55-61 · TEXT_GENERATOR_PRESETS L63-83 · textGeneratorDisplayName L85-104 · textGeneratorBrand L105-124 · nextTextGeneratorId L125-143 · textGeneratorHost L144-147 · textGeneratorLogo L148-159 · TextGeneratorCell L161-167 · TextGeneratorRow L168-171 · buildTextGeneratorRows L173-225 · textGeneratorLock L226-232 · SentTextGenerator L234-238 · TextGeneratorForm L240-249 · textGeneratorForm L255-277 · toggleTextGeneratorEnvironment L279-286 · hasTextGeneratorInput L288-298 · TextGeneratorProblem L300-302 · textGeneratorKeyProblem L303-318 · textGeneratorKeyNote L319-322 · textGeneratorView L323-413 · TextGeneratorDraft L415 · sameSentTextGenerator L422-423 · ListModelsTarget L425-428 · TextGeneratorCommands L430-450 · saveTextGenerator L457-517 · setTextGeneratorEnabled L522-529 · removeTextGenerator L531-545 · testTextGenerator L546-562 · textGeneratorFailure L563-576 · +6 more
 - `textPaste.ts` (83) — Non-Latin layouts (Cyrillic, Greek) report the typed letter; fall back to the physical key.
   PASTED_TEXT_ATTACHMENT_THRESHOLD_BYTES L1 · PastedTextDisposition L5-7 · isVKey L8-11 · isPasteAsTextShortcut L13-30 · pastedTextDisposition L31-45 · nextPastedTextFileName L47-58 · replaceTextSelection L60-71 · wouldTextPasteExceedLimit L73-82
+- `themeEditor.test.ts` (66)
+- `themeEditor.ts` (494)
+  MAX_THEME_FILE_BYTES L36 · THEME_EDITOR_SIMPLE_ROLES L38 · ThemeEditorColorFamily L40-45 · THEME_EDITOR_ROLE_GROUPS L47-230 · THEME_EDITOR_COLOR_FAMILY_BY_ROLE L233-237 · isThemeEditorColor L239-241 · hasValidSimpleEditorColors L243-245 · getManagedEditorColors L247-257 · copyOfInstalledTheme L262-298 · mobileTheme L299-311 · readMobileThemeImport L312-324 · withMobileTheme L325-334 · ThemeDraft L337-347 · themeDraft L352-364 · ThemeDraftField L366-373 · themeDraftSections L375-411 · setThemeDraftColor L413-434 · setThemeDraftAdvanced L435-445 · themeDraftProblem L446-472 · themeFromDraft L474-493
 - `threadGroupEditor.ts` (165)
   groupIconColorLabels L17-36 · groupIconNames L75-81 · groupIconSvg L83-99 · Draft L101-111 · groupDraft L113-127 · threadGroupEdits L129-139 · editedThreadGroup L141-164
 - `threadJumpHints.ts` (74) — Matches the desktop sidebar, so a quick ⌘N never flashes the hints.
@@ -400,10 +471,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadPullRequestCompatibility.test.ts` (36)
 - `threadPullRequestCompatibility.ts` (56) — unsupported" until the environment's server config has loaded.
   threadPullRequestLinkMode L8-14 · canStartThreadPullRequestWatch L15-24 · planThreadPullRequestMutation L26-55
-- `threadPullRequests.test.ts` (501)
-  snapshot L41-52 · link L54-500
-- `threadPullRequests.ts` (235)
-  ProjectThread L38 · shareBranchPullRequestLinks L44-55 · isBranchPullRequestLinkedElsewhere L56-85 · PullRequestRankStatus L87-90 · pullRequestAuthorPriority L92-100 · pullRequestMergeReadinessTier L102-109 · LINKED_PULL_REQUEST_SORTS L111 · LinkedPullRequestSort L112 · sortPullRequestListLines L116-148 · MAX_LINKED_PR_SUBTITLE_LENGTH L151 · LinkedPullRequestMenuIcon L153-157 · InlineLinkedPullRequestsPlan L159-165 · isOpenThreadPullRequestLink L167-169 · openFirstPullRequestListLines L171-178 · selectInlineLinkedPullRequests L180-203 · linkedPullRequestMenuIcon L205-211 · linkedPullRequestMenuTitle L213-218 · truncateEnd L220-234
+- `threadPullRequests.test.ts` (524)
+  snapshot L41-52 · link L54-523
+- `threadPullRequests.ts` (246)
+  threadPullRequestCountLabel L40-47 · ProjectThread L49 · shareBranchPullRequestLinks L55-66 · isBranchPullRequestLinkedElsewhere L67-96 · PullRequestRankStatus L98-101 · pullRequestAuthorPriority L103-111 · pullRequestMergeReadinessTier L113-120 · LINKED_PULL_REQUEST_SORTS L122 · LinkedPullRequestSort L123 · sortPullRequestListLines L127-159 · MAX_LINKED_PR_SUBTITLE_LENGTH L162 · LinkedPullRequestMenuIcon L164-168 · InlineLinkedPullRequestsPlan L170-176 · isOpenThreadPullRequestLink L178-180 · openFirstPullRequestListLines L182-189 · selectInlineLinkedPullRequests L191-214 · linkedPullRequestMenuIcon L216-222 · linkedPullRequestMenuTitle L224-229 · truncateEnd L231-245
 - `threadReference.test.ts` (73)
 - `threadReference.ts` (74) — The plain text: a PR URL, or a link that opens the thread from anywhere.
   ThreadReferenceCopyTarget L11-27 · threadChipCopyTarget L28-44 · resolveThreadReferenceCopyTarget L46-73
@@ -423,33 +494,50 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `toolsSettings.ts` (612)
   McpServerGroup L24 · McpServerNoteKind L26-35 · McpServerNoteTone L37 · McpServerNote L39-43 · GroupedMcpServers L45-50 · configOf L51-58 · projectMcpServerConfigs L59-71 · saveMcpServerPatch L72-81 · McpServerFailure L82-87 · mcpServerFailures L88-103 · EnvironmentMcpFailures L105-111 · createMcpFailuresAtom L112-135 · mcpFailuresInScope L136-146 · mcpFailureKey L148-151 · McpServerSource L152-156 · mcpFailureSource L157-177 · mcpFailureSettingPath L178-189 · McpServerCommands L190-195 · removeMcpServer L196-214 · removeMcpServerCopy L215-229 · projectCheckouts L230-255 · classifyMcpServerGroup L256-260 · offersMcpSignIn L262-268 · mcpServerNote L269-308 · serverSortRank L310-325 · groupMcpServers L327-357 · gatewayOffImpact L358-374 · sameAddress L380-392 · sameVariables L393-419 · isAgentMcpServerInT3 L420-434 · +9 more
 - `turnFoldReplies.test.ts` (181)
-- `turnFoldReplies.ts` (9)
+- `turnFoldReplies.ts` (48) — Match wakes to the launching run first. A visible answer starts a new fold for the next
+  wakeFoldTargets L15-47
 - `typedText.ts` (33) — `next` with the phone keyboard's smart punctuation undone, so `--port` typed into an argument
   plainTypedText L12-32
 - `unconfirmedSideChatFork.test.ts` (101)
 - `unconfirmedSideChatFork.ts` (155)
   FORGET_SIDE_CHAT_ATTEMPT L10 · SIDE_CHAT_UNCONFIRMED L11-13 · FORGET_SIDE_CHAT_WARNING L14-16 · UnconfirmedSideChatFork L25 · UnconfirmedSideChatForkStorage L33-37 · sideChatHasStarted L39-44 · sideChatTurnKey L45-60 · makeUnconfirmedSideChatForks L61-154
+- `updateServers.test.ts` (79)
+  machine L6-78
+- `updateServers.ts` (292)
+  ManagedConfig L12-15 · UpdatableMachine L17-32 · updatableMachine L33-48 · UPDATE_ON_THAT_MACHINE L49 · machineUnavailableReason L51-75 · managedMachineUpdateDenial L76-93 · serverUpdateSkipReason L94-115 · supportsServerUpdate L116-121 · ServerUpdatePlanEntry L123-127 · ServerUpdateIssue L129-132 · UpdateServersResult L134-137 · FindUpdateSteps L139-148 · findServerUpdates L149-183 · serverUpdatesKey L184-202 · serverUpdatesText L203-226 · updateServers L227-254 · updateServersResultText L255-291
 - `uploadProgress.ts` (7) — `bounded * 100` undercounts exact ratios (0.57 * 100 = 56.99…), so compare in ratio space.
   wholeUploadPercent L1-6
-- `usageSources.test.ts` (95)
-- `usageSources.ts` (500)
-  UsageSources L34 · UsageSourceKind L35 · usageSourceKindLabel L37-40 · usageSourceName L41-47 · usageSourceId L48-70 · usageSourceUrlProblem L71-82 · usageSourceWithUrl L83-91 · usageSourceUrlTaken L93-98 · usageSourceKeyProblem L99-117 · usageSourceKeyNote L118-123 · UsageSourceCell L125-131 · UsageSourceRow L132-138 · usageSourceError L139-142 · buildUsageSourceRows L147-194 · usageSourceRowNote L195-205 · usageSourceLock L206-210 · SentUsageSource L212-216 · UsageSourceForm L218-227 · usageSourceForm L231-258 · toggleUsageSourceEnvironment L259-266 · hasUsageSourceInput L268-277 · UsageSourceProblem L279 · usageSourceView L285-380 · UpdateUsageSources L382-387 · sameSentUsageSource L389-390 · saveUsageSource L398-453 · usageSourceSwitchTargets L454-468 · setUsageSourceEnabled L470-482 · removeUsageSource L484-499
+- `usageSources.test.ts` (116)
+- `usageSources.ts` (509)
+  UsageSources L35 · UsageSourceKind L36 · usageSourceKindLabel L38-41 · usageSourceName L42-48 · usageSourceId L49-71 · usageSourceUrlProblem L72-83 · usageSourceWithUrl L84-92 · usageSourceUrlTaken L94-99 · usageSourceKeyProblem L100-118 · usageSourceKeyNote L119-124 · UsageSourceCell L126-132 · UsageSourceRow L133-139 · usageSourceError L140-143 · usageSourceKey L145-154 · buildUsageSourceRows L156-203 · usageSourceRowNote L204-214 · usageSourceLock L215-219 · SentUsageSource L221-225 · UsageSourceForm L227-236 · usageSourceForm L240-267 · toggleUsageSourceEnvironment L268-275 · hasUsageSourceInput L277-286 · UsageSourceProblem L288 · usageSourceView L294-389 · UpdateUsageSources L391-396 · sameSentUsageSource L398-399 · saveUsageSource L407-462 · usageSourceSwitchTargets L463-477 · setUsageSourceEnabled L479-491 · removeUsageSource L493-508
 - `userMessage.test.ts` (95)
-- `userMessage.ts` (240)
-  IDLE_COMPACTING_LABELS L29-34 · IDLE_COMPACTION_TITLES L35-38 · withoutVoiceReferences L44-68 · fileQuotePreview L70-83 · splitUserMessageFileQuotes L85-112 · resolveUserMessageFileCards L114-138 · resolveUserMessagePresentation L140-197 · GroupableUserMessage L199-201 · isSteerIntent L203-207 · resolveUserMessageDelivery L208-223 · resolveUserMessageGrouping L225-239
+- `userMessage.ts` (245)
+  IDLE_COMPACTING_LABELS L29-34 · IDLE_COMPACTION_TITLES L35-38 · withoutVoiceReferences L46-70 · fileQuotePreview L72-85 · splitUserMessageFileQuotes L87-114 · resolveUserMessageFileCards L116-140 · resolveUserMessagePresentation L142-202 · GroupableUserMessage L204-206 · isSteerIntent L208-212 · resolveUserMessageDelivery L213-228 · resolveUserMessageGrouping L230-244
+- `versionControl.ts` (98)
+  Discovery L19 · VersionControlRow L21-27 · versionControlRows L28-67 · versionState L71-81 · versionControlDetails L82-97
+- `versionControlIcons.ts` (69) — The mark without the feather lines, which small sizes don't show.
+  VERSION_CONTROL_ICONS L65-68
 - `webhookAddress.ts` (40)
   WebhookAddress L6-10 · webhookAddress L12-39
 - `weekdayLabel.ts` (13) — Abbreviated weekday name, 0 = Sunday.
   weekdayShortLabel L4-12
 - `welcomeMotion.ts` (108) — Coordinates in the original 640 × 380 illustration.
   duration L17-18 · maxLoadWait L19 · layers L20-27 · Layer L28 · step L30-33 · smooth L34-37 · ease L38-43 · splashLift L44-47 · contentOpacity L49-52 · motion L54-107
+- `whitespaceChanges.test.ts` (32)
+- `whitespaceChanges.ts` (135) — Runs of lines that both sides have, in order, or null when finding them takes too long.
+  MatchLines L6-11 · GIT_IGNORED_WHITESPACE L28-32 · diffStrippedText L33-69 · hideWhitespaceChanges L70-134
+- `withheldDiffFile.ts` (17) — The part of a withheld file's own diff that belongs to one entry of the file list. A regular file
+  withheldDiffFile L8-16
 - `wordDiffCoverage.ts` (46) — True only when jsdiff `diffWordsWithSpace` must highlight over `maxCoverage` of both ASCII lines.
   wordDiffCannotStayWithinCoverage L8-45
-- `workflows.test.ts` (520)
-- `workflows.ts` (1174)
-  WorkflowQuestionChoice L26-32 · WorkflowQuestionLink L34-37 · WorkflowQuestionView L39-44 · field L46-50 · readWorkflowQuestion L59-93 · workflowRunRefreshKey L94-105 · withWorkflowRun L106-120 · workflowRunChildren L121-128 · WorkflowRunNode L130-138 · WorkflowSection L139-145 · WorkflowRunGroups L147-152 · listedWorkflowRuns L167-174 · groupWorkflowRuns L176-240 · flattenWorkflowRunNodes L241-247 · allWorkflowRunNodes L248-253 · WorkflowListTab L255-260 · workflowRunLists L261-275 · workflowRunInvolves L276-286 · WorkflowQuestionKind L289-301 · workflowListedKind L302-313 · workflowRunAskingKind L314-330 · workflowQuestionKinds L331-367 · workflowRunAsksKind L368-376 · defaultWorkflowListTab L377-380 · firstGraphemes L389-401 · workflowChip L402-411 · WorkflowRunTone L413-415 · workflowRunState L416-472 · workflowRunNow L477-541 · workflowResultLines L542-554 · +26 more
-- `workspaceBasenameLookup.ts` (503)
-  WORKSPACE_BASENAME_LOOKUP_LIMIT L12 · WorkspaceEntryCandidate L14-17 · WorkspaceSearch L19-22 · basenameOfPath L24-27 · needsWorkspaceBasenameLookup L29-38 · pickWorkspaceBasenameMatch L40-56 · stripRepeatedWorkspacePrefix L57-76 · workspaceLinkLookupQuery L77-86 · pickWorkspaceLinkMatch L87-96 · workspaceQualifiedPathMatches L98-108 · suffixMatches L110-121 · pickStrippedWorkspaceMatch L123-141 · pickProjectLinkMatch L142-185 · pickCaseInsensitiveLinkMatch L186-207 · findAgentDirectoryMatch L215-231 · CommandOperands L236-239 · commandOperands L269-302 · literalDirectory L304-320 · TimelineItemSource L322-325 · CommandTimelineItems L327-329 · commandDirectories L331-359 · agentWorkingDirectories L360-372 · agentGitDirectories L373-389 · agentDelegateWorktrees L405-448 · AgentDirectoryGroup L449-455 · findAgentReplyFile L456-479 · findReplyFileBeyondWorkspacePath L480-502
+- `workflows.test.ts` (523)
+- `workflows.ts` (1202)
+  WorkflowQuestionChoice L27-33 · WorkflowQuestionLink L35-38 · WorkflowQuestionView L40-45 · field L47-51 · readWorkflowQuestion L60-94 · workflowRunRefreshKey L95-106 · withWorkflowRun L107-121 · workflowRunChildren L122-129 · WorkflowRunNode L131-139 · WorkflowSection L140-146 · WorkflowRunGroups L148-153 · listedWorkflowRuns L168-175 · groupWorkflowRuns L177-241 · flattenWorkflowRunNodes L242-248 · allWorkflowRunNodes L249-254 · WorkflowListTab L256-261 · workflowRunLists L262-276 · workflowRunInvolves L277-287 · WorkflowQuestionKind L290-302 · workflowListedKind L303-314 · workflowRunAskingKind L315-331 · workflowQuestionKinds L332-368 · workflowRunAsksKind L369-377 · defaultWorkflowListTab L378-381 · firstGraphemes L390-402 · workflowChip L403-412 · WorkflowRunTone L414-416 · workflowRunState L417-473 · workflowRunNow L478-542 · workflowResultLines L543-555 · +26 more
+- `workspaceBasenameLookup.ts` (506)
+  WORKSPACE_BASENAME_LOOKUP_LIMIT L13 · WorkspaceEntryCandidate L15-18 · WorkspaceSearch L20-23 · basenameOfPath L25-28 · needsWorkspaceBasenameLookup L30-39 · pickWorkspaceBasenameMatch L41-57 · stripRepeatedWorkspacePrefix L58-77 · workspaceLinkLookupQuery L78-87 · pickWorkspaceLinkMatch L88-97 · workspaceQualifiedPathMatches L99-109 · suffixMatches L111-122 · pickStrippedWorkspaceMatch L124-142 · pickProjectLinkMatch L143-186 · pickCaseInsensitiveLinkMatch L187-208 · findAgentDirectoryMatch L216-232 · CommandOperands L237-240 · commandOperands L270-303 · literalDirectory L305-323 · TimelineItemSource L325-328 · CommandTimelineItems L330-332 · commandDirectories L334-362 · agentWorkingDirectories L363-375 · agentGitDirectories L376-392 · agentDelegateWorktrees L408-451 · AgentDirectoryGroup L452-458 · findAgentReplyFile L459-482 · findReplyFileBeyondWorkspacePath L483-505
+- `worktreeCleanupSettings.test.ts` (45)
+- `worktreeCleanupSettings.ts` (141) — What cleanup leaves alone.
+  WORKTREE_KEEP_WHEN L16-34 · WorktreeCleanupAgeRule L36 · worktreeCleanupAges L45-52 · worktreeCleanupAgeLabel L54-66 · parseWorktreeCleanupAge L67-75 · environmentWorktreeCleanupPatch L76-96 · projectWorktreeCleanupOverride L97-110 · describeWorktreeCleanup L111-140
 - `worktreeSetup.ts` (85) — User messages the client shows or has submitted, including optimistic and steering sends.
   SetupRun L5 · resolveVisibleWorktreeSetup L7-38 · worktreeSetupSettledTurn L39-46 · worktreeSetupSettledAfter L48-54 · worktreeSetupAgentStarted L56-58 · HeldWorktreeSetup L60-66 · holdWorktreeSetupSnapshot L67-84
 - `xmlDocument.ts` (435) — `text` and `attrs` hold decoded values: escaped text is decoded once, CDATA stays literal.

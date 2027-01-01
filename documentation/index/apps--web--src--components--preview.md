@@ -10,34 +10,34 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AgentBrowserCursor L12-31 · AgentBrowserCursorEvent L33-56 · AgentCursorMark L58-94
 - `BrowserMockup.tsx` (24)
   BrowserMockup L3-23
-- `PreviewAnnotationSpeech.tsx` (202)
-  PreviewAnnotationSpeech L29-201
-- `PreviewChromeRow.tsx` (311)
-  Props L26-53 · PreviewChromeRow L57-310
-- `PreviewEmptyState.tsx` (112)
-  Props L15-22 · PreviewEmptyState L24-111
+- `PreviewAnnotationSpeech.tsx` (201)
+  PreviewAnnotationSpeech L29-200
+- `PreviewChromeRow.tsx` (313)
+  Props L26-53 · PreviewChromeRow L57-312
+- `PreviewEmptyState.tsx` (116)
+  Props L15-23 · PreviewEmptyState L25-115
 - `PreviewFaviconIcon.tsx` (60)
   FaviconImage L9-23 · FaviconImageAttempt L25-43 · PreviewFaviconIcon L45-59
 - `PreviewFindBar.tsx` (71)
   PreviewFindBarProps L6-10 · PreviewFindBar L12-70
-- `PreviewLocalServerCard.tsx` (33)
-  Props L10-14 · PreviewLocalServerCard L16-27 · describeServer L29-32
+- `PreviewLocalServerCard.tsx` (35)
+  Props L10-15 · PreviewLocalServerCard L17-29 · describeServer L31-34
 - `PreviewMoreMenu.tsx` (211)
   PreviewMoreMenuActions L33-44 · Props L46-57 · PreviewMoreMenu L81-210
 - `PreviewPanel.tsx` (62)
   Props L13-23 · PreviewPanel L25-61
 - `PreviewPanelShell.browser.test.tsx` (138)
   Workspace L9-25 · openPanelFromComposer L26-137
-- `PreviewPanelShell.tsx` (247)
-  PreviewPanelMode L21 · PreviewPanelShellProps L23-39 · PreviewPanelShell L41-47 · ResizablePreviewPanelShell L49-58 · returnFocus L59-72 · holdsPanelFocus L73-79 · PreviewPanelShellFrame L81-246
-- `PreviewRecentUrlCard.tsx` (58)
-  Props L11-16 · PreviewRecentUrlCard L18-57
+- `PreviewPanelShell.tsx` (250)
+  PreviewPanelMode L22 · PreviewPanelShellProps L24-40 · PreviewPanelShell L42-48 · ResizablePreviewPanelShell L50-59 · returnFocus L60-73 · holdsPanelFocus L74-80 · PreviewPanelShellFrame L82-249
+- `PreviewRecentUrlCard.tsx` (60)
+  Props L11-17 · PreviewRecentUrlCard L19-59
 - `PreviewUnreachable.tsx` (158)
   Props L8-14 · PreviewFileNotShown L16-57 · PreviewUnreachable L59-133 · ErrorIcon L135-149 · safeHost L151-157
-- `PreviewView.browser.test.tsx` (338)
-  view L230-242 · setup L243-337
-- `PreviewView.tsx` (1254)
-  SavedCaptureArtifact L137-141 · Props L143-152 · previewProfileName L154-162 · ServerTabFileNotShown L166-188 · focusPreviewWebview L190-194 · focusPreviewPage L196-206 · PreviewView L208-1253
+- `PreviewView.browser.test.tsx` (358)
+  view L239-251 · setup L252-357
+- `PreviewView.tsx` (1256)
+  SavedCaptureArtifact L137-141 · Props L143-152 · previewProfileName L154-162 · ServerTabFileNotShown L166-188 · focusPreviewWebview L190-194 · focusPreviewPage L196-206 · PreviewView L208-1255
 - `RightPanelResizeHandle.tsx` (34)
   Props L5-12 · RightPanelResizeHandle L14-33
 - `ThreadPreviewMiniPlayer.tsx` (620)
@@ -52,8 +52,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BrowserController L1 · agentBrowserCursorOpacity L3-6
 - `agentOpenedPreviews.test.ts` (1015)
   setup L82-87
-- `agentOpenedPreviews.ts` (533)
-  revealServerTabs L48-77 · isHiddenFromPanel L79-84 · panelBrowserTabId L85-103 · followPreviewSessions L104-162 · freshlyRevealedServerTabs L163-175 · followThread L177-201 · trackUserDeviceOpen L222-234 · hasLiveSession L236-254 · applyDeviceSnapshot L255-316 · floatDeviceSurface L317-326 · floatBrowserSurface L327-337 · panelSurfaceMiniPlayerSource L338-348 · dockFloatingPreviewInPanel L349-361 · floatPanelSurfaceOnClose L362-377 · resetDeviceSessionBaselinesForTests L379-382 · shouldWatchEnvironmentDevices L384-393 · watchEnvironmentDevices L395-408 · startEnvironmentDeviceWatches L410-510 · startAgentOpenedPreviews L511-532
+- `agentOpenedPreviews.ts` (570)
+  revealServerTabs L52-81 · isHiddenFromPanel L83-88 · panelBrowserTabId L89-107 · followPreviewSessions L108-166 · freshlyRevealedServerTabs L167-179 · IsOffscreen L181 · followThread L183-237 · trackUserDeviceOpen L258-270 · hasLiveSession L272-290 · applyDeviceSnapshot L291-352 · floatDeviceSurface L353-362 · floatBrowserSurface L363-373 · panelSurfaceMiniPlayerSource L374-384 · dockFloatingPreviewInPanel L385-397 · floatPanelSurfaceOnClose L398-413 · resetDeviceSessionBaselinesForTests L415-418 · shouldWatchEnvironmentDevices L420-429 · watchEnvironmentDevices L431-444 · startEnvironmentDeviceWatches L446-546 · startAgentOpenedPreviews L547-569
 - `closePreviewSession.test.ts` (140)
 - `closePreviewSession.ts` (57)
   ClosePreviewSessionInput L16-24 · closePreviewSession L26-56
@@ -63,7 +63,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   revealInFileExplorerLabel L8-16 · revealInFileExplorerLabelForOs L18-25 · revealInFileExplorerLabelForKind L27-34
 - `openDiscoveredPort.ts` (35)
   openDiscoveredPort L15-34
-- `openPreviewSession.test.ts` (213)
+- `openPreviewSession.test.ts` (192)
 - `openPreviewSession.ts` (74)
   OpenPreviewSessionInput L20-32 · openPreviewSession L34-73
 - `openTerminalLinkInPreview.ts` (90)

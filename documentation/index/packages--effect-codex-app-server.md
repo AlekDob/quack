@@ -28,11 +28,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CodexAppServerClientOptions L22-28 · CodexAppServerClientRaw L30-37 · CodexAppServerClient L39-80 · ServerRequestHandler L82-84 · ServerNotificationHandler L85-89 · V2TurnStartParams L90-98 · make L100-304 · layerChildProcess L306-310
 - `errors.ts` (384)
   CodexAppServerRequestOperation L10 · CodexAppServerSchemaIssueKind L25 · CodexAppServerSchemaIssueDiagnostics L27-31 · CodexAppServerPayloadKind L77 · CodexAppServerRequestDiagnostics L89-98 · CodexAppServerProtocolParseOperation L100-107 · CodexAppServerProtocolParseOperation L108 · CodexAppServerTransportOperation L110-114 · CodexAppServerTransportOperation L115 · CodexAppServerProtocolErrorShape L117-121 · CodexAppServerSpawnError L123-135 · CodexAppServerProcessExitedError L137-156 · CodexAppServerProtocolParseError L158-229 · CodexAppServerTransportError L231-242 · CodexAppServerInputStreamEndedError L244-251 · CodexAppServerRequestError L253-372 · CodexAppServerError L374-381 · CodexAppServerError L383
-- `protocol.test.ts` (719)
+- `protocol.test.ts` (713)
 - `protocol.ts` (623)
   MAX_CONSECUTIVE_STRAY_LINES L24 · CodexAppServerProtocolLogEvent L27-31 · CodexAppServerIncomingNotification L33-36 · CodexAppServerIncomingRequest L38-42 · CodexAppServerPatchedProtocolOptions L44-59 · CodexAppServerPatchedProtocol L61-80 · CodexAppServerPendingRequest L82-85 · isObject L87-89 · isIncomingRequest L91-96 · isIncomingNotification L98-100 · isIncomingResponse L102-104 · parseJsonLine L111-117 · makeCodexAppServerPatchedProtocol L173-622
-- `replay.ts` (591)
-  CodexAppServerReplayEntry L16-33 · CodexAppServerReplayEntry L34 · CodexAppServerReplayTranscript L36-43 · CodexAppServerReplayTranscript L44 · CodexAppServerReplayJsonParseError L47-58 · CodexAppServerReplayExhaustedError L60-71 · CodexAppServerReplayUnexpectedOutboundError L73-85 · CodexAppServerReplayFrameMismatchError L87-100 · CodexAppServerReplayRuntimeExitError L102-114 · CodexAppServerReplayError L116-122 · CodexAppServerReplayError L123 · CodexAppServerReplayState L125-128 · CodexAppServerReplayDriver L130-136 · stableStringify L140-152 · normalizeContextHandoffText L154-165 · normalizeReplayFrame L167-245 · recorderThreadConfigKeys L247-257 · normalizeThreadRequest L258-294 · sameFrame L296-316 · normalizeLegacyInboundFrame L318-376 · encodeInboundFrame L378-380 · replayTransportError L382-389 · layerReplay L391-395 · makeReplayDriver L397-408 · layerReplayWithDriver L410-414
+- `replay.ts` (592)
+  CodexAppServerReplayEntry L16-33 · CodexAppServerReplayEntry L34 · CodexAppServerReplayTranscript L36-43 · CodexAppServerReplayTranscript L44 · CodexAppServerReplayJsonParseError L47-58 · CodexAppServerReplayExhaustedError L60-71 · CodexAppServerReplayUnexpectedOutboundError L73-85 · CodexAppServerReplayFrameMismatchError L87-100 · CodexAppServerReplayRuntimeExitError L102-114 · CodexAppServerReplayError L116-122 · CodexAppServerReplayError L123 · CodexAppServerReplayState L125-128 · CodexAppServerReplayDriver L130-136 · stableStringify L140-152 · normalizeContextHandoffText L154-165 · normalizeReplayFrame L167-245 · recorderThreadConfigKeys L247-257 · normalizeThreadRequest L258-295 · sameFrame L297-317 · normalizeLegacyInboundFrame L319-377 · encodeInboundFrame L379-381 · replayTransportError L383-390 · layerReplay L392-396 · makeReplayDriver L398-409 · layerReplayWithDriver L411-415
 - `rpc.ts` (2)
 - `schema.test.ts` (147)
 - `schema.ts` (8) — Mirrors codex_protocol::protocol::MAX_THREAD_GOAL_OBJECTIVE_CHARS, which the
@@ -45,4 +45,4 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `codex-app-server-mock-peer.ts` (168)
 
 ## packages/effect-codex-app-server/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

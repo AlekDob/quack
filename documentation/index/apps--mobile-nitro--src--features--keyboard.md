@@ -6,16 +6,16 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/keyboard/
-- `CommandPalette.tsx` (1014)
-  PALETTE_HARDWARE_COMMANDS L99-106 · commandPaletteOpenAtom L108-111 · itemIcon L144-147 · scopedKey L149-151 · PaletteListRow L153-163 · PaletteHandlers L165-167 · PaletteRowView L171-249 · PaletteSectionHeader L257-266 · PaletteStatusRow L268-283 · closeWithAction L289-294 · CommandPaletteContent L295-297 · OpenCommandPaletteContent L299-936 · projectOrderFamily L943-957 · registerCommandPaletteCommandRunner L968-972 · handleCommandPaletteKey L974-978 · openCommandPalette L980-1008 · dismissCommandPalette L1010-1013
-- `HardwareKeyboardCommandProvider.tsx` (185)
-  HardwareKeyboardCommandProvider L45-184
+- `CommandPalette.tsx` (1054)
+  PALETTE_HARDWARE_COMMANDS L101-108 · commandPaletteOpenAtom L110-113 · itemIcon L147-150 · scopedKey L152-154 · PaletteListRow L156-166 · PaletteHandlers L168-170 · PaletteRowView L174-252 · PaletteSectionHeader L260-269 · PaletteStatusRow L271-286 · closeWithAction L292-297 · CommandPaletteContent L298-300 · OpenCommandPaletteContent L302-974 · projectOrderFamily L981-995 · registerCommandPaletteCommandRunner L1006-1010 · handleCommandPaletteKey L1012-1016 · openCommandPalette L1018-1048 · dismissCommandPalette L1050-1053
+- `HardwareKeyboardCommandProvider.tsx` (192)
+  HardwareKeyboardCommandProvider L46-191
 - `ThreadJumpHintBadge.tsx` (31) — Covers the row's top trailing corner, where the time sits, without moving the row's contents.
   ThreadJumpHintBadge L6-30
 - `commandPaletteItems.test.ts` (64)
 - `commandPaletteItems.ts` (145)
   CommandPaletteItem L18-30 · CommandPaletteResult L32-48 · filterCommandPaletteItems L49-140 · nextPaletteIndex L142-144
-- `hardwareKeyboardCommands.logic.ts` (99)
-  HardwareKeyboardCommand L7-27 · threadJumpHints L29 · CommandHandler L31 · notifyRegistrationChange L37-40 · registerHardwareKeyboardCommand L42-60 · getRegisteredHardwareKeyboardCommands L62-64 · getHardwareKeyboardCommandRegistrationVersion L66-68 · subscribeToHardwareKeyboardCommandRegistrations L70-73 · dispatchHardwareKeyboardCommand L75-85 · threadJumpIndex L87-89 · nextEnvironmentId L91-98
+- `hardwareKeyboardCommands.logic.ts` (100)
+  HardwareKeyboardCommand L7-28 · threadJumpHints L30 · CommandHandler L32 · notifyRegistrationChange L38-41 · registerHardwareKeyboardCommand L43-61 · getRegisteredHardwareKeyboardCommands L63-65 · getHardwareKeyboardCommandRegistrationVersion L67-69 · subscribeToHardwareKeyboardCommandRegistrations L71-74 · dispatchHardwareKeyboardCommand L76-86 · threadJumpIndex L88-90 · nextEnvironmentId L92-99
 - `hardwareKeyboardCommands.ts` (40)
   useHardwareKeyboardCommand L23-39

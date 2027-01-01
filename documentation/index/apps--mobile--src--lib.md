@@ -14,14 +14,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   resolveAndroidControlSizing L3-21
 - `androidNavigationStyle.ts` (13)
   AndroidNavigationStyle L1 · resolveAndroidNavigationStyle L3-12
-- `appLinking.test.ts` (300)
-- `appLinking.ts` (178) — The Expo dev client launches the app via
-  shouldHandleAppLink L9-23 · consumeInitialAppURL L24-53 · takeCachedAndroidNotificationPath L58-78 · FILE_PATH_LINK_PARAM L79-81 · restoreDraftLinkState L82-102 · LinkState L104 · LinkRoute L105 · isLinkState L107-111 · findLinkedRoute L112-128 · findStackRoute L129-156 · updateLinkedRoute L157-177
+- `appLinking.test.ts` (322)
+- `appLinking.ts` (182) — The Expo dev client launches the app via
+  shouldHandleAppLink L9-24 · consumeInitialAppURL L25-57 · takeCachedAndroidNotificationPath L62-82 · FILE_PATH_LINK_PARAM L83-85 · restoreDraftLinkState L86-106 · LinkState L108 · LinkRoute L109 · isLinkState L111-115 · findLinkedRoute L116-132 · findStackRoute L133-160 · updateLinkedRoute L161-181
 - `appState.test.ts` (46)
 - `appState.ts` (73) — Runs `onActive` each time the app returns to the foreground.
   Listener L4 · subscribeAppState L6-9 · isAppActive L11-15 · subscribeAppActive L16-21 · useAppActive L23-25 · isAppForeground L27-35 · useAppForeground L36-41 · setReduceMotionEnabled L46-50 · subscribeReduceMotion L52-64 · readReduceMotionEnabled L66-68 · useReduceMotionEnabled L70-72
-- `appearancePreferences.ts` (247)
-  DEFAULT_BASE_FONT_SIZE L10 · MIN_BASE_FONT_SIZE L11 · MAX_BASE_FONT_SIZE L12 · BASE_FONT_SIZE_STEP L13 · MIN_CODE_FONT_SIZE L16 · MAX_CODE_FONT_SIZE L17 · CODE_FONT_SIZE_STEP L18 · AppearancePreferences L20-25 · ResolvedAppearance L27-34 · ResolvedMobileCodeSurface L36-43 · ResolvedMarkdownFontSizes L45-57 · NativeMarkdownTypography L59-63 · normalizeBaseFontSize L65-71 · normalizeCodeFontSize L73-79 · normalizeCodeWordBreak L81-83 · deriveTerminalFontSize L85-88 · deriveCodeFontSize L90-93 · StoredAppearancePreferences L95-101 · resolveAppearancePreferences L103-118 · resolveAppearance L120-130 · resolveMobileCodeSurface L132-144 · resolveMarkdownFontSizes L146-166 · resolveTextScaleVariables L179-189 · scaledTypographyLineHeight L191-197 · resolveScaledTextRole L199-209 · resolveComposerTextRole L210-222 · resolveNativeMarkdownTypography L224-238 · stepTerminalFontSize L240-246
+- `appearancePreferences.ts` (242)
+  DEFAULT_BASE_FONT_SIZE L10 · MIN_BASE_FONT_SIZE L11 · MAX_BASE_FONT_SIZE L12 · BASE_FONT_SIZE_STEP L13 · MIN_CODE_FONT_SIZE L16 · MAX_CODE_FONT_SIZE L17 · CODE_FONT_SIZE_STEP L18 · AppearancePreferences L20-25 · ResolvedAppearance L27-34 · ResolvedMobileCodeSurface L36-43 · ResolvedMarkdownFontSizes L45-57 · NativeMarkdownTypography L59-63 · normalizeBaseFontSize L65-71 · normalizeCodeFontSize L73-79 · normalizeCodeWordBreak L81-83 · deriveTerminalFontSize L85-88 · deriveCodeFontSize L90-93 · StoredAppearancePreferences L95-101 · resolveAppearancePreferences L103-118 · resolveAppearance L120-130 · resolveMobileCodeSurface L132-144 · resolveMarkdownFontSizes L146-166 · resolveTextScaleVariables L179-189 · scaledTypographyLineHeight L191-197 · resolveScaledTextRole L199-209 · resolveComposerTextRole L210-217 · resolveNativeMarkdownTypography L219-233 · stepTerminalFontSize L235-241
 - `assetImageSource.test.ts` (72)
 - `assetImageSource.ts` (15)
   assetImageSource L6-14
@@ -37,9 +37,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `attachmentDocumentPresentation.test.ts` (17)
 - `attachmentDocumentPresentation.ts` (21)
   attachmentDocumentPresentation L3-20
-- `attachmentDownload.test.ts` (180)
-- `attachmentDownload.ts` (408)
-  downloadFileName L31-65 · removeDownloadDirectory L67-75 · AttachmentFileMetadata L77 · AttachmentPreviewFile L79-83 · availableSharing L85-96 · createCachedAttachmentFile L98-187 · nativeViewerErrorMessage L189-199 · FileResponseMismatchError L200-203 · isFileResponseMismatch L208-217 · downloadWebLink L218-241 · openAttachmentInViewer L243-279 · downloadAttachmentForPreview L280-332 · downloadAndShareAttachment L334-348 · shareLocalAttachment L350-375 · writeGeneratedAttachmentFile L377-389 · shareGeneratedAttachment L391-407
+- `attachmentDownload.test.ts` (181)
+- `attachmentDownload.ts` (441)
+  downloadFileName L32-66 · removeDownloadDirectory L68-76 · AttachmentFileMetadata L78 · AttachmentPreviewFile L80-84 · availableSharing L86-97 · createCachedAttachmentFile L99-188 · nativeViewerErrorMessage L190-200 · FileResponseMismatchError L201-204 · isFileResponseMismatch L209-218 · downloadWebLink L219-242 · openAttachmentInViewer L244-280 · downloadAttachmentForPreview L281-349 · beginBackgroundDownload L350-365 · downloadAndShareAttachment L367-381 · shareLocalAttachment L383-408 · writeGeneratedAttachmentFile L410-422 · shareGeneratedAttachment L424-440
 - `attachmentUpload.test.ts` (574)
   prepare L140-157 · removeCallsFor L191-573
 - `attachmentUpload.ts` (470)
@@ -54,10 +54,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   estimateBase64ByteSize L1-4
 - `changeRequestTerm.ts` (13) — Selects the noun in translated sentences, so each language writes the whole sentence per host term.
   ChangeRequestTermKind L4 · changeRequestTermKind L6-12
+- `clipboardWriteAccess.android.ts` (11) — Android drops a blocked write without an error, and expo-clipboard reports it as copied.
+  canWriteClipboard L4-10
+- `clipboardWriteAccess.ts` (5) — Whether the system accepts clipboard writes from this app. Only Android can block them.
+  canWriteClipboard L2-4
 - `clipboardWriteObserver.ts` (16) — Subscribes to the start of any clipboard write so pending async copies can cancel.
   subscribeClipboardWriteStart L4-9 · notifyClipboardWriteStart L11-15
-- `clock.ts` (45) — Re-renders once when `deadlineMs` (epoch ms) is reached; `null` never passes.
-  useDeadlinePassed L5-13 · useNowAfter L14-28 · minuteTickToEpochMs L29-31 · useNowMinuteMs L36-44
+- `clock.ts` (54) — Re-renders once when `deadlineMs` (epoch ms) is reached; `null` never passes.
+  useDeadlinePassed L5-13 · useNowAfter L14-28 · minuteTickToEpochMs L29-31 · useNowMinuteMs L36-46 · useNowSecondMs L47-53
 - `cn.ts` (7)
   cn L4-6
 - `coalescedRun.test.ts` (35)
@@ -69,8 +73,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `composer-image-schema.ts` (42)
   DraftComposerImageAttachmentSchema L5-24 · DraftComposerFileAttachmentSchema L26-36 · DraftComposerAttachmentSchema L38-41
 - `composerAttachmentFiles.test.ts` (40)
-- `composerAttachmentFiles.ts` (116) — Expo stages picks as `<uuid>.<ext>`, or `<uuid>.` without an extension, on iOS and Android.
-  COMPOSER_ATTACHMENT_DIRECTORY L1 · fileUriPath L14-28 · ownedFileLocation L30-42 · composerAttachmentFileReferenceKey L44-56 · retainComposerAttachmentFile L58-75 · isComposerAttachmentFileRetained L77-81 · resolveOwnedComposerAttachmentFileUri L82-106 · isDocumentPickerCacheFile L107-115
+- `composerAttachmentFiles.ts` (118) — Expo stages picks as `<uuid>.<ext>`, or `<uuid>.` or `<uuid>` without an extension.
+  COMPOSER_ATTACHMENT_DIRECTORY L1 · fileUriPath L16-30 · ownedFileLocation L32-44 · composerAttachmentFileReferenceKey L46-58 · retainComposerAttachmentFile L60-77 · isComposerAttachmentFileRetained L79-83 · resolveOwnedComposerAttachmentFileUri L84-108 · isPickerCacheFile L109-117
 - `composerAttachmentPreviewRetention.ts` (20) — State owns files but cannot be imported here; it registers cleanup when draft owners load.
   UnusedAttachmentHandler L5 · registerComposerAttachmentUnusedHandler L9-11 · retainComposerAttachmentFileForPreview L13-19
 - `composerAttachmentUploadQueue.test.ts` (118)
@@ -79,7 +83,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerAttachmentUploadRequest L11-14 · ComposerAttachmentUploadState L16 · composerAttachmentUploadKey L18-25 · composerDraftEnvironmentId L26-58 · UploadServerConfig L60-64 · canUploadComposerAttachment L66-80 · composerAttachmentUploadBlockReason L81-98 · composerAttachmentsStillUploading L100-111
 - `composerChipPresentation.ts` (190)
   ContextChipIcon L17 · ContextChipPresentation L19-27 · contextChipAccent L69-93 · UNAVAILABLE_CONTEXT_CHIP_PRESENTATION L95-97 · contextChipLabel L99-111 · composerChipSizeSuffix L113-122 · contextChipPresentation L131-170 · ContextChipIconRef L172-174 · contextChipIcon L176-183 · contextRecordFileName L185-189
-- `composerContext.test.ts` (264)
+- `composerContext.test.ts` (265)
 - `composerContext.ts` (257)
   assistantCitationDraftWithinLimit L45-50 · composerContextSendBlockReason L52-65 · composerMentionPath L67-75 · ComposerDocumentAttachment L77-82 · composerDocumentAttachment L84-93 · composerDocumentAttachmentRecord L95-103 · createComposerContextHistory L105-123 · environmentComposerContext L124-135 · composerSkillLabels L137-152 · collectComposerModelTokens L153-166 · composerContextEditorTokens L168-210 · referencedComposerContext L212-230 · uploadedComposerContext L231-246 · serializeComposerMessageForServer L248-256
 - `composerContextClipboard.test.ts` (285)
@@ -87,30 +91,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NativeContextClipboard L47-51 · checkAborted L53-55 · writeComposerContextClipboard L67-80 · attachComposerContextClipboard L81-97 · importComposerContextClipboard L99-200 · importAttachment L202-267 · persistImportedAttachment L269-301
 - `composerEnterBehavior.ts` (4)
   ComposerEnterBehavior L1 · DEFAULT_COMPOSER_ENTER_BEHAVIOR L3
-- `composerFiles.test.ts` (753) — Bytes of image files the tests create, so stored attachments can be read back and measured.
-  sizeOtherFilesAs L115-752
-- `composerImageFit.ts` (209)
-  decodeBase64HeaderBytes L22-27 · readLocalImageHeaderBytes L29-50 · shrinkToByteLimit L52-66 · renderAndRelease L67-73 · renderPhotoLoop L75-122 · renderPhoto L124-131 · renderPhotoFile L133-142 · fitComposerImage L143-166 · readImageFileHeaderBytes L168-182 · fitComposerImageFile L183-208
+- `composerFiles.test.ts` (820) — Bytes of image files the tests create, so stored attachments can be read back and measured.
+  sizeOtherFilesAs L122-819
+- `composerImageFit.ts` (219)
+  decodeBase64HeaderBytes L22-27 · readLocalImageHeaderBytes L29-50 · shrinkToByteLimit L52-66 · renderAndRelease L67-75 · removePhotoRender L76-84 · renderPhotoLoop L86-132 · renderPhoto L134-141 · renderPhotoFile L143-152 · fitComposerImage L153-176 · readImageFileHeaderBytes L178-192 · fitComposerImageFile L193-218
 - `composerImageGallery.ts` (26)
   composerImageGallery L7-25
 - `composerImagePreview.ts` (85)
   materializeDataUrlPreview L11-33 · materializePreviewOnce L39-45 · ImagePreviewCacheError L47-60 · MaterializedPreviewKey L61-69 · materializedPreviewAtom L71-84
-- `composerImages.test.ts` (301)
-- `composerImages.ts` (882)
-  DraftComposerImageAttachment L40-49 · ComposerFileValidationError L51-54 · isComposerFileValidationError L56 · DraftComposerFileAttachment L58-68 · createPastedTextComposerAttachment L70-86 · createGeneratedComposerAttachment L88-118 · DraftComposerAttachment L120-126 · composerStripAttachments L127-147 · isComposerImageAttachment L148-156 · FileBackedComposerAttachment L158 · isFileBackedComposerAttachment L160-166 · composerAttachmentInlineUri L167-172 · safeComposerAttachmentName L177-179 · persistComposerAttachmentFile L181-233 · ownedComposerImageAttachment L235-264 · removePersistedComposerAttachmentFile L266-280 · createComposerFileAttachment L282-323 · removeDocumentPickerCacheFiles L324-342 · pickComposerFiles L344-454 · loadImagePicker L456-464 · ComposerMediaSource L466-468 · removeTemporaryCapture L470-478 · pickComposerImages L480-493 · pickComposerMedia L495-561 · prepareComposerMedia L563-683 · mimeTypeFromUri L685-702 · isOwnedPastedImageUri L704-715 · pastedFileName L720-724 · isPastedFileUri L726-728 · convertPastedFilesToAttachments L730-771 · +1 more
+- `composerImages.test.ts` (312)
+- `composerImages.ts` (912)
+  DraftComposerImageAttachment L41-50 · ComposerFileValidationError L52-55 · isComposerFileValidationError L57 · DraftComposerFileAttachment L59-69 · createPastedTextComposerAttachment L71-87 · createGeneratedComposerAttachment L89-119 · DraftComposerAttachment L121-127 · composerStripAttachments L128-148 · isComposerImageAttachment L149-157 · FileBackedComposerAttachment L159 · isFileBackedComposerAttachment L161-167 · composerAttachmentInlineUri L168-173 · safeComposerAttachmentName L178-180 · persistComposerAttachmentFile L182-247 · ownedComposerImageAttachment L249-278 · removePersistedComposerAttachmentFile L280-294 · createComposerFileAttachment L296-337 · removePickerCacheFiles L338-358 · CountAccepted L359 · pickComposerFiles L361-479 · loadImagePicker L481-489 · ComposerMediaSource L491-493 · removeTemporaryCapture L495-503 · pickComposerImages L505-518 · pickComposerMedia L520-590 · prepareComposerMedia L592-713 · mimeTypeFromUri L715-732 · isOwnedPastedImageUri L734-745 · pastedFileName L750-754 · isPastedFileUri L756-758 · +2 more
 - `connection.ts` (18)
   SavedRemoteConnection L4-15 · RemoteClientConnectionState L17
 - `contextChipIconSource.ts` (33) — ACP registry icons are SVG, which native chips cannot decode.
   contextChipIconSource L5-9 · contextChipIconUri L11-15 · modelChipIcon L20-28 · modelChipIconUri L30-32
-- `contextChipIcons.generated.ts` (76)
-  CONTEXT_CHIP_ICON_SOURCES L3-19 · PROVIDER_CHIP_ICONS L21-75
+- `contextChipIcons.generated.ts` (77)
+  CONTEXT_CHIP_ICON_SOURCES L3-20 · PROVIDER_CHIP_ICONS L22-76
 - `contextImageGallery.ts` (24)
   contextImageGallery L9-23
 - `copyTextWithHaptic.test.ts` (97)
-- `copyTextWithHaptic.ts` (69)
-  CopyTextClipboardWriteError L6-16 · CopyTextHapticFeedbackError L18-29 · CopyTextWithHapticOptions L31-34 · tryCopyTextWithHaptic L36-64 · copyTextWithHaptic L66-68
+- `copyTextWithHaptic.ts` (71)
+  CopyTextClipboardWriteError L7-17 · CopyTextHapticFeedbackError L19-30 · CopyTextWithHapticOptions L32-35 · tryCopyTextWithHaptic L37-66 · copyTextWithHaptic L68-70
 - `copyThreadReference.ts` (20) — Resolves false, after logging why, when the clipboard write fails.
   copyThreadReference L8-19
+- `copyVideoFrame.ts` (49)
+  copyVideoFrame L6-19 · writeVideoFrame L21-48
 - `debugLog.ts` (29)
   DebugLogger L1-4 · globalValue L6-10 · createDebugLogger L12-28
 - `designTokens.ts` (12)
@@ -119,10 +125,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `device-type.ts` (19) — Hardware type does not imply column space. Android lacks metrics and reports phone.
   DeviceType L4 · deriveDeviceType L6-14 · isDuoDevice L16-18
 - `enrichedLinkPresentation.test.ts` (88)
-- `enrichedLinkPresentation.ts` (202)
-  enrichedContextLinkPresentation L24-44 · enrichedThreadLinkPresentation L46-55 · ThreadChipTarget L57-62 · threadChipTargets L64-94 · enrichedLinkVariantPattern L96-98 · ENRICHED_INLINE_FILE_LINK_REGEX L100 · enrichedSkillLinkRegex L102-111 · enrichedSkillReference L113-119 · enrichedSkillInstructionsPath L121-123 · buildEnrichedModelReferences L125-167 · enrichedModelLinkRegex L169-180 · enrichedModelReference L182-187 · enrichedModelDetails L189-191 · enrichedTextLinkRegex L193-201
-- `filePreview.test.ts` (679)
-  previewPath L292-678
+- `enrichedLinkPresentation.ts` (197)
+  enrichedContextLinkPresentation L27-47 · enrichedThreadLinkPresentation L49-58 · ThreadChipTarget L60-65 · threadChipTargets L67-97 · enrichedLinkVariantPattern L99-101 · ENRICHED_INLINE_FILE_LINK_REGEX L103 · enrichedSkillLinkRegex L105-114 · enrichedSkillReference L116-122 · enrichedSkillInstructionsPath L124-126 · buildEnrichedModelReferences L128-170 · enrichedModelLinkRegex L172-175 · enrichedModelReference L177-182 · enrichedModelDetails L184-186 · enrichedTextLinkRegex L188-196
+- `filePreview.test.ts` (683)
+  previewPath L296-682
 - `filePreview.ts` (12)
   inlineFilePreviewKind L3-5 · isPdfFile L7-11
 - `filePreviewGallery.test.ts` (131)
@@ -149,8 +155,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HighlightScheme L12 · HighlightedToken L14-18 · HighlightedLines L20 · TokenizedCode L33-43 · tokenizeCode L44-90 · highlightCommand L91-109 · withOffsets L111-130 · withTokenStarts L131-145 · highlightCode L146-155
 - `hot-swappable-atom-runtime.ts` (66)
   AcceptingHotModule L6-8 · HotAtomRuntimeEntry L10-15 · HotAtomRuntimeGlobal L19-21 · hotAtomRuntimes L23-26 · hotSwappableAtomRuntime L28-65
-- `htmlRenderTheme.ts` (57) — WebViews cannot load bundled app fonts; use system stacks.
-  mobileHtmlRenderTheme L13-56
+- `htmlRenderTheme.ts` (60) — WebViews cannot load bundled app fonts; use system stacks.
+  mobileHtmlRenderTheme L14-59
 - `launch-splash.ts` (56)
   update L6-12 · subscribe L14-19 · markLaunchSplashHidden L21-25 · useLaunchSplashHidden L26-31 · holdLaunchSplashForWelcome L38-42 · releaseLaunchSplashForWelcome L44-48 · launchSplashWelcomeHeld L49-51 · useLaunchSplashWelcomeHeld L53-55
 - `launchSettled.ts` (33) — Kept on globalThis so a Fast Refresh of this module after the splash hid does not leave
@@ -163,6 +169,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `list-scroll-activity.test.ts` (38)
 - `list-scroll-activity.ts` (37)
   isListScrolling L7-9 · setListScrolling L11-25 · waitUntilScrollIdle L27-36
+- `liveFetch.ts` (31) — Only Android has this function, and only in builds that ship it.
+  liveFetch L16-30
 - `localAttachmentPreview.test.ts` (60)
 - `localAttachmentPreview.ts` (162)
   loadLocalAttachmentPreview L18-81 · LocalAttachmentPreviewKey L82-94 · LocalAttachmentPreviewLoadError L96-103 · localAttachmentPreviewAtom L134-140 · LocalAttachmentPreviewState L142-145 · localAttachmentPreviewState L147-155 · useLocalAttachmentPreview L157-161
@@ -170,8 +178,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `markdownDetails.ts` (115)
   MarkdownDetailsSegment L9-17 · OpenFold L19 · splitMarkdownDetails L34-114
 - `markdownDocument.test.ts` (100)
-- `markdownDocument.ts` (927)
-  MarkdownNode L24-28 · parse L30-33 · MarkdownEdit L35-41 · splitLeadingBom L42-44 · applyMarkdownEdits L46-58 · decodeCodePoint L60-65 · decodeHtmlEntities L67-95 · attribute L99-107 · markdownDestination L109-113 · TagReplacements L118 · nextReplacement L120-124 · AnchorState L125-127 · escapeLinkLabel L128-139 · labelOutput L140-146 · bangBefore L147-157 · anchorMarkdown L158-173 · rubyMarkdown L181-204 · readingEnd L210-218 · isLineStart L223-227 · isEscaped L229-233 · isFenceOpening L235-240 · markdownHtmlTags L242-302 · markdownHtmlContent L303-353 · partsEndInBang L354-367 · htmlTagMarkdown L369-400 · markdownHasHtml L405-410 · markdownWithHtml L412-477 · markdownReferenceDefinitions L478-503 · withReferenceDefinitions L504-513 · FileLinkChecks L522-527 · +18 more
+- `markdownDocument.ts` (928)
+  MarkdownNode L25-29 · parse L31-34 · MarkdownEdit L36-42 · splitLeadingBom L43-45 · applyMarkdownEdits L47-59 · decodeCodePoint L61-66 · decodeHtmlEntities L68-96 · attribute L100-108 · markdownDestination L110-114 · TagReplacements L119 · nextReplacement L121-125 · AnchorState L126-128 · escapeLinkLabel L129-140 · labelOutput L141-147 · bangBefore L148-158 · anchorMarkdown L159-174 · rubyMarkdown L182-205 · readingEnd L211-219 · isLineStart L224-228 · isEscaped L230-234 · isFenceOpening L236-241 · markdownHtmlTags L243-303 · markdownHtmlContent L304-354 · partsEndInBang L355-368 · htmlTagMarkdown L370-401 · markdownHasHtml L406-411 · markdownWithHtml L413-478 · markdownReferenceDefinitions L479-504 · withReferenceDefinitions L505-514 · FileLinkChecks L523-528 · +18 more
 - `markdownFileIcons.generated.ts` (69)
   MARKDOWN_FILE_ICON_SOURCES L3-68
 - `markdownFileIcons.ts` (13)
@@ -189,8 +197,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `markdownLinks.ts` (84)
   MarkdownLinkPresentation L12-30 · MarkdownFileIcon L32-36 · normalizeNativeMarkdownUrl L37-39 · resolveMarkdownLinkPresentation L41-74 · resolveMarkdownInlineCodePresentation L76-83
 - `markdownMedia.test.ts` (123)
-- `markdownMedia.ts` (221)
-  resolveMarkdownMediaPreview L36-159 · MarkdownMediaPreview L161 · retargetMarkdownMediaPreview L163-198 · markdownFileEmbedLabel L200-220
+- `markdownMedia.ts` (228)
+  resolveMarkdownMediaPreview L43-166 · MarkdownMediaPreview L168 · retargetMarkdownMediaPreview L170-205 · markdownFileEmbedLabel L207-227
 - `markdownMediaSource.test.ts` (13)
 - `markdownMediaSource.ts` (22)
   resolveMobileMarkdownMediaSource L7-21
@@ -200,8 +208,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isSystemColorsAvailable L5 · readSystemColorPalettes L7-14
 - `materialYouPalette.ts` (37)
   MaterialYouPalette L1-25 · MaterialYouPalettes L27-30 · isSystemColorsAvailable L32 · readSystemColorPalettes L34-36
-- `materialYouTheme.android.ts` (121)
-  withAlpha L6-14 · materialTone L16-22 · materialYouPaletteToMobileThemeVariables L24-120
+- `materialYouTheme.android.ts` (126)
+  withAlpha L10-18 · materialTone L20-26 · materialYouPaletteToMobileThemeVariables L28-125
 - `materialYouTheme.ts` (11)
   materialYouPaletteToMobileThemeVariables L4-10
 - `mediaActions.test.ts` (176)
@@ -227,10 +235,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   relativeLuminance L26-33 · contrastRatio L35-210
 - `mobileTheme.ts` (13) — The theme derivation is shared with apps/mobile-nitro.
   MOBILE_THEME_OPTIONS L10-12
-- `mobileThemeRuntime.ts` (88)
-  MobileUniwindThemeName L15-17 · MobileThemeRuntimeState L19-25 · MobileThemeRuntimeOperation L27-37 · getMobileUniwindThemeName L48-55 · createMobileThemeRuntimeOperations L57-87
-- `mobileThemeVariables.ts` (98)
-  withVisibleSelection L25-43 · getMobileThemeRuntimeVariables L45-51 · platformThemeVariables L53-97
+- `mobileThemeRuntime.ts` (83)
+  MobileUniwindThemeName L10-12 · MobileThemeRuntimeState L14-20 · MobileThemeRuntimeOperation L22-32 · getMobileUniwindThemeName L43-50 · createMobileThemeRuntimeOperations L52-82
+- `mobileThemeVariables.ts` (103)
+  withVisibleSelection L27-45 · getMobileThemeRuntimeVariables L47-54 · platformThemeVariables L56-102
 - `modelOptions.test.ts` (503)
 - `modelOptions.ts` (565)
   disallowedProviderText L23-27 · ModelOption L28-52 · ProviderUpdateRequired L54-57 · ProviderGroup L59-65 · providerDisplayLabel L67-77 · isProviderEnabledForProject L79-90 · isProjectDisabledOverride L92-104 · isDisabledForProject L106-116 · selectionDriver L118-128 · isDriverDisallowed L129-138 · serverConfigForCwd L146-165 · findSelectedModel L166-176 · isModelSelectionUnavailable L177-204 · describeUnavailableModelSelection L206-242 · resolveSelectableModelSelection L244-277 · resolveDefaultableModelSelection L279-291 · resolveNewTaskModelSelection L293-309 · resolveThreadModelSelection L310-326 · withStoredThreadModelOptions L327-339 · buildModelOptions L342-381 · computeModelOptions L383-529 · groupByProvider L531-564
@@ -288,8 +296,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fakeContainer L21-46
 - `rootNavigation.ts` (63) — The app's single navigation container. Work that outlives a screen (a draft
   rootNavigationRef L12-18 · attachRootNavigation L19-26 · whenRootNavigationReady L31-39 · flushRootNavigationQueue L40-53 · linkToRootPath L54-62
-- `runtime.ts` (64)
-  configuredRelayUrl L18-20 · RuntimeLayerSource L24-30 · runtime L51-54 · layer L56-63
+- `runtime.ts` (65)
+  configuredRelayUrl L19-21 · RuntimeLayerSource L25-31 · runtime L52-55 · layer L57-64
 - `saveToMediaLibrary.ts` (31) — Photos only takes the containers AVFoundation reads; Android's MediaStore takes any of these.
   baseMimeType L12-16 · mediaLibraryKind L17-25 · saveToMediaLibrary L26-30
 - `scopedEntities.ts` (10)

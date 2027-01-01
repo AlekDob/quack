@@ -11,7 +11,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AccessProbe L20-28 · InterruptiblePathChecks L29-32 · CheckResult L34 · PendingCheck L36-47 · layer L401
 - `ProcessLauncher.ts` (75) — Exposes the active Linux process-launcher helper PID so callers such as port discovery can
   ProcessLauncher L16-23 · layerServer L72-74
-- `SpawnWorker.test.ts` (208) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/process-env-in-effect -- fixtures need real temp pat
+- `SpawnWorker.test.ts` (208) — oxlint-disable effecttsgo/node-builtin-import -- fixtures need real temp paths and the live environment.
 - `SpawnWorker.ts` (489) — oxlint-disable effecttsgo/node-builtin-import -- worker threads and Node streams implement the platform spawne
   ToWorker L21-33 · SerializedError L35-38 · FromWorker L40-68 · WorkerChild L78-215 · SpawnWorker L217-370 · SpawnWorkerPool L372-446 · spawnPiped L451-467 · layer L469-480 · layerServer L481-488
 - `WatchWorker.test.ts` (51)
@@ -23,22 +23,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ownedAgentSlice L37-40 · agentSliceMemoryLimits L49-54 · ScopeState L56-66 · classifyScope L67-88 · parseKeyValues L90-97 · parseCgroupCounter L99-105 · makeWindows L132-161 · isMacApp L173-175 · MacProcessTable L177-179 · parseMacProcessTable L180-190 · macLineage L191-204 · macTreesStartedSince L205-216 · selectMacJobs L217-233 · make L354-955 · layer L957-960
 - `externalLauncher.test.ts` (1806)
   MockSpawnResult L31-36 · makeMockDetachedHandle L38-67
-- `externalLauncher.ts` (1478)
-  EditorLaunch L55-62 · ProcessLaunch L64-69 · TargetPathAndPosition L71-77 · parseTargetPathAndPosition L136-147 · resolveCommandEditorArgs L149-202 · encodeUtf16LeBase64 L204-212 · escapePowerShellStringLiteral L214-217 · resolveWindowsRoot L219-221 · resolvePowerShellPath L223-225 · resolveWslPowerShellPath L227-231 · shouldUseWindowsHostFromWsl L234-245 · resolveWindowsBrowserLaunch L247-266 · hasGraphicalLinuxSession L268-272 · fileManagerCommandForPlatform L274-292 · wslUncFallbackPath L408-415 · resolveWslFileManagerPath L416-441 · buildBrowserLaunch L443-473 · ExternalLauncher L533-547 · windowsFolderClass L660-666 · buildFileManagerRevealPowerShellSource L667-672 · powerShellFileManagerLaunch L674-685 · normalizeWindowsFileManagerPath L687-689 · KoffiExternalLauncherModule L820 · WindowsRegistryStringResult L822-825 · WindowsNativeProbesService L827-833 · makeWindowsNativeProbes L842-943 · WindowsNativeProbes L950-955 · WindowsFolderHandlers L979 · make L1380-1475 · layer L1477
+- `externalLauncher.ts` (1483)
+  EditorLaunch L55-62 · ProcessLaunch L64-69 · TargetPathAndPosition L71-77 · parseTargetPathAndPosition L141-152 · resolveCommandEditorArgs L154-207 · encodeUtf16LeBase64 L209-217 · escapePowerShellStringLiteral L219-222 · resolveWindowsRoot L224-226 · resolvePowerShellPath L228-230 · resolveWslPowerShellPath L232-236 · shouldUseWindowsHostFromWsl L239-250 · resolveWindowsBrowserLaunch L252-271 · hasGraphicalLinuxSession L273-277 · fileManagerCommandForPlatform L279-297 · wslUncFallbackPath L413-420 · resolveWslFileManagerPath L421-446 · buildBrowserLaunch L448-478 · ExternalLauncher L538-552 · windowsFolderClass L665-671 · buildFileManagerRevealPowerShellSource L672-677 · powerShellFileManagerLaunch L679-690 · normalizeWindowsFileManagerPath L692-694 · KoffiExternalLauncherModule L825 · WindowsRegistryStringResult L827-830 · WindowsNativeProbesService L832-838 · makeWindowsNativeProbes L847-948 · WindowsNativeProbes L955-960 · WindowsFolderHandlers L984 · make L1385-1480 · layer L1482
 - `launchedChild.ts` (189) — oxlint-disable effecttsgo/node-builtin-import -- the Claude SDK's spawn hook takes a ChildProcess-shaped objec
   LaunchOptions L16-23 · Spawn L25-29 · spawnNative L31-34 · LaunchedChild L35-79 · makeLaunch L95-188
 - `macProcessEnvironment.ts` (120) — sys/sysctl.h
   NativeBinding L17-30 · Binding L32-34 · readProcessArguments L35-76 · readMacProcessArguments L77-92 · parseMacProcessLaunch L93-107 · readMacProcessLaunches L108-119
-- `providerProcesses.test.ts` (202) — oxlint-disable effecttsgo/node-builtin-import -- real processes stand in for servers and CLIs.
-- `providerProcesses.ts` (153) — oxlint-disable effecttsgo/node-builtin-import -- the SDK's synchronous spawn callback must record ownership be
-  ProviderProcesses L45-48 · layer L152
+- `providerProcesses.test.ts` (236) — oxlint-disable effecttsgo/node-builtin-import -- real processes stand in for servers and CLIs.
+- `providerProcesses.ts` (156) — oxlint-disable effecttsgo/node-builtin-import -- the SDK's synchronous spawn callback must record ownership be
+  ProviderProcesses L45-48 · layer L155
 - `spawn.raw.cjs` (115) — Wait on the owner compareExchange saw: an unlock after it changes the value, so no wakeup is lost.
 - `watch.raw.cjs` (49) — oxlint-disable-next-line unicorn/require-post-message-target-origin -- Node workers do not accept a target ori
 - `windowsJob.ts` (201) — A single-executable server resolves packages on disk only through `require`.
   WindowsKillJob L155-160 · windowsKillJob L162-200
-- `windowsProcessEnvironment.test.ts` (56) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real child process on Windows to verify native PEB r
-- `windowsProcessEnvironment.ts` (262)
-  WindowsProcessEnvironment L23-30 · NativeBinding L31-47 · readNativeWindowsProcessEnvironments L48-152 · T3ProcessEnvironment L159-202 · queryWindowsProcessEnvironments L224-261
+- `windowsProcessEnvironment.test.ts` (59) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real child process on Windows to verify native PEB r
+- `windowsProcessEnvironment.ts` (284)
+  WindowsProcessEnvironment L23-32 · NativeBinding L33-49 · readNativeWindowsProcessEnvironments L50-166 · T3ProcessEnvironment L173-222 · queryWindowsProcessEnvironments L245-283
 - `windowsProcessNames.ts` (97) — A single-executable server resolves packages on disk only through `require`.
   NativeBinding L15-28 · readWindowsProcessNamesNative L85-96
 - `windowsProcessTable.ts` (115) — PROCESSENTRY32W on 64-bit Windows: th32ProcessID at 8, th32ParentProcessID at 32,

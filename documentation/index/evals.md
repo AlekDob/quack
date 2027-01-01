@@ -8,11 +8,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## evals/
 - `README.md` (59) — Evals
   Run an eval L18-26 · The shape of an eval L28-38 · Rules for cases L40-48 · Cost L50-52 · Add an eval L54-58
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)
 
 ## evals/mcp-tool-use/
-- `README.md` (454) — MCP tool use
-  Run L7-22 · Add a case L24-35 · Pull request diff cases L37-48 · Device manager cases L50-102 · Results L104-150 · Threads vs tasks cases L152-164 · Blocked question cases L166-178 · Provider-run subagent cases L180-195 · Native slot cases L197-210 · Secrets cases L212-292 · Results L294-311 · Browser routing cases L313-360 · File links cases L362-366 · Results L368-379 · PR tools vs raw CLIs L381-398 · Results L400-436 · Where T3's text lives L438-444 · Templates L446-453
+- `README.md` (97) — MCP tool use
+  Run L7-45 · Add a case L47-62 · Pull request diff cases L64-70 · PR tools vs raw CLIs L72-82 · Templates L84-96
 - `backgroundWait.ts` (173) — T3's real `t3_background_wait` handler and ThreadManagementService over a Claude session.
   makeBackgroundWait L56-171 · BackgroundWait L172
 - `compare-arms.ts` (197) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console
@@ -30,9 +30,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `pull-request-machine.ts` (327) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers, t3code/no-global-process-runtime -- r
   MACHINE_CWD L16 · PullRequest L104 · PullRequestMachine L203 · codexCapped L207-213 · makePullRequestMachine L218-326
 - `regrade.ts` (62) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console
-- `run.test.ts` (933) — oxlint-disable effecttsgo/node-builtin-import -- reads the case ndjson files synchronously at module load
-- `run.ts` (4105) — oxlint-disable effecttsgo/node-builtin-import
-  Model L161-162 · PRICES L167-172 · PricedModel L173-174 · ShellModel L176 · EvalToolCallError L182-189 · Block L199 · ApiMessage L200 · ApiTool L201 · Usage L202 · Call L203-212 · SampleRun L213-225 · McpToolUseCall L257-259 · McpToolUseCase L417-494 · McpToolUseCase L495 · normalizeToolName L577-582 · normalizeToolInput L583-594 · savesPastedSecrets L657-664 · ARMS L677 · Arm L678 · t3SystemAppend L733-749 · t3SubagentContext L750-779 · buildBase L815-907 · Base L909-915 · ShellEntry L1065-1066 · Sample L1122-1163 · makeSample L1167-1229 · withDevices L1247-1263 · withBackgroundWait L1264-1282 · withPullRequestMachine L1283-1293 · DiffDesign L1295 · +19 more
+- `run.test.ts` (967) — oxlint-disable effecttsgo/node-builtin-import -- reads the case ndjson files synchronously at module load
+- `run.ts` (4235) — oxlint-disable effecttsgo/node-builtin-import
+  Model L172-173 · PRICES L178-183 · PricedModel L184-185 · ShellModel L187 · EvalToolCallError L193-200 · Block L210 · ApiMessage L211 · ApiTool L212 · Usage L213 · Call L214-223 · SampleRun L224-236 · McpToolUseCall L268-270 · McpToolUseCase L432-516 · McpToolUseCase L517 · normalizeToolName L599-604 · normalizeToolInput L605-616 · savesPastedSecrets L679-686 · ARMS L707 · Arm L708 · t3SystemAppend L765-781 · t3SubagentContext L782-811 · buildBase L857-947 · Base L949-955 · ShellEntry L1107-1108 · Sample L1164-1205 · makeSample L1209-1271 · withDevices L1289-1305 · withBackgroundWait L1306-1324 · withPullRequestMachine L1325-1335 · DiffDesign L1337 · +19 more
 - `secret-grading.test.ts` (587)
   Run L88
 - `secret-grading.ts` (2288) — Secret handling checks. Values are fabricated fixtures, matched as exact bytes.
@@ -84,9 +84,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## evals/thread-titles/
 - `README.md` (21) — Thread titles
   Run L5-16 · Add a case L18-20
-- `cases.ts` (340)
-  threadTitleEvaluationCases L25-339
-- `run.ts` (177) — oxlint-disable effecttsgo/node-builtin-import
+- `cases.ts` (367)
+  threadTitleEvaluationCases L25-366
+- `run.ts` (187) — oxlint-disable effecttsgo/node-builtin-import
 
 ## evals/voice-cleanup/
 - `README.md` (16) — Dictation cleanup

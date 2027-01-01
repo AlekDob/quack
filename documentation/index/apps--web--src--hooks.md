@@ -23,9 +23,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AddProjectTarget L10-16 · useAddProjectTargets L17-46
 - `useAttachmentUploadProgress.ts` (19)
   useAttachmentUploadProgress L7-18
-- `useBroadcastMode.browser.test.ts` (64)
-- `useBroadcastMode.ts` (208)
-  inlineText L8-26 · maskBroadcastText L42-194 · useBroadcastModeEnabled L196-200 · useBroadcastMode L202-207
+- `useBroadcastMode.browser.test.ts` (95)
+- `useBroadcastMode.ts` (211) — Scan each chip separately so a recording's 1:07 and the next $ don't form a price.
+  inlineText L10-29 · maskBroadcastText L45-197 · useBroadcastModeEnabled L199-203 · useBroadcastMode L205-210
 - `useCommitOnBlur.browser.test.tsx` (24)
 - `useCommitOnBlur.ts` (37)
   useCommitOnBlur L3-36
@@ -68,18 +68,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useIntentTarget L7-22
 - `useLegendListRef.ts` (26) — Refresh scroll-derived UI when layout changes without a scroll event.
   useLegendListRef L6-25
-- `useLiveRefresh.browser.test.tsx` (66)
-  Probe L6-65
-- `useLiveRefresh.ts` (161)
-  LIVE_REFRESH_MIN_INTERVAL_MS L5 · shouldLiveRefresh L11-22 · shouldRefreshOnArrival L23-32 · shouldRefreshOnInterval L34-45 · watchInteraction L58-73 · useLiveRefresh L75-160
+- `useLiveRefresh.browser.test.tsx` (105)
+  Probe L7-104
+- `useLiveRefresh.ts` (182)
+  LIVE_REFRESH_MIN_INTERVAL_MS L6 · shouldLiveRefresh L12-23 · shouldRefreshOnArrival L24-33 · shouldRefreshOnInterval L35-46 · listenForInteraction L60-79 · watchInteraction L81-90 · useLiveRefresh L92-181
 - `useLiveRegion.ts` (44) — A polite live region written straight to the DOM, so speaking never
   createLiveRegion L10-38 · useLiveRegion L40-43
 - `useLoadBalancedEnvironment.ts` (92) — Mirrors the freshness window in chooseLoadBalancedEnvironment.
   useLoadBalancedEnvironment L45-91
 - `useLocalStorage.ts` (247)
   LocalStorageOperationError L5-16 · getLocalStorageItem L80-83 · setLocalStorageItem L96-97 · removeLocalStorageItem L99-106 · LocalStorageChangeDetail L110-112 · dispatchLocalStorageChange L114-125 · readSerializedValue L127-134 · decodeOrInitial L136-151 · readLocalStorageValue L153-161 · subscribeLocalStorageKey L162-180 · writeLocalStorageValue L182-227 · useLocalStorage L229-246
-- `useLogicalProjectEnvironments.ts` (77)
-  useLogicalProjectEnvironments L16-76
+- `useLogicalProjectEnvironments.ts` (79)
+  useLogicalProjectEnvironments L16-78
 - `useMediaQuery.ts` (81)
   Breakpoint L15 · BreakpointQuery L17 · resolveMin L19-22 · resolveMax L24-27 · parseQuery L29-53 · getServerSnapshot L55-57 · MediaQueryInput L59-65 · useMediaQuery L66-80
 - `useNewProject.ts` (152)
@@ -97,8 +97,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `useOrderWhileOpen.test.ts` (13) — c" was pinned and moved to the top; "d" arrived after the list opened; "b" is gone.
 - `useOrderWhileOpen.ts` (47) — Sorts `items` into `order` by key. Items missing from `order` follow, in their own order.
   keepOrder L4-17 · withArrivedKeys L18-31 · useOrderWhileOpen L32-46
-- `usePreviewPanelInlineSize.ts` (88) — Ref-callback body for the panel host: measures the row the panel shares.
-  PreviewPanelInlineSize L6-11 · usePreviewPanelInlineSize L20-79 · getPreviewPanelMaxWidth L81-87
+- `usePreviewPanelInlineSize.ts` (106) — Ref-callback body for the panel host: measures the row the panel shares.
+  PreviewPanelInlineSize L7-12 · usePreviewPanelInlineSize L21-97 · getPreviewPanelMaxWidth L99-105
 - `useProactivePanels.ts` (310)
   useProactivePanels L39-309
 - `useProjectGroupUpdate.ts` (188)
@@ -109,14 +109,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   usePullRequestLinking L37-83
 - `useRelativeTimeState.ts` (39)
   RelativeTimeState L11-14 · useRelativeTimeState L16-38
-- `useRemoveClonedProject.ts` (55)
-  useRemoveClonedProject L15-54
+- `useRemoveClonedProject.ts` (63)
+  useRemoveClonedProject L16-62
 - `useRemoveProjectMembers.ts` (132)
   useRemoveProjectMembers L27-131
 - `useResizableWidth.browser.test.tsx` (48)
   Panel L8-47
-- `useResizableWidth.ts` (104) — Null while no width is saved, so an unsaved width survives a responsive default changing.
-  RESIZABLE_WIDTH_PROPERTY L12 · UseResizableWidthOptions L14-20 · ResizableWidthHandlers L22-31 · useResizableWidth L32-103
+- `useResizableWidth.ts` (128) — Null while no width is saved, so an unsaved width survives a responsive default changing.
+  RESIZABLE_WIDTH_PROPERTY L17 · UseResizableWidthOptions L19-27 · ResizableWidthHandlers L29-38 · useResizableWidth L39-127
 - `useResizeDrag.ts` (147) — The first `resize` argument is clamped; the second retains pointer intent.
   ResizeBounds L4-7 · ResizeSession L9-18 · clampToBounds L20-22 · ActiveDrag L24-35 · createResizeDrag L37-138 · useResizeDrag L139-146
 - `useResizeImageAttachments.ts` (22)
@@ -162,8 +162,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Theme L29 · ThemeSnapshot L30-37 · DesktopThemeBridge L39 · readThemeHalves L52-56 · readThemeHalvesRaw L57-60 · readStoredThemeHalves L62-72 · readStoredThemeHalvesRaw L73-88 · themeHalvesSignature L90-92 · ThemeStorageError L97-109 · DesktopThemeSyncError L113-123 · emitChange L133-135 · getSystemDark L137-143 · readStoredFollowSystem L145-157 · isThemePreferenceMode L159-161 · readAppearanceModePreference L163-178 · writeAppearanceModePreference L180-191 · readThemePreference L193-209 · writeThemePreference L211-223 · getStored L225-248 · ensureThemeColorMetaTag L250-261 · normalizeThemeColor L263-275 · resolveBrowserChromeSurface L277-283 · syncBrowserChromeTheme L285-310 · applyTheme L312-341 · syncDesktopThemePreference L343-355 · syncDesktopTheme L357-405 · getSnapshot L407-412 · readSnapshot L413-443 · getServerSnapshot L445-447 · handleSystemAppearanceChange L449-452 · +12 more
 - `useThreadActionMenu.test.ts` (262)
   deferred L9-15 · recordEffect L30-170
-- `useThreadActionMenu.ts` (476)
-  failureToast L69-77 · useThreadActionMenu L79-475
+- `useThreadActionMenu.ts` (484)
+  failureToast L70-78 · newThreadOnBranch L80-97 · useThreadActionMenu L99-483
 - `useThreadActions.permissions.test.ts` (704)
   seedThreadPanelState L244-249 · threadPanelStatePresence L251-259 · ThreadActions L276 · archivedShell L314-703
 - `useThreadActions.ts` (1415)

@@ -8,57 +8,59 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/vcs/
 - `CheckoutCloner.ts` (82)
   CheckoutCloneError L9-26 · CheckoutCloner L27-31 · layer L35-81
-- `GitVcsDriver.test.ts` (3351) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's symlink cannot make a Windows junction.
+- `GitVcsDriver.test.ts` (3526) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's symlink cannot make a Windows junction.
   GitContractError L54-246 · CaptureIndexChange L248-262
-- `GitVcsDriver.ts` (4469)
-  ExecuteGitInput L81-102 · ExecuteGitResult L104-110 · GitNothingToCommitError L112-123 · GitStatusDetails L125-140 · GitLocalStatusOptions L142-149 · GitRemoteStatusDetails L151-162 · GitPreparedCommitContext L164-167 · ExecuteGitProgress L169-180 · CreateWorktreeProgress L182-204 · CreateWorktreeOptions L206-220 · GitCommitProgress L222-233 · GitCommitOptions L235-245 · GitDeleteLocalBranchInput L247-251 · GitPushResult L253-260 · GitPushTarget L262-267 · GitRangeContext L269-273 · GitRenameBranchInput L275-280 · GitRenameBranchResult L282-284 · GitFetchRefInput L286-291 · GitResolveCommitInput L293-296 · GitResolveCommitResult L298-300 · GitRefreshCheckedOutBranchInput L302-309 · GitRefreshCheckedOutBranchResult L311-315 · GitEnsureRemoteInput L317-321 · GitFetchRemoteBranchInput L323-328 · GitFetchRemoteTrackingBranchInput L330-334 · GitFetchRemoteInput L336-340 · GitRemoteExistsInput L342-345 · GitRemoteBranchExistsInput L347-349 · GitResolveRemoteTrackingCommitInput L351-355 · +24 more
-- `GitVcsDriverCore.test.ts` (12934) — large file, probably generated
-- `GitVcsDriverCore.ts` (12894) — large file, probably generated
+- `GitVcsDriver.ts` (5096) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's file info has no change time.
+  ExecuteGitInput L83-105 · ExecuteGitResult L107-113 · GitNothingToCommitError L115-126 · GitStatusDetails L128-143 · GitLocalStatusOptions L145-152 · GitRemoteStatusDetails L154-165 · GitPreparedCommitContext L167-170 · ExecuteGitProgress L172-183 · CreateWorktreeProgress L185-207 · CreateWorktreeOptions L209-223 · GitCommitProgress L225-236 · GitCommitOptions L238-248 · GitDeleteLocalBranchInput L250-254 · GitPushResult L256-263 · GitPushTarget L265-270 · GitRangeContext L272-276 · GitRenameBranchInput L278-283 · GitRenameBranchResult L285-287 · GitFetchRefInput L289-294 · GitResolveCommitInput L296-299 · GitResolveCommitResult L301-303 · GitRefreshCheckedOutBranchInput L305-312 · GitRefreshCheckedOutBranchResult L314-318 · GitEnsureRemoteInput L320-324 · GitFetchRemoteBranchInput L326-331 · GitFetchRemoteTrackingBranchInput L333-337 · GitFetchRemoteInput L339-343 · GitRemoteExistsInput L345-348 · GitRemoteBranchExistsInput L350-352 · GitResolveRemoteTrackingCommitInput L354-358 · +25 more
+- `GitVcsDriverCore.test.ts` (13278) — large file, probably generated
+- `GitVcsDriverCore.ts` (13354) — large file, probably generated
 - `VcsAutomaticFetchInterval.ts` (27)
   VcsAutomaticFetchInterval L10-13 · layer L15-26
-- `VcsDriver.ts` (204)
-  CHECKPOINT_REFS_PREFIX L15 · VcsCaptureCheckpointInput L17-33 · VcsCheckpointRange L34-46 · VcsCaptureHeadCheckpointInput L48-58 · VcsPrepareRestoreInput L60-67 · VcsPreparedRestore L68-70 · VcsRestoreCheckpointInput L72-82 · CHECKPOINT_DIFF_MAX_OUTPUT_BYTES L84 · VcsDiffCheckpointsInput L86-101 · VcsListAuthoredPathsInput L103-109 · VcsDeleteCheckpointRefsInput L111-114 · VcsCheckpointOps L116-180 · VcsDriver L182-203
+- `VcsDriver.ts` (214)
+  CHECKPOINT_REFS_PREFIX L15 · VcsCaptureCheckpointInput L17-33 · VcsCheckpointRange L34-46 · VcsCaptureHeadCheckpointInput L48-58 · VcsPrepareRestoreInput L60-67 · VcsPreparedRestore L68-70 · VcsRestoreCheckpointInput L72-82 · CHECKPOINT_DIFF_MAX_OUTPUT_BYTES L84 · VcsDiffCheckpointsInput L86-101 · VcsListAuthoredPathsInput L103-109 · VcsDeleteCheckpointRefsInput L111-114 · VcsCheckpointOps L116-190 · VcsDriver L192-213
 - `VcsDriverRegistry.test.ts` (99)
-- `VcsDriverRegistry.ts` (243)
-  VcsDriverResolveInput L25-28 · VcsDriverHandle L30-34 · VcsDriverRegistry L36-45 · normalizeDetectionKind L47-49 · detectionCacheKey L51-53 · parseDetectionCacheKey L55-64 · layer L240-242
+- `VcsDriverRegistry.ts` (249)
+  VcsDriverResolveInput L25-28 · VcsDriverHandle L30-34 · VcsDriverRegistry L36-45 · normalizeDetectionKind L47-49 · detectionCacheKey L51-53 · parseDetectionCacheKey L55-64 · layer L246-248
 - `VcsProcess.test.ts` (596)
 - `VcsProcess.ts` (535)
   VcsProcessInput L30-49 · VcsProcessOutput L51-59 · VcsProcess L61-66 · Background L79-83 · BackgroundGitWork L84-88 · CheckpointPreparation L89-93 · GIT_INDEX_LOCKED_DETAIL L94-95 · CHECKPOINT_CAPTURE_OPERATION L97 · WORKSPACE_GIT_HARDENED_CONFIG_ARGS L99-106 · gitConfigEnv L178-188 · explicitBareRepositoryEnv L189-193 · serverGitConfigEnv L203-209 · ceilingDirectoriesEnv L210-221 · unsetInheritedRepositoryEnv L236-248 · make L297-532 · layer L534
-- `VcsProjectConfig.ts` (158)
-  ProjectVcsConfigFile L23 · VcsProjectConfigResolveInput L25-28 · VcsProjectConfigError L30-42 · VcsProjectConfig L44-51 · configuredKind L53-55 · make L68-155 · layer L157
+- `VcsProjectConfig.ts` (153)
+  ProjectVcsConfigFile L23 · VcsProjectConfigResolveInput L25-28 · VcsProjectConfigError L30-42 · VcsProjectConfig L44-51 · configuredKind L53-55 · make L68-150 · layer L152
 - `VcsProvisioningService.ts` (56)
   VcsProvisioningService L13-18 · resolveRequestedKind L20-38 · make L39-53 · layer L55
-- `VcsStatusBroadcaster.test.ts` (2309)
-  makeTestWorkflowService L80-127 · makeTestGitManager L129-156 · layerTestFor L158-329 · layerBackgroundPolicy L331-2117
+- `VcsStatusBroadcaster.test.ts` (2312)
+  makeTestWorkflowService L80-130 · makeTestGitManager L132-159 · layerTestFor L161-332 · layerBackgroundPolicy L334-2120
 - `VcsStatusBroadcaster.ts` (1805) — oxlint-disable-next-line effecttsgo/node-builtin-import -- A synchronous digest of the ref snapshot already in
   boundedDiagnosticValue L62-64 · diagnosticValueTag L66-83 · diagnosticFailureOperation L85-99 · addUniqueDiagnosticValue L101-109 · remoteRefreshFailureDiagnostics L111-143 · VcsStatusChange L145-149 · PendingChanges L153-161 · CachedValue L205-208 · CachedRemoteStatus L210-212 · CachedLocalStatus L214-216 · CachedVcsStatus L218-221 · ActiveHeadWatcher L223-230 · CheckedOutRemoteReads L231-234 · ActiveRemotePoller L236-240 · VcsAutoPullPolicy L242-246 · layerAutoPullPolicy L248-265 · remoteRefreshFailureDelay L267-279 · VcsStatusBroadcaster L281-316 · fingerprintStatusPart L318-320 · workingTreeFilesDigest L322-332 · projectLocalStatusForSubscriber L335-355 · projectStatusEventForSubscriber L357-376 · make L385-1802 · layer L1804
 - `binaryFormatDiff.test.ts` (100)
 - `binaryFormatDiff.ts` (75)
   isBinaryFormat L23-25 · collapseBinaryFormatPatches L31-74
-- `checkpointCaptureIndex.ts` (859)
-  StaleCaptureIndex L45-50 · scopeDirectoryPrefix L59 · storeRoot L61-64 · removeForScopes L65-87 · lastConfigValue L88-101 · gitBool L102-107 · make L118-858
+- `checkpointCaptureIndex.ts` (870)
+  StaleCaptureIndex L45-50 · scopeDirectoryPrefix L60 · storeRoot L62-65 · removeForScopes L66-88 · lastConfigValue L89-102 · gitBool L103-108 · make L119-869
 - `checkpointTargetedRestore.ts` (104) — Above this, one full restore costs less than handling paths one by one.
   TargetedRestore L7-17 · parseCleanDryRunDirs L18-32 · planTargetedRestore L62-103
 - `gitIndexLock.ts` (49) — oxlint-disable effecttsgo/node-builtin-import -- Telling a lock from its replacement needs a full-width file i
   GitIndexLockReleaseError L8-15 · indexLockIdentity L19-25 · releaseIndexLock L26-48
 - `gitIndexRefreshCopy.ts` (30) — A copy keeps the mtime of the index it was made from, so only its name can tell its age.
   indexRefreshCopyPath L7-13 · indexRefreshCreatedAt L14-19 · removeIndexRefreshCopy L20-29
-- `gitIndexStat.test.ts` (254) — oxlint-disable effecttsgo/node-builtin-import -- Fixtures drive git and cp directly and read raw stat data.
-- `gitIndexStat.ts` (465) — oxlint-disable effecttsgo/node-builtin-import -- Pure helpers; the index checksum is SHA-1 over bytes.
-  IN_PROCESS_INDEX_MAX_BYTES L5-6 · IN_PROCESS_INDEX_DIFF_MAX_BYTES L7-9 · IndexEntryStat L10-21 · ParsedIndex L23-26 · parseIndex L53-56 · IndexMetadata L58-68 · inspectIndex L69-77 · indexHasAdditionalEntries L78-214 · IndexCursor L216-229 · openIndex L231-256 · advanceIndexEntry L258-286 · validateIndexExtensions L288-303 · compareByteRange L305-321 · startsWithByteRange L323-334 · scanIndex L336-356 · kindForMode L358-376 · restatIndex L377-426 · indexEntryStat L432-464
-- `gitNulFiles.ts` (10) — `> NUL` in a POSIX shell creates a real file on Windows that Git can neither open nor remove,
-  EXCLUDE_NUL_FILES L6 · isNulFileFailure L8-9
+- `gitIndexStat.test.ts` (262) — oxlint-disable effecttsgo/node-builtin-import -- Fixtures drive git and cp directly and read raw stat data.
+- `gitIndexStat.ts` (476) — oxlint-disable effecttsgo/node-builtin-import -- Pure helpers; the index checksum is SHA-1 over bytes.
+  IN_PROCESS_INDEX_MAX_BYTES L5-6 · IN_PROCESS_INDEX_DIFF_MAX_BYTES L7-9 · IndexEntryStat L10-21 · ParsedIndex L23-26 · parseIndex L53-56 · IndexMetadata L58-68 · inspectIndex L69-77 · indexHasAdditionalEntries L78-215 · IndexCursor L217-230 · openIndex L232-257 · advanceIndexEntry L259-287 · validateIndexExtensions L289-304 · compareByteRange L306-324 · foldAsciiByte L325-327 · startsWithByteRange L329-345 · scanIndex L347-367 · kindForMode L369-387 · restatIndex L388-437 · indexEntryStat L443-475
+- `gitNulFiles.ts` (15) — `> NUL` in a POSIX shell creates a real file on Windows that Git can neither open nor remove,
+  EXCLUDE_NUL_FILES L8 · isNulFile L10-11 · isNulFileFailure L13-14
 - `gitRefs.ts` (11) — `--short` and `--abbrev-ref` print `heads/<name>` when a tag shares the branch's name, so
   branchNameFromHeadRef L5-10
 - `removeEmptyDirectory.ts` (32) — oxlint-disable effecttsgo/node-builtin-import -- Effect's FileSystem has no rmdir.
   RemoveEmptyDirectoryError L7-20 · removeEmptyDirectory L21-31
+- `utf16ReviewDiff.ts` (60)
+  decodeUtf16 L6-18 · equalIgnoringGitWhitespace L19-21 · utf16ReviewDiff L23-59
 - `worktreeCheckoutCache.test.ts` (399) — oxlint-disable effecttsgo/node-builtin-import -- Fixtures drive git and cp directly and read raw stat data.
 - `worktreeCheckoutCache.ts` (983) — oxlint-disable effecttsgo/node-builtin-import -- Git index stat data needs bigint lstat, which FileSystem lack
   runPostCheckoutHook L55-81 · namesFilter L85-93 · parentDirectories L94-105 · WorktreeCheckoutCacheError L107-114 · CacheEntry L116-123 · StagedCheckout L124-133 · PreparedCheckout L134-140 · makeWorktreeCheckoutCache L141-982
-- `worktreeContentsWorker.ts` (298) — oxlint-disable effecttsgo/node-builtin-import -- isolated CLI worker; no server runtime is loaded here.
-  refuseMountPoints L11-31 · refuseProtected L32-42 · removeWorktreeContents L43-160 · removeRebuildableFolders L161-297
-- `worktreeRemoval.ts` (456)
-  REMOVAL_MARK L24-25 · WORKTREE_REMOVE_TIMEOUT_MS L26-28 · PAUSED_OPERATION_STATES L29-44 · isLinkedWorktree L66-77 · linkedAdminDir L78-93 · undoStoppedRemoval L122-154 · RebuildableFoldersRemovalError L191-200 · removeWorktreeRebuildableFolders L201-221 · removeLinkedWorktree L222-455
+- `worktreeContentsWorker.ts` (343) — oxlint-disable effecttsgo/node-builtin-import -- isolated CLI worker; no server runtime is loaded here.
+  refuseMountPoints L11-31 · refuseProtected L32-38 · deleteTree L52-81 · removeWorktreeContents L82-208 · removeRebuildableFolders L209-342
+- `worktreeRemoval.ts` (461)
+  REMOVAL_MARK L24-25 · WORKTREE_REMOVE_TIMEOUT_MS L26-28 · PAUSED_OPERATION_STATES L29-44 · isLinkedWorktree L66-77 · linkedAdminDir L78-93 · undoStoppedRemoval L127-159 · RebuildableFoldersRemovalError L196-205 · removeWorktreeRebuildableFolders L206-226 · removeLinkedWorktree L227-460
 
 ## apps/server/src/vcs/testing/
 - `GitVcsDriverCore.fixture.sh` (8)

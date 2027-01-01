@@ -87,6 +87,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `encoder.h` (308) — @file encoder.h
 - `event.h` (231) — @file event.h
 
+## native/mac-modifier-pair/
+- `main.c` (286)
+- `test.c` (60)
+
 ## native/resource-monitor/
 - `build.rs` (9)
   main L1-8

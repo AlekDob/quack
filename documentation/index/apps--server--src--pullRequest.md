@@ -14,8 +14,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PullRequestReviewGuideService.test.ts` (602)
 - `PullRequestReviewGuideService.ts` (627)
   PullRequestReviewGuideService L64-77 · layer L626
-- `PullRequestService.test.ts` (4577)
-  project L43-76 · changeRequest L78-96 · hostedChangeRequest L98-211 · unusable L213-220 · makeService L243-390 · batchedChangeRequest L392-2744
+- `PullRequestService.test.ts` (4584)
+  project L43-76 · changeRequest L78-96 · hostedChangeRequest L98-211 · unusable L213-220 · makeService L243-397 · batchedChangeRequest L399-2751
 - `PullRequestService.ts` (5434)
   PullRequestMergeEvent L124-126 · PullRequestReading L128-131 · supersedesReading L133-140 · PullRequestError L188 · CredentialRef L197 · PullRequestService L199-391 · SupportedProject L424-439 · IndexedProjectRepo L441-446 · WorkspaceProjects L448-462 · RepositoryBatch L468-476 · ListCursor L478-480 · parseListCursor L485-495 · listCursorKey L497-499 · splitRepositoryKey L501-505 · azureLegacyHost L507-513 · nextListCursor L514-532 · listCursorAt L534-547 · isProviderUnusable L549-551 · UnavailableRequirementOf L553-555 · unavailableRequirement L557-567 · repositoryReadError L569-582 · providerDetail L584-595 · mayHaveWritten L596-601 · toPullRequestErrorWith L619-639 · withRateLimitBackoff L641-862 · rankFilterOptions L876-918 · httpRemoteHost L924-935 · isHeadSha L936-941 · layer L5433
 - `PullRequestWatchService.test.ts` (464)

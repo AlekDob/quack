@@ -14,22 +14,22 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `testing.ts` (7)
 
 ## packages/provider-opencode/src/server/
-- `OpenCodeRuntime.cliParsers.test.ts` (59)
+- `OpenCodeRuntime.cliParsers.test.ts` (61)
 - `OpenCodeRuntime.environment.test.ts` (71)
 - `OpenCodeRuntime.inventory.test.ts` (71)
 - `OpenCodeRuntime.permissions.test.ts` (18) — OpenCode 1.x keeps an "always" reply for every session of the project.
-- `OpenCodeRuntime.ts` (952)
-  resolveOpenCodeConfigContent L62-71 · resolveOpenCodeServerPassword L73-90 · OpenCodeServerProcess L97-103 · OpenCodeServerConnection L105-111 · OpenCodeStartupFailureReason L115 · OpenCodeRuntimeError L117-127 · classifyStartupExit L128-130 · isOpenCodeRuntimeError L132-133 · encodeJsonStringForDiagnostics L135-138 · openCodeRuntimeErrorDetail L140-161 · runOpenCodeSdk L163-171 · OpenCodeCommandResult L210-214 · OpenCodeInventory L216-221 · OpenCodeSlashCommand L223 · loadOpenCodeCommands L225-239 · loadOpenCodeProviderCatalog L263-269 · ParsedOpenCodeModelSlug L271-274 · OpenCodeCatalogModel L276-282 · OpenCodeVariantCache L284-286 · readOpenCodeCatalogModel L287-316 · resolveOpenCodeVariant L318-329 · OpenCodeSkill L331-335 · OpenCodeRuntime L337-379 · parseServerUrlFromOutput L381-388 · parseOpenCodeModelSlug L390-407 · openCodeVariant L409-412 · openCodeQuestionId L414-425 · isOpenCodeNativeFilePart L429-442 · toOpenCodeFileParts L444-488 · toOpenCodePermissionReply L490-505 · +3 more
+- `OpenCodeRuntime.ts` (947)
+  resolveOpenCodeConfigContent L63-72 · resolveOpenCodeServerPassword L74-91 · OpenCodeServerProcess L98-104 · OpenCodeServerConnection L106-112 · OpenCodeStartupFailureReason L116 · OpenCodeRuntimeError L118-128 · classifyStartupExit L129-131 · isOpenCodeRuntimeError L133-134 · encodeJsonStringForDiagnostics L136-139 · openCodeRuntimeErrorDetail L141-162 · runOpenCodeSdk L164-172 · OpenCodeCommandResult L211-215 · OpenCodeInventory L217-222 · OpenCodeSlashCommand L224 · loadOpenCodeCommands L226-240 · loadOpenCodeProviderCatalog L264-270 · ParsedOpenCodeModelSlug L272-275 · OpenCodeCatalogModel L277-283 · OpenCodeVariantCache L285-287 · readOpenCodeCatalogModel L288-317 · resolveOpenCodeVariant L319-330 · OpenCodeSkill L332-336 · OpenCodeRuntime L338-380 · parseServerUrlFromOutput L382-389 · parseOpenCodeModelSlug L391-408 · openCodeVariant L410-413 · openCodeQuestionId L415-426 · isOpenCodeNativeFilePart L429-439 · toOpenCodeFileParts L441-483 · toOpenCodePermissionReply L485-500 · +3 more
 - `OpenCodeServerLedger.test.ts` (243) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real shell process group and reads its stdout lines 
 - `OpenCodeServerLedger.ts` (322)
   ProcessIdentity L16 · OpenCodeServerEntry L29 · OpenCodeServerLedger L34-43 · ObservedProcess L50-58 · make L97-302 · layer L304-312 · layerTest L314-321
 - `OpenCodeServerOwner.test.ts` (266)
 - `OpenCodeServerOwner.ts` (259)
   OpenCodeServerOwnerState L13-26 · OpenCodeServerOwner L28-41 · make L43-251 · layer L252-258
-- `adapter.test.ts` (3600) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Exercise HTTP authentication with the real SDK.
+- `adapter.test.ts` (3611) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Exercise HTTP authentication with the real SDK.
   asyncEventStream L89-123 · Policy L125 · Rules L126
 - `adapter.ts` (5784)
-  OPENCODE_PROVIDER L109 · OPENCODE_DEFAULT_INSTANCE_ID L110 · OPENCODE_SDK_PROTOCOL L111 · TerminalTurnStatus L136-139 · OpenCodeRetryStatus L141-144 · ActiveOpenCodeRetry L146-150 · OpenCodeStepUsage L196-199 · OpenCodeTurnTokenUsageAccumulator L201-214 · makeOpenCodeTurnTokenUsageAccumulator L216-231 · accumulateOpenCodeStepUsage L233-247 · openCodeContextUsage L248-270 · OpenCodeCompactionConfig L274-279 · openCodeAutoCompactThreshold L280-292 · OpenCodeMessageWithParts L294-297 · openCodeForkContent L311-335 · openCodeCompactionCutIndex L336-340 · openCodeCopySummary L354-377 · renderOpenCodeCompactionTail L378-418 · OpenCodeTextPart L437-439 · ActiveOpenCodeTurn L446-489 · OpenCodeAdmissionSignal L491-496 · OpenCodeAdmissionAction L497 · advanceOpenCodePromptAdmission L499-523 · cancelOpenCodePromptAdmission L525-531 · OpenCodeSubagentContext L554-571 · OpenCodeWake L572-579 · OpenCodeThreadState L581-601 · OpenCodeRequestOwner L603-607 · topLevelRequestOwner L609-617 · PendingOpenCodeRequest L619-632 · +39 more
+  OPENCODE_PROVIDER L109 · OPENCODE_DEFAULT_INSTANCE_ID L110 · OPENCODE_SDK_PROTOCOL L111 · TerminalTurnStatus L136-139 · OpenCodeRetryStatus L141-144 · ActiveOpenCodeRetry L146-150 · OpenCodeStepUsage L196-199 · OpenCodeTurnTokenUsageAccumulator L201-214 · makeOpenCodeTurnTokenUsageAccumulator L216-231 · accumulateOpenCodeStepUsage L233-249 · openCodeContextUsage L250-272 · OpenCodeCompactionConfig L276-281 · openCodeAutoCompactThreshold L282-294 · OpenCodeMessageWithParts L296-299 · openCodeForkContent L313-337 · openCodeCompactionCutIndex L338-342 · openCodeCopySummary L356-379 · renderOpenCodeCompactionTail L380-420 · OpenCodeTextPart L439-441 · ActiveOpenCodeTurn L448-491 · OpenCodeAdmissionSignal L493-498 · OpenCodeAdmissionAction L499 · advanceOpenCodePromptAdmission L501-525 · cancelOpenCodePromptAdmission L527-533 · OpenCodeSubagentContext L556-573 · OpenCodeWake L574-581 · OpenCodeThreadState L583-603 · OpenCodeRequestOwner L605-609 · topLevelRequestOwner L611-619 · PendingOpenCodeRequest L621-634 · +39 more
 - `appNotes.ts` (25) — The text of each note a session's history holds, by key.
   AppNotes L3-5 · DeliveredAppNotes L6 · unseenAppNotes L8-11 · recordAppNotes L13-17 · appNotesText L18-24
 - `capabilities.ts` (193) — OpenCode has no turn object; correlate by initiating user message and settle on session idle.
@@ -80,13 +80,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `OpenCode2Service.test.ts` (97)
 - `OpenCode2Service.ts` (119)
   isRegisteredService L19-41 · replaceOutdatedService L42-118
-- `adapter.ts` (7639) — large file, probably generated
+- `adapter.ts` (7779) — large file, probably generated
 - `promptImages.ts` (67) — OpenCode names the refused image only in this message.
   PromptImage L9-14 · promptImageFiles L17-20 · withLeftOutImages L22-36 · promptWithoutDamagedImages L37-66
-- `textGeneration.ts` (258) — Generate endpoints return 403 on the free tier; use and remove a temporary prompt session.
-  Outcome L26-28 · make L232-257
+- `textGeneration.ts` (291) — Generate endpoints return 403 on the free tier; use and remove a temporary prompt session.
+  Outcome L30-32 · make L255-290
 - `usageLimits.ts` (212)
   readServerUsageLimits L72-211
 
 ## packages/provider-opencode/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)

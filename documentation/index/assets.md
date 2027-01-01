@@ -6,5 +6,5 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## assets/
-- `README.md` (66) — Brand icons
-  macOS exports L15-50 · Android launcher artwork L52-65
+- `README.md` (75) — Brand icons
+  macOS exports L15-59 · Android launcher artwork L61-74

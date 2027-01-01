@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/source-control-bitbucket-data-center/src/server/
 - `BitbucketDataCenter.test.ts` (296)
   Sent L22-29 · Reply L30
-- `BitbucketDataCenterApi.ts` (572)
-  NOT_CONFIGURED L48-49 · BitbucketDataCenterError L51-78 · Server L80-84 · BitbucketRequest L86-95 · BitbucketResponse L97-102 · BitbucketPage L104-110 · BitbucketDataCenterApi L112-147 · normalizeBaseUrl L148-155 · sshEndpoint L161-170 · retryAt L178-183 · problemError L185-233 · make L234-569 · layer L571
+- `BitbucketDataCenterApi.ts` (575)
+  NOT_CONFIGURED L49-50 · BitbucketDataCenterError L52-79 · Server L81-85 · BitbucketRequest L87-96 · BitbucketResponse L98-103 · BitbucketPage L105-111 · BitbucketDataCenterApi L113-148 · normalizeBaseUrl L149-156 · sshEndpoint L162-173 · retryAt L181-186 · problemError L188-236 · make L237-572 · layer L574
 - `BitbucketDataCenterPullRequestProvider.ts` (1260)
   ApiError L62 · Target L105-109 · CommitPair L110-113 · RepositoryRead L115-120 · WriteKey L121-134 · commentAnchor L141-152 · make L168-1259
 - `BitbucketDataCenterSourceControlProvider.ts` (547)
@@ -23,11 +23,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-bitbucket-data-center/src/shared/
 - `definition.test.ts` (75)
-- `definition.ts` (262)
-  settings L39-60 · BitbucketDataCenterSettings L61-63 · namesBitbucket L64-67 · httpUrl L69-74 · resolvedWeb L75-81 · changeRequestHost L82-94 · canonicalRepositoryKey L95-105 · parseChangeRequestUrl L107-120 · isOnHost L122-132 · repositoryWebUrl L133-147 · definition L149-261
+- `definition.ts` (263)
+  settings L39-60 · BitbucketDataCenterSettings L61-63 · namesBitbucket L64-67 · httpUrl L69-74 · resolvedWeb L75-81 · changeRequestHost L82-94 · canonicalRepositoryKey L95-105 · parseChangeRequestUrl L107-120 · isOnHost L122-132 · repositoryWebUrl L133-147 · definition L149-262
 - `icon.ts` (2)
 - `repositoryAddress.ts` (86) — A repository as the REST API addresses it. A personal project's key is `~` and the user's slug.
   RepositoryAddress L4-11 · address L18-35 · parseWebPath L36-46 · parseHttpClonePath L47-52 · parseTwoSegmentPath L53-58 · parseRepositoryPath L59-62 · repositoryName L64-65 · canonicalRepositoryName L67-68 · repositoryWebPath L70-75 · httpCloneUrl L76-85
 
 ## packages/source-control-bitbucket-data-center/
-- `vite.config.ts` (19) — Tests borrow the root vite.config.ts; this file configures cached `vp run` tasks.
+- `vite.config.ts` (2)
