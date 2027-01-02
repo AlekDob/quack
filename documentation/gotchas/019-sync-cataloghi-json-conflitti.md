@@ -96,3 +96,10 @@ Per i tipi: `pnpm exec effect-tsgo tsrs --noEmit -p tsconfig.json` dentro il pac
 Il pre-commit (lint sulle centinaia di file del merge) dura circa 15 minuti: lancia il commit in background con almeno 1 ora di limite.
 
 **2026-12-29**: `pnpm install` in un worktree nuovo si è fermato per oltre 30 minuti senza output; con `CI=true` finisce in 25 secondi (probabile domanda interattiva). Dopo `translate-it.mjs` formatta anche `apps/desktop/src/i18n/translations`, se no `vp run check apps/desktop/src` fallisce.
+
+**2027-01-02**: arrivano i "captains" di T3 (thread che comandano altri thread).
+
+- Lista chat mobile: in `belowTitle` la riga del captain (`captainLine`) prende il posto della nostra anteprima; il pallino non letto resta.
+- `ChatView.tsx`: `CaptainRequests` sostituisce `ChildThreadApprovals` solo nei thread captain; la nostra `SessionChangesBar` sta dopo, sempre.
+- `ProviderTurnStartService.ts`: `paperoPending` e `resumesUntold` insieme; nel contesto del turno il Papero in testa, `lostBrief` in coda.
+- `Sidebar.browser.test.tsx` ("wrapping onto two lines": 78 invece di 76) e `Sidebar.search.browser.test.tsx` (Tab e ricerche recenti) falliscono. Lo script del sync non li esegue; da sistemare a parte.

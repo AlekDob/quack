@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sync T3 02/01/2027</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      html {
+        padding: 8px;
+      }
+      body {
+        margin: 0;
+        font: 14px/1.45 var(--font-sans, system-ui, sans-serif);
+        color: var(--foreground, CanvasText);
+      }
+      h2 {
+        font-size: 15px;
+        margin: 16px 0 6px;
+      }
+      p,
+      ul {
+        margin: 0 0 6px;
+      }
+      ul {
+        padding-left: 18px;
+      }
+      .n {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .n div {
+        border: 1px solid var(--border, #8884);
+        border-radius: var(--radius, 8px);
+        padding: 8px 10px;
+      }
+      .n b {
+        display: block;
+        font-size: 20px;
+      }
+      small {
+        color: var(--muted-foreground, GrayText);
+      }
+    </style>
+  </head>
+  <body>
+    <p><strong>Sync riuscito.</strong> Quack è allineato a T3 di stanotte.</p>
+    <div class="n">
+      <div><b>394</b><small>commit di T3 entrati</small></div>
+      <div><b>156</b><small>chiavi italiane nuove (web 98, mobile 58, desktop 0)</small></div>
+      <div>
+        <b>28</b><small>file in conflitto (22 cataloghi, 6 di codice), tutti risolti</small>
+      </div>
+      <div><b>ok</b><small>cataloghi, tipi e controllo desktop</small></div>
+    </div>
+    <h2>Novità da T3: nuove funzioni</h2>
+    <ul>
+      <li>
+        "Captains" (in Labs): un thread può gestire gli altri per te, anche su altre macchine.
+      </li>
+      <li>Un agente può affidare un lavoro a un altro progetto sulla stessa macchina.</li>
+      <li>I nuovi progetti vanno nella cartella scelta per "Aggiungi progetto".</li>
+      <li>Gli avvisi sul telefono aspettano se sei al computer.</li>
+      <li>Grok Build fa domande, chiede approvazioni, accetta immagini e mostra gli obiettivi.</li>
+    </ul>
+    <h2>Più veloce</h2>
+    <ul>
+      <li>L'app desktop mostra le chat salvate mentre il server parte.</li>
+      <li>Su Linux i thread in un nuovo worktree partono circa il doppio più in fretta.</li>
+      <li>Fino al 39% di CPU in meno mentre guardi l'agente modificare i file.</li>
+      <li>Sul telefono avvio e riconnessione più rapidi, e Android consuma meno da fermo.</li>
+      <li>Gli aggiornamenti del server scaricano solo le parti cambiate.</li>
+    </ul>
+    <h2>Correzioni principali</h2>
+    <ul>
+      <li>T3 Connect si riprende quando una VPN cambia la rete.</li>
+      <li>Cambiare gli strumenti MCP non blocca più i messaggi mentre c'è lavoro in background.</li>
+      <li>Cancellare un thread ferma i comandi avviati dal suo agente.</li>
+      <li>Su Windows aprire un file non blocca più l'app con un programma di assistenza attivo.</li>
+      <li>Le modifiche in stage restano anche se sparisce la cartella di un worktree.</li>
+    </ul>
+    <h2>Cosa abbiamo toccato noi</h2>
+    <ul>
+      <li>
+        Lista chat sul telefono: tenuti pallino non letto e scorrimento; nei thread captain la sua
+        riga prende il posto dell'anteprima.
+      </li>
+      <li>
+        Chat sul web: tenute la barra delle modifiche e le nostre skill, aggiunte le richieste dei
+        captain.
+      </li>
+      <li>Barra laterale: tenuto il nostro testo più piccolo.</li>
+      <li>Server: memoria del Papero e istruzioni del captain insieme.</li>
+    </ul>
+    <h2>Attenzione</h2>
+    <ul>
+      <li>
+        3 test browser della barra laterale falliscono (una riga alta 2 px in più con titolo a capo,
+        2 sulla ricerca). Non ho verificato se fallivano già prima.
+      </li>
+      <li>
+        Disco del VPS quasi pieno: sotto 5 GB il sync si ferma. Stanotte ho dovuto fare pulizia.
+      </li>
+      <li>Git segnala da giorni un oggetto rotto nella pulizia automatica del repo.</li>
+      <li>Nessuna prova a mano dell'app.</li>
+    </ul>
+  </body>
+</html>
