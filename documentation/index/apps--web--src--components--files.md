@@ -18,14 +18,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   BinaryFilePreview L8-26
 - `BinaryViewer.tsx` (543) — oxlint-disable react/no-array-index-key -- Read-only cells retain their database row and column positions.
   Archive L44 · Database L45 · Rows L46 · ArchiveFile L75-114 · BinaryViewer L116-542
-- `BrowserDocumentFrame.browser.test.tsx` (759)
+- `BrowserDocumentFrame.browser.test.tsx` (774)
 - `BrowserDocumentFrame.tsx` (704)
   isPdfPreviewFile L102 · PdfDocument L107-133 · PdfDocumentRevision L134-182 · BrowserDocumentFrame L183-230 · FileDocumentRevision L232-235 · FileDocumentFrames L237-242 · postMessageFrom L261-280 · FileDocument L281-374 · HtmlRenderDocument L375-703
 - `ChunkedMarkdown.test.ts` (169)
 - `ChunkedMarkdown.tsx` (439)
   renderedMarkdownText L34-120 · findScopedFragmentTarget L128-141 · copyEnclosedMarkdown L142-199 · useSelectedRowIndices L200-239 · ChunkedMarkdown L240-438
-- `DocumentPages.tsx` (201)
-  sanitizeDocumentHtml L12-99 · documentColors L101-109 · DocumentPages L111-200
+- `DocumentPages.tsx` (202)
+  sanitizeDocumentHtml L12-100 · documentColors L102-110 · DocumentPages L112-201
 - `EpubMediaDialog.tsx` (87)
   attachVideo L7-9 · EpubMediaDialog L11-86
 - `EpubNarration.tsx` (157)
@@ -48,11 +48,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FilePasswordPrompt L7-46
 - `FilePreviewDialog.tsx` (268)
   Opener L48-51 · readOpener L53-61 · refocusOpener L62-76 · passFindToCode L77-95 · openFileLinkFromChat L96-118 · settleDialogFileReveal L120-157 · FilePreviewDialogHost L159-267
-- `FilePreviewPanel.browser.test.tsx` (1762)
-  setup L227-253 · markdownPreview L255-267 · filePreview L269-296 · documentPreview L298-307 · deepActiveElement L309-313 · selectSourceLines L315-1761
-- `FilePreviewPanel.test.ts` (2666) — oxlint-disable-next-line effecttsgo/node-builtin-import -- reads one binary test fixture.
-- `FilePreviewPanel.tsx` (2850)
-  FilePreviewPanelProps L194-225 · FilePostRender L234-238 · WorkspaceImagePreview L240-306 · HtmlPreviewFrame L308-315 · withRefreshRevision L343-351 · WorkspaceBrowserPreview L353-466 · WorkspaceFileSaveAction L468-509 · WorkspaceVideoPreview L511-566 · WorkspaceAudioPreview L568-619 · WorkspaceDocumentPreview L621-689 · KeptWorkspaceDocument L690-725 · resolveRevealLine L726-742 · updateFileLinkReveal L744-757 · ReadingPosition L766-771 · readingPosition L773-785 · FileRevealState L787-800 · useFileLineReveal L807-1146 · FileEditor L1155 · editableFileContents L1157-1168 · WorkspaceSourcePreview L1170-1178 · EditableFileSurfaceProps L1180-1193 · FileSelectionOverride L1195-1198 · EditableFileSurface L1200-1643 · RenderedMarkdownSurface L1645-1693 · renderedToggleLabel L1695-1706 · initialExplorerOpen L1708-1715 · FilePreviewPanel L1717-1731 · FilePreviewPanelContent L1733-2668 · largeFileResource L2669-2689 · LargeFileActions L2690-2744 · +1 more
+- `FilePreviewPanel.browser.test.tsx` (1779)
+  setup L227-253 · markdownPreview L255-267 · filePreview L269-296 · documentPreview L298-307 · deepActiveElement L309-313 · selectSourceLines L315-948
+- `FilePreviewPanel.test.ts` (2683) — oxlint-disable-next-line effecttsgo/node-builtin-import -- reads one binary test fixture.
+- `FilePreviewPanel.tsx` (2886)
+  FilePreviewPanelProps L194-225 · FilePostRender L234-238 · WorkspaceImagePreview L240-306 · HtmlPreviewFrame L308-315 · withRefreshRevision L343-351 · WorkspaceBrowserPreview L353-469 · WorkspaceFileSaveAction L471-512 · WorkspaceVideoPreview L514-573 · WorkspaceAudioPreview L575-630 · WorkspaceDocumentPreview L632-700 · KeptWorkspaceDocument L701-736 · resolveRevealLine L737-753 · updateFileLinkReveal L755-768 · ReadingPosition L777-782 · readingPosition L784-796 · FileRevealState L798-818 · useFileLineReveal L825-1180 · FileEditor L1189 · editableFileContents L1191-1202 · WorkspaceSourcePreview L1204-1212 · EditableFileSurfaceProps L1214-1227 · FileSelectionOverride L1229-1232 · EditableFileSurface L1234-1677 · RenderedMarkdownSurface L1679-1727 · renderedToggleLabel L1729-1740 · initialExplorerOpen L1742-1749 · FilePreviewPanel L1751-1765 · FilePreviewPanelContent L1767-2704 · largeFileResource L2705-2725 · LargeFileActions L2726-2780 · +1 more
 - `FileSelectionToolbar.tsx` (294)
   FileLineSelectionRange L26-29 · FileSelectionPlacement L31-34 · ResolvedFileSelection L36-41 · hasNonCollapsedEditorSelection L42-54 · resolveEditorSelectedLineRange L55-81 · resolveVisibleSelectionPlacement L83-99 · resolveMountedLineSelectionPlacement L101-114 · ActiveFileSelection L116-120 · FileSelectionToolbar L122-293
 - `FontFilePreview.tsx` (13)
@@ -131,8 +131,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   normalizeImageMime L199-204 · sniffMediaMime L231-273 · navLabelText L332-336 · labelText L337-434 · navLinkTitles L442-471 · readXmlText L473-482 · readChapter L484-529 · cssUnescape L535-547 · importCondition L548-554 · supportsCondition L556-565 · archiveEntryPath L567-572 · localPath L574-581 · dimensions L583-587 · viewport L589-596 · svgViewport L598-609 · toBase64 L611-617 · openEpub L622-1429
 - `epubSource.ts` (90)
   epubSource L8-32 · prepareEpubDocument L34-55 · expandMathFences L57-89
-- `extendedDocumentPreview.ts` (1546)
-  base64ImageFits L52-69 · htmlImagesFit L70-77 · imageData L78-89 · reserveMarkup L96-99 · boundedMarkup L100-103 · odfListStart L104-109 · odfStyleHidden L118-134 · odfStyleMarks L135-201 · odfFieldHidden L202-211 · OdfSubEnds L212 · odfHtml L213-596 · withoutOdsDrawings L597-608 · withOdsScriptNumbers L609-627 · odsCellText L628-636 · odsColumnRunEnd L637-641 · openDocument L643-846 · notebookText L848-853 · tracebackLines L854-864 · svgFits L865-873 · notebookOutputText L874-918 · openNotebook L919-990 · openRtf L1009-1545
+- `extendedDocumentPreview.ts` (1566)
+  base64ImageFits L52-69 · htmlImagesFit L70-77 · imageData L78-89 · reserveMarkup L96-99 · boundedMarkup L100-103 · odfListStart L104-109 · odfStyleHidden L118-134 · odfStyleMarks L135-206 · odfFieldHidden L207-216 · OdfSubEnds L217 · odfHtml L218-608 · withoutOdsDrawings L609-620 · withOdsScriptNumbers L621-639 · odsCellText L640-648 · odsColumnRunEnd L649-653 · openDocument L655-858 · notebookText L860-865 · tracebackLines L866-876 · svgFits L877-885 · notebookOutputText L886-938 · openNotebook L939-1010 · openRtf L1029-1565
 - `fileCommentAnnotations.ts` (222)
   FileCommentAnnotationEntry L7-13 · FileCommentAnnotationGroup L15-17 · FileCommentLineAnnotation L19 · nextFileCommentId L23-26 · normalizeFileCommentRange L28-36 · formatFileCommentRange L38-46 · TextChange L48 · EditedText L50-53 · LineEdit L55-61 · remapFileCommentAnnotations L68-118 · lineEdits L120-137 · mapRangeThroughEdits L138-187 · restoreFileCommentAnnotations L188-215 · promptFileCommentEntries L216-221
 - `fileContentRevision.ts` (6)

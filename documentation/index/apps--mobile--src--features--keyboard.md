@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/features/keyboard/
-- `CommandPalette.tsx` (899)
-  itemIcon L122-125 · PaletteRow L127-246 · CommandPalette L247-898
+- `CommandPalette.tsx` (900)
+  itemIcon L122-125 · PaletteRow L127-246 · CommandPalette L247-899
 - `HardwareKeyboardCommandProvider.tsx` (234)
   HardwareKeyboardCommandOverlay L53-55 · HardwareKeyboardCommandProvider L57-233
 - `ThreadJumpHintBadge.tsx` (20) — Covers the row's top trailing corner, where the time sits, without moving the row's contents.

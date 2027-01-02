@@ -117,27 +117,27 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Panel L8-47
 - `useResizableWidth.ts` (128) — Null while no width is saved, so an unsaved width survives a responsive default changing.
   RESIZABLE_WIDTH_PROPERTY L17 · UseResizableWidthOptions L19-27 · ResizableWidthHandlers L29-38 · useResizableWidth L39-127
-- `useResizeDrag.ts` (147) — The first `resize` argument is clamped; the second retains pointer intent.
-  ResizeBounds L4-7 · ResizeSession L9-18 · clampToBounds L20-22 · ActiveDrag L24-35 · createResizeDrag L37-138 · useResizeDrag L139-146
+- `useResizeDrag.ts` (154) — The first `resize` argument is clamped; the second retains pointer intent.
+  ResizeBounds L4-7 · ResizeSession L9-19 · clampToBounds L21-23 · ActiveDrag L25-35 · createResizeDrag L37-145 · useResizeDrag L146-153
 - `useResizeImageAttachments.ts` (22)
   DEFAULT_RESIZE_IMAGE_ATTACHMENTS L5 · readResizeImageAttachments L7-13 · useResizeImageAttachments L15-21
 - `useRightPanelSheetLayout.browser.test.tsx` (50)
   Layout L8-49
 - `useRightPanelSheetLayout.ts` (35) — Element fullscreen grows the viewport to the screen. Switching layout then would remount
   readRightPanelSheetLayout L11-16 · getServerSnapshot L18-20 · useRightPanelSheetLayout L22-34
-- `useRightPanelSurfaceClose.browser.test.tsx` (162)
-  setup L76-161
-- `useRightPanelSurfaceClose.ts` (209)
-  useRightPanelSurfaceClose L38-208
+- `useRightPanelSurfaceClose.browser.test.tsx` (163)
+  setup L77-162
+- `useRightPanelSurfaceClose.ts` (219)
+  useRightPanelSurfaceClose L40-218
 - `useScratchProject.test.ts` (43)
   scratchEnvironment L11-17 · actions L19-42
 - `useScratchProject.ts` (107)
   reportScratchFailure L25-34 · ScratchEnvironment L36-38 · createScratchProjectActions L40-93 · useScratchProject L95-106
 - `useSettings.favorites.browser.test.tsx` (324)
   Write L110-114 · FavoriteEditor L119-132 · setup L134-323
-- `useSettings.test.ts` (245)
-- `useSettings.ts` (714)
-  UnifiedSettingsPatch L59 · ClientSettingsHydrationStatus L63 · emitClientSettingsChange L72-76 · emitClientSettingsHydrationChange L78-82 · getClientSettingsSnapshot L84-86 · replaceClientSettingsSnapshot L88-91 · setClientSettingsHydrationStatus L93-99 · subscribeClientSettings L101-107 · getClientSettingsHydratedSnapshot L109-111 · getClientSettingsHydrationStatusSnapshot L113-115 · subscribeClientSettingsHydration L117-123 · hydrateClientSettings L125-172 · refreshClientSettingsFromOtherTab L174-186 · enqueueClientSettingsPersistence L191-198 · persistClientSettingsPatch L200-238 · persistClientSettingsUpdate L239-257 · splitPatch L261-278 · getClientSettings L280-282 · isClientSettingsHydrated L284-288 · ensureClientSettingsHydrated L289-291 · useClientSettingsHydrated L293-299 · useClientSettingsHydrationStatus L301-307 · useClientSettings L313-323 · mergeEnvironmentSettings L325-335 · migrateModelPreferences L361-379 · startModelPreferencesMigration L380-390 · useMergedSettings L392-400 · resolveEnvironmentIdentificationMode L402-413 · useEnvironmentIdentificationMode L415-432 · prepareModelPreferencesPatch L434-442 · +16 more
+- `useSettings.test.ts` (291)
+- `useSettings.ts` (732)
+  UnifiedSettingsPatch L59 · ClientSettingsHydrationStatus L63 · emitClientSettingsChange L77-81 · emitClientSettingsHydrationChange L83-87 · getClientSettingsSnapshot L89-91 · replaceClientSettingsSnapshot L93-96 · setClientSettingsHydrationStatus L98-104 · subscribeClientSettings L106-112 · getClientSettingsHydratedSnapshot L114-116 · getClientSettingsHydrationStatusSnapshot L118-120 · subscribeClientSettingsHydration L122-128 · hydrateClientSettings L130-179 · publishPersistedClientSettings L180-184 · refreshClientSettingsFromOtherTab L186-198 · enqueueClientSettingsPersistence L203-210 · persistClientSettingsPatch L212-255 · persistClientSettingsUpdate L256-274 · splitPatch L278-295 · getClientSettings L297-299 · isClientSettingsHydrated L301-305 · ensureClientSettingsHydrated L306-308 · useClientSettingsHydrated L310-316 · useClientSettingsHydrationStatus L318-324 · useClientSettings L330-340 · mergeEnvironmentSettings L342-352 · migrateModelPreferences L378-396 · startModelPreferencesMigration L397-407 · useMergedSettings L409-417 · resolveEnvironmentIdentificationMode L419-430 · useEnvironmentIdentificationMode L432-449 · +17 more
 - `useShownThreadRouteTarget.browser.test.tsx` (79)
   ShownThread L14-28 · createAppRouter L30-78
 - `useShownThreadRouteTarget.ts` (32)
@@ -160,10 +160,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FakeMediaQueryList L3-12 · loadThemeModuleWithSystemDark L16-68
 - `useTheme.ts` (683)
   Theme L29 · ThemeSnapshot L30-37 · DesktopThemeBridge L39 · readThemeHalves L52-56 · readThemeHalvesRaw L57-60 · readStoredThemeHalves L62-72 · readStoredThemeHalvesRaw L73-88 · themeHalvesSignature L90-92 · ThemeStorageError L97-109 · DesktopThemeSyncError L113-123 · emitChange L133-135 · getSystemDark L137-143 · readStoredFollowSystem L145-157 · isThemePreferenceMode L159-161 · readAppearanceModePreference L163-178 · writeAppearanceModePreference L180-191 · readThemePreference L193-209 · writeThemePreference L211-223 · getStored L225-248 · ensureThemeColorMetaTag L250-261 · normalizeThemeColor L263-275 · resolveBrowserChromeSurface L277-283 · syncBrowserChromeTheme L285-310 · applyTheme L312-341 · syncDesktopThemePreference L343-355 · syncDesktopTheme L357-405 · getSnapshot L407-412 · readSnapshot L413-443 · getServerSnapshot L445-447 · handleSystemAppearanceChange L449-452 · +12 more
-- `useThreadActionMenu.test.ts` (262)
-  deferred L9-15 · recordEffect L30-170
-- `useThreadActionMenu.ts` (484)
-  failureToast L70-78 · newThreadOnBranch L80-97 · useThreadActionMenu L99-483
+- `useThreadActionMenu.test.ts` (265)
+  deferred L9-15 · recordEffect L30-173
+- `useThreadActionMenu.ts` (496)
+  failureToast L72-80 · newThreadOnBranch L82-99 · useThreadActionMenu L101-495
 - `useThreadActions.permissions.test.ts` (704)
   seedThreadPanelState L244-249 · threadPanelStatePresence L251-259 · ThreadActions L276 · archivedShell L314-703
 - `useThreadActions.ts` (1415)

@@ -21,7 +21,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FakeUnit L34-39
 - `agentScope.ts` (961) — oxlint-disable effecttsgo/node-builtin-import -- unit names and RAM size come from the host.
   ownedAgentSlice L37-40 · agentSliceMemoryLimits L49-54 · ScopeState L56-66 · classifyScope L67-88 · parseKeyValues L90-97 · parseCgroupCounter L99-105 · makeWindows L132-161 · isMacApp L173-175 · MacProcessTable L177-179 · parseMacProcessTable L180-190 · macLineage L191-204 · macTreesStartedSince L205-216 · selectMacJobs L217-233 · make L354-955 · layer L957-960
-- `externalLauncher.test.ts` (1806)
+- `externalLauncher.test.ts` (1843)
   MockSpawnResult L31-36 · makeMockDetachedHandle L38-67
 - `externalLauncher.ts` (1483)
   EditorLaunch L55-62 · ProcessLaunch L64-69 · TargetPathAndPosition L71-77 · parseTargetPathAndPosition L141-152 · resolveCommandEditorArgs L154-207 · encodeUtf16LeBase64 L209-217 · escapePowerShellStringLiteral L219-222 · resolveWindowsRoot L224-226 · resolvePowerShellPath L228-230 · resolveWslPowerShellPath L232-236 · shouldUseWindowsHostFromWsl L239-250 · resolveWindowsBrowserLaunch L252-271 · hasGraphicalLinuxSession L273-277 · fileManagerCommandForPlatform L279-297 · wslUncFallbackPath L413-420 · resolveWslFileManagerPath L421-446 · buildBrowserLaunch L448-478 · ExternalLauncher L538-552 · windowsFolderClass L665-671 · buildFileManagerRevealPowerShellSource L672-677 · powerShellFileManagerLaunch L679-690 · normalizeWindowsFileManagerPath L692-694 · KoffiExternalLauncherModule L825 · WindowsRegistryStringResult L827-830 · WindowsNativeProbesService L832-838 · makeWindowsNativeProbes L847-948 · WindowsNativeProbes L955-960 · WindowsFolderHandlers L984 · make L1385-1480 · layer L1482

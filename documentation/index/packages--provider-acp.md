@@ -13,7 +13,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SharedAcpProcess.ts` (567)
   JsonRpcId L26 · Connection L28-35 · Handshake L36-40 · PendingRequest L42-54 · Ownership L56-59 · SharedAcpProcessRequest L491-504 · makeSharedAcpProcesses L505-566
 - `adapter.test.ts` (69)
-- `adapter.ts` (14965) — large file, probably generated
+- `adapter.ts` (15035) — large file, probably generated
 - `capabilities.ts` (98)
   AcpProviderCapabilities L3-97
 - `clientPolicy.test.ts` (489) — oxlint-disable effecttsgo/node-builtin-import -- builds platform-native absolute paths for the policy cases

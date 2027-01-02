@@ -19,23 +19,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useCitationSourceLinkProps L43-61 · saveOffset L62-73 · resolveCommentAnchorRect L74-87 · citationCardClassName L91-92 · CitationCardTitle L94-105 · ResponseCard L106-158 · AssistantCitationEmbed L159-197 · ResponseReplyCard L198-223 · AssistantCitationChip L224-570
 - `AssistantCitationCommentEditor.tsx` (324)
   AssistantCitationCommentEditorHandle L34-41 · AssistantCitationSpeechTarget L43-47 · AssistantCitationCommentEditor L49-323
-- `AssistantCitationSource.tsx` (412)
-  observeAssistantCitationCommentSource L25-104 · AssistantCitationRequest L106-111 · AssistantCitationTarget L112-120 · observeAssistantCitationSource L122-369 · AssistantCitationSource L371-411
+- `AssistantCitationSource.tsx` (414)
+  observeAssistantCitationCommentSource L25-106 · AssistantCitationRequest L108-113 · AssistantCitationTarget L114-122 · observeAssistantCitationSource L124-371 · AssistantCitationSource L373-413
 - `AssistantSelectionMenu.tsx` (85)
   AssistantSelectionMenu L7-84
-- `AssistantSelectionToolbar.tsx` (273)
-  AssistantSelectionToolbar L39-272
+- `AssistantSelectionToolbar.tsx` (280)
+  AssistantSelectionToolbar L39-279
 - `BackgroundWorkDetails.browser.test.tsx` (239)
-- `BackgroundWorkDetails.tsx` (389)
-  BackgroundWorkCommonProps L32-39 · BackgroundWorkDetailsProps L41-43 · buildBackgroundSections L45-111 · BackgroundWorkBranchRow L113-133 · PendingSubagentRow L135-177 · BackgroundWorkDetailsTrigger L179-225 · BackgroundWorkDetailsContent L227-382 · BackgroundWorkDetailsPanel L384-388
+- `BackgroundWorkDetails.tsx` (392)
+  BackgroundWorkCommonProps L32-39 · BackgroundWorkDetailsProps L41-43 · buildBackgroundSections L45-111 · BackgroundWorkBranchRow L113-133 · PendingSubagentRow L135-177 · BackgroundWorkDetailsTrigger L179-225 · BackgroundWorkDetailsContent L227-385 · BackgroundWorkDetailsPanel L387-391
 - `ChatBannerLane.tsx` (62) — The banners pinned above the timeline. The dismiss handlers are built here from plain
   ChatBannerLane L16-61
 - `ChatCanvas.tsx` (257)
   panelWidthTransitions L16-32 · measureTransitionWidths L33-55 · ChatCanvas L57-256
 - `ChatCanvasContext.ts` (32) — The inline details card's measured full-density height at a card width.
   DetailsCardMeasurement L7-11 · ChatCanvasContext L13-24 · useChatCanvas L26 · ChatCanvasTimelineContext L28-31
-- `ChatComposer.tsx` (5769)
-  consumePasteAsTextShortcut L434-438 · ChatComposerHandle L440-531 · ChatComposerProps L533-696 · createPromptCursorClamper L709-731 · createComposerCitationVoiceDraft L733-769 · ChatComposer L771-5768
+- `ChatComposer.tsx` (5803)
+  consumePasteAsTextShortcut L442-446 · ChatComposerHandle L448-539 · ChatComposerProps L541-704 · ComposerMenuPromptEditor L717-744 · createPromptCursorClamper L745-767 · createComposerCitationVoiceDraft L769-805 · ChatComposer L807-5802
 - `ChatGptSharingControl.tsx` (40)
   ChatGptSharingControl L9-39
 - `ChatHeader.browser.test.tsx` (122)
@@ -67,18 +67,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ComposerAttachmentStrip.browser.test.tsx` (90)
 - `ComposerAttachmentStrip.tsx` (942)
   ComposerAttachmentUploadProgress L78-88 · ComposerImageFallback L90-101 · ComposerVideoThumbnail L103-112 · ComposerUploadedVideoThumbnail L113-131 · ComposerVideoFrame L133-152 · SnapShotAttachmentFrame L154-195 · ComposerAttachmentMediaRow L196-517 · ComposerAttachmentFileList L518-621 · ComposerFilePreviewDialog L623-676 · ComposerRestingImagePreviews L677-771 · ComposerQueuedAttachmentRow L772-841 · ComposerAttachInput L842-862 · ComposerAttachButton L864-941
-- `ComposerBanner.tsx` (338)
-  ComposerBannerVariant L10 · Surface L42-74 · Attachment L76-90 · Dock L92-102 · Column L104-115 · Root L117-152 · Row L154-180 · Icon L182-195 · Content L197-211 · Separator L213-223 · Actions L225-238 · Children L240-249 · Scroll L253-269 · ScrollGroup L270-272 · Count L274-284 · Body L286-288 · Dot L290-294 · ToggleIcon L296-308 · Dismiss L310-316 · ComposerBanner L318-337
+- `ComposerBanner.tsx` (345)
+  ComposerBannerVariant L10 · Surface L42-74 · Attachment L76-90 · Dock L92-102 · Column L104-115 · Root L117-152 · Row L154-180 · Icon L182-195 · Content L197-211 · Separator L213-223 · Actions L225-238 · Children L240-249 · Scroll L253-276 · ScrollGroup L277-279 · Count L281-291 · Body L293-295 · Dot L297-301 · ToggleIcon L303-315 · Dismiss L317-323 · ComposerBanner L325-344
 - `ComposerBannerStack.tsx` (289)
   ComposerBannerGroup L27 · ComposerBannerStackItem L29-42 · ComposerBannerStack L54-76 · NoticeText L80-184 · bannerTakesEscape L185-203 · NoticeCard L205-288
 - `ComposerCodeBlockLanguagePicker.tsx` (109)
   LanguageIcon L27-32 · ComposerCodeBlockLanguagePicker L34-108
 - `ComposerCodeBlockNodeView.tsx` (67)
   ComposerCodeBlockNodeView L14-66
-- `ComposerCommandMenu.browser.test.tsx` (49)
-  Composer L10-48
-- `ComposerCommandMenu.tsx` (558)
-  ComposerCommandItem L48-124 · isOwnFocusTarget L129-134 · ComposerCommandMenu L136-345 · composerSuggestionOptionId L496-499 · SkillSourceBadge L547-557
+- `ComposerCommandMenu.browser.test.tsx` (51)
+  Composer L11-50
+- `ComposerCommandMenu.tsx` (610)
+  ComposerCommandItem L58-134 · isOwnFocusTarget L142-147 · ComposerCommandMenu L149-365 · HighlightableMenuItem L367-386 · ItemDescription L506-546 · composerSuggestionOptionId L548-551 · SkillSourceBadge L599-609
 - `ComposerCommandMenuLayer.tsx` (117)
   ComposerCommandMenuPosition L6-11 · composerCommandMenuPositionsEqual L13-22 · DeferredComposerCommandMenuLayer L23-29 · ComposerCommandMenuLayer L31-116
 - `ComposerContextBar.tsx` (119)
@@ -89,8 +89,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerControlsBar L43-326
 - `ComposerFeedback.tsx` (57)
   feedbackBannerItem L14-56
-- `ComposerFooterControls.tsx` (356)
-  RuntimeModeOption L24 · ComposerFooterModeControls L25-107 · ComposerPermissionsSection L108-197 · ComposerFooterPrimaryActions L199-280 · ComposerModelPicker L281-355
+- `ComposerFooterControls.tsx` (357)
+  RuntimeModeOption L24 · ComposerFooterModeControls L25-107 · ComposerPermissionsSection L108-197 · ComposerFooterPrimaryActions L199-280 · ComposerModelPicker L281-356
 - `ComposerFreshSession.tsx` (23) — Shown while `/clear` is armed; dismissing it keeps the current conversation.
   freshSessionBannerItem L9-22
 - `ComposerHeldSendBanner.tsx` (54)
@@ -105,12 +105,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerPendingApprovalActionsProps L18-29 · ComposerPendingApprovalActions L47-146
 - `ComposerPendingTerminalContexts.tsx` (27)
   ComposerPendingTerminalContextChipProps L5-8 · ComposerPendingTerminalContextChip L10-26
-- `ComposerPendingUserInputPanel.browser.test.tsx` (271)
-  panel L32-162 · PanelWithChatShortcuts L164-270
+- `ComposerPendingUserInputPanel.browser.test.tsx` (291)
+  panel L34-48 · CommandPaletteMount L50-182 · PanelWithChatShortcuts L184-290
 - `ComposerPendingUserInputPanel.navigation.browser.test.tsx` (455)
   questionProjection L50-86 · ProbeProps L88-93 · useProbeRequests L95-118 · PendingRequestsProbe L122-163 · QuestionPositionProbe L165-212 · PanelProbe L214-454
-- `ComposerPendingUserInputPanel.tsx` (484)
-  PendingUserInputPanelProps L32-45 · ComposerPendingUserInputPanel L47-80 · OptionRadio L438-452 · isComposerEditorElement L454-460 · subscribeToDocumentFocus L462-473 · answerBoxShortcutDigit L474-483
+- `ComposerPendingUserInputPanel.tsx` (490)
+  PendingUserInputPanelProps L33-46 · ComposerPendingUserInputPanel L48-81 · OptionRadio L444-458 · isComposerEditorElement L460-466 · subscribeToDocumentFocus L468-479 · answerBoxShortcutDigit L480-489
 - `ComposerPermissionsSection.browser.test.tsx` (149)
   OverflowMenu L23-69 · ContextPermissions L71-148
 - `ComposerPlanModeChip.tsx` (51) — Quack: shows only while plan mode is on, like the permissions chip off its default.
@@ -150,8 +150,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `EffortGlyph.tsx` (119) — Bars stop this far above the box's bottom, which puts their flat base on the text baseline.
   SelectDescriptor L12-15 · resolveEffortGlyph L33-55 · effortBarHeights L56-65 · EffortGlyph L66-102 · FastBolt L103-118
 - `ExpandedImageDialog.browser.test.tsx` (448)
-- `ExpandedImageDialog.tsx` (556)
-  ExpandedImageDialogProps L48-52 · AttachPreviewFileButton L54-93 · ExpandedMediaFailure L98-104 · itemMimeType L106-114 · ExpandedVideo L116-139 · ExpandedImageDialog L141-495 · ExpandedImagePreviewState L496-500 · ownedSrc L507-512 · setExpandedImagePreview L513-517 · openExpandedImagePreview L519-525 · closeExpandedImagePreview L527-535 · ExpandedImageDialogHost L537-555
+- `ExpandedImageDialog.tsx` (560)
+  ExpandedImageDialogProps L48-52 · AttachPreviewFileButton L54-93 · ExpandedMediaFailure L98-104 · itemMimeType L106-114 · ExpandedVideo L116-139 · ExpandedImageDialog L141-499 · ExpandedImagePreviewState L500-504 · ownedSrc L511-516 · setExpandedImagePreview L517-521 · openExpandedImagePreview L523-529 · closeExpandedImagePreview L531-539 · ExpandedImageDialogHost L541-559
 - `ExpandedImagePreview.tsx` (243)
   ExpandedImageItem L24-39 · ExpandedImagePreview L41-44 · resolveMarkdownMediaPreview L46-112 · buildAttachmentVideoAsset L114-127 · buildAttachmentVideoPreview L129-156 · expandedImageKey L158-162 · attachVideoThumbnail L164-168 · buildExpandedImagePreview L170-242
 - `FeedbackRequestCard.tsx` (220)
@@ -178,8 +178,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HighlightedRoot L8 · HighlightedNode L9 · elementShell L12-18 · HighlightedCodeLines L28-50
 - `HighlightedTokens.tsx` (80)
   syntaxTokenStyle L16-26 · HighlightedTokens L27-79
-- `HtmlRenderDialog.tsx` (128)
-  HtmlRenderDialog L19-127
+- `HtmlRenderDialog.tsx` (171)
+  HtmlRenderDialog L20-170
 - `HtmlRenderFrame.tsx` (193)
   previewSrc L33-40 · ExpandedHtmlRender L41-57 · HtmlRenderFrame L59-192
 - `ImageAnnotationOverlay.tsx` (725)
@@ -230,19 +230,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `MessageCopyButton.tsx` (63)
   MessageCopyButton L12-62
 - `MessagesTimeline.active-tools.test.ts` (87)
-- `MessagesTimeline.browser.test.tsx` (3394)
+- `MessagesTimeline.browser.test.tsx` (3666)
   TimelineProps L161 · Entry L162-165 · baseProps L166-193 · message L195-215 · work L217-224 · v2Item L226-252 · renderElement L254-272 · renderTimeline L274-278 · click L280-282 · openThreadsAtLastUserMessage L284-287 · setup L289-292
 - `MessagesTimeline.logic.test.ts` (4375)
-- `MessagesTimeline.logic.ts` (3712)
-  timelineEntryRunId L107-123 · workEntryIsActiveTurnActivity L125-133 · singleToolCallLabel L134-148 · workEntryToolDataRecord L150-156 · workEntryReadRawPaths L158-167 · workEntryReadPaths L169-175 · workEntryDisplayLabel L176-245 · workEntryReadOutput L247-275 · liveWorkEntryLabel L276-320 · workEntryIsVisibleInGroup L322-340 · TIMELINE_MINIMAP_MIN_ITEMS L342 · TIMELINE_MINIMAP_TARGET_OFFSET L343-345 · WorkGroupScrollAnchor L349-352 · resolveWorkGroupScrollIndex L354-361 · shouldFollowWorkGroupAppend L363-374 · TimelineEndState L376-384 · resolveTimelineIsAtEnd L387-397 · resolveTimelineMinimapHeightStyle L399-402 · resolveTimelineMinimapTopPercent L404-412 · resolveTimelineMinimapMarkCount L416-422 · resolveTimelineMinimapMarkIndex L423-430 · resolveTimelineMinimapIndexFromPointer L432-449 · resolveTimelineMinimapVisibleRange L450-480 · isTimelineMinimapTurnVisible L481-493 · resolveTimelineMinimapCurrentIndex L495-512 · resolveTimelineMinimapHasPersistentGutter L514-518 · resolveTimelineMinimapHitStrip L524-539 · resolveTimelineMinimapNavigationInteractive L541-543 · computeElapsedMs L545-550 · maxIsoTimestamp L552-560 · +68 more
-- `MessagesTimeline.tsx` (2494)
-  timelineListStateFor L194-208 · TimelineListFooter L214-249 · MessagesTimelineHistoryControls L270-277 · MessagesTimelineProps L279-399 · TimelineTurnNavigation L401-404 · MessagesTimeline L406-425 · TimelineHistoryControl L2042-2068 · TimelineHistoryGap L2070-2093 · TimelineHistoryDivider L2095-2121 · isMessageRow L2123-2129 · useSelectedTimelineRowIds L2130-2163 · createTimelineKeyExtractor L2165-2170 · getItemType L2171-2177 · WorktreeSetupTimelineRow L2274-2296 · ContextCompactionTimelineRow L2298-2372 · useDeferredWorkLoading L2374-2412 · WorkHistorySkeleton L2414-2429 · TurnFoldTimelineRow L2431-2456 · AttemptFoldTimelineRow L2458-2493
+- `MessagesTimeline.logic.ts` (3727)
+  timelineEntryRunId L112-128 · workEntryIsActiveTurnActivity L130-138 · singleToolCallLabel L139-153 · workEntryToolDataRecord L155-161 · workEntryReadRawPaths L163-172 · workEntryReadPaths L174-180 · workEntryDisplayLabel L181-250 · workEntryReadOutput L252-280 · liveWorkEntryLabel L281-325 · workEntryIsVisibleInGroup L327-345 · TIMELINE_MINIMAP_MIN_ITEMS L347 · TIMELINE_MINIMAP_TARGET_OFFSET L348-350 · WorkGroupScrollAnchor L354-357 · resolveWorkGroupScrollIndex L359-366 · shouldFollowWorkGroupAppend L368-379 · TimelineEndState L381-389 · resolveTimelineIsAtEnd L392-402 · resolveTimelineMinimapHeightStyle L404-407 · resolveTimelineMinimapTopPercent L409-417 · resolveTimelineMinimapMarkCount L421-427 · resolveTimelineMinimapMarkIndex L428-435 · resolveTimelineMinimapIndexFromPointer L437-454 · resolveTimelineMinimapVisibleRange L455-485 · isTimelineMinimapTurnVisible L486-498 · resolveTimelineMinimapCurrentIndex L500-517 · resolveTimelineMinimapHasPersistentGutter L519-523 · resolveTimelineMinimapHitStrip L529-544 · resolveTimelineMinimapNavigationInteractive L546-548 · computeElapsedMs L550-555 · maxIsoTimestamp L557-565 · +67 more
+- `MessagesTimeline.tsx` (2516)
+  timelineListStateFor L196-210 · TimelineListFooter L216-251 · MessagesTimelineHistoryControls L272-279 · MessagesTimelineProps L281-402 · TimelineTurnNavigation L404-407 · MessagesTimeline L409-428 · TimelineHistoryControl L2064-2090 · TimelineHistoryGap L2092-2115 · TimelineHistoryDivider L2117-2143 · isMessageRow L2145-2151 · useSelectedTimelineRowIds L2152-2185 · createTimelineKeyExtractor L2187-2192 · getItemType L2193-2199 · WorktreeSetupTimelineRow L2296-2318 · ContextCompactionTimelineRow L2320-2394 · useDeferredWorkLoading L2396-2434 · WorkHistorySkeleton L2436-2451 · TurnFoldTimelineRow L2453-2478 · AttemptFoldTimelineRow L2480-2515
 - `ModelListRow.tsx` (172)
   ModelListRow L16-171
 - `ModelMentionChip.tsx` (147)
   ModelMentionPresentation L16-25 · presentationsEqual L27-39 · modelMentionKey L70-74 · modelMentionKeysAtom L75-90 · logoAccent L92-95 · ModelMentionChip L97-146
-- `ModelPickerContent.tsx` (1304)
-  ModelPickerItem L80-96 · resolveModelPickerSelectedModel L98-113 · shouldIncludeModelPickerOption L115-132 · shouldOfferModelPickerSetup L134-147 · adjacentModelPickerProvider L149-175 · ModelListSeparator L185-187 · modelJumpLabelsByKey L189-207 · ModelPickerProviderNotices L209-278 · ModelPickerList L280-337 · WindowKeyDownListener L338-350 · ModelPickerContent L352-1303
+- `ModelPickerContent.tsx` (1313)
+  ModelPickerItem L80-96 · resolveModelPickerSelectedModel L98-113 · shouldIncludeModelPickerOption L115-132 · shouldOfferModelPickerSetup L134-147 · adjacentModelPickerProvider L149-175 · ModelListSeparator L185-187 · modelJumpLabelsByKey L189-207 · ModelPickerProviderNotices L209-278 · ModelPickerList L280-337 · WindowKeyDownListener L338-350 · ModelPickerContent L352-1312
 - `ModelPickerSidebar.tsx` (285)
   describeUnavailableInstance L16-45 · ModelPickerSidebar L142-284
 - `NativeChildWorkDialog.tsx` (146)
@@ -267,8 +267,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProposedPlanCard L43-298 · SavePlanToWorkspaceForm L300-374
 - `ProviderInstanceIcon.tsx` (248)
   providerLogoColor L58-62 · providerTextColor L64-77 · resolveProviderInstanceAcpRegistryIconUrl L79-89 · ProviderInstanceIcon L91-247
-- `ProviderModelPicker.composition.browser.test.tsx` (142)
-  Picker L16-141
+- `ProviderModelPicker.composition.browser.test.tsx` (165)
+  Picker L16-164
 - `ProviderModelPicker.logic.ts` (19) — Keeps a hidden model visible while its provider is locked or turned off.
   retainedModelWhileProviderLocked L6-18
 - `ProviderModelPicker.tsx` (682)
@@ -295,8 +295,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   toastReadAloudError L15-19 · ReadAloudButtonProps L21-27 · ReadAloudButton L29-33 · EnabledReadAloudButton L35-87
 - `ReadOnlyComposerBar.tsx` (38) — What stands where the composer would for a thread that takes no messages. `children` say what
   ReadOnlyComposerBar L7-24 · ReadOnlyComposerLead L25-29 · ReadOnlyComposerStatus L30-37
-- `ReadOnlyThreadTimeline.tsx` (163)
-  ReadOnlyThreadTimeline L47-162
+- `ReadOnlyThreadTimeline.tsx` (165)
+  ReadOnlyThreadTimeline L48-164
 - `RightPanelSurfaceContent.tsx` (480)
   RightPanelTerminalProps L58-61 · RightPanelPullRequestProps L63-71 · RightPanelFileProps L73-82 · RightPanelSurfaceContentProps L84-117 · FilePanelSurface L119 · RightPanelSurfaceContent L129-210 · FilePanel L212-255 · SelectedSurface L257-479
 - `SavedSecretChip.tsx` (19)
@@ -372,8 +372,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ThreadErrorBanner.test.tsx` (39)
 - `ThreadErrorBanner.tsx` (152)
   copyAdminRequest L18-38 · getThreadErrorBannerMessage L40-57 · getThreadErrorBannerKey L59-65 · shouldShowThreadErrorBanner L67-73 · dismissThreadErrorBannerForSession L77-81 · isThreadErrorBannerDismissedForSession L83-85 · ThreadErrorBanner L87-151
-- `ThreadFindBar.tsx` (163)
-  ThreadFindBarProps L21-38 · THREAD_FIND_BAR_RESERVED_HEIGHT L40 · ThreadFindBar L42-162
+- `ThreadFindBar.tsx` (166)
+  ThreadFindBarProps L22-39 · THREAD_FIND_BAR_RESERVED_HEIGHT L41 · ThreadFindBar L43-165
 - `ThreadFindProvider.tsx` (53)
   Find L6 · ThreadFindTimelineContext L7 · ThreadFindCanvas L10-23 · ThreadFindProvider L24-34 · ThreadFind L36-52
 - `ThreadHandoffBanner.tsx` (257)
@@ -394,8 +394,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L125-442
 - `ThreadRelationshipsControl.remote-parent.browser.test.tsx` (94)
   renderChild L71-84
-- `ThreadRelationshipsControl.tsx` (1363)
-  resolveThreadLineageWindow L130-136 · ThreadLineageRowList L138-176 · RemoteSubagent L178-182 · LineageRow L183 · ThreadLineageGroup L191-254 · relationshipHint L256-272 · relationshipThreadTitle L274-282 · LineageTooltipContent L283-292 · LineageSubagentTooltip L294-325 · RemoteSubagentRow L334-439 · DelegatedFromRow L440-549 · ThreadRelationshipsPanel L550-1362
+- `ThreadRelationshipsControl.tsx` (1364)
+  resolveThreadLineageWindow L130-136 · ThreadLineageRowList L138-177 · RemoteSubagent L179-183 · LineageRow L184 · ThreadLineageGroup L192-255 · relationshipHint L257-273 · relationshipThreadTitle L275-283 · LineageTooltipContent L284-293 · LineageSubagentTooltip L295-326 · RemoteSubagentRow L335-440 · DelegatedFromRow L441-550 · ThreadRelationshipsPanel L551-1363
 - `ThreadRepositorySections.tsx` (413)
   ThreadRepositorySectionsProps L49-71 · OtherRepositoryItems L212-265 · ThreadRepositorySections L266-412
 - `ThreadServersPanel.browser.test.tsx` (178)
@@ -404,16 +404,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadServersPanelProps L51-59 · ThreadServersPanel L60-67 · ThreadServersList L69-361
 - `ThreadStatusLine.tsx` (84)
   ThreadStatusLine L10-32 · SnoozedThreadStatusLine L34-57 · SettledThreadStatusLine L59-83
-- `ThreadSubagentsPanel.tsx` (1103)
-  PanelCtxValue L107-133 · nonEmptyTitle L137-140 · formatCompactPreview L142-155 · focusOpenedPanelThread L157-169 · RowActionButton L171-199 · SubagentRowTrailing L201-239 · SubagentRowLayout L241-355 · RemoteSubagentRow L357-449 · SubagentRowItem L451-857 · ThreadSubagentsPanel L859-868 · EnabledThreadSubagentsPanel L870-1102
+- `ThreadSubagentsPanel.tsx` (1092)
+  PanelCtxValue L106-132 · nonEmptyTitle L136-139 · formatCompactPreview L141-154 · focusOpenedPanelThread L156-168 · RowActionButton L170-198 · SubagentRowTrailing L200-238 · SubagentRowLayout L240-354 · RemoteSubagentRow L356-448 · SubagentRowItem L450-856 · ThreadSubagentsPanel L858-1091
 - `ThreadTimeline.tsx` (73)
   ThreadTimeline L22-72
 - `ThreadVisitWatermark.browser.test.tsx` (101)
   setShell L39-47 · visitedThreadIds L49-100
 - `ThreadVisitWatermark.tsx` (72)
   threadVisitTrackerFor L41-66 · ThreadVisitWatermark L67-71
-- `ThreadWorkspaceDialog.tsx` (177)
-  MissingWorkspaceWarning L31-91 · ThreadWorkspaceDialogHost L93-107 · ContinueWithoutProjectDialog L109-176
+- `ThreadWorkspaceDialog.tsx` (173)
+  MissingWorkspaceWarning L31-87 · ThreadWorkspaceDialogHost L89-103 · ContinueWithoutProjectDialog L105-172
 - `ThreadWorkspaceReaders.tsx` (69) — Each finished tool changes the workspace mutation id. These read it themselves, so the change
   ThreadWorkspaceMutationIdProvider L17-26 · ThreadRightPanelSurfaceContent L28-42 · ThreadDetailsPanelHost L44-53 · ThreadFilePreviewDialogHost L55-68
 - `TimelineAssistantRows.tsx` (513)
@@ -432,8 +432,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   failedToolIconClassName L31 · toolIconAcceptsTint L33-35 · BrowserAppIcon L37-55 · ToolActivityIconView L57-108 · NativeAppToolActivityIcon L110-144 · ToolActivityImageIcon L148-209 · WorkEntryIcon L211-255
 - `TimelineUserMessageRow.logic.ts` (95)
   userMessageFileLabel L12-17 · LONE_IMAGE_MIN_SIDE_PX L21-23 · loneImageFrameSize L24-33 · LONE_VIDEO_LIMITS L34 · readStoredVideoSizes L43-52 · readVideoSize L53-55 · writeVideoSize L57-73 · resolvePreviewAnnotationImage L74-94
-- `TimelineUserMessageRow.tsx` (1652)
-  LoneMessageImage L128-172 · UserFileCard L178-270 · UserFileCards L273-319 · UserVideoAttachment L321-429 · UserMessageRow L431-472 · ThreadMovedRow L473-523 · AutomationMessageRow L524-617 · useScheduledTaskTitle L619-627 · FoldedMessageHeader L629-705 · UserTimelineRow L707-1444 · UserMessageDeliveryMarker L1448-1491 · RevertUserMessageButton L1493-1525
+- `TimelineUserMessageRow.tsx` (1653)
+  LoneMessageImage L129-173 · UserFileCard L179-271 · UserFileCards L274-320 · UserVideoAttachment L322-430 · UserMessageRow L432-473 · ThreadMovedRow L474-524 · AutomationMessageRow L525-618 · useScheduledTaskTitle L620-628 · FoldedMessageHeader L630-706 · UserTimelineRow L708-1445 · UserMessageDeliveryMarker L1449-1492 · RevertUserMessageButton L1494-1526
 - `TimelineV2EventRow.tsx` (107)
   V2EventTimelineRow L12-106
 - `TimelineWorkEntryRow.logic.ts` (125)
@@ -462,8 +462,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   V2ItemInspectorProps L57-66 · jsonWithWrapPoints L68-79 · SyntaxTokens L81-102 · StructuredValue L107-141 · useFetchedTurnItem L143-176 · ToolOutputState L178-187 · ToolOutputImages L189-201 · TurnItemDetailStatus L203-233 · ToolOutput L235-256 · FetchedToolOutput L258-299 · WebSearchResultLink L301-336 · ToolCallBody L338-369 · V2ItemInspector L371-601
 - `V2LifecycleRow.logic.ts` (22) — Claude can reuse resumed agent ids. Active agents supersede outcomes; settled agents must start after notifica
   subagentResumedSince L11-21
-- `V2LifecycleRow.tsx` (955)
-  V2LifecycleRow L89-227 · subagentStatusVisual L252-254 · isoOrNull L263-265 · SubagentAvatar L267-327 · EnvironmentSubagentAvatar L328-388 · SubagentNotificationLink L409-465 · SubagentTurnItemLink L467-503 · SubagentTimelineLink L507-751 · SubagentTimelineTooltip L753-802 · EnvironmentHandoffRow L804-816 · FreshSessionRow L817-820 · useModelSwitchNote L825-842 · PendingMergeBackRow L843-851 · HandoffRow L853-899 · HandoffEndpoint L901-954
+- `V2LifecycleRow.tsx` (978)
+  V2LifecycleRow L90-238 · subagentStatusVisual L263-265 · isoOrNull L274-276 · SubagentAvatar L278-338 · EnvironmentSubagentAvatar L339-399 · SubagentNotificationLink L420-488 · SubagentTurnItemLink L490-526 · SubagentTimelineLink L530-774 · SubagentTimelineTooltip L776-825 · EnvironmentHandoffRow L827-839 · FreshSessionRow L840-843 · useModelSwitchNote L848-865 · PendingMergeBackRow L866-874 · HandoffRow L876-922 · HandoffEndpoint L924-977
 - `VoiceInputErrorPill.tsx` (115)
   VoiceInputErrorPill L28-114
 - `VoiceInputPill.tsx` (92) — oxlint-disable-next-line t3code/no-unreasoned-state-sync -- updates native waveform bar styles when microphone
@@ -500,12 +500,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `chatCanvasLayout.test.ts` (143)
 - `chatCanvasLayout.ts` (209)
   ChatCanvasPreview L11-16 · DETAILS_CARD_CLEARANCE L19 · resolveChatCanvasLayout L21-208
-- `chatViewSend.ts` (571)
-  draftFanoutSelectionsAtom L69-71 · draftSendState L79-93 · startFanoutThread L94-182 · rewindToMessage L183-419 · withRestored L421-434 · restoreComposerDraft L435-473 · MultipleModelTarget L475-483 · resolveMultipleModelTargets L484-533 · prepareTurnAttachments L534-570
-- `citationProcedure.test.ts` (224)
+- `chatViewSend.ts` (579)
+  draftFanoutSelectionsAtom L71-73 · draftSendState L81-95 · startFanoutThread L96-184 · rewindToMessage L185-421 · withRestored L423-436 · restoreComposerDraft L437-475 · MultipleModelTarget L477-485 · resolveMultipleModelTargets L486-535 · prepareTurnAttachments L536-578
+- `citationProcedure.test.ts` (238)
   scriptedHistory L12-31
-- `citationProcedure.ts` (285) — Whether the cited response is in the loaded history, after paging toward it.
-  CitedHistory L15-18 · CitationPhase L20-24 · CitedThreadSnapshot L26-32 · CitedHistoryOutcome L34-37 · HistoryPageResult L39-41 · loadCitedHistory L67-101 · resolveCitationPhase L102-130 · ThreadDetail L132-140 · citedThreadSnapshot L141-180 · CitedHistoryKey L182-187 · waitForSettledThread L189-219 · useCitedHistory L273-284
+- `citationProcedure.ts` (289) — Whether the cited response is in the loaded history, after paging toward it.
+  CitedHistory L15-18 · CitationPhase L20-24 · CitedThreadSnapshot L26-32 · CitedHistoryOutcome L34-37 · HistoryPageResult L39-41 · loadCitedHistory L67-101 · resolveCitationPhase L102-130 · ThreadDetail L132-140 · citedThreadSnapshot L141-182 · CitedHistoryKey L184-189 · waitForSettledThread L191-221 · useCitedHistory L277-288
 - `compaction.logic.ts` (52)
   providerSupportsManualCompaction L10-14 · hasAvailableCompactionProvider L16-38 · formatContextWindowCompactionMessage L40-51
 - `composerAttachmentFiles.test.ts` (139)
@@ -516,8 +516,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   insertAttachmentReferencesForDraft L11-25
 - `composerCommandKey.test.ts` (236)
   setup L7-81 · keyEvent L83-235
-- `composerCommandKey.ts` (353)
-  composerCommandKeyHandler L43-352
+- `composerCommandKey.ts` (357)
+  composerCommandKeyHandler L43-356
 - `composerContextUndo.test.ts` (92)
   retention L39-91
 - `composerContextUndo.ts` (166)
@@ -536,8 +536,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `composerMentionDrag.test.ts` (61)
 - `composerMentionDrag.ts` (107)
   COMPOSER_MENTION_DRAG_TYPE L6 · COMPOSER_PULL_REQUEST_DRAG_TYPE L8 · encodePullRequestDragPayload L13 · composerMentionFromTreePath L15-21 · dataTransferHasComposerMention L23-27 · ComposerMentionDragTransfer L29-33 · ComposerMentionDragEvent L35-42 · ComposerMentionDropHost L43-48 · ComposerMentionDragHandlers L50-54 · makeComposerMentionDragHandlers L56-106
-- `composerMenuHighlight.ts` (21)
-  resolveComposerMenuActiveItemId L1-20
+- `composerMenuHighlight.ts` (49) — The suggestion the user moved to and the search it belongs to. Kept outside React state so
+  createComposerMenuHighlight L12-15 · ComposerMenuHighlight L17 · resolveComposerMenuActiveItemId L19-38 · useComposerMenuActiveItemId L40-48
 - `composerModelMentions.ts` (46)
   ComposerModelItem L8 · matchComposerModelItems L10-45
 - `composerPaperoMentions.test.ts` (24)
@@ -557,7 +557,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `composerShortcuts.ts` (59)
   COMPOSER_SHORTCUT_COMMANDS L20-22 · composerShortcutCommands L31-58
 - `composerSlashCommandSearch.ts` (117)
-  SlashSearchItem L11-16 · slashCommandItemsForPromptPosition L17-29 · scoreSlashCommandItem L31-76 · searchSlashCommandItems L78-116
+  SlashSearchItem L12-15 · slashCommandItemsForPromptPosition L17-29 · scoreSlashCommandItem L31-76 · searchSlashCommandItems L78-116
 - `composerSubmission.test.ts` (74)
 - `composerSubmission.ts` (81)
   ComposerSubmitEvent L7 · ComposerSubmissionInput L9-13 · getComposerPromptLengthValidationMessage L15-37 · getComposerSubmissionValidationMessage L39-49 · isComposerSubmissionBlocked L50-60 · submitComposerDraft L62-80
@@ -720,18 +720,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AttachmentPreviewHandoffInput L14-28 · useAttachmentPreviewHandoff L29-111
 - `useAutoBalanceUpdateBanner.tsx` (208)
   useAutoBalanceUpdateBanner L30-207
-- `useChatShortcuts.browser.test.tsx` (816)
-  Launcher L49-69 · Chat L77-149 · SideChat L217-373 · ChatWithSideChatPane L381-575 · ChatWithFindBar L577-743 · ProseMirrorComposer L744-815
-- `useChatShortcuts.ts` (415)
-  ChatShortcutHandler L36-39 · ChatShortcutCommands L41-43 · isInsidePortalledPopup L74-76 · trackPopupOwner L78-84 · isSideChatShortcutTarget L89-96 · isSideChatCommandTarget L97-102 · sideChatOwnerFor L104-114 · selectedThreadFindQuery L116-125 · ChatShortcutsInput L127-156 · useChatShortcuts L157-414
+- `useChatShortcuts.browser.test.tsx` (818)
+  Launcher L49-69 · Chat L77-149 · SideChat L217-373 · ChatWithSideChatPane L381-575 · ChatWithFindBar L577-745 · ProseMirrorComposer L746-817
+- `useChatShortcuts.ts` (423)
+  ChatShortcutHandler L36-39 · ChatShortcutCommands L41-43 · isInsidePortalledPopup L74-76 · trackPopupOwner L78-84 · isSideChatShortcutTarget L89-96 · isSideChatCommandTarget L97-102 · sideChatOwnerFor L104-114 · selectedThreadFindQuery L116-125 · ChatShortcutsInput L127-156 · useChatShortcuts L157-422
 - `useChatTerminalActions.ts` (504)
   TerminalLaunchContext L63-67 · ChatTerminalActionsInput L69-91 · useChatTerminalActions L92-503
 - `useCodexCliNotice.tsx` (69)
   useCodexCliNotice L24-68
 - `useComposerAttachmentIntake.browser.test.tsx` (785)
   IntakeInput L40 · Intake L41 · Harness L43-47 · SendProbe L49-56 · deferred L58-66 · oversizedFile L489-784
-- `useComposerAttachmentIntake.ts` (813)
-  LocalFilePathFallbackEntry L76-86 · useComposerAttachmentIntake L87-812
+- `useComposerAttachmentIntake.ts` (840)
+  LocalFilePathFallbackEntry L76-86 · useComposerAttachmentIntake L87-839
 - `useComposerContextImport.browser.test.tsx` (545)
   ImportInput L45 · Importer L46 · Harness L48-52 · deferred L54-544
 - `useComposerContextImport.ts` (618)
@@ -759,8 +759,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerResumeInput L23-53 · useComposerResume L54-167
 - `useComposerSelection.browser.test.tsx` (206)
   setup L43-47 · cursorThread L70-72 · Picker L74-205
-- `useComposerSelection.ts` (306)
-  ComposerSelectionInput L36-60 · rememberedModelOptions L62-69 · useComposerSelection L70-305
+- `useComposerSelection.ts` (307)
+  ComposerSelectionInput L36-60 · rememberedModelOptions L62-69 · useComposerSelection L70-306
 - `useComposerSend.ts` (2125)
   readEnvironmentPresentation L192-194 · liveAttachmentCapabilities L196-219 · withReplyReference L220-224 · draftHasNonPromptContent L226-229 · PendingThreadRequests L231 · LocalDispatchState L232 · DraftEnvironmentRouting L233 · UsageLimitsPanel L234 · TimelineFollow L235 · ComposerSendInput L237-343 · useComposerSend L344-2124
 - `useComposerStash.browser.test.tsx` (590)
@@ -785,8 +785,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useFocusComposerOnThreadOpen L8-47
 - `useForceStopThread.ts` (73)
   useForceStopThread L18-72
-- `useHandoffProject.tsx` (86)
-  useHandoffProject L14-85
+- `useHandoffProject.tsx` (85)
+  useHandoffProject L15-84
 - `useLocalDispatchState.ts` (81) — The scoped route thread key, which stays the same when a draft is promoted.
   useLocalDispatchState L12-80
 - `useMultipleModelSend.ts` (326)
@@ -805,10 +805,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useProviderWorkspaceSnapshotRefresh L27-41
 - `usePullRequestDraftThread.ts` (153)
   PullRequestDraftThreadInput L23-37 · usePullRequestDraftThread L38-152
-- `useQueuedRunEdit.browser.test.tsx` (913)
+- `useQueuedRunEdit.browser.test.tsx` (932)
   RunStatus L48-54 · HookResult L139 · projection L141-151 · setRuns L153-155 · ComposerRefs L157-160 · Harness L162-224 · view L226-244 · setup L246-255 · requireHook L257-260 · beginChangedEdit L262-274
-- `useQueuedRunEdit.ts` (733)
-  QueuedRunEditContent L93-106 · submitQueuedRunEdit L126-232 · useEditQueuedRunCommand L234-238 · useQueuedRunEdit L239-732
+- `useQueuedRunEdit.ts` (734)
+  QueuedRunEditContent L93-106 · submitQueuedRunEdit L126-232 · useEditQueuedRunCommand L234-238 · useQueuedRunEdit L239-733
 - `useRestingComposerControlsLayout.ts` (86)
   useRestingComposerControlsLayout L6-85
 - `useRightPanelActions.ts` (407)
@@ -823,19 +823,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useTallEnoughToFold L12-28
 - `useThreadFind.ts` (425)
   useThreadFind L35-288 · TimelineFields L290-296 · sameTimeline L298-312 · rebaseLocalSelection L314-327 · useServerResults L329-414 · resolveThreadFindAtom L416-424
-- `useThreadFindNavigation.ts` (335)
-  FindEntries L10 · RevealInputs L12-23 · RevealState L24-36 · revealThreadFindMatch L37-188 · useThreadFindNavigation L190-334
+- `useThreadFindNavigation.ts` (341)
+  FindEntries L10 · RevealInputs L12-23 · RevealState L24-36 · revealThreadFindMatch L37-192 · useThreadFindNavigation L194-340
 - `useThreadFindPositionReader.ts` (123) — Hands thread find how to read the find position of this timeline's viewport.
   useThreadFindPositionReader L16-122
 - `useThreadLifecycle.browser.test.tsx` (325)
   setup L46-50 · threadInput L52-64 · ThreadInput L66 · Shortcuts L67-100 · RestoreBranchHarness L102-324
 - `useThreadLifecycle.tsx` (880)
   actionErrorMessage L103-109 · PendingThreadRequests L114 · LocalDispatchState L115 · ThreadLifecycleInput L117-172 · useThreadLifecycle L173-879
-- `useTimelineFollow.ts` (652)
-  TimelineAnchor L49-54 · TimelineFollowVisit L55-64 · createVisitScrollState L65-84 · VisitScrollState L85 · stopAnchorPositioning L87-94 · listShowsMessage L95-104 · createTimelineFollowStore L105-136 · sameRunObservation L138-148 · TimelineFollowInput L150-168 · scrollToTimelineBoundary L170-212 · useTimelineFollow L213-651
-- `useTimelinePositionRestore.test.ts` (32) — The node test environment has no animation frames; fake ones run on the fake clock.
-- `useTimelinePositionRestore.ts` (262) — A streaming reply moves the end every frame, so the target may never hold
-  settleListScroll L18-47 · measuredEndOffset L49-50 · TimelineRowTarget L52-57 · rowTargetOffset L58-74 · lastUserMessageRowIndex L76-82 · resolveTimelineOpeningTarget L83-105 · startTimelinePositionRestore L106-221 · holdTimelineRowTarget L222-261
+- `useTimelineFollow.ts` (675)
+  TimelineAnchor L50-55 · TimelineFollowVisit L56-65 · createVisitScrollState L66-87 · VisitScrollState L88 · stopAnchorPositioning L90-97 · listShowsMessage L98-107 · createTimelineFollowStore L108-139 · sameRunObservation L141-151 · TimelineFollowInput L153-173 · scrollToTimelineBoundary L175-217 · useTimelineFollow L218-674
+- `useTimelinePositionRestore.test.ts` (36) — The node test environment has no animation frames; fake ones run on the fake clock.
+- `useTimelinePositionRestore.ts` (265) — A streaming reply moves the end every frame, so the target may never hold
+  settleListScroll L18-50 · measuredEndOffset L52-53 · TimelineRowTarget L55-60 · rowTargetOffset L61-77 · lastUserMessageRowIndex L79-85 · resolveTimelineOpeningTarget L86-108 · startTimelinePositionRestore L109-224 · holdTimelineRowTarget L225-264
 - `useTimelineRewind.browser.test.tsx` (86)
   ForkButton L30-85
 - `useTimelineRewind.ts` (240)

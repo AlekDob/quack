@@ -18,8 +18,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AdaptiveWorkspaceActions L15-44 · AdaptiveWorkspaceLayoutValue L45-52 · WorkspacePaneStateValue L53-67 · AdaptiveWorkspaceContext L80-94 · WorkspacePaneStateContext L95-103 · useAdaptiveWorkspaceLayout L104-108 · useWorkspacePaneState L109-111
 - `createWorkspaceStackNavigator.android.tsx` (172)
   ViewProps L35 · Descriptor L36 · Route L37 · WorkspaceStackView L39-90 · WorkspaceStackNavigator L92-155 · WorkspaceTypeBag L157-162 · createWorkspaceStackNavigator L164-171
-- `createWorkspaceStackNavigator.ios.tsx` (729)
-  ViewProps L87 · Descriptor L88 · Route L89 · ColumnScreen L98-187 · EmptyDetailHeader L189-202 · WorkspaceColumns L204-516 · followNativeCardPop L517-520 · WorkspaceStackView L522-652 · WorkspaceStackNavigator L654-707 · WorkspaceTypeBag L709-714 · createWorkspaceStackNavigator L716-723 · sidebarDisplayMode L725-728
+- `createWorkspaceStackNavigator.ios.tsx` (730)
+  ViewProps L88 · Descriptor L89 · Route L90 · ColumnScreen L99-188 · EmptyDetailHeader L190-203 · WorkspaceColumns L205-517 · followNativeCardPop L518-521 · WorkspaceStackView L523-653 · WorkspaceStackNavigator L655-708 · WorkspaceTypeBag L710-715 · createWorkspaceStackNavigator L717-724 · sidebarDisplayMode L726-729
 - `createWorkspaceStackNavigator.tsx` (2)
 - `deferred-navigation.test.ts` (55)
 - `deferred-navigation.ts` (47) — Hold in-place route changes while a workspace mutation or a native pop is still running.

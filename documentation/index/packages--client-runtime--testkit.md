@@ -39,5 +39,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Story.ts` (14)
 - `Thread.ts` (1147)
   ThreadSub L79 · LoadEarlierResult L80 · GateOpts L81 · HistoryPageInput L83-91 · BoundedResponseSpec L93-103 · HistoryResponseSpec L105-107 · ThreadOpenOptions L109-122 · ThreadExpectSpec L124-141 · ThreadHostExpectSpec L143-157 · PendingHistoryLoad L159-164 · ThreadBoxContext L201 · baseTurnItem L397-419 · projectRows L421-432 · makeWorkItem L434-456 · makeTurnMessage L458-493 · Thread L495-1146
-- `Vcs.ts` (1072)
-  RemoteStatusInput L138-142 · StatusChannel L154 · StackedActionOutcome L163-169 · VcsOpenOptions L171-186 · VcsCommandInputMap L188-197 · VcsAtoms L199 · RefreshStatusInput L200 · VcsBoxContext L262 · Vcs L333-1071
+- `Vcs.ts` (1124)
+  RemoteStatusInput L138-142 · StatusChannel L154 · StackedActionOutcome L163-169 · VcsOpenOptions L171-187 · VcsCommandInputMap L189-198 · VcsAtoms L200 · RefreshStatusInput L201 · VcsBoxContext L264 · Vcs L335-1123

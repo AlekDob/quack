@@ -74,7 +74,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/pull-requests/guide/
 - `PullRequestGuide.tsx` (319)
   GuideNotice L15-17 · GuideNoticeCard L18-94 · GuideOutlineHeader L95-121 · GuideStopRow L122-182 · GuideStartRow L184-212 · CodeExcerpt L220-318
-- `PullRequestGuideStopScreen.tsx` (286)
-  PullRequestGuideStopScreen L41-285
+- `PullRequestGuideStopScreen.tsx` (285)
+  PullRequestGuideStopScreen L40-284
 - `useReviewGuide.ts` (147)
   useReviewGuidesEnabled L20-30 · useReviewGuide L31-84 · GuideNoticeInput L86-91 · guideNoticeState L92-146

@@ -36,10 +36,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   copilotClientCapabilitiesMeta L16-30 · isCopilotLostSessionError L40-50 · record L59-63 · CopilotToolIdentity L68-70 · CopilotSessionAttribution L74-78 · copilotToolIdentity L80-87 · makeCopilotSubagentRouting L89-240 · extractCopilotSubagentUpdate L242-264
 - `devinAcp.ts` (70)
   record L6-10 · normalizeDevinSessionUpdate L12-31 · normalizeDevinToolCall L33-38 · extractDevinSubagentUpdate L40-59 · rewriteDevinSkillMentions L60-64 · devinAnswerablePermissionOptions L65-69
-- `driver.test.ts` (1266)
-  catalogWithInspection L52-64 · providerWithModels L66-576
-- `driver.ts` (1502)
-  hasProvisionalCatalog L94-96 · acpRegistryProbeTtlMs L98-105 · AcpRegistryEnrichmentCache L107-117 · isAcpRegistryCacheValid L119-131 · updateAcpRegistryEnrichmentCache L133-170 · modelsFromDiscovery L177-235 · withAudioInput L237-245 · acpRegistrySnapshotReadiness L247-302 · SnapshotIdentity L304-309 · baseSnapshot L311-373 · applyAcpRegistryAvailableCommands L375-383 · applyAcpRegistryLiveConfiguration L385-436 · withAcpRegistryDefaultModel L438-453 · applyAcpRegistryUrlAuthAction L455-467 · buildCheckedAcpRegistrySnapshot L486-548 · AcpRegistryDriverEnv L654-657 · AcpRegistryDriver L659-1501
+- `driver.test.ts` (1363)
+  catalogWithInspection L54-66 · providerWithModels L68-578
+- `driver.ts` (1532)
+  hasProvisionalCatalog L97-99 · acpRegistryProbeTtlMs L101-108 · AcpRegistryEnrichmentCache L110-122 · isAcpRegistryCacheValid L124-136 · updateAcpRegistryEnrichmentCache L138-175 · modelsFromDiscovery L182-240 · withAudioInput L242-250 · acpRegistrySnapshotReadiness L252-307 · SnapshotIdentity L309-314 · baseSnapshot L316-378 · applyAcpRegistryAvailableCommands L380-388 · applyAcpRegistryLiveConfiguration L390-441 · withAcpRegistryDefaultModel L443-458 · applyAcpRegistryUrlAuthAction L460-472 · buildCheckedAcpRegistrySnapshot L491-553 · AcpRegistryDriverEnv L659-662 · AcpRegistryDriver L664-1531
 - `droidAcp.ts` (86)
   extractDroidElicitationForm L30-85
 - `kimiAcp.test.ts` (79) — Records trimmed from Kimi Code 2.5.3's wire.jsonl after the follow-up model request failed.

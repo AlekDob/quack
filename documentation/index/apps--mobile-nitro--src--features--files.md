@@ -26,8 +26,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HtmlFilePreview L15-18 · HtmlPage L20-109
 - `PdfFilePreview.tsx` (159)
   pdfInitialPage L15-23 · PdfFilePreview L24-27 · PdfDocument L29-158
-- `SourceView.tsx` (123)
-  sourceLineRowId L11-13 · splitSourceFileLines L15-17 · buildSourceCommentLines L19-40 · SourceView L41-122
+- `SourceView.tsx` (128)
+  sourceLineRowId L12-14 · splitSourceFileLines L16-18 · buildSourceCommentLines L20-41 · SourceView L42-127
 - `SvgFilePreview.tsx` (62) — Crisp, pinch-zoomable sandboxed SVG viewer (JavaScript disabled).
   svgDocument L11-15 · SvgFilePreview L16-61
 - `VideoFilePreview.tsx` (514)

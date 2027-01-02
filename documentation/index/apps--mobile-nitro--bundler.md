@@ -6,5 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/bundler/
+- `buildCommit.ts` (40) — oxlint-disable effecttsgo/node-builtin-import -- a build step, not app code.
+  BuildOptions L5-9 · readCommit L10-22 · buildCommit L23-39
 - `stripImportMetaEnv.ts` (24) — Dev mode outputs ESM for HMR, which leaves `import.meta.env` in the bundle, and Hermes cannot
   BuildOptions L1-8 · stripImportMetaEnv L9-23

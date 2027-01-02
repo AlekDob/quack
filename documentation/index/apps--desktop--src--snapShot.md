@@ -73,8 +73,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `activeWindow.jxa.js` (46) — oxlint-disable-next-line no-unused-vars -- osascript calls run as the script entry point.
   run L4-45
 - `captureConfigEdit.test.ts` (95)
-- `captureConfigEdit.ts` (241)
-  CaptureConfigFormat L5 · captureConfigKeys L7-32 · sameKeys L34-40 · captureConfigBinding L42-50 · niriBinds L52-57 · niriCaptureNode L59-69 · normalizeHyprlandKeys L79-88 · hyprlandBinds L90-127 · niriConfigIncludes L129-145 · niriConfigConflict L147-153 · removeNodes L155-174 · luaTopLevelReturn L175-184 · editCaptureConfig L186-240
+- `captureConfigEdit.ts` (249)
+  CaptureConfigFormat L5 · captureConfigKeys L7-32 · sameKeys L34-40 · captureConfigBinding L42-50 · niriBinds L52-57 · niriCaptureNode L59-69 · normalizeHyprlandKeys L79-88 · hyprlandBinds L90-127 · niriConfigIncludes L129-145 · niriConfigConflict L147-153 · removeNodes L155-174 · luaTopLevelReturn L175-184 · editCaptureConfig L186-248
 - `captureConfigKdl.ts` (211)
   Token L10 · KdlNode L11-19 · readKdlNodes L21-210
 - `gnomeCaptureBundle.ts` (5)

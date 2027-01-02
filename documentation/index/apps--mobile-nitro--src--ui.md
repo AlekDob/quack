@@ -44,8 +44,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   host L11-15 · OpenLink L16-29
 - `PdfView.tsx` (70)
   NativePdfProps L5-15 · PdfViewProps L30-38 · PdfView L40-69
-- `Pressable.tsx` (127) — Long enough that a scroll moves past `allowableMovement` first, so flicks never count as a press.
-  PressHandlers L22-28 · Pressable L30-113 · AccessibilityTitle L114-126
+- `Pressable.tsx` (149) — Long enough that a scroll moves past `allowableMovement` first, so flicks never count as a press.
+  useTouchStart L21-43 · PressHandlers L44-50 · Pressable L52-135 · AccessibilityTitle L136-148
 - `ProjectFavicon.tsx` (343)
   ProjectIcon L28-30 · FaviconLoadError L33-37 · loadFavicon L38-48 · FaviconTarget L58-65 · FaviconImage L68 · FaviconStore L84-87 · faviconStoreFor L98-121 · sizeMetrics L139-160 · leafOpacityStyle L162-170 · ProjectFaviconSource L172-181 · ProjectFaviconView L182-233 · ProjectFavicon L235 · restOf L244-252 · monogramStyle L259-267 · ThreadGroupGlyph L269-277 · monogramFontSize L279-283 · ProjectGlyph L285-342
 - `QrScanner.tsx` (58)
@@ -88,8 +88,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   readInitialPosture L18-25 · getSnapshot L27-32 · ensureNativeSubscription L34-47 · subscribe L49-55 · useIOSChromePosture L57-59
 - `dataImageUri.ts` (93)
   isInlineSvgDataUrl L13-17 · decodeBase64ToBytes L18-44 · decodeDataUriComponent L45-57 · withoutTrailingFragment L58-64 · decodeDataImageUri L65-87 · decodeInlineSvgDataUrl L88-92
-- `fonts.ts` (134)
-  UiFontAssets L21-25 · NativeFontNames L27-31 · UI_FONT_ASSETS L36-39 · MONO_FONT_ASSETS L41-44 · NATIVE_UI_FONT_NAMES L46-53 · NATIVE_MONO_FONT_NAMES L55-58 · registerAssetOnce L62-72 · ensureFontsRegistered L73-81 · AppearanceTypography L83-98 · appearanceTypographyAtom L99-129 · useAppearanceTypography L131-133
+- `fonts.ts` (137)
+  UiFontAssets L21-25 · NativeFontNames L27-33 · TABULAR_FONT L34 · UI_FONT_ASSETS L39-42 · MONO_FONT_ASSETS L44-47 · NATIVE_UI_FONT_NAMES L49-56 · NATIVE_MONO_FONT_NAMES L58-61 · registerAssetOnce L65-75 · ensureFontsRegistered L76-84 · AppearanceTypography L86-101 · appearanceTypographyAtom L102-132 · useAppearanceTypography L134-136
 - `materialYou.ts` (168)
   MaterialYouPalette L11-35 · MaterialYouPalettes L37-40 · isSystemColorsAvailable L42-49 · readSystemColorPalettes L51-62 · materialYouPaletteToMobileThemeVariables L64-167
 - `middleEllipsis.ts` (15) — Cuts the middle out of a text longer than `maxChars`. Nitro's label only truncates at the tail,

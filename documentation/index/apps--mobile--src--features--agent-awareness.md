@@ -16,6 +16,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   supportsAgentAwarenessPush L5-9
 - `foregroundNotificationBehavior.ts` (29)
   foregroundNotificationBehavior L19-28
+- `liveActivityEnvironment.ts` (15)
+  liveActivityEnvironmentAtom L7-14
 - `liveActivityPreferences.test.ts` (159)
 - `liveActivityPreferences.ts` (110)
   LiveActivityEnvironmentUpdateError L10-16 · setLiveActivityUpdatesEnabled L18-109
@@ -29,9 +31,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NotificationPermissionResult L9-12 · NotificationPermissionReadError L14-27 · NotificationPermissionRequestError L29-42 · requestAgentNotificationPermission L44-90
 - `notificationResponseConsumer.ts` (59)
   NotificationNavigationError L4-15 · consumeLastAgentNotificationResponse L17-58
-- `registrationPayload.ts` (57) — Development builds use sandbox APNs; distribution builds use production APNs.
-  resolveApsEnvironment L8-10 · makeRelayDeviceRegistrationRequest L12-56
-- `remoteRegistration.test.ts` (858) — <reference types="node" />
-  proofIat L212-221
-- `remoteRegistration.ts` (1226)
-  AgentAwarenessOperationError L71-81 · AgentAwarenessRegistrationError L83-85 · AgentAwarenessRegistrationServices L87-92 · AgentAwarenessRegistrationStatus L110 · setRegistrationStatus L114-126 · getAgentAwarenessRegistrationStatus L128-133 · agentAwarenessNotificationsReady L134-136 · subscribeAgentAwarenessRegistrationStatus L138-143 · DeviceRegistrationInput L160-162 · RegisterDeviceInput L164-168 · mergeAgentAwarenessRegistrationPreferences L170-175 · readRelayConfig L177-184 · canRegisterRemoteLiveActivities L186-188 · canRegisterPushNotifications L190-192 · shouldRegisterAgentAwarenessDeviceForProvider L194-199 · setAgentAwarenessRelayTokenProvider L201-258 · releaseAgentAwarenessRelayTokenProvider L259-274 · iosMajorVersion L276-283 · registrationSignature L373-391 · environmentPublishesAgentActivity L509-514 · armAgentAwarenessLiveActivityForLocalWork L516-535 · armAgentAwarenessLiveActivityForLocalWorkNow L537-580 · logRegistrationError L623-632 · runRegistrationInBackground L634-644 · mergeDeviceRegistrationInput L646-652 · registrationAddsInformation L654-661 · startPendingDeviceRegistration L663-696 · enqueueDeviceRegistration L698-713 · ensurePushTokenListener L795-812 · ensureAppStateListener L814-829 · +11 more
+- `registrationPayload.ts` (62) — Development builds use sandbox APNs; distribution builds use production APNs.
+  resolveApsEnvironment L9-11 · makeRelayDeviceRegistrationRequest L13-61
+- `remoteRegistration.test.ts` (1077) — <reference types="node" />
+  proofIat L237-246
+- `remoteRegistration.ts` (1326)
+  AgentAwarenessOperationError L74-84 · AgentAwarenessRegistrationError L86-88 · AgentAwarenessRegistrationServices L90-95 · AgentAwarenessRegistrationStatus L120 · selectedEnvironment L124-131 · setRegistrationStatus L133-145 · getAgentAwarenessRegistrationStatus L147-152 · agentAwarenessNotificationsReady L153-155 · subscribeAgentAwarenessRegistrationStatus L157-162 · DeviceRegistrationInput L179-181 · RegisterDeviceInput L183-187 · mergeAgentAwarenessRegistrationPreferences L189-194 · readRelayConfig L196-203 · canRegisterRemoteLiveActivities L205-207 · canRegisterPushNotifications L209-211 · shouldRegisterAgentAwarenessDeviceForProvider L213-218 · setAgentAwarenessRelayTokenProvider L220-306 · releaseAgentAwarenessRelayTokenProvider L307-324 · iosMajorVersion L326-333 · registrationSignature L423-442 · environmentPublishesAgentActivity L560-565 · armAgentAwarenessLiveActivityForLocalWork L567-586 · armAgentAwarenessLiveActivityForLocalWorkNow L588-636 · logRegistrationError L684-693 · runRegistrationInBackground L695-705 · mergeDeviceRegistrationInput L707-713 · registrationAddsInformation L715-722 · startPendingDeviceRegistration L724-757 · enqueueDeviceRegistration L759-774 · ensurePushTokenListener L864-881 · +12 more

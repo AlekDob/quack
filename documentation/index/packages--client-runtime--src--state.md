@@ -19,8 +19,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   parseAssetCollectionKey L42-44 · EMPTY_ASSET_URL_ATOM L46-48 · AssetUrlState L50-64 · blockedAssetUrlState L66-88 · assetUrlStateFromResult L90-111 · ResolvedAssetUrl L113 · ShownAssetUrl L115-123 · isAssetUrlRefused L124-138 · retainShownAssetUrl L139-156 · OpenAssetUrl L158-166 · retainLoadedAssetUrl L167-171 · AssetUrlTarget L173-176 · keepUnchangedFile L190-213 · makeRevisionedAssetUrlFamily L214-277 · createAssetEnvironmentAtoms L279-394 · createProjectFaviconUrlAtomFamily L395-465
 - `attachmentUploads.test.ts` (290)
   UploadRequest L16-19 · request L24-28 · createQueue L29-289
-- `attachmentUploads.ts` (331)
-  AttachmentUploadError L17-20 · attachmentUploadError L24-32 · AttachmentUploadStatus L34-38 · UploadKey L44-59 · Owner L61-70 · ATTACHMENT_UPLOADS_PER_ENVIRONMENT L71-77 · createAttachmentUploadRegistry L78-330
+- `attachmentUploads.ts` (338)
+  attachmentUploadAdvice L18-22 · AttachmentUploadError L24-27 · attachmentUploadError L31-39 · AttachmentUploadStatus L41-45 · UploadKey L51-66 · Owner L68-77 · ATTACHMENT_UPLOADS_PER_ENVIRONMENT L78-84 · createAttachmentUploadRegistry L85-337
 - `attachments.test.ts` (183)
   CreateUploadUrlCommand L25-29 · RemoveCommand L31-35 · makeCreateUploadUrl L37-47
 - `attachments.ts` (428)
@@ -31,8 +31,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `boundedThreadSnapshotHttp.test.ts` (221)
 - `boundedThreadSnapshotHttp.ts` (139)
   fetchEnvironmentBoundedThreadSnapshot L20-68 · layer L69-138
-- `cachePersistence.ts` (21) — Do not debounce upstream: its consumer can retain an older snapshot during a save.
-  runCachePersistence L7-20
+- `cachePersistence.ts` (31) — For caches every environment saves once it is live. At launch those saves all encode at the same
+  SAVE_AFTER_LAUNCH L11-13 · runCachePersistence L14-30
 - `checkpointDiff.ts` (64)
   CheckpointDiffResult L7-9 · CheckpointDiffState L11-15 · CheckpointDiffTarget L17-26 · buildCheckpointDiffTargets L27-63
 - `clientState.ts` (24) — The client's sync engines, one per environment or thread, shared by every atom over them.
@@ -50,8 +50,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `connectMcpApproval.ts` (146) — The hosted app's side of an agent sign-in on a T3 Connect environment: it reads the request
   ConnectMcpApprovalUnavailableError L28-39 · ConnectMcpApprovalAnswer L43-47 · ConnectMcpApprovalCall L49-51 · createConnectMcpApprovalCommand L135-145
 - `connections.test.ts` (102)
-- `connections.ts` (254)
-  EnvironmentCatalogState L24-27 · enabledEnvironmentIds L29-39 · environmentTurnedOff L40-45 · createCheckHttpOriginCommand L52-70 · createEnvironmentCatalogAtoms L72-253
+- `connections.ts` (257)
+  EnvironmentCatalogState L25-28 · enabledEnvironmentIds L30-40 · environmentTurnedOff L41-46 · createCheckHttpOriginCommand L53-71 · createEnvironmentCatalogAtoms L73-256
 - `contextWindow.test.ts` (256)
   sendInput L27-255
 - `contextWindow.ts` (523)
@@ -68,16 +68,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   EnvironmentHttpAuthHeaders L30-33 · withOrchestrationProtocolHeader L35-49 · executeAuthenticatedEnvironmentHttpRequest L107-120 · isHttpOriginTransportFailure L124-133 · executeConnectedEnvironmentHttpRequest L134-158
 - `environmentQueries.ts` (23) — One query on several environments as one atom; the same environments share one.
   createEnvironmentQueriesAtom L6-22
-- `environmentServers.ts` (905)
-  ServerConfigSubscriptionOptions L55-67 · ServerProviderEntry L69-71 · FetchedMachineCatalog L72-77 · withFetchedMachineCatalogs L79-107 · sameCacheValue L108-146 · makeEnvironmentServerConfigState L150-323 · EnvironmentServerWelcomeState L325-329 · EnvironmentServerLifecycleState L331-334 · EMPTY_SERVER_LIFECYCLE_STATE L336-342 · applyServerLifecycleEvent L344-377 · resolveServerWelcomeState L379-383 · resolveServerConfigValue L455-473 · FetchedWorkspaceSnapshot L487-491 · withFetchedWorkspaceSnapshots L500-524 · recordFetchedWorkspaceSnapshot L526-564 · makeServerConfigValueResolver L565-587 · RetainedSkillMentions L594 · recordSkillMentions L601-632 · ProviderRefreshReply L633-648 · EnvironmentServers L649-682 · layer L901-904
+- `environmentServers.ts` (917)
+  ServerConfigSubscriptionOptions L57-69 · ServerProviderEntry L71-73 · FetchedMachineCatalog L74-79 · withFetchedMachineCatalogs L81-109 · sameCacheValue L110-148 · makeEnvironmentServerConfigState L152-333 · EnvironmentServerWelcomeState L335-339 · EnvironmentServerLifecycleState L341-344 · EMPTY_SERVER_LIFECYCLE_STATE L346-352 · applyServerLifecycleEvent L354-387 · resolveServerWelcomeState L389-393 · resolveServerConfigValue L465-483 · FetchedWorkspaceSnapshot L497-501 · withFetchedWorkspaceSnapshots L510-534 · recordFetchedWorkspaceSnapshot L536-574 · makeServerConfigValueResolver L575-597 · RetainedSkillMentions L604 · recordSkillMentions L611-642 · ProviderRefreshReply L643-658 · EnvironmentServers L659-692 · layer L913-916
 - `environmentSessions.ts` (444)
   SessionHttpClientUnavailable L35-38 · fetchEnvironmentSessionState L43-75 · SessionStateServices L77-83 · loadEnvironmentSessionState L107-108 · initialConfigOption L110-122 · initialConfigChanges L139-152 · preparedConnectionChanges L154-159 · transportSessionChanges L161-166 · EnvironmentConnection L168 · connectionChanges L170-175 · SessionGeneration L177-180 · INITIAL_SESSION_GENERATION L182-188 · nextSessionGeneration L189-198 · EnvironmentSessions L208-229 · CachedSessionState L244-249 · SessionEntry L251-258 · layer L443
-- `environmentShells.ts` (1402)
-  EnvironmentShellStatus L57 · EnvironmentShellState L59-81 · shellSnapshotSequence L82-83 · ShellCommandDispatch L85-88 · ShellCommandReceipt L90-93 · shellCommandHistoryInvalidated L95-110 · EMPTY_SHELL_STATE L116-124 · isEnvironmentShellPending L125-127 · shellStatusForSnapshot L129-133 · withoutDeferredPullRequests L135-139 · ShellSyncError L144-152 · shellErrorText L153-160 · ShellOriginIdentity L169 · OpeningVerification L171-174 · ShellSubscribeInput L186 · ShellSubscription L188-198 · shellIdentity L200-212 · sameConnection L214-219 · descriptorShellIdentity L220-225 · sameShellIdentity L227-234 · canResumeFrom L236-244 · HttpShellOutcome L246-250 · EarlyShellLoad L252-258 · LiveShell L260-264 · makeEnvironmentShellState L266-1367 · EnvironmentShells L1368-1376 · layer L1401
+- `environmentShells.ts` (1467)
+  EnvironmentShellStatus L57 · EnvironmentShellState L59-82 · shellSnapshotSequence L83-84 · ShellCommandDispatch L86-89 · ShellCommandReceipt L91-94 · shellCommandHistoryInvalidated L96-111 · EMPTY_SHELL_STATE L117-125 · isEnvironmentShellPending L126-128 · shellStatusForSnapshot L130-134 · withoutDeferredPullRequests L136-140 · ShellSyncError L145-153 · shellErrorText L154-161 · ShellOriginIdentity L170 · OpeningVerification L172-175 · ShellSubscribeInput L187 · ShellSubscription L189-199 · shellIdentity L201-213 · sameConnection L215-220 · descriptorShellIdentity L221-226 · sameShellIdentity L228-235 · canResumeFrom L237-245 · HttpShellOutcome L247-251 · ActiveEarlyShellLoad L253-263 · EarlyShellLoad L264-266 · LiveShell L268-272 · makeEnvironmentShellState L274-1414 · EnvironmentShells L1415-1423 · layer L1466
 - `environmentStreams.ts` (65)
   runStreamInEnvironment L8-21 · followStreamInEnvironment L23-45 · removedEnvironmentIds L46-64
-- `environmentThreads.ts` (2275)
-  statusWithoutLiveData L104-108 · threadErrorText L123-126 · threadSyncError L132-139 · historyMetaFromSnapshot L141-172 · snapshotToPersist L174-201 · shouldPersistThread L203-218 · settleTurnItems L219-238 · ThreadResumeSnapshot L240-246 · ThreadResumeCache L248-259 · advanceResume L260-282 · matchesThreadSnapshot L284-306 · onlyOpenStatsChanged L307-321 · cachedThreadState L323-334 · hasMissingPendingQuestionCard L336-350 · saveLatestThreadPage L359-402 · makeEnvironmentThreadState L404-2014 · EnvironmentThreads L2015-2055 · layer L2274
+- `environmentThreads.ts` (2276)
+  statusWithoutLiveData L104-108 · threadErrorText L123-126 · threadSyncError L132-139 · historyMetaFromSnapshot L141-172 · snapshotToPersist L174-201 · shouldPersistThread L203-218 · settleTurnItems L219-238 · ThreadResumeSnapshot L240-246 · ThreadResumeCache L248-259 · advanceResume L260-282 · matchesThreadSnapshot L284-306 · onlyOpenStatsChanged L307-321 · cachedThreadState L323-333 · hasMissingPendingQuestionCard L335-349 · saveLatestThreadPage L358-401 · makeEnvironmentThreadState L403-2015 · EnvironmentThreads L2016-2056 · layer L2275
 - `fileMetadata.test.ts` (192)
 - `fileMetadata.ts` (369)
   CachedMetadata L34-37 · RetainedMetadata L39 · FileMetadataInput L41-44 · FileMetadataRequest L46-55 · createFileMetadataAtoms L57-368
@@ -90,6 +90,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   status L5-80
 - `gitActions.ts` (515)
   GitActionIconName L10 · GitDialogAction L12 · GitActionMenuItem L14-21 · GitQuickAction L23-29 · DefaultBranchActionDialogCopy L31-35 · DefaultBranchConfirmableAction L37-41 · GitActionRequestInput L43-46 · changeRequestTerminologyFor L48-52 · buildMenuItems L54-113 · resolveQuickAction L115-315 · getGitActionDisabledReason L317-422 · changeRequestKind L423-436 · requiresDefaultBranchConfirmation L438-449 · resolveDefaultBranchActionDialogCopy L451-514
+- `groupedUpdates.ts` (98) — oxlint-disable effecttsgo/global-timers -- The group's timer runs in web and native clients, outside an Effect
+  MAX_GROUP_MS L8-9 · groupUpdatesIn L18-20 · publishWaitingUpdates L61-70 · pauseUpdateGroups L71-81 · groupUpdates L82-97
 - `guestShare.test.ts` (30)
 - `guestShare.ts` (24) — Whether an environment offers "Share with guest": the user may create links there, and its
   canShareWithGuest L9-23
@@ -117,8 +119,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `newThreadProject.ts` (99)
   ProviderSettings L16-24 · projectHasReadyProvider L32-62 · selectProjectWithProvider L63-81 · resolveNewThreadProject L82-98
 - `olderSettledThreads.test.ts` (476)
-- `olderSettledThreads.ts` (547)
-  OlderSettled L32-38 · OlderSettledScope L39-48 · OlderSettledPages L49-53 · OlderSettledRow L57-60 · OlderSettledShelfEnvironment L62-70 · sortOlderSettledScopes L71-82 · olderSettledKeyRow L83-95 · olderSettledCountKey L96-111 · sameOlderSettledKey L112-124 · atOrAboveCursor L125-142 · settledShelfFrontier L143-168 · isListedSettledThread L169-179 · unloadedOlderSettledCount L180-215 · wantedOlderSettledPages L216-243 · createOlderSettledThreadAtoms L244-528 · createProjectHasThreadsAtom L529-546
+- `olderSettledThreads.ts` (557)
+  OlderSettled L32-38 · OlderSettledScope L39-48 · OlderSettledPages L49-53 · OlderSettledRow L57-60 · OlderSettledShelfEnvironment L62-70 · sortOlderSettledScopes L71-82 · olderSettledKeyRow L83-95 · olderSettledCountKey L96-111 · sameOlderSettledKey L112-124 · atOrAboveCursor L125-142 · settledShelfFrontier L143-168 · isListedSettledThread L169-179 · unloadedOlderSettledCount L180-215 · wantedOlderSettledPages L216-243 · createOlderSettledThreadAtoms L244-538 · createProjectHasThreadsAtom L539-556
 - `orchestration.ts` (335)
   ThreadLinkRequest L72-84 · createOrchestrationEnvironmentAtoms L113-334
 - `orchestrationV2Projection.test.ts` (1527)
@@ -137,8 +139,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `pendingUserInput.test.ts` (166)
 - `pendingUserInput.ts` (196) — The question fields answer handling reads. Web and mobile question types both fit it.
   PendingUserInputQuestion L2-11 · PendingUserInputDraftAnswer L13-18 · PendingUserInputAnswer L20 · normalizeDraftAnswer L22-28 · resolvePendingUserInputOptionValue L29-44 · normalizeSelectedOptionValues L45-62 · resolvePendingUserInputAnswer L63-101 · setPendingUserInputCustomAnswer L103-120 · isPendingUserInputOptionSelected L122-140 · togglePendingUserInputOptionSelection L141-177 · buildPendingUserInputAnswers L178-195
-- `presentation.test.ts` (199)
-  entry L18-32 · config L33-38 · harness L39-198
+- `presentation.test.ts` (264)
+  entry L25-39 · config L40-45 · harness L46-263
 - `presentation.ts` (436)
   mapsEqual L26-42 · orderPinnedEnvironmentsFirst L43-69 · orderedCatalogEntries L71-75 · sameConnection L77-87 · sameRouteIds L89-91 · withoutProviders L93-109 · EnvironmentPresentationWithProviders L111-116 · createEnvironmentPresentationAtoms L118-258 · EnvironmentConnectionSummary L260-278 · projectEnvironmentConnectionSummary L280-300 · isExpectedOffline L302-309 · createEnvironmentSummaryAtoms L311-435
 - `preview.ts` (121)
@@ -154,8 +156,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   createEnvironmentProjectAtoms L17-135
 - `projectFaviconUrls.ts` (138)
   projectFaviconResource L23-27 · ProjectFaviconKey L72-78 · ProjectFaviconUrls L85-96 · layer L133-137
-- `projectGrouping.test.ts` (551)
-  makeProject L90-107 · settings L109-550
+- `projectGrouping.test.ts` (571)
+  makeProject L110-127 · settings L129-570
 - `projectGrouping.ts` (790)
   ProjectGroupingSettings L23-26 · ProjectGroupingMode L28 · selectProjectGroupingSettings L30-35 · uniqueNonEmptyValues L37-49 · deriveRepositoryRelativeProjectPath L51-88 · isRepositoryRootProject L89-93 · RepositoryFolderProject L95-97 · repositoryFolderSpelling L98-110 · repositoryFolderMatcher L111-130 · findSameRepositoryFolderProject L131-154 · selectGroupDefaultProject L155-165 · groupIconFallbacks L166-179 · sameProjects L180-187 · memberIconFallbacks L189-203 · derivePhysicalProjectKeyFromPath L205-207 · derivePhysicalProjectKey L209-213 · deriveProjectGroupingOverrideKey L215-219 · getProjectOrderKey L221-225 · resolveProjectGroupingMode L227-235 · deriveRepositoryScopedKey L237-261 · deriveLogicalProjectKey L263-284 · deriveLogicalProjectKeyFromSettings L286-300 · resolveGroupDefaultProject L301-321 · selectGroupProjectPerEnvironment L322-348 · resolveScratchProjectScopeKey L350-383 · isSubfolderOfRepositoryGroup L385-396 · projectDisplayNamesByKey L397-416 · singleGroupRenameTitle L418-435 · deriveProjectGroupLabel L437-498 · ProjectGroupMember L500-503 · +15 more
 - `projectRemoval.ts` (146)
@@ -163,9 +165,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `projectTrackedFolders.test.ts` (25)
 - `projectTrackedFolders.ts` (42) — Folders a project's `.code-workspace` file lists that the project does not cover yet. The
   suggestedTrackedFolders L10-27 · appendTrackedFolders L28-41
-- `projects.test.ts` (45)
-- `projects.ts` (263)
-  isWindowsPlatform L12-14 · collapsePosixRoot L16-17 · getAbsolutePathKind L19-27 · preferredPathSeparator L29-34 · hasTrailingPathSeparator L36-40 · splitPathSegments L42-44 · getLastPathSeparatorIndex L46-51 · splitAbsolutePath L53-81 · isFilesystemBrowseQuery L83-94 · isUnsupportedWindowsProjectPath L96-98 · resolveProjectPathForDispatch L100-106 · resolveProjectPath L108-154 · hasUnrepresentableProjectPathWhitespace L155-168 · findProjectByPath L170-182 · isScratchProject L184-193 · inferProjectTitleFromPath L195-208 · appendBrowsePathSegment L210-213 · getBrowseLeafPathSegment L215-218 · getBrowseDirectoryPath L220-226 · ensureBrowseDirectoryPath L228-234 · getBrowseParentPath L236-253 · canNavigateUp L255-262
+- `projects.test.ts` (75)
+- `projects.ts` (279)
+  isWindowsPlatform L13-15 · collapsePosixRoot L17-18 · getAbsolutePathKind L20-28 · preferredPathSeparator L30-35 · hasTrailingPathSeparator L37-41 · splitPathSegments L43-45 · getLastPathSeparatorIndex L47-52 · splitAbsolutePath L54-82 · isFilesystemBrowseQuery L84-95 · isUnsupportedWindowsProjectPath L97-101 · resolveFolderPickerInitialPath L102-112 · resolveProjectPathForDispatch L114-120 · resolveProjectPath L122-169 · hasUnrepresentableProjectPathWhitespace L170-184 · findProjectByPath L186-198 · isScratchProject L200-209 · inferProjectTitleFromPath L211-224 · appendBrowsePathSegment L226-229 · getBrowseLeafPathSegment L231-234 · getBrowseDirectoryPath L236-242 · ensureBrowseDirectoryPath L244-250 · getBrowseParentPath L252-269 · canNavigateUp L271-278
 - `providerInstanceDisplay.ts` (295)
   humanizeSlug L10-16 · resolveProviderInstanceDisplayName L18-31 · providerInstanceGlyphs L35-43 · providerInstanceWords L45-58 · providerInstanceInitials L60-69 · ProviderInstanceInitialsEntry L71-76 · distinguishingInitials L77-101 · resolveProviderInstanceInitials L102-123 · normalizeProviderAccentColor L125-129 · providerAccentForegroundColor L131-146 · providerInstanceTabMetrics L147-163 · ProviderInstanceBadgeEntry L165-171 · isBadgeSibling L172-179 · shouldShowInstanceBadge L181-191 · ProviderInstanceBadge L193-200 · createProviderInstanceBadgeResolver L201-247 · ProviderReadinessSnapshot L249-258 · isProviderCheckPending L259-265 · isProviderSnapshotHealthy L266-282 · isProviderSnapshotPickerReady L283-294
 - `pullRequestDiffHttp.ts` (122)
@@ -205,27 +207,27 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `sameData.test.ts` (29)
 - `sameData.ts` (64) — Structural equality for decoded wire data: plain objects and arrays compare by content, values
   sameData L10-43 · sameDataIgnoring L44-63
-- `savedDrafts.ts` (46) — A draft this build cannot decode, kept as it was saved. A list, because keys can repeat.
-  UnreadableSavedDraft L5-8 · UnreadableSavedDraft L9-15 · readSavedDrafts L16-38 · mergeSavedDraftAttachments L39-45
+- `savedDrafts.ts` (55) — A draft this build cannot decode, kept as it was saved. A list, because keys can repeat.
+  UnreadableSavedDraft L5-8 · UnreadableSavedDraft L9-15 · readSavedDrafts L16-38 · createDraftSaveReporter L39-47 · mergeSavedDraftAttachments L48-54
 - `scratchProjectTitle.ts` (22) — The English title the server gives a new scratch project; shown translated.
   SCRATCH_PROJECT_TITLE L7-12 · scratchProjectDefaultLabel L13-21
 - `server.test.ts` (535)
-- `server.ts` (2395)
-  mapLifecycleResult L114-127 · hasFeatureFlag L128-133 · diagnosticsHistorySinceTimestamp L135-165 · alignedDiagnosticsBucketStart L167-169 · mergeIncrementalDiagnosticsBuckets L171-261 · isUnknownRequestTag L262-272 · hydrateUsageSummary L274-286 · ServerUpdateStage L288 · ServerUpdateState L290-308 · ServerUpdateTarget L310-313 · WorkflowRunAboutRow L320-323 · serverUpdateStateAtom L325-331 · ServerUpdateResumeTimeoutError L333-349 · ServerUpdateProgressIncompleteError L351-366 · ServerUpdateTerminalError L372-406 · matchesServerUpdateReadyEvent L411-424 · matchesServerUpdateResumeEvent L425-435 · validateServerUpdateReadyEvent L437-468 · nudgeReconnectDuringUpdateRestart L469-492 · waitForNextEnvironmentReconnect L494-503 · waitForDesktopUpdateTarget L533-557 · serverUpdateStateForProgressEvent L559-578 · serverUpdateStateForServerVersion L580-590 · serverUpdateFailureMessage L592-598 · serverUpdateFailure L599-610 · desktopTrackMismatchText L611-616 · localizeServerSelfUpdateError L621-628 · serverUpdateFailureText L630-637 · MoreInfoLinkParts L643-648 · splitMoreInfoLink L649-672 · +7 more
+- `server.ts` (2420)
+  mapLifecycleResult L115-128 · hasFeatureFlag L129-134 · diagnosticsHistorySinceTimestamp L136-166 · alignedDiagnosticsBucketStart L168-170 · mergeIncrementalDiagnosticsBuckets L172-262 · isUnknownRequestTag L263-273 · hydrateUsageSummary L275-287 · ServerUpdateStage L289 · ServerUpdateState L291-309 · ServerUpdateTarget L311-314 · WorkflowRunAboutRow L321-324 · serverUpdateStateAtom L326-332 · ServerUpdateResumeTimeoutError L334-350 · ServerUpdateProgressIncompleteError L352-367 · ServerUpdateTerminalError L373-407 · matchesServerUpdateReadyEvent L412-425 · matchesServerUpdateResumeEvent L426-436 · validateServerUpdateReadyEvent L438-469 · nudgeReconnectDuringUpdateRestart L470-493 · waitForNextEnvironmentReconnect L495-504 · waitForDesktopUpdateTarget L534-558 · serverUpdateStateForProgressEvent L560-579 · serverUpdateStateForServerVersion L581-591 · serverUpdateFailureMessage L593-599 · serverUpdateFailure L600-611 · desktopTrackMismatchText L612-617 · localizeServerSelfUpdateError L622-629 · serverUpdateFailureText L631-638 · MoreInfoLinkParts L644-649 · splitMoreInfoLink L650-673 · +7 more
 - `serverConfigProjection.test.ts` (569)
 - `serverConfigProjection.ts` (431)
   ServerConfigProjection L16-25 · withoutEnvironmentThemes L26-46 · reuseUnchanged L47-117 · ServerProviders L119-124 · withHeldProviderCatalogs L125-147 · expandServerConfigStreamEvent L148-211 · applyServerConfigProjection L213-430
 - `session.test.ts` (170)
-- `session.ts` (224)
-  sessionStateRetryDelayMs L51-52 · sessionDeniesScope L69-75 · isSessionRejection L77-85 · makeEnvironmentSessionAtoms L97-211 · createEnvironmentSessionAtoms L215-223
+- `session.ts` (227)
+  sessionStateRetryDelayMs L52-53 · sessionDeniesScope L70-76 · isSessionRejection L78-86 · makeEnvironmentSessionAtoms L98-214 · createEnvironmentSessionAtoms L218-226
 - `sharedSettings.test.ts` (56)
 - `sharedSettings.ts` (121)
   SettingsEnvironmentState L7-10 · supportsSharedSettingsSync L12-16 · isServerConfigPending L17-24 · isSettingsConfigPending L25-34 · isSettingsScopeConfigPending L35-60 · T3_TOOLS_TITLE L62 · alwaysAllowedCount L63 · projectToolApprovals L65-103 · revokeToolApprovalWrites L104-120
 - `sharedSubscriptions.test.ts` (60)
 - `sharedSubscriptions.ts` (51) — One run of `lookup(key)` per key, however many read it: each reader gets the latest value,
   make L16-50
-- `shell.ts` (182)
-  EnvironmentShellSummary L13-17 · shellSummariesEqual L27-36 · mapsEqual L38-48 · createEnvironmentShellSummaryAtom L50-89 · createEnvironmentServerConfigsAtom L91-115 · createEnvironmentShellProgressAtoms L116-131 · createEnvironmentShellAtoms L133-181
+- `shell.ts` (187)
+  EnvironmentShellSummary L14-18 · shellSummariesEqual L28-37 · mapsEqual L39-49 · createEnvironmentShellSummaryAtom L51-90 · createEnvironmentServerConfigsAtom L92-116 · createEnvironmentShellProgressAtoms L117-132 · createEnvironmentShellAtoms L134-186
 - `shellCommands.ts` (17)
   createShellEnvironmentAtoms L7-16
 - `shellPullRequests.ts` (105)
@@ -233,23 +235,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `shellReducer.test.ts` (514)
 - `shellReducer.ts` (430)
   sameThreadPullRequests L10-21 · reuseUnchangedThreadShells L22-50 · getShellArrayReplacementIndex L56-61 · findIndexById L63-73 · replaceShellArrayAt L74-88 · removeById L90-101 · retainRepositoryIdentity L103-115 · MergeShellSnapshotOptions L117-124 · mergeShellSnapshotProjects L126-174 · applyShellStreamThreadPatch L176-192 · applyActiveThreadPatch L194-211 · applyShellStreamEvent L213-293 · batchRows L294-315 · ShellStreamEvent L317-320 · hasSingleRowEvent L322-328 · applyShellStreamEventsWithStatus L329-423 · applyShellStreamEvents L424-429
-- `shellSnapshotHttp.ts` (171)
-  ShellSnapshotOptions L26-37 · ShellHttpSnapshot L38-40 · ShellHttpAnswer L42-46 · fetchEnvironmentShellSnapshot L49-86 · ShellSnapshotLoader L128-136 · layer L138-170
+- `shellSnapshotHttp.ts` (177)
+  ShellSnapshotOptions L26-39 · ShellHttpSnapshot L40-42 · ShellHttpAnswer L44-48 · fetchEnvironmentShellSnapshot L51-90 · ShellSnapshotLoader L134-142 · layer L144-176
 - `snapshots.ts` (23)
   createEnvironmentSnapshotAtom L9-22
 - `sourceControl.ts` (116)
   createSourceControlEnvironmentAtoms L16-115
-- `steadyShells.test.ts` (826)
-  Thread L39 · Phase L67-72
-- `steadyShells.ts` (743) — oxlint-disable effecttsgo/global-timers -- The release timer runs in web and native clients, outside an Effect
-  SYNCING_SHOW_DELAY_MS L34 · SteadyShellInput L36-64 · AppOpenedAt L72-74 · createAppReturningAtom L81-96 · createShownConnectionPhaseAtom L97-112 · SteadyShellSignals L113-120 · SteadyShellMode L132 · ThreadShell L134 · SteadyShell L136-159 · SteadyShellsState L161-176 · EMPTY_STEADY_SHELLS_STATE L178-186 · sameShell L188-203 · asksUser L204-215 · holdChangedRows L216-247 · showUrgentRows L258-283 · stepSteadyShells L284-463 · activeConnection L464-474 · checkingIn L475-487 · refreshing L488-496 · retryingAt L497-507 · createSteadyShellAtoms L508-742
+- `steadyShells.test.ts` (853)
+  Thread L40 · Phase L68-73
+- `steadyShells.ts` (756) — oxlint-disable effecttsgo/global-timers -- The release timer runs in web and native clients, outside an Effect
+  SYNCING_SHOW_DELAY_MS L34 · SteadyShellInput L36-69 · AppOpenedAt L77-79 · createAppReturningAtom L86-101 · createShownConnectionPhaseAtom L102-117 · SteadyShellSignals L118-125 · SteadyShellMode L137 · ThreadShell L139 · SteadyShell L141-166 · SteadyShellsState L168-183 · EMPTY_STEADY_SHELLS_STATE L185-193 · sameShell L195-211 · asksUser L212-223 · holdChangedRows L224-255 · showUrgentRows L266-291 · stepSteadyShells L292-475 · activeConnection L476-486 · checkingIn L487-499 · refreshing L500-508 · retryingAt L509-519 · createSteadyShellAtoms L520-755
 - `subagentDisplay.test.ts` (65)
 - `subagentDisplay.ts` (255)
   subagentGroupSummary L16-46 · summarizeSubagentStatuses L56-72 · formatSubagentDisplayTitle L74-81 · resolveSubagentMetadata L83-159 · subagentDetailPreview L161-200 · markdownText L208-235 · subagentCardDetail L237-242 · subagentCardPreview L243-254
 - `subagentRuntime.test.ts` (329)
   ProjectedSubagent L23 · subagent L25-38
-- `subagentRuntime.ts` (554)
-  RuntimeSubagentStatus L17-25 · SubagentUsage L27-35 · SubagentActivityEntry L37-40 · SubagentWorkflowPhase L42-45 · SubagentRunHandles L47-52 · RuntimeSubagent L54-86 · isTerminalSubagentStatus L95-97 · isActiveSubagentStatus L99-101 · isLiveSubagentTurnItem L103-107 · countLiveSubagentTurnItems L108-123 · createSubagentWakeMatcher L124-153 · isMonitorWake L154-156 · waitingOnSubagentsLabel L158-168 · SubagentWorkflowGroup L170-180 · workflowUsage L182-195 · workflowMemberCachedLabel L196-200 · isoFromEpochMillis L202-204 · workflowMembersToRuntime L206-257 · promptTitle L259-268 · workflowMemberModelSelection L270-283 · projectedSubagentsToRuntime L285-341 · deriveWorkflowGroups L343-407 · isWorkflowScriptMessage L415-423 · ProjectedSubagent L425-426 · WorkflowOpening L428-443 · resolveWorkflowOpening L444-483 · workflowOpeningParentThreadId L484-493 · workflowOpeningHeadline L503-553
+- `subagentRuntime.ts` (573)
+  RuntimeSubagentStatus L18-26 · SubagentUsage L28-36 · SubagentActivityEntry L38-41 · SubagentWorkflowPhase L43-46 · SubagentRunHandles L48-53 · RuntimeSubagent L55-87 · isTerminalSubagentStatus L96-98 · isActiveSubagentStatus L100-102 · isLiveSubagentTurnItem L104-108 · changedWorkflowAgents L109-123 · countLiveSubagentTurnItems L124-142 · createSubagentWakeMatcher L143-172 · isMonitorWake L173-175 · waitingOnSubagentsLabel L177-187 · SubagentWorkflowGroup L189-199 · workflowUsage L201-214 · workflowMemberCachedLabel L215-219 · isoFromEpochMillis L221-223 · workflowMembersToRuntime L225-276 · promptTitle L278-287 · workflowMemberModelSelection L289-302 · projectedSubagentsToRuntime L304-360 · deriveWorkflowGroups L362-426 · isWorkflowScriptMessage L434-442 · ProjectedSubagent L444-445 · WorkflowOpening L447-462 · resolveWorkflowOpening L463-502 · workflowOpeningParentThreadId L503-512 · workflowOpeningHeadline L522-572
 - `terminal.test.ts` (1550)
   run L54-63 · CommandInput L87-91 · setup L93-407 · makeSnapshot L516-1549
 - `terminal.ts` (677)
@@ -263,8 +265,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   speak L27-108
 - `threadActivityAnnouncement.ts` (220) — Background threads say these too, so a status sounds the same wherever it's heard.
   ThreadActivityStatus L10-12 · THREAD_STATUS_TEXT L13-20 · ThreadActivitySnapshot L22-28 · ThreadAnnouncementMemory L30-41 · runOutcomeText L56-71 · RunState L73-82 · isDetailBehindShell L83-94 · announcedRun L95-108 · nextThreadAnnouncement L109-192 · offeredPromptSuggestion L193-219
-- `threadAlertKinds.ts` (10) — Which thread alerts a device raises. Only when needed keeps finished turns quiet; approvals, questions and fai
-  resolveThreadAlertKinds L2-9
+- `threadAlertKinds.ts` (21) — Keep the saved Chats filter during startup, then ignore removed or disabled environments.
+  liveActivityEnvironmentId L5-12 · resolveThreadAlertKinds L13-20
 - `threadCheckpoints.test.ts` (219)
   checkpoint L22-41 · message L43-218
 - `threadCheckpoints.ts` (208)
@@ -276,16 +278,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LoadEarlierThreadHistoryInput L92-100 · createThreadEnvironmentAtoms L102-576
 - `threadDetail.test.ts` (1196)
   withItem L80-100 · withOpens L102-523 · replaceItem L731-842
-- `threadDetail.ts` (1184)
-  deriveWorkspaceMutationId L70-99 · TurnItem L101 · VisibleTurnItem L102 · AppThread L103-106 · isNonWorkflowMessageReplacement L110-132 · isPendingRequestItem L134-141 · queueWorkflowStatesEqual L142-160 · toThreadStructureTurnItem L162-171 · toThreadStructureVisibleTurnItem L173-186 · isCompleteTurnItemRow L187-194 · toThreadStructureThread L195-205 · toStructureArray L206-218 · toThreadStructure L220-245 · isBlankText L254-261 · sameTurnItemStructure L263-275 · sameMessageStructure L276-283 · sameProjectionArray L285-298 · sameVisibleTurnItemStructure L300-311 · sameApartFromStreamedAssistantText L312-334 · sameApartFromStreamedTurnText L335-359 · sameThreadStructure L360-404 · makeEnvironmentThreadSelector L405-422 · makeThreadStructureSelector L423-448 · makeThreadOutlineSelector L449-499 · makeUsageLimitNoticeRowsSelector L500-515 · makeVisibleTurnItemsSelector L516-539 · makeQuietVisibleTurnItemsSelector L540-564 · makeTimelineVisibleTurnItemsSelector L565-580 · makeQueueWorkflowSelector L581-630 · makeRunStopSelector L631-656 · +8 more
+- `threadDetail.ts` (1203)
+  deriveWorkspaceMutationId L78-107 · TurnItem L109 · VisibleTurnItem L110 · AppThread L111-114 · isNonWorkflowMessageReplacement L118-140 · isPendingRequestItem L142-149 · queueWorkflowStatesEqual L150-168 · toThreadStructureTurnItem L170-179 · toThreadStructureVisibleTurnItem L181-194 · isCompleteTurnItemRow L195-202 · toThreadStructureThread L203-213 · toStructureArray L214-226 · toThreadStructure L228-253 · isBlankText L262-269 · sameTurnItemStructure L271-283 · sameMessageStructure L284-291 · sameProjectionArray L293-306 · sameVisibleTurnItemStructure L308-319 · sameApartFromStreamedAssistantText L320-342 · sameApartFromStreamedTurnText L343-367 · sameThreadStructure L368-412 · makeEnvironmentThreadSelector L413-430 · makeThreadStructureSelector L431-456 · makeThreadOutlineSelector L457-507 · makeUsageLimitNoticeRowsSelector L508-523 · makeVisibleTurnItemsSelector L524-547 · makeQuietVisibleTurnItemsSelector L548-572 · makeTimelineVisibleTurnItemsSelector L573-588 · makeQueueWorkflowSelector L589-638 · makeRunStopSelector L639-664 · +8 more
 - `threadExecution.test.ts` (715)
   request L41-56 · run L58-714
 - `threadExecution.ts` (1286)
   pendingProviderStartup L72-81 · sessionNeedsLaunch L83-85 · deriveProviderExtensionStatuses L91-124 · latestMatchingRun L126-139 · providerStartingPhase L140-159 · ProviderDrivers L160-164 · presentProviderStarting L165-190 · startupPhaseFor L191-199 · providerStarting L201-216 · runHasProviderOutput L217-221 · summarizeThreadRun L223-260 · presentedUsageLimitRun L262-273 · presentedLatestRun L275-279 · deriveLatestThreadRun L281-284 · deriveThreadActivityRun L286-299 · deriveRunlessWorkStartedAt L300-303 · ProviderSubagentStatus L305-309 · deriveProviderSubagentStatus L311-324 · deriveReportedModelSelection L326-335 · REASONING_EFFORT_OPTION_IDS L337-346 · formatModelSelectionEffort L348-384 · formatSubagentEffort L385-402 · formatSelectedEffort L403-422 · formatProviderSubagentStatus L436-461 · deriveResumableRunId L462-486 · runProviderSession L488-505 · canResumeThread L506-513 · deriveThreadRuntime L515-524 · deriveThreadStructureRuntime L525-573 · threadErrorSource L581-608 · +31 more
 - `threadFamilies.test.ts` (331)
   mountedStreamHarness L48-112
-- `threadFamilies.ts` (353)
-  MountedRows L29-32 · ThreadFamilyRead L39 · threadFamilyRead L41-54 · threadFamilyRowsMissingFromShell L55-78 · createThreadFamilyAtoms L79-352
+- `threadFamilies.ts` (393)
+  MountedRows L32-35 · ThreadFamilyRead L42 · threadFamilyRead L44-55 · createThreadActiveAgentCountAtom L56-87 · threadFamilyRowsMissingFromShell L88-111 · createThreadFamilyAtoms L112-392
 - `threadFeedback.test.ts` (62)
 - `threadFeedback.ts` (132)
   CodexFeedbackSubmissionDetails L13-17 · CodexFeedbackSubmission L19-24 · parseCodexFeedbackCommand L26-33 · codexFeedbackNotice L35-52 · LocalChatMessage L54-62 · codexFeedbackMessage L64-95 · submitCodexFeedback L97-131
@@ -302,8 +304,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fetchEnvironmentThreadHistoryPage L18-58
 - `threadHistoryMerge.test.ts` (2257)
   row L42-2256
-- `threadHistoryMerge.ts` (886)
-  ThreadHistoryRow L15-18 · ThreadHistoryGapSeam L20-27 · ThreadHistoryGap L28-31 · ThreadHistoryMeta L33-43 · oldestHistorySeam L45-50 · CutOffRun L52-54 · cutOffRun L55-70 · holdsHistoryCursor L71-75 · EMPTY_THREAD_HISTORY_META L77-84 · clearActiveHistoryLoading L86-94 · HistoryRowKey L96 · renumberVisible L101-107 · placeByOrdinal L108-129 · interleavePage L130-160 · deferredWorkRequiresDeferredTurnPage L162-180 · mergeOlderHistoryIntoProjection L182-353 · mergeOlderSubagentsIntoProjection L354-363 · messageFromHistoryTurnItem L365-412 · mergeRestoredHistoryMessagesIntoProjection L413-535 · mergeOlderMessagesIntoProjection L536-656 · applyHistoryPageMeta L658-684 · applyHistoryRangeMeta L685-785 · historyGapSeamsByRow L786-818 · shouldShowLoadEarlierControl L820-825 · startsTurn L826-835 · MAX_AUTO_CONTINUE_HISTORY_PAGES L836 · MAX_AUTO_CONTINUE_HISTORY_ITEMS L837 · MAX_AUTO_CONTINUE_HISTORY_BYTES L838 · EarlierHistoryContinuationBudget L840-844 · EMPTY_EARLIER_HISTORY_CONTINUATION_BUDGET L846-856 · +1 more
+- `threadHistoryMerge.ts` (896)
+  ThreadHistoryRow L15-18 · ThreadHistoryGapSeam L20-27 · ThreadHistoryGap L28-31 · ThreadHistoryMeta L33-43 · oldestHistorySeam L45-50 · CutOffRun L52-54 · cutOffRun L55-70 · holdsHistoryCursor L71-75 · EMPTY_THREAD_HISTORY_META L77-84 · clearActiveHistoryLoading L86-94 · HistoryRowKey L96 · renumberVisible L101-107 · placeByOrdinal L108-129 · interleavePage L130-160 · deferredWorkRequiresDeferredTurnPage L162-180 · mergeOlderHistoryIntoProjection L182-363 · mergeOlderSubagentsIntoProjection L364-373 · messageFromHistoryTurnItem L375-422 · mergeRestoredHistoryMessagesIntoProjection L423-545 · mergeOlderMessagesIntoProjection L546-666 · applyHistoryPageMeta L668-694 · applyHistoryRangeMeta L695-795 · historyGapSeamsByRow L796-828 · shouldShowLoadEarlierControl L830-835 · startsTurn L836-845 · MAX_AUTO_CONTINUE_HISTORY_PAGES L846 · MAX_AUTO_CONTINUE_HISTORY_ITEMS L847 · MAX_AUTO_CONTINUE_HISTORY_BYTES L848 · EarlierHistoryContinuationBudget L850-854 · EMPTY_EARLIER_HISTORY_CONTINUATION_BUDGET L856-866 · +1 more
 - `threadInbox.test.ts` (267)
   thread L14-266
 - `threadInbox.ts` (487) — oxlint-disable effecttsgo/global-timers -- Shelf placement timers run in web and native clients, outside an Ef
@@ -312,10 +314,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Target L27 · Threads L32 · Thread L33 · Filtered L34 · released L38-44 · replacedRow L57-77 · withoutBranchPullRequestsLinkedElsewhere L78-99 · createOptimisticThreadLifecycle L100-213
 - `threadLinks.ts` (36) — Scope the parse to the mounted message. A global family would retain every streamed prefix on Hermes.
   createThreadLinksAtom L14-35
-- `threadList.test.ts` (46)
-  shell L7-45
-- `threadList.ts` (587)
-  THREAD_LIST_SETTLED_INITIAL_COUNT L36 · THREAD_LIST_SETTLED_PAGE_COUNT L37 · ThreadListSection L39 · VisibleThreadListThread L41-48 · FilterVisibleThreadListOptions L50-54 · sortSnoozedThreads L60-68 · sameElements L70-79 · reuseLastSort L80-96 · createMemoizedSettledThreadSorter L97-106 · createMemoizedSectionThreadSorters L107-114 · ThreadListSectionSorters L116-125 · filterVisibleThreadListThreads L126-154 · resolveThreadListSection L156-167 · PartitionableThread L169-203 · PartitionThreadListInput L205-231 · ThreadListPartition L233-242 · partitionThreadList L244-335 · pushToSection L337-363 · routeThreadOnly L365-374 · DeriveThreadListShelvesInput L376-390 · DerivedThreadListShelves L392-402 · deriveThreadListShelves L404-459 · ThreadListMessageMatches L460 · ThreadListSearchOptions L462-473 · searchThreadList L474-538 · canLeadThreadList L539-556 · resolveOlderSettledScopes L557-586
+- `threadList.test.ts` (76)
+  shell L7-75
+- `threadList.ts` (596)
+  THREAD_LIST_SETTLED_INITIAL_COUNT L36 · THREAD_LIST_SETTLED_PAGE_COUNT L37 · ThreadListSection L39 · VisibleThreadListThread L41-48 · FilterVisibleThreadListOptions L50-54 · sortSnoozedThreads L62-77 · sameElements L79-88 · reuseLastSort L89-105 · createMemoizedSettledThreadSorter L106-115 · createMemoizedSectionThreadSorters L116-123 · ThreadListSectionSorters L125-134 · filterVisibleThreadListThreads L135-163 · resolveThreadListSection L165-176 · PartitionableThread L178-212 · PartitionThreadListInput L214-240 · ThreadListPartition L242-251 · partitionThreadList L253-344 · pushToSection L346-372 · routeThreadOnly L374-383 · DeriveThreadListShelvesInput L385-399 · DerivedThreadListShelves L401-411 · deriveThreadListShelves L413-468 · ThreadListMessageMatches L469 · ThreadListSearchOptions L471-482 · searchThreadList L483-547 · canLeadThreadList L548-565 · resolveOlderSettledScopes L566-595
 - `threadListEnvironments.test.ts` (362)
   makeConfig L10-361
 - `threadListEnvironments.ts` (247) — Distinct registry agents have distinct logos; local agents share one fallback glyph.
@@ -345,16 +347,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadRetention.ts` (2)
   THREAD_SNAPSHOT_IDLE_TTL_MS L1
 - `threadSearch.test.ts` (434)
-- `threadSearch.ts` (588)
-  ThreadOpenLedger L37-53 · makeThreadOpenLedger L55-124 · appThreadOpens L125 · threadSearchSubject L126 · threadSearchRecency L127 · claimThreadOpen L128-130 · ThreadOpens L131-135 · EnvironmentThreadSearchMatch L137-139 · ThreadSearchResultsState L141-156 · titleQueryWords L159-173 · threadTitleMatchesQuery L174-179 · MovableThread L181-189 · filterWithoutMovedCopies L190-210 · filterSearchableThreads L211-230 · ThreadSearchScope L231-238 · ThreadSearchScope L239 · groupProjectIdsByEnvironment L241-260 · makeThreadSearchKey L276-283 · parseThreadSearchKey L285-287 · threadSearchMatchKey L289-299 · createThreadSearchResultsAtomFamily L300-390 · ThreadSearchShell L392-415 · ThreadRecency L417 · threadRecency L419-436 · buildThreadSearchSubject L438-465 · ShownOrder L466-475 · THREAD_SEARCH_SETTLE_MS L482-488 · leadFor L489-496 · insertLead L497-513 · nextShownOrder L514-560 · +2 more
+- `threadSearch.ts` (589)
+  ThreadOpenLedger L37-53 · makeThreadOpenLedger L55-124 · appThreadOpens L125 · threadSearchSubject L126 · threadSearchRecency L127 · claimThreadOpen L128-130 · ThreadOpens L131-135 · EnvironmentThreadSearchMatch L137-139 · ThreadSearchResultsState L141-156 · titleQueryWords L159-173 · threadTitleMatchesQuery L174-179 · MovableThread L181-189 · filterWithoutMovedCopies L190-210 · filterSearchableThreads L211-230 · ThreadSearchScope L231-238 · ThreadSearchScope L239 · groupProjectIdsByEnvironment L241-260 · makeThreadSearchKey L276-283 · parseThreadSearchKey L285-287 · threadSearchMatchKey L289-299 · createThreadSearchResultsAtomFamily L300-390 · ThreadSearchShell L392-415 · ThreadRecency L417 · threadRecency L419-436 · buildThreadSearchSubject L438-465 · ShownOrder L466-475 · THREAD_SEARCH_SETTLE_MS L483-489 · leadFor L490-497 · insertLead L498-514 · nextShownOrder L515-561 · +2 more
 - `threadSelection.ts` (247)
   ThreadSelectionState L7-13 · IDLE_THREAD_SELECTION L15 · threadSelectionKey L17-21 · enterThreadSelection L23-29 · exitThreadSelection L31-33 · beginThreadSelectionDelete L35-38 · finishThreadSelectionDelete L40-60 · toggleThreadSelection L62-71 · areAllVisibleThreadsSelected L73-82 · toggleSelectAllThreads L84-95 · availableSelectedKeys L96-105 · pruneThreadSelection L107-116 · BulkPrimaryThreadAction L118 · BulkSecondaryThreadAction L119 · BulkThreadActionsPlan L121-140 · canMarkThreadUnread L141-152 · resolveBulkThreadActions L154-246
 - `threadSettled.ts` (583) — oxlint-disable effecttsgo/global-date -- UI snooze presets use local calendar boundaries and Intl labels.
   SettlementRunLike L13-21 · SettlementRuntimeLike L23-31 · QueuedThreadShell L33-44 · QUEUED_TURN_START_GRACE_MS L45 · hasQueuedTurnStart L47-74 · ThreadSnoozeShell L76-85 · pendingQuestionAt L87-99 · threadRaisedHandWhileSnoozed L100-125 · failureEdgeAt L126-134 · canSnooze L136-160 · effectiveSnoozed L162-171 · threadWokeAt L173-202 · isIndefiniteSnooze L216-218 · SnoozePreset L220-225 · SnoozePresetOptions L227-233 · snoozeTimeOfDayLabel L235-241 · snoozeDateAt L242-246 · snoozeDurationLabel L247-279 · snoozePresetDaysAhead L301-310 · snoozePresetLabel L311-325 · snoozePresetId L327-334 · nextSnoozeOccurrence L335-342 · resolveSnoozePreset L344-392 · resolveSnoozePresets L393-427 · pickSnoozePreset L428-448 · snoozeWakeLabel L450-462 · snoozeTimeLeft L464-479 · snoozeRemainingLabel L480-497 · CustomSnoozeInput L499-505 · resolveCustomSnooze L507-525 · +5 more
-- `threadShell.test.ts` (1485)
-  makeHarness L40-1484
-- `threadShell.ts` (1466)
-  isShownUnderParent L76-92 · movedThreadCopyKeys L93-131 · resolveListedAncestorThreadRef L132-167 · subagentRequest L181-194 · RolledUpRequest L195 · sideChatRequest L226-229 · pendingSubagentRequestsByThread L240-291 · childThreadInputsTitle L304-374 · sameQuietThreadShell L375-389 · quietRows L390-414 · quietThreadShellList L429-440 · ThreadWorkspace L441-444 · sameQuietThread L455-468 · selectThreadShell L483-506 · createEnvironmentThreadShellAtoms L508-1465
+- `threadShell.test.ts` (1520)
+  makeHarness L40-1519
+- `threadShell.ts` (1524)
+  isShownUnderParent L78-94 · movedThreadCopyKeys L95-133 · resolveListedAncestorThreadRef L134-169 · subagentRequest L183-196 · RolledUpRequest L197 · sideChatRequest L228-231 · pendingSubagentRequestsByThread L242-293 · childThreadInputsTitle L306-376 · sameQuietThreadShell L377-391 · quietRows L392-416 · quietThreadShellList L431-442 · ThreadWorkspace L443-446 · sameQuietThread L457-470 · selectThreadShell L485-508 · createEnvironmentThreadShellAtoms L510-1523
 - `threadShellUpdates.ts` (166)
   Row L17 · applyOnce L25-35 · settle L36-53 · unsettle L55-69 · snooze L71-84 · unsnooze L86-90 · setAutoSettle L92-97 · pin L99-110 · unpin L112-116 · reorderPin L118-120 · reorderActive L122-126 · setModelSelection L127-129 · rename L131-137 · markUnread L138-149 · setGroup L151-156 · archive L157-161 · remove L162-165
 - `threadSnapshotHttp.ts` (40)
@@ -365,18 +367,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   TestThread L18 · makeThread L20-239
 - `threadSort.ts` (568)
   ThreadSortInput L12-21 · toSortableTimestamp L23-27 · SettledThreadTimestampInput L29-32 · maxTimestampMs L34-38 · resolveThreadActivityTimestampMs L40-52 · resolveSettledThreadTimestamp L54-59 · resolveThreadActivityTimestamp L61-80 · sortSettledThreads L82-110 · getFirstSortableTimestamp L112-121 · getLatestUserMessageTimestamp L123-160 · getThreadSortTimestamp L162-172 · activeThreadAnchorTimestampMs L174-182 · sortThreads L184-197 · getLatestThreadForProject L199-221 · planPinnedReorder L223-289 · sortPinnedThreadsByOrderKey L291-347 · GroupedOrderRow L349-361 · groupMemberKeys L362-451 · activeThreadSortKey L461-468 · activeOrderKeyAt L470-493 · ActiveOrderRow L495-501 · ActiveOrder L502-509 · activeSortKeys L522-549 · sortActiveThreadsByOrderKey L551-567
-- `threadState.ts` (83) — The thread stream failed; `detail` is the server's own message when it gave one.
-  THREAD_SYNC_ERROR L8-10 · ThreadSyncError L11-18 · EnvironmentThreadStatus L20-22 · ThreadSyncPhase L23 · resolveThreadSyncPhase L25-45 · EnvironmentThreadState L47-58 · EMPTY_ENVIRONMENT_THREAD_STATE L60-72 · threadHasCaughtUpTo L73-82
+- `threadState.ts` (94) — The thread stream failed; `detail` is the server's own message when it gave one.
+  THREAD_SYNC_ERROR L8-10 · ThreadSyncError L11-18 · EnvironmentThreadStatus L20-22 · ThreadSyncPhase L23 · resolveThreadSyncPhase L25-45 · EnvironmentThreadState L47-62 · isThreadCatchingUp L63-69 · EMPTY_ENVIRONMENT_THREAD_STATE L71-83 · threadHasCaughtUpTo L84-93
 - `threadStatus.ts` (151)
   ThreadListStatus L4-17 · ThreadListStatusInput L19-32 · ThreadUnseenCompletionInput L34-39 · ThreadListRowStatusInput L41-43 · hasUnseenCompletion L45-61 · waitsOnlyOnUserAction L62-73 · resolveThreadRequest L75-87 · resolveThreadListStatus L89-116 · resolveThreadListRowStatus L117-126 · shouldRecedeThreadListRow L127-150
 - `threadStream.test.ts` (865)
   streamingProjection L52-864
 - `threadStream.ts` (132)
   ThreadStreamState L23-31 · THREAD_SUBSCRIPTION_RETRY_DELAY L33 · MAX_TEXT_DELTA_RESYNCS L34 · initialThreadStreamState L36-47 · applyThreadStreamItem L48-99 · applyThreadHistoryPage L100-110 · prependThreadHistory L111-131
-- `threadSubagents.test.ts` (564)
-  subagent L20-46
-- `threadSubagents.ts` (1204)
-  Projection L27 · Subagent L28 · RunId L29 · ThreadTurnSubagents L31-39 · SubagentPillSegment L41-44 · orderKey L46-48 · deduplicateSubagentsByThread L50-69 · isGoneChildSubagent L70-76 · deriveThreadTurnSubagents L78-149 · resolveSubagentPillSegment L151-192 · SubagentThreadTarget L194-206 · subagentThreadTarget L207-231 · resolveSubagentStopTarget L232-271 · normalizeSubagentStatus L284-295 · shellSubagentStatus L297-303 · isSubagentShellActive L305-309 · dateTimeMillis L311-313 · SubagentShellTimingSource L315-323 · resolveShellReconciledSubagentTiming L325-352 · reconcileProjectedSubagentWithShell L354-379 · remoteSubagentRank L381-386 · isPreferredRemoteSubagent L387-398 · OverviewSubagentStopTarget L400-410 · resolveOverviewSubagentStopTarget L411-431 · ThreadSubagentOverviewRow L433-451 · ThreadSubagentsOverview L453-463 · OverviewTreeNode L465-468 · compareOverviewNodes L475-483 · flattenOverviewNodes L485-493 · collectSubagentThreadIds L495-500 · +6 more
+- `threadSubagents.test.ts` (351)
+  subagent L14-40
+- `threadSubagents.ts` (1067)
+  Projection L26 · Subagent L27 · RunId L28-30 · isGoneChildSubagent L31-42 · SubagentThreadTarget L44-56 · subagentThreadTarget L57-81 · resolveSubagentStopTarget L82-121 · normalizeSubagentStatus L134-145 · shellSubagentStatus L147-153 · isSubagentShellActive L155-159 · dateTimeMillis L161-163 · SubagentShellTimingSource L165-173 · resolveShellReconciledSubagentTiming L175-202 · reconcileProjectedSubagentWithShell L204-229 · remoteSubagentRank L231-236 · isPreferredRemoteSubagent L237-248 · OverviewSubagentStopTarget L250-260 · resolveOverviewSubagentStopTarget L261-281 · ThreadSubagentOverviewRow L283-301 · ThreadSubagentsOverview L303-313 · OverviewTreeNode L315-318 · compareOverviewNodes L325-333 · flattenOverviewNodes L335-343 · collectSubagentThreadIds L345-350 · partitionProjectionSubagents L352-376 · filterNonRolledBackSubagentShells L377-396 · hasSettledDelegatedChild L397-407 · hasAnyThreadSubagents L408-447 · resolveFocusSubagentRunId L449-484 · deriveThreadSubagentsOverview L486-1066
 - `threadTagFilter.test.ts` (157)
 - `threadTagFilter.ts` (146)
   FilterableThread L10-14 · TagFilteredEnvironment L16-21 · NO_HIDDEN_THREADS L23-25 · visibilityParentKey L26-37 · visibleThreadRefs L38-50 · visibleLinkedThreads L51-65 · hasHiddenTag L67-78 · hiddenThreadKeys L79-145
@@ -388,14 +390,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   seenState L44-60 · reuseEntries L66-74 · applyQueuedTriages L87-103 · CANCELLED_ON_DEVICE L105-110 · makeThreadTriageOutbox L111-437 · queuedThreadIds L438-439
 - `threadUndo.ts` (178) — Shared across hook instances so sidebar, header and menu actions invalidate each other.
   nextSequence L12-15 · subscribe L17-22 · notify L24-26 · begin L28-43 · invalidate L45-48 · ThreadUndoStep L50-56 · ThreadUndoPlan L58 · ThreadUndoSource L60-65 · planThreadUndo L67-113 · isExpiredSnoozeRestoreFailure L114-129 · cancelledOnDevice L130-138 · restoresAfterDeviceCancel L139-150 · restoreSnooze L151-164 · executeThreadUndo L166-177
-- `threadVisits.test.ts` (530)
-  Shell L40-48 · at L50-52 · setup L54-220
-- `threadVisits.ts` (522)
-  VISIT_DISPATCH_THROTTLE_MS L29 · VISIT_RETRY_THROTTLE_MS L30 · VisitedShell L36-50 · ThreadVisitTrackerOptions L52-71 · ThreadVisitTrackerHooks L73-95 · startThreadVisitTracker L96-349 · createThreadVisitTracker L350-393 · ThreadViewing L394-402 · ThreadVisits L403-413 · layer L521
+- `threadVisits.test.ts` (554)
+  Shell L40-48 · at L50-52 · setup L54-244
+- `threadVisits.ts` (526)
+  VISIT_DISPATCH_THROTTLE_MS L29 · VISIT_RETRY_THROTTLE_MS L30 · VisitedShell L36-50 · ThreadVisitTrackerOptions L52-71 · ThreadVisitTrackerHooks L73-95 · startThreadVisitTracker L96-353 · createThreadVisitTracker L354-397 · ThreadViewing L398-406 · ThreadVisits L407-417 · layer L525
 - `threadWorkflows.test.ts` (525)
 - `threadWorkflows.ts` (354)
   Projection L15 · Run L16 · Message L17 · ProviderSession L18 · ProviderSessionSource L19-22 · QueuedThreadRun L40-52 · ThreadQueueWorkflowState L54-62 · resolveActiveThreadRun L64-72 · resolveLatestMergeBackRun L73-91 · hasPendingMergeBack L92-106 · resolveThreadProviderSession L108-132 · threadSteersDuringCompaction L134-142 · supportsSteering L144-152 · stopRequestedRunIds L153-161 · runStopRequested L163-172 · ThreadSteerInput L174-178 · threadCanSteer L180-181 · threadCanSteer L182-185 · threadCanSteer L186-207 · threadSupportsProviderHandoff L209-229 · getUserQueuedThreadRuns L231-247 · deriveThreadQueueWorkflowState L249-307 · queuedRunMoves L308-322 · canForkFromRun L324-326 · canForkProjectedAssistantItem L328-348 · canDetachThreadProviderSession L350-353
-- `threads-sync.test.ts` (2874)
+- `threads-sync.test.ts` (2918)
   TestThreadInput L101 · testSession L103-118 · awaitThreadState L120-129
 - `threads.ts` (56)
   createEnvironmentThreadStateAtoms L13-55
@@ -421,16 +423,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UsageProgressEnvironment L5-11 · usageEnvironmentProgress L13-30 · updatingProvidersLabel L32-40 · usageProgress L42-75 · usageLoadingState L77-90
 - `usageSelection.ts` (68) — One environment's answer for a usage window, as a usage page lists it.
   EnvironmentUsageStatus L13-26 · mergeAnsweredUsage L27-46 · selectEnvironmentUsage L51-67
-- `vcs.ts` (578)
-  VcsRefsTarget L49-52 · canUseVcsRefsCache L63-71 · makeCachedVcsRefsChanges L138-242 · cachedVcsRefsChanges L244-266 · createVcsEnvironmentAtoms L288-515 · readRefExists L516-562 · createWorktreeWhileTyping L563-577
+- `vcs.ts` (597)
+  VcsRefsTarget L52-55 · canUseVcsRefsCache L66-74 · VcsListRefsFailure L136-142 · makeCachedVcsRefsChanges L143-249 · cachedVcsRefsChanges L251-275 · createVcsEnvironmentAtoms L297-534 · readRefExists L535-581 · createWorktreeWhileTyping L582-596
 - `vcsAction.test.ts` (420)
   progress L60-62 · status L64-419
 - `vcsAction.ts` (669)
   VcsActionOperation L40-50 · VcsActionOperation L51 · VcsActionState L53-66 · VcsActionTarget L68-71 · ResolvedVcsActionTarget L73-76 · BeginVcsActionInput L78-82 · RunVcsStackedActionInput L84-94 · VcsActionUnavailableError L96-113 · VcsActionRemoteFailureError L115-138 · VcsActionMissingTerminalEventError L140-159 · VcsActionTargetKeyParseError L161-171 · VcsActionExecutionError L173-176 · VcsActionExecutionError L177 · EMPTY_VCS_ACTION_STATE L179-191 · getVcsActionTargetKey L211-216 · parseVcsActionTargetKey L218-225 · getVcsActionStateAtom L227-230 · createLocalActionId L232-235 · beginVcsActionState L237-251 · hookRunningText L256-264 · vcsActionLabelText L265-277 · vcsActionErrorText L278-283 · failVcsActionState L285-296 · createVcsActionTransportId L298-304 · normalizeVcsActionProgressEvent L306-319 · consumeVcsActionProgress L321-382 · applyVcsActionProgressEvent L384-470 · createVcsActionManager L472-668
 - `vcsCommandScheduler.ts` (14)
   vcsCommandScheduler L5 · vcsCommandConcurrency L7-13
-- `vcsRef.ts` (47)
-  VcsRefTarget L8-12 · VcsRef L14 · changesBaseRefLabel L16-22 · mergeBranchRefPages L24-41 · resolveDefaultWorktreeBaseBranch L42-46
+- `vcsRef.test.ts` (27)
+- `vcsRef.ts` (99)
+  VcsRefTarget L9-13 · VcsRef L15 · changesBaseRefLabel L17-23 · mergeBranchRefPages L25-37 · appendBranchPageCursor L39-47 · BranchRefPages L49-57 · summarizeBranchRefPages L58-93 · resolveDefaultWorktreeBaseBranch L94-98
 - `vcsRefInvalidation.ts` (131)
   VcsRefsInvalidationTarget L10-12 · CachedVcsRefsInvalidationTarget L14-16 · VcsRefsCacheState L18-21 · vcsRefsCacheStateAtom L31-33 · invalidateVcsRefs L35-44 · withVcsRefsPersistenceLock L46-57 · invalidateCachedVcsRefs L86-94 · invalidateCachedVcsRefsIfChanged L103-130
 - `vcsStatusRevalidation.test.ts` (98)
@@ -443,8 +446,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   machine L11-55
 - `workspace.ts` (360)
   WorkspaceConnectionState L23-33 · WorkspaceState L35-40 · overallConnectionState L42-77 · leftOutEnvironmentIds L78-97 · projectWorkspaceConnectionState L99-133 · projectWorkspaceState L135-151 · isWorkspaceCatalogPending L152-157 · ServerConfigByEnvironmentId L159 · createWorkspaceConnectionAtoms L161-181 · WorkspaceConnectionStatusPresentation L183-188 · shouldShowWorkspaceConnectionStatus L190-199 · workspaceConnectionStatusLabel L201-244 · workspaceConnectionStatusPresentation L245-268 · HomeEmptyState L270-277 · deriveHomeEmptyState L278-288 · deriveEmptyState L290-359
-- `wrapped.ts` (335)
-  WrappedAtomOptions L33-40 · SessionState L42 · WrappedMachineStatus L52-58 · EnvironmentWrappedStatus L60-66 · WRAPPED_START L67-73 · T3_WORDMARK_PATH L75-76 · deduplicateWrappedEnvironments L84-98 · connectableWrappedEnvironments L99-117 · wrappedWebDocument L123-164 · WrappedView L166-177 · createWrappedViewAtom L186-334
+- `wrapped.ts` (343)
+  WrappedAtomOptions L33-40 · SessionState L42 · WrappedMachineStatus L52-58 · EnvironmentWrappedStatus L60-66 · WRAPPED_START L67-73 · T3_WORDMARK_PATH L75-76 · deduplicateWrappedEnvironments L84-98 · connectableWrappedEnvironments L99-117 · wrappedWebDocument L123-164 · WrappedView L166-177 · createWrappedViewAtom L186-342
 - `wrappedNotice.ts` (29) — Whether Wrapped has something to tell this person. Reads the thread list the client already has,
   createHasWrappedYearAtom L12-28
 - `wrappedThreadHistory.ts` (204)

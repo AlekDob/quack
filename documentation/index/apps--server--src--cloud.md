@@ -24,11 +24,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Signal L209-212
 - `CloudMintKeys.ts` (569) — Relay tokens are verified with the environment's current mint key set: the key pinned at link
   KeySet L86-90 · RefreshState L92-101 · RelayProof L121-124 · verifiedClaims L129-130 · CloudMintKeyStateInvalidError L132-135 · CloudMintKeys L138-164 · layer L568
-- `ConnectReachability.test.ts` (579)
-  ServedResponse L69-74 · Served L80
-- `ConnectReachability.ts` (766)
-  PUBLICATION_WAIT L53 · EndpointProbe L73-82 · ReachabilityFacts L83-91 · Unreachable L93 · exitNodeHint L95-101 · classifyReachability L102-243 · nextNotConnectedSince L244-259 · formatReachabilityFailure L260-270 · dnsLookupErrorCode L271-281 · networkUnreachable L283-294 · TcpConnector L316-320 · CheckedTunnel L325-328 · ConnectReachability L330-341 · layer L765
-- `ConnectRenewal.test.ts` (246)
+- `ConnectReachability.test.ts` (626)
+  ServedResponse L72-77 · Served L83
+- `ConnectReachability.ts` (792)
+  PUBLICATION_WAIT L53 · EndpointProbe L73-82 · ReachabilityFacts L83-93 · Unreachable L95 · exitNodeHint L97-103 · classifyReachability L104-245 · nextNotConnectedSince L246-261 · formatReachabilityFailure L262-272 · dnsLookupErrorCode L273-283 · networkUnreachable L285-296 · TcpResult L306 · TcpConnector L326-330 · CheckedTunnel L335-338 · ConnectReachability L340-351 · layer L791
+- `ConnectRenewal.test.ts` (247)
 - `ConnectRenewal.ts` (128) — During a T3 Connect outage this host decides alone whether a device it knows may come back in. It
   layer L127
 - `HostEnrollment.test.ts` (230)
@@ -37,17 +37,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LocalHostRequestStatus L40-43 · LocalHostRequestStatus L44-46 · LocalHostRequest L47-55 · LocalHostRequest L56 · HostEnrollmentRefusedError L61-69 · HostEnrollmentUnavailableError L71-74 · isActiveHostRequestStatus L76-79 · isLinkedLocally L90-102 · withHostRequestLock L103-121 · readLocalHostRequest L123-131 · isCurrentHostRequest L151-154 · removeLocalHostRequestUnlocked L155-164 · updateHostRequestIfCurrent L165-189 · activateHostRequest L190-203 · cancelHostRequest L289-291 · hostReported L292-306 · createHostRequest L307-352 · stepHostEnrollment L353-409 · runHostEnrollment L419-449
 - `ManagedEndpointRuntime.test.ts` (1428)
   makeHandle L132-1427
-- `ManagedEndpointRuntime.ts` (1364)
-  CloudManagedEndpointRuntimeStatus L35-59 · ConnectorFacts L60-70 · CloudManagedEndpointRecoveryRequest L72-82 · CloudManagedEndpointRuntime L84-112 · ActiveConnector L114-129 · RELAY_CLIENT_LOG_FILE L185-187 · needsPinnedRelayClient L188-195 · classifyRelayClientOutput L197-221 · isRejectedRelayClientTunnelOutput L222-234 · isQuicTimeoutOutput L235-239 · isQuicRegistrationTimeoutOutput L241-246 · isRetryableManagedEndpointRuntimeStatus L248-256 · runtimeConfigKey L258-265 · make L285-1361 · layer L1363
+- `ManagedEndpointRuntime.ts` (1371)
+  CloudManagedEndpointRuntimeStatus L35-59 · ConnectorFacts L60-72 · CloudManagedEndpointRecoveryRequest L74-84 · CloudManagedEndpointRuntime L86-114 · ActiveConnector L116-131 · RELAY_CLIENT_LOG_FILE L187-189 · needsPinnedRelayClient L190-197 · classifyRelayClientOutput L199-223 · isRejectedRelayClientTunnelOutput L224-236 · isQuicTimeoutOutput L237-241 · isQuicRegistrationTimeoutOutput L243-248 · isRetryableManagedEndpointRuntimeStatus L250-258 · runtimeConfigKey L260-267 · make L287-1368 · layer L1370
 - `RelayClientLedger.test.ts` (113) — oxlint-disable effecttsgo/node-builtin-import -- spawns a real sleep process for the ledger to track and reap
 - `RelayClientLedger.ts` (259)
   ProcessIdentity L18 · RelayClientEntry L26 · RelayClientLedger L32-38 · ObservedProcess L45-51 · make L69-240 · layer L241-249 · layerTest L251-258
 - `alwaysOn.test.ts` (46) — A history that answered `answered[n]` slots in the day that ended `n` days before this slot.
 - `alwaysOn.ts` (89) — Not a secret. The secret store is the one file store both the check and the descriptor reach.
   UptimeHistory L18-23 · UptimeHistory L24 · recordUptime L29-43 · classifyAlwaysOn L44-57 · saveUptime L72-80 · readAlwaysOn L82-88
-- `bootService.test.ts` (1569)
-- `bootService.ts` (2057)
-  BOOT_SERVICE_UNIT_FILE L70-72 · BOOT_SERVICE_LAUNCHD_LABEL L73 · BOOT_SERVICE_PLIST_FILE L74 · BOOT_SERVICE_LOG_FILE L75 · escapeSystemdSpecifiers L122-124 · quoteSystemdValue L126-133 · BootServicePlan L136-147 · renderBootServiceUnit L152-195 · escapeXmlText L197-201 · renderLaunchAgentPlist L202-245 · renderBootServicePlist L247-275 · renderBootServiceTask L289-347 · BootServiceStep L349-360 · BootServiceHandoff L363-366 · BootServiceManager L368-381 · installedBootServiceLogPath L397-409 · systemdManager L411-493 · launchdManager L495-559 · WindowsSession L561-569 · WindowsTaskSteps L570-580 · schtasksManager L584-636 · selectBootServiceManager L638-675 · launcherConsoleHostsOf L697-712 · bootServiceUnitPath L742-757 · BootServiceUnsupportedError L759-770 · BootServiceCommandError L772-787 · BootServiceInstallError L789-796 · BootServiceProblem L806 · formatBootServiceProblem L808-829 · BootServicePrerequisiteError L831-842 · +11 more
+- `bootService.test.ts` (1618)
+- `bootService.ts` (2101)
+  BOOT_SERVICE_UNIT_FILE L73-75 · BOOT_SERVICE_LAUNCHD_LABEL L76 · BOOT_SERVICE_PLIST_FILE L77 · BOOT_SERVICE_LOG_FILE L78 · escapeSystemdSpecifiers L125-127 · quoteSystemdValue L129-136 · BootServicePlan L139-150 · renderBootServiceUnit L155-198 · escapeXmlText L200-204 · renderLaunchAgentPlist L205-248 · renderBootServicePlist L250-278 · renderBootServiceTask L292-350 · BootServiceStep L352-363 · BootServiceHandoff L366-369 · BootServiceManager L371-384 · installedBootServiceLogPath L400-412 · systemdManager L414-496 · launchdManager L498-562 · WindowsSession L564-572 · WindowsTaskSteps L573-583 · schtasksManager L587-639 · selectBootServiceManager L641-678 · launcherConsoleHostsOf L700-715 · bootServiceUnitPath L745-760 · BootServiceUnsupportedError L762-773 · BootServiceCommandError L775-790 · BootServiceInstallError L792-799 · BootServiceProblem L809 · formatBootServiceProblem L811-832 · BootServicePrerequisiteError L834-845 · +11 more
 - `cliAuthHtml.ts` (26)
   LoopbackAuthorizationStage L3-5 · resolveLoopbackAuthorizationStage L7-9 · renderLoopbackAuthorizationCompleteHtml L19-25
 - `config.ts` (105) — The newest relay mint key manifest this environment followed; see CloudMintKeys.ts.
@@ -71,7 +71,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   NpmRelease L32-39 · toRelease L41-57 · make L59-132 · layer L134
 - `pinnedRuntime.test.ts` (791) — oxlint-disable-next-line effecttsgo/node-builtin-import -- only Node can create the NTFS junction this test ne
 - `pinnedRuntime.ts` (1247)
-  PinnedRuntimePaths L58-62 · pinnedRuntimeCommand L64-69 · pinnedRuntimeVersionsDir L71-73 · pinnedRuntimePaths L75-87 · PinnedRuntimeInstallError L89-106 · PinnedRuntimePreflightBlockedError L108-123 · PinnedRuntimeProgress L125-129 · PinnedRuntimeInstallInput L131-150 · isUnpublishedRelease L572-577 · ensurePinnedRuntimeInstalled L713-714 · launcherOwnsVersionsDir L738-750 · pointServicePathAtRuntime L751-773 · resolveLauncherPath L774-806 · recordPinnedRuntimeLauncher L807-824 · isVersionExecutable L825-845 · windowsShimTarget L846-848 · generatedWindowsShimTarget L849-855 · posixLauncherScript L856-859 · readPosixLauncherTarget L860-879 · findPosixLaunchers L880-942 · findPosixLauncher L943-948 · writePosixLauncher L949-969 · prunePinnedRuntimes L1217-1246
+  PinnedRuntimePaths L58-62 · pinnedRuntimeCommand L64-69 · pinnedRuntimeVersionsDir L71-73 · pinnedRuntimePaths L75-87 · PinnedRuntimeInstallError L89-106 · PinnedRuntimePreflightBlockedError L108-123 · PinnedRuntimeProgress L125-129 · PinnedRuntimeInstallInput L131-150 · isUnpublishedRelease L572-577 · ensurePinnedRuntimeInstalled L713-714 · launcherOwnsVersionsDir L738-750 · pointServicePathAtRuntime L751-773 · resolveLauncherPath L774-806 · recordPinnedRuntimeLauncher L807-824 · isVersionExecutable L825-845 · windowsShimTarget L846-848 · generatedWindowsShimTarget L849-855 · posixLauncherScript L856-859 · readPosixLauncherTarget L860-879 · findPosixLaunchers L880-942 · findPosixLauncher L943-948 · writePosixLauncher L949-969 · runningExecutables L1050-1087 · prunePinnedRuntimes L1217-1246
 - `publicConfig.test.ts` (27)
 - `publicConfig.ts` (214)
   validateRelayUrl L31-44 · normalizeSecureUrl L46-53 · resolveRelayClientTracingConfig L73-89 · makeRelayUrlConfig L91-96 · relayUrlConfig L98 · hostedAppUrlConfig L100-103 · agentApprovalAppUrlConfig L111-116 · validateHostedAppUrl L118-144 · makePublicValueConfig L146-151 · clerkPublishableKeyConfig L153-156 · CloudCliOAuthConfig L158-165 · makeCloudCliOAuthConfig L167-209 · cloudCliOAuthConfig L211-213
@@ -95,8 +95,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `serviceProtection.test.ts` (266) — oxlint-disable effecttsgo/node-builtin-import -- runs the protection scripts against a real sleep process and 
 - `serviceProtection.ts` (377)
   REMOTE_ACCESS_UNITS L15-17 · DropIn L22-28 · ProtectionPlan L30-42 · protectionPlan L61-97 · renderPrivilegedScript L102-143 · ServiceProtectionError L145-158 · parseUnits L160-175 · loadedRemoteAccessUnits L176-182 · detectRemoteAccessUnits L203-212 · applyProtection L261-279 · removeProtection L281-291 · installedProtection L292-317 · memoryControllerAvailable L318-327 · ServiceProtectionState L329-337 · readProtection L338-376
-- `serviceProtocol.ts` (401) — Protocol 4 launchers coordinate selection writes and reconcile the unit. A remote update
-  SERVICE_LAUNCHER_PROTOCOL L6-8 · SupportedLauncherProtocol L9 · isSupportedLauncherProtocol L10-13 · SERVICE_LAUNCHER_CONTEXT_ENV L14 · SERVICE_ENV_FILE L15 · SERVICE_STATE_FILE L16-18 · SERVICE_UNIT_ENV L19-20 · SERVICE_STOP_MARKER_FILE L21-22 · SERVICE_RESTART_PENDING_FILE L23-24 · SERVICE_LAUNCHER_LOCK_FILE L25-27 · SERVICE_SERVING_LOCK_FILE L28 · serviceTaskIsDisabled L43-46 · encodeServiceTask L47-50 · decodeServiceUnit L51-56 · disabledServiceTask L57-60 · serviceUnitEnvironmentValueOf L62-70 · serviceUnitBaseDirOf L72-82 · systemdUnitDirectoryOf L83-93 · serviceUnitLogPathOf L94-101 · serviceUnitProgramOf L102-111 · PendingServiceUpdate L113-119 · ServiceUpdateRecord L121 · ServiceState L123-127 · ServiceLauncherContext L129-136 · ServiceLauncherChildMessage L138-152 · ServiceLauncherParentMessage L154-170 · isExactServiceVersion L178-179 · decodeServiceUpdate L184-215 · compareExactServiceVersions L217-252 · decodeServiceState L254-277 · +7 more
+- `serviceProtocol.ts` (429) — Protocol 4 launchers coordinate selection writes and reconcile the unit. A remote update
+  SERVICE_LAUNCHER_PROTOCOL L6-8 · SupportedLauncherProtocol L9 · isSupportedLauncherProtocol L10-13 · SERVICE_LAUNCHER_CONTEXT_ENV L14 · SERVICE_ENV_FILE L15 · SERVICE_STATE_FILE L16-18 · SERVICE_UNIT_ENV L19-20 · SERVICE_STOP_MARKER_FILE L21-22 · SERVICE_RESTART_PENDING_FILE L23-24 · SERVICE_LAUNCHER_LOCK_FILE L25-27 · SERVICE_SERVING_LOCK_FILE L28 · serviceTaskIsDisabled L43-46 · encodeServiceTask L47-50 · decodeServiceUnit L51-56 · disabledServiceTask L57-62 · LIST_SCHEDULED_TASKS_SCRIPT L63-71 · schtasksMayNeedRegisteredName L72-75 · schtasksArgsForRegisteredName L76-88 · serviceUnitEnvironmentValueOf L90-98 · serviceUnitBaseDirOf L100-110 · systemdUnitDirectoryOf L111-121 · serviceUnitLogPathOf L122-129 · serviceUnitProgramOf L130-139 · PendingServiceUpdate L141-147 · ServiceUpdateRecord L149 · ServiceState L151-155 · ServiceLauncherContext L157-164 · ServiceLauncherChildMessage L166-180 · ServiceLauncherParentMessage L182-198 · isExactServiceVersion L206-207 · +10 more
 - `serviceSelectionLock.test.ts` (69)
 - `serviceSelectionLock.ts` (105) — oxlint-disable effecttsgo/node-builtin-import -- Shared with the standalone launcher, which has no Effect runt
   acquireServiceSelectionLock L13-104

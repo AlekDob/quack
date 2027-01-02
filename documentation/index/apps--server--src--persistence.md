@@ -13,8 +13,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AuthSessions.ts` (611)
   AuthSessionClientMetadataRecord L24-31 · AuthSessionClientMetadataRecord L32 · AuthSessionRecord L34-45 · AuthSessionRecord L46 · CreateAuthSessionInput L48-57 · CreateAuthSessionInput L58 · CreateReplacingActiveAuthSessionInput L60-64 · CreateReplacingActiveAuthSessionInput L65-66 · GetAuthSessionByIdInput L68-70 · GetAuthSessionByIdInput L71 · ListActiveAuthSessionsInput L73-76 · ListActiveAuthSessionsInput L77 · RevokeAuthSessionInput L79-82 · RevokeAuthSessionInput L83 · ExtendAuthSessionInput L85-91 · ExtendAuthSessionInput L92 · RevokeOtherAuthSessionsInput L94-97 · RevokeOtherAuthSessionsInput L98 · RevokeAuthSessionsByProofKeyInput L100-103 · RevokeAuthSessionsByProofKeyInput L104 · SetAuthSessionLastConnectedAtInput L106-109 · SetAuthSessionLastConnectedAtInput L110 · AuthSessionRepository L112-150 · toAuthSessionRecord L190-210 · toPersistenceSqlOrDecodeError L212-227 · make L228-608 · layer L610
 - `DatabaseMaintenance.test.ts` (385)
-- `DatabaseMaintenance.ts` (623)
-  DatabaseMissingError L28-39 · DatabaseInUseError L41-60 · DatabaseInspectError L62-69 · DatabaseCompactError L71-78 · DatabaseRepairChangedError L80-87 · DatabaseRepairExpiredError L89-96 · LegacyDatabaseRemoveError L98-105 · LegacyDatabaseHasUnmigratedRecordsError L107-116 · formatDatabaseBytes L117-125 · DiskSpaceCheckError L127-134 · DatabaseInsufficientSpaceError L136-152 · LegacyOnlyRecords L154 · RepairTarget L156-159 · ReclaimRequest L161-166 · ReclaimOnExit L167-170 · DatabaseCompactStep L172 · DatabaseMaintenance L174-222 · readStorage L235-250 · sameDatabase L264-270 · layer L490 · reclaimFailurePath L492-493 · RepairPaths L495 · withReclaimOnExit L539-553 · checkReclaimSpace L590-622
+- `DatabaseMaintenance.ts` (624)
+  DatabaseMissingError L29-40 · DatabaseInUseError L42-61 · DatabaseInspectError L63-70 · DatabaseCompactError L72-79 · DatabaseRepairChangedError L81-88 · DatabaseRepairExpiredError L90-97 · LegacyDatabaseRemoveError L99-106 · LegacyDatabaseHasUnmigratedRecordsError L108-117 · formatDatabaseBytes L118-126 · DiskSpaceCheckError L128-135 · DatabaseInsufficientSpaceError L137-153 · LegacyOnlyRecords L155 · RepairTarget L157-160 · ReclaimRequest L162-167 · ReclaimOnExit L168-171 · DatabaseCompactStep L173 · DatabaseMaintenance L175-223 · readStorage L236-251 · sameDatabase L265-271 · layer L491 · reclaimFailurePath L493-494 · RepairPaths L496 · withReclaimOnExit L540-554 · checkReclaimSpace L591-623
 - `DatabaseMigrationProgress.ts` (16)
   DatabaseMigrationProgress L7-10 · layer L12-15
 - `DatabaseStorage.test.ts` (286)
@@ -28,13 +28,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Migrations.test.ts` (355)
 - `Migrations.ts` (795)
   migrationManifest L555-557 · LATEST_DEADLINE_BREAKING_MIGRATION_ID L566-568 · migrationPrefetchBytes L569-572 · BUILD_MIGRATION_HEAD L633 · MigrationRow L634-637 · checkMigrationHistory L638-677 · UnsupportedMigrationHistoryError L678-682 · checkMigrations L684-710 · isDatabaseBusy L712-715 · checkDatabaseFile L716-733 · RunMigrationsOptions L737-739 · runMigrations L741-794
-- `OrchestrationCommandReceipts.ts` (176)
-  OrchestrationCommandReceipt L22-31 · OrchestrationCommandReceipt L32 · GetByCommandIdInput L34-36 · GetByCommandIdInput L37 · OrchestrationCommandReceiptRepository L39-57 · layer L172-175
+- `OrchestrationCommandReceipts.ts` (185)
+  OrchestrationCommandReceipt L23-32 · OrchestrationCommandReceipt L33 · GetByCommandIdInput L35-37 · GetByCommandIdInput L38 · OrchestrationCommandReceiptRepository L40-69 · layer L181-184
 - `OrchestrationEventStore.sequence.test.ts` (244)
   eventRow L21-55
 - `OrchestrationEventStore.test.ts` (487)
-- `OrchestrationEventStore.ts` (1040)
-  EVENT_LOG_PRUNED_THROUGH L48 · EVENT_LOG_PRUNE_MARK L49-50 · UnsequencedProjectEvent L54-58 · OrchestrationEventStore L60-172 · ApplicationEventRow L214-227 · DecodedPayloadCheck L275-276 · metadataForV2Event L330-343 · rowToApplicationStoredEvent L387-391 · inferActorKind L408-426 · toPersistenceSqlOrDecodeError L428-433 · layer L1039
+- `OrchestrationEventStore.ts` (1105)
+  EVENT_LOG_PRUNED_THROUGH L48 · EVENT_LOG_PRUNE_MARK L49-50 · UnsequencedProjectEvent L54-58 · PreparedAppend L60-69 · OrchestrationEventStore L71-193 · ApplicationEventRow L235-248 · DecodedPayloadCheck L296-297 · metadataForV2Event L351-364 · rowToApplicationStoredEvent L408-412 · inferActorKind L429-447 · toPersistenceSqlOrDecodeError L449-454 · layer L1104
 - `ProviderSessionRuntime.ts` (275)
   ProviderSessionRuntime L27-37 · ProviderSessionRuntime L38 · RecordImportedTranscriptInput L40-43 · RecordImportedTranscriptInput L44 · ProviderSessionRuntimeRepository L46-63 · toPersistenceSqlOrDecodeError L90-105 · make L106-272 · layer L274
 - `PullRequestFilesViewed.ts` (151)

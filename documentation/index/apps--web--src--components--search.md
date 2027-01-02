@@ -8,6 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/web/src/components/search/
 - `HighlightedSearchLine.tsx` (122)
   Range L11-14 · CodeToken L16-21 · tokenStyle L23-31 · HighlightedTokens L33-59 · firstLineTokens L61-72 · SyntaxHighlightedTokens L74-93 · HighlightedSearchLine L95-121
-- `ProjectContentSearchDialog.composition.browser.test.tsx` (124)
-- `ProjectContentSearchDialog.tsx` (420)
-  ProjectContentSearchDialogProps L30-34 · SearchOptionButton L37-62 · EmptyContentSearchDialog L64-82 · SearchSelection L91 · ContentSearchInput L96-116 · ContentSearchMatchRow L118-164 · OpenContentSearchDialog L166-405 · ProjectContentSearchDialog L407-419
+- `ProjectContentSearchDialog.composition.browser.test.tsx` (197)
+  paletteContainer L56-60
+- `ProjectContentSearchDialog.tsx` (518)
+  ProjectContentSearchDialogProps L32-36 · SearchOptionButton L48-73 · EmptyContentSearchDialog L75-93 · SearchSelection L102-104 · createSearchResults L105-131 · ContentSearchInput L136-156 · ContentSearchResultList L212-327 · OpenContentSearchDialog L329-503 · ProjectContentSearchDialog L505-517

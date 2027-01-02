@@ -32,8 +32,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   provider L20-41 · setup L43-45
 - `SidebarProviderUpdatePill.tsx` (228)
   latestProviderCheckedAt L39-47 · SidebarProviderUpdatePill L49-227
-- `SidebarSearchResults.tsx` (182)
-  RowProps L14-16 · createSearchHighlight L17-23 · SearchHighlight L25-27 · activeSearchResultIndex L28-35 · searchResultElementId L37 · SidebarRecentSearches L43-95 · SidebarThreadSearchResults L99-181
+- `SidebarSearchResults.tsx` (187)
+  RowProps L14-16 · createSearchHighlight L17-23 · SearchHighlight L25-27 · activeSearchResultIndex L28-35 · searchResultElementId L37 · SidebarRecentSearches L43-95 · SidebarThreadSearchResults L99-186
 - `SidebarThreadGroup.tsx` (594)
   Thread L77 · Outline L78-90 · resolveHeadingStatus L105-128 · outlineGroupId L129-130 · outlineSection L131-133 · collapseKey L140-144 · sidebarOutlines L145-184 · useSidebarOutlines L196-243 · SidebarThreadGroup L245-593
 - `SidebarThreadHeader.tsx` (204)

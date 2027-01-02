@@ -374,8 +374,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/testkit/fixtures/opencode2_simple/
 - `input.ts` (6)
   openCode2SimpleInput L3-5
-- `output.ts` (51)
-  assertOpenCode2SimpleOutput L16-50
+- `output.ts` (52)
+  assertOpenCode2SimpleOutput L16-51
 
 ## apps/server/testkit/fixtures/opencode2_skill/
 - `input.ts` (6)
@@ -665,7 +665,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RunStatusSpec L28 · RejectionTag L30 · Step L32-82 · Steps L83-85 · anyProvider L86 · when L88-93 · whenBeforeEffects L94-100 · rejected L101 · rejected L102-105 · rejected L106-110 · call L111-116 · tag L117-120 · succeed L128-131 · fail L133-139 · emit L141 · projection L143-148 · ShellIndexView L149-151 · shell L152-155 · events L157-160 · runs L162-166 · absent L168 · browserFocus L170-174 · resumeQueuedRuns L176-178 · failWrites L179 · advance L181-183 · reconcile L184-193 · turnStarts L194-211 · turnInterrupts L212-224 · runningTurn L225-229
 - `Story.ts` (49)
   Story L11-36 · Provider L37-48
-- `StubAdapter.ts` (397)
-  StoryProviderConfig L26-58 · StubTurn L59-81 · make L92-396
+- `StubAdapter.ts` (402)
+  StoryProviderConfig L26-60 · StubTurn L61-83 · make L94-401
 - `ThreadCommands.ts` (971)
   CommandContext L38-44 · Built L46 · CommandBuilderBase L48-61 · CommandBuilder L62-70 · projectionOf L72-78 · SendOptions L113-127 · Thread L164-934 · delegatedTaskCommand L936-970

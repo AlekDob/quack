@@ -12,7 +12,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   useReadAloudHighlight L15-22 · alertReadAloudError L23-26 · ReadAloudButtonProps L28-35 · ReadAloudButton L37-41 · EnabledReadAloudButton L43-86
 - `ReadAloudMarkdownText.tsx` (137)
   locator L35-47 · ReadAloudMarkdownText L48-136
-- `playback.test.ts` (432)
+- `playback.test.ts` (433)
 - `playback.ts` (285)
   pauseInBackground L27-31 · watchForeground L33-38 · systemPlayback L40-102 · downloadSpeech L103-111 · deleteSpeech L113-117 · warmReadAloud L125-131 · prepareReadAloudMath L132-148 · readAloudController L150-284
 - `readAloudFollow.ts` (151) — After the user scrolls, following waits this long and for the word to be back in view.

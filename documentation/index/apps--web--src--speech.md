@@ -47,17 +47,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   inEnvironmentSpeechRuntime L9-15 · runEnvironmentSpeech L17-22
 - `useDictationShortcut.browser.test.tsx` (294)
   ShortcutInput L14 · Probe L16-40 · actions L55-147 · StashComposer L186-293
-- `useDictationShortcut.ts` (298)
-  shouldFinishDictationOnRelease L20-22 · SpeechActions L24-31 · DictationKeyHandlers L33-37 · ShortcutInput L39-56 · ShortcutTargets L57 · ownsShortcut L60-72 · inOtherShortcutTarget L83-106 · openLayerOutside L107-129 · HoldPress L131-142 · releaseHold L146-158 · endHold L161-168 · cancelHold L169-174 · beginHold L176-181 · useDictationShortcut L183-297
+- `useDictationShortcut.ts` (305)
+  shouldFinishDictationOnRelease L21-23 · SpeechActions L25-33 · DictationKeyHandlers L35-39 · ShortcutInput L41-58 · ShortcutTargets L59 · ownsShortcut L62-74 · inOtherShortcutTarget L85-108 · openLayerOutside L109-131 · HoldPress L133-144 · releaseHold L148-160 · endHold L163-170 · cancelHold L171-176 · beginHold L178-183 · useDictationShortcut L185-304
 - `useDictationSubmissionShortcut.ts` (38) — The focused editor handles its own keys, including Enter in a mention menu.
   useDictationSubmissionShortcut L8-37
 - `useEnvironmentSpeechInput.browser.test.tsx` (940)
   mockPlatform L225-261 · setup L265-300 · setDestination L302-306 · Probe L308-360 · expectNoAudioSent L362-515 · catalogModel L517-939
-- `useEnvironmentSpeechInput.ts` (867)
-  APPLE_SPEECH_LABEL L69 · probeSpeechStatus L87-98 · DraftInput L101-104 · VoiceInputPersistentDraft L106-113 · HookInput L115-165 · useVoiceTranscriptionDestination L166-231 · useEnvironmentSpeechInput L236-866
+- `useEnvironmentSpeechInput.ts` (870)
+  APPLE_SPEECH_LABEL L70 · probeSpeechStatus L88-99 · DraftInput L102 · VoiceInputPersistentDraft L104-111 · HookInput L113-164 · useVoiceTranscriptionDestination L165-230 · useEnvironmentSpeechInput L235-869
 - `useTextFieldSpeech.tsx` (175)
   useTextFieldSpeech L20-72 · TextFieldSpeech L74 · TextFieldSpeechControls L76-121 · TextFieldDictationCover L122-166 · SpeechTextField L167-174
 - `voiceConsent.ts` (124)
   useRawAudioChoice L31-33 · readRawAudioChoice L34-36 · readSaveMarker L41-47 · useAudioChoice L49-58 · replaceChoice L60-65 · chooseAudioDestination L67-69 · pendingCloudAudioChoice L71-87 · bindAudioGrant L88-113 · useCleanupGrant L115-117 · readCleanupGrant L118-120 · chooseTranscriptCleanup L121-123
-- `voiceInputSession.ts` (663)
-  IDLE_VOICE_STATE L51 · DraftInput L53-58 · VoiceRecordingContext L59-68 · VoiceInputTarget L70-85 · VoiceInputSessionSnapshot L87-95 · VoiceInputSessionActivity L97-102 · SessionKey L104-110 · SILENT_LEVEL_HISTORY L115 · cleanupContext L117-132 · VoiceInputSession L133-471 · hasActiveVoiceInput L476-481 · hasActiveVoiceInputMatching L483-494 · sameKey L496-503 · findSession L505-510 · retainVoiceInputSession L511-528 · subscribeRegistry L530-535 · activeRecording L536-542 · cancelRawRecordingMatching L544-547 · useRetainedVoiceInputSession L549-573 · useVoiceInputSessionSnapshot L584-594 · useVoiceInputSessionActivity L596-612 · presentVoiceOwner L616-625 · subscribePresentation L627-630 · useVoiceOwnerPresented L632-637 · backgroundVoiceInput L639-649 · hasPresentedActiveVoiceInput L651-662
+- `voiceInputSession.ts` (664)
+  IDLE_VOICE_STATE L51 · DraftInput L53-59 · VoiceRecordingContext L60-69 · VoiceInputTarget L71-86 · VoiceInputSessionSnapshot L88-96 · VoiceInputSessionActivity L98-103 · SessionKey L105-111 · SILENT_LEVEL_HISTORY L116 · cleanupContext L118-133 · VoiceInputSession L134-472 · hasActiveVoiceInput L477-482 · hasActiveVoiceInputMatching L484-495 · sameKey L497-504 · findSession L506-511 · retainVoiceInputSession L512-529 · subscribeRegistry L531-536 · activeRecording L537-543 · cancelRawRecordingMatching L545-548 · useRetainedVoiceInputSession L550-574 · useVoiceInputSessionSnapshot L585-595 · useVoiceInputSessionActivity L597-613 · presentVoiceOwner L617-626 · subscribePresentation L628-631 · useVoiceOwnerPresented L633-638 · backgroundVoiceInput L640-650 · hasPresentedActiveVoiceInput L652-663

@@ -40,10 +40,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `attachmentDownload.test.ts` (181)
 - `attachmentDownload.ts` (441)
   downloadFileName L32-66 · removeDownloadDirectory L68-76 · AttachmentFileMetadata L78 · AttachmentPreviewFile L80-84 · availableSharing L86-97 · createCachedAttachmentFile L99-188 · nativeViewerErrorMessage L190-200 · FileResponseMismatchError L201-204 · isFileResponseMismatch L209-218 · downloadWebLink L219-242 · openAttachmentInViewer L244-280 · downloadAttachmentForPreview L281-349 · beginBackgroundDownload L350-365 · downloadAndShareAttachment L367-381 · shareLocalAttachment L383-408 · writeGeneratedAttachmentFile L410-422 · shareGeneratedAttachment L424-440
-- `attachmentUpload.test.ts` (574)
-  prepare L140-157 · removeCallsFor L191-573
-- `attachmentUpload.ts` (470)
-  UploadedMobileAttachment L41-44 · withUploadedMobileAttachmentReferences L46-70 · releasePendingAttachmentUploads L72-103 · releaseCreatedUploadsQuietly L105-114 · PreparedTurnAttachments L116-121 · PrepareTurnAttachmentsResult L123-127 · composerAttachmentWireMimeType L128-131 · supportedImageWireMimeType L133-144 · uploadedReference L146-163 · attachmentUploadInput L165-170 · toUploadChatImageAttachments L172-184 · composerImageAttachmentDataUrl L186-206 · uploadFileBytes L211-295 · requireUploadAccess L297-307 · uploadComposerAttachment L308-395 · prepareTurnAttachments L396-469
+- `attachmentUpload.test.ts` (576)
+  prepare L140-157 · removeCallsFor L191-575
+- `attachmentUpload.ts` (474)
+  UploadedMobileAttachment L42-45 · withUploadedMobileAttachmentReferences L47-71 · releasePendingAttachmentUploads L73-104 · releaseCreatedUploadsQuietly L106-115 · PreparedTurnAttachments L117-122 · PrepareTurnAttachmentsResult L124-128 · composerAttachmentWireMimeType L129-132 · supportedImageWireMimeType L134-145 · uploadedReference L147-164 · attachmentUploadInput L166-171 · toUploadChatImageAttachments L173-185 · composerImageAttachmentDataUrl L187-207 · uploadFileBytes L212-299 · requireUploadAccess L301-311 · uploadComposerAttachment L312-399 · prepareTurnAttachments L400-473
 - `audioSession.ts` (174) — Native session calls are async. Finish an old activation before releasing it
   AudioSessionToken L3-8 · enqueue L15-22 · pauseAudioPlayer L24-29 · disposeAudioPlayer L31-42 · acquireAudioSession L44-57 · isAudioSessionOwner L59-61 · activateAudioSession L63-89 · releaseAudioSession L91-110 · createAudioPlaybackSession L112-173
 - `authClientMetadata.ts` (24)
@@ -79,8 +79,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UnusedAttachmentHandler L5 · registerComposerAttachmentUnusedHandler L9-11 · retainComposerAttachmentFileForPreview L13-19
 - `composerAttachmentUploadQueue.test.ts` (118)
   request L15-117
-- `composerAttachmentUploadQueue.ts` (112)
-  ComposerAttachmentUploadRequest L11-14 · ComposerAttachmentUploadState L16 · composerAttachmentUploadKey L18-25 · composerDraftEnvironmentId L26-58 · UploadServerConfig L60-64 · canUploadComposerAttachment L66-80 · composerAttachmentUploadBlockReason L81-98 · composerAttachmentsStillUploading L100-111
+- `composerAttachmentUploadQueue.ts` (118)
+  ComposerAttachmentUploadRequest L12-15 · ComposerAttachmentUploadState L17 · composerAttachmentUploadKey L19-26 · composerDraftEnvironmentId L27-59 · UploadServerConfig L61-65 · canUploadComposerAttachment L67-81 · composerAttachmentUploadBlockReason L82-104 · composerAttachmentsStillUploading L106-117
 - `composerChipPresentation.ts` (190)
   ContextChipIcon L17 · ContextChipPresentation L19-27 · contextChipAccent L69-93 · UNAVAILABLE_CONTEXT_CHIP_PRESENTATION L95-97 · contextChipLabel L99-111 · composerChipSizeSuffix L113-122 · contextChipPresentation L131-170 · ContextChipIconRef L172-174 · contextChipIcon L176-183 · contextRecordFileName L185-189
 - `composerContext.test.ts` (265)
@@ -124,7 +124,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `device-type.test.ts` (54) — Poses reported by the iOS 27.1 iPhone Duo simulator.
 - `device-type.ts` (19) — Hardware type does not imply column space. Android lacks metrics and reports phone.
   DeviceType L4 · deriveDeviceType L6-14 · isDuoDevice L16-18
-- `enrichedLinkPresentation.test.ts` (88)
+- `enrichedLinkPresentation.test.ts` (89)
 - `enrichedLinkPresentation.ts` (197)
   enrichedContextLinkPresentation L27-47 · enrichedThreadLinkPresentation L49-58 · ThreadChipTarget L60-65 · threadChipTargets L67-97 · enrichedLinkVariantPattern L99-101 · ENRICHED_INLINE_FILE_LINK_REGEX L103 · enrichedSkillLinkRegex L105-114 · enrichedSkillReference L116-122 · enrichedSkillInstructionsPath L124-126 · buildEnrichedModelReferences L128-170 · enrichedModelLinkRegex L172-175 · enrichedModelReference L177-182 · enrichedModelDetails L184-186 · enrichedTextLinkRegex L188-196
 - `filePreview.test.ts` (683)
@@ -175,16 +175,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `localAttachmentPreview.ts` (162)
   loadLocalAttachmentPreview L18-81 · LocalAttachmentPreviewKey L82-94 · LocalAttachmentPreviewLoadError L96-103 · localAttachmentPreviewAtom L134-140 · LocalAttachmentPreviewState L142-145 · localAttachmentPreviewState L147-155 · useLocalAttachmentPreview L157-161
 - `markdownDetails.test.ts` (53) — regression: #28059 mobile chat showed every <details> fold open
-- `markdownDetails.ts` (115)
-  MarkdownDetailsSegment L9-17 · OpenFold L19 · splitMarkdownDetails L34-114
+- `markdownDetails.ts` (122)
+  MarkdownDetailsSegment L14-22 · OpenFold L24 · splitMarkdownDetails L39-121
 - `markdownDocument.test.ts` (100)
-- `markdownDocument.ts` (928)
-  MarkdownNode L25-29 · parse L31-34 · MarkdownEdit L36-42 · splitLeadingBom L43-45 · applyMarkdownEdits L47-59 · decodeCodePoint L61-66 · decodeHtmlEntities L68-96 · attribute L100-108 · markdownDestination L110-114 · TagReplacements L119 · nextReplacement L121-125 · AnchorState L126-128 · escapeLinkLabel L129-140 · labelOutput L141-147 · bangBefore L148-158 · anchorMarkdown L159-174 · rubyMarkdown L182-205 · readingEnd L211-219 · isLineStart L224-228 · isEscaped L230-234 · isFenceOpening L236-241 · markdownHtmlTags L243-303 · markdownHtmlContent L304-354 · partsEndInBang L355-368 · htmlTagMarkdown L370-401 · markdownHasHtml L406-411 · markdownWithHtml L413-478 · markdownReferenceDefinitions L479-504 · withReferenceDefinitions L505-514 · FileLinkChecks L523-528 · +18 more
+- `markdownDocument.ts` (1521)
+  MarkdownNode L28-32 · parse L34-37 · MarkdownEdit L39-45 · splitLeadingBom L46-48 · isLineContinuation L50-55 · sliceWithEdits L57-78 · applyMarkdownEdits L80-84 · headingBody L86-91 · decodeCodePoint L93-98 · decodeHtmlEntities L100-128 · attribute L132-140 · markdownDestination L142-146 · TagReplacements L151 · nextReplacement L153-157 · AnchorState L158-160 · escapeLinkLabel L161-172 · labelOutput L173-179 · bangBefore L180-190 · anchorMarkdown L191-206 · scriptPair L210-216 · rubyMarkdown L224-247 · readingEnd L253-261 · isLineStart L266-270 · isEscaped L272-276 · isFenceOpening L278-283 · markdownHtmlTags L285-345 · markdownHtmlContent L346-454 · partsEndInBang L455-468 · htmlTagMarkdown L470-512 · markdownHasHtml L517-522 · +30 more
 - `markdownFileIcons.generated.ts` (69)
   MARKDOWN_FILE_ICON_SOURCES L3-68
 - `markdownFileIcons.ts` (13)
   markdownFileIconSource L6-8 · markdownIconAssetUri L10-12
-- `markdownHtml.test.ts` (308)
+- `markdownHtml.test.ts` (334)
 - `markdownImageSources.ts` (13)
   markdownImageSources L3-12
 - `markdownInlineFileLinks.test.ts` (227)
@@ -240,8 +240,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `mobileThemeVariables.ts` (103)
   withVisibleSelection L27-45 · getMobileThemeRuntimeVariables L47-54 · platformThemeVariables L56-102
 - `modelOptions.test.ts` (503)
-- `modelOptions.ts` (565)
-  disallowedProviderText L23-27 · ModelOption L28-52 · ProviderUpdateRequired L54-57 · ProviderGroup L59-65 · providerDisplayLabel L67-77 · isProviderEnabledForProject L79-90 · isProjectDisabledOverride L92-104 · isDisabledForProject L106-116 · selectionDriver L118-128 · isDriverDisallowed L129-138 · serverConfigForCwd L146-165 · findSelectedModel L166-176 · isModelSelectionUnavailable L177-204 · describeUnavailableModelSelection L206-242 · resolveSelectableModelSelection L244-277 · resolveDefaultableModelSelection L279-291 · resolveNewTaskModelSelection L293-309 · resolveThreadModelSelection L310-326 · withStoredThreadModelOptions L327-339 · buildModelOptions L342-381 · computeModelOptions L383-529 · groupByProvider L531-564
+- `modelOptions.ts` (552)
+  disallowedProviderText L22-26 · ModelOption L27-51 · ProviderUpdateRequired L53-56 · ProviderGroup L58-64 · providerDisplayLabel L66-76 · isProviderEnabledForProject L78-89 · isProjectDisabledOverride L91-103 · isDisabledForProject L105-115 · selectionDriver L117-127 · isDriverDisallowed L128-137 · serverConfigForCwd L145-164 · findSelectedModel L165-175 · isModelSelectionUnavailable L176-203 · describeUnavailableModelSelection L205-241 · resolveSelectableModelSelection L243-276 · resolveDefaultableModelSelection L278-290 · resolveNewTaskModelSelection L292-308 · resolveThreadModelSelection L309-326 · buildModelOptions L329-368 · computeModelOptions L370-516 · groupByProvider L518-551
 - `native-glass-capability.ts` (7)
   supportsNativeLiquidGlass L1-6
 - `nativeComposerTheme.ts` (11) — Native chip parsers need opaque hex instead of CSS rgba or platform-specific alpha order.

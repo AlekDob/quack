@@ -12,19 +12,19 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `backgroundActivity.ts` (39) — Same key as apps/mobile's agent-awareness device id; the keychain is per app, so it never shares.
   loadDeviceId L11-16 · loadOrCreateDeviceId L17-23 · layerObserver L37 · layerReporter L38
 - `cache.test.ts` (155)
-- `cache.ts` (482)
-  Operation L50 · CachedShellSnapshot L60 · reviveUtc L86-90 · reviveThreadRow L92-142 · tryFastDecodeStoredShell L143-197 · tryFastDecodeStoredServerConfig L198-226 · EncodedProviders L228 · makeStoredServerConfigEncoder L241-263 · queryStoreLayer L279 · imageStore L281-292 · environmentCacheSize L293-296 · layer L341-481
+- `cache.ts` (484)
+  Operation L52 · CachedShellSnapshot L62 · reviveUtc L88-92 · reviveThreadRow L94-144 · tryFastDecodeStoredShell L145-199 · tryFastDecodeStoredServerConfig L200-230 · EncodedProviders L232 · makeStoredServerConfigEncoder L245-267 · queryStoreLayer L283 · imageStore L285-296 · environmentCacheSize L297-300 · layer L345-483
 - `environmentOwnedData.ts` (47) — The state these clear imports the connection runtime, so it registers here instead.
   Clear L8 · EnvironmentOwnedDataClearError L10-15 · clearWhenEnvironmentRemoved L19-21 · layer L23-46
 - `imageStore.ts` (97) — Not so for the page of a proxy, or a file that lost its content when the phone lost power.
   ImageStoreBackend L6-14 · isImage L15-22 · createImageStore L23-96
-- `platform.ts` (225)
-  layer L216-224
+- `platform.ts` (222)
+  layer L213-221
 - `queryCache.ts` (111) — Two independent 32-bit hashes so long JSON query keys map to short, safe filenames.
   hashQueryKey L9-18 · queryCachePath L20-21 · QueryStoreBackend L30-41 · createEnvironmentQueryStore L42-110
 - `relay.ts` (20) — The Keychain-backed key reports as "expo-secure-store", the only native store the contract names.
   layer L16-19
-- `runtime.ts` (194)
-  makePrefetchedResponse L37-78 · serverConfigOptions L151-161 · connectionAtomRuntime L190-192 · relayAtomRuntime L193
+- `runtime.ts` (202)
+  makePrefetchedResponse L39-80 · serverConfigOptions L153-163 · connectionAtomRuntime L198-200 · relayAtomRuntime L201
 - `storage.ts` (332)
   NitroCatalog L52 · TargetOperation L113-121 · OutboxPairings L126-129 · layer L131-331

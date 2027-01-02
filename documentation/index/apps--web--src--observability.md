@@ -11,5 +11,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   UploadPolicy L28 · PendingSpan L29-33 · makeBrowserTraceExporter L35-283
 - `clientTracer.ts` (28) — `service.instance.id` for this page load, shared by every resource the UI exports.
   serviceInstanceId L7 · setDelegate L11-13 · hasDelegate L15-19 · layer L20-27
-- `clientTracing.ts` (166)
-  NavigatorUserAgentData L22-32 · configureClientTracing L80-86 · applyClientTracingConfig L88-153 · disposeTracerRuntime L155-165
+- `clientTracing.ts` (159)
+  NavigatorUserAgentData L22-32 · configureClientTracing L73-79 · applyClientTracingConfig L81-146 · disposeTracerRuntime L148-158

@@ -10,7 +10,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   base L2-3 · bootstrap L4-5 · escape L6-7 · filePreviewScroll L8-9 · nativeOpenImage L10-11 · selection L12-13
 - `bootstrap.js` (151)
   applyTheme L13-22 · installTheme L24-44 · listenForLinks L46-85 · reportSize L87-119
-- `escape.js` (34)
+- `escape.js` (38)
 - `filePreviewScroll.js` (42)
 - `nativeOpenImage.js` (5) — oxlint-disable-next-line unicorn/require-post-message-target-origin -- React Native accepts a single serialize
 - `openImage.js` (85) — An opacity-zero slide can still receive the click. Hit test before the page changes slides.

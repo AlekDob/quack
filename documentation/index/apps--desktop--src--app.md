@@ -9,10 +9,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `CodexAuthCallback.test.ts` (134) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch -- Tests exercise the real native loopb
   freePorts L10-24 · freePort L25-28 · request L29-40 · callback L41-133
 - `CodexAuthCallback.ts` (6)
-- `DesktopApp.test.ts` (473)
-  StubbedDesktop L90-103
-- `DesktopApp.ts` (515)
-  DesktopBackendPortUnavailableError L68-79 · DesktopDevelopmentBackendPortRequiredError L81-94 · program L514
+- `DesktopApp.test.ts` (482)
+  StubbedDesktop L90-104
+- `DesktopApp.ts` (518)
+  DesktopBackendPortUnavailableError L68-79 · DesktopDevelopmentBackendPortRequiredError L81-94 · program L517
 - `DesktopAppActivation.test.ts` (108) — oxlint-disable effecttsgo/node-builtin-import -- This adapter test binds a real local socket or Windows named 
   makeTarget L25-33 · request L35-43 · startOkServer L45-67 · exchange L69-107
 - `DesktopAppActivation.ts` (420) — oxlint-disable effecttsgo/node-builtin-import -- Local socket ownership checks need lstat, an atomic rename, a
@@ -26,9 +26,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopAppIdentity L23-32 · make L42-123 · layer L125
 - `DesktopAssets.ts` (144)
   DesktopIconPaths L10-14 · DesktopAssetProbeError L16-27 · DesktopAssets L29-37 · resolveSourceTreeIconPath L77-91 · make L123-141 · layer L143
-- `DesktopClerk.test.ts` (668) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch-in-effect -- Hosted handoff test uses a
-- `DesktopClerk.ts` (406)
-  DesktopClerkBridgeInitializationError L36-47 · DesktopClerkBridgeCleanupError L49-60 · DesktopClerk L62-83 · resolveDesktopClerkFrontendApiHostname L85-96 · desktopClerkFrontendApiHostname L98-102 · createDesktopClerkBridge L111-123 · make L127-403 · layer L405
+- `DesktopClerk.test.ts` (748) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-fetch-in-effect -- Hosted handoff test uses a
+- `DesktopClerk.ts` (407)
+  DesktopClerkBridgeInitializationError L36-47 · DesktopClerkBridgeCleanupError L49-60 · DesktopClerk L62-83 · resolveDesktopClerkFrontendApiHostname L85-96 · desktopClerkFrontendApiHostname L98-102 · createDesktopClerkBridge L111-123 · make L127-404 · layer L406
 - `DesktopCliCommand.test.ts` (456) — oxlint-disable-next-line effecttsgo/node-builtin-import -- runs the installed launcher like a terminal would.
 - `DesktopCliCommand.ts` (772) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.access has no execute check.
   DesktopCliCommandError L34-37 · WindowsUserPathStoreService L63-66 · makeWindowsUserPathStore L77-224 · WindowsUserPathStore L225-231 · DesktopCliCommand L251-262 · make L264-769 · layer L771
@@ -50,24 +50,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `DesktopEarlyElectronStartup.test.ts` (123) — oxlint-disable effecttsgo/node-builtin-import -- tests use POSIX path joining to match the Linux startup bound
 - `DesktopEarlyElectronStartup.ts` (212)
   EarlyDesktopSettingsInput L18-23 · EarlyLinuxElectronOptionsInput L25 · EarlyLinuxElectronOptions L27-31 · resolveLinuxDesktopEntryName L33-34 · resolveEarlyDesktopSettingsPath L51-69 · resolveEarlyLinuxPasswordStorePreference L71-81 · resolveDisableFeaturesSwitch L133-156 · resolveEarlyLinuxElectronOptions L158-173 · restoreEarlyLinuxDeviceScaleFactor L174-211
-- `DesktopEnvironment.test.ts` (101)
-- `DesktopEnvironment.ts` (288)
-  MakeDesktopEnvironmentInput L22-32 · DesktopEnvironment L34-90 · resolveDesktopAppStageLabel L94-103 · resolveDesktopAppBranding L105-115 · normalizeDesktopArch L117-121 · resolveDesktopRuntimeInfo L123-145 · layer L286-287
+- `DesktopEnvironment.test.ts` (115)
+- `DesktopEnvironment.ts` (287)
+  MakeDesktopEnvironmentInput L22-32 · DesktopEnvironment L34-90 · resolveDesktopAppStageLabel L94-103 · resolveDesktopAppBranding L105-115 · normalizeDesktopArch L117-121 · resolveDesktopRuntimeInfo L123-145 · layer L285-286
 - `DesktopExitChildren.test.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- Spawns a real process tree for /proc.
 - `DesktopExitChildren.ts` (88) — oxlint-disable effecttsgo/node-builtin-import -- Runs synchronously in the process "exit" event, where nothing
   stopChildProcessesBeforeExit L70-82 · stopZygotesBeforeExit L83-87
 - `DesktopLegacyLocalStorage.ts` (107) — Reads the V1 profile without opening it in Chromium, even while V1 runs.
   DesktopLegacyLocalStorage L14-21 · layer L106
-- `DesktopLifecycle.test.ts` (340)
-  layerElectronApp L22-60 · layerElectronWindow L68-82 · layerDesktopWindow L84-339
-- `DesktopLifecycle.ts` (382)
-  DesktopLifecycleRelaunchError L26-36 · DesktopLifecycleRuntimeServices L38-44 · DesktopLifecycleRegistrationServices L46-52 · DesktopLifecycle L53-71 · addScopedListener L73-95 · QuitState L110-117 · handleBeforeQuit L146-203 · quitFromSignal L205-230 · layer L379-381
+- `DesktopLifecycle.test.ts` (456)
+  layerElectronApp L24-62 · layerElectronWindow L70-84 · layerDesktopWindow L86-114 · sendSignal L116-122
+- `DesktopLifecycle.ts` (469)
+  DesktopLifecycleRelaunchError L27-37 · DesktopLifecycleRuntimeServices L39-45 · DesktopLifecycleRegistrationServices L47-53 · DesktopLifecycle L54-73 · addScopedListener L75-97 · QuitState L112-119 · handleBeforeQuit L155-206 · ProcessSignal L208 · SignalHandler L209 · quitFromSignal L211-246 · reinstallProcessSignalListeners L248-260 · makeRunMain L261-297 · layer L465-468
 - `DesktopLinuxUrlHandler.test.ts` (353)
   RecordedRegistration L17-25
 - `DesktopLinuxUrlHandler.ts` (480) — AppImage integrators choose the .desktop filename, so setDesktopName cannot identify it for protocol registrat
   DesktopLinuxUrlHandlerRegistrationError L18-32 · DesktopLinuxUrlHandlerCacheRefreshError L36-49 · escapeDesktopEntryExecArgument L61-71 · needsExecQuoting L72 · renderUrlHandlerDesktopEntry L81-100 · parseUrlHandlerExecTarget L102-112 · appImageUrlHandlerPath L114-121 · executableLinkPath L122-126 · renderAppImageUrlHandler L134-166 · replacedVersionedAppImagePath L172-188 · linuxThemeIconNames L191-194 · DesktopLinuxUrlHandler L199-206 · make L207-477 · layer L479
-- `DesktopManagedPolicy.ts` (72) — DesktopManagedPolicy - the administrator's managed policy as the desktop app reads it, at most
-  FoundPolicy L22 · DesktopManagedPolicy L25-34 · layer L44-59 · layerTest L60-71
+- `DesktopManagedPolicy.ts` (81) — DesktopManagedPolicy - the administrator's managed policy as the desktop app reads it, at most
+  FoundPolicy L24 · DesktopManagedPolicy L27-36 · layer L48-68 · layerTest L69-80
 - `DesktopNetworkCost.ts` (77) — False when the OS cannot say, so background work runs as it did before.
   DesktopNetworkCost L9-15 · layer L76
 - `DesktopObservability.test.ts` (299)
@@ -76,9 +76,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RotatingLogFileWriter L48-51 · DesktopBackendOutputLogShape L53-62 · DesktopBackendOutputLogFactory L64-69 · DesktopLogAnnotations L73 · DesktopComponentLogger L75-87 · makeComponentLogger L89-105 · DesktopLogFileWriterConfigurationError L107-117 · DesktopLogFileWriterError L119-121 · BufferedBackendOutputChunk L146-150 · BackendOutputSession L152-159 · appendBoundedOutputChunk L161-238 · makeRotatingLogFileWriter L255-367 · layer L745-751
 - `DesktopPreReadyFileSystem.ts` (66) — oxlint-disable effecttsgo/node-builtin-import -- Effect's Node FileSystem is async, and pre-ready startup must
   make L36-63 · layer L65
-- `DesktopPreReadyPlatform.test.ts` (246)
-- `DesktopPreReadyPlatform.ts` (351) — oxlint-disable effecttsgo/node-builtin-import -- pre-ready Electron setup reads settings, prepares the Linux d
-  DesktopPreReadyCommandLineReader L30-33 · readCommandLineSwitchValue L35-48 · keepAliveAfterLastGpuFallback L49-60 · watchForWaylandWithoutOutputs L61-82 · restoreAccessibilityBridgeAfterReady L83-89 · resolveEarlyLinuxElectronOptionsFromProcess L91-99 · DesktopPreReadyElectronOptions L101-109 · isX11UrlLaunch L111-120 · completeX11Startup L121-135 · completeX11StartupOnFirstShow L137-145 · make L157-332 · layer L333-339 · layerWaylandOutputWatch L340-350
+- `DesktopPreReadyPlatform.test.ts` (265)
+- `DesktopPreReadyPlatform.ts` (355) — oxlint-disable effecttsgo/node-builtin-import -- pre-ready Electron setup reads settings, prepares the Linux d
+  DesktopPreReadyCommandLineReader L30-33 · readCommandLineSwitchValue L35-48 · keepAliveAfterLastGpuFallback L49-60 · watchForWaylandWithoutOutputs L61-82 · restoreAccessibilityBridgeAfterReady L83-89 · resolveEarlyLinuxElectronOptionsFromProcess L91-99 · DesktopPreReadyElectronOptions L101-109 · isX11UrlLaunch L111-120 · completeX11Startup L121-135 · completeX11StartupOnFirstShow L137-145 · make L157-208 · layer L209-216 · configureAfterSingleInstanceLock L217-354
 - `DesktopPrimaryPaste.test.ts` (76)
 - `DesktopPrimaryPaste.ts` (51) — Chrome applies gtk-enable-primary-paste from chrome/, which Electron does not include.
   DesktopPrimaryPaste L8-18 · readGtkPrimaryPasteEnabled L30-40 · layer L50

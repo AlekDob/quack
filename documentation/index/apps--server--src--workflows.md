@@ -10,28 +10,28 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Call L26-31
 - `WorkflowAgentLinks.ts` (393) — Agent steps in a linked environment: the same three operations, as that environment's T3 tools.
   Service L55 · make L57-392
-- `WorkflowAgentThreads.ts` (436) — Agent steps as threads: a step's turn is an ordinary thread turn that was asked for a result.
-  layer L435
+- `WorkflowAgentThreads.ts` (446) — Agent steps as threads: a step's turn is an ordinary thread turn that was asked for a result.
+  layer L445
 - `WorkflowAgents.ts` (140) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Digest is effectful; a sync hash keeps age
   WorkflowAgentError L15-27 · AgentModel L29-36 · AgentLaunch L37-42 · AgentTurn L44-53 · AgentTurn L54 · AgentResult L56-71 · AgentResult L72-74 · launchOnContinue L75-80 · isProjectPath L81-88 · agentMessageId L89-90 · WorkflowAgents L92-139
-- `WorkflowEngine.ts` (1814) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
-  Sent L104-107 · layer L1783-1813
-- `WorkflowForge.test.ts` (301)
-- `WorkflowForge.ts` (685) — Issues and pull requests for workflows: the same trackers and hosts the app's own Issues and
-  WorkflowForgeError L42-54 · Issue L55 · Issue L56-57 · PullRequest L58 · PullRequest L59-62 · IssueAddress L63-66 · PullRequestAddress L67-71 · PullRequestStanding L72-78 · PullRequestStanding L79 · PullRequestUntil L80-81 · PullRequestWatch L82-95 · standingOf L99-123 · isSettled L124-133 · IssueQuery L135-146 · PullRequestQuery L147-155 · IssuePage L156-161 · PullRequestPage L162-170 · answersPullRequestQuery L171-174 · PullRequestSeen L176-177 · pullRequestReferenceOf L178-195 · linkedPullRequestReferences L196-223 · SubjectInput L224-234 · subjectReference L258-307 · WorkflowForge L309-353 · unavailable L362-380 · plain L381-386 · plainForge L387-404 · layer L406-684
+- `WorkflowEngine.ts` (1827) — The workflow service on Effect's workflow engine. Loaded only when workflows are enabled: the
+  Sent L104-107 · layer L1796-1826
+- `WorkflowForge.test.ts` (325)
+- `WorkflowForge.ts` (691) — Issues and pull requests for workflows: the same trackers and hosts the app's own Issues and
+  WorkflowForgeError L42-54 · Issue L55 · Issue L56-57 · PullRequest L58 · PullRequest L59-62 · IssueAddress L63-66 · PullRequestAddress L67-71 · PullRequestStanding L72-78 · PullRequestStanding L79 · PullRequestUntil L80-81 · PullRequestWatch L82-95 · standingOf L99-123 · isSettled L124-133 · IssueQuery L135-146 · PullRequestQuery L147-155 · IssuePage L156-161 · PullRequestPage L162-170 · answersPullRequestQuery L171-174 · PullRequestSeen L176-177 · pullRequestReferenceOf L178-195 · linkedPullRequestReferences L196-223 · SubjectInput L224-234 · subjectReference L258-307 · WorkflowForge L309-356 · unavailable L365-383 · plain L384-389 · plainForge L390-407 · layer L409-690
 - `WorkflowRuntime.test.ts` (969)
 - `WorkflowRuntime.ts` (1154) — Workflows in the running server: every file in one folder defines some, and the folder can
   WorkflowDefinitionsLoadError L60-69 · WorkflowDefinitions L70-83 · Evaluation L105-108 · HelperSource L118-119 · loadDefinitions L247-285 · make L358-943 · gate L944-1114 · layer L1115-1153
-- `WorkflowStore.test.ts` (1134)
-- `WorkflowStore.ts` (2138)
-  SignalAddress L29-36 · SignalCopy L37-44 · KeptSignal L45-52 · SignalSender L53-59 · RunParent L60-65 · RunSummaryRow L66-88 · RunRow L89-91 · RunningThread L94-101 · StepRow L103-117 · WaitRow L118-131 · ReferenceInput L132-140 · ReferenceRow L141-152 · jsonText L153 · jsonValue L154-156 · subjectOf L189 · WorkflowMilestone L193-194 · WorkflowMilestoneNews L195-213 · WAITING_LISTED L220 · detailCut L222 · MailRow L239-245 · sameAddress L264-266 · prefixUpperBound L267-280 · WorkflowStore L282-616 · PlaceRow L617-629 · adoptStepTurn L630-645 · make L647-2135 · layer L2137
-- `Workflows.test.ts` (4772)
+- `WorkflowStore.test.ts` (1139)
+- `WorkflowStore.ts` (2160)
+  SignalAddress L30-37 · SignalCopy L38-45 · KeptSignal L46-53 · SignalSender L54-60 · RunParent L61-66 · RunSummaryRow L67-89 · RunRow L90-92 · RunningThread L95-102 · StepRow L104-118 · WaitRow L119-132 · ReferenceInput L133-141 · ReferenceRow L142-153 · jsonText L154 · jsonValue L155-157 · subjectOf L190 · WorkflowMilestone L194-195 · WorkflowMilestoneNews L196-214 · WAITING_LISTED L225 · detailCut L227 · MailRow L244-250 · sameAddress L269-271 · prefixUpperBound L272-285 · WorkflowStore L287-621 · PlaceRow L622-634 · adoptStepTurn L635-650 · make L652-2157 · layer L2159
+- `Workflows.test.ts` (4777)
   Latch L73-81 · Started L639-641
 - `Workflows.ts` (305)
   HOOK_PREFIX L22-24 · hookId L27-28 · WorkflowNotRegisteredError L30-39 · WorkflowRunNotFoundError L41-48 · WorkflowInputError L50-59 · WorkflowHookBusyError L60-69 · WorkflowError L71-75 · Workflows L77-220 · disabled L230-265 · wholeLists L266-275 · OFF L277-278 · off L288-304
 - `api.ts` (28) — Everything a definitions module is handed. A workflow file imports nothing: an installed server
-- `forgeApi.ts` (110) — Issues and pull requests as a workflow file sees them: triggers, calls for inside a step, and a
-  issues L28-57 · pullRequests L58-109
+- `forgeApi.ts` (119) — Issues and pull requests as a workflow file sees them: triggers, calls for inside a step, and a
+  issues L28-57 · pullRequests L58-118
 - `options.ts` (48) — The duration `input` is, or an error that names `what` and shows one that reads.
   durationOf L16-33 · checkOptions L34-47
 - `runReferences.ts` (96) — What a run touched, for a person reading the run: the issue that started it, the pull request a

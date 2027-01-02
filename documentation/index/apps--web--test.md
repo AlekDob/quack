@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/test/
-- `browserSetup.ts` (42) — Files in one browser session share an origin, so storage a previous file persisted (a collapsed
+- `browserSetup.ts` (44)
 - `environmentHttpTest.ts` (144)
   BrowserSessionHandler L30-32 · EnvironmentHttpTestScenario L34-41 · EnvironmentHttpTestCalls L43-48 · installEnvironmentHttpTest L66-143
 - `fakeEnvironment.ts` (734) — An in-process environment for app render scenarios: a fetch stub for its HTTP API and a

@@ -53,20 +53,20 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   appLinkUrl L19-22
 - `assistantCitations.test.ts` (151)
   readProviderContext L40-150
-- `assistantCitations.ts` (274) — Percent encoding needs up to nine characters per UTF-16 code unit; 1k covers keys and offsets.
-  MAX_CITATION_HREF_LENGTH L14-20 · encodePathPart L27-32 · withAssistantCitationComment L34-41 · formatAssistantCitationHref L43-56 · parseAssistantCitationHref L58-105 · assistantCitationLabel L107-111 · serializeAssistantCitation L113-115 · collectAssistantCitations L117-131 · assistantCitationsToPlainText L133-141 · expandAssistantCitationsForProvider L143-171 · userTextOfExpandedCitations L182-190 · AssistantTextSelector L192-198 · normalizeWhitespace L200-202 · splitsSurrogatePair L204-208 · createAssistantTextSelector L210-240 · findAssistantCitationText L241-273
+- `assistantCitations.ts` (305) — Percent encoding needs up to nine characters per UTF-16 code unit; 1k covers keys and offsets.
+  MAX_CITATION_HREF_LENGTH L14-20 · encodePathPart L27-32 · withAssistantCitationComment L34-41 · formatAssistantCitationHref L43-56 · parseAssistantCitationHref L58-105 · assistantCitationLabel L107-111 · serializeAssistantCitation L113-115 · collectAssistantCitations L117-131 · assistantCitationsToPlainText L133-141 · neutralizeAssistantCitationSlashCommands L150-172 · expandAssistantCitationsForProvider L174-202 · userTextOfExpandedCitations L213-221 · AssistantTextSelector L223-229 · normalizeWhitespace L231-233 · splitsSurrogatePair L235-239 · createAssistantTextSelector L241-271 · findAssistantCitationText L272-304
 - `assistantInsights.ts` (14) — An insight quoted inside a code block stays code, so it turns nothing on.
   shouldPreserveAssistantLineBreaks L3-13
-- `atomicWrite.test.ts` (187)
-- `atomicWrite.ts` (130) — Windows open-file locks block renames; the same codes can mean permanent denial, so bound retries.
-  isWindowsRenameLock L11-16 · ATOMIC_WRITE_TEMP_PREFIX L21-23 · writeFileStringAtomically L34-129
+- `atomicWrite.test.ts` (232)
+- `atomicWrite.ts` (168) — Windows open-file locks block renames; the same codes can mean permanent denial, so bound retries.
+  isWindowsRenameLock L12-17 · sweepStaleAtomicWriteDirectories L27-61 · writeFileStringAtomically L72-167
 - `authScopeOptions.ts` (137)
   AUTH_SCOPE_OPTIONS L24-118 · sessionPermissionsUnavailableMessage L119-136
 - `backgroundActivitySettings.ts` (253)
   ResolvedBackgroundActivitySettings L11-21 · getBackgroundActivityPresetSettings L59-63 · getBackgroundActivityBaseProfile L65-72 · resolveBackgroundActivitySettings L74-95 · durationsEqual L97-99 · resolvedSettingsEqual L101-115 · normalizeBackgroundActivitySettings L117-178 · resolveServerBackgroundActivitySettings L180-231 · normalizeServerBackgroundActivitySettings L233-252
 - `changedFileKind.test.ts` (72)
-- `changedFileKind.ts` (262)
-  ChangedFileKind L3 · summarizeChangedFiles L5-22 · isTestChangedFile L180-183 · isCppTest L185-195 · classifyChangedFile L199-261
+- `changedFileKind.ts` (273)
+  ChangedFileKind L3 · summarizeChangedFiles L5-22 · isTestChangedFile L191-194 · isCppTest L196-206 · classifyChangedFile L210-272
 - `chatList.ts` (43)
   CHAT_LIST_ANCHOR_OFFSET L1 · ChatListAnchoredEndSpace L3-6 · ChatListAnchorOptions L8-10 · resolveChatListAnchoredEndSpace L12-42
 - `claudeCompaction.ts` (72) — Adapter and client match these dialog strings; reword them only here.
@@ -117,9 +117,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `composerContextReferences.test.ts` (613)
 - `composerContextReferences.ts` (707)
   fnv1a64 L33-43 · toComposerContextId L45-52 · toKindScopedComposerContextId L54-60 · formatComposerContextHref L62-64 · parseComposerContextHref L66-76 · sanitizeComposerContextLabel L78-95 · threadContextRecord L96-109 · environmentContextRecord L110-127 · threadLinkContextReferences L128-182 · formatComposerContextReference L184-192 · ComposerContextReferenceOccurrence L194-202 · createMarkdownParser L204-206 · codeRanges L215-270 · markdownLinkExclusionRanges L272-276 · isInsideMarkdownCode L277-281 · collectComposerContextReferences L283-314 · ATTACHMENT_ONLY_BOOTSTRAP_PROMPT L316-319 · isAttachmentOnlyBootstrapPrompt L320-322 · stripAttachmentOnlyBootstrapPrompt L324-328 · restoreAttachmentOnlyBootstrapPrompt L330-340 · isImageReferencesOnly L342-349 · replaceComposerContextReferences L351-362 · kindDisplayName L367-370 · separateSkillSigils L375-377 · formatComposerContextProviderMarker L379-393 · escapeComposerContextPayloadText L394-402 · escapeAttribute L404-410 · indent L412-417 · formatSourceLocation L419-427 · formatElementDetails L429-439 · +7 more
-- `composerInlineTokens.test.ts` (471)
-- `composerInlineTokens.ts` (498) — A transcript can shift an open chip. Only follow it if exactly one side still anchors it.
-  resolveComposerChipRange L8-22 · FindMathRanges L23-25 · ComposerInlineToken L27-41 · CollectComposerInlineTokensOptions L43-49 · SKILL_TRAILING_PUNCTUATION L51 · SKILL_TRAILING_BOUNDARY L53-54 · SKILL_MENTION_PATTERN L63-68 · excludeMarkdownCode L69-80 · matchSkillMentions L81-92 · replaceSkillMentions L93-103 · stripTrailingMentionPunctuation L137-158 · fileLinkMatches L159-186 · collectMentionTokens L188-261 · composerMathRanges L262-353 · collectComposerInlineTokens L355-442 · excludeOverlappingRanges L443-476 · restoreTrailingTokenSpace L477-486 · composerFileLinksToPlainText L487-497
+- `composerInlineTokens.test.ts` (533)
+- `composerInlineTokens.ts` (545) — A transcript can shift an open chip. Only follow it if exactly one side still anchors it.
+  resolveComposerChipRange L8-22 · FindMathRanges L23-25 · ComposerInlineToken L27-41 · CollectComposerInlineTokensOptions L43-49 · SKILL_TRAILING_PUNCTUATION L51 · SKILL_TRAILING_BOUNDARY L53-54 · SKILL_MENTION_PATTERN L63-68 · excludeMarkdownCode L69-80 · matchSkillMentions L81-92 · replaceSkillMentions L93-103 · stripTrailingMentionPunctuation L147-164 · FileLinkMatch L166-176 · fileLinkMatches L177-224 · innermostFileLink L225-239 · fileLinkMention L241-259 · collectMentionTokens L261-308 · composerMathRanges L309-400 · collectComposerInlineTokens L402-489 · excludeOverlappingRanges L490-523 · restoreTrailingTokenSpace L524-533 · composerFileLinksToPlainText L534-544
 - `composerPullRequestMatches.test.ts` (141)
 - `composerPullRequestMatches.ts` (117)
   ComposerPullRequestMatch L9-12 · composerPullRequestsFromLinks L14-37 · filterComposerPullRequestMatches L39-85 · withLinkedComposerPullRequestsFirst L86-116
@@ -133,9 +133,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `databaseMigrationLog.test.ts` (20)
 - `databaseMigrationLog.ts` (50) — The server logs these around pending migrations; the desktop reads them from its output tail,
   DATABASE_MIGRATIONS_STARTED_MESSAGE L5 · DATABASE_MIGRATION_PROGRESS_MESSAGE L6 · DATABASE_MIGRATIONS_FINISHED_MESSAGE L7 · formatDatabaseMigrationProgress L11-14 · isRunningDatabaseMigrations L16-23 · databaseMigrationProgress L25-49
-- `delimitedPreview.test.ts` (184)
-- `delimitedPreview.ts` (234) — Windows labels .csv files as Excel sheets when Excel is installed; some
-  filePreviewDelimiter L3-18 · parseDelimitedPreview L20-124 · createCsvPreviewDetector L125-233
+- `delimitedPreview.test.ts` (199)
+- `delimitedPreview.ts` (246) — Windows labels .csv files as Excel sheets when Excel is installed; some
+  filePreviewDelimiter L3-18 · parseDelimitedPreview L20-124 · createCsvPreviewDetector L125-245
 - `desktopAppControl.test.ts` (44)
 - `desktopAppControl.ts` (45)
   MACOS_SOCKET_RECLAIM_INTERVAL_MS L3 · DesktopAppControlAddress L5-8 · shortHash L10-16 · resolveDesktopAppControlAddress L17-44
@@ -172,9 +172,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   faviconUrlForPage L3-12 · themedFaviconUrlForPage L23-37 · explicitFaviconUrl L38-48 · toolActivityFaviconUrl L50-75 · faviconUrlForOrigin L76-87
 - `fileContentRevision.ts` (8) — Names a file's text. Not `crypto.subtle`: a browser on a plain-http remote origin has none.
   fileContentRevision L5-7
-- `fileLinks.test.ts` (164)
-- `fileLinks.ts` (305) — GitHub's selection anchors may carry columns on both ends: `#L12C5-L14C2`.
-  parseFileUrlHref L20-53 · quoteStrayPercents L54-62 · FilePathPosition L64-70 · splitFilePathPosition L72-86 · formatFilePathPosition L88-91 · joinPath L93-100 · inferHomeFromCwd L102-128 · expandHomePath L129-137 · stripLeadingCurrentDir L142-147 · resolvePathLinkTarget L149-169 · resolveMarkdownLinkPath L179-206 · fileLinkPathKey L208-210 · pathParentSegments L212-215 · buildFileLinkParentSuffixByPath L217-266 · fileLinkLabel L268-291 · fileLinkLabelParts L292-304
+- `fileLinks.test.ts` (183)
+- `fileLinks.ts` (301) — Agents also write a range with an en dash (`:42–64`), the way `fileLinkLabel` shows it.
+  parseFileUrlHref L21-54 · quoteStrayPercents L55-63 · FilePathPosition L65-71 · splitFilePathPosition L73-87 · formatFilePathPosition L89-92 · joinPath L94-101 · inferHomeFromCwd L103-129 · expandHomePath L130-138 · stripLeadingCurrentDir L143-148 · resolvePathLinkTarget L150-170 · resolveMarkdownLinkPath L180-207 · fileLinkPathKey L209-211 · buildFileLinkParentSuffixByPath L213-262 · fileLinkLabel L264-287 · fileLinkLabelParts L288-300
 - `filePreview.test.ts` (423)
 - `filePreview.ts` (354)
   epubPreviewRequest L21-33 · epubPreviewUrl L35-42 · FilePreviewKind L44-65 · filePreviewKind L67-122 · binaryPreviewKind L136-161 · FILE_TEXT_PREVIEW_MAX_BYTES L163 · OfficePreviewKind L177-179 · officePreviewKind L198-223 · FilePreviewDecodeError L225-228 · isFilePreviewDecodeError L230 · FILE_TEXT_SAMPLE_BYTES L232 · isControlByte L234-236 · filePreviewEncoding L238-263 · decodeBoundedText L265-283 · decodeFilePreviewText L285-292 · WORKSPACE_BROWSER_PREVIEW_EXTENSIONS L294 · isWorkspaceFontPreviewPath L309-311 · hostPreviewMimeTypeFromExtension L313-329 · hasPreviewExtension L331-334 · isWorkspaceBrowserPreviewPath L336-340 · isWorkspaceVideoPreviewPath L341-343 · isWorkspacePreviewEntryPath L345-353
@@ -202,8 +202,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `hostRequest.test.ts` (33) — ---END PUBLIC KEY-----`;
 - `hostRequest.ts` (61) — Shared math for T3 Connect host requests. The relay, the host CLI and every
   hostKeyThumbprint L17-27 · maskHostRequestAddress L28-34 · hostRequestAddressDigest L35-39 · hostRequestCode L47-60
-- `htmlRender.test.ts` (195)
-- `htmlRender.ts` (717)
+- `htmlRender.test.ts` (215)
+- `htmlRender.ts` (726)
   HTML_RENDER_TOOL_NAME L33 · HTML_RENDER_MIN_HEIGHT L34 · HTML_RENDER_MAX_HEIGHT L35-37 · HTML_RENDER_MAX_FIT_HEIGHT L38 · HTML_RENDER_MAX_TITLE_LENGTH L39 · HtmlRenderReference L41-46 · HTML_RENDER_MEASURE_WIDTHS L48 · HTML_RENDER_COLUMN_WIDTH L50 · readMeasuredHeights L54-72 · readHtmlRenderReference L74-94 · htmlRenderReferencesEqual L96-109 · measuredHeight L110-117 · htmlRenderFrameHeight L118-128 · clampHtmlRenderFitHeight L130-133 · htmlRenderFitHeight L134-148 · htmlRenderFileName L150-159 · clampHtmlRenderHeight L161-163 · HtmlRenderFonts L165-168 · HTML_RENDER_DEFAULT_FONTS L170-176 · HTML_RENDER_MEASURE_FONTS L177-180 · HtmlRenderTheme L182-185 · Rgb L204 · parseHexColor L206-210 · luminance L212-218 · contrastRatio L220-225 · graphicColorOn L226-239 · htmlRenderTheme L240-288 · HTML_RENDER_THEME_GUIDE L290-296 · HTML_RENDER_LAYOUT_GUIDE L298-304 · HTML_RENDER_FULLSCREEN_PARAM L306-308 · +32 more
 - `httpObservability.test.ts` (39)
 - `httpObservability.ts` (45) — `expo-session` carries the `eas login` session secret on Expo API requests.
@@ -238,14 +238,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RotatingFileSinkOptions L10-15 · RotatingFileSinkConfigurationError L17-28 · RotatingFileSinkError L30-41 · RotationFileSystem L48-55 · rotationSidecarBase L65-72 · makeRotation L74-146 · RotatingFileSink L148-306 · makeAsyncRotatingFileSink L308-411
 - `m4a.ts` (93)
   findVoiceDecoder L12-23 · hasM4aHeader L25-30 · makeVoiceDecoder L32-92
-- `managedPolicyFile.test.ts` (494)
-  Result L37-39 · RegistryAnswer L40
-- `managedPolicyFile.ts` (783)
-  ManagedPolicyFileError L30-45 · managedPolicyPath L46-60 · readManagedPolicyFile L86-105 · signRemotePolicy L116-127 · RemotePolicyCheck L128-135 · resolveRemotePolicy L226-269 · MACOS_MANAGED_PREFERENCES_PATH L270-271 · WINDOWS_POLICY_KEY L277-279 · WINDOWS_POLICY_VALUES L280-302 · WINDOWS_POLICY_LISTS L303-307 · WINDOWS_POLICY_GROUPS L308-312 · WindowsRegistryError L315-328 · RegistryValue L329-332 · RegistryKey L334-342 · WindowsRegistry L343-353 · Win32Failure L365-371 · layerWindowsRegistry L379-511 · PolicyRegistryValue L529-532 · windowsPolicyDocument L555-638 · unwrapForced L659-669 · readManagedPolicy L763-782
+- `managedPolicyFile.test.ts` (526)
+  Result L39-41 · RegistryAnswer L42
+- `managedPolicyFile.ts` (794)
+  ManagedPolicyFileError L31-46 · managedPolicyPath L47-61 · readManagedPolicyFile L87-106 · signRemotePolicy L117-128 · RemotePolicyCheck L129-136 · resolveRemotePolicy L227-270 · MACOS_MANAGED_PREFERENCES_PATH L271-272 · WINDOWS_POLICY_KEY L278-280 · WINDOWS_POLICY_VALUES L281-303 · WINDOWS_POLICY_LISTS L304-308 · WINDOWS_POLICY_GROUPS L309-313 · WindowsRegistryError L316-329 · RegistryValue L330-333 · RegistryKey L335-343 · WindowsRegistry L344-354 · Win32Failure L366-372 · layerWindowsRegistry L381-522 · PolicyRegistryValue L540-543 · windowsPolicyDocument L566-649 · unwrapForced L670-680 · readManagedPolicy L774-793
 - `markdownChunks.test.ts` (110)
 - `markdownChunks.ts` (258) — About one screen of rendered Markdown.
   Blocks L22-38 · readBlocks L39-73 · MarkdownPiece L75-82 · nextMarkdownPiece L83-113 · MarkdownSplit L115-128 · splitMarkdown L129-150 · withMarkdownDefinitions L151-157 · FlowLineKind L158-160 · markdownFlowLineLookup L161-210 · classifyFlowLines L212-257
-- `markdownClipboard.ts` (1718)
+- `markdownClipboard.ts` (1721)
   MARKDOWN_CHROME_SELECTOR L8-10 · MarkdownClipboardPayload L28-33 · checkboxMarker L39-41 · isSkippedElement L43-49 · wrapInlineSegment L51-62 · wrapInlineMarker L64-78 · isBlockCodeElement L79-87 · wrapInlineCode L89-99 · codeFenceFor L101-107 · serializeCodeBlockToMarkdown L109-116 · verbatimBlock L132-136 · outsideCode L137-144 · serializeCodeBlock L146-152 · serializeTableCell L154-156 · tableSeparatorFor L158-168 · serializeTable L170-192 · serializeListItem L194-220 · listNumber L221-226 · numberedListItems L227-235 · serializeList L237-252 · serializeQuoteBody L254-258 · serializeBlockquote L260-269 · serializeInsight L271-276 · summaryText L277-283 · serializeDetails L285-298 · DRIVE_COLON L303 · driveStartOf L307-313 · escapeProse L314-350 · autolinksBare L355-370 · setBareLinkMeasure L372-374 · +47 more
 - `markdownDisplayMath.test.ts` (55)
 - `markdownDisplayMath.ts` (145) — Display math delimiters, the end of a line before a blank one, and the escapes that keep `\\[`
@@ -263,8 +263,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   MarkdownImageHastNode L14-20 · meaningfulHastChildren L22-26 · soleImageDescendant L39-51 · markRootImageBlocks L87-96 · markStandaloneImages L98-107 · normalizeUrlScheme L113-121 · moveColorSchemeSourcesToImage L122-145 · rehypePreserveImageSourceMeta L147-172 · normalizeHrefScheme L178-183 · normalizeLocalFileHref L185-208 · rehypeNormalizeLocalFileLinks L210-223 · CHAT_MARKDOWN_SANITIZE_SCHEMA L225-268 · sanitizeChatHast L269-270 · ChatMarkdownImageProperties L272-279 · chatMarkdownImageSource L280-301
 - `markdownLeadingWhitespace.ts` (389)
   MarkdownPoint L6-10 · MarkdownNode L12-18 · Container L20-24 · Cursor L26-31 · Source L33-36 · columnAt L46-54 · skipColumns L55-77 · itemContent L78-104 · containerEnd L105-139 · itemIndent L140-156 · typedWhitespace L157-175 · whitespaceNode L177-194 · startsBlank L195-201 · withValue L202-206 · trimmedAfterBreak L207-227 · settle L228-234 · restoreParagraph L236-312 · startsWithAlertMarker L313-323 · visit L325-355 · keepLeadingWhitespace L356-367 · remarkEnableLeadingWhitespace L375-377 · keepsLeadingWhitespace L379-383 · remarkKeepLeadingWhitespace L384-388
-- `markdownLinks.test.ts` (490)
-- `markdownLinks.ts` (1630) — STOP USING SLOPPY WORKAROUNDS AND REGEX BULLSHIT TO FIX PROBLEMS HERE.
+- `markdownLinks.test.ts` (491)
+- `markdownLinks.ts` (1637) — STOP USING SLOPPY WORKAROUNDS AND REGEX BULLSHIT TO FIX PROBLEMS HERE.
   INLINE_CODE_POSITION_PATTERN L67-68 · isSpacedAbsoluteFilePath L82-98 · hasExtensionOrIsDotfile L105-107 · INLINE_CODE_FILE_LINK_REGEX L237 · inlineCodeFileLinkRegexFor L242-249 · isInlineCodeFileLink L250-254 · looksLikeHostname L294-304 · inlineCodeFilePathCandidate L306-359 · safeDecodeURIComponent L361-369 · trimAscii L370-378 · encodeMarkdownLinkBoundaryWhitespace L379-387 · normalizeMarkdownLinkDestination L389-392 · splitMarkdownLinkSearchAndHash L394-411 · markdownDestinationHostPath L412-427 · markdownImageSizeKey L428-431 · MarkdownImageSource L436-441 · joinWorkspacePath L442-450 · hostFileSource L451-463 · classifyMarkdownImageSource L464-496 · viewedImageMarkdownSource L497-499 · shouldRenderMarkdownImageAsFileLink L501-506 · isMarkdownFileLinkLabel L508-548 · literalFileLinkLabel L549-572 · isRelativeFilePath L574-579 · looksLikePosixFilesystemPath L581-588 · looksLikeFilePath L590-595 · hasExternalScheme L597-604 · parseMarkdownSandboxFileLink L606-630 · parseMarkdownFileLink L634-662 · parseFilePathLink L664-670 · +35 more
 - `markdownListIndentation.test.ts` (80)
   renderMarkdown L23-79
@@ -318,8 +318,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `mobileTheme.ts` (889)
   PROJECT_ICON_COLORS L23-42 · DEFAULT_MOBILE_THEME_ID L44 · MOBILE_THEME_IDS L45-46 · CustomMobileThemeId L47 · MobileThemeId L48 · MobileThemeAppearance L49 · MobileThemeMode L50 · MobileThemeIds L51 · MOBILE_THEME_OPTIONS L53-60 · MobileThemeVariable L62 · MobileThemeVariables L63 · CustomThemes L65 · customMobileThemeId L68-70 · isCustomMobileThemeId L72-74 · isMobileThemeId L76-78 · findCustomMobileTheme L80-85 · customThemeColors L87-96 · availableMobileThemeId L97-106 · mobileThemeAppearances L108-114 · readSavedThemeColors L116-137 · readSavedMobileThemes L138-166 · normalizeMobileThemeMode L168-170 · resolveMobileThemeIds L172-193 · customThemesPatch L194-209 · createMobileThemeSelectionPatch L211-226 · createMobileThemePairPatch L228-234 · linearToSrgb L239-242 · oklabToLinearSrgb L244-253 · oklabToSrgb L255-260 · themeColorToNativeColor L261-274 · +21 more
 - `model.test.ts` (240)
-- `model.ts` (675)
-  modelSelectionCommandType L17-24 · SelectableModelOption L26-30 · createModelCapabilities L32-38 · getRawSelectionValueById L40-46 · getProviderOptionSelectionValue L48-53 · getProviderOptionStringSelectionValue L55-61 · getProviderOptionBooleanSelectionValue L63-69 · getModelSelectionStringOptionValue L71-76 · getModelSelectionBooleanOptionValue L78-83 · canonicalModelSelectionOptions L85-98 · modelSelectionsEqual L100-117 · draftModelPickMatchesThread L118-129 · withImplicitFastModeDefault L130-145 · resolveDescriptorChoiceValue L147-171 · selectableProviderOptionChoices L172-178 · cloneDescriptor L180-190 · cloneSelection L192-194 · withDescriptorCurrentValue L196-223 · withLegacyUltracodeEffort L224-248 · getProviderOptionDescriptors L250-264 · getReportedOptionValue L266-280 · getProviderOptionStatedValue L282-293 · DEFAULT_VARIANT_CHOICE_ID L294 · getProviderOptionCurrentValue L296-327 · getProviderOptionCurrentLabel L329-355 · serviceTierSpeed L356-363 · buildProviderOptionSelectionsFromDescriptors L365-382 · buildExplicitProviderOptionSelectionsFromDescriptors L384-398 · isClaudeUltrathinkPrompt L400-402 · codexModelFamily L404-406 · +17 more
+- `model.ts` (709)
+  modelSelectionCommandType L18-25 · SelectableModelOption L27-31 · createModelCapabilities L33-39 · getRawSelectionValueById L41-47 · getProviderOptionSelectionValue L49-54 · getProviderOptionStringSelectionValue L56-62 · getProviderOptionBooleanSelectionValue L64-70 · getModelSelectionStringOptionValue L72-77 · getModelSelectionBooleanOptionValue L79-84 · canonicalModelSelectionOptions L86-99 · modelSelectionsEqual L101-118 · draftModelPickMatchesThread L119-130 · withImplicitFastModeDefault L131-146 · resolveDescriptorChoiceValue L148-172 · selectableProviderOptionChoices L173-179 · cloneDescriptor L181-191 · cloneSelection L193-195 · withDescriptorCurrentValue L197-224 · withLegacyUltracodeEffort L225-249 · getProviderOptionDescriptors L251-265 · getReportedOptionValue L267-281 · getProviderOptionStatedValue L283-294 · DEFAULT_VARIANT_CHOICE_ID L295 · getProviderOptionCurrentValue L297-328 · getProviderOptionCurrentLabel L330-356 · serviceTierSpeed L357-364 · buildProviderOptionSelectionsFromDescriptors L366-383 · buildExplicitProviderOptionSelectionsFromDescriptors L385-399 · isClaudeUltrathinkPrompt L401-403 · codexModelFamily L405-407 · +17 more
 - `nodeRuntime.test.ts` (110)
 - `nodeRuntime.ts` (95)
   nodeRuntimeUnavailableMessage L17-18 · NodeRuntimeUnavailableError L20-27 · SelfInvocation L29-35 · resolveSelfInvocation L36-47 · selfInvocationArgs L49-53 · resolveNodeExecutable L55-94
@@ -357,8 +357,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `orchestrationV2ManualContinuation.ts` (42)
   unsentManualContinuationSource L7-41
 - `orchestrationV2PendingBackgroundWork.test.ts` (671)
-- `orchestrationV2PendingBackgroundWork.ts` (480)
-  PendingBackgroundWorkTask L40 · turnItemUpdateCanEndBackgroundWork L42-46 · deriveBlockedOnThreadWait L48-81 · hasPendingBackgroundSubagent L82-91 · backgroundWorkHoldsCompletion L93-101 · backgroundWorkNeedsUserAction L102-109 · backgroundWorkKindHoldsCompletion L110-119 · isPullRequestWatchTask L123-129 · monitorHoldsWakeCompletion L130-139 · PendingBackgroundWorkRun L141 · PendingBackgroundWorkPullRequest L143-148 · PendingBackgroundWorkProviderThread L150-153 · PendingBackgroundWorkTurnItem L155-175 · subagentChildKey L176-180 · isPersistentDynamicToolInput L182-187 · descriptionFromTurnItem L189-208 · pendingTaskFromTurnItem L210-239 · nativeTaskIdFromTurnItem L241-253 · pendingBackgroundTurnItems L254-272 · rollbackEndedBackgroundWork L273-283 · derivePendingBackgroundWork L285-392 · deriveRunningSubagentCount L393-447 · pullRequestWatchTaskId L449-453 · pullRequestWatchTasks L455-479
+- `orchestrationV2PendingBackgroundWork.ts` (509)
+  PendingBackgroundWorkTask L42 · turnItemUpdateCanEndBackgroundWork L44-48 · deriveBlockedOnThreadWait L50-83 · hasPendingBackgroundSubagent L84-93 · backgroundWorkHoldsCompletion L95-103 · backgroundWorkNeedsUserAction L104-111 · backgroundWorkKindHoldsCompletion L112-121 · isPullRequestWatchTask L125-131 · monitorHoldsWakeCompletion L132-141 · PendingBackgroundWorkRun L143 · PendingBackgroundWorkPullRequest L145-150 · PendingBackgroundWorkProviderThread L152-155 · PendingBackgroundWorkTurnItem L157-177 · subagentChildKey L178-182 · isPersistentDynamicToolInput L184-189 · descriptionFromTurnItem L191-210 · pendingTaskFromTurnItem L212-241 · nativeTaskIdFromTurnItem L243-255 · pendingBackgroundTurnItems L256-274 · rollbackEndedBackgroundWork L275-285 · derivePendingBackgroundWork L287-394 · WorkflowAgentCounts L395-400 · countWorkflowAgents L401-406 · deriveWorkflowAgentCounts L408-418 · deriveRunningSubagentCount L419-476 · pullRequestWatchTaskId L478-482 · pullRequestWatchTasks L484-508
 - `orchestrationV2ThreadError.ts` (257) — Only error items are read, so callers may pass items stripped of other fields.
   ErrorTurnItem L9-10 · FailureScanTurnItem L11-13 · latestRootProviderFailure L15-20 · latestRootProviderFailureItem L22-46 · threadErrorSummary L48-61 · latestExecutedRun L63-79 · orchestrationV2WorktreePending L80-95 · runRanAfter L96-105 · usageLimitBlockedRun L107-116 · REFUSED_CONTINUATION_BACKOFF_MINUTES L118-120 · laterUsageLimitReset L121-137 · usageLimitRecoveryResetAt L138-156 · refusedContinuationRetryAt L157-162 · isRefusedContinuationRetry L163-176 · usageLimitContinuationChain L177-199 · usageLimitNoticeResetAt L200-218 · usageLimitRunPresentedAsLatest L219-226 · latestUnheldRun L228-243 · outlivedBeforeStart L244-256
 - `orchestrationV2Timeline.test.ts` (200)
@@ -395,17 +395,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `png.test.ts` (40)
 - `png.ts` (33)
   extractPng L19-32
-- `preview.test.ts` (260)
-- `preview.ts` (283)
-  previewPdfAssetUrl L14-41 · newPreviewTabId L43-46 · LSOF_LOCAL_HOST_TOKENS L50-55 · isLoopbackHost L59-63 · PreviewUrlNormalizationError L65-78 · isPreviewUrlNormalizationError L80 · previewUrlProtocol L82-84 · fillSearchUrlTemplate L128-136 · isValidSearchUrlTemplate L137-155 · resolveSearchUrlTemplate L156-165 · resolveAddressBarInput L167-230 · isLoopbackHostname L231-237 · normalizePreviewUrl L239-282
+- `preview.test.ts` (274)
+- `preview.ts` (287)
+  previewPdfAssetUrl L14-41 · newPreviewTabId L43-46 · LSOF_LOCAL_HOST_TOKENS L50-55 · isLoopbackHost L59-63 · PreviewUrlNormalizationError L65-78 · isPreviewUrlNormalizationError L80 · previewUrlProtocol L82-84 · fillSearchUrlTemplate L131-139 · isValidSearchUrlTemplate L140-158 · resolveSearchUrlTemplate L159-168 · resolveAddressBarInput L170-234 · isLoopbackHostname L235-241 · normalizePreviewUrl L243-286
 - `previewViewport.ts` (175)
   PreviewViewportPreset L8-15 · PreviewViewportPresetDefinition L17-19 · PREVIEW_VIEWPORT_PRESETS L142-146 · resolvePreviewViewport L148-174
 - `projectFavicon.test.ts` (32)
 - `projectFavicon.ts` (40)
   PROJECT_FAVICON_FALLBACK_MARKER L3 · PROJECT_FAVICON_EXTENSIONS L5 · isProjectFaviconPath L7-10 · getProjectFaviconResourceKey L12-21 · lastPathSegment L22-26 · getProjectFaviconCacheKey L28-34 · isProjectFaviconFallbackUrl L36-39
-- `projectFaviconColorScheme.test.ts` (42) — Strokes with currentColor and switches the root color per scheme with @media.
-- `projectFaviconColorScheme.ts` (125)
-  FaviconColorScheme L17-19 · resolveProjectFaviconColorScheme L20-29 · resolveSvgColorScheme L30-56 · withRootColor L58-65 · replaceBlocks L67-83 · matchingBrace L85-92 · lastRootColor L94-124
+- `projectFaviconColorScheme.test.ts` (53) — Strokes with currentColor and switches the root color per scheme with @media.
+- `projectFaviconColorScheme.ts` (127)
+  FaviconColorScheme L19-21 · resolveProjectFaviconColorScheme L22-31 · resolveSvgColorScheme L32-58 · withRootColor L60-67 · replaceBlocks L69-85 · matchingBrace L87-94 · lastRootColor L96-126
 - `projectMonogram.test.ts` (108)
 - `projectMonogram.ts` (93) — One ideograph or syllable block already reads as a compact mark; two look bulky.
   countProjectMonogramGraphemes L56-64 · splitGlyphs L66-68 · projectMonogram L70-89 · upperInitial L90-92
@@ -453,8 +453,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ClerkPublishableKeyDecodeError L5-15 · ClerkPublishableKeyFrontendApiError L17-29 · parseClerkFrontendApi L31-74 · clerkFrontendApiUrlFromPublishableKey L76-78 · clerkFrontendApiHostnameFromPublishableKey L80-82 · relayClerkTokenOptions L84-89
 - `relayClient.test.ts` (557)
   makeHandle L36-52 · RelayClientTestServices L93-98
-- `relayClient.ts` (748) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.remove cannot remove an empty directory 
-  CLOUDFLARED_VERSION L35-36 · CLOUDFLARED_MIN_VERSION L37 · RelayClientExecutableSource L42 · RelayClientStatus L44-60 · AvailableRelayClient L62 · RelayClientLockRemoveError L64-71 · RelayClientInstallError L73-89 · CloudflaredCommandError L93-99 · CloudflaredReleaseAsset L101-105 · CloudflaredRelayClientOptions L169-172 · RelayClientShape L174-182 · isPinnedManagedRelayClient L184-186 · RelayClient L188-190 · executableFileName L192-194 · resolveReleaseAsset L196-201 · parseVersion L206-209 · compareCloudflaredVersions L211-215 · parseCloudflaredVersionOutput L217-220 · VersionProbeKey L222-226 · isLockContention L228-236 · parseLockOwnerPid L238-243 · processIsAlive L245-252 · makeCloudflaredRelayClient L273-744 · layerCloudflared L746-747
+- `relayClient.ts` (756) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.remove cannot remove an empty directory 
+  CLOUDFLARED_VERSION L36-37 · CLOUDFLARED_MIN_VERSION L38 · RelayClientExecutableSource L43 · RelayClientStatus L45-61 · AvailableRelayClient L63 · RelayClientLockRemoveError L65-72 · RelayClientInstallError L74-90 · CloudflaredCommandError L94-100 · CloudflaredReleaseAsset L102-106 · CloudflaredRelayClientOptions L170-173 · RelayClientShape L175-183 · isPinnedManagedRelayClient L185-187 · RelayClient L189-191 · executableFileName L193-195 · resolveReleaseAsset L197-202 · parseVersion L207-210 · compareCloudflaredVersions L212-216 · parseCloudflaredVersionOutput L218-221 · VersionProbeKey L223-227 · isLockContention L229-237 · parseLockOwnerPid L239-244 · processIsAlive L246-253 · makeCloudflaredRelayClient L274-752 · layerCloudflared L754-755
 - `relayJwt.test.ts` (83)
 - `relayJwt.ts` (333)
   RELAY_LINK_PROOF_TYP L16 · RELAY_MINT_REQUEST_TYP L17 · RELAY_HEALTH_REQUEST_TYP L18 · RELAY_MINT_RESPONSE_TYP L19 · RELAY_HEALTH_RESPONSE_TYP L20 · RELAY_ACTIVITY_PUBLISH_TYP L21 · RELAY_MANAGED_TUNNEL_RECOVERY_TYP L22 · RELAY_HOOK_DELIVERY_TYP L23 · RELAY_HOST_REQUEST_TYP L24 · RELAY_HOOK_DELIVERY_HEADER L25 · RelayJwtError L28-50 · RelayJwtClaims L52 · normalizeRelayIssuer L54-58 · decodeRelayJwt L59-66 · normalizePem L68-72 · importRelayPrivateKey L73-76 · importRelayPublicKey L77-79 · relayKeyId L86-90 · readRelayJwtKeyId L100-110 · signRelayJwt L112-135 · verifyRelayJwt L136-180 · RelayMintKey L181-185 · RelayMintKey L186 · MAX_RELAY_MINT_KEYS L188 · importRelayMintPublicKey L204-209 · relayMintKeyFromPem L210-223 · supportedRelayMintKeyAlgorithms L224-236 · importRelayMintKey L251-279 · signRelayKeyManifest L280-302 · verifyRelayKeyManifest L303-332
@@ -503,15 +503,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `serverSettings.test.ts` (826)
 - `serverSettings.ts` (889)
   isModelSelectionProviderEnabled L55-60 · fallbackTextGenerationModelSelection L74-109 · defaultTextGenerationModel L111-119 · isTextGenerationTargetUsable L120-134 · resolveSourceControlWriterModelSelection L136-147 · isReviewGuideTargetUsable L149-159 · resolveReviewGuideModelSelection L161-176 · resolveSpeechPostProcessingModelSelection L177-187 · PersistedServerObservabilitySettings L189-193 · normalizePersistedServerSettingString L195-200 · extractPersistedServerObservabilitySettings L202-214 · parsePersistedServerObservabilitySettings L216-224 · shouldReplaceTextGenerationModelSelection L226-230 · mergeModelSelectionOptionsById L232-248 · mergeSettingsEntries L250-265 · pickOverrideKeys L276-284 · mergeProjectSettingsOverridesPatch L285-306 · deriveLegacyProjectOverrides L308-329 · translateLegacyProjectOverridePatch L331-385 · patchedIdleCompaction L386-401 · setProjectMcpServer L402-425 · setMembership L427-430 · applyServerSettingsPatch L432-795 · resolveModelPreferences L797-806 · ModelFavorite L808 · FavoriteCatalog L809-811 · resolveModelFavoriteSlug L819-843 · modelFavoriteChanges L844-866 · modelPreferencesMigrationPatch L867-888
-- `shell.test.ts` (991) — oxlint-disable effecttsgo/node-builtin-import -- The synchronous shell probe runs real commands with isolated 
-- `shell.ts` (1849) — oxlint-disable effecttsgo/node-builtin-import -- PATH probing uses accessSync, detached spawns and win32/posix
-  PosixProbeTimeoutError L33-40 · PosixProbeError L42-52 · PosixProbe L54-63 · PosixProbeTimeoutStart L64-72 · runPosixProbe L73-137 · canExecuteFile L139-146 · CommandAvailabilityOptions L148-151 · CommandAvailabilityChecker L153-156 · escapeWindowsShellArg L161-167 · ResolvedSpawnCommand L169-173 · SpawnExecutableResolver L175-179 · isExplicitCommandPath L181-183 · isExecutableFileWithNode L185-193 · resolveSpawnExecutableWithNode L195-263 · SpawnExecutableResolution L265-270 · WindowsEnvironmentProbeOptions L272-274 · trimNonEmpty L276-279 · readUserLoginShell L281-287 · listLoginShellCandidates L289-308 · readPathFromLaunchctl L310-314 · mergePathEntries L316-338 · isDirectory L340-351 · listExistingPosixCliDirs L352-362 · envCaptureStart L364-366 · envCaptureEnd L368-370 · buildEnvironmentCaptureCommand L390-458 · windowsEnvironmentValueCommand L459-477 · buildWindowsEnvironmentCaptureCommand L479-497 · extractEnvironmentValue L499-517 · extractEnvironmentValues L518-530 · +64 more
+- `shell.test.ts` (1074) — oxlint-disable effecttsgo/node-builtin-import -- The synchronous shell probe runs real commands with isolated 
+- `shell.ts` (1903) — oxlint-disable effecttsgo/node-builtin-import -- PATH probing uses accessSync, detached spawns and win32/posix
+  PosixProbeTimeoutError L33-40 · PosixProbeError L42-52 · PosixProbe L54-63 · PosixProbeTimeoutStart L64-72 · runPosixProbe L73-137 · canExecuteFile L139-146 · CommandAvailabilityOptions L148-151 · CommandAvailabilityChecker L153-156 · escapeWindowsShellArg L161-167 · ResolvedSpawnCommand L169-173 · SpawnExecutableResolver L175-179 · isExplicitCommandPath L181-183 · isExecutableFileWithNode L185-193 · resolveSpawnExecutableWithNode L195-263 · SpawnExecutableResolution L265-270 · WindowsEnvironmentProbeOptions L272-274 · trimNonEmpty L276-279 · readUserLoginShell L281-287 · listLoginShellCandidates L289-308 · readPathFromLaunchctl L310-314 · mergePathEntries L316-338 · isDirectory L340-351 · listExistingPosixCliDirs L352-362 · envCaptureStart L364-366 · envCaptureEnd L368-370 · buildEnvironmentCaptureCommand L390-458 · windowsEnvironmentValueCommand L459-477 · buildWindowsEnvironmentCaptureCommand L479-497 · extractEnvironmentValue L499-517 · extractEnvironmentValues L518-530 · +65 more
 - `sidebarRowLayout.test.ts` (24)
 - `sidebarRowLayout.ts` (127) — Ids are stored in client settings, so never rename one.
   SIDEBAR_ROW_LINES L1 · SidebarRowLine L2-4 · SidebarRowItemId L20 · SidebarRowItemForm L21-27 · SIDEBAR_ROW_ITEM_FORMS L28-36 · SidebarRowCollapsibleLine L37 · StoredSidebarRowLayout L39 · DefaultStoredSidebarRowLayout L40-48 · DEFAULT_STORED_SIDEBAR_ROW_LAYOUT L49-65 · sidebarRowLayoutProblem L72-116 · SIDEBAR_ROW_LAYOUT_GUIDE L117-126
 - `socketFrameParts.test.ts` (147)
-- `socketFrameParts.ts` (145) — Old clients omit these; old servers ignore them.
-  SOCKET_FRAME_PARTS_QUERY_PARAM L7 · SOCKET_ACK_WINDOW_QUERY_PARAM L8 · DEFAULT_SOCKET_ACK_WINDOW L9 · MAX_SOCKET_ACK_WINDOW L10-11 · SOCKET_BYTE_WINDOWED_STREAMS L12-18 · SOCKET_FRAME_PART_BYTES L19 · parseSocketAckWindow L21-25 · isSurrogatePairAt L27-33 · asciiRunEnd L43-52 · splitSocketFrame L53-107 · splitLargeSocketFrames L108-121 · joinSocketFrameParts L122-144
+- `socketFrameParts.ts` (148) — Old clients omit these; old servers ignore them.
+  SOCKET_FRAME_PARTS_QUERY_PARAM L7 · SOCKET_ACK_WINDOW_QUERY_PARAM L8 · DEFAULT_SOCKET_ACK_WINDOW L9 · MAX_SOCKET_ACK_WINDOW L10-11 · SOCKET_BYTE_WINDOWED_STREAMS L12-18 · SOCKET_FRAME_PART_BYTES L19 · parseSocketAckWindow L21-25 · isSurrogatePairAt L27-33 · isSocketFramePart L38-41 · asciiRunEnd L46-55 · splitSocketFrame L56-110 · splitLargeSocketFrames L111-124 · joinSocketFrameParts L125-147
 - `sourceControl.test.ts` (23)
 - `sourceControl.ts` (20) — Git reads `host:path` as SSH too, leaving the user to ssh config. A single letter is a Windows
   userlessScpRemoteHost L8-10 · isSshRemoteUrl L12-19
@@ -566,9 +566,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadFindText.test.ts` (411)
 - `threadFindText.ts` (434)
   assistantTextProcessor L57-65 · createUserProcessor L74-100 · TextTree L107-125 · plainTextThreadFindSegments L136-172 · markdownThreadFindText L174-381 · searchablePlanSegments L382-398 · searchableMessageSegments L400-433
-- `threadLinks.test.ts` (496)
-- `threadLinks.ts` (574)
-  THREAD_LINK_PROTOCOL L21 · bareThreadLinkMatches L45-49 · bareThreadLinkUnderscores L50-58 · ThreadLink L64-70 · hostedThreadLink L78-81 · parseHostedThreadLinkPath L85-99 · parseAppThreadLink L111-129 · parseThreadLinkHref L130-149 · percentDecodedThreadLinkId L151-160 · threadLinkCandidates L161-172 · guessThreadLinkRef L173-192 · threadLinkHref L195-205 · bareThreadLinkHref L206-215 · createLabelParser L238-240 · threadLinkLabelText L244-252 · formatThreadLink L253-260 · formatHostedThreadLink L261-269 · hasThreadLinks L271-275 · threadLinkRefs L276-288 · threadLinkNodes L339-387 · documentEvents L389-411 · ThreadLinkSpan L413-418 · InlineNode L420-423 · labeledLink L425-458 · appendInlineNodes L460-498 · ParsedSpan L500 · ParsedThreadLinks L502-507 · parseThreadLinks L508-549 · readThreadLinks L551-558 · replaceThreadLinks L559-573
+- `threadLinks.test.ts` (527)
+- `threadLinks.ts` (703)
+  THREAD_LINK_PROTOCOL L33 · bareThreadLinkMatches L57-61 · bareThreadLinkUnderscores L62-70 · ThreadLink L76-82 · hostedThreadLink L90-93 · parseHostedThreadLinkPath L97-111 · parseAppThreadLink L123-141 · parseThreadLinkHref L142-161 · percentDecodedThreadLinkId L163-172 · threadLinkCandidates L173-184 · guessThreadLinkRef L185-204 · threadLinkHref L207-217 · bareThreadLinkHref L218-227 · createLabelParser L250-252 · threadLinkLabelText L256-264 · formatThreadLink L265-272 · formatHostedThreadLink L273-281 · hasThreadLinks L283-287 · threadLinkRefs L288-300 · endAutolinkAtScriptPunctuation L311-389 · mapTextConstructs L391-406 · parserExtensions L426-435 · threadLinkNodes L468-516 · documentEvents L518-540 · ThreadLinkSpan L542-547 · InlineNode L549-552 · labeledLink L554-587 · appendInlineNodes L589-627 · ParsedSpan L629 · ParsedThreadLinks L631-636 · +3 more
 - `threadLinksCopy.ts` (52) — @public
   unknownThreadLinkLabel L16-30 · relabelThreadLinks L31-51
 - `threadPullRequests.ts` (91) — Tombstones prevent sync from re-adding hidden members.
@@ -583,7 +583,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   commandNotificationLabel L11-27 · truncatedCommandNotificationPrefix L29-34 · asRecord L36-40 · commandDescription L42-45 · asTrimmedString L47-53 · fileChangeOperation L55-77 · claudeSkillInvocation L79-87 · isJavaScriptReplTool L89-91 · COMPUTER_USE_TOOL_SOURCE L93-97 · dynamicToolSurface L99-107 · DynamicToolTitle L109-113 · describeDynamicToolTitle L115-134 · dynamicToolTitle L136-154 · recordHasKeys L156-160 · normalizeCommandValue L162-178 · stripTrailingExitCode L180-188 · extractCommandFromTitle L190-196 · extractToolCommand L198-223 · collectPaths L236-273 · collectToolFilePaths L275-279 · extractPrimaryPath L281-288 · mergeToolActivityData L289-316 · normalizeEquivalentValue L318-327 · isEquivalent L329-333 · ToolActivityAction L335 · toolNameToken L337-343 · classifyToolActivity L345-402 · firstInputString L422-436 · searchInputRecord L438-446 · searchTargetName L448-453 · +6 more
 - `toolActivityCopy.ts` (55) — @public
   dynamicToolTitle L7-28 · formatSearchToolLabel L29-43 · formatReadToolLabel L44-54
-- `toolOutput.test.ts` (184)
+- `toolOutput.test.ts` (190)
 - `toolOutput.ts` (505)
   SEND_TO_USER_TOOL_NAME L20 · SEND_TO_USER_MAX_LENGTH L23 · ResultReadBudget L39-43 · ResultEnvelope L45-48 · CompactToolOutput L50-72 · readResult L74-134 · boundedId L136-143 · readEntries L144-158 · THREAD_ACTION_TOOLS L159-164 · compactDynamicToolOutput L166-293 · htmlRenderFromToolItem L296-310 · sentMessageFromToolItem L311-325 · previewRecordingIdFromToolItem L326-343 · compactT3McpToolOutput L344-360 · mcpAppFromToolItem L361-382 · toolOutputIndicatesFailure L387-403 · commandIndicatesFailure L404-417 · ToolOutputImage L419-424 · readToolOutputImage L425-436 · outputBlocks L438-442 · MAX_TOOL_OUTPUT_IMAGES L444 · MAX_TOOL_OUTPUT_IMAGE_BASE64_LENGTH L446-447 · toolOutputImageBlocks L449-459 · toolOutputImages L460-462 · mcpToolResultOutput L464-477 · omitToolOutputImageData L479-491 · homeWidgetIdFromToolItem L492-504
 - `triagePrompt.test.ts` (40)
@@ -626,5 +626,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WRAPPED_YEAR L2 · WRAPPED_FROM L3 · WRAPPED_UNTIL L4-5 · COMPARED_FROM L6 · EveryoneStat L8-17 · Everyone L19-32 · EVERYONE L33-36
 - `wrappedMachines.ts` (160)
   WrappedMachine L13-24 · WrappedMachines L26-34 · WrappedMachineSource L36-47 · usageProviderOf L59-64 · wrappedSpendSince L65-74 · wrappedMachines L75-159
-- `wrappedReport.ts` (1026)
-  WRAPPED_VENDOR_NAMES L34-41 · retiredVendorName L42-43 · wrappedFamilyOf L45-58 · wrappedModelName L59-69 · WRAPPED_MIN_PROMPTS L70-72 · WrappedUnit L73 · WrappedTrend L75-86 · WrappedComparison L87-94 · WrappedRanking L95-105 · WrappedTitle L106-116 · WrappedReport L140-234 · Span L236-239 · Turn L241-245 · Sent L247-255 · Prompt L257-260 · Task L262-267 · SpendItem L269-273 · Period L275-282 · startedCurve L303-319 · topPercent L320-337 · periodStarts L348-355 · splitPeriods L357-377 · trend L378-418 · busiestMoment L419-444 · busiestBreak L451-480 · daysOf L481-497 · busiestWorkday L499-536 · launches L542-566 · familyShares L568-585 · ModelPrompt L587 · +7 more
+- `wrappedReport.ts` (1048)
+  QUARTER_HOUR_MS L17 · WRAPPED_VENDOR_NAMES L36-43 · retiredVendorName L44-45 · wrappedFamilyOf L47-60 · wrappedModelName L61-71 · WRAPPED_MIN_PROMPTS L72-74 · WrappedUnit L75 · WrappedTrend L77-88 · WrappedComparison L89-96 · WrappedRanking L97-107 · WrappedTitle L108-118 · WrappedReport L142-236 · Span L238-241 · Turn L243-247 · Sent L249-257 · Prompt L259-262 · Task L264-269 · SpendItem L271-275 · DaySpend L277-282 · Period L284-291 · startedCurve L312-328 · topPercent L329-346 · periodStarts L357-364 · splitPeriods L366-386 · trend L387-427 · busiestMoment L428-453 · busiestBreak L460-489 · daysOf L490-506 · busiestWorkday L508-545 · launches L551-575 · +9 more

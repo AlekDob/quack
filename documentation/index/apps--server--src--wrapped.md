@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/wrapped/
-- `WrappedService.ts` (379)
-  WrappedService L30-36 · PromptRow L38-47 · TaskRow L49-56 · TurnAndSpendRow L58-72 · layer L378
+- `WrappedService.ts` (389)
+  WrappedService L30-36 · PromptRow L38-47 · TaskRow L49-56 · TurnAndSpendRow L58-72 · layer L388
 - `modelNames.ts` (79)
   NamedModel L12-15 · makeModelResolver L39-78

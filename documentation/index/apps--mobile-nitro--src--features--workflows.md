@@ -18,5 +18,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   workflowSubjectLine L16-21 · useOpenWorkflowThread L22-43 · useWorkflowSubjectOpener L44-84
 - `WorkflowTimeline.tsx` (573)
   StepTone L25-28 · StepMark L43-82 · StepDot L83-101 · VerbTone L103-105 · TimelineRow L106-188 · Line L189-213 · Rail L214-224 · BranchOut L225-235 · BranchBack L236-246 · OpenEnd L247-260 · WorkflowTimeline L269-572
-- `WorkflowsScreen.tsx` (434)
-  FilterChip L74-106 · RunRow L108-179 · EnvironmentRuns L181-269 · WorkflowsScreen L270-433
+- `WorkflowsScreen.tsx` (435)
+  FilterChip L74-106 · RunRow L108-179 · EnvironmentRuns L181-269 · WorkflowsScreen L270-434

@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/keyboard/
-- `CommandPalette.tsx` (1054)
-  PALETTE_HARDWARE_COMMANDS L101-108 · commandPaletteOpenAtom L110-113 · itemIcon L147-150 · scopedKey L152-154 · PaletteListRow L156-166 · PaletteHandlers L168-170 · PaletteRowView L174-252 · PaletteSectionHeader L260-269 · PaletteStatusRow L271-286 · closeWithAction L292-297 · CommandPaletteContent L298-300 · OpenCommandPaletteContent L302-974 · projectOrderFamily L981-995 · registerCommandPaletteCommandRunner L1006-1010 · handleCommandPaletteKey L1012-1016 · openCommandPalette L1018-1048 · dismissCommandPalette L1050-1053
+- `CommandPalette.tsx` (1057)
+  PALETTE_HARDWARE_COMMANDS L101-108 · commandPaletteOpenAtom L110-113 · itemIcon L147-150 · scopedKey L152-154 · PaletteListRow L156-166 · PaletteHandlers L168-170 · PaletteRowView L174-252 · PaletteSectionHeader L260-269 · PaletteStatusRow L271-286 · closeWithAction L292-297 · CommandPaletteContent L298-300 · OpenCommandPaletteContent L302-977 · projectOrderFamily L984-998 · registerCommandPaletteCommandRunner L1009-1013 · handleCommandPaletteKey L1015-1019 · openCommandPalette L1021-1051 · dismissCommandPalette L1053-1056
 - `HardwareKeyboardCommandProvider.tsx` (192)
   HardwareKeyboardCommandProvider L46-191
 - `ThreadJumpHintBadge.tsx` (31) — Covers the row's top trailing corner, where the time sits, without moving the row's contents.

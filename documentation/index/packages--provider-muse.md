@@ -16,9 +16,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/provider-muse/src/server/
 - `MuseUsageHome.ts` (198)
   MuseUsageHome L29-39 · layer L197
-- `adapter.test.ts` (1323)
-- `adapter.ts` (2551)
-  MuseAdapterOptions L110-125 · ActiveTurn L130-149 · MuseRetryRow L151-158 · PendingRequest L160-171 · ChildContext L172-180 · makeMuseAdapter L204-2550
+- `adapter.test.ts` (1364)
+- `adapter.ts` (2555)
+  MuseAdapterOptions L111-126 · ActiveTurn L131-152 · MuseRetryRow L154-161 · PendingRequest L163-174 · ChildContext L175-183 · makeMuseAdapter L207-2554
 - `adapterContract.test.ts` (149)
 - `capabilities.ts` (108)
   makeMuseEnvironment L3-14 · MuseProviderCapabilities L16-107

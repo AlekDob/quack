@@ -20,5 +20,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WslCliCommandAction L4 · WslCliCommandReport L6-12 · buildWslCliCommandScript L38-137 · parseWslCliCommandReport L139-157
 - `wslPathParsing.test.ts` (55)
   makeUtf16LeBuffer L5-54
-- `wslPathParsing.ts` (124) — Literal spaces only; \s would accept controls and corrupt UNC distro paths.
-  WslDistro L1-5 · WslConfig L7-12 · parseWslDistroList L15-41 · extractDistroFromUncPath L42-49 · wslUncPathToLinuxPath L50-63 · resolveWslHomeUncPath L65-68 · resolveWslPickFolderDefaultPath L70-119 · isValidDistroName L121-123
+- `wslPathParsing.ts` (123) — Literal spaces only; \s would accept controls and corrupt UNC distro paths.
+  WslDistro L1-5 · WslConfig L7-12 · parseWslDistroList L15-41 · extractDistroFromUncPath L42-49 · wslUncPathToLinuxPath L50-63 · resolveWslHomeUncPath L65-68 · resolveWslPickFolderDefaultPath L70-118 · isValidDistroName L120-122

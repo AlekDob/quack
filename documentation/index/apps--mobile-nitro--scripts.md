@@ -8,7 +8,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/scripts/
 - `app-icons.ts` (233) — oxlint-disable effecttsgo/node-builtin-import -- a one-off generator script, not app code.
   SvgNode L32 · tablerIcon L34-47 · scriptObject L83-87 · spriteSymbol L89-96 · fileSvg L97-107
-- `ios-release-identity.ts` (41) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
+- `ios-release-identity.ts` (43) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
 - `native-fingerprint.test.ts` (114) — oxlint-disable effecttsgo/node-builtin-import -- builds a throwaway checkout on disk.
 - `native-fingerprint.ts` (141) — oxlint-disable effecttsgo/node-builtin-import -- a build step script, not app code.
   NativePlatform L11 · hashFile L48-50 · walk L52-66 · hashTree L67-71 · listFiles L73-81 · nativeFingerprint L83-140

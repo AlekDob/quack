@@ -9,32 +9,32 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PeerClientPairing.test.ts` (254)
 - `PeerClientPairing.ts` (259)
   PeerClientPairingRefused L37-48 · PeerClientPairingIssuer L49-67 · PeerClientPairing L68-87 · layerIssuer L154 · layer L258
-- `PeerForwarding.test.ts` (1138)
+- `PeerForwarding.test.ts` (1153)
   Seen L72-81
 - `PeerForwarding.ts` (340)
   Scope L39-46 · PeerForwarding L47-86 · linkedEnvironmentsOff L87-97 · notListedHint L98-99 · remoteTarget L107-110 · refusesBeforePosition L113-118 · layer L339
-- `PeerLinkRequests.test.ts` (1053)
+- `PeerLinkRequests.test.ts` (1076)
   Laptop L184-186
-- `PeerLinkRequests.ts` (501) — Links an agent asks the user to make. The user picks the machine and access in a card, and
-  LinkRequestItem L43-45 · LinkRequestAsk L46-51 · LinkRequestWake L52-58 · LinkRequestOutcome L59-62 · PeerLinkRequests L67-88 · layer L500
+- `PeerLinkRequests.ts` (512) — Links an agent asks the user to make. The user picks the machine and access in a card, and
+  LinkRequestItem L45-47 · LinkRequestAsk L48-53 · LinkRequestWake L54-60 · LinkRequestOutcome L61-66 · PeerLinkRequests L75-96 · layer L511
 - `PeerLinks.test.ts` (878)
 - `PeerLinks.testkit.ts` (225)
   PeerTestApi L40-43 · descriptorOf L45-62 · layerEnvironmentAuth L63-80 · servePeer L81-174 · ServedPeer L176-181 · layerLinkingEnvironment L182-212 · linkTo L213-224
-- `PeerLinks.ts` (1007)
-  probeTimeout L62-64 · ResolvedPeerLink L90-99 · LINK_CLIENT_NAME_PREFIX L100-107 · PeerLinks L108-147 · PeerLinkRow L149-160 · didNotAnswer L240-249 · LinkedPeerSilent L250-262 · isLinkedPeerSilent L263-265 · LoopbackHost L292-297 · layer L1006
-- `PeerMcpClient.test.ts` (414)
+- `PeerLinks.ts` (1017)
+  probeTimeout L62-64 · ResolvedPeerLink L90-99 · LINK_CLIENT_NAME_PREFIX L100-107 · PeerLinks L108-151 · PeerLinkRow L153-164 · didNotAnswer L244-253 · LinkedPeerSilent L254-266 · isLinkedPeerSilent L267-269 · LoopbackHost L296-301 · layer L1016
+- `PeerMcpClient.test.ts` (415)
 - `PeerMcpClient.ts` (465)
-  PeerCallLimits L30-39 · PeerMcpClient L40-55 · TransportLoss L91 · PeerTransportFailure L126-152 · isPeerTransportFailure L153-155 · PeerSessionNotStarted L156-161 · PeerGatewayError L162-167 · layer L464
+  PeerCallLimits L30-39 · PeerMcpClient L40-55 · TransportLoss L91 · PeerTransportFailure L126-152 · isPeerTransportFailure L153-155 · PeerSessionNotStarted L156-161 · PeerGatewayError L162-167 · fromLinkError L168-188 · layer L464
 - `PeerNameLookup.test.ts` (233) — oxlint-disable effecttsgo/node-builtin-import -- The test serves a plain HTTP proxy.
 - `PeerNameLookup.ts` (356) — oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-timers -- the lookup worker process is an ext
   PeerNameResolver L21-31 · Resolver L32-39 · WORKER_CONCURRENT L48 · RunningWorker L50-60 · makeWorkerResolver L93-238 · Waiter L240-243 · Pending L244-255 · make L256-342 · makeFetch L343-355
 - `PeerThreadRelay.test.ts` (547)
 - `PeerThreadRelay.ts` (294)
   PeerThreadRelay L47-63 · layer L293
-- `RemoteDelegation.test.ts` (3055)
-  LaunchedWith L100-105 · TimelineEntry L106-111 · BoxThread L113-167 · BoxOptions L256-259 · Laptop L2364
-- `RemoteDelegation.ts` (1513)
-  FollowRetrySchedule L79-89 · ThreadScope L91-93 · RemoteDelegation L107-161 · layer L1512
+- `RemoteDelegation.test.ts` (3087)
+  LaunchedWith L100-105 · TimelineEntry L106-111 · BoxThread L113-167 · BoxOptions L256-259 · Laptop L2396
+- `RemoteDelegation.ts` (1517)
+  FollowRetrySchedule L79-89 · ThreadScope L91-93 · RemoteDelegation L107-161 · layer L1516
 - `http.ts` (82)
   layer L27-81
 - `linkThreadHttp.ts` (185)
@@ -47,14 +47,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   REMOTE_QUESTION_MESSAGE_PREFIX L1 · remoteQuestionPrefix L3-5 · remoteQuestionMessagePrefix L7-9 · remoteQuestionNotice L14-23 · openQuestionsText L24-47 · openQuestionsOpening L48-50
 
 ## apps/server/src/peer/handoff/
-- `HandoffGit.test.ts` (2358)
-- `HandoffGit.ts` (2515)
-  MAX_HANDOFF_BUNDLE_BYTES L24-26 · HandoffPackage L46-68 · HandoffExtra L69-81 · MOVED_BRANCH_PREFIX L82-84 · HandoffNotARepositoryError L85-94 · HandoffTooLargeError L95-104 · HandoffMissingBaseError L105-114 · HandoffBranchCheckedOutError L115-124 · HandoffBranchDivergedError L125-137 · HandoffGitStepError L138-149 · HandoffGitError L151-163 · HandoffGit L164-212 · SubmoduleDeclaration L221-227 · PlannedSubmodule L229-235 · layer L2514
+- `HandoffGit.test.ts` (2462)
+- `HandoffGit.ts` (2588)
+  MAX_HANDOFF_BUNDLE_BYTES L24-26 · HandoffPackage L49-71 · HandoffExtra L72-84 · MOVED_BRANCH_PREFIX L85-87 · HandoffNotARepositoryError L88-97 · HandoffTooLargeError L98-107 · HandoffMissingBaseError L108-117 · HandoffBranchCheckedOutError L118-127 · HandoffBranchDivergedError L128-140 · HandoffGitStepError L141-152 · HandoffGitError L154-166 · HandoffGit L167-215 · SubmoduleDeclaration L224-230 · PlannedSubmodule L232-238 · layer L2587
 - `HandoffImport.test.ts` (49)
 - `HandoffImport.ts` (235)
   UPLOAD_OWNER_REFUSAL L29-31 · HandoffImport L32-58 · layer L232-234
-- `HandoffScratch.ts` (193)
-  pack L31-130 · unpack L132-192
-- `ThreadHandoff.test.ts` (2320)
-- `ThreadHandoff.ts` (1736)
-  HandoffState L77-84 · ThreadHandoff L85-141 · MoveDestination L251 · layer L1735
+- `HandoffScratch.ts` (229)
+  pack L36-135 · forUpload L140-160 · unpack L162-228
+- `ThreadHandoff.test.ts` (2420)
+- `ThreadHandoff.ts` (1738)
+  HandoffState L77-84 · ThreadHandoff L85-141 · MoveDestination L251 · layer L1737

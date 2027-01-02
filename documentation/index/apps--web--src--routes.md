@@ -80,8 +80,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L4-6
 - `_chat.settings.tools.tsx` (5)
   Route L4
-- `_chat.settings.tsx` (237)
-  RestoreDeviceDefaultsButton L35-50 · SettingsScopeBoundary L52-153 · SettingsContentLayout L155-194 · SettingsRouteLayout L196-229 · Route L231-236
+- `_chat.settings.tsx` (242)
+  RestoreDeviceDefaultsButton L35-50 · SettingsScopeBoundary L52-153 · SettingsContentLayout L155-199 · SettingsRouteLayout L201-234 · Route L236-241
 - `_chat.settings.voice.tsx` (8)
   Route L5-7
 - `_chat.settings.worktrees.tsx` (7)
@@ -102,8 +102,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Route L6-13
 - `guest.tsx` (8)
   Route L5-7
-- `pair.tsx` (62)
-  Route L9-31 · PairRouteView L33-57 · PairRoutePendingView L59-61
+- `pair.tsx` (60)
+  Route L9-29 · PairRouteView L31-55 · PairRoutePendingView L57-59
 - `projects.$projectKey.tsx` (18)
   Route L3-17
 - `threads.$environmentId.$threadId.tsx` (10) — A copied thread link. On the hosted app its chooser shows first; this opens the thread after it.

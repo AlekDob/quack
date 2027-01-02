@@ -60,8 +60,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ReadAloudSection L49-669
 - `ScheduledTaskPickerScreens.tsx` (271)
   MissingTaskDraft L32-41 · ScheduledTaskModelPickerRouteScreen L43-112 · ScheduledTaskBranchPickerRouteScreen L114-176 · ScheduledTaskThreadPickerRouteScreen L180-270
-- `SettingsAboutRouteScreen.tsx` (176)
-  SettingsAboutRouteScreen L28-45 · AppSettingsSection L47-171 · capitalize L173-175
+- `SettingsAboutRouteScreen.tsx` (182)
+  SettingsAboutRouteScreen L29-46 · AppSettingsSection L48-177 · capitalize L179-181
 - `SettingsAppearanceRouteScreen.tsx` (57)
   SettingsAppearanceRouteScreen L20-56
 - `SettingsClientStorageRouteScreen.tsx` (195)
@@ -112,10 +112,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   resolveAgentAwarenessPlatformPresentation L5-15
 - `SettingsRouteScreen.tsx` (353)
   SettingsRouteScreen L41-46 · WorkspaceSettingsList L47-56 · useSettingsListPlacement L58-70 · SettingsListContent L72-74 · SettingsListScreen L76-112 · SettingsListRow L114 · SettingsListSection L116-119 · ConfiguredSettingsRouteScreen L121-154 · LocalSettingsRouteScreen L156-167 · environmentsRow L169-178 · accessRow L180-188 · SettingsList L190-245 · useSettingsIndexSections L247-336 · useOverflowRows L338-352
-- `SettingsScheduledTasksRouteScreen.test.tsx` (316)
-  button L216-315
-- `SettingsScheduledTasksRouteScreen.tsx` (1874)
-  ScheduledTaskRoutes L125-131 · describeSchedule L141-166 · formatTime L167-175 · formatRunAtDate L177-179 · formatRunAtTime L181-183 · timePickerValue L185-196 · isWeekdays L198-201 · repeatLabel L203-216 · FormField L218-247 · WebhookFilterRows L249-346 · PickerRow L348-387 · SettingsScheduledTasksRouteScreen L389-496 · SettingsScheduledTaskNewRouteScreen L497-500 · SettingsScheduledTaskEditRouteScreen L502-505 · SettingsScheduledTaskEditorScreen L507-685 · TaskForm L687-1539 · WebhookScheduleDetails L1541-1629 · EnvironmentTasks L1631-1829 · ScheduledTaskTemplates L1831-1873
+- `SettingsScheduledTasksRouteScreen.test.tsx` (341)
+  button L218-340
+- `SettingsScheduledTasksRouteScreen.tsx` (1871)
+  ScheduledTaskRoutes L125-131 · describeSchedule L141-166 · formatTime L167-175 · formatRunAtDate L177-179 · formatRunAtTime L181-183 · timePickerValue L185-196 · isWeekdays L198-201 · repeatLabel L203-216 · FormField L218-247 · WebhookFilterRows L249-346 · PickerRow L348-387 · SettingsScheduledTasksRouteScreen L389-496 · SettingsScheduledTaskNewRouteScreen L497-500 · SettingsScheduledTaskEditRouteScreen L502-505 · SettingsScheduledTaskEditorScreen L507-685 · TaskForm L687-1536 · WebhookScheduleDetails L1538-1626 · EnvironmentTasks L1628-1826 · ScheduledTaskTemplates L1828-1870
 - `SettingsServerControlsRouteScreen.test.tsx` (340)
   environment L188-204
 - `SettingsServerControlsRouteScreen.tsx` (1090)
@@ -178,9 +178,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   getMobileThirdPartyLicenses L10-15
 - `providers.ts` (38)
   acpAgentSearchAtom L21-23 · useProviderAccounts L24-37
-- `scheduled-task-editor-state.test.ts` (65)
-- `scheduled-task-editor-state.ts` (158)
-  ScheduledTaskEditor L16-20 · ScheduledTaskEditorSession L22-28 · scheduledTaskEditorSessionAtom L30-32 · scheduledTaskEditorHasChanges L36-46 · startScheduledTaskEditor L48-56 · updateScheduledTaskEditor L58-75 · rebaseScheduledTaskEditor L76-93 · setScheduledTaskEditorSaving L94-110 · markScheduledTaskEditorSaved L111-117 · readScheduledTaskEditor L119-132 · takeScheduledTaskNewLink L133-149 · discardScheduledTaskEditor L150-157
+- `scheduled-task-editor-state.test.ts` (122)
+- `scheduled-task-editor-state.ts` (166)
+  ScheduledTaskEditor L16-20 · ScheduledTaskEditorSession L22-30 · scheduledTaskEditorSessionAtom L32-34 · scheduledTaskEditorHasChanges L38-48 · startScheduledTaskEditor L50-58 · updateScheduledTaskEditor L60-78 · rebaseScheduledTaskEditor L79-97 · setScheduledTaskEditorSaving L98-114 · markScheduledTaskEditorSaved L115-125 · readScheduledTaskEditor L127-140 · takeScheduledTaskNewLink L141-157 · discardScheduledTaskEditor L158-165
 - `scheduled-task-editor.tsx` (122)
   useScheduledTaskThread L25-39 · useScheduledTaskDestinationLabel L41-51 · useScheduledTaskEditor L52-121
 - `scheduledTaskDraft.test.ts` (163)

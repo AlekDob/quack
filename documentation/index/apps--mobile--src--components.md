@@ -316,12 +316,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   SheetPage L6-13 · SheetProps L15-37
 - `SheetFormScrollView.tsx` (102) — A sheet's glass bar on iOS until it is measured; Android draws the bar above the content.
   SheetFormHandle L16-25 · sheetScroll L26-62 · SheetFormScrollView L63-101
-- `SheetHeader.android.tsx` (67)
-  SheetCloseButton L10-21 · SheetHeader L23-66
-- `SheetHeader.tsx` (202)
-  SheetCloseButton L14-24 · SheetHeader L26-39 · SheetDismissGuard L40-44 · NativeSheetHeader L46-116 · InlineConfirmation L118-153 · InlineSheetHeader L155-201
-- `SheetHeader.types.ts` (32)
-  SheetDismissAction L5-7 · SheetConfirmation L9-14 · SheetHeaderProps L16-26 · SheetCloseButtonProps L28-31
+- `SheetHeader.android.tsx` (68)
+  SheetCloseButton L10-21 · SheetHeader L23-67
+- `SheetHeader.tsx` (203)
+  SheetCloseButton L14-24 · SheetHeader L26-39 · SheetDismissGuard L40-44 · NativeSheetHeader L46-116 · InlineConfirmation L118-153 · InlineSheetHeader L155-202
+- `SheetHeader.types.ts` (33)
+  SheetDismissAction L5-7 · SheetConfirmation L9-14 · SheetHeaderProps L16-27 · SheetCloseButtonProps L29-32
 - `SheetIntro.android.tsx` (18) — Material sheets lead with the question itself, so the eyebrow is left out.
   SheetIntro L8-17
 - `SheetIntro.tsx` (22)

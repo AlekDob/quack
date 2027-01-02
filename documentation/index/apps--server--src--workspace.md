@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/workspace/
-- `IgnorePatterns.test.ts` (101)
-- `IgnorePatterns.ts` (305) — Gitignore-syntax matching for `.ignore` files, which git cannot evaluate for us. Patterns come
-  Token L7-14 · Pattern L16-23 · IgnoreDecision L25-27 · globBytes L28-33 · parseClass L50-84 · isTrailingCharacterEscaped L86-93 · compileFastMatcher L94-106 · parseLine L108-172 · matches L183-266 · IgnoreFile L268-271 · parseIgnoreFile L273-304
+- `IgnorePatterns.test.ts` (103)
+- `IgnorePatterns.ts` (325) — Gitignore-syntax matching for `.ignore` files, which git cannot evaluate for us. Patterns come
+  Token L7-14 · Pattern L16-24 · IgnoreDecision L26-28 · globBytes L29-34 · parseClass L51-85 · isTrailingCharacterEscaped L87-94 · compileFastMatcher L95-110 · longestAsciiLiteral L111-123 · parseLine L125-191 · matches L202-285 · IgnoreFile L287-290 · parseIgnoreFile L292-324
 - `KnownWorkspaces.ts` (148) — Client-supplied worktrees count only under managed folders or when Git lists them for the project.
   UnknownWorkspaceError L18-30 · isWithinRoot L31-37 · KnownWorkspaces L39-49 · make L50-145 · layer L147
 - `LayoutCommandApprovalWrites.ts` (57)
@@ -17,11 +17,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LayoutCommandApprovals L21-30 · failed L32-39 · commandHash L40-43 · layer L67
 - `TaskFolderStore.ts` (199)
   TaskFolderStore L22-31 · layer L198
-- `TaskFolders.test.ts` (2084) — oxlint-disable-next-line effecttsgo/node-builtin-import -- a clone needs a remote that never answers.
+- `TaskFolders.test.ts` (2128) — oxlint-disable-next-line effecttsgo/node-builtin-import -- a clone needs a remote that never answers.
 - `TaskFolders.testkit.ts` (229)
   taskFoldersTestProjectId L25-27 · TaskFoldersTestState L28-53 · layerTaskFoldersWithGit L54-212 · approveLayoutCommands L213-224 · revokeCreateCommand L225-228
-- `TaskFolders.ts` (2265)
-  TaskFolderPlan L81-103 · requireSomeRepository L104-127 · leftOutRepositoriesDetail L128-133 · TaskFolderRemoval L135-140 · TaskFolderCheckout L141-145 · TaskFolders L147-297 · TaskFolderCheckoutBlockedError L302-319 · ProjectCommands L320-325 · ProjectCommandsNow L326-331 · projectCommandsForLink L332-342 · projectCommandsForAgent L343-360 · ClearedLayoutCommand L362-369 · findWorktreeThreadIds L378-405 · layer L2264
+- `TaskFolders.ts` (2282)
+  TaskFolderPlan L81-103 · requireSomeRepository L104-127 · leftOutRepositoriesDetail L128-133 · TaskFolderRemoval L135-140 · TaskFolderCheckout L141-145 · TaskFolders L147-297 · TaskFolderCheckoutBlockedError L302-319 · ProjectCommands L320-325 · ProjectCommandsNow L326-331 · projectCommandsForLink L332-342 · projectCommandsForAgent L343-360 · ClearedLayoutCommand L362-369 · findWorktreeThreadIds L378-405 · layer L2281
 - `WorkspaceEntries.test.ts` (990)
   writeTextFile L35-47
 - `WorkspaceEntries.ts` (907) — oxlint-disable effecttsgo/node-builtin-import -- listing needs Dirents from readdir and Promise-based stat/rea
@@ -39,6 +39,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   WatchAttempt L1041-1043
 - `WorkspaceSearchIndex.ts` (3116) — oxlint-disable effecttsgo/node-builtin-import -- readdir with file types avoids an lstat per child
   FileFinderCreate L55-62 · WORKSPACE_INDEX_IDLE_TTL L75 · WorkspaceSearchIndexCreateFailed L100-111 · WorkspaceSearchIndexScanTimedOut L113-123 · WorkspaceSearchIndexSearchFailed L125-138 · WorkspaceSearchIndexRefreshFailed L140-151 · WorkspaceSearchIndexDestroyFailed L153-163 · WorkspaceSearchIndex L165-185 · toPosixPath L186-188 · trimDirectorySeparator L190-192 · parentPathOf L194-197 · toProjectEntry L199-209 · toFileEntry L211-214 · toDirectoryEntry L216-219 · isLoneFuzzyPath L221-227 · SearchPage L229 · mapFileSearchResult L231-249 · mapDirectorySearchResult L251-265 · mapMixedSearchResult L267-292 · codePointAt L296-299 · codePointBefore L301-310 · isGrepGlob L311-316 · isGrepFilterWord L318-329 · insertRegexFlags L331-343 · withGitGrepCrlfRegex L346-351 · stripInternalRegexFlags L352-354 · preserveRegexWhitespace L361-417 · isLonePathSearchWord L418-423 · isPlainGrepFilterWord L424-427 · foldCaseForFffLiteralQuery L429-481 · +44 more
+- `effectRealPath.test.ts` (48) — Event loop turns `effect` waits for while each turn is busy for 5 ms.
 - `fileHeaderMimeType.ts` (45) — A CRLF checkout must not make the line-ending carriage return part of the interpreter name.
   fileHeaderMimeType L3-44
 - `hostDrivePath.test.ts` (46)

@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `AssetSigner.ts` (14) — Signs asset and attachment-upload URLs; both share one key.
   AssetSigner L8-11 · layer L13
 - `AttachmentUpload.test.ts` (319)
-- `AttachmentUpload.ts` (360) — oxlint-disable effecttsgo/node-builtin-import -- exclusive copy and streaming hashes are filesystem boundaries
-  ATTACHMENT_UPLOAD_ROUTE_PREFIX L38 · AttachmentUploadClaims L55 · decodeClaims L61-67 · issueAttachmentUploadUrl L69-120 · validateAttachmentUploadToken L122-146 · FreeDiskBytes L150-164 · StoreAttachmentUploadResult L200-202 · storeAttachmentUpload L204-335 · deletePendingAttachment L337-359
+- `AttachmentUpload.ts` (372) — oxlint-disable effecttsgo/node-builtin-import -- exclusive copy and streaming hashes are filesystem boundaries
+  ATTACHMENT_UPLOAD_ROUTE_PREFIX L39 · AttachmentUploadClaims L56 · decodeClaims L62-68 · issueAttachmentUploadUrl L70-121 · validateAttachmentUploadToken L123-147 · FreeDiskBytes L151-165 · StoreAttachmentUploadResult L207-209 · storeAttachmentUpload L211-347 · deletePendingAttachment L349-371
 - `MediaFile.ts` (168) — oxlint-disable effecttsgo/node-builtin-import -- FileSystem does not expose no-follow
   MediaFileOpenError L15-22 · MediaFileReadError L24-31 · MediaFileStatError L33-40 · OpenMediaFile L42-45 · realPathWithoutNativeResolver L53-54 · openMediaFile L56-105 · mediaFileRevision L106-109 · readFileRevision L110-113 · HEADER_IMAGE_EXTENSIONS L125 · readImageDimensionsFromOpenFile L127-133 · readImageDimensionsFromHeader L134-141 · statMediaFile L143-151 · streamMediaFile L153-167
 - `MessageMediaSizes.test.ts` (48)

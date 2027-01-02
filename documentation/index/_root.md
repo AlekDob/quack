@@ -9,8 +9,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `.coderabbit.config.ts` (149)
 - `.pnpmfile.cjs` (50) — Our forks ship as tarballs in apps/mobile/deps and apps/web/deps. A pnpm patch on one is a
   forkTarballPatches L9-49
-- `AGENTS.md` (110) — T3 Code
-  What makes T3 Code special? L7-9 · 1. Open at the core L11-13 · 2. Performance without compromise L15-17 · 3. Remote ready L19-21 · 4. Multi-surface L23-31 · A note from Theo L33-41 · Before you propose or ship L43-52 · Protect the running app L54-61 · Working locally L63-67 · Hit every surface L69-78 · Taste L80-89 · Verifying L91-96 · Pull requests L98-102 · Documentation L104-109
+- `AGENTS.md` (112) — T3 Code
+  What makes T3 Code special? L7-9 · 1. Open at the core L11-13 · 2. Performance without compromise L15-17 · 3. Remote ready L19-21 · 4. Multi-surface L23-31 · A note from Theo L33-41 · Before you propose or ship L43-53 · Protect the running app L55-62 · Working locally L64-68 · Hit every surface L70-79 · Taste L81-90 · Verifying L92-97 · Pull requests L99-104 · Documentation L106-111
 - `CLAUDE.md` (2)
 - `CONTRIBUTING.md` (148) — Contributing
   The best way to help L38-50 · Rules for a PR L52-58 · Fix a bug L60-78 · One problem per PR L80-85 · Show that it works L87-94 · Models we do not accept L96-105 · 3 open PRs per person L107-112 · Keep your PR mergeable L114-120 · Bans L122-131 · When your PR is closed L133-139 · Forks and branding L141-143 · Setup L145-147

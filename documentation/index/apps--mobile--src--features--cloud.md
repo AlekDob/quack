@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile/src/features/cloud/
 - `AccountView.tsx` (51)
   AccountView L22-50
-- `CloudAuthProvider.test.ts` (112)
-  ClerkListener L59 · fakeClerk L61-111
+- `CloudAuthProvider.test.ts` (118)
+  ClerkListener L65 · fakeClerk L67-117
 - `CloudAuthProvider.tsx` (42) — Build-time constant: null when this build has no cloud config.
   CloudAuthProvider L27-41
 - `ConnectOnboardingRouteScreen.tsx` (124)
@@ -20,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   linkedAtLabel L31-38 · endpointLabel L40-47 · confirmDeregister L49-65 · T3ConnectProfilePage L67-260 · ClerkSectionHeader L262-268 · ClerkRow L270-291 · ClerkButtonRow L293-303
 - `cloud-drafts.ts` (61)
   CloudDraftArchiveError L12-34 · removeCloudEnvironments L36-60
-- `cloudAccountService.ts` (120)
-  ClerkInstance L31 · deactivateCloudRelayAccount L33-36 · activateCloudRelayAccount L38-49 · clerkTokenReader L51-56 · cloudAccountService L95-119
+- `cloudAccountService.ts` (123)
+  ClerkInstance L32 · deactivateCloudRelayAccount L34-38 · activateCloudRelayAccount L40-51 · clerkTokenReader L53-58 · cloudAccountService L97-122
 - `connectOnboarding.test.ts` (49)
 - `connectOnboarding.ts` (47) — Sign-in happens in its own modal; give its session-state transition a beat to
   PendingRequest L8-13 · requestConnectOnboarding L16-40 · clearConnectOnboardingRequest L42-46
@@ -45,3 +45,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ManagedRelayTokenStoreError L33-44 · logStoreFailure L46-53 · managedRelayAccessTokenStore L119-133
 - `publicConfig.ts` (106)
   CloudPublicConfigMissingError L6-15 · CloudPublicConfig L17-30 · UntrustedSection L32-34 · ExpoExtra L36-40 · trimNonEmpty L42-44 · normalizeSecureUrl L46-57 · resolveCloudPublicConfig L59-74 · hasCloudPublicConfig L76-79 · Configured L81-83 · TracingPublicConfig L85-87 · hasTracingPublicConfig L89-97 · resolveRelayClerkTokenOptions L99-105
+- `relaySessionRestore.ts` (18) — Clerk loads well after the saved machines have answered. Without the account, each of their
+  relaySessionRestore L12-17

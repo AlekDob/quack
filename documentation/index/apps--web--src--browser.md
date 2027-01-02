@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/web/src/browser/
-- `BrowserDeviceToolbar.browser.test.tsx` (83)
-  Viewport L9-82
-- `BrowserDeviceToolbar.tsx` (341)
-  Props L39-45 · BrowserDeviceToolbar L47-340
+- `BrowserDeviceToolbar.browser.test.tsx` (104)
+  Viewport L9-103
+- `BrowserDeviceToolbar.tsx` (344)
+  Props L39-45 · BrowserDeviceToolbar L47-343
 - `BrowserProfileReporter.test.ts` (111)
 - `BrowserProfileReporter.ts` (164)
   ProfileReport L19-25 · startBrowserProfileReporting L44-75 · ReportedProfileEntry L77-80 · ReportedProfiles L82 · DueProfileReport L84-93 · takeDueProfileReports L94-114 · dispatchDueProfileReports L115-138 · sameReportInput L140-146 · sameBrowserProfiles L148-163
@@ -22,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L73-91 · renderHost L93-160
 - `ElectronBrowserHost.tsx` (188)
   hostedBrowserSessions L34-62 · startAnnotationThemeSync L64-93 · openLinkInPreview L95-110 · startElectronBrowserHost L111-129 · ElectronBrowserHost L131-167 · AuthorizedBrowserWebview L169-178 · useTabProfileId L179-187
-- `HostedBrowserWebview.tsx` (546)
-  ElectronWebview L47-60 · HostedBrowserWebview L62-532 · BrowserSurfaceGuard L533-545
+- `HostedBrowserWebview.tsx` (549)
+  ElectronWebview L47-60 · HostedBrowserWebview L62-535 · BrowserSurfaceGuard L536-548
 - `ScreenRotationIcon.tsx` (20)
   ScreenRotationIcon L1-19
 - `ServerBrowserSurface.browser.test.tsx` (545)

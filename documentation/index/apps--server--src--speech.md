@@ -7,11 +7,11 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/speech/
 - `CloudSpeech.test.ts` (444)
-- `CloudSpeech.ts` (914)
-  synthesisErrorReason L168-174 · SynthesisBackend L176-206 · SpeechSynthesisPart L207-219 · elevenLabsAudioBody L224-239 · audioBody L241-268 · openRouterBody L270-280 · CloudSpeech L282-310 · layer L312-913
+- `CloudSpeech.ts` (920)
+  synthesisErrorReason L168-174 · SynthesisBackend L176-206 · SpeechSynthesisPart L207-219 · elevenLabsAudioBody L224-239 · audioBody L241-268 · openRouterBody L270-280 · CloudSpeech L282-310 · layer L312-919
 - `LocalSpeechSynthesis.test.ts` (318)
-- `LocalSpeechSynthesis.ts` (2042)
-  LocalVoice L46-53 · LocalModel L55-80 · LocalSynthesisUnknownModel L1261-1264 · LocalSynthesisUnsupportedPlatform L1265-1268 · LocalSynthesisBusy L1269-1272 · LocalSynthesisModelNotFound L1273-1276 · LocalSynthesisInstallFailed L1277-1280 · LocalSynthesisInstallError L1283-1288 · LocalSpeechSynthesis L1290-1325 · localSynthesisLanguage L1335-1343 · localSynthesisRuntime L1352-1372 · layer L2041
+- `LocalSpeechSynthesis.ts` (2043)
+  LocalVoice L46-53 · LocalModel L55-80 · LocalSynthesisUnknownModel L1261-1264 · LocalSynthesisUnsupportedPlatform L1265-1268 · LocalSynthesisBusy L1269-1272 · LocalSynthesisModelNotFound L1273-1276 · LocalSynthesisInstallFailed L1277-1280 · LocalSynthesisInstallError L1283-1288 · LocalSpeechSynthesis L1290-1325 · localSynthesisLanguage L1335-1343 · localSynthesisRuntime L1352-1372 · layer L2042
 - `MathSpeech.test.ts` (24)
 - `MathSpeech.ts` (85)
   Formula L9 · SpeechRuleEngine L11-17 · MathSpeech L18-27 · layer L84
@@ -24,7 +24,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SpeechModelStore.test.ts` (420)
 - `SpeechModelStore.ts` (473) — oxlint-disable effecttsgo/node-builtin-import -- Effect has no incremental digest.
   ModelFile L26-31 · SpeechModelDownloadError L33-44 · nodeErrorCode L49-67 · describeSpeechModelDownloadFailure L68-111 · SpeechModelDownloadProgress L113-116 · SpeechModelStore L118-146 · layer L472
-- `SpeechService.test.ts` (860)
+- `SpeechService.test.ts` (866)
   LoadedNativeModel L24
 - `SpeechService.ts` (1204)
   SpeechInvalidAudioError L52-55 · decodeSpeechPcm L61-97 · SpeechOperationError L99-106 · SpeechUnsupportedPlatformError L108-111 · SpeechBusyError L113-115 · SpeechModelNotFoundError L117-120 · SpeechModelUnmatchedError L122-129 · SpeechDownloadCancelledError L131-134 · SpeechError L136-143 · LoadedModel L157 · SpeechModels L158 · SpeechStream L160-165 · SpeechStreamWire L167-170 · NativeSpeechRuntime L173-181 · SpeechService L183-214 · layer L1203
@@ -36,9 +36,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeSpeechTextCorrector L11-324 · applySpeechAliases L329-341 · speechRecognitionWords L342-349 · normalizeSpeechCustomWords L353-373
 - `dictation.raw.mjs` (235)
 - `discoverSpeech.raw.mjs` (10)
-- `fillerWords.ts` (92)
-  getFillerPattern L34-60 · removeSpeechFillerWords L62-91
-- `http.test.ts` (745) — oxlint-disable effecttsgo/global-fetch-in-effect -- real HTTP streaming boundary test.
+- `fillerWords.ts` (94)
+  getFillerPattern L34-62 · removeSpeechFillerWords L64-93
+- `http.test.ts` (746) — oxlint-disable effecttsgo/global-fetch-in-effect -- real HTTP streaming boundary test.
 - `http.ts` (540)
   isOpenRouterCallback L118-130 · signInPage L145-149 · speechHttpApiLayer L151-539
 - `loadSpeech.raw.mjs` (29) — oxlint-disable t3code/no-global-process-runtime -- This speech subprocess loads its own native library outside
@@ -64,13 +64,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `stream.ts` (144)
   runSpeechSocket L32-120 · speechStreamRouteLayer L122-143
 - `synthesis.raw.mjs` (139)
-- `synthesis.test.ts` (651)
-  mp3SampleRate L137-650
+- `synthesis.test.ts` (669)
+  mp3SampleRate L137-668
 - `synthesisAudio.ts` (300) — oxlint-disable effecttsgo/node-builtin-import -- lamejs loads from disk outside the bundle.
   MAX_SYNTHESIS_BYTES L21-26 · mp3Kbps L27-33 · speechSentenceSpans L34-49 · splitAtPunctuation L50-64 · supertonicText L80-93 · ENCODE_SLICE_SAMPLES L96-101 · pcm16Mono L102-114 · isEncodablePcm L115-129 · wavAudio L130-159 · peakLimiter L160-212 · isEncodableFormat L214-221 · streamingMp3Encoder L222-243 · monoPcm16 L244-259 · encodeMp3 L260-290 · concat L291-299
 - `synthesisStreams.test.ts` (408)
-- `synthesisStreams.ts` (451)
-  joined L49-57 · Job L59-78 · SpeechSynthesisStreams L80-106 · layer L422 · speechSynthesisAudioRouteLayer L424-450
+- `synthesisStreams.ts` (486)
+  joined L52-60 · Job L62-81 · SpeechSynthesisStreams L83-111 · layer L436 · speechSynthesisAudioRouteLayer L441-485
 - `synthesisTimings.test.ts` (65) — MPEG-1 Layer III at 64 kbps and 44.1 kHz: 208 bytes and 1152 samples per frame.
 - `synthesisTimings.ts` (184) — Players keep lame's encoder delay at the start of each MP3 stream the PCM becomes.
   MP3_ENCODER_DELAY_SAMPLES L5-9 · speechLevels L10-27 · frameAt L34-55 · mp3FrameAt L56-80 · mp3Duration L81-121 · CharacterAlignment L123-127 · alignedWords L136-183
@@ -93,8 +93,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Asr L5 · Decode L7-15 · Config L17-28 · OUTPUTS L30-36 · WIDTHS L37 · parseConfig L140-158
 - `crf.ts` (250) — Indexed `[from][to]`.
   Crf L1-6 · argmax L10-20 · lse L22-30 · Sparse L34 · compile L38-50 · logSum L52-61 · viterbi L63-92 · forward L94-102 · posteriors L104-122 · gated L123-152 · gatedBio L153-192 · actionAllowed L196-218 · actionCrf L219-234 · spanCrf L247-249
-- `decode.ts` (394)
-  Logits L25-31 · winner L45-55 · casing L56-63 · punctuation L67-84 · danglingNonseamTerminal L153-164 · preservesLowercaseSentenceStart L209-219 · render L229-356 · decodeLine L357-393
+- `decode.ts` (411)
+  Logits L25-31 · winner L45-55 · casing L56-63 · punctuation L69-86 · danglingNonseamTerminal L155-166 · preservesLowercaseSentenceStart L211-221 · render L231-373 · decodeLine L374-410
 - `inference.raw.cjs` (46) — oxlint-disable unicorn/require-post-message-target-origin -- Worker thread messages have no target origin.
 - `itn.ts` (677) — Closed, deterministic grammars for model-tagged spans. An unrecognised span gives
   Kind L8 · CODE_MARK L217 · IDENTIFIER L218 · bareCase L225-227 · norm L228 · isAmountWord L232 · parseInteger L240-244 · grouped L246-254 · Last L262-264 · intWords L265-320 · Parsed L322 · numberValue L324-345 · number L353-354 · numberInContext L356-438 · unit L439-463 · symbolJoin L465-484 · email L485-510 · url L511-528 · endsSentence L531 · TIME_LEADS L533-544 · MERIDIEMS L545-547 · isClockZone L554-558 · time L570-622 · formatInContext L624-647 · formatWithContext L648-676

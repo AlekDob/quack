@@ -6,10 +6,10 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/telemetry/
-- `AnalyticsService.test.ts` (572)
+- `AnalyticsService.test.ts` (574)
   SentBatch L43 · Harness L46-56
-- `AnalyticsService.ts` (691) — T3 ingest retains events and deduplicates retries by UUID.
-  SendingTier L46 · BufferedAnalyticsEvent L48-62 · AnalyticsErrorReport L63-70 · DeliveryState L72-80 · retryDelayMs L111-114 · AnalyticsService L152-202 · serverOsFromNodePlatform L204-219 · make L220-688 · layer L690
+- `AnalyticsService.ts` (692) — T3 ingest retains events and deduplicates retries by UUID.
+  SendingTier L46 · BufferedAnalyticsEvent L48-62 · AnalyticsErrorReport L63-70 · DeliveryState L72-80 · retryDelayMs L111-114 · AnalyticsService L152-202 · serverOsFromNodePlatform L204-219 · make L220-689 · layer L691
 - `DelegatedTaskAnalytics.ts` (90) — Record one `mcp.delegated_task.finished` event per app-owned task reaching final status.
   SubagentEvent L19 · layer L89
 - `FeatureUsage.ts` (94)
@@ -22,8 +22,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Identify.ts` (164) — Who an install belongs to, from strongest to weakest. `connect` is the T3
   TelemetryOwnerSource L18 · TelemetryOwnerSource L19 · TelemetryOwner L21-25 · TelemetryIdentityReadError L27-37 · TelemetryAnonymousIdGenerationError L39-49 · TelemetryAnonymousIdPersistenceError L51-61 · TelemetryIdentityError L63-66 · isNotFoundError L68-70 · getTelemetryIdentity L139-149 · getServerOwners L150-163
 - `ProviderDimensions.test.ts` (220)
-- `ProviderDimensions.ts` (344) — Provider and catalog model for a model selection. Instance ids are
-  ProviderDimensions L8-16 · providerDimensions L17-28 · listsVendorModels L62-69 · claudePlan L75-85 · providerAuthKind L86-113 · modelLabel L114-122 · modelIdCandidates L123-126 · catalogSlug L128-148 · AgentThread L149-152 · Fields L154 · crossProvider L170-171 · MAX_REPORTED_DEPTH L181-186 · callerOrigin L187-200 · handoffSettings L201-252 · toolOutcome L260-286 · agentToolProperties L287-343
+- `ProviderDimensions.ts` (346) — Provider and catalog model for a model selection. Instance ids are
+  ProviderDimensions L8-16 · providerDimensions L17-28 · listsVendorModels L62-69 · claudePlan L75-85 · providerAuthKind L86-113 · modelLabel L114-122 · modelIdCandidates L123-126 · catalogSlug L128-148 · AgentThread L149-152 · Fields L154 · crossProvider L170-171 · MAX_REPORTED_DEPTH L181-186 · callerOrigin L187-200 · handoffSettings L201-252 · toolOutcome L260-286 · agentToolProperties L287-345
 - `ProviderUsageAnalytics.test.ts` (229)
 - `ProviderUsageAnalytics.ts` (488) — Provider token reporting: one `provider.turn.completed` per provider turn and one
   ProviderTurnOrigin L41-48 · ProviderTurnSegment L49-52 · ProviderTurnAnalyticsContext L54-62 · ProviderTurnReport L64-74 · RunSettledReport L76-86 · Properties L88-89 · ModelLabeler L90 · selectedEffort L116-124 · selectedServiceTier L133-143 · modelObservation L144-159 · selectionProperties L161-176 · childKind L178-181 · counters L183-191 · providerTurnProperties L193-230 · requestKind L231-238 · sumOf L240-256 · combinedStatus L257-266 · RequestTurn L268-272 · RequestEntry L274-279 · RequestUsageLedger L288-403 · evictOldest L405-409 · ProviderTurnAnalytics L411-425 · layer L427-487

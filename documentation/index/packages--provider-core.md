@@ -52,8 +52,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `failure.test.ts` (354)
 - `failure.ts` (554)
   ContextHandoffBudgetError L28-35 · ContextHandoffBackgroundWorkError L37-44 · MAX_PROVIDER_FAILURE_MESSAGE_LENGTH L46 · providerProcessExitGuidance L86-92 · PROVIDER_PROCESS_EXIT_CODES L122-132 · curatedCauseMessages L133-324 · processExitStatus L325-337 · knownProviderFailureMessage L338-340 · stringField L342-353 · redactUrl L355-368 · replaceUnsafeControlCharacters L370-384 · redactProviderFailureText L386-400 · boundedText L402-406 · makeProviderFailure L410-451 · makeProviderFailureTurnItem L453-499 · PROVIDER_RETRY_BUDGET_MS L500 · makeProviderRetryTurnItem L502-553
-- `handoffBudget.ts` (485)
-  DEFAULT_HANDOFF_TOKEN_CAP L18 · handoffTokenCapConfig L20-25 · latestNativeContextUsage L26-76 · compactionSinceUsage L77-110 · contextUsageForHandoff L111-129 · attachmentTokenAllowance L131-141 · estimateTextTokens L142-144 · handoffByteCap L146-150 · handoffWindow L151-163 · handoffBudget L164-187 · HANDOFF_COMMAND_OUTPUT_CHARS L189-191 · limitCommandOutput L192-199 · historicalMessage L203-270 · renderHistoricalMessage L272-286 · historyResponseItems L288-305 · renderHistory L307-315 · historyCost L319-329 · HistoricalAttachedContext L331-334 · selectHistory L341-472 · handoffCoverage L474-484
+- `handoffBudget.ts` (480)
+  DEFAULT_HANDOFF_TOKEN_CAP L18 · handoffTokenCapConfig L20-25 · latestNativeContextUsage L26-76 · compactionSinceUsage L77-110 · contextUsageForHandoff L111-129 · attachmentTokenAllowance L131-141 · estimateTextTokens L142-144 · handoffByteCap L146-150 · handoffWindow L151-163 · handoffBudget L164-187 · HANDOFF_COMMAND_OUTPUT_CHARS L189-191 · limitCommandOutput L192-199 · historicalMessage L203-270 · renderHistoricalMessage L272-286 · historyResponseItems L288-305 · renderHistory L307-315 · historyCost L319-329 · HistoricalAttachedContext L331-334 · selectHistory L341-467 · handoffCoverage L469-479
 - `instanceEnvironment.test.ts` (253)
   replaceServerEnv L17-252
 - `instanceEnvironment.ts` (84) — Appends the vendor CLI install folders after PATH's own entries, so a CLI T3 Code just installed
@@ -68,14 +68,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LISTENER_OWNER_ENV L5-7 · listenerOwner L8-9
 - `maintenance.ts` (56) — undefined defers to npm; null means the installer could not determine the latest version.
   ProviderMaintenanceCapabilities L4-38 · ProviderMaintenanceManagedAction L40-46 · ProviderMaintenanceCommandAction L48-55
-- `maintenanceResolver.test.ts` (1635) — oxlint-disable effecttsgo/node-builtin-import -- lays out fake install trees with symlinks and executable bits
-  writeExecutable L99-103 · linkIntoPackage L105-112 · stdoutSpawner L118-147 · MiseLatestAnswer L149-151 · miseSpawner L152-216 · miseFixture L217-276 · linkShim L277-1634
-- `maintenanceResolver.ts` (1800) — oxlint-disable effecttsgo/node-builtin-import -- Synchronous hashing keeps env values out of cache keys.
+- `maintenanceResolver.test.ts` (1658) — oxlint-disable effecttsgo/node-builtin-import -- lays out fake install trees with symlinks and executable bits
+  writeExecutable L99-103 · linkIntoPackage L105-112 · stdoutSpawner L118-147 · MiseLatestAnswer L149-151 · miseSpawner L152-216 · miseFixture L217-276 · linkShim L277-1657
+- `maintenanceResolver.ts` (1802) — oxlint-disable effecttsgo/node-builtin-import -- Synchronous hashing keeps env values out of cache keys.
   ProviderMaintenanceResolutionContext L78-84 · ProviderMaintenanceResolverServices L86-89 · ProviderMaintenanceCapabilitiesResolver L91-95 · PackageManagedProviderMaintenanceDefinition L97-111 · MiseProviderTool L113-117 · nonEmptyString L123-125 · quoteShellWord L127-133 · quoteUpdateExecutable L135-139 · makeProviderMaintenanceCapabilities L141-176 · makeTargetedProviderUpdateAction L178-210 · resolveLatestProviderUpdateAction L211-218 · makeManualOnlyProviderMaintenanceCapabilities L220-241 · normalizeCommandPath L243-251 · isVitePlusGlobalCommandPath L252-256 · isBunGlobalCommandPath L258-260 · isYarnGlobalCommandPath L262-269 · isMiseCommandPath L270-299 · isMiseExecutablePath L300-304 · isNixStoreCommandPath L305-307 · isWinGetClaudeCommandPath L312-314 · isChocolateyClaudeCommandPath L321-333 · parseChocolateyLatestVersion L334-340 · isPnpmGlobalCommandPath L342-351 · npmGlobalPrefixFromCommandPath L353-370 · HOMEBREW_UPDATE_LOCK_KEY L373 · HomebrewOwnership L375-379 · homebrewOwnershipFromCommandPath L381-393 · parseHomebrewLatestVersion L408-422 · NpmGlobalLatestVersions L531 · parseNpmPackVersion L635-641 · +21 more
-- `managedProvider.test.ts` (1144)
+- `managedProvider.test.ts` (1185)
   TestSettings L30-32 · layerProviderHost L96-124
-- `managedProvider.ts` (779)
-  ProviderSnapshotState L33-41 · withUsageLimits L43-59 · keepKnownLatestVersion L60-71 · DeferringFailedCheck L81-83 · UsageLimitsProbeResult L85-94 · unpackUsageLimitsProbe L96-101 · makeManagedServerProvider L103-778
+- `managedProvider.ts` (800)
+  ProviderSnapshotState L33-41 · withUsageLimits L43-59 · keepKnownLatestVersion L60-76 · limitsForSignIn L77-92 · DeferringFailedCheck L102-104 · UsageLimitsProbeResult L106-115 · unpackUsageLimitsProbe L117-122 · makeManagedServerProvider L124-799
 - `mcpSession.test.ts` (25)
 - `mcpSession.ts` (126) — Sent by MCP clients that cannot defer tools themselves. `"deferred"` lists a core set plus
   MCP_TOOL_EXPOSURE_HEADER L13-14 · MCP_DIRECT_TOOLS_HEADER L15 · CODEX_DIRECT_ONLY_T3_TOOLS L16 · CODEX_DIRECT_ONLY_T3_TOOL_SET L17-19 · McpToolExposureMode L21 · parseMcpToolExposureMode L23-34 · McpProviderSessionTools L35-47 · EMPTY_MCP_PROVIDER_SESSION_TOOLS L49-55 · McpCommandHost L56-60 · McpProviderSessionConfig L62-99 · withAgentDeviceEnvironment L101-120 · withCommandsOnFirstUse L121-125
@@ -135,9 +135,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadTitleMessage L11-17 · VOICE_MESSAGE L24 · limitTitleMessage L31-43 · formatThreadTitleContext L45-133
 - `usage.ts` (160)
   UsageSpeed L12 · UsageRecord L14-29 · EMPTY_TOTALS L31-37 · totalTokens L39-47 · tokenCount L49-51 · parseTimestampMs L53-57 · SelectedFields L59 · TranscriptUsageFormat L61-80 · ProviderUsageInstance L82-88 · ProviderUsageScan L90-100 · ProviderUsageScanInput L102-114 · ProviderUsageRateModel L116-122 · ProviderUsageReader L124-159
-- `usageLimits.test.ts` (122)
-- `usageLimits.ts` (223)
-  clampPercent L18-20 · sortWindows L22-30 · makeUsageLimits L32-37 · makeUnavailableUsageLimits L39-55 · usageCredentialKeys L65-66 · workspaceUsage L67 · UsageReport L69-71 · usageProbeTime L72-81 · usageReports L83-97 · applyUsageLimitsUpdate L99-143 · usageWindowEquals L145-165 · resolveUsageLimitsAfterProbe L167-211 · withUsageAccess L218-222
+- `usageLimits.test.ts` (130)
+- `usageLimits.ts` (231)
+  clampPercent L18-20 · sortWindows L22-30 · makeUsageLimits L32-37 · makeUnavailableUsageLimits L39-55 · usageCredentialKeys L65-66 · workspaceUsage L67 · UsageReport L69-71 · usageProbeTime L72-81 · usageReports L83-97 · applyUsageLimitsUpdate L99-143 · usageWindowEquals L145-165 · resolveUsageLimitsAfterProbe L167-219 · withUsageAccess L226-230
 
 ## packages/provider-core/
 - `vite.config.ts` (2)

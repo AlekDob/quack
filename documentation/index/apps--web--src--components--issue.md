@@ -10,10 +10,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueCommentComposer L34-209
 - `IssueDetailGhost.tsx` (146)
   IssueDetailGhost L21-145
-- `IssueDetailPanel.browser.test.tsx` (302)
-  setComments L152-301
-- `IssueDetailPanel.tsx` (1150)
-  IssueReactionBar L96-128 · IssueLabelPicker L130-243 · IssueAssigneePicker L245-358 · TimelineItem L360-362 · LinkedPullRequestRow L364-423 · IssueEventText L424-459 · IssueDetailPanel L463-1149
+- `IssueDetailPanel.browser.test.tsx` (356)
+  setComments L156-355
+- `IssueDetailPanel.tsx` (1144)
+  IssueReactionBar L96-128 · IssueLabelPicker L130-243 · IssueAssigneePicker L245-358 · TimelineItem L360-362 · LinkedPullRequestRow L364-423 · IssueEventText L424-459 · IssueDetailPanel L463-1143
 - `IssueLinkPreview.tsx` (119)
   IssueLinkPreviewTarget L17-20 · IssueLinkPreview L22-63 · IssueLinkPreviewFallback L64-77 · IssuePreviewCardBody L79-118
 - `IssueListFilterPickers.logic.test.ts` (30)
@@ -27,8 +27,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   IssueThreadLinks L38-216
 - `IssuesPage.browser.test.tsx` (393)
   setup L147-159 · issuePage L166-392
-- `IssuesPage.tsx` (1059)
-  IssuesSearch L129-137 · getShortcutContext L166-177 · hostOptionsFor L179-216 · IssuesPage L218-1019 · FilterMenu L1021-1058
+- `IssuesPage.tsx` (1057)
+  IssuesSearch L134-142 · getShortcutContext L171-182 · hostOptionsFor L184-221 · IssuesPage L223-1017 · FilterMenu L1019-1056
 - `issueListPreferences.ts` (117) — What the issues page remembers between visits; the selection in the URL is not part of it.
   IssueListPreferences L17-28 · boundIssueFilterText L41 · IssueListPreferencesSchema L43-56 · PreferenceStorage L59 · storage L61-65 · issueListPreferences L66-95 · readIssueListPreferences L97-108 · writeIssueListPreferences L110-116
 - `issuePresentation.tsx` (72) — Name and mark per standalone tracker kind; one missing here falls back to its kind and a ticket.
@@ -36,7 +36,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `issueSavedViews.ts` (44)
   issueViewMatches L12-25 · ISSUE_SAVED_VIEWS L27-43
 - `issuesSearch.logic.test.ts` (35)
-- `issuesSearch.logic.ts` (104) — The router reads a bare `key=42` as a number.
-  issuesSearchFromUrl L35-56 · issueFilterProjects L57-66 · issueProjectKeys L70-77 · issueListTargets L78-103
+- `issuesSearch.logic.ts` (113) — The router reads a bare `key=42` as a number.
+  issuesSearchFromUrl L35-51 · clearedIssueSelection L53-65 · issueFilterProjects L66-75 · issueProjectKeys L79-86 · issueListTargets L87-112
 - `useIssueIntentPrefetch.ts` (36)
   issuePanelReference L12-22 · useIssueIntentPrefetch L24-35

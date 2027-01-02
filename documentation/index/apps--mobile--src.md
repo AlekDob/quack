@@ -16,7 +16,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   startCompilerPool L37-84 · AstNode L86-89 · walkAst L94-107 · compilerCachedCalls L108-213
 - `reactCompilerCoverage.worker.mts` (113) — oxlint-disable effecttsgo/node-builtin-import -- a plain worker thread that compiles source files on disk, wit
   mobileRoot L6 · requireFromMobile L7-9 · CompilerLoc L26 · CompilerEvent L28-38 · compileLikeMetro L60-71 · compilerBailouts L73-82 · CompilerWorkerData L84-88 · CompilerWorkerMessage L90-95
-- `startup.ts` (154)
-  startRememberedThreadPreopen L36-80 · waitForEarlyStartup L101-153
+- `startup.ts` (185)
+  startRememberedThreadPreopen L38-84 · startRelaySessionRestore L85-102 · pauseUpdateGroupsInBackground L103-109 · waitForEarlyStartup L132-184
 - `test-fixtures.ts` (69)
   makeRawThreadShell L12-50 · makeThreadShellFixture L52-68

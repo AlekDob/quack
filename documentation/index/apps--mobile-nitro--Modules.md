@@ -308,8 +308,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HybridSegmentedControlView L5-120 · SegmentedControlHostView L122-212
 - `HybridShimmerView.swift` (114)
   HybridShimmerView L5-20 · ShimmerHostView L21-113
-- `HybridSwipeActionsView.swift` (709)
-  HybridSwipeActionsView L5-48 · Metrics L50-61 · SwipeActionsHostView L62-520 · SwipeActionButton L521-559 · cssColor L560-590 · SwipeGapClose L591-707
+- `HybridSwipeActionsView.swift` (712)
+  HybridSwipeActionsView L5-48 · Metrics L50-61 · SwipeActionsHostView L62-523 · SwipeActionButton L524-562 · cssColor L563-593 · SwipeGapClose L594-710
 - `HybridSwitchView.swift` (91)
   HybridSwitchView L5-47 · SwitchHostView L49-90
 - `HybridSymbolIconView.swift` (137)

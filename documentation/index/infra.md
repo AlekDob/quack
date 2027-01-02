@@ -68,15 +68,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ACCOUNT_EMAIL_REPLY_TO L6 · accountEmailSender L8-11 · AccountEmailFailed L13-16 · AccountEmailMessage L18-25 · deletionNotice L117-125 · AccountEmails L127-134 · layer L136-146
 
 ## infra/relay/src/agentActivity/
-- `AgentActivityPublisher.ts` (256)
-  AgentActivityPublishError L26-36 · AGENT_ACTIVITY_PUBLISH_RATE_LIMIT L37 · AgentActivityPublishRateLimiter L39-42 · AgentActivityPublishRateLimited L44-53 · AgentActivityPublishReplayed L54-61 · AgentActivityPublisher L63-82 · layer L255
+- `AgentActivityPublisher.ts` (274)
+  AgentActivityPublishError L26-36 · AGENT_ACTIVITY_PUBLISH_RATE_LIMIT L37 · AgentActivityPublishRateLimiter L39-42 · AgentActivityPublishRateLimited L44-53 · AgentActivityPublishReplayed L54-61 · AgentActivityPublisher L63-82 · layer L273
 - `AgentActivityRows.ts` (273)
   AgentActivityRowUpsertPersistenceError L18-29 · AgentActivityRowPrunePersistenceError L31-40 · AgentActivityRowListPersistenceError L48-58 · AgentActivityRows L60-88 · layer L272
 - `ApnsClient.test.ts` (269) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
 - `ApnsClient.ts` (428)
   ApnsLiveActivityEvent L32 · ApnsLiveActivityRequest L36-41 · ApnsPushNotificationRequest L43-47 · ApnsDeliveryResult L49-54 · ApnsHttpRequestError L56-72 · ApnsError L74 · contentState L83-88 · LiveActivityRequestBase L90-94 · MakeLiveActivityRequestInput L96-108 · liveActivityAlertPayload L109-122 · makeLiveActivityRequest L123-163 · fitsLiveActivityLimit L165-170 · buildLiveActivityRequest L172-210 · staleDateSeconds L211-218 · notificationThreadId L220-224 · makePushNotificationRequest L226-253 · causeWithoutRequestUrl L256-260 · apnsReasonFromBody L262-270 · ApnsClient L272-288 · layer L427
-- `ApnsDeliveries.ts` (1127)
-  LiveActivityDeliveryKind L66-69 · ChosenLiveActivityDelivery L71-83 · ChosenPushNotificationDelivery L85-89 · ChosenDelivery L91 · ApnsDeliveryError L93-99 · ApnsDeliveryJobClaimInFlight L101-110 · ApnsDeliveryTransportError L112-130 · parseAggregate L141-146 · parsePreferences L148-150 · aggregateNeedsAttention L152-156 · shouldUpdateLiveActivity L158-195 · notificationForState L196-210 · chooseLiveActivityDelivery L211-288 · chooseDelivery L290-312 · deliveryEvent L314-321 · isPermanentApnsTokenFailure L323-331 · duplicateJobResult L333-345 · staleJobResult L347-359 · deliveryAttemptOutcome L361-368 · LiveActivityDeliveryTarget L406-413 · credentialsForTarget L414-423 · expectedCurrentToken L425-436 · SendLiveActivityDeliveryInputBase L438-442 · SendLiveActivityDeliveryInput L444-454 · makeLiveActivityDeliveryRequest L456-491 · ApnsDeliveries L493-519 · layer L1126
+- `ApnsDeliveries.ts` (1138)
+  LiveActivityDeliveryKind L66-69 · ChosenLiveActivityDelivery L71-83 · ChosenPushNotificationDelivery L85-89 · ChosenDelivery L91 · ApnsDeliveryError L93-99 · ApnsDeliveryJobClaimInFlight L101-110 · ApnsDeliveryTransportError L112-130 · parseAggregate L141-146 · parsePreferences L148-150 · liveActivityEnvironmentId L152-154 · aggregateNeedsAttention L156-160 · shouldUpdateLiveActivity L162-199 · notificationForState L200-214 · chooseLiveActivityDelivery L215-292 · chooseDelivery L294-316 · deliveryEvent L318-325 · isPermanentApnsTokenFailure L327-335 · duplicateJobResult L337-349 · staleJobResult L351-363 · deliveryAttemptOutcome L365-372 · LiveActivityDeliveryTarget L410-417 · credentialsForTarget L418-427 · expectedCurrentToken L429-440 · SendLiveActivityDeliveryInputBase L442-446 · SendLiveActivityDeliveryInput L448-458 · makeLiveActivityDeliveryRequest L460-495 · ApnsDeliveries L497-523 · layer L1137
 - `ApnsDeliveryQueue.ts` (211)
   ApnsDeliveryQueueSendError L28-42 · ApnsDeliveryQueueError L44 · ApnsDeliveryQueueSender L46-53 · ApnsDeliveryQueue L55-77 · layer L210
 - `ApnsProviderTokens.test.ts` (62) — oxlint-disable-next-line effecttsgo/node-builtin-import -- Effect's Crypto has no generateKeyPairSync.
@@ -100,15 +100,15 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FcmDeliveryQueueSender L7-14
 - `LiveActivities.ts` (616)
   LiveActivityRegistrationPersistenceError L29-40 · LiveActivityTargetListPersistenceError L42-52 · LiveActivityEnvironmentTargetListPersistenceError L54-64 · LiveActivityIdleTargetListPersistenceError L66-76 · LiveActivityDeliveryMarkPersistenceError L78-93 · LiveActivityDeviceNotRegisteredError L94-103 · LiveActivityAggregatePrunePersistenceError L105-116 · ENDED_LIVE_ACTIVITY_AGGREGATE_RETENTION_MINUTES L117 · DeviceRow L119-130 · LiveActivityRow L132-139 · TargetRow L141 · DeliveryTargetsForUser L143-146 · LiveActivities L148-193 · groupDeliveryTargetsByUser L259-287 · layer L615
-- `MobileRegistrations.ts` (121)
-  MobileRegistrationError L17-21 · MobileRegistrations L23-45 · layer L120
-- `agentActivityAggregate.ts` (142)
-  statusForPhase L15-33 · aggregateRowForState L35-47 · terminalAggregateState L49-57 · TERMINAL_AGENT_ACTIVITY_DISPLAY_TTL_MS L59 · isRecentTerminalState L61-75 · aggregateExpiresAt L76-85 · makeAggregateState L87-134 · activityPhasePriority L136-141
+- `MobileRegistrations.ts` (129)
+  MobileRegistrationError L18-22 · MobileRegistrations L24-48 · layer L128
+- `agentActivityAggregate.ts` (151)
+  statusForPhase L15-33 · aggregateRowForState L35-47 · terminalAggregateState L49-57 · TERMINAL_AGENT_ACTIVITY_DISPLAY_TTL_MS L59 · isRecentTerminalState L61-75 · aggregateExpiresAt L76-85 · makeAggregateState L87-143 · activityPhasePriority L145-150
 - `agentActivityAlerts.ts` (184)
   AgentActivityAlert L9-12 · isFreshTerminalNotification L16-21 · TransitionInput L23-27 · rowKey L29-31 · rowPhasesChanged L33-42 · isAttentionPhase L44-46 · alertAllowedForPhase L48-67 · attentionTransitionRows L68-79 · newlyTerminalRows L81-99 · terminalTransitionRows L101-114 · alertForActivityRows L116-128 · alertForAttentionTransition L130-132 · alertForNewlyTerminal L134-143 · alertForFirstResult L144-160 · alertForTerminalAggregate L162-169 · shouldAlertForActivity L171-183
 - `agentActivityPayloads.ts` (126) — Dead environments never publish terminal states; expire their rows so activeCount cannot remain inflated.
   isTerminalPhase L11-15 · MAX_AGENT_ACTIVITY_ROW_TTL_MS L18-21 · agentActivityExpiresAt L23-38 · isExpiredAgentActivityState L40-46 · MAX_SUMMARY_TEXT_LENGTH L48 · MAX_ACTIVITY_ROWS L52 · truncateText L54-65 · sanitizeDeepLink L67-73 · sanitizeAgentActivityAggregateRow L75-86 · sanitizeAgentActivityAggregateState L88-99 · sanitizeApnsNotificationPayload L101-110 · notificationForActivity L112-125
-- `agentActivityPolicy.test.ts` (254)
+- `agentActivityPolicy.test.ts` (272)
 - `apnsDeliveryJobs.test.ts` (61)
 - `apnsDeliveryJobs.ts` (429)
   ApnsNotificationPayload L32-40 · ApnsNotificationPayload L41 · ApnsLiveActivityAlert L43-46 · ApnsLiveActivityAlert L47 · ApnsDeliveryJobPayload L49-65 · ApnsDeliveryJobPayload L66 · SignedApnsDeliveryJob L68-72 · SignedApnsDeliveryJob L73 · ApnsDeliveryJobQueuePayloadInvalid L75-85 · ApnsDeliveryJobLiveActivityAggregateMissing L87-97 · ApnsDeliveryJobLiveActivityNotificationUnexpected L99-109 · ApnsDeliveryJobPushNotificationMissing L111-118 · ApnsDeliveryJobPushNotificationAggregateUnexpected L120-127 · ApnsDeliveryJobCreatedAtInvalid L129-140 · ApnsDeliveryJobExpiresAtInvalid L142-153 · ApnsDeliveryJobTimeWindowInvalid L155-167 · ApnsDeliveryJobTimeWindowTooLong L169-181 · ApnsDeliveryJobSignatureInvalid L183-193 · ApnsDeliveryJobInvalid L195-206 · ApnsDeliveryJobInvalid L207 · ApnsDeliveryJobExpired L209-220 · ApnsDeliveryJobVerificationError L222-225 · ApnsDeliveryJobVerificationError L226 · makeApnsDeliveryJobPayload L228-260 · expiresAtForJob L262-264 · validatePayloadShape L266-313 · signApnsDeliveryJob L321-335 · verifySignedApnsDeliveryJob L337-366 · validateSignedJobWindow L368-428
@@ -217,7 +217,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## infra/relay/stories/
 - `AccountDeletionAndTelemetry.story.ts` (393)
-- `AgentActivityAndPush.story.ts` (813)
+- `AgentActivityAndPush.story.ts` (884)
 - `AuthAndLinking.story.ts` (1086)
 - `HooksAndInbox.story.ts` (319)
 - `LiveStage.e2e.test.ts` (506) — oxlint-disable effecttsgo/node-builtin-import -- Live E2E generates real Ed25519/P-256 keys for end-to-end ver
@@ -239,8 +239,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   isRecord L3-4 · partial L26-37 · clip L39-40 · summarize L57
 - `Report.ts` (75)
   StepReport L5-10 · StepReport L11 · StoryFailure L13-20 · StepFailed L21-27 · RecordedExchange L29-33 · renderReport L35-74
-- `Runner.ts` (476)
-  DEFAULT_START_TIME L26 · StoryResponse L32-37 · UserRef L39-46 · HostRef L48-53 · DpopRef L55-58 · DevicePreferences L60-67 · ALL_ENABLED_PREFERENCES L69-76 · DeviceRef L78-91 · LinkedHostState L93-105 · HostEnrollmentState L107-111 · DpopSessionState L113-118 · StoryState L120-175 · StoryStep L177-181 · Steps L183 · StoryOptions L185-188 · StoryRunner L190-192 · failStep L194-200 · make L472-475
+- `Runner.ts` (470)
+  DEFAULT_START_TIME L27 · StoryResponse L33-38 · UserRef L40-47 · HostRef L49-54 · DpopRef L56-59 · DevicePreferences L61 · ALL_ENABLED_PREFERENCES L63-70 · DeviceRef L72-85 · LinkedHostState L87-99 · HostEnrollmentState L101-105 · DpopSessionState L107-112 · StoryState L114-169 · StoryStep L171-175 · Steps L177 · StoryOptions L179-182 · StoryRunner L184-186 · failStep L188-194 · make L466-469
 - `Story.ts` (38)
 
 ## infra/state-key/

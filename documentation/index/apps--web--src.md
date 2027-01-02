@@ -24,8 +24,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   boot L14-18
 - `branding.logic.ts` (86)
   formatAppDisplayName L3-12 · resolveHostedAppChannelLabel L14-20 · resolveWebAppStageLabel L21-29 · resolveServerBackedAppStageLabel L31-40 · resolveServerBackedAppDisplayName L42-61 · resolveWindowTitle L62-85
-- `branding.ts` (36)
-  readInjectedDesktopAppBranding L8-14 · HOSTED_APP_CHANNEL L19-20 · HOSTED_APP_CHANNEL_LABEL L21 · APP_BASE_NAME L22 · APP_STAGE_LABEL L23-28 · APP_DISPLAY_NAME L29-31 · APP_VERSION L32 · DESKTOP_DOWNLOAD_URL L33-34 · MOBILE_APP_URL L35
+- `branding.ts` (44)
+  readInjectedDesktopAppBranding L9-15 · HOSTED_APP_CHANNEL L20-21 · HOSTED_APP_CHANNEL_LABEL L22 · APP_BASE_NAME L23 · APP_STAGE_LABEL L24-29 · APP_DISPLAY_NAME L30-32 · APP_VERSION L33-34 · RELEASE_CHANNEL L35-40 · DESKTOP_DOWNLOAD_URL L41-42 · MOBILE_APP_URL L43
 - `browserFaviconLogic.test.ts` (54)
 - `browserFaviconLogic.ts` (212)
   BrowserFaviconEntry L6-10 · BROWSER_FAVICON_MAX_ALIASES_PER_ENTRY L15 · formatFaviconHost L18-20 · canCanonicalizeFaviconWithoutEnvironment L22-33 · isValidFaviconCapturedAt L35-43 · persistedFaviconKey L45-68 · persistedFaviconAlias L70-80 · faviconKey L82-103 · faviconStorageLocation L105-136 · isStorableFaviconDataUrl L138-153 · evictExcessFavicons L155-166 · migratePersistedBrowserFaviconState L168-172 · readPersistedBrowserFaviconState L174-211
@@ -75,10 +75,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   directions L34-50
 - `composer-undo-grouping.test.ts` (118)
   composer L16-117
-- `composerDraftStore.test.ts` (2294)
-  toSelections L50-105 · makeImage L107-132 · makeFile L134-144 · makeTerminalContext L146-164 · resetComposerDraftStore L166-178 · modelSelection L180-186 · threadKeyFor L192-200 · draftFor L202-205 · draftByKey L207-585 · readSavedDrafts L586-1353 · modelReconciliationHarness L1355-1487 · PromotionShell L1489-1491 · draftPromotionHarness L1493-2121 · createMockStorage L2123-2293
-- `composerDraftStore.ts` (5441)
-  COMPOSER_DRAFT_STORAGE_KEY L147 · DraftThreadEnvMode L150 · DraftId L152 · DraftId L153 · ComposerPersistState L157-159 · ComposerDraftWrite L165-172 · readStoredComposerDraftState L181-194 · readStoredComposerDrafts L195-199 · mergeComposerDraftStates L200-239 · serializeComposerDraftState L241-269 · PersistedComposerImageAttachment L338-345 · PersistedComposerImageAttachment L346 · ComposerImageAttachment L348-351 · ComposerFileAttachment L353-357 · composerFileNeedsReattach L359-363 · clearStaleFileUploadMetadata L364-385 · PersistedComposerFileAttachment L387-395 · PersistedComposerFileAttachment L396-398 · PersistedComposerDraftFileAttachment L399-407 · PersistedComposerDraftFileAttachment L408 · PersistedTerminalContextDraft L421 · PersistedComposerThreadDraftState L439 · ProviderOptionSelectionsByProvider L441-443 · LegacyCodexFields L445-449 · LegacyThreadModelFields L451-455 · LegacyV2ThreadDraftFields L457-460 · LegacyPersistedComposerThreadDraftState L462-465 · LegacyStickyModelFields L467-471 · LegacyV2StoreFields L473-484 · LegacyPersistedComposerDraftStoreState L486-488 · +113 more
+- `composerDraftStore.test.ts` (2369)
+  toSelections L50-105 · makeImage L107-132 · makeFile L134-144 · makeTerminalContext L146-164 · resetComposerDraftStore L166-178 · modelSelection L180-186 · threadKeyFor L192-200 · draftFor L202-205 · draftByKey L207-585 · readSavedDrafts L586-1428 · modelReconciliationHarness L1430-1562 · PromotionShell L1564-1566 · draftPromotionHarness L1568-2196 · createMockStorage L2198-2368
+- `composerDraftStore.ts` (5465)
+  COMPOSER_DRAFT_STORAGE_KEY L149 · DraftThreadEnvMode L152 · DraftId L154 · DraftId L155 · ComposerPersistState L159-161 · ComposerDraftWrite L167-174 · readStoredComposerDraftState L183-196 · readStoredComposerDrafts L197-201 · mergeComposerDraftStates L202-241 · serializeComposerDraftState L243-273 · PersistedComposerImageAttachment L360-367 · PersistedComposerImageAttachment L368 · ComposerImageAttachment L370-373 · ComposerFileAttachment L375-379 · composerFileNeedsReattach L381-385 · clearStaleFileUploadMetadata L386-407 · PersistedComposerFileAttachment L409-417 · PersistedComposerFileAttachment L418-420 · PersistedComposerDraftFileAttachment L421-429 · PersistedComposerDraftFileAttachment L430 · PersistedTerminalContextDraft L443 · PersistedComposerThreadDraftState L461 · ProviderOptionSelectionsByProvider L463-465 · LegacyCodexFields L467-471 · LegacyThreadModelFields L473-477 · LegacyV2ThreadDraftFields L479-482 · LegacyPersistedComposerThreadDraftState L484-487 · LegacyStickyModelFields L489-493 · LegacyV2StoreFields L495-506 · LegacyPersistedComposerDraftStoreState L508-510 · +113 more
 - `composerHandleContext.ts` (11)
   ComposerHandleRef L4 · ComposerHandleContext L6 · useComposerHandleContext L8-10
 - `composerPlaceholder.ts` (4)
@@ -91,8 +91,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   setup L24-36 · press L38-42
 - `contextMenuFallback.test.ts` (241)
   FakeListener L5 · FakeDomEvent L7-20 · FakeElement L22-132 · FakeBody L134-149 · FakeDocument L151-180 · findButton L182-240
-- `contextMenuFallback.ts` (828)
-  createIconElement L193-221 · clampMenuPosition L223-239 · isNodeWithinMenuStack L241-258 · resolveSubmenuSide L260-266 · SubmenuSafePolygon L268-272 · isContextMenuOpen L276-278 · dismissContextMenu L280-283 · showContextMenuFallback L285-827
+- `contextMenuFallback.ts` (830)
+  createIconElement L193-221 · clampMenuPosition L223-239 · isNodeWithinMenuStack L241-258 · resolveSubmenuSide L260-266 · SubmenuSafePolygon L268-272 · isContextMenuOpen L276-278 · dismissContextMenu L280-283 · showContextMenuFallback L285-829
 - `contextMenuSource.ts` (39) — Menus opened by openContextMenuFromKeyboard; a script-made event cannot keep button -1.
   contextMenuSourceOf L7-21 · openContextMenuFromKeyboard L22-38
 - `desktopAppActivation.test.ts` (62)
@@ -110,9 +110,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   editorDisplayName L11-14 · editorLabelForPlatform L16-27 · openInEditorMenuLabel L29-36
 - `editorMenuIcons.tsx` (167) — Logos are styled by Tailwind and the theme, so render them in the document and inline the
   rasterizeEditorIcon L14-65 · readInk L75-89 · notify L91-93 · syncInk L95-100 · subscribe L102-118 · cacheIcons L120-128 · getIcons L130-156 · useEditorMenuIcons L157-166
-- `editorPreferences.test.ts` (95)
-- `editorPreferences.ts` (161)
-  PreferredEditorEnvironmentRequiredError L26-41 · PreferredEditorUnavailableError L43-60 · usePreferredEditor L62-71 · resolveAndPersistPreferredEditor L73-91 · useOpenInPreferredEditor L93-160
+- `editorPreferences.test.ts` (96)
+- `editorPreferences.ts` (165)
+  PreferredEditorEnvironmentRequiredError L27-42 · PreferredEditorUnavailableError L44-63 · usePreferredEditor L65-74 · resolveAndPersistPreferredEditor L76-94 · useOpenInPreferredEditor L96-164
 - `env.ts` (3) — Preload installs desktopBridge before web code runs, so module-load detection is reliable.
   isElectron L2
 - `environmentGrouping.test.ts` (254)
@@ -131,10 +131,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `hostedPairing.test.ts` (17)
 - `hostedPairing.ts` (78)
   HostedPairingRequest L5-9 · HostedAppChannel L11 · configuredHostedAppUrl L13-15 · configuredBackendUrl L17-19 · configuredHostedAppChannel L21-24 · originFromUrl L26-32 · isHostedStaticApp L34-49 · readHostedPairingRequest L51-65 · hasHostedPairingRequest L67-69 · buildHostedChannelSelectionUrl L71-77
-- `keybindings.test.ts` (784)
-  event L32-60 · modShortcut L62-75 · whenIdentifier L77-79 · whenNot L81-83 · whenAnd L85-87 · TestBinding L89-93 · compile L95-101
-- `keybindings.ts` (754)
-  shortcutKeyFromEvent L33-45 · ShortcutEventLike L47-49 · ShortcutMatchContext L51-60 · ShortcutMatchOptions L62-66 · ShortcutResolveOptions L68-73 · ResolvedShortcutLabelOptions L75-77 · resolvePlatform L84-86 · resolveContext L88-100 · evaluateWhenNode L102-115 · matchesWhenClause L117-123 · shortcutConflictKey L125-139 · shortcutForContext L141-146 · effectiveShortcutsForCommand L148-196 · findEffectiveShortcutForCommand L198-204 · matchesCommandShortcut L206-218 · resolveShortcutCommand L220-230 · bindingIndexesByKey L237-251 · matchShortcutCommand L255-331 · resolveChatShortcutCommand L333-354 · formatShortcutKeyLabel L356-367 · formatShortcutKeyParts L369-385 · formatShortcutLabel L387-393 · shortcutContextForCommand L401-427 · shortcutLabelForCommand L429-442 · threadJumpCommandForIndex L444-446 · threadJumpIndexFromCommand L448-451 · threadTraversalDirectionFromCommand L453-459 · isThreadNavigationShortcut L461-471 · shouldShowThreadJumpHintsForModifiers L473-494 · modelPickerJumpCommandForIndex L496-500 · +19 more
+- `keybindings.test.ts` (799)
+  event L33-61 · modShortcut L63-76 · whenIdentifier L78-80 · whenNot L82-84 · whenAnd L86-88 · TestBinding L90-94 · compile L96-102
+- `keybindings.ts` (767)
+  shortcutKeyFromEvent L33-45 · ShortcutEventLike L47-49 · ShortcutMatchContext L51-60 · ShortcutMatchOptions L62-66 · ShortcutResolveOptions L68-73 · ResolvedShortcutLabelOptions L75-77 · resolvePlatform L84-86 · resolveContext L88-100 · evaluateWhenNode L102-115 · matchesWhenClause L117-123 · shortcutConflictKey L125-139 · shortcutForContext L141-146 · effectiveShortcutsForCommand L148-196 · findEffectiveShortcutForCommand L198-204 · matchesCommandShortcut L206-218 · resolveShortcutCommand L220-230 · bindingIndexesByKey L237-251 · matchShortcutCommand L255-331 · resolveChatShortcutCommand L333-354 · formatShortcutKeyLabel L356-367 · formatShortcutKeyParts L369-385 · formatShortcutLabel L387-393 · shortcutContextForCommand L401-427 · shortcutLabelForCommand L429-442 · threadJumpCommandForIndex L444-446 · threadJumpIndexFromCommand L448-451 · threadTraversalDirectionFromCommand L453-459 · isThreadNavigationShortcut L461-471 · shouldShowThreadJumpHintsForModifiers L473-494 · modelPickerJumpCommandForIndex L496-500 · +20 more
 - `keybindingsFocus.test.ts` (67)
   setupFocus L7-22 · keydown L24-33 · bindings L35-66
 - `keyboardLayout.test.ts` (58)
@@ -239,8 +239,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RightPanelKind L39 · PullRequestDetailTab L41 · FileTabMode L43 · DeviceTabTarget L45-50 · RightPanelSurface L52-128 · ThreadSurface L130 · decodeThreadSurface L142-146 · PULL_REQUESTS_PANEL_REF L151-156 · ISSUES_PANEL_REF L157-165 · ThreadRightPanelState L171-180 · ThreadPanelVisibility L182-185 · RightPanelStoreState L187-328 · PanelTerminalObservation L330-333 · FileSurface L380 · isPreviewFileSurface L382-390 · normalizeWorkspaceFilePath L391-395 · PullRequestSurface L428 · pullRequestSurfaceId L430-441 · IssueSurface L443 · IssueSurfaceTarget L445-453 · issueSurfaceId L455-460 · issueSurface L462-479 · withPullRequestUrlHost L480-488 · pullRequestSurface L490-512 · RightPanelStoreData L575-578 · hostRightPanel L622-630 · rightPanelHostRef L631-635 · showPanelOnPage L645-654 · openPanelInPlace L655-669 · startPanelOpen L670-676 · +16 more
 - `routeTree.gen.ts` (1158) — noinspection JSUnusedGlobalSymbols
   FileRoutesByFullPath L334-386 · FileRoutesByTo L387-439 · FileRoutesById L440-494 · FileRouteTypes L495-657 · RootRouteChildren L658-1038 · ChatSettingsRouteChildren L1040-1070 · ChatRouteChildren L1108-1122 · routeTree L1155-1157
-- `router.ts` (22)
-  getRouter L6-13 · AppRouter L15-21
+- `router.ts` (24) — A guest cannot open app pages, so preloading one only sends requests to the owner's server.
+  getRouter L7-15 · AppRouter L17-23
 - `searchQueryHistoryStore.ts` (57)
   readQueries L12-25 · persistQueries L27-33 · useSearchQueryHistoryStore L35-56
 - `session-logic.runtime-diagnostics.test.ts` (137)
@@ -292,17 +292,17 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ThreadDetailsExpandableSection L7 · storageKey L16-18 · browserStorage L20-32 · readKey L34-44 · notifyKey L46-50 · writeKey L52-68 · subscribeKey L70-99 · useThreadDetailsExpanded L101-111 · readThreadDetailsExpanded L113-118 · setThreadDetailsExpanded L120-126 · removeThreadDetailsExpanded L128-132
 - `threadNotifications.test.ts` (62)
   FakeAudioContext L7-28 · loadUnlocked L30-61
-- `threadNotifications.ts` (139)
-  NotificationMode L8 · NOTIFICATION_MODE_LABELS L9-14 · hasNotificationSound L16-18 · hasDesktopNotifications L20-22 · threadNotificationTag L29-37 · setNotificationBadge L42-82 · loadNotificationBuffer L89-104 · unlockNotificationAudio L105-116 · playNotificationSound L118-138
+- `threadNotifications.ts` (148)
+  NotificationMode L9 · NOTIFICATION_MODE_LABELS L10-15 · hasNotificationSound L17-19 · hasDesktopNotifications L21-23 · threadNotificationTag L30-38 · setNotificationBadge L43-83 · loadNotificationBuffer L91-106 · unlockNotificationAudio L107-122 · playNotificationSound L124-147
 - `threadPopoutActions.ts` (41) — Opens the thread in its own window. A failure leaves the thread where it is and says so.
   popOutThread L11-27 · useReturnToMainWindow L28-40
-- `threadPopoutStore.ts` (407) — The window's name, which is how the desktop app finds it.
-  ThreadPopout L11-32 · useThreadPopoutStore L33-42 · ThreadPopoutCitation L44-48 · threadPopoutsSupported L50-53 · findThreadPopout L56-59 · useThreadPopout L61-69 · useWorkingThreadPopout L70-76 · workingThreadPopout L77-80 · watchMainWindowFocus L83-87 · isThreadPoppedOut L89-93 · threadPopoutWindow L94-98 · isThreadPopoutFocused L99-103 · showThreadPopoutCitation L104-113 · focusedThreadPopout L114-118 · trackInputWindow L124-138 · onInputWindowChange L139-148 · lastInputThreadPopout L149-156 · focusedClipboard L157-164 · revealThreadPopout L165-169 · WindowControlsOverlay L171-173 · windowControlsOverlayOf L175-184 · mirrorDocumentStyles L185-242 · trackWindowButtons L243-259 · makeNodesWithThisDocument L260-268 · createPopoutContainer L270-279 · stylesLoaded L280-293 · openThreadPopout L304-386 · closeAllThreadPopouts L387-392 · closeThreadPopout L393-406
+- `threadPopoutStore.ts` (428) — The window's name, which is how the desktop app finds it.
+  ThreadPopout L11-32 · useThreadPopoutStore L33-42 · ThreadPopoutCitation L44-48 · threadPopoutsSupported L50-53 · findThreadPopout L56-59 · useThreadPopout L61-69 · useWorkingThreadPopout L70-76 · workingThreadPopout L77-80 · watchMainWindowFocus L83-87 · isThreadPoppedOut L89-93 · threadPopoutWindow L94-98 · isThreadPopoutFocused L99-103 · showThreadPopoutCitation L104-113 · focusedThreadPopout L114-118 · trackInputWindow L124-138 · onInputWindowChange L139-148 · onDragEndInAnyWindow L149-161 · lastInputThreadPopout L162-169 · focusedClipboard L170-177 · revealThreadPopout L178-182 · WindowControlsOverlay L184-186 · windowControlsOverlayOf L188-197 · mirrorDocumentStyles L198-255 · trackWindowButtons L256-272 · makeNodesWithThisDocument L273-283 · suppressPrimaryPaste L284-286 · createPopoutContainer L288-297 · stylesLoaded L298-311 · openThreadPopout L322-407 · closeAllThreadPopouts L408-413 · +1 more
 - `threadRepositoryPinsStore.ts` (43) — Kept for the session only: a reload shows the repositories the thread changed.
   ThreadRepositoryPinsStore L13-18 · useThreadRepositoryPinsStore L20-36 · useThreadRepositoryPins L38-42
 - `threadRoutes.test.ts` (248)
-- `threadRoutes.ts` (149)
-  ThreadRouteTarget L9-17 · DraftThreadRouteState L19-23 · ThreadRouteRenderState L25 · isThreadRouteSnapshotAuthoritative L27-31 · resolveThreadRouteRenderState L33-74 · buildThreadRouteParams L76-86 · isThreadRoutePathname L87-98 · buildDraftThreadRouteParams L100-104 · resolveThreadRouteRef L106-114 · resolveThreadRouteTarget L116-134 · resolveActiveThreadRouteRef L136-148
+- `threadRoutes.ts` (157)
+  ThreadRouteTarget L9-17 · DraftThreadRouteState L19-23 · ThreadRouteRenderState L25 · isThreadRouteSnapshotAuthoritative L27-31 · resolveThreadRouteRenderState L33-82 · buildThreadRouteParams L84-94 · isThreadRoutePathname L95-106 · buildDraftThreadRouteParams L108-112 · resolveThreadRouteRef L114-122 · resolveThreadRouteTarget L124-142 · resolveActiveThreadRouteRef L144-156
 - `threadSelectionStore.test.ts` (83)
 - `threadSelectionStore.ts` (122) — What the last range from this anchor added, so the next one can replace it.
   ThreadSelectionState L3-8 · ThreadSelectionStore L10-22 · getThreadKeysToDeselectAfterDelete L26-32 · useThreadSelectionStore L34-121

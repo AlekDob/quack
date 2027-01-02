@@ -66,9 +66,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `webLinks.ts` (17)
   setReady L8-16
 - `window.test.ts` (522)
-- `window.ts` (748)
-  toWebSocketBaseUrl L63-67 · getDatabaseMigrationProgress L69-77 · isCustomFrontend L79-85 · restoreBundledFrontend L87-94 · chooseCustomFrontend L96-108 · getAppBranding L110-123 · installRelayTelemetryEnabled L124-146 · getSystemLocale L148-159 · getPrimaryPasteEnabled L161-168 · getPreferredSystemLanguages L170-177 · getWindowFullscreenState L179-187 · getLocalEnvironmentBootstraps L189-243 · extractWslDistroFromEnvironmentId L245-251 · getLocalEnvironmentBearerToken L253-266 · pickFolder L297-357 · toLocalBackendPath L359-375 · pickProjectFavicon L377-401 · setTheme L403-411 · openExternal L413-421 · MediaReadError L426-431 · readMedia L432-495 · takeWslImagePaste L497-507 · writeClipboardPng L509-516 · openSystemSettings L518-535 · probeRemoteEditors L539-557 · pasteAsText L559-590 · revealWindow L592-609 · flushLocalStorage L611-621 · allowThreadPopout L623-630 · revealThreadPopout L632-639 · +4 more
-- `wsl.test.ts` (190)
-  layerWslBackend L31-39 · layerLifecycle L41-52
+- `window.ts` (752)
+  toWebSocketBaseUrl L64-68 · getDatabaseMigrationProgress L70-78 · isCustomFrontend L80-86 · restoreBundledFrontend L88-95 · chooseCustomFrontend L97-109 · getAppBranding L111-124 · installRelayTelemetryEnabled L125-147 · getSystemLocale L149-160 · getPrimaryPasteEnabled L162-169 · getPreferredSystemLanguages L171-178 · getWindowFullscreenState L180-188 · getLocalEnvironmentBootstraps L190-244 · extractWslDistroFromEnvironmentId L246-252 · getLocalEnvironmentBearerToken L254-267 · pickFolder L298-358 · toLocalBackendPath L360-376 · pickProjectFavicon L378-402 · setTheme L404-412 · openExternal L414-422 · MediaReadError L427-432 · readMedia L433-496 · takeWslImagePaste L498-508 · writeClipboardPng L510-517 · openSystemSettings L519-536 · probeRemoteEditors L540-561 · pasteAsText L563-594 · revealWindow L596-613 · flushLocalStorage L615-625 · allowThreadPopout L627-634 · revealThreadPopout L636-643 · +4 more
+- `wsl.test.ts` (191)
+  layerWslBackend L31-39 · layerLifecycle L41-53
 - `wsl.ts` (111)
   getWslState L38-45 · setWslBackendEnabled L47-72 · setWslDistro L74-93 · setWslOnly L95-110

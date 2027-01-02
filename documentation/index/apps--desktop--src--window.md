@@ -25,7 +25,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DesktopTray L22-32 · make L33-187 · layer L189
 - `DesktopWindow.test.ts` (1527)
   makeFakeBrowserWindow L78-188 · layerTest L249-408
-- `DesktopWindow.ts` (1770)
+- `DesktopWindow.ts` (1771)
   ContextMenuImageCopyError L70-78 · parseMailtoAddress L82-95 · syncMacosWindowButtons L97-106 · WindowTitleBarOptions L121-124 · DesktopWindowRuntimeServices L126-138 · DesktopWindowError L140-142 · MainWindowZoomDirection L144 · MainWindowContentsCommand L145 · DesktopWindow L147-184 · getIconOption L186-196 · getInitialWindowBackgroundColor L198-200 · DisplayBounds L202-204 · windowFitsWithinDisplay L207-218 · overlapArea L220-224 · displayMatching L226-242 · normalBoundsOnWindowDisplay L243-265 · cascadedPopoutBounds L266-294 · readDisplayBoundsOrEmpty L296-302 · windowBoundsEqual L304-314 · WindowState L316-321 · resolveInitialMainWindowBounds L323-334 · restoredOnAnotherDisplay L336-349 · makeWindowStateReader L350-385 · returnToDisplayAfterRestore L386-417 · fitUnmaximizedWindowAfterDisplayRemoval L418-440 · buildConnectingSplashDataUrl L442-455 · isSameOriginRendererNavigation L457-473 · isRetryableDevelopmentRendererLoadFailure L475-489 · concealPendingQuitWindow L491-503 · getWindowTitleBarOptions L505-527 · +5 more
 - `LinuxTrayHost.ts` (77) — Runs a check on its own session bus connection. No bus, an error, or no answer in time is false.
   linuxTrayHostAvailable L63-67 · linuxTrayIconRegistered L68-76
@@ -35,9 +35,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   makeInput L12-24 · makeHarness L26-273
 - `QuitHold.ts` (238) — oxlint-disable effecttsgo/global-timers -- Synchronous before-input-event handler; key events must be timed an
   QUIT_HOLD_DURATION_MS L7 · QUIT_DOUBLE_PRESS_MS L8-11 · QuitHoldKeyInput L17-26 · QuitShortcutOptions L28-36 · makeQuitShortcutHandler L38-237
-- `RemoteRequestHeaders.test.ts` (134)
-- `RemoteRequestHeaders.ts` (130) — `*://` matches only http and https, so WebSocket schemes are listed separately.
-  MainWindowRequestHeaderPolicy L8-14 · MainWindowRequestHeaderDetails L16-21 · normalizeHostname L23-28 · isLoopbackHostname L30-39 · toHttpOrigin L41-49 · isSubframe L51-57 · hasExactDesktopOriginHeader L59-70 · shouldPreserveOriginHeader L72-90 · stripDesktopOriginHeaders L91-113 · installMainWindowRemoteRequestHeaderPolicy L115-129
+- `RemoteRequestHeaders.test.ts` (145)
+- `RemoteRequestHeaders.ts` (154) — `*://` matches only http and https, so WebSocket schemes are listed separately.
+  MainWindowRequestHeaderPolicy L8-15 · MainWindowRequestHeaderDetails L17-22 · normalizeHostname L24-29 · isLoopbackHostname L31-40 · toHttpOrigin L42-50 · isSubframe L52-58 · hasExactDesktopOriginHeader L60-71 · isClerkFrontendApiHostname L73-81 · withClerkUserAgent L82-94 · shouldPreserveOriginHeader L96-108 · rewriteMainWindowRequestHeaders L109-137 · installMainWindowRemoteRequestHeaderPolicy L139-153
 - `SpellCheckerLanguages.test.ts` (22) — Chromium lists a bare "en" (the en-US dictionary) next to the regional ones.
 - `SpellCheckerLanguages.ts` (55) — The only Chromium locale packaged builds ship, so Electron seeds the spellchecker with it.
   resolveSpellCheckerLanguages L24-54

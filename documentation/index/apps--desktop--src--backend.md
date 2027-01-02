@@ -20,8 +20,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   layerPool L151-288
 - `DesktopBackendPool.ts` (516)
   recoverLocalBackend L65-69 · BackendInstanceId L75 · BackendInstanceId L76 · PRIMARY_INSTANCE_ID L77 · DesktopBackendInstance L78 · BackendInstanceSpec L79 · DesktopBackendPoolInstanceAlreadyRegisteredError L81-90 · DesktopBackendPoolCannotUnregisterPrimaryError L92-99 · DesktopBackendPool L101-114 · BackendInstanceFactoryRequirements L116-124 · ActiveRegisteredInstance L126-130 · ClosingRegisteredInstance L132-135 · RegisteredInstance L137 · RegisterAction L139-141 · UnregisterAction L143-146 · layer L148-486 · layerTest L488-515
-- `DesktopBackendRecovery.test.ts` (182) — oxlint-disable effecttsgo/node-builtin-import -- Drive actual subprocesses and their file permissions.
-  spawnTrackedBackend L62-93 · checkPortIsFree L95-181
+- `DesktopBackendRecovery.test.ts` (198) — oxlint-disable effecttsgo/node-builtin-import -- Drive actual subprocesses and their file permissions.
+  spawnTrackedBackend L62-97 · fileTrackingHidesExecutable L98-104 · checkPortIsFree L106-197
 - `DesktopBackendRecovery.ts` (316) — oxlint-disable effecttsgo/node-builtin-import -- Secure record opens require O_NOFOLLOW and fstat.
   RecoveryRecord L34-40 · RecordReadResult L42 · decodeRecord L44-73 · readRecord L78-104 · ProcessStatus L106 · status L108-118 · waitForExit L120-132 · recoverRecord L134-160 · readBootId L162-170 · canonicalHome L177-184 · make L186-315
 - `DesktopBackendRecoveryDirectory.ts` (38) — oxlint-disable effecttsgo/node-builtin-import -- Main and the standalone recovery worker share these ownership

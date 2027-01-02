@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/guest/
-- `GuestShareService.test.ts` (1542)
+- `GuestShareService.test.ts` (1543)
 - `GuestShareService.ts` (935)
   GuestShareAccessError L114-137 · SessionClaims L155 · GuestShareService L160-229 · SentReply L230-235 · layer L934
 - `guestAttachments.test.ts` (40) — Shown as a link, in code, or not at all: the guest sees no image, so none loads.
@@ -14,7 +14,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   GuestUpload L11-17 · InspectedGuestUpload L18-24 · GuestUploadRejection L26-28 · GuestAttachmentDraft L29-36 · GUEST_UPLOAD_HEADER_BYTES L37 · matchesImageSignature L52-53 · guestHostImageType L67-75 · repliesShowImage L76-92 · classifyGuestUploads L105-140
 - `guestView.ts` (36) — The thread's model as the owner's composer labels it, from the configured providers.
   guestThreadModel L6-20 · guestShareView L21-35
-- `http.test.ts` (397)
-  readFirstThreadSseEventJson L150-396
+- `http.test.ts` (398)
+  readFirstThreadSseEventJson L151-397
 - `http.ts` (392)
   layer L380-391

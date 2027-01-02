@@ -6,9 +6,9 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/device/
-- `AgentDeviceShim.ts` (289)
-  ensureAgentDeviceShim L224-242 · bindAgentDeviceLauncher L243-258 · pruneAgentDeviceLaunchers L259-272 · AgentDeviceCloseOutcome L274-276 · agentDeviceCloseOutcome L277-288
-- `AgentDeviceTarget.test.ts` (398) — oxlint-disable effecttsgo/node-builtin-import -- exercises concurrent real CLI subprocesses.
+- `AgentDeviceShim.ts` (279)
+  ensureAgentDeviceShim L214-232 · bindAgentDeviceLauncher L233-248 · pruneAgentDeviceLaunchers L249-262 · AgentDeviceCloseOutcome L264-266 · agentDeviceCloseOutcome L267-278
+- `AgentDeviceTarget.test.ts` (389) — oxlint-disable effecttsgo/node-builtin-import -- exercises concurrent real CLI subprocesses.
 - `AgentDeviceTarget.ts` (109)
   agentDeviceConfigPath L38-46 · agentDeviceSession L48-49 · writeAgentDeviceConfig L51-75 · releaseAgentDeviceSession L87-108
 - `DeviceActions.test.ts` (164)
@@ -49,7 +49,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `SshDeviceHost.test.ts` (645)
 - `SshDeviceHost.ts` (742)
   SshWindowsHostError L47-54 · isSshWindowsHostError L55-57 · SshConnectError L58-81 · isSshConnectError L82 · probe L245-272 · make L274-741
-- `agentDeviceLauncher.raw.mjs` (156)
+- `agentDeviceLauncher.raw.mjs` (135)
 - `deviceHubNodeArgs.ts` (15) — expo-device-hub detaches emulators without hiding their Windows console. Closing that
   deviceHubNodeArgs L7-14
 - `deviceToolMaintenance.raw.cjs` (157) — oxlint-disable t3code/no-global-process-runtime -- This script runs on the device host without T3 dependencies

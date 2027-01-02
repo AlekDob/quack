@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   AndroidHingeObserver L3-7
 - `CodeBlockFrame.tsx` (99) — The native code block's border and header, for a fence drawn in React once it closes.
   CodeBlockFrame L12-53 · CodeBlockHeaderButton L54-80
-- `EnrichedMarkdownText.tsx` (559)
-  enrichedStyle L42-181 · codeBlockElement L182-232 · MobileEnrichedMarkdownText L234-551 · MarkdownMenuAnchor L553-558
+- `EnrichedMarkdownText.tsx` (892)
+  enrichedStyle L63-205 · codeBlockElement L206-256 · AlignmentSegment L258 · SegmentTextRange L259 · SegmentHighlights L260-263 · aggregateRenderedSegments L267-288 · sameSegmentOffsets L290-300 · segmentTaskOffsets L302-310 · sliceSegmentHighlights L312-333 · pruneStaleOffsets L335-344 · collectHighlightLayout L346-369 · MobileEnrichedMarkdownText L371-377 · SegmentedEnrichedMarkdownText L379-565 · EnrichedMarkdownBlock L567-884 · MarkdownMenuAnchor L886-891
 - `HighlightedCodeBlock.tsx` (145)
   HighlightedCodeBlock L45-144
 - `MermaidCodeBlock.tsx` (306)
@@ -74,8 +74,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ComposerNativeEventSnapshot L1-5 · ComposerEditorSelection L7-10 · acknowledgeComposerNativeEvent L12-27 · resolveComposerControlledEventCount L29-54 · snapshotSelectionMatches L55-61 · isComposerNativeEcho L63-86 · assumeComposerControlledState L87-96 · pruneAcknowledgedComposerNativeEvents L98-115
 - `createV5StackNavigator.ios.test.tsx` (186)
   ScreenProps L7 · fire L43-57 · renderThreadStack L59-185
-- `createV5StackNavigator.ios.tsx` (395)
-  V5StackViewProps L42 · modalEnvelopeOptions L44-58 · V5CardStackView L59-292 · V5StackView L294-334 · V5Navigator L336-377 · V5StackNavigator L379-381 · V5TypeBag L383-386 · createV5StackNavigator L387-394
+- `createV5StackNavigator.ios.tsx` (419)
+  V5StackViewProps L43 · modalEnvelopeOptions L45-59 · useSheetEnvelopes L60-82 · V5CardStackView L83-316 · V5StackView L318-358 · V5Navigator L360-401 · V5StackNavigator L403-405 · V5TypeBag L407-410 · createV5StackNavigator L411-418
 - `createV5StackNavigator.tsx` (2)
 - `glass-header-options.ts` (27) — A transparent bar that content scrolls under, with UIKit's scroll-edge blur where it has one.
   AppScreenOptions L7-12 · GLASS_HEADER_OPTIONS L13-26

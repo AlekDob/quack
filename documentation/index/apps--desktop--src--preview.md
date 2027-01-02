@@ -19,12 +19,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `BrowserSession.test.ts` (758)
 - `BrowserSession.ts` (1035)
   BrowserSessionPartitionNamespace L29-31 · lowEntropyClientHints L78-92 · chromeUserAgent L93-97 · CertificateApproval L159 · CertificateTrust L180-186 · MediaDevice L188 · MediaConsent L234-238 · BrowserSessionPartitionDerivationError L240-250 · BrowserSessionCreationError L252-263 · BrowserSessionStorageClearError L265-275 · BrowserSessionCacheClearError L277-287 · BrowserSessionGetSessionError L289-292 · BrowserSessionGetSessionError L293 · BrowserSession L295-321 · make L351-1032 · layer L1034
-- `CdpRelay.test.ts` (466)
-- `CdpRelay.ts` (474) — Electron allows one debugger per webContents; share the manager's attachment.
-  CdpRelayTarget L3-25 · CdpRelayConnection L27-30 · CdpCommand L43-48 · createCdpRelayConnection L97-473
-- `DesktopBrowserHost.test.ts` (1336)
-- `DesktopBrowserHost.ts` (1224) — oxlint-disable effecttsgo/node-builtin-import -- Names download files on the shared disk.
-  DesktopBrowserTabKey L71-74 · DesktopBrowserTabDebugger L76-85 · DownloadCopy L153 · AttachedTab L155-240 · DesktopBrowserHost L242-281 · make L283-1221 · layer L1223
+- `CdpRelay.test.ts` (486)
+- `CdpRelay.ts` (484) — Electron allows one debugger per webContents; share the manager's attachment.
+  CdpRelayTarget L3-25 · CdpRelayConnection L27-30 · CdpCommand L43-48 · createCdpRelayConnection L97-483
+- `DesktopBrowserHost.test.ts` (1430)
+- `DesktopBrowserHost.ts` (1249) — oxlint-disable effecttsgo/node-builtin-import -- Names download files on the shared disk.
+  DesktopBrowserTabKey L71-74 · DesktopBrowserTabDebugger L76-85 · DownloadCopy L153 · AttachedTab L155-242 · DesktopBrowserHost L244-285 · make L287-1246 · layer L1248
 - `FaviconCapture.test.ts` (294)
   sourceGif L13-44 · sourceJpeg L46-68 · sourceJpegApp1Segment L70-77 · sourceJpegExifSegment L79-107 · sourceIco L109-117 · sourceIcoDib L119-125 · makeUnsafePng L127-132 · makeWebContents L134-293
 - `FaviconCapture.ts` (677)
@@ -32,16 +32,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `GuestInput.test.ts` (422) — No frame holds the page's focus.
 - `GuestInput.ts` (580) — CDP input follows shared window focus; send directly to unfocused guests to avoid typing into the app.
   toKeyboardInputEvents L92-116 · trackHostComposition L148-151 · FrameDetachWatch L175 · FrameRoute L177-183 · PointerRoute L184 · routeMouseToFrame L197-220 · KeyRoute L221-229 · routeKeysToFrame L230-252 · FocusEnd L253-261 · sendPageCommand L513-579
-- `GuestProtocol.ts` (24) — Sent to the hosting <webview> element (ipc-message). The web app mirrors this
-  START_PICK_CHANNEL L1 · CANCEL_PICK_CHANNEL L2 · ELEMENT_PICKED_CHANNEL L3 · ANNOTATION_CAPTURED_CHANNEL L4 · ANNOTATION_THEME_CHANNEL L5 · ANNOTATION_SEND_ENABLED_CHANNEL L6 · HUMAN_INPUT_CHANNEL L7-9 · POINTER_DOWN_HOST_CHANNEL L10 · PAGE_UNHANDLED_SHORTCUT_CHANNEL L11 · RECORDING_CURSOR_CHANNEL L12 · RECORDING_POINTER_CHANNEL L13 · RECORDING_KEY_CHANNEL L14 · RECORDING_INPUT_CHANNEL L15 · RECORDING_CONTROLLER_CHANNEL L16 · THUMB_PRESS_CHANNEL L17 · PASSKEY_CREATE_CHANNEL L18 · PASSKEY_GET_CHANNEL L19 · PASSKEY_BRIDGE_ARGUMENT L20 · ANNOTATION_VOICE_EVENT_CHANNEL L21 · ANNOTATION_VOICE_STATE_CHANNEL L22 · PRIMARY_PASTE_DISABLED_ARGUMENT L23
+- `GuestProtocol.ts` (25) — Sent to the hosting <webview> element (ipc-message). The web app mirrors this
+  START_PICK_CHANNEL L1 · CANCEL_PICK_CHANNEL L2 · ELEMENT_PICKED_CHANNEL L3 · ANNOTATION_CAPTURED_CHANNEL L4 · ANNOTATION_THEME_CHANNEL L5 · ANNOTATION_SEND_ENABLED_CHANNEL L6 · HUMAN_INPUT_CHANNEL L7 · REPORT_FOCUS_CHANNEL L8-10 · POINTER_DOWN_HOST_CHANNEL L11 · PAGE_UNHANDLED_SHORTCUT_CHANNEL L12 · RECORDING_CURSOR_CHANNEL L13 · RECORDING_POINTER_CHANNEL L14 · RECORDING_KEY_CHANNEL L15 · RECORDING_INPUT_CHANNEL L16 · RECORDING_CONTROLLER_CHANNEL L17 · THUMB_PRESS_CHANNEL L18 · PASSKEY_CREATE_CHANNEL L19 · PASSKEY_GET_CHANNEL L20 · PASSKEY_BRIDGE_ARGUMENT L21 · ANNOTATION_VOICE_EVENT_CHANNEL L22 · ANNOTATION_VOICE_STATE_CHANNEL L23 · PRIMARY_PASTE_DISABLED_ARGUMENT L24
 - `LoopbackTunnel.test.ts` (616)
   HostLayer L88-93
 - `LoopbackTunnel.ts` (708) — Renders another environment's localhost pages in a local webview: the partition's loopback
   SocksRequest L79-81 · ConnectionEnd L230-239 · LoopbackTunnelRouteError L262-269 · LoopbackTunnelForwardError L271-278 · LoopbackTunnelUnavailableError L280-287 · LoopbackTunnelSameMachineError L289-296 · LoopbackTunnel L298-332 · layer L707
-- `Manager.test.ts` (2716)
+- `Manager.test.ts` (2787)
   TestCapturedPreviewImage L240-244 · TestDisplayMediaHandler L246-249 · TestHostWebContents L251-265 · TestPreviewWebContents L267-269 · ChangeSignal L531
-- `Manager.ts` (4441) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.copyFile cannot request an exclusive cop
-  PreviewNavStatus L93-103 · PreviewTabState L105-122 · PreviewOperationContext L208-213 · Listener L348 · PreviewInputSignal L350-352 · ManagedListeners L354-361 · FrameCaptureConsumer L362 · FrameCaptureSession L364-370 · PictureInPictureSession L372-377 · PendingRecording L379-384 · PickSession L386-389 · BrowserControlSession L395-406 · RecordingInputListener L410 · PointerEventListener L412 · OpenLinkListener L414 · FindResultListener L416 · previewWindowOpenAction L475-489 · PreviewTabNotFoundError L4012-4019 · PreviewWebContentsNotFoundError L4021-4028 · PreviewWebviewNotInitializedError L4030-4037 · PreviewMainWindowClosedError L4039-4046 · PreviewRecordingArmConflictError L4048-4059 · PreviewRecordingCaptureUnavailableError L4061-4071 · PreviewOperationError L4073-4091 · PreviewArtifactPathOutsideDirectoryError L4095-4105 · PreviewArtifactUnavailableError L4107-4114 · PreviewArtifactTooLargeError L4116-4123 · PreviewArtifactImageLoadError L4125-4132 · PreviewAutomationDevToolsOpenError L4134-4141 · PreviewAutomationDebuggerAttachedError L4143-4150 · +5 more
+- `Manager.ts` (4455) — oxlint-disable-next-line effecttsgo/node-builtin-import -- FileSystem.copyFile cannot request an exclusive cop
+  PreviewNavStatus L94-104 · PreviewTabState L106-123 · PreviewOperationContext L209-214 · Listener L349 · PreviewInputSignal L351-353 · ManagedListeners L355-362 · FrameCaptureConsumer L363 · FrameCaptureSession L365-371 · PictureInPictureSession L373-378 · PendingRecording L380-385 · PickSession L387-390 · BrowserControlSession L396-407 · RecordingInputListener L411 · PointerEventListener L413 · OpenLinkListener L415 · FindResultListener L417 · previewWindowOpenAction L477-491 · PreviewTabNotFoundError L4026-4033 · PreviewWebContentsNotFoundError L4035-4042 · PreviewWebviewNotInitializedError L4044-4051 · PreviewMainWindowClosedError L4053-4060 · PreviewRecordingArmConflictError L4062-4073 · PreviewRecordingCaptureUnavailableError L4075-4085 · PreviewOperationError L4087-4105 · PreviewArtifactPathOutsideDirectoryError L4109-4119 · PreviewArtifactUnavailableError L4121-4128 · PreviewArtifactTooLargeError L4130-4137 · PreviewArtifactImageLoadError L4139-4146 · PreviewAutomationDevToolsOpenError L4148-4155 · PreviewAutomationDebuggerAttachedError L4157-4164 · +5 more
 - `PageWorld.ts` (39) — Absent when this guest has no passkey bridge.
   PageWorldHost L5-15 · installPageWorld L16-38
 - `PageWorldBridge.ts` (26) — Electron hands webPreferences.additionalArguments to sandboxed preloads in process.argv.
@@ -60,8 +60,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `Passkeys.ts` (216) — oxlint-disable effecttsgo/global-timers -- Ceremonies settle inside IPC handlers, outside an Effect runtime.
   PreviewPasskeysConfigureError L30-40 · PreviewPasskeys L42-51 · layer L215
 - `PickPreload.test.ts` (429)
-- `PickPreload.ts` (2074) — oxlint-disable effecttsgo/global-date, effecttsgo/global-timers -- This isolated Electron preload does not run
-  AnnotationTool L149 · SelectedElement L151-161 · AnnotationSession L163-168 · unionRects L305-321 · isAnnotationNode L323-325 · pickFromPoint L327-338 · describeRawElement L340-354 · createBox L356-370 · positionBox L372-384 · visibleElementRect L388-416 · createLabel L418-431 · updateSelectedVisual L433-451 · withCaptureTimeout L476-484 · captureElement L489-528 · createButton L530-538 · styleControl L540-544 · createUnitControl L546-555 · createField L557-572 · createStyleSection L574-578 · createUnitInput L580-587 · startAnnotation L589-2073
+- `PickPreload.ts` (2099) — oxlint-disable effecttsgo/global-date, effecttsgo/global-timers -- This isolated Electron preload does not run
+  AnnotationTool L150 · SelectedElement L152-162 · AnnotationSession L164-169 · unionRects L330-346 · isAnnotationNode L348-350 · pickFromPoint L352-363 · describeRawElement L365-379 · createBox L381-395 · positionBox L397-409 · visibleElementRect L413-441 · createLabel L443-456 · updateSelectedVisual L458-476 · withCaptureTimeout L501-509 · captureElement L514-553 · createButton L555-563 · styleControl L565-569 · createUnitControl L571-580 · createField L582-597 · createStyleSection L599-603 · createUnitInput L605-612 · startAnnotation L614-2098
 - `PickTarget.test.ts` (103) — Models the DOM contract the picker relies on: hit-testing covers the whole page, and each
   FakeElement L7-17 · FakeScope L19-56 · FakePage L58-102
 - `PickTarget.ts` (23) — Document hit-testing retargets shadow content to its host, so descend into open roots.
@@ -73,8 +73,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PreviewAssetUrl.test.ts` (68)
 - `PreviewAssetUrl.ts` (35) — The ways a page's text spells `/` and `.` in an asset address: plain, percent-encoded (the EPUB
   withoutPreviewAssetToken L17-34
-- `RecordingCursor.ts` (271) — Modal dialogs, popovers and fullscreen elements paint above any z-index, so the cursors live in
-  installRecordingCursor L21-270
+- `RecordingCursor.ts` (274)
+  installRecordingCursor L22-273
 - `RecordingInput.test.ts` (18)
 - `RecordingInput.ts` (58)
   RecordingInputOptions L1-4 · DEFAULT_RECORDING_INPUT_OPTIONS L6-9 · RecordingKeyPress L11-17 · recordingKeyLabel L19-48 · recordingKeysAreSensitive L49-57

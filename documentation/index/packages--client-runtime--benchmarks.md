@@ -6,7 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/client-runtime/benchmarks/
-- `reactivityAndCache.test.ts` (640)
+- `reactivityAndCache.test.ts` (641)
   ClientEfficiencyMetric L50-56 · renderMarkdownReport L86-101
 - `routingAndFailover.test.ts` (834)
   RoutingBenchmarkMetric L10-16 · formatValue L38-40 · renderMarkdownReport L42-60

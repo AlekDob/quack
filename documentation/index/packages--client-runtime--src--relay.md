@@ -8,12 +8,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## packages/client-runtime/src/relay/
 - `cloudAccountService.test.ts` (237)
   Emit L5-9 · makeSource L11-24 · makeService L26-236
-- `cloudAccountService.ts` (246) — The slice of a Clerk instance the account service needs. Clerk emits on
-  CloudAccountSource L8-28 · isClientFromClerkApi L30-32 · CloudAccountSignIn L34-40 · CloudAccountStep L42-57 · planCloudAccountStep L58-73 · CloudAccountHandlers L75-98 · CloudAccountState L100-115 · CloudAccountService L117-124 · createCloudAccountService L126-245
-- `discovery.test.ts` (785)
+- `cloudAccountService.ts` (249) — The slice of a Clerk instance the account service needs. Clerk emits on
+  CloudAccountSource L8-28 · isClientFromClerkApi L30-32 · CloudAccountSignIn L34-40 · CloudAccountStep L42-57 · planCloudAccountStep L58-73 · CloudAccountHandlers L75-100 · CloudAccountState L102-117 · CloudAccountService L119-126 · createCloudAccountService L128-248
+- `discovery.test.ts` (883)
   status L53-63
-- `discovery.ts` (499)
-  RelayEnvironmentAvailability L30 · RelayDiscoveredEnvironment L32-37 · RelayEnvironmentDiscoveryState L39-48 · RelayEnvironmentDiscovery L50-56 · EMPTY_RELAY_ENVIRONMENT_DISCOVERY_STATE L58-64 · RelayEnvironmentRegistration L66 · relayEnvironmentRegistration L68-74 · validateStatus L76-112 · RelayEnvironmentDiscoveryOptions L124-128 · make L129-496 · layer L498
+- `discovery.ts` (527)
+  RelayEnvironmentAvailability L30 · RelayDiscoveredEnvironment L32-37 · RelayEnvironmentDiscoveryState L39-48 · RelayEnvironmentDiscovery L50-56 · EMPTY_RELAY_ENVIRONMENT_DISCOVERY_STATE L58-64 · RelayEnvironmentRegistration L66 · relayEnvironmentRegistration L68-74 · validateStatus L76-112 · RelayEnvironmentDiscoveryOptions L124-128 · make L129-524 · layer L526
 - `dpopProof.test.ts` (69)
 - `dpopProof.ts` (116) — RFC 9449 DPoP proofs for relay requests. Platforms supply the key: web keeps a
   DpopProofError L23-29 · DpopProofKey L30-33 · thumbprint L44-45 · createProof L47-69 · layerSigner L70-115
@@ -23,12 +23,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   relayFailureReason L11-28
 - `hostRequestNotice.ts` (47)
   HostRequestNoticeState L4-8 · HOST_REQUEST_MUTE_MS L10 · hostRequestNotice L12-36 · hostRequestPollMs L38-46
-- `index.ts` (9)
+- `index.ts` (10)
 - `managedRelay.test.ts` (325)
   layerManagedRelayTest L13-32 · clerkToken L34-324
-- `managedRelay.ts` (1293)
-  ManagedRelayDpopProofInput L57-61 · ManagedRelayDpopKeyLoadError L63-77 · ManagedRelayDpopProofCreationError L79-90 · ManagedRelayDpopSignerError L92-95 · ManagedRelayDpopSignerError L96 · ManagedRelayRequestAction L98-117 · ManagedRelayRequestAction L118 · ManagedRelayRequestActivity L120-139 · ManagedRelayRequestActivity L140 · ManagedRelayRequestTimeoutError L163-178 · ManagedRelayUrlInvalidError L180-193 · ManagedRelayRequestFailedError L273-294 · ManagedRelayAccessTokenScopesUnexpectedError L296-310 · ManagedRelayTokenProofCreationError L312-327 · ManagedRelayRequestProofCreationError L329-344 · ManagedRelayClientError L346-354 · ManagedRelayClientError L355 · RelayHttpRequestError L357-361 · ManagedRelayDpopSigner L363-371 · ManagedRelayAccessTokenCacheEntry L375-383 · ManagedRelayAccessTokenStore L385-389 · ManagedRelayAuthorization L391-395 · ManagedRelayClientLayerOptions L397-401 · ManagedRelayClient L403-478 · isDeviceNotRegisteredError L484-486 · untypedResponseFields L490-495 · relayRequestError L497-508 · proofCreationErrorFields L510-516 · isRelayOutage L528-535 · isRelayRefusal L536-545 · +8 more
-- `managedRelayState.test.ts` (263)
-  resetRegistry L56-59 · createClient L61-90 · setSession L92-97 · clerkToken L99-262
-- `managedRelayState.ts` (583)
-  ManagedRelaySession L33-37 · ManagedRelaySessionInput L39-47 · ManagedRelaySessionControl L49-53 · ManagedRelaySnapshotState L55-62 · ManagedRelayQueryEvent L64-72 · ManagedRelaySessionError L74-81 · managedRelaySessionAtom L83-86 · createManagedRelaySession L90-189 · setManagedRelaySession L191-212 · managedRelayAccountChanges L214-222 · readSessionClerkToken L224-236 · requireSessionClerkToken L245-257 · deregisterManagedRelayEnvironment L258-281 · createManagedRelayT3ChatLinkRequest L282-288 · unlinkManagedRelayT3Chat L290-296 · HostRequestDecision L298-303 · verifiedHostRequestCode L304-309 · hostRequestObservedLabel L310-315 · requireClerkToken L317-330 · describeManagedRelayFailure L332-345 · readManagedRelaySnapshotState L347-361 · createManagedRelayQueryManager L375-582
+- `managedRelay.ts` (1299)
+  ManagedRelayDpopProofInput L58-62 · ManagedRelayDpopKeyLoadError L64-78 · ManagedRelayDpopProofCreationError L80-91 · ManagedRelayDpopSignerError L93-96 · ManagedRelayDpopSignerError L97 · ManagedRelayRequestAction L99-118 · ManagedRelayRequestAction L119 · ManagedRelayRequestActivity L121-140 · ManagedRelayRequestActivity L141 · ManagedRelayRequestTimeoutError L164-179 · ManagedRelayUrlInvalidError L181-194 · ManagedRelayRequestFailedError L274-295 · ManagedRelayAccessTokenScopesUnexpectedError L297-311 · ManagedRelayTokenProofCreationError L313-328 · ManagedRelayRequestProofCreationError L330-345 · ManagedRelayClientError L347-355 · ManagedRelayClientError L356 · RelayHttpRequestError L358-362 · ManagedRelayDpopSigner L364-372 · ManagedRelayAccessTokenCacheEntry L376-384 · ManagedRelayAccessTokenStore L386-390 · ManagedRelayAuthorization L392-396 · ManagedRelayClientLayerOptions L398-402 · ManagedRelayClient L404-481 · isDeviceNotRegisteredError L487-489 · untypedResponseFields L493-498 · relayRequestError L500-511 · proofCreationErrorFields L513-519 · isRelayOutage L531-538 · isRelayRefusal L539-548 · +8 more
+- `managedRelayState.test.ts` (374)
+  resetRegistry L61-64 · createClient L66-95 · setSession L97-102 · clerkToken L104-373
+- `managedRelayState.ts` (608)
+  ManagedRelaySession L33-37 · ManagedRelaySessionInput L39-47 · ManagedRelaySessionControl L49-53 · ManagedRelaySnapshotState L55-62 · ManagedRelayQueryEvent L64-72 · ManagedRelaySessionError L74-81 · managedRelaySessionAtom L83-86 · createManagedRelaySession L90-190 · setManagedRelaySession L192-213 · announceClerkHandover L221-227 · managedRelayCredentialWakeups L228-247 · readSessionClerkToken L249-261 · requireSessionClerkToken L270-282 · deregisterManagedRelayEnvironment L283-306 · createManagedRelayT3ChatLinkRequest L307-313 · unlinkManagedRelayT3Chat L315-321 · HostRequestDecision L323-328 · verifiedHostRequestCode L329-334 · hostRequestObservedLabel L335-340 · requireClerkToken L342-355 · describeManagedRelayFailure L357-370 · readManagedRelaySnapshotState L372-386 · createManagedRelayQueryManager L400-607
+- `relaySessionRestore.ts` (135) — Secure storage for the account ID. Each may throw, such as while the Keychain is locked.
+  ClerkTokenReader L11 · RelayAccountStorage L16-20 · RelaySessionRestore L22-43 · createRelaySessionRestore L45-134

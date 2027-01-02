@@ -29,8 +29,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FrameQuote L20 · AssistantCitationSourceAnchor L22-30 · frameCitationSourceAnchor L31-46 · withCiteClick L47-62 · findAssistantCitationSourceAnchor L64-80 · TextChunk L88 · readAssistantText L92-130 · excludedAncestor L132-135 · isUsableRange L137-148 · isUnselectable L150-155 · selectedTextBoundary L157-175 · captureAssistantTextSelection L177-216 · captureAssistantMessageOpening L221-231 · rawTextOffset L233-247 · resolveAssistantCitationRange L249-271
 - `attachmentUploadQueue.test.ts` (624)
   ProgressListener L105-109 · TestXmlHttpRequest L111-163 · makeImage L168-179 · makeFile L181-193 · setConnected L199-623
-- `attachmentUploadQueue.ts` (707)
-  AttachmentUploadStore L46-48 · useAttachmentUploadStore L50-52 · UploadJob L54-62 · DraftFileOwner L64-66 · HeldUpload L67-71 · setUploadState L76-80 · clearUploadState L82-91 · readAttachmentUpload L93-95 · resolveCurrentFileDraftTarget L97-124 · stampDraftFileUpload L125-133 · deletePendingUpload L135-143 · uploadBytes L145-186 · awaitHeldUpload L378-382 · startAttachmentUpload L384-491 · cancelAttachmentUpload L493-502 · releaseAttachmentUpload L504-518 · releasePersistedAttachmentUpload L520-542 · retryAttachmentUpload L544-566 · verifyStashedAttachmentUpload L567-581 · awaitAttachmentUploads L582-588 · refreshExpiredAttachmentUploads L589-653 · getUploadedAttachments L655-677 · releaseDraftAttachment L678-698 · releaseDraftAttachments L700-706
+- `attachmentUploadQueue.ts` (711)
+  AttachmentUploadStore L47-49 · useAttachmentUploadStore L51-53 · UploadJob L55-63 · DraftFileOwner L65-67 · HeldUpload L68-72 · setUploadState L77-81 · clearUploadState L83-92 · readAttachmentUpload L94-96 · resolveCurrentFileDraftTarget L98-125 · stampDraftFileUpload L126-134 · deletePendingUpload L136-144 · uploadBytes L146-191 · awaitHeldUpload L382-386 · startAttachmentUpload L388-495 · cancelAttachmentUpload L497-506 · releaseAttachmentUpload L508-522 · releasePersistedAttachmentUpload L524-546 · retryAttachmentUpload L548-570 · verifyStashedAttachmentUpload L571-585 · awaitAttachmentUploads L586-592 · refreshExpiredAttachmentUploads L593-657 · getUploadedAttachments L659-681 · releaseDraftAttachment L682-702 · releaseDraftAttachments L704-710
 - `attachmentUploadState.ts` (69)
   ReadyAttachmentUpload L7-11 · AttachmentUploadState L13-30 · attachmentUploadFailureText L32-37 · attachmentUploadBlockReason L39-64 · formatAttachmentUploadProgress L66-68
 - `backgroundActivityReporter.test.ts` (797)
@@ -97,6 +97,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   cancelPendingAttachments L20-31 · discardComposerDraftContent L32-44 · discardComposerDraft L46-124
 - `documentActivity.ts` (154) — One entry per window: a thread pop-out is its own window with its own focus.
   DocumentActivity L1-4 · ActivityState L8-15 · readActivity L18-24 · activityState L26-43 · getDocumentActivity L44-53 · subscribeDocumentActivity L54-74 · isWindowInView L107-113 · isPageInView L114-116 · subscribeWindowInView L129 · subscribePageInView L130-132 · subscribePageReturn L133-144 · subscribeDocumentReturn L145-153
+- `draftHasUnsentWork.ts` (21) — Whether a draft holds content, preparing images, pending keys or active dictation.
+  draftHasUnsentWork L12-20
 - `draftThreadGroup.ts` (18) — The group a group draft's first send starts its thread in, under the group's current name.
   draftSendGroup L11-17
 - `draftWorkspaceDefaults.ts` (127)
@@ -127,6 +129,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `incrementalHighlighting.test.ts` (132)
 - `incrementalHighlighting.ts` (130)
   highlightedDocument L9-46 · highlightCodeToHast L48-55 · createIncrementalHighlightedDocument L57-129
+- `ipcError.ts` (7) — Electron rejects a failed IPC call with "Error invoking remote method '…': Tag: text".
+  ipcErrorMessage L2-6
 - `lazyPanel.tsx` (40) — Suspense can keep its fallback for 300 ms after an import resolves. Mount panels from
   lazyPanel L6-39
 - `lruCache.test.ts` (28)
@@ -136,8 +140,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   toPascalName L10-17 · toKebabName L18-20 · lucideIconNames L22 · lucideIconByName L24-27
 - `moveDraftToProject.test.ts` (241)
   makeProject L49-61
-- `moveDraftToProject.ts` (79)
-  draftHasUnsentWork L25-39 · moveDraftToProject L40-78
+- `moveDraftToProject.ts` (61)
+  moveDraftToProject L22-60
 - `navigationBlockers.ts` (30)
   BlockedListener L3 · observeNavigationBlockers L6-23 · onNavigationBlocked L25-29
 - `newThreadProject.ts` (42)
@@ -156,8 +160,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   OPEN_MODAL_DIALOG_SELECTOR L2-9 · OPEN_SHEET_SELECTOR L10-12 · isKeyForDialog L13-19
 - `openPullRequestLink.browser.test.tsx` (164)
   CommitLink L66-79 · ThreadPullRequestLink L81-88 · setup L90-163
-- `openPullRequestLink.ts` (350)
-  usePullRequestPreviewTarget L37-56 · pullRequestLinkPanelTarget L57-77 · shouldOpenPullRequestExternally L79-84 · useOpenChangeRequestLink L86-290 · takeLatestDeferredLinkOpen L295-300 · panelUnchangedSinceNow L301-313 · startDeferredChangeRequestLinkOpen L314-319 · useOpenPrLink L321-349
+- `openPullRequestLink.ts` (363)
+  usePullRequestPreviewTarget L43-62 · pullRequestLinkPanelTarget L63-83 · shouldOpenPullRequestExternally L85-90 · useOpenChangeRequestLink L92-303 · takeLatestDeferredLinkOpen L308-313 · panelUnchangedSinceNow L314-326 · startDeferredChangeRequestLinkOpen L327-332 · useOpenPrLink L334-362
 - `ownerWindow.ts` (40) — The window that shows this part of the app. A thread pop-out is drawn by this page into another
   OwnerWindowContext L8 · useOwnerWindow L10-12 · eventDocument L13-23 · isElementOfAnyWindow L24-28 · isHTMLElementOfAnyWindow L29-36 · isShadowRootOfAnyWindow L37-39
 - `pageTranslationGuard.browser.test.tsx` (43) — What Chrome's page translator does: swap each text node for <font><font>translation</font></font>.
@@ -207,9 +211,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   seedDraftModelSelection L12-37
 - `selectAll.ts` (19) — React bubbles keys from portaled children (the image dialog) through this surface.
   isScopedSelectAllEvent L6-18
-- `selectionActions.browser.test.ts` (125) — A side chat pane listens around the viewport; the main chat listens on the window.
-- `selectionActions.ts` (296) — Where the cursor sits across the toolbar: over its first action, past the border and padding.
-  SELECTION_MULTI_CLICK_INTERVAL_MS L1 · SelectionToolbarSpace L8-13 · resolveSelectionToolbarMaxWidth L14-24 · resolveSelectionToolbarPosition L25-45 · SelectionRect L47-49 · selectionClipRects L50-68 · isSelectionRectVisible L70-73 · intersectSelectionRects L75-89 · observeSelectionActions L90-295
+- `selectionActions.browser.test.ts` (183) — A side chat pane listens around the viewport; the main chat listens on the window.
+- `selectionActions.ts` (365) — What the browser draws below a touch selection: Chromium its handles, iOS Safari its Copy bar.
+  SELECTION_MULTI_CLICK_INTERVAL_MS L3 · SelectionToolbarSpace L13-18 · resolveSelectionToolbarMaxWidth L19-29 · resolveSelectionToolbarPosition L30-54 · SelectionRect L56-58 · selectionClipRects L59-77 · isSelectionRectVisible L79-82 · intersectSelectionRects L84-98 · observeSelectionActions L99-364
 - `sideChatPane.test.ts` (58)
 - `sideChatPane.ts` (128)
   isInSideChatPane L21-29 · SideChatParentPanel L30-42 · resolveThreadOpenRoute L43-65 · canOpenThreadInPanel L66-82 · openSideThread L83-106 · openLinkedThreadRead L107-127
@@ -232,8 +236,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   fixture L5-91
 - `softwareKeyboard.ts` (84)
   VirtualKeyboard L1-4 · KeyboardWindow L6-8 · viewportSnapshot L12-18 · createSoftwareKeyboardStore L20-83
-- `storage.ts` (258) — Returns false when `serialize` deferred the pending write.
-  StateStorage L5-9 · DeferredStorage L11-17 · createMemoryStorage L19-30 · isStateStorage L32-42 · resolveStorage L44-81 · createDeferredStorage L83-118 · mergeTabRecord L119-135 · SavedField L137 · SavedFields L138 · createTabMergedStorage L144-257
+- `storage.ts` (259) — The write stays pending when `serialize` deferred it or storage refused it.
+  StateStorage L5-9 · DeferredStorage L11-17 · createMemoryStorage L19-30 · isStateStorage L32-42 · resolveStorage L44-81 · createDeferredStorage L83-119 · mergeTabRecord L120-136 · SavedField L138 · SavedFields L139 · createTabMergedStorage L145-258
 - `surfaceShortcutKey.test.ts` (27) — Dvorak types "h" on the physical J key.
 - `surfaceShortcutKey.ts` (33) — Latin layouts (Dvorak, AZERTY), punctuation and dead keys keep what they type; only a layout
   SurfaceKeyEvent L1-5 · physicalLetter L6-10 · surfaceShortcutKey L12-21 · latinLetterKey L22-32

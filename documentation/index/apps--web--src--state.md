@@ -38,7 +38,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   deviceEnvironment L24 · readLoadedDeviceState L38-42 · useDeviceState L44-61 · useDeviceHubAccess L75-85 · refreshDeviceHubAccess L91-95 · renewDeviceHubAccess L96-109 · DeviceDetailKey L111-115 · DeviceDetailView L117-121 · deviceDetailAtom L123-133 · deviceDetailReadAtom L134-157 · deviceHostProbeAtom L158-162 · NO_DEVICE_PROBE_ATOM L164-171 · deviceEasAccountCheck L172-179 · deviceSimlockIdentityCheck L180-188
 - `entities.relationshipShells.test.ts` (57)
 - `entities.ts` (930)
-  useThreadRefs L102-104 · useEnvironmentThreadRefs L106-114 · useProjects L116-123 · useServerConfigs L124-126 · sameEnvironmentIdSet L128-138 · useServerConfigEnvironmentIds L158-162 · useProjectOrganizationEnvironmentIds L163-167 · useAnyEnvironmentHiding L168-172 · useHiddenThreadKeys L173-177 · useVisibleThreadShells L178-184 · useDestinationThreadShells L190-197 · usePaletteThreadShells L204-206 · useAllEnvironmentShellsBootstrapped L208-210 · useAllEnvironmentProjectSnapshotsReady L212-216 · useDelegatedUnderParent L217-219 · useProject L221-223 · useThreadShell L225-231 · useQuietThreadShell L232-238 · useQuietThreadShellSelector L239-247 · useThreadModelSelection L255-269 · useThreadWorkspace L270-274 · useThreadIssueLinks L288-292 · useQuietThreadShells L293-299 · useChildThreadInputs L301-305 · useThreadProjection L307-313 · useQuietThreadProjection L314-322 · useThreadOutline L323-327 · nullSelectionAtom L331-343 · useThreadStructureValue L344-355 · useQuietThreadVisibleTurnItemsValue L356-365 · +43 more
+  useThreadRefs L102-104 · useEnvironmentThreadRefs L106-114 · useProjects L116-123 · useServerConfigs L124-126 · sameEnvironmentIdSet L128-138 · useServerConfigEnvironmentIds L158-162 · useProjectOrganizationEnvironmentIds L163-167 · useAnyEnvironmentHiding L168-172 · useHiddenThreadKeys L173-177 · useVisibleThreadShells L178-184 · useDestinationThreadShells L190-197 · usePaletteThreadShells L204-206 · useAllEnvironmentShellsBootstrapped L208-210 · useAllEnvironmentProjectSnapshotsReady L212-216 · useDelegatedUnderParent L217-219 · useProject L221-223 · useThreadShell L225-231 · useQuietThreadShell L232-238 · useQuietThreadShellSelector L239-247 · useThreadModelSelection L255-269 · useThreadWorkspace L270-274 · useThreadIssueLinks L288-292 · useQuietThreadShells L293-299 · useChildThreadInputs L301-305 · useThreadProjection L307-313 · useQuietThreadProjection L314-322 · useThreadOutline L323-327 · nullSelectionAtom L331-343 · useThreadStructureValue L344-355 · useQuietThreadVisibleTurnItemsValue L356-365 · +44 more
 - `environmentAtomList.ts` (18) — Key by environment ids so equal input lists reuse the atom and snapshot.
   environmentIdsKey L4-7 · environmentAtomList L8-17
 - `environments.ts` (226)
@@ -75,7 +75,7 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `peerPairingCode.ts` (51)
   mintPairingCodeOn L21-36 · mintMcpApprovalCodeOn L37-50
 - `portForwards.ts` (181)
-  usePortForwards L56-60 · canForwardPorts L61-73 · ForwardLocality L74 · PortForwardLocalityError L76-89 · useForwardLocality L132-134 · forwardLocalitiesAtom L136-139 · findPortForward L141-148 · forwardPort L150-168 · stopPortForward L170-174 · forwardedUrl L175-180
+  usePortForwards L57-61 · canForwardPorts L62-74 · ForwardLocality L75 · PortForwardLocalityError L77-90 · useForwardLocality L133-135 · forwardLocalitiesAtom L137-140 · findPortForward L142-149 · forwardPort L151-168 · stopPortForward L170-174 · forwardedUrl L175-180
 - `presentation.ts` (114)
   environmentPresentations L36-40 · mcpFailuresByEnvironmentAtom L42-45 · hasMcpFailuresAtom L47-49 · environmentHostPressureAtom L50-57 · environmentSummaries L59-62 · environmentUnreachableAtom L69-86 · useEnvironmentPresentation L92-103 · useEnvironmentConnection L105-113
 - `preview.ts` (6)
@@ -96,9 +96,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   summary L73-91
 - `pullRequests.ts` (1241)
   ObservedPullRequestSummary L72-79 · newestDisplayedPullRequestSummary L80-95 · pullRequestListEntryToSummary L97-116 · projectRepositoryIdentity L118-125 · pullRequestObservationReference L127-149 · pullRequestSummaryKey L151-159 · checkoutObservationKey L161-173 · newestPullRequestObservation L175-207 · ObservedPullRequestChecks L209-223 · PullRequestObservations L224-229 · withObservedMergeability L251-276 · isNewerChecksRead L278-288 · observePullRequestChecks L290-304 · observedChecksState L305-311 · observePullRequestMetadata L313-328 · observedPullRequestSummary L336-348 · recordObservation L350-359 · observePullRequestSummary L361-373 · snapshotStorage L374-381 · ListAnswerStorage L383 · readListScope L414-422 · sweepLegacySnapshots L423-439 · rememberPullRequestListAnswer L440-488 · restorePullRequestList L489-513 · restoredPullRequestList L515-519 · filesViewedAnswerKey L526-536 · subscribePullRequestFilesViewedAnswers L538-552 · pullRequestEnvironment L553-634 · linkedPullRequestDetailAtom L636-650 · threadPullRequestLinkToSummary L652-669 · +27 more
-- `queries.filesystem.test.ts` (174)
-- `queries.ts` (670)
-  useDebouncedValue L98-123 · useThreadSearch L124-236 · vcsRefPageAtom L238-251 · readInitialBranchRefs L252-261 · usePaginatedBranches L275-366 · ProjectPathSearchTarget L368-371 · areProjectPathSearchTargetsEqual L373-384 · useProjectPathSearch L386-474 · useComposerPathSearch L476-488 · ProjectContentSearchTarget L490-497 · useProjectContentSearch L499-598 · useCheckpointDiff L600-642 · TurnItemDetailSource L643-647 · useTurnItemDetail L649-669
+- `queries.filesystem.test.ts` (209)
+- `queries.ts` (672)
+  useDebouncedValue L104-129 · useThreadSearch L130-249 · vcsRefPageAtom L251-264 · readInitialBranchRefs L265-277 · usePaginatedBranches L291-368 · ProjectPathSearchTarget L370-373 · areProjectPathSearchTargetsEqual L375-386 · useProjectPathSearch L388-476 · useComposerPathSearch L478-490 · ProjectContentSearchTarget L492-499 · useProjectContentSearch L501-600 · useCheckpointDiff L602-644 · TurnItemDetailSource L645-649 · useTurnItemDetail L651-671
 - `query.test.ts` (41)
   Metadata L8-40
 - `query.ts` (139)
@@ -145,8 +145,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   canMoveThreadWorkspaceAtom L19-26 · ThreadWorkspaceDialogRequest L28-34 · threadWorkspaceDialogAtom L36-53 · openThreadWorkspaceDialog L57-76 · closeThreadWorkspaceDialog L77-83 · canMoveThreadWorkspace L84-91
 - `threads.test.ts` (431)
   Status L53 · shell L54-59 · fullShell L61-100 · detail L102-137 · catalogState L139-146 · primaryEntry L148-166 · bearerEntry L168-195 · relayEntry L197-208 · sshEntry L210-223 · makeHarness L225-430
-- `threads.ts` (249)
-  threadFamilies L39-42 · olderSettledThreads L43-46 · threadEnvironment L47-51 · environmentThreadStateAtom L53 · environmentThreadDetails L54-59 · startComposerTurn L60-87 · environmentThreadShells L89-97 · childThreadApprovalsAtom L98-101 · useEnvironmentThread L107-120 · useBranchPullRequestLinkedElsewhere L121-134 · KeptThreads L139 · isDetailDone L141-155 · localKeepAliveEnvironmentIds L156-171 · createLocalKeepAliveEnvironmentIdsAtom L173-185 · createRunningThreadKeepAliveAtom L186-228 · runningThreadKeepAliveAtom L230-236 · installIdleThreadPages L237-248
+- `threads.ts` (282)
+  threadFamilies L41-44 · olderSettledThreads L45-48 · Triage L54-55 · isLatestPendingTriage L58-59 · threadEnvironment L75-83 · environmentThreadStateAtom L85 · environmentThreadDetails L86-91 · startComposerTurn L92-119 · environmentThreadShells L121-130 · childThreadApprovalsAtom L131-134 · useEnvironmentThread L140-153 · useBranchPullRequestLinkedElsewhere L154-167 · KeptThreads L172 · isDetailDone L174-188 · localKeepAliveEnvironmentIds L189-204 · createLocalKeepAliveEnvironmentIdsAtom L206-218 · createRunningThreadKeepAliveAtom L219-261 · runningThreadKeepAliveAtom L263-269 · installIdleThreadPages L270-281
 - `usage.ts` (218)
   UsageView L87-99 · sameSet L103-110 · useUsage L112-217
 - `use-atom-command.ts` (22)

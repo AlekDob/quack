@@ -10,22 +10,24 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PreparedSshEnvironment L13-16 · ProvisionedSshEnvironment L18-25 · CloudSessionIdentity L26-30 · AccountSignIn L31-38 · CloudSession L40-48 · RelayDeviceIdentity L50-61 · AnalyticsDevice L62-75 · TimelineHistoryGaps L76-79 · ClientPresentation L81-86 · PrimaryEnvironmentAuth L88-93 · SshEnvironmentGateway L95-122
 - `hostYield.ts` (12) — Effect's own yield resumes through `setImmediate` where the host defines it and a
   yieldToHostTimer L7-11
-- `index.ts` (15) — Flat so consumers' inferred types can name it.
-- `jsonRowReader.ts` (194) — Returns the decoded JSON value, or undefined when only the codec can tell.
-  Read L15 · structReader L70-104 · arrayReader L106-122 · unionReader L123-150 · readerFor L152-155 · buildReader L157-184 · makeJsonRowReader L185-193
+- `index.ts` (16) — Flat so consumers' inferred types can name it.
+- `jsonRowReader.ts` (219) — Returns the decoded JSON value, or undefined when only the codec can tell.
+  Read L16 · structReader L83-119 · arrayReader L121-137 · unionReader L138-165 · readerFor L167-170 · buildReader L172-194 · memoizeRead L195-209 · makeJsonRowReader L210-218
 - `orchestrationCache.test.ts` (93)
   TestCacheDecodeError L18-92
 - `orchestrationCache.ts` (55) — 3 can hold rows whose thread `group` an older decoder dropped; replay never resends it.
   ORCHESTRATION_CACHE_SCHEMA_VERSION L12-14 · ORCHESTRATION_THREAD_CACHE_SCHEMA_VERSION L15-20 · ShellCacheOrigin L21-28 · ShellCacheOrigin L29 · StoredOrchestrationShellSnapshot L31-36 · StoredOrchestrationThreadSnapshot L38-47 · decodeOrDiscardOrchestrationCache L49-54
 - `persistence.ts` (197)
   CachedShellSnapshot L21-23 · ConnectionPersistenceError L25-53 · ConnectionTargetStore L55-71 · ConnectionRegistrationStore L73-114 · EnvironmentCacheStore L116-188 · EnvironmentOwnedDataCleanup L190-196
-- `serverConfigDecoding.test.ts` (82)
-- `serverConfigDecoding.ts` (40) — ServerProviders also drops unreadable providers, but validates every readable one a second time.
-  StoredServerConfig L7-13 · decodeStoredServerConfig L29-39
-- `serverConfigReuse.ts` (42) — App start and every connect load the same stored config, so its last decode is reused while the
-  makeServerConfigReuse L12-41
-- `shellCacheDecoding.ts` (62)
-  memoize L34-46 · decodeStoredShellRows L47-61
+- `serverConfigDecoding.test.ts` (132)
+- `serverConfigDecoding.ts` (76)
+  StoredServerConfig L15-21 · storedServerConfig L23-30 · readStoredProvider L50-61 · decodeStoredServerConfig L62-75
+- `serverConfigDigest.ts` (27) — `serverConfigSnapshotDigest`, computed once per config. Every connect sends the digest of the
+  serverConfigDigest L10-19 · rememberServerConfigDigest L20-25 · hasStoredServerConfigDigest L26
+- `serverConfigReuse.ts` (34) — App start and every connect load the same stored config, so its last decode is reused while the
+  makeServerConfigReuse L12-33
+- `shellCacheDecoding.ts` (51)
+  decodeStoredShellRows L36-50
 - `shellCacheEncoding.test.ts` (310)
 - `shellCacheEncoding.ts` (82)
   makeStoredShellSnapshotEncoder L32-81

@@ -15,10 +15,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   CONNECTION_CATALOG_KEY L18 · LEGACY_CONNECTIONS_KEY L19 · catalogError L36-41 · CatalogStore L61-66 · make L68-138
 - `catalog.ts` (6)
   environmentCatalog L5
-- `environment-cache-store.test.ts` (665)
-  cacheId L161-167 · threadSnapshotWithItems L169-222 · threadSnapshotWithManyItems L223-249 · makeDatabase L251-294 · storedServerConfig L296-664
-- `environment-cache-store.ts` (367)
-  EncodedProviders L45 · makeStoredServerConfigEncoder L60-80 · CacheOperation L82 · persistenceError L84-89 · mapDatabaseError L91-93 · loadDecodedCache L95-131 · make L133-364 · layer L366
+- `environment-cache-store.test.ts` (686)
+  cacheId L161-167 · threadSnapshotWithItems L169-222 · threadSnapshotWithManyItems L223-249 · makeDatabase L251-294 · storedServerConfig L296-685
+- `environment-cache-store.ts` (366)
+  EncodedProviders L46 · makeStoredServerConfigEncoder L61-81 · CacheOperation L83 · persistenceError L85-90 · mapDatabaseError L92-94 · loadDecodedCache L96-132 · make L134-363 · layer L365
 - `environment-owned-data-cleanup.ts` (54)
   EnvironmentOwnedDataClearError L15-18 · layer L20-53
 - `migration.test.ts` (56)
@@ -30,8 +30,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   RemovableSubscription L8-10 · MobileNetworkAdapter L12-20 · PendingRead L22-25 · PendingForegroundBroadcast L27-30 · networkStatusFromState L32-40 · createMobileNetworkState L42-293
 - `onboarding.ts` (64)
   connectPairingUrl L13-29 · updateBearerConnection L31-42 · reachesEnvironment L44-50 · pairRouteDirectly L52-63
-- `platform.ts` (212)
-  ConnectionPlatformLayerSource L190-197 · layer L199-211
+- `platform.ts` (213)
+  ConnectionPlatformLayerSource L191-198 · layer L200-212
 - `pull-request-cache-store.ts` (23)
   layer L7-22
 - `runtime.ts` (94)

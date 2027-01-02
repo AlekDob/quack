@@ -12,8 +12,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PendingReviewComments L16-63
 - `ReviewCommentScreen.tsx` (206)
   ReviewCommentScreen L36-205
-- `ReviewDiffView.tsx` (276)
-  NativeProps L19-41 · ReviewDiffHandle L92-94 · ReviewDiffEvents L96-110 · ReviewDiffView L111-275
+- `ReviewDiffView.tsx` (278)
+  NativeProps L19-41 · ReviewDiffHandle L92-94 · ReviewDiffEvents L96-110 · ReviewDiffView L111-277
 - `ThreadReviewScreen.tsx` (737)
   useGitPreview L92-115 · ThreadReviewInspectorProps L117-127 · ThreadReviewScreen L128-730 · toggled L732-736
 - `nativeReviewDiffAdapter.ts` (668)

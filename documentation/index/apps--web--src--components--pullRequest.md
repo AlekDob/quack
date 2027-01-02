@@ -10,10 +10,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   DiffTotals L13 · ChangeBreakdownGrid L15-53 · BreakdownRow L55-76
 - `LinkPullRequestDialog.browser.test.tsx` (82)
   openDialog L32-81
-- `LinkPullRequestDialog.tsx` (300)
-  openLinkPullRequestDialog L56-60 · LinkPullRequestDialogProps L62-66 · LinkPullRequestDialogHost L68-86 · ResolvedLink L88-98 · LinkPullRequestPreview L99-144 · LinkPullRequestDialog L146-299
-- `PullRequestActionsMenu.tsx` (615)
-  PullRequestActionsMenu L67-614
+- `LinkPullRequestDialog.tsx` (304)
+  openLinkPullRequestDialog L56-60 · LinkPullRequestDialogProps L62-66 · LinkPullRequestDialogHost L68-86 · ResolvedLink L88-98 · LinkPullRequestPreview L99-144 · LinkPullRequestDialog L146-303
+- `PullRequestActionsMenu.tsx` (619)
+  PullRequestActionsMenu L70-618
 - `PullRequestActivityUnavailableState.tsx` (46)
   PullRequestActivityUnavailableState L11-45
 - `PullRequestArtifactsTab.tsx` (243)
@@ -28,8 +28,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   LazyChecksBody L33-58 · ChecksBody L60-146 · PullRequestChecksPopover L148-273
 - `PullRequestCodeTab.browser.test.tsx` (779)
   deliverViewedPaths L118-186 · setup L240-258 · pagedContainer L413-417 · expectFileHeaderShown L419-778
-- `PullRequestCodeTab.tsx` (2317)
-  ReviewAnnotationGroup L174-182 · ReviewDiffItem L183-188 · isReviewDiffItem L190-192 · WithheldFileStatus L194 · PullRequestDiffTarget L196-198 · ReviewAnnotation L214 · DiffSlice L220-227 · parseSlice L235-251 · DiffModel L253-258 · diffModel L264-303 · reviewThreadsByPath L310-325 · MutableAnnotationGroup L425-431 · DraftAnchor L433-444 · PullRequestDraftCommentAnnotation L447-464 · PullRequestAgentSelectionInput L466-471 · buildFileDiffFoldKey L472-474 · isRemovedLine L476-488 · PullRequestCodeTab L491-2280 · WithheldFileNotice L2282-2316
+- `PullRequestCodeTab.tsx` (2318)
+  ReviewAnnotationGroup L174-182 · ReviewDiffItem L183-188 · isReviewDiffItem L190-192 · WithheldFileStatus L194 · PullRequestDiffTarget L196-198 · ReviewAnnotation L214 · DiffSlice L220-227 · parseSlice L235-251 · DiffModel L253-258 · diffModel L264-303 · reviewThreadsByPath L310-325 · MutableAnnotationGroup L425-431 · DraftAnchor L433-444 · PullRequestDraftCommentAnnotation L447-464 · PullRequestAgentSelectionInput L466-471 · buildFileDiffFoldKey L472-474 · isRemovedLine L476-488 · PullRequestCodeTab L491-2280 · WithheldFileNotice L2282-2317
 - `PullRequestCommentBody.tsx` (71) — Right-panel tabs unmount when switched away, so expansion outlives the component.
   PullRequestCommentBody L13-70
 - `PullRequestCommentForm.tsx` (216)
@@ -49,8 +49,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `PullRequestDetailPanel.activity.browser.test.tsx` (311)
 - `PullRequestDetailPanel.permissions.browser.test.tsx` (464)
   setup L179-463
-- `PullRequestDetailPanel.tsx` (2604)
-  reportCheckoutCommandError L337-343 · resolvePullRequestReference L345-360 · pullRequestMarkdownContext L361-377 · pullRequestStackReference L379-390 · linkedTab L392-411 · PullRequestDetailPanel L414-2603
+- `PullRequestDetailPanel.tsx` (2610)
+  reportCheckoutCommandError L338-344 · resolvePullRequestReference L346-361 · pullRequestMarkdownContext L362-378 · pullRequestStackReference L380-391 · linkedTab L393-412 · PullRequestDetailPanel L415-2609
 - `PullRequestDiffUnavailableState.tsx` (78)
   PullRequestDiffUnavailableState L15-77
 - `PullRequestEditButton.tsx` (26)
@@ -118,13 +118,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   StackBody L13-52 · PullRequestStackPopover L54-118
 - `PullRequestSummaryTab.browser.test.tsx` (255)
   setup L51-61 · render L132-254
-- `PullRequestSummaryTab.tsx` (1399)
-  reviewerKey L124-126 · CommentIdentity L128-183 · OpenFile L185 · CommentLocation L187-226 · reviewStateLabel L233-238 · CommentEditing L240-251 · CommentBody L253-303 · chatSubject L304-315 · AddToChatButton L317-331 · CollapsedComment L334-430 · PullRequestMetaRow L432-452 · PullRequestSection L455-536 · SummaryView L540-544 · PullRequestSummaryTab L552-1398
+- `PullRequestSummaryTab.tsx` (1401)
+  reviewerKey L125-127 · CommentIdentity L129-184 · OpenFile L186 · CommentLocation L188-227 · reviewStateLabel L234-239 · CommentEditing L241-252 · CommentBody L254-304 · chatSubject L305-316 · AddToChatButton L318-332 · CollapsedComment L335-431 · PullRequestMetaRow L433-453 · PullRequestSection L456-537 · SummaryView L541-545 · PullRequestSummaryTab L553-1400
 - `PullRequestThreadLinks.tsx` (244)
   PullRequestThreadLinksProps L39-46 · PullRequestThreadLinks L48-59 · EnabledPullRequestThreadLinks L61-243
 - `PullRequestTimelineTab.browser.test.tsx` (310)
-- `PullRequestTimelineTab.tsx` (1169)
-  ReactionSurface L91-102 · TimelineBody L104-131 · ActorName L133-135 · TimelineMarker L137-154 · IconMarker L156-164 · ActorTimelineMarker L166-191 · friendlyReviewState L193-196 · ReviewStateBadge L198-202 · AddToChatButton L204-233 · OpenOnHost L235-238 · OpenOnHostButton L240-253 · ConversationCard L255-408 · uniqueConversationActors L410-417 · Disclosure L419-422 · ConversationGroup L424-523 · ReviewThreadEvent L525-672 · CommitEvent L674-718 · LifecycleEvent L720-779 · staleReviewOutcomeLabel L781-793 · ReviewVerdictEvent L795-915 · PullRequestTimelineTab L920-1168
+- `PullRequestTimelineTab.tsx` (1171)
+  ReactionSurface L92-103 · TimelineBody L105-132 · ActorName L134-136 · TimelineMarker L138-155 · IconMarker L157-165 · ActorTimelineMarker L167-192 · friendlyReviewState L194-197 · ReviewStateBadge L199-203 · AddToChatButton L205-234 · OpenOnHost L236-239 · OpenOnHostButton L241-254 · ConversationCard L256-409 · uniqueConversationActors L411-418 · Disclosure L420-423 · ConversationGroup L425-524 · ReviewThreadEvent L526-673 · CommitEvent L675-719 · LifecycleEvent L721-780 · staleReviewOutcomeLabel L782-794 · ReviewVerdictEvent L796-916 · PullRequestTimelineTab L922-1170
 - `PullRequestTitleEditor.tsx` (152)
   PullRequestTitleEditor L24-151
 - `PullRequestsColumn.tsx` (313)
@@ -225,8 +225,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   parse L11-71
 - `GuideExcerpt.logic.ts` (38) — Other hunks shift old-side context; expand against an excerpt-matching old side.
   excerptLoader L10-37
-- `GuideExcerpt.tsx` (419)
-  ExcerptNoteMarker L47-50 · ExcerptCommenting L52-67 · ExcerptAnnotation L69-73 · CommentDraft L75-79 · ExcerptSlice L81 · excerptSlice L83-101 · GuideExcerpt L103-167 · ExcerptDiff L169-335 · previousPathOf L337-340 · commentDraftFor L342-350 · GuideCommentDraft L352-418
+- `GuideExcerpt.tsx` (418)
+  ExcerptNoteMarker L47-50 · ExcerptCommenting L52-67 · ExcerptAnnotation L69-73 · CommentDraft L75-79 · ExcerptSlice L81 · excerptSlice L83-100 · GuideExcerpt L102-166 · ExcerptDiff L168-334 · previousPathOf L336-339 · commentDraftFor L341-349 · GuideCommentDraft L351-417
 - `GuideFileDiff.tsx` (138)
   FileAnnotation L31-34 · GuideFileDiff L36-137
 - `GuideNotes.tsx` (65)

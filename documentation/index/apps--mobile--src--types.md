@@ -6,6 +6,7 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile/src/types/
+- `mobile-build-info.d.ts` (5) — The first 9 characters of the commit, or empty when the build could not read it.
 - `mobile-device-stream.d.ts` (5)
 - `mobile-preview-stream.d.ts` (5)
 - `mobile-third-party-licenses.d.ts` (5)

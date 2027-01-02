@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/server/src/relay/
 - `AgentAwarenessRelay.test.ts` (1361)
   shell L53-96 · waitingChild L100-121
-- `AgentAwarenessRelay.ts` (1280)
-  AgentAwarenessRelay L61-71 · eventThreadId L73-75 · shouldPublishAgentAwarenessEvent L77-144 · makeAgentAwarenessPublishWorker L146-161 · agentAwarenessPublishIdentity L163-178 · hasLivePublishedState L183-189 · resolveAgentActivityPublishingStartupState L191-202 · isHeartbeatPhase L206-208 · isWaitingPhase L210-214 · waitIdentity L215-217 · sanitizeRelayAgentActivityState L230-242 · relayEnvironmentClient L244-246 · deliveryStats L248-285 · describeThreadShellForAwareness L311-327 · WaitingChild L329-332 · SubagentWait L334-336 · resolveAgentAwarenessRelayPublishSnapshot L346-405 · snoozedCompletion L406-416 · terminalWorkSinceStart L418-423 · resolveAgentAwarenessRelayActiveThreadIds L425-453 · AgentAwarenessSource L455-463 · makeWithSource L464-1272 · make L1273-1277 · layer L1279
+- `AgentAwarenessRelay.ts` (1303)
+  AgentAwarenessRelay L61-71 · eventThreadId L73-75 · shouldPublishAgentAwarenessEvent L77-144 · makeAgentAwarenessPublishWorker L146-161 · agentAwarenessPublishIdentity L163-178 · hasLivePublishedState L184-190 · resolveAgentActivityPublishingStartupState L192-203 · isHeartbeatPhase L207-209 · isWaitingPhase L211-215 · waitIdentity L216-221 · sanitizeRelayAgentActivityState L234-246 · relayEnvironmentClient L248-250 · deliveryStats L252-289 · describeThreadShellForAwareness L315-331 · WaitingChild L333-336 · SubagentWait L338-340 · resolveAgentAwarenessRelayPublishSnapshot L350-409 · snoozedCompletion L410-420 · terminalWorkSinceStart L422-427 · resolveAgentAwarenessRelayActiveThreadIds L429-457 · AgentAwarenessSource L459-467 · makeWithSource L468-1295 · make L1296-1300 · layer L1302
 - `HeldHooksWaker.ts` (43)
   layer L22-42
 - `relayEnvironmentClient.ts` (16)

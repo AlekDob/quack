@@ -18,6 +18,6 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ServerLifecycle.story.ts` (1085)
   HostRef L33
 - `ServerUsage.story.ts` (342)
-- `ShellSync.story.ts` (1154)
+- `ShellSync.story.ts` (1310)
 - `ThreadSync.story.ts` (751)
-- `Vcs.story.ts` (442)
+- `Vcs.story.ts` (478)

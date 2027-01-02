@@ -6,18 +6,18 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-gitlab/src/server/
-- `GitLabCli.test.ts` (376)
-  processOutput L22-375
-- `GitLabCli.ts` (1004)
-  GitLabCliUnavailableError L53-64 · GitLabCliAuthenticationError L66-77 · GitLabCliRateLimitError L79-94 · GitLabMergeRequestNotFoundError L96-133 · GitLabCliTimeoutError L135-146 · GitLabCliCommandError L148-198 · GitLabMergeRequestListDecodeError L200-214 · GitLabMergeRequestDecodeError L216-231 · GitLabRepositoryDecodeError L233-253 · GitLabNamespaceDecodeError L255-270 · GitLabMergeRequestBodyReadError L272-288 · GitLabCliError L290-302 · GitLabCliError L303 · GitLabMergeRequestSummary L305-320 · GitLabRepositoryCloneUrls L322-326 · GitLabCli L328-394 · normalizeRepositoryCloneUrls L429-437 · stateArgs L439-452 · mergeRequestArgument L453-455 · normalizeHeadSelector L457-461 · sourceRefName L463-468 · toSummaryWithOptionalUpdatedAt L470-477 · parseRepositoryPath L479-493 · parseRepositoryLookup L495-515 · WITHOUT_ENVIRONMENT_TOKEN L546-548 · hasEnvironmentToken L550-551 · defaultHost L553-554 · hostOf L556-563 · make L564-1001 · layer L1003
+- `GitLabCli.test.ts` (419)
+  processOutput L23-418
+- `GitLabCli.ts` (1079)
+  GitLabCliUnavailableError L53-64 · GitLabCliAuthenticationError L66-77 · GitLabCliRateLimitError L79-94 · GitLabMergeRequestNotFoundError L96-133 · GitLabCliTimeoutError L135-146 · GitLabCliCommandError L148-198 · GitLabMergeRequestListDecodeError L200-214 · GitLabMergeRequestDecodeError L216-231 · GitLabRepositoryDecodeError L233-253 · GitLabNamespaceDecodeError L255-270 · GitLabMergeRequestBodyReadError L272-288 · GitLabCliError L290-302 · GitLabCliError L303 · GitLabMergeRequestSummary L305-320 · GitLabRepositoryCloneUrls L322-326 · GitLabCli L328-397 · normalizeRepositoryCloneUrls L432-440 · stateArgs L442-455 · mergeRequestArgument L456-458 · normalizeHeadSelector L460-464 · sourceRefName L466-471 · toSummaryWithOptionalUpdatedAt L473-480 · parseRepositoryPath L482-496 · parseRepositoryLookup L498-518 · WITHOUT_ENVIRONMENT_TOKEN L549-551 · hasEnvironmentToken L553-554 · defaultHost L556-557 · hostOf L559-564 · make L582-1076 · layer L1078
 - `GitLabCredentials.test.ts` (105) — A scripted glab: `config get <key> --host <host>` reads `config`, falling back to its `""` entry
   harness L15-36
 - `GitLabCredentials.ts` (113) — How long a token is reused before `glab` is asked again.
   GitLabCredentials L33-43 · make L44-110 · layer L112
-- `GitLabIssueTracker.test.ts` (539)
-  answer L27-149 · tracker L151-538
-- `GitLabIssueTracker.ts` (899) — GitLab's issue tracker over `glab api`. GitLab pages by offset, so every cursor is a page
-  projectPath L91-95 · parseNumber L96-100 · parsePage L101-109 · parseCommentsCursor L110-115 · commentsCursor L117-126 · splitPagedResponse L127-140 · query L142-144 · involvementParams L146-162 · reasonFor L164-175 · make L177-898
+- `GitLabIssueTracker.test.ts` (561)
+  answer L27-149 · tracker L151-560
+- `GitLabIssueTracker.ts` (914) — GitLab's issue tracker over `glab api`. Issue listings resume by row offset so a change
+  projectPath L91-95 · parseNumber L96-100 · issueOffset L101-110 · parseCommentsCursor L111-116 · commentsCursor L118-127 · splitPagedResponse L128-141 · query L143-145 · involvementParams L147-163 · reasonFor L165-176 · make L178-913
 - `GitLabPullRequestCli.test.ts` (2268)
   output L24-33 · mergeRequests L35-47 · diffPage L49-57 · notes L59-68 · mergeRequestJson L78-90 · sourceBranchJson L92-107 · argsOfCall L109-111 · callAt L113-117 · graphqlListPage L119-144 · graphqlRequestOf L146-2267
 - `GitLabPullRequestCli.ts` (3308)
@@ -39,8 +39,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ExecuteGit L11 · detect L13-53
 - `gitLabDiscovery.test.ts` (134)
 - `gitLabIssueJson.test.ts` (45)
-- `gitLabIssueJson.ts` (535) — Decoders for GitLab issues as `glab api` answers them. REST enums are decoded as plain strings
-  PAGE_SIZE L28 · DecodeFailure L128-129 · trimmed L131-134 · toActor L136-141 · toLabels L143-156 · ISSUE_STATES L162 · toSummary L164-180 · GitLabIssueList L182-186 · decodeIssueListJson L188-196 · GitLabIssueDetail L198-202 · decodeIssueDetailListJson L203-211 · decodeUserIdsJson L212-221 · decodeCreatedIssueJson L223-227 · toSystemEvent L235-271 · legacyNewTitle L272-294 · withMentionReference L301-327 · GitLabIssueNotes L329-335 · decodeIssueNotesJson L336-368 · decodeLabelEventsJson L370-391 · decodeStateEventsJson L392-403 · toPullRequestState L405-415 · decodeLinkedMergeRequestsJson L417-443 · decodeProjectLabelsJson L445-470 · decodeProjectMembersJson L471-482 · GitLabTemplateEntry L484-487 · decodeTemplateEntriesJson L489-502 · decodeTemplateJson L503-523 · ISSUE_AWARD_EMOJI_GRAPHQL_QUERY L524-534
+- `gitLabIssueJson.ts` (539) — Decoders for GitLab issues as `glab api` answers them. REST enums are decoded as plain strings
+  PAGE_SIZE L28 · DecodeFailure L128-129 · trimmed L131-134 · toActor L136-141 · toLabels L143-156 · ISSUE_STATES L162 · toSummary L164-180 · GitLabIssueList L182-186 · decodeIssueListJson L188-200 · GitLabIssueDetail L202-206 · decodeIssueDetailListJson L207-215 · decodeUserIdsJson L216-225 · decodeCreatedIssueJson L227-231 · toSystemEvent L239-275 · legacyNewTitle L276-298 · withMentionReference L305-331 · GitLabIssueNotes L333-339 · decodeIssueNotesJson L340-372 · decodeLabelEventsJson L374-395 · decodeStateEventsJson L396-407 · toPullRequestState L409-419 · decodeLinkedMergeRequestsJson L421-447 · decodeProjectLabelsJson L449-474 · decodeProjectMembersJson L475-486 · GitLabTemplateEntry L488-491 · decodeTemplateEntriesJson L493-506 · decodeTemplateJson L507-527 · ISSUE_AWARD_EMOJI_GRAPHQL_QUERY L528-538
 - `gitLabMediaFetch.test.ts` (122) — A GitLab that answers `respond`, with `token` as glab's stored login for gitlab.example.com.
   fetchWith L16-121
 - `gitLabMediaFetch.ts` (92)
@@ -54,8 +54,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## packages/source-control-gitlab/src/shared/
 - `definition.test.ts` (165)
-- `definition.ts` (153)
-  canonicalRepositoryKey L44-47 · repositoryKeyFromRemote L49-53 · withCanonicalKey L54-59 · webHost L61-63 · definition L65-152
+- `definition.ts` (154)
+  canonicalRepositoryKey L44-47 · repositoryKeyFromRemote L49-53 · withCanonicalKey L54-59 · webHost L61-63 · definition L65-153
 - `gitLabMedia.ts` (67) — GitLab writes uploads into a merge request as project-relative `/uploads/<secret>/<name>` links,
   GitLabUpload L12-19 · parseGitLabUpload L21-36 · gitLabUploadApiUrl L37-39 · fileName L41-50 · gitLabMediaUrl L52-62 · isGitLabProjectRelativePath L64-66
 - `icon.ts` (24)

@@ -15,8 +15,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   FabScrollContext L4-6 · useFabScroll L8-12 · FabTopContext L13 · FabSuppressionContext L15 · useSuppressAndroidHomeFab L17-24
 - `HomeRouteScreen.tsx` (317)
   HomeRouteScreen L62-316
-- `HomeScreen.tsx` (1240)
-  HomeScreenProps L150-209 · HomeListItem L212-215 · ListScrollTarget L218-221 · createListScrollAnchor L226-243 · HomeTopContentSpacer L245-247 · HomeScrollView L249-264 · renderHomeScrollView L266-269 · HomeScreen L271-1239
+- `HomeScreen.tsx` (1243)
+  HomeScreenProps L150-209 · HomeListItem L212-215 · ListScrollTarget L218-221 · createListScrollAnchor L226-243 · HomeTopContentSpacer L245-247 · HomeScrollView L249-264 · renderHomeScrollView L266-269 · HomeScreen L271-1242
 - `HostPressurePill.tsx` (398)
   OpenThread L42-45 · Strained L46-56 · HostPressurePill L63-148 · Details L150-188 · HideOption L189-202 · SingleMachineDetails L204-230 · MachinesDetails L231-275 · AgentRows L277-290 · HostPressureAgentRow L292-397
 - `RecentSearchList.tsx` (118)
@@ -64,14 +64,14 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `thread-selection.test.ts` (90)
 - `thread-selection.ts` (76) — Quack: the thread list's Mail-style Edit mode. `visible` is the list's rows, for Select All.
   ThreadSelection L7-10 · ThreadBulkAction L12 · threadSelectionKey L14-16 · toggleThreadSelection L18-22 · allThreadsSelected L24-31 · toggleAllThreads L32-41 · syncThreadSelection L42-49 · selectedThreads L51-55 · threadAllowsBulkAction L56-67 · planThreadBulkAction L69-75
-- `thread-swipe-actions.tsx` (1131)
-  ThreadSwipeAction L73-86 · ThreadSwipeSecondaryAction L88-92 · ThreadSwipeAccessibility L93-96 · swipeActionsWidth L98-100 · fullActionStackHeight L102-108 · closingMenu L110-123 · resolveSecondaryAction L125-157 · SwipeableScrollGateProvider L163-177 · useSwipeableScrollGate L178-277 · ThreadSwipeableProps L279-306 · ThreadSwipeable L310-722 · SwipeActionSlot L724-748 · SwipeActionButton L750-982 · ThreadSwipeActions L984-1086 · ThreadLeadingSwipeAction L1088-1130
+- `thread-swipe-actions.tsx` (1139)
+  ThreadSwipeAction L73-86 · ThreadSwipeSecondaryAction L88-92 · ThreadSwipeAccessibility L93-96 · swipeActionsWidth L98-100 · fullActionStackHeight L102-108 · closingMenu L110-123 · resolveSecondaryAction L125-157 · SwipeableScrollGateProvider L163-177 · useSwipeableScrollGate L178-277 · ThreadSwipeableProps L279-306 · ThreadSwipeable L310-725 · SwipeActionSlot L727-751 · SwipeActionButton L753-990 · ThreadSwipeActions L992-1094 · ThreadLeadingSwipeAction L1096-1138
 - `thread-undo-notice.ts` (71)
   ThreadUndoClaim L4-7 · UndoNotice L9-15 · notify L22-24 · readThreadUndoNotice L26-28 · dismissThreadUndoNotice L30-40 · showThreadUndoNotice L42-61 · useThreadUndoNotice L63-70
 - `threadArchive.ts` (9)
   threadCanArchive L6-8
-- `usePendingTaskListActions.ts` (125)
-  usePendingTaskListActions L21-124
+- `usePendingTaskListActions.ts` (166)
+  pendingTaskDelivery L32-42 · usePendingTaskListActions L44-165
 - `useThreadListActions.test.ts` (855)
   makeThread L213-222
 - `useThreadListActions.ts` (1816)

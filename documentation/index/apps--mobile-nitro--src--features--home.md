@@ -6,26 +6,26 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/home/
-- `HomeScreen.tsx` (1977)
-  ShelfKind L213 · Rows L223-268 · measureChatRows L327-391 · threadRowCellType L396-401 · sameListItem L452-463 · useThreadListSearchMatches L475-552 · observeInbox L553-558 · HiddenInboxObserver L567-573 · HiddenInboxThreads L575-590 · useConnectionStatus L598-617 · HomeScreen L619-626 · ChatsStartupTrace L628-640 · ChatsContent L642-1976
+- `HomeScreen.tsx` (1983)
+  ShelfKind L214 · Rows L224-269 · measureChatRows L328-392 · threadRowCellType L397-402 · sameListItem L453-464 · useThreadListSearchMatches L476-553 · observeInbox L554-559 · HiddenInboxObserver L568-574 · HiddenInboxThreads L576-591 · useConnectionStatus L599-618 · HomeScreen L620-627 · ChatsStartupTrace L629-641 · ChatsContent L643-1982
 - `HostPressurePill.tsx` (488)
   OpenThread L54-58 · Strained L60-67 · useNowMinuteMs L71-80 · HostPressurePill L90-263 · HideOption L265-274 · SingleMachineDetails L276-301 · MachinesDetails L303-349 · AgentRows L351-368 · HostPressureAgentRow L370-487
-- `PendingTaskRow.tsx` (309)
-  confirmDelete L33-74 · openPendingTask L76-111 · UnsentDivider L112-145 · PendingTaskRow L146-308
+- `PendingTaskRow.tsx` (323)
+  confirmDelete L38-88 · openPendingTask L90-125 · UnsentDivider L126-159 · PendingTaskRow L160-322
 - `ThreadArrangementSheet.tsx` (747)
   Section L72 · Destination L73 · Row L75-82 · Drag L84-91 · ArrangementRow L100-139 · DragHandle L141-209 · ThreadArrangementSheet L210-746
 - `ThreadGroupEditSheet.tsx` (161)
   ThreadGroupIcon L25-29 · ThreadGroupEditSheet L34-160
 - `ThreadListParts.tsx` (683)
   SHELF_MIN_HEIGHT L52-54 · ShelfHeader L55-94 · ThreadGroupHeader L138-416 · ProjectFolderHeader L418-511 · ProjectFolderMoreRow L513-547 · ShowMoreRow L548-587 · ListEmptyCard L588-613 · HomeEmptyState L614-682
-- `ThreadListRow.tsx` (2266)
-  ThreadRowTone L318-326 · buildThemeRowStyles L328-366 · themeRowStyles L370-379 · ThreadRowContext L380-416 · requestSearchMatchJump L417-422 · threadRowContextsEqual L424-431 · rowSnoozeMenu L446-470 · RowSnoozePresets L472 · StatusEntry L475-479 · preloadRowIcons L552-578 · StatusThread L580-583 · threadCardStatus L584-626 · Duration L628-648 · SearchMatchExcerpt L649-696 · RowMenuAction L698-704 · toMenuEntry L706-718 · filterMenu L720-722 · CardContext L724-739 · ThreadPrBadge L741-743 · ThreadCardLive L744-749 · ThreadCardProps L751-766 · threadCardProvider L768-787 · slimIssuesContent L792-813 · threadCardError L815-840 · threadCardLines L841-972 · renderStatusControl L974-1033 · defaultThreadCard L1034-1228 · ThreadGroupRail L1233-1261 · ThreadRowData L1263-1268 · threadRowsEqual L1270-1276 · +4 more
+- `ThreadListRow.tsx` (2273)
+  ThreadRowTone L319-327 · buildThemeRowStyles L329-367 · themeRowStyles L371-380 · ThreadRowContext L381-417 · requestSearchMatchJump L418-423 · threadRowContextsEqual L425-432 · rowSnoozeMenu L447-471 · RowSnoozePresets L473 · StatusEntry L476-480 · preloadRowIcons L553-579 · StatusThread L581-584 · threadCardStatus L585-627 · Duration L629-655 · SearchMatchExcerpt L656-703 · RowMenuAction L705-711 · toMenuEntry L713-725 · filterMenu L727-729 · CardContext L731-746 · ThreadPrBadge L748-750 · ThreadCardLive L751-756 · ThreadCardProps L758-773 · threadCardProvider L775-794 · slimIssuesContent L799-820 · threadCardError L822-847 · threadCardLines L848-979 · renderStatusControl L981-1040 · defaultThreadCard L1041-1235 · ThreadGroupRail L1240-1268 · ThreadRowData L1270-1275 · threadRowsEqual L1277-1283 · +4 more
 - `ThreadListSelectionBar.tsx` (483)
   ThreadListSelectionBar L24-482
 - `ThreadRowLines.tsx` (614)
   makeLineLayout L35-45 · lineLayout L47-55 · TITLE_TEXT_LAYOUT L67-68 · HISTORY_ICON_LAYOUT L85 · searchTitleParts L126-132 · HighlightedTitle L133-158 · ThreadRowPrDisplay L161-166 · ThreadRowItemContent L168-204 · isTextItem L206-215 · WorktreeIcon L216-238 · renderThreadRowToken L239-468 · ThreadRowLines L469-613
-- `ThreadSearchRecents.tsx` (70) — What an open, empty search shows instead of the thread list: recent searches, newest first.
-  ThreadSearchRecents L12-69
+- `ThreadSearchRecents.tsx` (77) — What an open, empty search shows instead of the thread list: recent searches, newest first.
+  ThreadSearchRecents L12-76
 - `agentThreadRowLayout.ts` (22) — Like the other clients, each agent set applies once; later edits in Settings win.
   installAgentThreadRowLayout L8-21
 - `hostPressureAgentUsage.ts` (25) — Memory or cores, whichever the server ranked agents by.

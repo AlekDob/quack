@@ -24,12 +24,12 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Trust boundaries L10-23 · Mint key rotation L25-34 · Link lifetime L36-49
 - `07_server-updates.md` (27) — Server updates
   Commit and rollback L9-20 · Interrupted work L22-26
-- `08_product-analytics.md` (53) — Product analytics
-  Consent L6-27 · Data boundaries L29-52
+- `08_product-analytics.md` (55) — Product analytics
+  Consent L6-27 · Data boundaries L29-54
 - `09_connection-runtime.md` (30) — Connection runtime
   Replay and retention L19-29
-- `10_web-ui.md` (132) — Web UI
-  Primitives L3-9 · Styles L11-15 · Text direction L17-41 · Composition L43-51 · Handlers in large components L53-67 · Thread pop-out windows L69-118 · React Compiler L120-131
+- `10_web-ui.md` (135) — Web UI
+  Primitives L3-9 · Styles L11-15 · Text direction L17-41 · Composition L43-51 · Handlers in large components L53-67 · Thread pop-out windows L69-121 · React Compiler L123-134
 - `11_mobile-layout.md` (27) — Mobile
   Layout and navigation L3-19 · Development L21-26
 - `14_i18n.md` (20) — Translating the UI
@@ -75,16 +75,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Open a device L5-12 · Host prerequisites L14-24 · Agents and devices L26-30 · Remote connections L32-34 · SSH device hosts L36-44 · Simlock hosts L46-52 · Enrolled phones and tablets L54-60 · Device tool updates L62-64
 - `diagnostics.md` (50) — Maintenance, power, and diagnostics
   Background activity and power L3-11 · Diagnostics view L13-22 · Inspect local trace files (`t3 trace`) L24-34 · Triage an issue L36-49
-- `faq.md` (26) — FAQ
-  What do I pay for? L3-5 · Can I add a bunch of accounts for one provider? L7-9 · Can I use local models or an API key? L11-13 · Where does my code go? L15-17 · Why is my provider missing? L19-21 · Open source licenses L23-25
+- `faq.md` (28) — FAQ
+  What do I pay for? L3-5 · Can I add a bunch of accounts for one provider? L7-11 · Can I use local models or an API key? L13-15 · Where does my code go? L17-19 · Why is my provider missing? L21-23 · Open source licenses L25-27
 - `home-screen-widgets.md` (33) — Home Screen widgets
   Add a widget L7-15 · Buttons, checklists, and counters L17-24 · Keep it up to date L26-28 · Remove a widget L30-32
 - `html-renders.md` (21) — Visual replies and MCP apps
   Visual replies (HTML renders) L5-12 · MCP apps L14-20
 - `install.md` (96) — Install T3 Code
   Command line L5-21 · Intel Macs L23-31 · Desktop app L33-50 · The `t3` command L52-56 · Windows Subsystem for Linux L58-60 · Mobile app L62-67 · Providers L69-85 · Provider check timeouts L87-89 · Import projects and conversations L91-95
-- `keybindings.md` (68) — Keybindings
-  Keyboard focus L9-15 · Hardware keyboards on iPad and Android L17-22 · Edit the configuration file L24-35 · Rule shape and key syntax L37-41 · When conditions L43-53 · Precedence L55-57 · Reserved and platform shortcuts L59-63 · Desktop quit shortcut L65-67
+- `keybindings.md` (70) — Keybindings
+  Keyboard focus L9-17 · Hardware keyboards on iPad and Android L19-24 · Edit the configuration file L26-37 · Rule shape and key syntax L39-43 · When conditions L45-55 · Precedence L57-59 · Reserved and platform shortcuts L61-65 · Desktop quit shortcut L67-69
 - `managed-policy.md` (164) — Managed policy
   Roll out a policy L5-11 · Write a policy L13-32 · Where the policy goes L34-46 · Host the policy remotely L48-73 · Check what the server loaded L75-79 · Settings L81-94 · Limits L96-123 · Permission modes L125-129 · Clients and T3 Connect L131-136 · Other capabilities L138-146 · Providers L148-151 · Updates L153-157 · What a policy does not cover L159-163
 - `multi-repo-projects.md` (92) — Projects with several repositories

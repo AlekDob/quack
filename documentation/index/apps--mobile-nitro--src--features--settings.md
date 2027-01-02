@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/mobile-nitro/src/features/settings/
-- `AboutScreens.tsx` (718)
-  AboutScreen L38-139 · useCacheSizes L140-165 · ClientStorageScreen L167-239 · LicensesScreen L241-315 · LicenseDetailScreen L317-375 · isLegalDocumentUrl L387-397 · LegalScreen L398-497 · appIdentity L499-506 · CrashRow L508-535 · DiagnosticsScreen L536-717
+- `AboutScreens.tsx` (734)
+  AboutScreen L39-155 · useCacheSizes L156-181 · ClientStorageScreen L183-255 · LicensesScreen L257-331 · LicenseDetailScreen L333-391 · isLegalDocumentUrl L403-413 · LegalScreen L414-513 · appIdentity L515-522 · CrashRow L524-551 · DiagnosticsScreen L552-733
 - `AccessClientScreen.tsx` (221)
   AccessClientScreen L46-87 · Client L89-220
 - `AccessScreen.tsx` (271)
@@ -118,8 +118,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProvidersScreen L87-207 · ProviderAccountIcon L214-226 · ProviderAccount L228-794 · ProviderSignInKeySection L795-809 · InstallProgress L811-828 · ProviderAccountSummary L829-891
 - `PullRequestRoutingScreen.tsx` (90)
   PullRequestRoutingScreen L26-89
-- `ScheduledTaskPickers.tsx` (377)
-  useScheduledTaskThread L50-70 · useScheduledTaskDestinationLabel L72-80 · branchBadge L82-100 · useScheduledTaskBranches L102-150 · MoreRow L152-159 · MissingDraft L161-168 · ScheduledTaskBranchScreen L170-297 · ScheduledTaskThreadScreen L302-376
+- `ScheduledTaskPickers.tsx` (399)
+  useScheduledTaskThread L51-71 · useScheduledTaskDestinationLabel L73-81 · branchBadge L83-101 · useScheduledTaskBranches L103-160 · MoreRow L162-169 · MissingDraft L171-178 · ScheduledTaskBranchScreen L180-319 · ScheduledTaskThreadScreen L324-398
 - `ScheduledTasksScreen.tsx` (1583)
   Navigation L114 · alertFailure L126-130 · ScheduledTasksScreen L132-153 · taskSummary L155-169 · EnvironmentTasks L171-301 · EnvironmentTaskTemplates L302-352 · ScheduledTaskScreen L354-394 · FormField L395-419 · Caption L421-433 · defaultProjectForEnvironment L435-445 · newTaskDraft L446-462 · ScheduledTaskEditor L464-1381 · WebhookScheduleDetails L1383-1469 · Hairline L1470-1473 · WebhookFilterRows L1475-1582
 - `ScopedSettingChoice.tsx` (91) — One value picked for every environment in scope, "Mixed" while they differ.
@@ -213,10 +213,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   ProviderEditor L10-19 · readProviderEditor L25-28 · holdProviderDraft L31-37 · readHeldProviderDraft L39-42 · dropHeldProviderDraft L44-49 · ProviderEditorScope L51-62
 - `providers.ts` (37)
   acpAgentSearchAtom L20-22 · useProviderAccounts L23-36
-- `scheduledTaskDraft.test.ts` (304)
-  editorSession L52-303
-- `scheduledTaskDraft.ts` (234)
-  ScheduledTaskWorkspace L21 · ScheduledTaskDraft L23-41 · ScheduledTaskEditorSession L43-49 · scheduledTaskEditorAtom L51-53 · setScheduledTaskEditorSession L55-57 · updateScheduledTaskEditorDraft L59-68 · readScheduledTaskEditorSession L70-74 · withImplicitFastModeSelection L75-89 · resolveWorktreeBranchLabel L91-101 · draftSignature L103-134 · hasScheduledTaskDraftChanges L136-143 · unbindDraftFromThread L144-153 · workspaceDraft L155-164 · changeDraftProject L165-181 · createDraft L183-206 · editDraft L208-227 · rebaseScheduledTaskEditorSession L228-233
+- `scheduledTaskDraft.test.ts` (323)
+  editorSession L52-322
+- `scheduledTaskDraft.ts` (236)
+  ScheduledTaskWorkspace L21 · ScheduledTaskDraft L23-41 · ScheduledTaskEditorSession L43-51 · scheduledTaskEditorAtom L53-55 · setScheduledTaskEditorSession L57-59 · updateScheduledTaskEditorDraft L61-70 · readScheduledTaskEditorSession L72-76 · withImplicitFastModeSelection L77-91 · resolveWorktreeBranchLabel L93-103 · draftSignature L105-136 · hasScheduledTaskDraftChanges L138-145 · unbindDraftFromThread L146-155 · workspaceDraft L157-166 · changeDraftProject L167-183 · createDraft L185-208 · editDraft L210-229 · rebaseScheduledTaskEditorSession L230-235
 - `scheduledTaskForm.test.ts` (129)
 - `scheduledTaskForm.ts` (350)
   ScheduleDraft L25-37 · DEFAULT_SCHEDULE L39-52 · scheduleDraftForTask L54-86 · parseIntervalMinutes L88-92 · scheduleFromDraft L93-166 · DAYS L167 · isWeekdays L169-172 · repeatLabel L174-187 · toggleWeekday L189-195 · formatTime L196-204 · formatRunAtDate L206-208 · formatRunAtTime L210-212 · describeSchedule L214-237 · formatScheduledTaskInterval L282-294 · localCalendarDay L296-299 · formatNextScheduledTaskRun L311-349

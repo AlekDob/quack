@@ -10,10 +10,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   candidate L71-107 · importId L115-119
 - `AgentSessionImporter.ts` (702)
   ImportOutcome L50 · ImportSkipReason L51-53 · AgentSessionUnresumableSessionError L55-65 · AgentSessionThreadProjectConflictError L67-78 · AgentSessionThreadModifiedError L80-87 · NativeHistoryUnsupportedError L89-99 · isNativeHistoryPending L107-112 · dateTime L114-116 · historyTruncatedEvent L140-170 · AgentSessionImporterShape L694 · AgentSessionImporter L696-699 · layer L701
-- `AgentSessionJson.test.ts` (81)
-  read L5-80
-- `AgentSessionJson.ts` (208)
-  JsonPath L8 · createTranscriptJsonSelector L10-42 · TranscriptJsonLimitError L44-47 · createTranscriptJsonReader L49-207
+- `AgentSessionJson.test.ts` (101)
+  read L5-100
+- `AgentSessionJson.ts` (260)
+  JsonPath L8 · createTranscriptJsonSelector L10-42 · TranscriptJsonLimitError L44-47 · skipStringContent L54-82 · createTranscriptJsonReader L84-259
 - `AgentSessionScanner.test.ts` (2776) — oxlint-disable effecttsgo/node-builtin-import -- FIFO gates must be released with a synchronous
   ScannerTestInput L34-45
 - `AgentSessionScanner.ts` (2976)
@@ -50,8 +50,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Unresolved L43 · RepositoryIdentityUnavailableError L49-59 · RepositoryIdentityResolverOptions L61-66 · RepositoryIdentityResolver L68-78 · isLocalRemoteUrl L79-89 · isInsteadOfShorthand L90-95 · parseConfiguredRemoteUrls L102-116 · parseRemoteFetchUrls L118-152 · pickMarkedRemote L153-178 · pickPrimaryRemote L180-197 · repositoryPathOf L199-215 · buildRepositoryOrigin L260-270 · buildRepositoryIdentity L272-302 · RepositoryIdentityCacheKey L304-307 · make L507-645 · layer L647-649
 - `T3ProjectFileLoader.ts` (102)
   T3ProjectFileLoadError L16-28 · T3ProjectFileLoader L30-41 · make L54-99 · layer L101
-- `ThreadWorkspaceService.ts` (421)
-  ThreadWorkspaceError L28-41 · ThreadWorkspaceService L54-72 · layer L420
+- `ThreadWorkspaceService.ts` (442)
+  ThreadWorkspaceError L28-41 · ThreadWorkspaceService L54-72 · layer L441
 - `WorktreeSetupTracker.test.ts` (118)
 - `WorktreeSetupTracker.ts` (461)
   WorkspaceRetryStopped L28-31 · WorktreeSetupTracker L33-93 · clampText L97-100 · TrackedSetup L108-111 · make L113-458 · layer L460

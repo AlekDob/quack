@@ -15,10 +15,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `EnvironmentAuthPolicy.test.ts` (71)
 - `EnvironmentAuthPolicy.ts` (65)
   EnvironmentAuthPolicy L14-21 · resolveServerAuthPolicy L22-29 · make L30-62 · layer L64
-- `McpOAuth.test.ts` (966)
+- `McpOAuth.test.ts` (967)
   AuthTestApi L37-39 · Handler L100
-- `McpOAuth.ts` (681)
-  McpOAuthUrls L73-76 · requestUrls L78-84 · protectedResourceMetadata L86-94 · authorizationServerMetadata L96-110 · redirectMatches L127-137 · McpOAuthClient L161-166 · McpOAuthPageError L168-175 · McpOAuthRedirectError L177-185 · AuthorizationRequest L187-194 · PendingCode L196-206 · ApprovalDecision L208 · McpOAuth L210-245 · redirectForError L260-266 · layer L624 · layerMcpClientAuthenticator L626-680
+- `McpOAuth.ts` (682)
+  McpOAuthUrls L73-76 · requestUrls L78-84 · protectedResourceMetadata L86-94 · authorizationServerMetadata L96-110 · redirectMatches L127-137 · McpOAuthClient L161-166 · McpOAuthPageError L168-175 · McpOAuthRedirectError L177-185 · AuthorizationRequest L187-194 · PendingCode L196-206 · ApprovalDecision L208 · McpOAuth L210-245 · redirectForError L260-266 · layer L624 · layerMcpClientAuthenticator L626-681
 - `PairingGrantStore.test.ts` (243)
 - `PairingGrantStore.ts` (870)
   BootstrapGrant L37-44 · UnknownBootstrapCredentialError L46-53 · ExpiredBootstrapCredentialError L55-62 · BootstrapCredentialProofKeyMismatchError L64-71 · UnavailableBootstrapCredentialError L73-80 · BootstrapCredentialScopeNotGrantedError L82-91 · BootstrapCredentialConnectApprovalPendingError L92-101 · BootstrapCredentialInvalidError L103-109 · BootstrapCredentialInvalidError L110 · ActivePairingLinksLoadError L112-121 · PairingLinkRevokeError L123-133 · PairingCredentialIssueError L135-147 · PairingCredentialRandomGenerationError L149-159 · BootstrapCredentialConsumeError L161-170 · BootstrapCredentialConsumeAvailableError L172-181 · ConnectDevicesError L183-193 · BootstrapCredentialLookupError L195-204 · BootstrapCredentialInternalError L206-215 · BootstrapCredentialInternalError L216 · isBootstrapCredentialInternalError L217 · BootstrapCredentialError L219-223 · BootstrapCredentialError L224 · IssuedBootstrapCredential L226-232 · BootstrapCredentialChange L234-245 · PairingGrantStore L247-309 · StoredBootstrapGrant L311-313 · ConsumeResult L315-324 · layer L866-869

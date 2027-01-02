@@ -6,8 +6,8 @@ Find what you need here, then Read only that range (offset = start line, limit =
 Ranges come from the last refresh: if a symbol moved, Grep for it.
 
 ## apps/server/src/git/
-- `GitManager.test.ts` (6505) — large file, probably generated
-- `GitManager.ts` (5364)
+- `GitManager.test.ts` (6542) — large file, probably generated
+- `GitManager.ts` (5365)
   GitActionProgressReporter L113-115 · GitRunStackedActionOptions L117-123 · GitLocalStatusOptions L125-128 · GitRemoteStatusOptions L130-134 · GitBranchPullRequest L136-142 · SourceControlTextGenerationSettings L144-150 · GitPushHooksUnapprovedError L151-165 · GitPullRequestNotOpenedError L166-185 · GitCreatePullRequestResult L189-204 · GitManager L206-333 · prLookupFailureTtl L358-362 · StripProgressContext L363 · GitActionProgressPayload L364 · GitActionProgressEmitter L365 · isNotGitRepositoryError L367-369 · RememberedPrLookupValue L371-377 · SharedPrLookupGitReads L378-386 · parseRemoteNames L393-400 · configuredFetchUrl L401-404 · OpenPrInfo L413-419 · PullRequestInfo L421-428 · ResolvedPullRequest L435-442 · PullRequestHeadRemoteInfo L444-448 · BranchHeadContext L450-461 · pullRequestRepositoryKey L463-468 · resolveHeadRepositoryNameWithOwner L469-473 · isPullRequestWorktreeLocalBranchName L474-476 · resolvePullRequestWorktreeLocalBranchName L484-512 · parseRepositoryNameWithOwnerFromRemoteUrl L514-527 · parseRepositoryOwnerLogin L529-539 · +29 more
 - `GitWorkflowService.test.ts` (191)
 - `GitWorkflowService.ts` (711)

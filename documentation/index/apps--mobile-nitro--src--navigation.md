@@ -11,10 +11,10 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `appLinks.test.ts` (268)
 - `appLinks.ts` (432) — Where a link opens. apps/mobile's paths (Stack.tsx), mapped onto Nitro's tabs: threads and
   AppLink L10-86 · SettingsLinkScreen L88-165 · decode L219-226 · decodePathSegments L228-237 · withHost L239-246 · parseAppLink L247-431
-- `createSheetSplitNavigator.tsx` (845)
-  SheetSplitNavigationOptions L74-81 · NavigatorProps L83-104 · Builder L106-114 · Route L115 · isInspector L117-119 · inspectorConfigSignature L121-133 · createInspectorStore L134-175 · SheetSplitNavigator L176-792 · SingleScreenStack L793-828 · SheetSplitTypeBag L830-840 · createSheetSplitNavigator L842-844
-- `createSheetStackNavigator.tsx` (142)
-  Presentation L26 · SheetStackNavigationOptions L28-34 · ModalHostProps L36-48 · isPresentedOptions L66-69 · GroupStack L70-93 · PresentedGroup L95-121 · createSizeStore L123-137 · useViewControllerSize L138-141
+- `createSheetSplitNavigator.tsx` (855)
+  SheetSplitNavigationOptions L74-81 · NavigatorProps L83-104 · Builder L106-114 · Route L115 · isInspector L117-119 · inspectorConfigSignature L121-133 · createInspectorStore L134-175 · SheetSplitNavigator L176-802 · SingleScreenStack L803-838 · SheetSplitTypeBag L840-850 · createSheetSplitNavigator L852-854
+- `createSheetStackNavigator.tsx` (147)
+  Presentation L26-31 · SheetStackNavigationOptions L33-39 · ModalHostProps L41-53 · isPresentedOptions L71-74 · GroupStack L75-98 · PresentedGroup L100-126 · createSizeStore L128-142 · useViewControllerSize L143-146
 - `detailScreens.tsx` (406)
   StandaloneWorkflowsScreen L65-67 · detailScreens L71-405
 - `navigationTabs.test.ts` (53)

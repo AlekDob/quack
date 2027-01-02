@@ -11,16 +11,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ArtifactTemplateCard.tsx` (92) — apps/mobile's ARTIFACT_TEMPLATE_SYMBOL_BY_KIND.
   ArtifactTemplateCard L45-88 · renderArtifactTemplate L89-91
 - `AssistantCitationSheet.test.ts` (45)
-- `AssistantCitationSheet.tsx` (619)
-  contextBefore L47-54 · contextAfter L56-62 · CitationSheetTarget L64-83 · presentCitationSheet L91-114 · dismissCitationSheet L116-122 · openAssistantCitationSheet L123-137 · goToCitedMessage L138-154 · openQuoteAssistantMessageSheet L155-164 · FileQuoteLine L166-206 · FileQuoteCard L208-257 · CitationSheetHost L259-315 · ActionRow L317-343 · AssistantCitationSheetContent L345-478 · CitationSource L480 · passageCitation L482-511 · citeSelection L513-521 · QuoteAssistantMessageContent L523-618
-- `AttachmentStrip.tsx` (507)
-  AttachButton L52-98 · localImageLoader L100-109 · RemoveButton L111-135 · VoiceMessage L140-170 · FileTile L172-201 · UploadBadge L202-246 · DraftTile L248-294 · QueuedTile L295-328 · tileLayout L330-336 · AttachmentStrip L337-384 · CompactUploadBadge L389-421 · CompactAttachments L422-506
+- `AssistantCitationSheet.tsx` (624)
+  contextBefore L47-54 · contextAfter L56-62 · CitationSheetTarget L64-83 · presentCitationSheet L91-114 · dismissCitationSheet L116-122 · openAssistantCitationSheet L123-137 · goToCitedMessage L138-154 · openQuoteAssistantMessageSheet L155-164 · FileQuoteLine L166-211 · FileQuoteCard L213-262 · CitationSheetHost L264-320 · ActionRow L322-348 · AssistantCitationSheetContent L350-483 · CitationSource L485 · passageCitation L487-516 · citeSelection L518-526 · QuoteAssistantMessageContent L528-623
+- `AttachmentStrip.tsx` (510)
+  AttachButton L52-98 · localImageLoader L100-109 · RemoveButton L111-135 · VoiceMessage L140-170 · FileTile L172-201 · UploadBadge L202-246 · DraftTile L248-294 · QueuedTile L295-328 · tileLayout L330-336 · AttachmentStrip L337-387 · CompactUploadBadge L392-424 · CompactAttachments L425-509
 - `ChildThreadApprovals.tsx` (61)
   ChildApproval L14-36 · ChildThreadApprovals L37-60
 - `CompactBeforeSend.tsx` (126)
   Thread L20-24 · CompactionInputs L26-31 · tokensFor L33-56 · useCompactBeforeSend L57-88 · CompactBeforeSendControl L89-125
-- `Composer.tsx` (2346)
-  Selection L246 · triggerAt L248-256 · RoundButton L258-361 · SendButton L362-403 · ComposerSurface L404-436 · DictationLevelPill L450-495 · ComposerNotice L496-538 · ModelChip L540-599 · writeDraft L616-620 · hasQueuedDictationSend L622-624 · useComposerQuoteLocked L626-631 · queueComposerDraft L632-647 · insertComposerCitation L648-661 · appendComposerTemplate L662-692 · Composer L693-2345
+- `Composer.tsx` (2345)
+  Selection L246 · triggerAt L248-256 · RoundButton L258-361 · SendButton L362-403 · ComposerSurface L404-436 · DictationLevelPill L450-495 · ComposerNotice L496-538 · ModelChip L540-599 · writeDraft L616-620 · hasQueuedDictationSend L622-624 · useComposerQuoteLocked L626-631 · queueComposerDraft L632-647 · insertComposerCitation L648-661 · appendComposerTemplate L662-692 · Composer L693-2344
 - `ComposerCommandMenu.tsx` (1273)
   CommandItem L134-202 · ComposerMenuEdit L203-208 · ComposerMenuSettle L209-210 · ComposerSkillExpand L211 · scoreSlashSkillQuery L230-278 · skillItem L280-288 · LocalCommands L290 · slashItems L299-389 · skillItems L390-462 · modelItems L463-496 · replacementFor L498-519 · usePathSearch L520-571 · usePullRequestSearch L572-660 · ItemIcon L671-695 · groupLabel L697-714 · Row L716-784 · MenuRows L786-792 · MenuRow L796-805 · VirtualizedRows L812-837 · MenuPopover L839-1138 · useComposerWorkspace L1145-1167 · ComposerCommandMenu L1168-1272
 - `ComposerFeedback.tsx` (79) — apps/mobile's ComposerFeedback: a card per Codex `/feedback` upload above the composer.
@@ -53,18 +53,18 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   Navigation L137 · threadFilePaths L153-187 · MessageReply L189-196 · findReplyFile L197-263 · startReplyFileLookup L264-278 · threadWorkspaceRoot L280-288 · environmentHomeDirectory L290-292 · linkedThreadRef L294-305 · openThreadLink L306-421 · readEnvironmentAppOrigins L422-432 · openMessageLink L433-517 · useThreadLinkPress L518-530 · menuItemLabel L547-569 · fileLinkPaths L570-587 · latestTurnChangingLinkedFile L588-601 · threadLinkMenusJson L602-645 · runLinkMenuAction L647-766 · useThreadWorkspaceRoot L768-776 · openImageInPreview L778-814 · InlineImageAssetResolver L815-829 · InlineAssetEntry L831-840 · InlineResolvedMarkdown L841-908 · MessageMarkdownProps L910-926 · MessageMarkdownWithWorkspaceRoot L934-948 · MessageMarkdown L949-958 · LiveLinkMarkdown L960-979 · ImageCaption L1265-1280 · ImageUnavailableBox L1282-1307 · MessageImage L1308-1409 · EnvironmentVideoEmbed L1411-1430 · +4 more
 - `NativeChildWorkSheet.tsx` (129)
   NativeChildWorkSheet L24-76 · NativeChild L78-128
-- `ProviderSubagentBar.tsx` (110)
-  ProviderSubagentBar L24-109
-- `QueueSheet.tsx` (486)
-  QueueTarget L72 · QueueAction L74 · QueuedAutomationSender L78-102 · queuedDisplayText L103-111 · QueueContent L113-118 · ThreadQueue L119-427 · openQueueSheet L434-455 · QueuedPill L456-485
+- `ProviderSubagentBar.tsx` (113)
+  ProviderSubagentBar L25-112
+- `QueueSheet.tsx` (492)
+  QueueTarget L72 · QueueAction L74 · QueuedAutomationSender L78-102 · queuedDisplayText L103-111 · QueueContent L113-118 · ThreadQueue L119-433 · openQueueSheet L440-461 · QueuedPill L462-491
 - `ReadOnlyComposerBar.tsx` (34) — apps/mobile's ReadOnlyComposerBar: stands where the composer would for a thread that takes no
   ReadOnlyComposerBar L10-33
 - `RequestCards.tsx` (704)
   Card L62-72 · Eyebrow L74-83 · RequestOutcome L84-110 · CopyLinkMenu L118-138 · RequestTitle L140-171 · RequestError L173-180 · RequestNote L182-191 · RequestField L192-220 · PendingApprovalCard L221-340 · ApprovalTextScroll L342-357 · StopOverlay L359-374 · PendingUserInputCard L375-630 · QuestionLayout L641-688 · ScreenBoundCard L689-703
-- `SubagentMeta.tsx` (411)
-  MetaSubagent L36-41 · toneColor L59-72 · SubagentStatusDot L73-90 · MetaText L91-110 · MetaSeparator L112-114 · ElapsedTiming L116-118 · MetaElapsed L119-127 · SettledMetaElapsed L129-138 · LiveMetaElapsed L140-157 · normalizeServerProviders L159-174 · SubagentProviderLookup L176-186 · buildSubagentProviderLookup L187-202 · resolveSubagentProviderFromLookup L204-220 · useSubagentProvider L221-237 · SubagentProvider L239 · SubagentProviderMark L241-264 · SubagentProviderSegment L265-277 · HoistedSubagentMetadataContext L279-286 · SubagentMetadataSegments L287-318 · RemoteSubagentMetadataSegments L320-332 · SubscribedSubagentMetadataSegments L334-362 · ResolvedSubagentMetadataSegments L364-410
-- `ThreadAgentsScreen.tsx` (771)
-  Subagent L79 · selectHasRunningSubagents L94-96 · useMountThreadFamily L98-104 · useThreadHasSubagents L106-142 · useThreadTurnSubagents L143-165 · useLinkedThreadReach L166-196 · AgentNode L200-203 · AgentSection L205-214 · nestAgentRows L215-227 · agentSections L228-250 · AgentTreeContext L252-260 · AgentSubtree L262-285 · AgentBranches L287-310 · AgentRow L312-323 · StoppableAgentRow L325-342 · AgentRowBody L344-446 · ThreadAgentsInspectorProps L447-450 · ThreadAgentsScreen L452-673 · ThreadStatusPills L674-718 · ThreadInlineWorkflowCards L719-770
+- `SubagentMeta.tsx` (414)
+  MetaSubagent L37-42 · toneColor L60-73 · SubagentStatusDot L74-91 · MetaText L92-113 · MetaSeparator L115-117 · ElapsedTiming L119-121 · MetaElapsed L122-130 · SettledMetaElapsed L132-141 · LiveMetaElapsed L143-160 · normalizeServerProviders L162-177 · SubagentProviderLookup L179-189 · buildSubagentProviderLookup L190-205 · resolveSubagentProviderFromLookup L207-223 · useSubagentProvider L224-240 · SubagentProvider L242 · SubagentProviderMark L244-267 · SubagentProviderSegment L268-280 · HoistedSubagentMetadataContext L282-289 · SubagentMetadataSegments L290-321 · RemoteSubagentMetadataSegments L323-335 · SubscribedSubagentMetadataSegments L337-365 · ResolvedSubagentMetadataSegments L367-413
+- `ThreadAgentsScreen.tsx` (637)
+  Subagent L66 · selectHasRunningSubagents L81-83 · useMountThreadFamily L85-91 · useThreadHasSubagents L93-131 · useLinkedThreadReach L132-162 · AgentNode L166-169 · AgentSection L171-180 · nestAgentRows L181-193 · agentSections L194-216 · AgentTreeContext L218-226 · AgentSubtree L228-251 · AgentBranches L253-276 · AgentRow L278-289 · StoppableAgentRow L291-308 · AgentRowBody L310-412 · ThreadAgentsInspectorProps L413-416 · ThreadAgentsScreen L418-636
 - `ThreadBackgroundWorkScreen.tsx` (848)
   usePendingBackgroundWork L91-99 · backgroundWorkSections L100-151 · Sections L153-158 · commandOutputTail L159-170 · LiveElapsed L171-184 · Elapsed L186-203 · SectionTitle L205-218 · AgentRow L220-277 · CommandOutput L278-321 · WorkRow L323-418 · WatchedPullRequests L483-548 · ThreadBackgroundWorkScreen L549-699 · BackgroundWorkLines L700-773 · BackgroundWorkLine L775-847
 - `ThreadGuestShareBar.tsx` (245)
@@ -84,23 +84,23 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `ThreadPullRequestsScreen.tsx` (370)
   report L60-65 · LinkedPullRequestRow L67-136 · ThreadPullRequestsScreen L137-369
 - `ThreadScreen.tsx` (2337)
-  EntryCellType L255 · JumpAnchor L257-263 · entryCellType L265-284 · Rows L286-292 · acquireThreadFeedCache L360-374 · pendingMessageEntry L384-416 · expandedIdsForEntry L418-434 · toggled L436-441 · ThreadInspectorMode L443-451 · ThreadInspectorPreviewProps L453-462 · useSyncingMessages L463-485 · ThreadScreen L487-1542 · ThreadTimelinePaneProps L1544-1566 · ThreadPlaceholder L2294-2336
+  EntryCellType L253 · JumpAnchor L255-261 · entryCellType L263-282 · Rows L284-290 · acquireThreadFeedCache L358-372 · pendingMessageEntry L382-414 · expandedIdsForEntry L416-432 · toggled L434-439 · ThreadInspectorMode L441-449 · ThreadInspectorPreviewProps L451-460 · useSyncingMessages L461-483 · ThreadScreen L485-1527 · ThreadTimelinePaneProps L1529-1544 · ThreadPlaceholder L2294-2336
 - `ThreadSideChatsRow.tsx` (142)
   ThreadSideChatsRow L20-141
-- `ThreadWorkflowGroup.tsx` (301)
-  ThreadWorkflowGroup L55-207 · WorkflowMemberRow L209-300
-- `ThreadWorkspaceSheet.tsx` (295)
-  MissingWorkspaceCard L40-110 · ThreadWorkspaceSheet L111-294
-- `Timeline.tsx` (2372)
-  TimelineActions L153-170 · TimelineContext L172 · useActions L174-183 · useCiteSelection L184-192 · TimelineRow L193-211 · shortDateTimeFormat L213-223 · formatMessageTime L224-228 · summarySymbol L258-296 · TimelineThemeStyles L439-444 · getTimelineThemeStyles L446-460 · CopyButton L461-500 · automationRowId L502-504 · isAutomationMessage L506-514 · UserMessageBubbleContent L516-629 · DeliveryBadge L630-671 · Chevron L1072-1091 · ShimmerWorkContent L1222-1266 · detailTarget L1354-1365 · tail L1368-1373 · DetailText L1375-1391 · DetailResult L1393-1395 · FetchedWorkRowDetail L1396-1402 · WorkRowDetail L1403-1532 · CommandOutputNotice L1534-1553 · ErrorRow L1555-1614 · useOpenAgentThread L1615-1634 · ThreadReadLink L1635-1649 · ProposedPlan L1889-1988 · AgentMark L1990-2000 · Subagents L2002-2070 · +10 more
+- `ThreadWorkflowGroup.tsx` (304)
+  ThreadWorkflowGroup L55-210 · WorkflowMemberRow L212-303
+- `ThreadWorkspaceSheet.tsx` (293)
+  MissingWorkspaceCard L40-108 · ThreadWorkspaceSheet L109-292
+- `Timeline.tsx` (2408)
+  TimelineActions L157-174 · TimelineContext L176 · useActions L178-187 · useCiteSelection L188-196 · TimelineRow L197-215 · shortDateTimeFormat L217-227 · formatMessageTime L228-232 · summarySymbol L262-300 · TimelineThemeStyles L445-450 · getTimelineThemeStyles L452-466 · CopyButton L467-506 · automationRowId L508-512 · isAutomationMessage L513-519 · UserMessageBubbleContent L521-634 · DeliveryBadge L635-679 · Chevron L1118-1137 · ShimmerWorkContent L1258-1302 · detailTarget L1390-1401 · tail L1404-1409 · DetailText L1411-1427 · DetailResult L1429-1431 · FetchedWorkRowDetail L1432-1438 · WorkRowDetail L1439-1568 · CommandOutputNotice L1570-1589 · ErrorRow L1591-1650 · useOpenAgentThread L1651-1670 · ThreadReadLink L1671-1685 · ProposedPlan L1925-2024 · AgentMark L2026-2036 · Subagents L2038-2106 · +10 more
 - `ToolActivityIcon.tsx` (145)
   useMcpServerIcon L52-61 · IconLoader L63-66 · ToolActivityImage L69-103 · NativeAppToolActivityIcon L105-118 · ToolActivityIconView L119-144
 - `UsageLimitRecoveryCard.tsx` (285)
   UsageLimitRecoveryCard L40-46 · UsageLimitRecoveryCardContent L48-261 · RecoveryAction L263-284
 - `ViewedImages.tsx` (220)
   ImageDimensions L32-37 · cachedImageDimensions L40-42 · rememberImageDimensions L44-63 · displaySize L64-76 · ViewedImage L78-125 · ViewedImages L126-219
-- `WorktreeSetupCard.tsx` (633)
-  WorktreeSetupCardProps L34-40 · useWorktreeSetup L45-87 · Elapsed L89-113 · worktreeSetupHandedOff L143-147 · syncWorktreeSetupDetails L156-167 · openWorktreeSetupDetails L169-193 · closeWorktreeSetupDetails L195-199 · WorktreeSetupDetailsHost L201-205 · WorktreeSetupCard L207-217 · WorktreeSetupHeaderCard L219-296 · WorktreeSetupFoldChip L297-329 · WorktreeSetupSummaryRow L331-376 · WorktreePreparingHeader L391-422 · SetupDetailsSheet L424-488 · StageRow L490-573 · OutputTail L577-610 · SetupLabel L616-632
+- `WorktreeSetupCard.tsx` (634)
+  WorktreeSetupCardProps L35-41 · useWorktreeSetup L46-88 · Elapsed L90-114 · worktreeSetupHandedOff L144-148 · syncWorktreeSetupDetails L157-168 · openWorktreeSetupDetails L170-194 · closeWorktreeSetupDetails L196-200 · WorktreeSetupDetailsHost L202-206 · WorktreeSetupCard L208-218 · WorktreeSetupHeaderCard L220-297 · WorktreeSetupFoldChip L298-330 · WorktreeSetupSummaryRow L332-377 · WorktreePreparingHeader L392-423 · SetupDetailsSheet L425-489 · StageRow L491-574 · OutputTail L578-611 · SetupLabel L617-633
 - `assistantCitationHelpers.ts` (49)
   assistantCitationDraftWithinLimit L8-13 · selectedCitationPassage L15-21 · extractQuotablePassages L22-48
 - `composerChips.ts` (272)
@@ -159,8 +159,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `threadStreamHaptics.test.ts` (81)
 - `threadStreamHaptics.ts` (82)
   latestStreamingAssistantMessage L13-24 · threadStreamHaptics L79-81
-- `useHandoffProject.tsx` (157)
-  ProjectChoiceRow L33-79 · useHandoffProject L80-156
+- `useHandoffProject.tsx` (156)
+  ProjectChoiceRow L34-80 · useHandoffProject L81-155
 - `usePromptSuggestion.ts` (45)
   usePromptSuggestion L20-44
 - `useSubagentStop.ts` (118)
@@ -172,16 +172,16 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `userMessageIntentBadge.ts` (26) — apps/mobile's label beside a user message's time: how it was sent, and whether it arrived.
   resolveUserMessageIntentBadge L7-25
 - `userMessageText.test.ts` (94)
-- `userMessageText.ts` (101) — Anything markdown would draw differently from plain text: inline syntax, links and bare URLs,
-  inlineReferencedAttachmentIds L24-41 · withSecretNames L42-55 · withoutAssistantCitations L56-70 · userMessageMarkdown L80-100
+- `userMessageText.ts` (103) — Anything markdown would draw differently from plain text: inline syntax, links and bare URLs,
+  inlineReferencedAttachmentIds L25-42 · withSecretNames L43-56 · withoutAssistantCitations L57-71 · userMessageMarkdown L81-102
 - `worktreeSetupState.test.ts` (94)
   snapshot L14-93
 - `worktreeSetupState.ts` (67) — A subscription can close or replay an older value during the setup handoff.
   resolveWorktreeSetupSnapshot L11-19 · setupWentWrong L21-33 · worktreeSetupCardMode L34-47 · resolveWorktreeSetupAnchorIndex L48-66
 
 ## apps/mobile-nitro/src/features/thread/git/
-- `GitBranchesScreen.tsx` (220)
-  GitBranchesScreen L37-219
+- `GitBranchesScreen.tsx` (236)
+  GitBranchesScreen L38-235
 - `GitCommitScreen.tsx` (339)
   GitCommitScreen L40-338
 - `GitConfirmScreen.tsx` (108)

@@ -13,10 +13,9 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   PiSettings L7-36 · PiSettings L37
 
 ## packages/provider-pi/src/server/
-- `adapter.test.ts` (4355)
-  EventPred L162 · OpenPiOptions L168-180
-- `adapter.ts` (5905)
-  PI_PROVIDER L122 · PiExtensionFreeModels L153-158 · PiAdapterOptions L160-170 · contentText L172-182 · isBoundedStructuredToolValue L186-210 · piToolOutput L212-275 · providerRef L277-282 · PiStreamItemState L286-294 · PiCompactionStatus L296 · PiCompactionState L298-301 · PiProviderRetryState L303-308 · compactionTitle L310-321 · PiMessageTokenUsage L323-326 · OpenPiSubagentTask L328-332 · ActivePiTurn L334-385 · PiTurnTreeRefs L387-392 · PendingPiPrompt L394-410 · PiCustomAnswerRoute L411-415 · piApprovalRequestKind L417-425 · PiPromptSend L428-434 · PiThreadState L436-443 · PiWake L449-452 · makePiAdapter L454-5405 · PiSessionEntry L5409-5415 · PiSessionListing L5417-5420 · piSessionListing L5422-5428 · piSessionEntries L5430-5439 · readPiSessionEntry L5441-5460 · piUserEntryInWindow L5462-5469 · piTurnEntryId L5471-5474 · +20 more
+- `adapter.test.ts` (4400)
+  EventPred L163 · OpenPiOptions L169-181
+- `adapter.ts` (5976) — large file, probably generated
 - `adapterContract.test.ts` (146)
 - `capabilities.ts` (97) — Restart on mode changes so the permission hook retains one immutable lifetime policy.
   PiProviderCapabilities L3-96

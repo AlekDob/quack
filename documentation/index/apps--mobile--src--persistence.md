@@ -18,5 +18,5 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 - `mobile-secure-storage.ts` (53)
   MobileSecureStorageError L9-20 · MobileSecureStorage L22-29 · layer L52
 - `mobile-storage.test.ts` (70)
-- `mobile-storage.ts` (221)
-  MobileStorageDecodeError L19-29 · MobileStorageEncodeError L31-41 · MobileDeviceIdGenerationError L43-50 · AgentAwarenessRegistrationRecord L52-56 · RecentThreadShortcut L58-62 · MobileStorage L64-105 · make L107-218 · layer L220
+- `mobile-storage.ts` (219)
+  MobileStorageDecodeError L18-28 · MobileStorageEncodeError L30-40 · MobileDeviceIdGenerationError L42-49 · AgentAwarenessRegistrationRecord L51-55 · RecentThreadShortcut L57-61 · MobileStorage L63-104 · make L106-216 · layer L218

@@ -128,13 +128,13 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
   HeadRepositoryRepository L7-10 · HeadRepositoryRepository L11-13 · PullRequest L14-19 · PullRequest L20-22 · RepositoryRepository L23-26 · RepositoryRepository L27-29 · PullRequestBranchAccess L30-57 · StackActionsGraphQLGroup L58
 
 ## packages/source-control-github/src/shared/
-- `definition.test.ts` (210)
-- `definition.ts` (180)
-  isGitHubHost L39-42 · isRepositoryPath L44-54 · APP_SIGN_IN L55-60 · settings L62 · GitHubSettings L63 · definition L65-179
+- `definition.test.ts` (214)
+- `definition.ts` (201)
+  checkoutCommandArgument L26-43 · isGitHubHost L60-63 · isRepositoryPath L65-75 · APP_SIGN_IN L76-81 · settings L83 · GitHubSettings L84 · definition L86-200
 - `gitHubMedia.ts` (126) — Only hosts where a credential is what decides the answer belong here. `objects.githubusercontent.com`
   GITHUB_CREDENTIALED_MEDIA_HOSTS L11-15 · fileName L25-35 · media L37-44 · rawFile L45-50 · gitHubLfsMediaUrl L51-56 · gitHubMediaUrl L58-75 · GitHubReleaseAsset L77-84 · gitHubReleaseAsset L85-109 · gitHubRawFileUrl L111-125
 - `icon.ts` (13)
   icon L3-12
 - `referenceAutolinks.test.ts` (54)
-- `referenceAutolinks.ts` (66) — GitHub's autolinked references: `#12`, `GH-12`, `repo#12` and `owner/repo#12`; a SHA of 7
-  gitHubReferenceAutolinks L10-65
+- `referenceAutolinks.ts` (68) — GitHub's autolinked references: `#12`, `GH-12`, `repo#12` and `owner/repo#12`; a SHA of 7
+  gitHubReferenceAutolinks L10-67

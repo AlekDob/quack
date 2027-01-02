@@ -8,8 +8,8 @@ Ranges come from the last refresh: if a symbol moved, Grep for it.
 ## apps/mobile-nitro/src/features/markdown/
 - `Markdown.tsx` (393)
   NativeMarkdownProps L26-44 · preparedForRenderer L84-103 · prewarmMarkdown L108-143 · MarkdownProps L145-176 · CitationGroup L189-193 · Markdown L195-276
-- `markdownDocument.test.ts` (529)
-- `markdownDocument.ts` (1269)
-  MarkdownLinkEntry L35-52 · markdownLinkPill L53-57 · joinLinksJson L58-63 · cached L68-79 · androidFormulas L81-88 · androidMathJson L114-118 · markdownWithMultilineFileLinks L128-144 · multilineFileLinks L145-242 · linkTargets L243-256 · linkUrls L272-284 · markdownLinkUrls L285 · markdownAppLink L290-300 · fileLinkEntryJson L301-320 · markdownLinksJson L321-349 · MarkdownImage L351-356 · MarkdownPart L357-369 · markdownCitationRange L371-391 · OpenFence L400-405 · columnWidth L406-412 · fenceSurvives L413-418 · fenceMarker L419-433 · normalizeRefLabel L435-437 · decodeHtmlAttr L439-474 · htmlImgTagAt L475-493 · parseHtmlImgTag L495-507 · unescapeMarkdownText L509-511 · imageDestination L515-517 · isEscapedAt L519-523 · ParsedImageToken L525-534 · parseMarkdownImageAt L535-680 · +21 more
+- `markdownDocument.test.ts` (755)
+- `markdownDocument.ts` (1638)
+  MarkdownLinkEntry L38-55 · markdownLinkPill L56-60 · joinLinksJson L61-66 · cached L71-82 · androidFormulas L84-91 · androidMathJson L117-119 · closingBacktickRun L121-138 · markdownWithMultilineFileLinks L148-164 · multilineFileLinks L165-250 · prepareProseFileLinks L253-265 · linkTargets L266-279 · linkUrls L295-307 · markdownLinkUrls L308 · markdownAppLink L313-323 · fileLinkEntryJson L324-343 · markdownLinksJson L344-372 · MarkdownImage L374-379 · MarkdownPart L380-392 · markdownCitationRange L394-414 · OpenFence L428-433 · columnWidth L434-440 · fenceSurvives L441-446 · fenceMarker L447-461 · normalizeRefLabel L463-465 · decodeHtmlAttr L467-502 · htmlTagAt L503-537 · matchSticky L551-554 · refLinkLabelAt L556-563 · refLinkTitleEnd L565-570 · refLinkDefinitionAt L572-595 · +32 more
 - `markdownStyle.ts` (321)
   hex L41-45 · chipAccent L46-59 · fileLinkColor L64-73 · hostLinkVariants L74-92 · MarkdownStyleVariant L93-95 · markdownStyleJson L103-128 · buildStyleJson L130-320
